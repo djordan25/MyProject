@@ -45,6 +45,8 @@ export interface Progress {
   games: Record<string, number>;
   /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
   quizLog: Record<string, number>;
+  /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, then 30 days. */
+  quizDue: Record<string, ReviewState>;
   /** The local date (YYYY-MM-DD) on which the daily warm-up was last finished. */
   warmUp?: string;
 }
@@ -187,6 +189,26 @@ export function warmedUpToday(p: Progress, now = Date.now()): boolean {
   return p.warmUp === localDate(now);
 }
 
+/**
+ * The quiz record after one answer. A miss is due again at once and restarts the run. A right answer moves the
+ * question to its next step (1, 3, 7, 14, 30 days) only when it was due or new, so repeating it early does not rush it.
+ */
+export function answerRecorded(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, right: boolean, now: number): Pick<Progress, 'quizLog' | 'quizDue'> {
+  const prev = p.quizDue?.[questionId];
+  const seen = p.quizLog?.[questionId] !== undefined;
+  const early = right && seen && p.quizLog[questionId] === 1 && (prev?.due ?? 0) > now;
+  return {
+    quizLog: { ...p.quizLog, [questionId]: right ? 1 : 0 },
+    quizDue: early ? p.quizDue : { ...p.quizDue, [questionId]: nextReview(prev, right ? 'solid' : 'again', now) },
+  };
+}
+
+/** Whether a quiz question has been answered before and is due again (every missed one is). */
+export function questionDue(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, now = Date.now()): boolean {
+  const last = p.quizLog?.[questionId];
+  return last === 0 || (last === 1 && (p.quizDue?.[questionId]?.due ?? 0) <= now);
+}
+
 /** Due if never mastered, marked for review, or its review date has arrived. */
 export function isDue(p: Progress, objectionId: string, now = Date.now()): boolean {
   return p.drills[objectionId] !== 'got' || (p.review[objectionId]?.due ?? 0) <= now;
@@ -195,7 +217,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {}, quizLog: {},
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {}, quizLog: {}, quizDue: {},
 };
 
 function load(): Progress {
@@ -256,9 +278,8 @@ export const progress = {
     );
   },
   /** Records one quiz answer, so that a missed question comes back in later quizzes until it is answered right. */
-  recordAnswer: (questionId: string, right: boolean) => {
-    if (state.quizLog?.[questionId] === (right ? 1 : 0)) return;
-    set({ ...state, quizLog: { ...state.quizLog, [questionId]: right ? 1 : 0 } });
+  recordAnswer: (questionId: string, right: boolean, now = Date.now()) => {
+    set({ ...state, ...answerRecorded(state, questionId, right, now) });
   },
   /** Marks today's warm-up as done, so that home stops asking for it and leads with the path. */
   finishWarmUp: () => {

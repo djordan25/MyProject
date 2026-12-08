@@ -39,6 +39,7 @@ export default function Quiz({ questions, onFinish, limit }: Props) {
         {toReview > 0 && (
           <p className="muted">{toReview === 1 ? 'One question you missed comes' : `${toReview} questions you missed come`} back first next time, until you get {toReview === 1 ? 'it' : 'them'} right.</p>
         )}
+        {correct > 0 && <p className="muted">The ones you got right come back for review in a day, then after longer and longer gaps.</p>}
         <EdButton
           variant="primary"
           onClick={() => {

@@ -12,7 +12,7 @@ import { useAudience } from '../lib/profile';
 
 const LABEL = { review: 'Review', new: 'New objection', refresh: 'Refresher' };
 
-/** Today's practice: a few due reviews, one new objection, two quiz questions, then a summary. */
+/** Today's practice: a few due reviews, one new objection, quiz questions that are due (or two new ones), then a summary. */
 export default function Session() {
   const p = useProgress();
   const audience = useAudience();

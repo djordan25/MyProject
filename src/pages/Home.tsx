@@ -49,7 +49,7 @@ export default function Home() {
   const doubt = audience === 'doubts' ? DOUBTS_FIRST.map((id) => getTopic(id)).find((t) => t && !topicCleared(p, t)) : undefined;
   const step = tracks.map((t) => nextStep(p, t)).find(Boolean);
   const session = buildSession(p, audience);
-  const reviews = session.drills.filter((d) => d.kind === 'review').length;
+  const reviews = session.drills.filter((d) => d.kind === 'review').length + session.quizReviews;
 
   // The step on the path, kept as the second choice when reviews come first.
   const path: Next | null = doubt
@@ -62,7 +62,7 @@ export default function Home() {
   // The warm-up leads only until it has been done today: a backlog must never stand between the learner and the path.
   const warmFirst = reviews > 0 && (!warmedUpToday(p) || !path);
   const next: Next | null = warmFirst
-    ? { eyebrow: warmedUpToday(p) ? 'Keep it fresh' : 'Warm up first', title: `${reviews} review${reviews === 1 ? '' : 's'} due`, why: `Answers you have practised are due again. About ${session.minutes} minutes keeps them from fading, then carry on with the path.`, to: '/today', button: 'Start the warm-up' }
+    ? { eyebrow: warmedUpToday(p) ? 'Keep it fresh' : 'Warm up first', title: `${reviews} review${reviews === 1 ? '' : 's'} due`, why: `Answers and quiz questions you have practised are due again. About ${session.minutes} minutes keeps them from fading, then carry on with the path.`, to: '/today', button: 'Start the warm-up' }
     : path;
 
   const rank = next?.track ? trackRank(p, next.track) : null;
