@@ -46,7 +46,7 @@ export const MAPS: Record<string, string[]> = {
   'reliability-of-scripture': ['Jerusalem', 'Caesarea', 'Corinth', 'Delphi', 'Rome', 'Bethlehem'],
   'ancient-writers': ['Rome', 'Jerusalem', 'Caesarea', 'Alexandria', 'Corinth', 'Bethlehem', 'Nazareth'],
   'how-we-got-the-bible': ['Nicaea', 'Constantinople', 'Ephesus', 'Nag Hammadi'],
-  'fulfilled-prophecy': ['Bethlehem', 'Nazareth', 'Jerusalem', 'Babylon', 'Rome'],
+  'fulfilled-prophecy': ['Bethlehem', 'Nazareth', 'Jerusalem', 'Rome'],
   'islam-trinity': ['Nicaea', 'Antioch', 'Damascus', 'Rome'],
   'islam-outside-writers': ['Mecca', 'Medina', 'Jerusalem', 'Damascus', 'Gaza', 'Edessa', 'Carthage', 'Rome'],
   'islam-archaeology': ['Petra', 'Mecca', 'Medina', 'Jerusalem', 'Marib', 'Edessa'],
