@@ -59,7 +59,7 @@ export const MAPS: Record<string, string[]> = {
   'shia-overview': ['Medina', 'Ghadir Khumm', 'Kufa', 'Karbala', 'Najaf', 'Samarra', 'Qom', 'Mashhad', 'Cairo'],
   'shia-imamate': ['Mecca', 'Medina', 'Ghadir Khumm', 'Kufa', 'Tabuk', 'Najran'],
   'shia-karbala-gospel': ['Mecca', 'Medina', 'Kufa', 'Karbala', 'Damascus', 'Samarra'],
-  'sunni-companions': ['Mecca', 'Medina', 'Kufa', 'Basra', 'Karbala', 'Antioch', 'Jerusalem'],
+  'sunni-companions': ['Medina', 'Kufa', 'Basra', 'Karbala', 'Antioch', 'Jerusalem'],
   'ahmadiyya-overview': ['Qadian', 'Ludhiana', 'Amritsar', 'Lahore'],
   'ahmadiyya-jesus-in-india': ['Jerusalem', 'Nisibis', 'Srinagar', 'Qadian', 'Hemis'],
   'alevis': ['Sivas', 'Kahramanmaraş', 'Dersim', 'Istanbul', 'Karbala'],
