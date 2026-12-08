@@ -1,7 +1,8 @@
 import { EdButton, EdIcon } from 'editorial-ui';
 import { useMemo, useState } from 'react';
 import type { QuizQuestion } from '../content';
-import { shuffle } from '../lib/shuffle';
+import { drawQuestions, missedIn, shuffleOptions } from '../lib/quizDraw';
+import { currentProgress, progress } from '../lib/progress';
 import RefText from './RefText';
 import { buzz } from '../lib/haptics';
 
@@ -13,17 +14,11 @@ interface Props {
   limit?: number;
 }
 
-/** A question with its options in random order and the answer index moved to match. */
-function shuffleOptions(q: QuizQuestion): QuizQuestion {
-  const order = shuffle(q.options.map((_, i) => i));
-  return { ...q, options: order.map((i) => q.options[i]), answer: order.indexOf(q.answer) };
-}
-
 export default function Quiz({ questions, onFinish, limit }: Props) {
   const [round, setRound] = useState(0);
-  // A fresh random draw, question order and option order on every attempt.
+  // A fresh draw on every attempt, missed questions first, with the questions and their options in random order.
   const order = useMemo(
-    () => shuffle(questions).slice(0, limit ?? questions.length).map(shuffleOptions),
+    () => drawQuestions(questions, limit ?? questions.length, currentProgress()).map(shuffleOptions),
     [questions, limit, round],
   );
   const [i, setI] = useState(0);
@@ -33,12 +28,16 @@ export default function Quiz({ questions, onFinish, limit }: Props) {
 
   if (done) {
     const score = correct / order.length;
+    const toReview = missedIn(questions, currentProgress()).length;
     return (
       <section className="card quiz-result">
         <h2>{score === 1 ? 'Perfect score!' : score >= 0.7 ? 'Well done!' : 'Keep practising'}</h2>
         <p className="big">{correct} / {order.length}</p>
         {questions.length > order.length && (
-          <p className="muted">Each attempt draws {order.length} of this topic’s {questions.length} questions at random.</p>
+          <p className="muted">Each attempt draws {order.length} of {questions.length} questions at random.</p>
+        )}
+        {toReview > 0 && (
+          <p className="muted">{toReview === 1 ? 'One question you missed comes' : `${toReview} questions you missed come`} back first next time, until you get {toReview === 1 ? 'it' : 'them'} right.</p>
         )}
         <EdButton
           variant="primary"
@@ -62,6 +61,7 @@ export default function Quiz({ questions, onFinish, limit }: Props) {
   const choose = (idx: number) => {
     if (answered) return;
     setPicked(idx);
+    progress.recordAnswer(q.id, idx === q.answer);
     buzz(idx === q.answer ? 'success' : 'miss');
     if (idx === q.answer) setCorrect((c) => c + 1);
   };

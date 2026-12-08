@@ -23,7 +23,7 @@ describe('quick checks', () => {
     for (const t of topics) {
       const checks = sectionChecks(t);
       expect(checks).toHaveLength(t.lesson.length);
-      const used = checks.filter(Boolean).map((q) => q!.id);
+      const used = checks.flat().map((q) => q.id);
       expect(new Set(used).size).toBe(used.length);
       for (const id of used) expect(t.quiz.some((q) => q.id === id)).toBe(true);
     }

@@ -3,7 +3,7 @@ import { orderedTopics, type Audience } from './profile';
 import { isDue, type Progress } from './progress';
 import { lockedTopicIds } from './path';
 import { verseId } from './verses';
-import { shuffle } from './shuffle';
+import { drawQuestions } from './quizDraw';
 
 export interface SessionDrill {
   objection: Objection;
@@ -50,7 +50,7 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
 
   const topicIds = new Set(drills.map((d) => d.topic.id));
   const pool = ordered.filter((t) => topicIds.has(t.id)).flatMap((t) => t.quiz);
-  const quiz = shuffle(pool).slice(0, QUIZ);
+  const quiz = drawQuestions(pool, QUIZ, p);
 
   const minutes = drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil(quiz.length / 2);
   // The saved verse that has waited longest, if one is due.

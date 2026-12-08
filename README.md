@@ -29,7 +29,7 @@ Lessons live in `src/content/topics/*.ts` (Foundations), `src/content/islam/*.ts
 
 - `lesson`: sections with a `keyLine`, paragraphs, an optional numbered argument, and scripture references
 - `objections`: objection, model response, key points, and nested `followUps`
-- `quiz`: multiple-choice questions with explanations
+- `quiz`: a bank of at least 40 multiple-choice questions with explanations, drawn only from the lesson (recall, understanding and applying it in conversation). `src/content/quiz.test.ts` also keeps the right answer from being guessable by length or position
 - `furtherReading`
 
 A new topic also needs an emblem in `src/content/emblems/` (a test fails without one). Optional extras, each checked by a test against the lesson's own text:
@@ -57,6 +57,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 ## Practice features
 
 - **Home:** shows one thing to do with one button. If reviews are due it is a short warm-up (with a link to skip to the lesson); otherwise it is the next step on the path. Standing (streak, daily goal, level) is one line at the top, and the other tracks fold away.
+- **Quizzes draw from the bank:** each quiz asks a fresh random set, with options shuffled every time. Questions you missed come back first (up to half of each quiz) until you get them right, then questions you have not seen, then ones you already know (`src/lib/quizDraw.ts`). The mixed quiz runs 10, 25, 50 or 100 questions and can ask only the ones you missed.
 - **Today's practice** (`/today`): up to three due reviews, one new objection and two quiz questions, ending on a summary with how many of the last 7 days you practised.
 - **Sparring mode (default):** each objection plays out as a conversation. You reply, see a strong answer, then they come back with their next line, following one path through the `followUps` tree. Switch to **Cards** on the Practice page or a topic's Objections tab; the choice is remembered.
 - **First-run focus:** a first visit shows only one question: who you are preparing to talk with (a sceptical friend, a Muslim friend or coworker, your own doubts, or everything). The answer orders the tracks, the next step and Today's practice. Change it from the foot of the home page.

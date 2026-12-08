@@ -14,14 +14,14 @@ const MIN_SCORE = 2;
 const MARGIN = 0.75;
 
 /**
- * One quiz question for each section it clearly belongs to, so a section can end with a check on what was just read.
- * A shared word counts for more the fewer sections use it. Each question goes to the one section it fits best,
- * and each section keeps its closest question.
+ * The quiz questions that clearly belong to each section, so a section can end with a check on what was just read.
+ * A shared word counts for more the fewer sections use it. Each question goes to the one section it fits best, or to
+ * none when two fit nearly as well. The lesson draws one at random from a section's pool each time it is shown.
  */
-export function sectionChecks(topic: Topic): (QuizQuestion | undefined)[] {
+export function sectionChecks(topic: Topic): QuizQuestion[][] {
   const sections = topic.lesson.map((s) => words(sectionText(s)));
   const weight = (w: string) => 1 / sections.filter((sec) => sec.has(w)).length;
-  const best: ({ q: QuizQuestion; score: number } | undefined)[] = sections.map(() => undefined);
+  const pools: QuizQuestion[][] = sections.map(() => []);
   for (const q of topic.quiz) {
     const mine = [...words(`${q.question} ${q.options[q.answer]} ${q.explanation}`)];
     const scores = sections.map((sec) => mine.filter((w) => sec.has(w)).reduce((sum, w) => sum + weight(w), 0));
@@ -30,9 +30,9 @@ export function sectionChecks(topic: Topic): (QuizQuestion | undefined)[] {
     // A question that fits a second section nearly as well belongs to neither clearly.
     const second = Math.max(0, ...scores.filter((_, i) => i !== at));
     if (top < MIN_SCORE || top - second < MARGIN) continue;
-    if (!best[at] || top > best[at]!.score) best[at] = { q, score: top };
+    pools[at].push(q);
   }
-  return best.map((b) => b?.q);
+  return pools;
 }
 
 /** Index of the section that scores highest, or the last section when none scores at all. */

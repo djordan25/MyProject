@@ -43,6 +43,10 @@ export interface Progress {
   bosses: Record<string, number>;
   /** Best score in each game, keyed by game (and topic where it has one). */
   games: Record<string, number>;
+  /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
+  quizLog: Record<string, number>;
+  /** The local date (YYYY-MM-DD) on which the daily warm-up was last finished. */
+  warmUp?: string;
 }
 
 export interface Conversation {
@@ -178,6 +182,11 @@ export interface GainEvent {
 }
 let gainEvent: GainEvent | null = null;
 
+/** Whether the daily warm-up has been finished today. */
+export function warmedUpToday(p: Progress, now = Date.now()): boolean {
+  return p.warmUp === localDate(now);
+}
+
 /** Due if never mastered, marked for review, or its review date has arrived. */
 export function isDue(p: Progress, objectionId: string, now = Date.now()): boolean {
   return p.drills[objectionId] !== 'got' || (p.review[objectionId]?.due ?? 0) <= now;
@@ -186,7 +195,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {},
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {}, quizLog: {},
 };
 
 function load(): Progress {
@@ -200,6 +209,9 @@ function load(): Progress {
 
 /** A blank record, for tests and for code that builds progress by hand. */
 export const emptyProgress = (): Progress => ({ ...empty });
+
+/** The progress as it stands now, for code that must read it once without re-rendering on every change. */
+export const currentProgress = (): Progress => state;
 
 let state = load();
 const listeners = new Set<() => void>();
@@ -242,6 +254,16 @@ export const progress = {
         now,
       ),
     );
+  },
+  /** Records one quiz answer, so that a missed question comes back in later quizzes until it is answered right. */
+  recordAnswer: (questionId: string, right: boolean) => {
+    if (state.quizLog?.[questionId] === (right ? 1 : 0)) return;
+    set({ ...state, quizLog: { ...state.quizLog, [questionId]: right ? 1 : 0 } });
+  },
+  /** Marks today's warm-up as done, so that home stops asking for it and leads with the path. */
+  finishWarmUp: () => {
+    const today = localDate(Date.now());
+    if (state.warmUp !== today) set({ ...state, warmUp: today });
   },
   /** Adds points for practice that has no record of its own (the daily session's quiz, a mixed quiz). */
   award: (xp: number) => set(touch(state, xp)),
