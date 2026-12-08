@@ -24,6 +24,7 @@ export default function Play() {
     { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', summary: 'Judge the argument: use it, overstated, or leave alone. Learn which claims will not stand up.', best: p.games.sort !== undefined ? `Best ${p.games.sort}/8` : undefined },
     { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', summary: 'Put the sources and events in order, from Merneptah’s monument to the Dome of the Rock.', best: p.games.timeline !== undefined ? `Best ${p.games.timeline}/${HAND}` : undefined },
     { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', summary: 'One step of an argument is missing. Pick the premise or conclusion that makes it hold together.', best: p.games.build !== undefined ? `Best ${p.games.build}/6` : undefined },
+    { to: '/recall', icon: 'Brain', title: 'From memory', summary: 'No options to pick from: fill the gap in a key line, order an argument’s steps, name the passage.' },
     { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', summary: 'Random questions from every topic you have opened.' },
     { to: '/play/where', icon: 'MapPin', title: 'Where was it?', summary: 'One place is marked on a lesson’s map. Name it from four.', best: p.games.map !== undefined ? `Best ${p.games.map}/8` : undefined },
     { to: '/timeline', icon: 'ListOrdered', title: 'The whole timeline', summary: 'Every dated event in the lessons on one axis, from Merneptah to today. Not a game: a map of when things happened.' },

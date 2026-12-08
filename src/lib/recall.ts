@@ -1,0 +1,109 @@
+import type { Topic } from '../content';
+import { questionDue, type Progress } from './progress';
+import { shuffle } from './shuffle';
+
+/**
+ * Recall practice: questions answered from memory rather than picked from a list.
+ * - key: a key line with one word blanked, typed in.
+ * - order: a numbered argument with its steps shuffled, put back in order.
+ * - verse: a key line and four passages the lesson cites; pick the one it gives for that point.
+ */
+export type RecallItem =
+  | { kind: 'key'; id: string; heading: string; before: string; word: string; after: string }
+  | { kind: 'order'; id: string; heading: string; steps: string[] }
+  | { kind: 'verse'; id: string; heading: string; keyLine: string; options: string[]; answer: number };
+
+const STOP = new Set(
+  'about above after again against because before being below between could does doing during every first from have having into itself just more most never only other ought over same should since some still such than that their them then there these they this those through under until very were what when where which while whom whose will with without would your yours'.split(' '),
+);
+
+/** Words worth blanking: five letters or more, not common words. Each is [start, end] in the line. */
+function blankable(line: string): [number, number][] {
+  const out: [number, number][] = [];
+  for (const m of line.matchAll(/[\p{L}’'-]+/gu)) {
+    const w = m[0].replace(/[’'-]+$/, '');
+    if (w.length >= 5 && !STOP.has(w.toLowerCase())) out.push([m.index!, m.index! + w.length]);
+  }
+  return out;
+}
+
+/** Book and chapter of a citation, so that a wrong option is never the same chapter as the right one. */
+const chapterOf = (ref: string) => ref.replace(/:.*$/, '').trim();
+
+/** Every recall item a topic offers. The key-line word is chosen at random among the longest few. */
+export function recallItems(topic: Topic): RecallItem[] {
+  const items: RecallItem[] = [];
+  topic.lesson.forEach((s, i) => {
+    if (s.keyLine) {
+      const spots = blankable(s.keyLine).sort((a, b) => b[1] - b[0] - (a[1] - a[0])).slice(0, 3);
+      if (spots.length) {
+        const [start, end] = spots[Math.floor(Math.random() * spots.length)];
+        items.push({
+          kind: 'key',
+          id: `recall:${topic.id}:${i}:key`,
+          heading: s.heading,
+          before: s.keyLine.slice(0, start),
+          word: s.keyLine.slice(start, end),
+          after: s.keyLine.slice(end),
+        });
+      }
+    }
+    if (s.argument && s.argument.length >= 3 && new Set(s.argument).size === s.argument.length) {
+      items.push({ kind: 'order', id: `recall:${topic.id}:${i}:order`, heading: s.heading, steps: s.argument });
+    }
+    const own = s.references ?? [];
+    if (s.keyLine && own.length) {
+      const chapters = new Set(own.map(chapterOf));
+      const others = [...new Set(topic.lesson.flatMap((o, j) => (j === i ? [] : o.references ?? [])))].filter(
+        (r) => !chapters.has(chapterOf(r)),
+      );
+      const wrong = shuffle(others).filter((r, k, a) => a.findIndex((x) => chapterOf(x) === chapterOf(r)) === k).slice(0, 3);
+      if (wrong.length === 3) {
+        const right = own[Math.floor(Math.random() * own.length)];
+        const options = shuffle([right, ...wrong]);
+        items.push({ kind: 'verse', id: `recall:${topic.id}:${i}:verse`, heading: s.heading, keyLine: s.keyLine, options, answer: options.indexOf(right) });
+      }
+    }
+  });
+  return items;
+}
+
+/** Lower case, letters only, so that capitals, accents and punctuation do not count against a typed answer. */
+const plain = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+
+function distance(a: string, b: string): number {
+  const d = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = d[0];
+    d[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cur = d[j];
+      d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+  }
+  return d[b.length];
+}
+
+/** Whether a typed word matches, forgiving one slip in a word of six letters or more and two in one of ten or more. */
+export function wordMatches(typed: string, word: string): boolean {
+  const a = plain(typed);
+  const b = plain(word);
+  if (!a) return false;
+  const slack = b.length >= 10 ? 2 : b.length >= 6 ? 1 : 0;
+  return distance(a, b) <= slack;
+}
+
+/** A round of recall items: those due for review first, then ones never tried, then the rest; random within each. */
+export function recallRound(topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, count: number, now = Date.now()): RecallItem[] {
+  const all = topics.flatMap(recallItems);
+  const due = shuffle(all.filter((r) => questionDue(p, r.id, now)));
+  const fresh = shuffle(all.filter((r) => p.quizLog?.[r.id] === undefined));
+  const rest = shuffle(all.filter((r) => p.quizLog?.[r.id] === 1 && !questionDue(p, r.id, now)));
+  return [...due, ...fresh, ...rest].slice(0, count);
+}

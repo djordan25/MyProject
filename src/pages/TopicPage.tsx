@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, Route, Routes, useParams } from 'react-router-dom';
 import { getTopic, trackForTopic, type Topic } from '../content';
-import { objectionScore, overdueReviews, progress, SEAL_QUIZ, topicSealed, useProgress } from '../lib/progress';
+import { objectionScore, overdueReviews, progress, SEAL_QUIZ, topicSealed, useProgress, XP } from '../lib/progress';
 import { stepLink, stepTitle, TEST_OUT, topicAccess, topicCleared } from '../lib/path';
 import { buzz } from '../lib/haptics';
 import Seal from '../components/Seal';
@@ -13,6 +13,7 @@ import { EdButton, EdIcon, EdNotification, EdStatusBadge } from 'editorial-ui';
 import Drill, { FormatToggle } from '../components/Drill';
 import { useDrillFormat } from '../lib/drillFormat';
 import Quiz from '../components/Quiz';
+import Recall from '../components/Recall';
 import RefText from '../components/RefText';
 import RefList from '../components/RefList';
 import NotFound from './NotFound';
@@ -98,6 +99,9 @@ function QuizTab({ topic }: { topic: Topic }) {
         </p>
       )}
       <Quiz key={topic.id} questions={topic.quiz} limit={10} onFinish={(s, correct) => progress.recordQuiz(topic.id, s, correct)} />
+      <h2 className="section-title">From memory</h2>
+      <p className="muted">Fill the gap in a key line, put an argument’s steps in order, or name the passage the lesson cites. Nothing to pick from, so it shows what has really stuck.</p>
+      <Recall key={`recall-${topic.id}`} topics={[topic]} onFinish={(correct) => progress.award(correct * XP.quizCorrect)} />
     </>
   );
 }

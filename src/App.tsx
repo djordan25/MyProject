@@ -11,6 +11,7 @@ import Search from './pages/Search';
 import About from './pages/About';
 import Glossary from './pages/Glossary';
 import MixedQuiz from './pages/MixedQuiz';
+import RecallPage from './pages/RecallPage';
 import NotFound from './pages/NotFound';
 import Session from './pages/Session';
 import Verses from './pages/Verses';
@@ -83,6 +84,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/glossary" element={<Glossary />} />
             <Route path="/quiz" element={<MixedQuiz />} />
+            <Route path="/recall" element={<RecallPage />} />
             <Route path="/today" element={<Session />} />
             <Route path="/verses" element={<Verses />} />
             <Route path="/journal" element={<Journal />} />

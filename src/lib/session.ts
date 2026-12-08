@@ -3,7 +3,7 @@ import { orderedTopics, type Audience } from './profile';
 import { isDue, type Progress } from './progress';
 import { lockedTopicIds } from './path';
 import { verseId } from './verses';
-import { drawQuestions } from './quizDraw';
+import { drawQuestions, dueIn } from './quizDraw';
 
 export interface SessionDrill {
   objection: Objection;
@@ -14,6 +14,8 @@ export interface SessionDrill {
 export interface Session {
   drills: SessionDrill[];
   quiz: QuizQuestion[];
+  /** How many of the quiz questions are reviews that had come due. */
+  quizReviews: number;
   minutes: number;
   /** A saved memory verse that is due, if any. */
   verse: string | null;
@@ -21,8 +23,12 @@ export interface Session {
 
 const MAX_REVIEWS = 3;
 const QUIZ = 2;
+const QUIZ_REVIEWS = 5;
 
-/** Today's practice: up to three due reviews (oldest first), one new objection, then two quiz questions on the same topics. */
+/**
+ * Today's practice: up to three due reviews (oldest first), one new objection, then the quiz: up to five questions
+ * from any lesson that are due again, topped up to at least two with questions on the same topics as the objections.
+ */
 export function buildSession(p: Progress, audience: Audience | null = null, now = Date.now()): Session {
   const ordered = orderedTopics(audience);
   const all = ordered.flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })));
@@ -49,8 +55,10 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
   }
 
   const topicIds = new Set(drills.map((d) => d.topic.id));
-  const pool = ordered.filter((t) => topicIds.has(t.id)).flatMap((t) => t.quiz);
-  const quiz = drawQuestions(pool, QUIZ, p);
+  const reviews = dueIn(ordered.flatMap((t) => t.quiz), p, now).slice(0, QUIZ_REVIEWS);
+  const asked = new Set(reviews.map((q) => q.id));
+  const pool = ordered.filter((t) => topicIds.has(t.id)).flatMap((t) => t.quiz).filter((q) => !asked.has(q.id));
+  const quiz = [...reviews, ...drawQuestions(pool, Math.max(0, QUIZ - reviews.length), p, now)];
 
   const minutes = drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil(quiz.length / 2);
   // The saved verse that has waited longest, if one is due.
@@ -59,5 +67,5 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
       .filter((r) => isDue(p, verseId(r), now))
       .sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0))[0] ?? null;
 
-  return { drills, quiz, verse, minutes: minutes + (verse ? 1 : 0) };
+  return { drills, quiz, quizReviews: reviews.length, verse, minutes: minutes + (verse ? 1 : 0) };
 }
