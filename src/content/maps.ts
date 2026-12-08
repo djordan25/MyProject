@@ -41,7 +41,7 @@ export const MAPS: Record<string, string[]> = {
   'canons-compared': ['Jerusalem', 'Nicaea', 'Hippo', 'Carthage', 'Trent'],
   'old-testament-apocrypha': ['Jerusalem', 'Alexandria', 'Jamnia', 'Masada', 'Bethlehem', 'Rome', 'Hippo', 'Carthage', 'Florence', 'Trent', 'Leipzig'],
   'other-gospels': ['Nag Hammadi', 'Oxyrhynchus', 'Akhmim', 'Cairo', 'Alexandria', 'Antioch', 'Rhossus', 'Lyon', 'Nicaea', 'Jerusalem'],
-  'edges-of-the-canon': ['Rome', 'Corinth', 'Alexandria', 'Carthage', 'Hippo', 'Cairo', 'Vienna', 'Jerusalem', 'Nazareth', 'Mecca'],
+  'edges-of-the-canon': ['Rome', 'Corinth', 'Alexandria', 'Carthage', 'Hippo', 'Cairo', 'Vienna', 'Jerusalem', 'Nazareth'],
   'islam-quran-readings': ['Mecca', 'Medina', 'Kufa', 'Basra', 'Damascus', 'Baghdad', 'Cairo', 'Istanbul'],
   'reliability-of-scripture': ['Jerusalem', 'Caesarea', 'Corinth', 'Delphi', 'Rome', 'Bethlehem'],
   'ancient-writers': ['Rome', 'Jerusalem', 'Caesarea', 'Alexandria', 'Corinth', 'Bethlehem', 'Nazareth'],
