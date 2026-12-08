@@ -2,9 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdIcon } from 'editorial-ui';
 import { topics, type QuizQuestion, type Topic } from '../content';
-import { XP, progress, useProgress } from '../lib/progress';
+import { XP, currentProgress, progress, useProgress } from '../lib/progress';
 import { argumentsOf, gapQuestion, type GapQuestion } from '../lib/games';
 import { sectionChecks, type Visuals } from '../lib/lessonSteps';
+import { drawQuestions, shuffleOptions } from '../lib/quizDraw';
 import { buzz } from '../lib/haptics';
 import ArgumentDiagram from './ArgumentDiagram';
 import Emblem from './Emblem';
@@ -30,7 +31,9 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
     return [
       ...topic.lesson.flatMap((s, index): Screen[] => {
         const arg = all.find((a) => a.topic.id === topic.id && a.heading === s.heading);
-        const check: Screen[] = checks[index] ? [{ kind: 'quiz', index, q: checks[index]! }] : arg ? [{ kind: 'gap', index, q: gapQuestion(arg, all) }] : [];
+        // A different question each visit where the section has several, missed and unseen ones first, options shuffled.
+        const pick = drawQuestions(checks[index], 1, currentProgress())[0];
+        const check: Screen[] = pick ? [{ kind: 'quiz', index, q: shuffleOptions(pick) }] : arg ? [{ kind: 'gap', index, q: gapQuestion(arg, all) }] : [];
         return [{ kind: 'section', index }, ...check];
       }),
       { kind: 'recap' },
@@ -55,6 +58,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
   const choose = (n: number, answer: number) => {
     if (picked !== null) return;
     setPicked(n);
+    if (screen.kind === 'quiz') progress.recordAnswer(screen.q.id, n === answer);
     buzz(n === answer ? 'success' : 'miss');
     if (n === answer) setRight((r) => r + 1);
   };

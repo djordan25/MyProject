@@ -43,6 +43,8 @@ export interface Progress {
   bosses: Record<string, number>;
   /** Best score in each game, keyed by game (and topic where it has one). */
   games: Record<string, number>;
+  /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
+  quizLog: Record<string, number>;
   /** The local date (YYYY-MM-DD) on which the daily warm-up was last finished. */
   warmUp?: string;
 }
@@ -193,7 +195,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {},
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {}, quizLog: {},
 };
 
 function load(): Progress {
@@ -207,6 +209,9 @@ function load(): Progress {
 
 /** A blank record, for tests and for code that builds progress by hand. */
 export const emptyProgress = (): Progress => ({ ...empty });
+
+/** The progress as it stands now, for code that must read it once without re-rendering on every change. */
+export const currentProgress = (): Progress => state;
 
 let state = load();
 const listeners = new Set<() => void>();
@@ -249,6 +254,11 @@ export const progress = {
         now,
       ),
     );
+  },
+  /** Records one quiz answer, so that a missed question comes back in later quizzes until it is answered right. */
+  recordAnswer: (questionId: string, right: boolean) => {
+    if (state.quizLog?.[questionId] === (right ? 1 : 0)) return;
+    set({ ...state, quizLog: { ...state.quizLog, [questionId]: right ? 1 : 0 } });
   },
   /** Marks today's warm-up as done, so that home stops asking for it and leads with the path. */
   finishWarmUp: () => {
