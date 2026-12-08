@@ -53,7 +53,7 @@ export const MAPS: Record<string, string[]> = {
   'islam-quran-manuscripts': ['Sanaa', 'Cairo', 'Istanbul', 'Tashkent', 'Mecca', 'Medina'],
   'islam-night-journey': ['Mecca', 'Jerusalem', 'Medina'],
   'islam-farthest-mosque': ['Mecca', 'Jerusalem', 'Medina'],
-  'islam-quran-challenge': ['Mecca', 'Badr', 'Jerusalem', 'Nineveh', 'Bethlehem'],
+  'islam-quran-challenge': ['Mecca', 'Badr', 'Jerusalem', 'Nineveh'],
   'islam-muhammad-warfare': ['Mecca', 'Medina', 'Badr', 'Tabuk', 'Constantinople', 'Jerusalem'],
   'islam-quran-history': ['Mecca', 'Medina', 'Najran', 'Babylon', 'Khaybar', 'Samarra'],
   'shia-overview': ['Medina', 'Ghadir Khumm', 'Kufa', 'Karbala', 'Najaf', 'Samarra', 'Qom', 'Mashhad', 'Cairo'],
