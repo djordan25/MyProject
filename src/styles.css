@@ -351,6 +351,20 @@ select {
 .option.dim { opacity: 0.55; }
 .quiz .reveal p { font-size: var(--ed-font-size-lg); line-height: 1.6; }
 .quiz-result { text-align: center; }
+/* Recall practice: answers from memory. */
+.recall-heading { margin: var(--ed-space-1) 0 0; }
+.recall .recall-line { font-weight: var(--ed-font-weight-regular); line-height: 1.5; }
+.recall-gap { font-family: var(--ed-font-mono); letter-spacing: 0.08em; color: var(--ed-color-brand); white-space: nowrap; }
+.recall-gap.right { color: var(--ed-color-status-success); letter-spacing: 0; font-family: inherit; font-weight: var(--ed-font-weight-semibold); }
+.recall-gap.wrong { color: var(--ed-color-status-danger); letter-spacing: 0; font-family: inherit; font-weight: var(--ed-font-weight-semibold); }
+.recall .options .option.recall-step::before { content: none; }
+.recall-built { margin: var(--ed-space-3) 0 0; padding-left: var(--ed-space-6); display: flex; flex-direction: column; gap: var(--ed-space-2); }
+.recall-built:empty { display: none; }
+.recall-built li { line-height: 1.5; }
+.recall-built li.right::marker { color: var(--ed-color-status-success); }
+.recall-built li.wrong { color: var(--ed-color-status-danger); }
+.recall-step.placed { font: inherit; text-align: left; width: 100%; cursor: pointer; padding: var(--ed-space-2) var(--ed-space-3); border-radius: var(--ed-radius-sm); border: 1px solid var(--ed-color-brand); background: var(--ed-color-row-hover); color: var(--ed-color-text-primary); }
+.recall-claim { margin: var(--ed-space-3) 0 0; padding-left: var(--ed-space-4); border-left: 3px solid var(--ed-color-brand); font-size: var(--ed-font-size-lg); line-height: 1.5; }
 .big { display: block; font-size: var(--ed-font-size-display); line-height: 44px; font-weight: var(--ed-font-weight-semibold); letter-spacing: var(--ed-tracking-tight); margin: var(--ed-space-2) 0; }
 
 /* ---------- Citations ---------- */
