@@ -65,7 +65,7 @@ export const MAPS: Record<string, string[]> = {
   'alevis': ['Sivas', 'Kahramanmaraş', 'Dersim', 'Istanbul', 'Karbala'],
   'alawites': ['Latakia', 'Aleppo', 'Homs', 'Damascus'],
   'druze-overview': ['Cairo', 'Damascus', 'Baghdad'],
-  'noi-answering': ['Aksum', 'Alexandria', 'Carthage', 'Antioch', 'Athens', 'Corinth', 'Gaza', 'Jerusalem'],
+  'noi-answering': ['Aksum', 'Alexandria', 'Carthage', 'Antioch', 'Corinth', 'Gaza', 'Jerusalem'],
 };
 
 /** A line drawn between two places where the lesson itself tells of a journey. */
