@@ -197,7 +197,7 @@ function Learn({ topic }: { topic: Topic }) {
             ) : (
               <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => progress.markLessonRead(topic.id)}>Mark lesson complete</EdButton>
             )}
-            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practise objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
+            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practice objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
           </div>
         </>
       )}

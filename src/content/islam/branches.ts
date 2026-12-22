@@ -11,7 +11,7 @@ export const branchesOfIslam: Topic = {
       keyLine: 'Ask early which books a Muslim follows besides the Quran, because arguments from Bukhari and Muslim work best with Sunnis.',
       body: [
         'Much of this course argues from Sahih al-Bukhari and Sahih Muslim. That works with Sunni Muslims, who are the large majority, an estimated 87 to 90 percent. It works less well with others. So ask early, and with real interest: “Which books do you follow besides the Quran?”',
-        'Whatever the answer, arguments drawn from the Quran itself apply to nearly every group below, because nearly all of them accept the Quran. The Druze, who have their own scripture besides, and many Alevis are partial exceptions: they honour the Quran but read it for an inner meaning.',
+        'Whatever the answer, arguments drawn from the Quran itself apply to nearly every group below, because nearly all of them accept the Quran. The Druze, who have their own scripture besides, and many Alevis are partial exceptions: they honor the Quran but read it for an inner meaning.',
       ],
     },
     {
@@ -26,7 +26,7 @@ export const branchesOfIslam: Topic = {
       heading: 'Shia Muslims',
       keyLine: 'Shia Muslims have their own hadith collections and do not trust many of the narrators Sunnis rely on.',
       body: [
-        'Shia Muslims are an estimated 10 to 13 percent of the Muslim world, and the majority in Iran and Iraq. They believe leadership after Muhammad belonged to his cousin and son-in-law Ali and to a line of Imams from his family. Most are “Twelvers”, who recognise twelve Imams.',
+        'Shia Muslims are an estimated 10 to 13 percent of the Muslim world, and the majority in Iran and Iraq. They believe leadership after Muhammad belonged to his cousin and son-in-law Ali and to a line of Imams from his family. Most are “Twelvers,” who recognize twelve Imams.',
         'Shia Muslims have their own hadith collections and do not trust many of the narrators Sunnis rely on. “Sahih al-Bukhari says” carries little weight with them.',
         'What still applies: everything argued from the Quran. The Quran’s affirmation of the Gospel (Quran 5:47), its denial of the crucifixion (Quran 4:157), its picture of Christian belief and its internal difficulties are the same for Shia and Sunni.',
         'Notice, too, what the split shows. The two largest bodies of Muslims disagree about which reports of Muhammad’s words are genuine. That is the problem of the hadith in plain view. The Shia Islam sub-track covers the Imams, the Shia sources and Karbala in depth.',
@@ -44,10 +44,10 @@ export const branchesOfIslam: Topic = {
     },
     {
       heading: 'Ahmadi Muslims',
-      keyLine: 'Ahmadis teach that Jesus was crucified but survived, later travelling east and dying a natural death.',
+      keyLine: 'Ahmadis teach that Jesus was crucified but survived, later traveling east and dying a natural death.',
       body: [
         'The Ahmadiyya movement began in India in the late nineteenth century with Mirza Ghulam Ahmad, whom its members regard as the Promised Messiah and Mahdi. Most other Muslims consider Ahmadis to be outside Islam, and they are persecuted in several countries.',
-        'Ahmadis teach that Jesus was crucified but survived, later travelling east and dying a natural death. So with an Ahmadi you are answering the “swoon” theory, which the lesson Denying the Crucifixion covers. The Ahmadiyya sub-track covers the founder’s claims and the story of Jesus in India in depth.',
+        'Ahmadis teach that Jesus was crucified but survived, later traveling east and dying a natural death. So with an Ahmadi you are answering the “swoon” theory, which the lesson Denying the Crucifixion covers. The Ahmadiyya sub-track covers the founder’s claims and the story of Jesus in India in depth.',
       ],
     },
     {
@@ -64,7 +64,7 @@ export const branchesOfIslam: Topic = {
       keyLine: 'The Nation of Islam, Druze, Alawites and Alevis stand apart from mainstream Sunni and Twelver Shia Islam, though many count themselves Muslims.',
       body: [
         'Three more sub-tracks cover communities that grew out of Islam or carry its name, and that stand apart from mainstream Sunni and Twelver Shia Islam, though members of the Nation of Islam, Alawites, and many Alevis and Druze count themselves Muslims.',
-        'The Nation of Islam is an American movement that began in Detroit in 1930 with W. D. Fard and was built up by Elijah Muhammad. It teaches that Fard was Allah in person, that Elijah Muhammad was his messenger, and that black people are the original people of the earth, teachings that Sunni and Shia Muslims reject. After Elijah Muhammad died in 1975 his son moved the organisation towards mainstream Islam, and from late 1977 Louis Farrakhan rebuilt the present Nation of Islam on the older teachings. See the Nation of Islam sub-track.',
+        'The Nation of Islam is an American movement that began in Detroit in 1930 with W. D. Fard and was built up by Elijah Muhammad. It teaches that Fard was Allah in person, that Elijah Muhammad was his messenger, and that black people are the original people of the earth, teachings that Sunni and Shia Muslims reject. After Elijah Muhammad died in 1975 his son moved the organization toward mainstream Islam, and from late 1977 Louis Farrakhan rebuilt the present Nation of Islam on the older teachings. See the Nation of Islam sub-track.',
         'The Druze arose in Egypt in the early eleventh century, out of Ismaili Shia Islam in the reign of the Fatimid caliph al-Hakim. About a million live mainly in Syria, Lebanon and Israel. The community has accepted no converts since 1043, its sacred writings are studied only by its initiated members, and it teaches that souls are reborn in new bodies. See the sub-track The Druze.',
         'Alawites and Alevis are two different communities whose names both come from Ali. The Alawites, long known as Nusayris, live mainly in north-western Syria and trace their teaching to Ibn Nusayr in the ninth century. Their traditional doctrine, kept secret, treats Ali as a manifestation of God, though many Alawites today present themselves as Twelver Shia. The Alevis live in Turkey and among Turkish and Kurdish migrants in Europe. They revere Ali and the twelve Imams and the thirteenth-century saint Haji Bektash, and their central gathering is the cem, with music and ritual dance, in which women take full part. See the Alawites and Alevis sub-track.',
       ],
@@ -80,7 +80,7 @@ export const branchesOfIslam: Topic = {
           followUps: [
             {
               reply: 'Quran 6:115 is about Allah’s decrees and promises, not about books. And the Quran itself says they write the scripture with their own hands (Quran 2:79).',
-              answer: 'Take 6:115 that way if you wish. Quran 2:79 condemns people who write something themselves and say, “This is from Allah”. That is forgery by some, and it assumes there is a real Scripture to counterfeit. It does not say the Torah or the Gospel was lost. And the commands remain: the people of the Gospel are to judge by it (Quran 5:47), and the People of the Scripture stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). Those commands were given in the seventh century.',
+              answer: 'Take 6:115 that way if you wish. Quran 2:79 condemns people who write something themselves and say, “This is from Allah.” That is forgery by some, and it assumes there is a real Scripture to counterfeit. It does not say the Torah or the Gospel was lost. And the commands remain: the people of the Gospel are to judge by it (Quran 5:47), and the People of the Scripture stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). Those commands were given in the seventh century.',
               followUps: [
                 {
                   reply: 'The book you hold is the work of Paul and the church councils. It is not the Injil that was given to Isa.',
@@ -132,7 +132,7 @@ export const branchesOfIslam: Topic = {
           followUps: [
             {
               reply: 'Differences among the scholars are a mercy. The Quran is one, and that is what counts.',
-              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah and obey the Messenger”, and where you disagree, “refer it to Allah and the Messenger” (Quran 4:59). If the two largest bodies of Muslims cannot agree on what the Messenger said, that command cannot be carried out with confidence. That is the difficulty, and it comes from inside Islam.',
+              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah and obey the Messenger,” and where you disagree, “refer it to Allah and the Messenger” (Quran 4:59). If the two largest bodies of Muslims cannot agree on what the Messenger said, that command cannot be carried out with confidence. That is the difficulty, and it comes from inside Islam.',
             },
           ],
         },
@@ -234,7 +234,7 @@ export const branchesOfIslam: Topic = {
       question: 'What are “Twelvers”?',
       options: [
         'Sunnis who follow one of twelve schools of law',
-        'Shia Muslims who recognise twelve Imams',
+        'Shia Muslims who recognize twelve Imams',
         'Sufis who trace their teaching to twelve saints',
         'Shia Muslims who use twelve hadith collections',
       ],
@@ -343,7 +343,7 @@ export const branchesOfIslam: Topic = {
       id: 'ib-q18',
       question: 'How do Alawites and Alevis differ?',
       options: [
-        'They are two names for one community that honours Ali',
+        'They are two names for one community that honors Ali',
         'Alawites live mainly in Turkey; Alevis in north-western Syria',
         'Alawites live mainly in Syria; Alevis in Turkey and among migrants in Europe',
         'Alawites follow Haji Bektash; Alevis follow Ibn Nusayr',
@@ -393,11 +393,11 @@ export const branchesOfIslam: Topic = {
       options: [
         'They reject the Quran and use only their own books',
         'They accept the hadith but set the Quran itself aside',
-        'They honour the Quran but read it for an inner meaning',
+        'They honor the Quran but read it for an inner meaning',
         'They read the Quran, but only in a Persian translation',
       ],
       answer: 2,
-      explanation: 'They honour the Quran but read it for an inner meaning, and the Druze have their own scripture besides.',
+      explanation: 'They honor the Quran but read it for an inner meaning, and the Druze have their own scripture besides.',
     },
     {
       id: 'ib-q23',
@@ -560,7 +560,7 @@ export const branchesOfIslam: Topic = {
       question: 'Why is John 17:3 a natural starting point with a Sufi?',
       options: [
         'Sufis accept John’s Gospel as their own scripture',
-        'Sufis reject the Quran in favour of the Bible',
+        'Sufis reject the Quran in favor of the Bible',
         'Sufis are often glad to talk about knowing God personally',
         'Sufis are a strict school that distrusts all mysticism',
       ],
@@ -589,7 +589,7 @@ export const branchesOfIslam: Topic = {
         'Mirza Ghulam Ahmad',
       ],
       answer: 0,
-      explanation: 'After Elijah Muhammad died in 1975 his son moved the organisation towards mainstream Islam, and from late 1977 Louis Farrakhan rebuilt the present Nation of Islam.',
+      explanation: 'After Elijah Muhammad died in 1975 his son moved the organization toward mainstream Islam, and from late 1977 Louis Farrakhan rebuilt the present Nation of Islam.',
     },
     {
       id: 'ib-q39',

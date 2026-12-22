@@ -47,10 +47,10 @@ export const havingTheConversation: Topic = {
     },
     {
       heading: 'Start where they are',
-      keyLine: 'As Paul did in Athens, find the point of contact, begin there and walk towards Jesus.',
+      keyLine: 'As Paul did in Athens, find the point of contact, begin there and walk toward Jesus.',
       body: [
         'In Athens, Paul did not begin with Moses. He began with what he had seen in their own city: “I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you” (Acts 17:22-23). With Jews he began from the Scriptures; with pagans, from creation and their own poets.',
-        'Find the point of contact: a sense that the world is not as it should be, a longing for justice, the wonder of a new child, a fear of death. Begin there and walk towards Jesus.',
+        'Find the point of contact: a sense that the world is not as it should be, a longing for justice, the wonder of a new child, a fear of death. Begin there and walk toward Jesus.',
       ],
       references: ['Acts 17:22-23', '1 Corinthians 9:22'],
     },
@@ -144,7 +144,7 @@ export const havingTheConversation: Topic = {
       id: 'hc-3',
       objection: 'What if they ask something I can’t answer?',
       response:
-        'Then say so. “I don’t know, but I’ll find out” is one of the most persuasive things a Christian can say, because it shows you care more about truth than about winning. Nobody has every answer. You are a witness, not the judge, the jury and the defence. Go and look it up, and come back to the person. The second conversation is usually better than the first.',
+        'Then say so. “I don’t know, but I’ll find out” is one of the most persuasive things a Christian can say, because it shows you care more about truth than about winning. Nobody has every answer. You are a witness, not the judge, the jury and the defense. Go and look it up, and come back to the person. The second conversation is usually better than the first.',
       keyPoints: ['Admit it honestly.', 'Find out and come back.', 'You are a witness, not the whole court.'],
       references: ['1 Peter 3:15', 'Matthew 10:19-20'],
       followUps: [
@@ -165,12 +165,12 @@ export const havingTheConversation: Topic = {
           ],
         },
         {
-          reply: 'I’m not clever enough for this. I should leave it to people who have studied.',
-          answer: 'The council in Jerusalem saw that Peter and John were “unschooled, ordinary men”, and what they noticed was that these men had been with Jesus (Acts 4:13). You do not need to know everything. You need to know him and to know a few things well. The man born blind began with one thing he knew: “I was blind, but now I see!” (John 9:25).',
+          reply: 'I’m not smart enough for this. I should leave it to people who have studied.',
+          answer: 'The council in Jerusalem saw that Peter and John were “unschooled, ordinary men,” and what they noticed was that these men had been with Jesus (Acts 4:13). You do not need to know everything. You need to know him and to know a few things well. The man born blind began with one thing he knew: “I was blind, but now I see!” (John 9:25).',
         },
         {
           reply: 'I don’t even know how to begin. Whenever I try to bring it up, it feels forced.',
-          answer: 'Then don’t force it. Ask people about themselves, listen, and pray for an opening, as Paul asked his friends to pray for him (Colossians 4:3-4). Openings come: a death, a news story, a question about your weekend. Give one honest sentence, such as “I was at church, and it matters a great deal to me”, and then ask whether they have any background in faith. If they do not take it up, leave it there.',
+          answer: 'Then don’t force it. Ask people about themselves, listen, and pray for an opening, as Paul asked his friends to pray for him (Colossians 4:3-4). Openings come: a death, a news story, a question about your weekend. Give one honest sentence, such as “I was at church, and it matters a great deal to me,” and then ask whether they have any background in faith. If they do not take it up, leave it there.',
         },
       ],
     },
@@ -182,7 +182,7 @@ export const havingTheConversation: Topic = {
       options: [
         'Pray for others, live a good life, and speak only when invited',
         'Know the arguments, win the debate, and stay calm under pressure',
-        'Honour Christ in your heart, be ready to answer, respond with gentleness and respect',
+        'Honor Christ in your heart, be ready to answer, respond with gentleness and respect',
         'Study the Scriptures closely, answer every critic you meet, and always defend the church',
       ],
       answer: 2,
@@ -272,7 +272,7 @@ export const havingTheConversation: Topic = {
       question: 'According to 2 Timothy 2:24-25, how must the Lord’s servant deal with those who oppose him?',
       options: [
         'By keeping away from them, so as not to quarrel at all',
-        'Without quarrelling, with kindness, reproving them gently',
+        'Without quarreling, with kindness, reproving them gently',
         'By defeating their arguments openly, so all can see',
         'By agreeing with them, so as to keep the peace',
       ],
@@ -286,7 +286,7 @@ export const havingTheConversation: Topic = {
         'To prove every point before speaking of the gospel',
         'To win the argument, so that the other side is silenced',
         'To remove obstacles so that a person can consider Jesus',
-        'To show that Christians can be as clever as anyone',
+        'To show that Christians can be as smart as anyone',
       ],
       answer: 2,
       explanation: 'Paul reasoned from the Scriptures with Jesus as the destination (Acts 17:2-3).',
@@ -437,7 +437,7 @@ export const havingTheConversation: Topic = {
         'Find out what this person actually thinks, and why',
         'Correct the objection before they finish explaining it',
         'Ask them to read a book that answers it fully',
-        'Give the standard answer from the books straight away',
+        'Give the standard answer from the books right away',
       ],
       answer: 0,
       explanation: '“He who answers a matter before he hears it—this is folly and disgrace to him” (Proverbs 18:13). Find out what this person actually thinks, and why.',
@@ -484,7 +484,7 @@ export const havingTheConversation: Topic = {
       options: [
         'Slow down: the person in front of you is not the enemy',
         'End the conversation at once and walk away',
-        'Win the point first, then apologise afterwards',
+        'Win the point first, then apologize afterward',
         'Press your point harder before you lose the thread',
       ],
       answer: 0,
@@ -530,13 +530,13 @@ export const havingTheConversation: Topic = {
       id: 'hc-q31',
       question: 'What does the lesson mean by “start where they are”?',
       options: [
-        'Begin from what they see or long for, and walk towards Jesus',
+        'Begin from what they see or long for, and walk toward Jesus',
         'Begin with Moses, whatever their background may be',
         'Begin by correcting all their mistaken beliefs first',
         'Begin from their views, and leave Jesus out unless asked',
       ],
       answer: 0,
-      explanation: 'Find the point of contact, such as a longing for justice or a fear of death. Begin there and walk towards Jesus.',
+      explanation: 'Find the point of contact, such as a longing for justice or a fear of death. Begin there and walk toward Jesus.',
     },
     {
       id: 'hc-q32',
@@ -653,7 +653,7 @@ export const havingTheConversation: Topic = {
         'So the church would have a history of all its leaders',
         'So unbelievers could be argued into the kingdom of God',
         'So Theophilus would know the certainty of what he was taught',
-        'So Theophilus could win all his arguments with his pagan neighbours',
+        'So Theophilus could win all his arguments with his pagan neighbors',
       ],
       answer: 2,
       explanation: 'Reasons also steady believers. Luke wrote so that Theophilus would “know the certainty” of what he had been taught (Luke 1:3-4).',
@@ -696,7 +696,7 @@ export const havingTheConversation: Topic = {
     },
     {
       id: 'hc-q45',
-      question: 'A Christian says, “I’m not clever enough for this.” Besides Peter and John, which example does the lesson give?',
+      question: 'A Christian says, “I’m not smart enough for this.” Besides Peter and John, which example does the lesson give?',
       options: [
         'The council in Jerusalem, who were trained experts',
         'Paul, who reasoned with the philosophers of Athens',
@@ -720,10 +720,10 @@ export const havingTheConversation: Topic = {
     },
     {
       id: 'hc-q47',
-      question: 'A sceptic’s question has shaken your own faith. What does the lesson advise?',
+      question: 'A skeptic’s question has shaken your own faith. What does the lesson advise?',
       options: [
         'Take it to God, to Scripture and to an older Christian',
-        'Stop talking with sceptics until the doubt goes',
+        'Stop talking with skeptics until the doubt goes',
         'Keep it to yourself so others are not unsettled',
         'Push it aside quickly, since doubt must be resisted',
       ],
@@ -740,7 +740,7 @@ export const havingTheConversation: Topic = {
         'A direct question about where they will spend eternity',
       ],
       answer: 1,
-      explanation: 'Give one honest sentence, such as “I was at church, and it matters a great deal to me”, then ask whether they have any background in faith.',
+      explanation: 'Give one honest sentence, such as “I was at church, and it matters a great deal to me,” then ask whether they have any background in faith.',
     },
   ],
   furtherReading: [

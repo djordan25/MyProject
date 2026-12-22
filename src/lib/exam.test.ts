@@ -35,7 +35,7 @@ describe('track exams', () => {
     }
   });
 
-  it('opens when the whole path is cleared, and stays open once sat', () => {
+  it('opens when the whole path is cleared, and stays open once taken', () => {
     const track = getTrack('islam-sunni')!;
     const empty = emptyProgress();
     expect(examStatus(empty, track).state).toBe('locked');

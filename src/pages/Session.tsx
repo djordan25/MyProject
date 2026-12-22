@@ -20,7 +20,7 @@ export default function Session() {
       actions={
         <>
           <EdButton asChild variant="secondary"><Link to="/">Done for today</Link></EdButton>
-          <EdButton asChild variant="primary"><Link to="/practice">Keep practising</Link></EdButton>
+          <EdButton asChild variant="primary"><Link to="/practice">Keep practicing</Link></EdButton>
         </>
       }
     />

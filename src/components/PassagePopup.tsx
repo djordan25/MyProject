@@ -134,7 +134,7 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
             {parsed.kind === 'bible' && passage?.v && (
               <button type="button" className="listen-btn" aria-pressed={saved} onClick={() => progress.toggleVerse(ref)}>
                 <EdIcon name={saved ? 'BookmarkCheck' : 'Bookmark'} size="sm" />
-                {saved ? 'Memorising' : 'Memorise'}
+                {saved ? 'Memorizing' : 'Memorize'}
               </button>
             )}
           </div>

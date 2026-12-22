@@ -1,5 +1,5 @@
 /**
- * Coastlines of the Near East and its neighbours, as one SVG path. Drawn from Natural Earth 1:50m land (public domain),
+ * Coastlines of the Near East and its neighbors, as one SVG path. Drawn from Natural Earth 1:50m land (public domain),
  * rounded to a tenth of a degree. Coordinates: x = longitude × 0.87, y = −latitude.
  */
 export const MAP_X_SCALE = 0.87;

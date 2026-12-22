@@ -18,10 +18,10 @@ export default function DueCard() {
         <span className="mono muted">{total + verses} due</span>
       </div>
       {total + verses === 0 ? (
-        <p className="muted">Nothing is due right now. What you practise comes back here when it is time to review it, and anything you miss comes back at once.</p>
+        <p className="muted">Nothing is due right now. What you practice comes back here when it is time to review it, and anything you miss comes back at once.</p>
       ) : (
         <>
-          <p className="muted">Things you have practised that are ready for review. Today’s practice brings back a few each day; start a round here to clear more.</p>
+          <p className="muted">Things you have practiced that are ready for review. Today’s practice brings back a few each day; start a round here to clear more.</p>
           <div className="list">
             {rows.map(({ track, due }) => (
               <Link key={track.id} to={`/due/${track.id}`} className="list-row">
@@ -46,7 +46,7 @@ export default function DueCard() {
           </div>
           {rows.length > 1 && (
             <div className="row end">
-              <EdButton asChild variant="primary"><Link to="/due">Practise across all tracks</Link></EdButton>
+              <EdButton asChild variant="primary"><Link to="/due">Practice across all tracks</Link></EdButton>
             </div>
           )}
         </>

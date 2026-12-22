@@ -10,7 +10,7 @@ interface Props {
   suggested?: Confidence;
 }
 
-/** Four joined steps; each shows its colour bar, its word, and when the objection will come back. */
+/** Four joined steps; each shows its color bar, its word, and when the objection will come back. */
 export default function ConfidenceRater({ objectionId, onRate, suggested }: Props) {
   const p = useProgress();
   const current = p.confidence[objectionId];

@@ -94,7 +94,7 @@ export const atonementObjections: Topic = {
         },
         {
           reply: 'God forbade human sacrifice and called it an abomination (Deuteronomy 12:31; Jeremiah 7:31). Now you say he required the sacrifice of his own Son.',
-          answer: 'What God forbade was parents killing unwilling children to win the favour of idols. The cross is the opposite at every point. Jesus was a grown man who said, “No one takes it from Me, but I lay it down of My own accord” (John 10:18). And the Father was not a third party being appeased by someone else: “God was reconciling the world to Himself in Christ” (2 Corinthians 5:19). At the cross God does not demand a human gift. He gives himself.',
+          answer: 'What God forbade was parents killing unwilling children to win the favor of idols. The cross is the opposite at every point. Jesus was a grown man who said, “No one takes it from Me, but I lay it down of My own accord” (John 10:18). And the Father was not a third party being appeased by someone else: “God was reconciling the world to Himself in Christ” (2 Corinthians 5:19). At the cross God does not demand a human gift. He gives himself.',
         },
       ],
       objection: 'It’s unjust to punish an innocent man for the guilty.',
@@ -123,7 +123,7 @@ export const atonementObjections: Topic = {
           ],
         },
         {
-          reply: 'Jesus forgave people on the spot, long before any cross. He told the paralysed man, “Son, your sins are forgiven” (Mark 2:5). So forgiveness does not need a sacrifice.',
+          reply: 'Jesus forgave people on the spot, long before any cross. He told the paralyzed man, “Son, your sins are forgiven” (Mark 2:5). So forgiveness does not need a sacrifice.',
           answer: 'Notice first what the scribes say: “Who can forgive sins but God alone?” (Mark 2:7). Jesus does not correct them. He heals the man to prove that he has that authority (Mark 2:10). He forgave as the one who was going to pay. In the same Gospel he says he came “to give His life as a ransom for many” (Mark 10:45). God forgave believers before the cross on the strength of the cross, as he forgives us after it (Romans 3:25; Hebrews 9:15).',
           followUps: [
             {
@@ -375,7 +375,7 @@ export const atonementObjections: Topic = {
         'That Adam was right, since his sin had been decreed for him',
       ],
       answer: 1,
-      explanation: 'Islam denies original sin, yet its own sources recognise that Adam’s sin brought loss on his descendants.',
+      explanation: 'Islam denies original sin, yet its own sources recognize that Adam’s sin brought loss on his descendants.',
     },
     {
       id: 'ao-q18',
@@ -459,7 +459,7 @@ export const atonementObjections: Topic = {
         '“Without the shedding of blood there is no forgiveness”',
       ],
       answer: 2,
-      explanation: 'Isaiah 53 says, “He was pierced for our transgressions”. The other words come from Genesis, Ezekiel and Hebrews.',
+      explanation: 'Isaiah 53 says, “He was pierced for our transgressions.” The other words come from Genesis, Ezekiel and Hebrews.',
     },
     {
       id: 'ao-q25',
@@ -471,7 +471,7 @@ export const atonementObjections: Topic = {
         'It shows that the sacrifices were only a commemoration',
       ],
       answer: 1,
-      explanation: 'Isaiah 53 explicitly describes a substitute: “the LORD has laid upon Him the iniquity of us all”.',
+      explanation: 'Isaiah 53 explicitly describes a substitute: “the LORD has laid upon Him the iniquity of us all.”',
     },
     {
       id: 'ao-q26',
@@ -559,7 +559,7 @@ export const atonementObjections: Topic = {
     },
     {
       id: 'ao-q33',
-      question: 'A Muslim cites Ezekiel 18:21: the wicked man who turns from his sins “will surely live”. What does the lesson say repentance is?',
+      question: 'A Muslim cites Ezekiel 18:21: the wicked man who turns from his sins “will surely live.” What does the lesson say repentance is?',
       options: [
         'A replacement for the atonement and its sacrifices',
         'The way a sinner comes to the atonement God provides',
@@ -603,7 +603,7 @@ export const atonementObjections: Topic = {
         'They will be forgiven if those they misled repent',
       ],
       answer: 2,
-      explanation: 'They bear their own burdens and “some of the burdens of those whom they misguide”, though commentators add that the misled still carry their own in full.',
+      explanation: 'They bear their own burdens and “some of the burdens of those whom they misguide,” though commentators add that the misled still carry their own in full.',
     },
     {
       id: 'ao-q37',
@@ -694,7 +694,7 @@ export const atonementObjections: Topic = {
       question: 'A Muslim says God forbade human sacrifice (Deuteronomy 12:31). According to the lesson, what was it that God forbade there?',
       options: [
         'Any death that brings forgiveness of sins to someone else',
-        'Parents killing unwilling children to win idols’ favour',
+        'Parents killing unwilling children to win idols’ favor',
         'Sacrifices of animals outside the temple courts',
         'Offering a lamb at the Passover each spring',
       ],
@@ -801,13 +801,13 @@ export const atonementObjections: Topic = {
       id: 'ao-q53',
       question: 'A friend says the flour sin offering (Leviticus 5:11-13) proves blood was never essential. Which reply follows the lesson?',
       options: [
-        'Hebrews says “nearly everything”, so it already knows that exception',
+        'Hebrews says “nearly everything,” so it already knows that exception',
         'The law never let anyone bring flour as an offering for sin',
         'The flour was offered alone, apart from any sacrifice of blood',
         'Hebrews 9:22 was written loosely and should not be pressed',
       ],
       answer: 0,
-      explanation: 'Hebrews says “nearly everything”, and even the flour was burned on top of the other offerings (Leviticus 5:12). The concession shows God’s kindness to the poor.',
+      explanation: 'Hebrews says “nearly everything,” and even the flour was burned on top of the other offerings (Leviticus 5:12). The concession shows God’s kindness to the poor.',
     },
     {
       id: 'ao-q54',
@@ -847,7 +847,7 @@ export const atonementObjections: Topic = {
     },
     {
       id: 'ao-q57',
-      question: 'A Muslim says Allah is “the Ever-Living who does not die”, and a God who can be killed is weak. How does the lesson answer?',
+      question: 'A Muslim says Allah is “the Ever-Living who does not die,” and a God who can be killed is weak. How does the lesson answer?',
       options: [
         'God’s nature is mortal, unlike the God of the Quran',
         'God alone is immortal, so the Son took flesh to defeat death',

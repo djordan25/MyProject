@@ -72,7 +72,7 @@ export const tracks: Track[] = [
       },
       {
         title: 'Reliability of the Quran and hadith',
-        description: 'How the Quran was collected and standardised, the readings in print today, its internal and historical problems, the legends it borrowed, and why the hadith are on shaky ground.',
+        description: 'How the Quran was collected and standardized, the readings in print today, its internal and historical problems, the legends it borrowed, and why the hadith are on shaky ground.',
         topicIds: ['islam-quran-oral', 'islam-quran-preservation', 'islam-quran-manuscripts', 'islam-quran-readings', 'islam-quran-consistency', 'islam-quran-history', 'islam-quran-sources', 'islam-hadith-reliability'],
       },
       {

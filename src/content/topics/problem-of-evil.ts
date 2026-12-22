@@ -16,10 +16,10 @@ export const problemOfEvil: Topic = {
     },
     {
       heading: 'The logical problem',
-      keyLine: 'It is widely agreed, though not by all, that the free will defence answers the logical problem as it was put in the twentieth century.',
+      keyLine: 'It is widely agreed, though not by all, that the free will defense answers the logical problem as it was put in the twentieth century.',
       body: [
         'Claim: an all-good, all-powerful God and evil are logically incompatible.',
-        'The free will defence (Alvin Plantinga) shows it is possible God has morally sufficient reasons — such as creating free creatures capable of genuine love, which also makes evil possible. It is now widely agreed, by many atheist philosophers as well, though not all, that this answers the logical problem as it was put in the twentieth century. J. L. Mackie, who had pressed that problem, conceded, in a book published in 1982, that evil does not show theism to be logically inconsistent, though he still judged that the free will defence itself fails.',
+        'The free will defense (Alvin Plantinga) shows it is possible God has morally sufficient reasons — such as creating free creatures capable of genuine love, which also makes evil possible. It is now widely agreed, by many atheist philosophers as well, though not all, that this answers the logical problem as it was put in the twentieth century. J. L. Mackie, who had pressed that problem, conceded, in a book published in 1982, that evil does not show theism to be logically inconsistent, though he still judged that the free will defense itself fails.',
       ],
     },
     {
@@ -86,7 +86,7 @@ export const problemOfEvil: Topic = {
         },
         {
           reply: 'I grant that God and evil are not strictly contradictory. The trouble is the amount of pointless suffering. William Rowe’s example is a fawn caught in a forest fire, dying slowly over days with nobody to see or learn from it. No greater good is served by that. So probably there is no God.',
-          answer: 'Look at the step in the middle of that argument, from “I can see no reason for this” to “there is no reason for this”. That works only for things I would expect to see if they were there. If God exists, the distance between his understanding and mine is far greater than between a mother and the baby she holds still for an injection, and the baby can see no reason either. Philosophers call this reply sceptical theism. It is the answer God gave Job: “Where were you when I laid the foundations of the earth?” (Job 38:4).',
+          answer: 'Look at the step in the middle of that argument, from “I can see no reason for this” to “there is no reason for this.” That works only for things I would expect to see if they were there. If God exists, the distance between his understanding and mine is far greater than between a mother and the baby she holds still for an injection, and the baby can see no reason either. Philosophers call this reply skeptical theism. It is the answer God gave Job: “Where were you when I laid the foundations of the earth?” (Job 38:4).',
           followUps: [
             {
               reply: 'Then nothing could ever count against God. Whatever horror turns up, you say there may be a hidden reason. And if we cannot judge what a good God would allow, you cannot call anything he does good either.',
@@ -106,7 +106,7 @@ export const problemOfEvil: Topic = {
         'That assumes God couldn’t have any good reason for allowing suffering for a time. But if God made us free so we could truly love, then wrong choices were possible too. And Christianity says God will end suffering — he just hasn’t yet. The fact that we don’t see every reason doesn’t mean there aren’t any.',
       keyPoints: [
         'Hidden assumption: no possible good reason.',
-        'Free will defence.',
+        'Free will defense.',
         'God will end suffering (Rev 21:4).',
       ],
     },
@@ -119,7 +119,7 @@ export const problemOfEvil: Topic = {
           followUps: [
             {
               reply: 'Animals were tearing each other apart and dying of disease for hundreds of millions of years before any human existed. You cannot put that down to free will or to anyone’s sin.',
-              answer: 'This is one of the hardest forms of the question, and Christians do not all answer it the same way. Some hold that animal death began after human sin. Others accept the long ages and point out that Scripture does not treat animal death as a moral evil: the lions “seek their food from God” (Psalm 104:21). I do not know how far an animal’s experience of pain is like ours, and I will not pretend the answer is tidy. What I hold on to is that the creation was subjected to futility “in hope”, and that the same passage promises it will be set free (Romans 8:20-22).',
+              answer: 'This is one of the hardest forms of the question, and Christians do not all answer it the same way. Some hold that animal death began after human sin. Others accept the long ages and point out that Scripture does not treat animal death as a moral evil: the lions “seek their food from God” (Psalm 104:21). I do not know how far an animal’s experience of pain is like ours, and I will not pretend the answer is tidy. What I hold on to is that the creation was subjected to futility “in hope,” and that the same passage promises it will be set free (Romans 8:20-22).',
               followUps: [
                 {
                   reply: '“I do not know” is carrying a lot there. A universe with no God, which does not care, explains all of this much more simply.',
@@ -155,7 +155,7 @@ export const problemOfEvil: Topic = {
               answer: 'I am so sorry. I don’t know why he did not give you what you asked for. I do know it was not because you prayed badly or because he was not listening. Jesus asked his Father in Gethsemane, “Take this cup from Me” (Mark 14:36), and the cup was not taken. So he knows what it is to ask and not receive.',
               followUps: [
                 {
-                  reply: 'I am angry with him. I can’t pray any more.',
+                  reply: 'I am angry with him. I can’t pray anymore.',
                   answer: 'He can bear your anger. The Bible is full of people telling him exactly this: one psalm begins, “How long, O LORD? Will You forget me forever?” (Psalm 13:1-2), and another ends in the dark with no comfort at all (Psalm 88:18). They are there so that we have words when we have none of our own. You do not have to pray well, and if you would like, I will pray for you.',
                 },
               ],
@@ -164,7 +164,7 @@ export const problemOfEvil: Topic = {
         },
         {
           reply: 'People keep telling me it was God’s plan, that everything happens for a reason. I can’t bear to hear it again.',
-          answer: 'I am sorry they said that, and I will not say it. The Bible never calls death good; it calls it an enemy (1 Corinthians 15:26). When Jesus came to his friend’s grave he was “deeply moved in spirit and troubled”, and he wept (John 11:33-35). You are allowed to hate what has happened. He does.',
+          answer: 'I am sorry they said that, and I will not say it. The Bible never calls death good; it calls it an enemy (1 Corinthians 15:26). When Jesus came to his friend’s grave he was “deeply moved in spirit and troubled,” and he wept (John 11:33-35). You are allowed to hate what has happened. He does.',
           followUps: [
             {
               reply: 'Will I ever see them again?',
@@ -246,7 +246,7 @@ export const problemOfEvil: Topic = {
   quiz: [
     {
       id: 'poe-q1',
-      question: 'Who formulated the influential “free will defence”?',
+      question: 'Who formulated the influential “free will defense”?',
       options: [
         'Alvin Plantinga',
         'William Rowe',
@@ -254,7 +254,7 @@ export const problemOfEvil: Topic = {
         'J. L. Mackie',
       ],
       answer: 0,
-      explanation: 'The free will defence (Alvin Plantinga) shows it is possible that God has morally sufficient reasons for allowing evil.',
+      explanation: 'The free will defense (Alvin Plantinga) shows it is possible that God has morally sufficient reasons for allowing evil.',
     },
     {
       id: 'poe-q2',
@@ -272,7 +272,7 @@ export const problemOfEvil: Topic = {
       id: 'poe-q3',
       question: 'When someone is grieving, the best first response is usually…',
       options: [
-        'Present the free will defence.',
+        'Present the free will defense.',
         'Explain why God allowed it.',
         'Listen and show compassion.',
         'Point to the evidence for God.',
@@ -308,13 +308,13 @@ export const problemOfEvil: Topic = {
       id: 'poe-q6',
       question: 'Why is the logical problem of evil now widely agreed to fail?',
       options: [
-        'Because Mackie came to accept that the free will defence succeeds',
+        'Because Mackie came to accept that the free will defense succeeds',
         'Because God may have a morally sufficient reason, so there is no contradiction',
         'Because most suffering has been shown to serve a purpose we can see',
         'Because it was proved that God actually has a morally sufficient reason for each evil',
       ],
       answer: 1,
-      explanation: 'The free will defence only needs to show a possible reason, such as the creation of free creatures capable of real love.',
+      explanation: 'The free will defense only needs to show a possible reason, such as the creation of free creatures capable of real love.',
     },
     {
       id: 'poe-q7',
@@ -374,7 +374,7 @@ export const problemOfEvil: Topic = {
         'He explained why God had allowed it',
       ],
       answer: 2,
-      explanation: 'He was “deeply moved in spirit and troubled”, and he wept (John 11:33-35). God is not distant from grief.',
+      explanation: 'He was “deeply moved in spirit and troubled,” and he wept (John 11:33-35). God is not distant from grief.',
     },
     {
       id: 'poe-q12',
@@ -494,23 +494,23 @@ export const problemOfEvil: Topic = {
         'Alvin Plantinga',
       ],
       answer: 1,
-      explanation: 'J. L. Mackie, who had pressed the logical problem, made this concession, though he still judged the free will defence itself fails.',
+      explanation: 'J. L. Mackie, who had pressed the logical problem, made this concession, though he still judged the free will defense itself fails.',
     },
     {
       id: 'poe-q23',
       question: 'After his concession, what did Mackie still judge, according to the lesson?',
       options: [
         'That evil shows theism to be logically inconsistent',
-        'That the free will defence fully succeeds',
-        'That the free will defence itself fails',
+        'That the free will defense fully succeeds',
+        'That the free will defense itself fails',
         'That the evidential problem had been answered',
       ],
       answer: 2,
-      explanation: 'Mackie conceded that evil does not show theism to be logically inconsistent, though he still judged that the free will defence itself fails.',
+      explanation: 'Mackie conceded that evil does not show theism to be logically inconsistent, though he still judged that the free will defense itself fails.',
     },
     {
       id: 'poe-q24',
-      question: 'Which way of describing the free will defence claims more than the lesson does?',
+      question: 'Which way of describing the free will defense claims more than the lesson does?',
       options: [
         'It appeals to free creatures capable of genuine love',
         'Many atheist philosophers agree it answers the logical problem',
@@ -518,7 +518,7 @@ export const problemOfEvil: Topic = {
         'Every philosopher now agrees it answers the logical problem',
       ],
       answer: 3,
-      explanation: 'The lesson says it is widely agreed, by many atheist philosophers as well, “though not all”. Saying every philosopher agrees drops that hedge.',
+      explanation: 'The lesson says it is widely agreed, by many atheist philosophers as well, “though not all.” Saying every philosopher agrees drops that hedge.',
     },
     {
       id: 'poe-q25',
@@ -536,7 +536,7 @@ export const problemOfEvil: Topic = {
       id: 'poe-q26',
       question: 'Which three responses to the evidential problem does the lesson give?',
       options: [
-        'The free will defence, the logical problem, and Mackie’s concession',
+        'The free will defense, the logical problem, and Mackie’s concession',
         'Our limited view, the other evidence for God, and eternity beyond this life',
         'Our limited view, the claim that most suffering is deserved, and the law of karma',
         'Free will, the stable laws of nature, and the claim that evil is unreal',
@@ -590,7 +590,7 @@ export const problemOfEvil: Topic = {
         'Some atheist philosophers dispute that it is only a feeling',
       ],
       answer: 2,
-      explanation: 'The lesson keeps a hedge: “though some atheist philosophers dispute this”, our sense that suffering ought not to be so “seems to be” a feeling with nothing behind it.',
+      explanation: 'The lesson keeps a hedge: “though some atheist philosophers dispute this,” our sense that suffering ought not to be so “seems to be” a feeling with nothing behind it.',
     },
     {
       id: 'poe-q31',
@@ -620,7 +620,7 @@ export const problemOfEvil: Topic = {
       id: 'poe-q33',
       question: 'In the lesson’s summary, what did the resurrection do?',
       options: [
-        'Ended all mourning straight away',
+        'Ended all mourning right away',
         'Broke the power of death',
         'Explained each particular sorrow',
         'Showed that suffering is not real',
@@ -657,16 +657,16 @@ export const problemOfEvil: Topic = {
       question: 'What do philosophers call the reply that our not seeing a reason does not show there is none?',
       options: [
         'The evidential problem',
-        'The free will defence',
-        'Sceptical theism',
+        'The free will defense',
+        'Skeptical theism',
         'The moral argument',
       ],
       answer: 2,
-      explanation: 'The step from “I can see no reason” to “there is no reason” works only for things we would expect to see. Philosophers call this reply sceptical theism.',
+      explanation: 'The step from “I can see no reason” to “there is no reason” works only for things we would expect to see. Philosophers call this reply skeptical theism.',
     },
     {
       id: 'poe-q37',
-      question: 'A sceptic says an all-powerful God could get every good result without any suffering. What does the lesson say all-powerful means?',
+      question: 'A skeptic says an all-powerful God could get every good result without any suffering. What does the lesson say all-powerful means?',
       options: [
         'Able to get every good at no cost',
         'Able to do only what nature allows',
@@ -726,7 +726,7 @@ export const problemOfEvil: Topic = {
     },
     {
       id: 'poe-q42',
-      question: 'A grieving friend says everyone keeps telling them “everything happens for a reason”. What does the lesson’s reply do?',
+      question: 'A grieving friend says everyone keeps telling them “everything happens for a reason.” What does the lesson’s reply do?',
       options: [
         'Promises not to say it, and notes the Bible calls death an enemy',
         'Agrees that death is good, since it leads the dead to God',
@@ -752,7 +752,7 @@ export const problemOfEvil: Topic = {
       id: 'poe-q44',
       question: 'Someone says, “This is not a debating point for me. I have watched a child die.” What does the lesson’s reply do?',
       options: [
-        'Gives the free will defence as gently as it can',
+        'Gives the free will defense as gently as it can',
         'Explains the most likely reason God allowed it',
         'Stops arguing, and offers to listen',
         'Points them to the evidence for God',

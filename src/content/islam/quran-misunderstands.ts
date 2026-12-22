@@ -17,7 +17,7 @@ export const quranMisunderstands: Topic = {
       heading: 'Mistake 1: A Trinity that includes Mary',
       keyLine: 'No Christian creed has ever taught that the Trinity is Allah, Jesus and Mary.',
       body: [
-        'Quran 5:116 pictures Allah asking Jesus: “Did you say to the people, ‘Take me and my mother as deities besides Allah?’” (Quran 5:116). Quran 5:73 condemns those who say “Allah is the third of three”, and Quran 5:75 adds that Jesus and his mother “both used to eat food” — as if both were being worshipped as gods.',
+        'Quran 5:116 pictures Allah asking Jesus: “Did you say to the people, ‘Take me and my mother as deities besides Allah?’” (Quran 5:116). Quran 5:73 condemns those who say “Allah is the third of three,” and Quran 5:75 adds that Jesus and his mother “both used to eat food” — as if both were being worshiped as gods.',
         'No Christian creed has ever taught that the Trinity is Allah, Jesus and Mary. The Trinity is Father, Son and Holy Spirit (Matthew 28:19). As these verses are often read, the Quran denies a Trinity Christians never believed. Scholars differ on why: some see a mistake, some a rebuke of excessive devotion to Mary, and others (such as Sidney Griffith and Gabriel Said Reynolds) deliberate polemical exaggeration.',
       ],
       references: ['Quran 5:116', 'Quran 5:73-75', 'Matthew 28:19', '2 Corinthians 13:14'],
@@ -37,7 +37,7 @@ export const quranMisunderstands: Topic = {
       body: [
         'The Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12). In the Bible, Amram (Imran) was the father of Aaron, Moses and their sister Miriam (Numbers 26:59) — well over a thousand years before Jesus. In Arabic, Mary and Miriam are the same name (Maryam).',
         'Christians raised this exact problem in Muhammad’s time. Sahih Muslim 2135 records that the Christians of Najran asked how Mary could be the sister of Aaron when Moses lived long before Jesus. Muhammad replied that people used to be named after earlier prophets and pious persons.',
-        'Even granting that explanation for “sister of Aaron”, the Quran also gives her the father of the biblical Miriam, Imran. The cluster of names — Miriam, sister of Aaron, daughter of Amram — matches Moses’ sister exactly. Some scholars read this as deliberate typology (Mary as a new Miriam), and Muslim commentators take “sister of Aaron” as likening her to a later man named Aaron or as a title of descent from Aaron. So raise it as a question rather than as a proven error.',
+        'Even granting that explanation for “sister of Aaron,” the Quran also gives her the father of the biblical Miriam, Imran. The cluster of names — Miriam, sister of Aaron, daughter of Amram — matches Moses’ sister exactly. Some scholars read this as deliberate typology (Mary as a new Miriam), and Muslim commentators take “sister of Aaron” as likening her to a later man named Aaron or as a title of descent from Aaron. So raise it as a question rather than as a proven error.',
       ],
       references: ['Quran 19:28', 'Quran 66:12', 'Numbers 26:59', 'Exodus 15:20', 'Sahih Muslim 2135'],
     },
@@ -68,15 +68,15 @@ export const quranMisunderstands: Topic = {
           answer: 'Some ask Mary to pray for them, but no church teaches that she is a god or a member of the Trinity. The Quran’s charge is that Christians take Jesus and his mother as “deities besides Allah” (Quran 5:116). That describes no Christian creed, then or now.',
           followUps: [
             {
-              reply: 'There was a sect in Arabia, the Collyridians, who worshipped Mary as a goddess. The Quran is answering them.',
-              answer: 'What we know of that group comes from Epiphanius, a bishop writing in the fourth century, who had heard of some women in Arabia offering a loaf of bread to Mary. Nothing shows that they still existed in Muhammad’s day, or that they held a Trinity of God, Jesus and Mary. And the Quran does not speak as if to a sect. In Quran 5:116 Jesus is asked what he told “the people”, and the same surah addresses the People of the Scripture as a whole (Quran 5:77). If the Quran answered only a vanished sect, it left the faith of nearly every Christian unanswered.',
+              reply: 'There was a sect in Arabia, the Collyridians, who worshiped Mary as a goddess. The Quran is answering them.',
+              answer: 'What we know of that group comes from Epiphanius, a bishop writing in the fourth century, who had heard of some women in Arabia offering a loaf of bread to Mary. Nothing shows that they still existed in Muhammad’s day, or that they held a Trinity of God, Jesus and Mary. And the Quran does not speak as if to a sect. In Quran 5:116 Jesus is asked what he told “the people,” and the same surah addresses the People of the Scripture as a whole (Quran 5:77). If the Quran answered only a vanished sect, it left the faith of nearly every Christian unanswered.',
               followUps: [
                 {
-                  reply: 'You are joining two separate verses. Quran 5:73 condemns saying “three”, and 5:116 condemns worshipping Mary. The Quran never says Mary is part of the Trinity.',
+                  reply: 'You are joining two separate verses. Quran 5:73 condemns saying “three,” and 5:116 condemns worshiping Mary. The Quran never says Mary is part of the Trinity.',
                   answer: 'It is true that no verse lists the three. But look at how the Quran argues. Straight after condemning those who say Allah is the third of three, it answers that the Messiah was only a messenger, that his mother was a supporter of truth, and that “They both used to eat food” (Quran 5:75). Why bring in his mother’s eating unless she is one of the three? Some Muslim commentators read it so, though several also knew that the church’s Trinity names the Holy Spirit and not Mary: the Tafsir al-Jalalayn says of Quran 5:73 that the other two are Jesus and his mother, and calls those who say so a Christian sect. And the Quran nowhere names the Holy Spirit as one of the three.',
                   followUps: [
                     {
-                      reply: 'Whoever the three are, the Quran forbids it: “do not say, Three”. The real Trinity is condemned along with every other.',
+                      reply: 'Whoever the three are, the Quran forbids it: “do not say, Three.” The real Trinity is condemned along with every other.',
                       answer: 'The Quran does reject it, and I am not disputing that. My question is whether its author knew what he was rejecting. The Quran argues against three gods: “there is no god except one God” (Quran 5:73). Christians say the same. Jesus himself recited, “the Lord our God, the Lord is One” (Mark 12:29). The teaching that the one God is Father, Son and Holy Spirit is never stated in the Quran, so it is never answered there.',
                     },
                   ],
@@ -86,13 +86,13 @@ export const quranMisunderstands: Topic = {
           ],
         },
         {
-          reply: 'Catholics and Orthodox call Mary “Mother of God”, bow before her images and pray to her. That is taking her as a god, whatever the creeds say. The Quran says the same of those who take their monks as lords.',
-          answer: 'As a Protestant I think prayer to Mary is wrong, and I will not defend it. But “Mother of God” was a statement about Jesus. The Council of Ephesus in 431 used it to say that the child Mary bore is God the Son. It was never a claim that Mary is divine. And if “taking as gods” means giving too much honour, then Quran 5:116 is not about the Trinity at all, and the Quran still nowhere describes what Christians do confess: one God, Father, Son and Holy Spirit (Matthew 28:19).',
+          reply: 'Catholics and Orthodox call Mary “Mother of God,” bow before her images and pray to her. That is taking her as a god, whatever the creeds say. The Quran says the same of those who take their monks as lords.',
+          answer: 'As a Protestant I think prayer to Mary is wrong, and I will not defend it. But “Mother of God” was a statement about Jesus. The Council of Ephesus in 431 used it to say that the child Mary bore is God the Son. It was never a claim that Mary is divine. And if “taking as gods” means giving too much honor, then Quran 5:116 is not about the Trinity at all, and the Quran still nowhere describes what Christians do confess: one God, Father, Son and Holy Spirit (Matthew 28:19).',
         },
       ],
-      objection: 'Quran 5:116 is not describing the Trinity; it’s condemning Christians who worshipped Mary.',
+      objection: 'Quran 5:116 is not describing the Trinity; it’s condemning Christians who worshiped Mary.',
       response:
-        'Even if some fringe group venerated Mary, the Quran seems to present this as what Christians in general believe about Jesus and his mother being “deities besides Allah”, in the same surah as its condemnation of saying “Allah is the third of three” (Quran 5:73). The all-knowing God would correct the actual Christian doctrine — Father, Son and Spirit — not an aberration. The Quran never once mentions the Father, Son and Holy Spirit as the Trinity.',
+        'Even if some fringe group venerated Mary, the Quran seems to present this as what Christians in general believe about Jesus and his mother being “deities besides Allah,” in the same surah as its condemnation of saying “Allah is the third of three” (Quran 5:73). The all-knowing God would correct the actual Christian doctrine — Father, Son and Spirit — not an aberration. The Quran never once mentions the Father, Son and Holy Spirit as the Trinity.',
       keyPoints: ['Context links 5:73 (three) with 5:75 and 5:116 (Jesus and Mary).', 'The Quran never describes the real Trinity.', 'An omniscient author would get it right.'],
       references: ['Quran 5:73-75', 'Quran 5:116'],
     },
@@ -101,7 +101,7 @@ export const quranMisunderstands: Topic = {
       followUps: [
         {
           reply: 'Arabs call people the brother or sister of an ancestor all the time.',
-          answer: 'That could explain “sister of Aaron”. It does not explain why the Quran also gives her a father named Imran (Quran 66:12; 3:35), the Arabic form of Amram, the father of Moses, Aaron and Miriam (Numbers 26:59). Her own name, Maryam, is Miriam’s too. One coincidence can be explained. Three together look like two women being merged.',
+          answer: 'That could explain “sister of Aaron.” It does not explain why the Quran also gives her a father named Imran (Quran 66:12; 3:35), the Arabic form of Amram, the father of Moses, Aaron and Miriam (Numbers 26:59). Her own name, Maryam, is Miriam’s too. One coincidence can be explained. Three together look like two women being merged.',
           followUps: [
             {
               reply: 'Imran was simply the name of Mary’s own father, who was named after the ancestor, as the Prophet explained. The Quran knows that many messengers came between Moses and Jesus.',
@@ -113,7 +113,7 @@ export const quranMisunderstands: Topic = {
                   followUps: [
                     {
                       reply: 'So you admit that it may not be an error at all.',
-                      answer: 'I do. I cannot prove confusion, and I would sooner claim too little than too much. Of the five points in this lesson it is the weakest. The others do not depend on it. The Quran’s account of the Trinity, and of what Christians mean by “Son of God”, matches what no church teaches, and those are the beliefs it sets out to correct.',
+                      answer: 'I do. I cannot prove confusion, and I would sooner claim too little than too much. Of the five points in this lesson it is the weakest. The others do not depend on it. The Quran’s account of the Trinity, and of what Christians mean by “Son of God,” matches what no church teaches, and those are the beliefs it sets out to correct.',
                     },
                   ],
                 },
@@ -136,12 +136,12 @@ export const quranMisunderstands: Topic = {
       id: 'qm-3',
       followUps: [
         {
-          reply: 'Then stop calling him “Son”. It only confuses people.',
+          reply: 'Then stop calling him “Son.” It only confuses people.',
           answer: 'It is God’s own word for him. At Jesus’ baptism the voice from heaven says, “This is My beloved Son” (Matthew 3:16-17). We explain what God has revealed; we don’t rename it. And the Quran also uses family words without biology: it calls Mecca “the Mother of Cities” (Quran 6:92).',
           followUps: [
             {
               reply: 'In the Bible “son of God” is used of Adam, of Israel and of peacemakers. It only means a servant whom God loves. You have turned it into something more.',
-              answer: 'The Bible does use the phrase widely (Luke 3:38; Exodus 4:22; Matthew 5:9). But it sets Jesus apart. He is God’s “one and only Son” (John 3:16). In his own parable the owner sends servant after servant, and last of all “one beloved son” (Mark 12:6). He says no one knows the Father except the Son (Matthew 11:27). And when the high priest asked whether he was the Son of the Blessed One and he answered “I am”, the court called it blasphemy (Mark 14:61-64). Nobody is charged with blasphemy for claiming to be a peacemaker.',
+              answer: 'The Bible does use the phrase widely (Luke 3:38; Exodus 4:22; Matthew 5:9). But it sets Jesus apart. He is God’s “one and only Son” (John 3:16). In his own parable the owner sends servant after servant, and last of all “one beloved son” (Mark 12:6). He says no one knows the Father except the Son (Matthew 11:27). And when the high priest asked whether he was the Son of the Blessed One and he answered “I am,” the court called it blasphemy (Mark 14:61-64). Nobody is charged with blasphemy for claiming to be a peacemaker.',
               followUps: [
                 {
                   reply: 'The Quran rejects sonship of every kind, not only the physical kind: “It is not befitting for Allah to take a son” (Quran 19:35).',
@@ -149,7 +149,7 @@ export const quranMisunderstands: Topic = {
                   followUps: [
                     {
                       reply: 'Those verses answer the pagan Arabs, who said the angels were Allah’s daughters. They are not about Christians.',
-                      answer: 'Quran 6:100 does have the pagans in view. But the Quran puts the Christians in the same class. It says they call the Messiah the son of Allah, and that in saying so they imitate those who disbelieved before them (Quran 9:30). Some early commentators took those earlier disbelievers to be the pagans, which makes the Christian confession the pagan idea over again. That is the misunderstanding. The same verse says the Jews call Ezra the son of Allah, which Jews do not recognise as their belief; Muslim commentators ascribe the saying to one man or a small group.',
+                      answer: 'Quran 6:100 does have the pagans in view. But the Quran puts the Christians in the same class. It says they call the Messiah the son of Allah, and that in saying so they imitate those who disbelieved before them (Quran 9:30). Some early commentators took those earlier disbelievers to be the pagans, which makes the Christian confession the pagan idea over again. That is the misunderstanding. The same verse says the Jews call Ezra the son of Allah, which Jews do not recognize as their belief; Muslim commentators ascribe the saying to one man or a small group.',
                     },
                   ],
                 },
@@ -158,8 +158,8 @@ export const quranMisunderstands: Topic = {
           ],
         },
         {
-          reply: 'The Quran calls Jesus a word from Allah because Allah created him by the word “Be”, as he created Adam (Quran 3:59). The title does not make him divine.',
-          answer: 'That is how Muslims read it, and I do not claim that the Quran teaches what John teaches. My point is narrower. The Quran gives Jesus titles it gives to no other prophet: the Messiah, God’s word, and a soul or spirit from him (Quran 4:171). Adam was also made by the command “Be”, yet Adam is never called God’s word. The title comes from Christians, whose Scripture says “the Word was God” (John 1:1). The Quran kept the title and left out its meaning. So I ask what it does mean.',
+          reply: 'The Quran calls Jesus a word from Allah because Allah created him by the word “Be,” as he created Adam (Quran 3:59). The title does not make him divine.',
+          answer: 'That is how Muslims read it, and I do not claim that the Quran teaches what John teaches. My point is narrower. The Quran gives Jesus titles it gives to no other prophet: the Messiah, God’s word, and a soul or spirit from him (Quran 4:171). Adam was also made by the command “Be,” yet Adam is never called God’s word. The title comes from Christians, whose Scripture says “the Word was God” (John 1:1). The Quran kept the title and left out its meaning. So I ask what it does mean.',
         },
       ],
       objection: 'If God has a Son, he must have a wife. That is what “son” means.',
@@ -232,10 +232,10 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q6',
-      question: 'Straight after condemning “third of three”, what does Quran 5:75 say about Jesus and his mother?',
+      question: 'Straight after condemning “third of three,” what does Quran 5:75 say about Jesus and his mother?',
       options: ['They were both prophets', 'They both ascended to heaven', 'They both used to eat food', 'They were both from the family of Imran'],
       answer: 2,
-      explanation: 'The point of the verse is that neither can be divine, which suggests the author took Mary to be one of the “three”.',
+      explanation: 'The point of the verse is that neither can be divine, which suggests the author took Mary to be one of the “three.”',
     },
     {
       id: 'qm-q7',
@@ -255,7 +255,7 @@ export const quranMisunderstands: Topic = {
       options: [
         'By the Holy Spirit, with no union involved',
         'Through her marriage to Joseph',
-        'By the word “Be”, as Adam was made',
+        'By the word “Be,” as Adam was made',
         'Through a union with an angel sent from heaven',
       ],
       answer: 0,
@@ -271,7 +271,7 @@ export const quranMisunderstands: Topic = {
         'Aaron was still alive in the time of Jesus and was her brother',
       ],
       answer: 1,
-      explanation: 'The explanation covers “sister of Aaron”. It does not explain why the Quran also names her father Imran (Quran 66:12).',
+      explanation: 'The explanation covers “sister of Aaron.” It does not explain why the Quran also names her father Imran (Quran 66:12).',
     },
     {
       id: 'qm-q10',
@@ -347,7 +347,7 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q16',
-      question: 'A Muslim says Quran 5:116 only answers a sect that worshipped Mary. What is the difficulty with that?',
+      question: 'A Muslim says Quran 5:116 only answers a sect that worshiped Mary. What is the difficulty with that?',
       options: [
         'The Quran never mentions Mary anywhere in its text',
         'The verse is addressed to Jews, not to Christians',
@@ -451,7 +451,7 @@ export const quranMisunderstands: Topic = {
         'Scholars all agree that the Quran here simply made a careless mistake about Mary',
       ],
       answer: 1,
-      explanation: 'The lesson is careful: “as these verses are often read”. No verse lists the three, only some commentators read Mary in, and scholars differ on why.',
+      explanation: 'The lesson is careful: “as these verses are often read.” No verse lists the three, only some commentators read Mary in, and scholars differ on why.',
     },
     {
       id: 'qm-q25',
@@ -470,7 +470,7 @@ export const quranMisunderstands: Topic = {
       question: 'A friend says, “Christians believe God had a child with Mary.” What should you say first?',
       options: [
         'That Christians agree the idea is wrong, even blasphemous',
-        'That Mary was honoured as a goddess in early times',
+        'That Mary was honored as a goddess in early times',
         'That the Quran has been mistranslated on this particular point',
         'That God is able to do anything he chooses',
       ],
@@ -523,7 +523,7 @@ export const quranMisunderstands: Topic = {
         'It admits openly that the Quran made a mistake',
       ],
       answer: 0,
-      explanation: 'Even granting the explanation for “sister of Aaron”, the Quran also gives Mary the father of the biblical Miriam, Imran.',
+      explanation: 'Even granting the explanation for “sister of Aaron,” the Quran also gives Mary the father of the biblical Miriam, Imran.',
     },
     {
       id: 'qm-q31',
@@ -599,7 +599,7 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q37',
-      question: 'A Muslim says the Quran was answering the Collyridians, a sect who worshipped Mary. What does the lesson reply?',
+      question: 'A Muslim says the Quran was answering the Collyridians, a sect who worshiped Mary. What does the lesson reply?',
       options: [
         'They were the main church of Arabia in Muhammad’s day',
         'They are a modern invention with no ancient source',
@@ -647,7 +647,7 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q41',
-      question: 'A Muslim says that since Luke calls Elizabeth a “daughter of Aaron”, “sister of Aaron” is accurate. What does the lesson point out?',
+      question: 'A Muslim says that since Luke calls Elizabeth a “daughter of Aaron,” “sister of Aaron” is accurate. What does the lesson point out?',
       options: [
         'Luke never says that Elizabeth was related to Mary at all',
         'Luke’s phrase proves that Mary was not of Aaron’s line',
@@ -679,7 +679,7 @@ export const quranMisunderstands: Topic = {
         'It calls Jesus the son of Allah',
       ],
       answer: 1,
-      explanation: 'The Quran calls Mecca “the Mother of Cities”, a family word with no biology in it.',
+      explanation: 'The Quran calls Mecca “the Mother of Cities,” a family word with no biology in it.',
     },
     {
       id: 'qm-q44',
@@ -719,7 +719,7 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q47',
-      question: 'A Muslim says Jesus is called a word from Allah only because he was created by “Be”, like Adam. What does the lesson point out?',
+      question: 'A Muslim says Jesus is called a word from Allah only because he was created by “Be,” like Adam. What does the lesson point out?',
       options: [
         'Adam was never made by the command “Be” at all',
         'The Quran calls every one of the prophets God’s word',
@@ -727,7 +727,7 @@ export const quranMisunderstands: Topic = {
         'The Quran itself elsewhere calls Jesus Allah’s son',
       ],
       answer: 2,
-      explanation: 'Adam was also made by the command “Be”, yet Adam is never called God’s word. The title comes from Christians, and the Quran kept it without its meaning.',
+      explanation: 'Adam was also made by the command “Be,” yet Adam is never called God’s word. The title comes from Christians, and the Quran kept it without its meaning.',
     },
   ],
 };

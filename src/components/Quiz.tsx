@@ -31,7 +31,7 @@ export default function Quiz({ questions, onFinish, limit }: Props) {
     const toReview = missedIn(questions, currentProgress()).length;
     return (
       <section className="card quiz-result">
-        <h2>{score === 1 ? 'Perfect score!' : score >= 0.7 ? 'Well done!' : 'Keep practising'}</h2>
+        <h2>{score === 1 ? 'Perfect score!' : score >= 0.7 ? 'Well done!' : 'Keep practicing'}</h2>
         <p className="big">{correct} / {order.length}</p>
         {questions.length > order.length && (
           <p className="muted">Each attempt draws {order.length} of {questions.length} questions at random.</p>

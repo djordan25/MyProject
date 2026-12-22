@@ -7,12 +7,12 @@ export const quranistOverview: Topic = {
   summary: 'A small, scattered movement rejects the hadith and follows the Quran alone: who they are, why they hold this, and how the conversation changes when Bukhari carries no weight.',
   lesson: [
     {
-      heading: 'A movement without a centre',
+      heading: 'A movement without a center',
       keyLine: 'Some Muslims accept the Quran and nothing else as a source of religion.',
       body: [
-        'Some Muslims accept the Quran and nothing else as a source of religion. Outsiders call them Quranists. In Arabic the names are Quraniyyun or Ahl al-Quran, “people of the Quran”. One American group calls its members “submitters”, which is simply the word Muslim put into English. Many dislike every label and say they are Muslims who follow the book God sent. Their opponents call them hadith rejecters.',
+        'Some Muslims accept the Quran and nothing else as a source of religion. Outsiders call them Quranists. In Arabic the names are Quraniyyun or Ahl al-Quran, “people of the Quran.” One American group calls its members “submitters,” which is simply the word Muslim put into English. Many dislike every label and say they are Muslims who follow the book God sent. Their opponents call them hadith rejecters.',
         'There is no headquarters, no creed and no membership roll, so nobody knows how many there are. They are a small minority everywhere. You are most likely to meet them online, in English-language forums and video channels, and among educated Muslims in the West who have read the hadith for themselves and been troubled by what they found.',
-        'Because there is no centre, there is no single Quran-only position. Some reject every hadith as a religious source and will not use them even as history. Others accept reports as rough history but deny them any authority over belief or practice. Ask the person in front of you which it is.',
+        'Because there is no center, there is no single Quran-only position. Some reject every hadith as a religious source and will not use them even as history. Others accept reports as rough history but deny them any authority over belief or practice. Ask the person in front of you which it is.',
       ],
     },
     {
@@ -20,7 +20,7 @@ export const quranistOverview: Topic = {
       keyLine: 'The modern Quran-only movement grew from within Islam and is traced to British India and Egypt in the early twentieth century.',
       body: [
         'The question is old. The jurist al-Shafi‘i, who died in AD 820, wrote against people of his day who refused to accept reports about Muhammad as binding. He won the argument, and for a thousand years almost all Muslims have held that the Quran must be read alongside the Prophet’s example.',
-        'The modern movement began under colonial rule, when Western critics were attacking the hadith, but it grew from within Islam: in Punjab it began as a breakaway from the Ahl-i-Hadith, reformers devoted to the hadith. Daniel Brown’s history of the debate, Rethinking Tradition in Modern Islamic Thought, traces it to British India and Egypt in the first years of the twentieth century. In Lahore a little-known religious teacher, Abdullah Chakralawi, founded a society that called itself Ahl-i-Quran, “people of the Quran”. In Cairo in 1906 an Egyptian physician, Muhammad Tawfiq Sidqi, published an article in the journal al-Manar under the title “Islam is the Quran alone”, a view he later withdrew.',
+        'The modern movement began under colonial rule, when Western critics were attacking the hadith, but it grew from within Islam: in Punjab it began as a breakaway from the Ahl-i-Hadith, reformers devoted to the hadith. Daniel Brown’s history of the debate, Rethinking Tradition in Modern Islamic Thought, traces it to British India and Egypt in the first years of the twentieth century. In Lahore a little-known religious teacher, Abdullah Chakralawi, founded a society that called itself Ahl-i-Quran, “people of the Quran.” In Cairo in 1906 an Egyptian physician, Muhammad Tawfiq Sidqi, published an article in the journal al-Manar under the title “Islam is the Quran alone,” a view he later withdrew.',
         'In Pakistan the best-known name is Ghulam Ahmad Parwez, who died in 1985. His movement, Tolu-e-Islam, still publishes his books and describes its aim as removing every non-Quranic belief and practice from Islam. Parwez did not leave each reader to decide matters alone. He argued that the authority to apply the Quran and settle what it leaves open, which the Prophet held in his lifetime, now belongs to the central authority of a Muslim state.',
       ],
     },
@@ -30,14 +30,14 @@ export const quranistOverview: Topic = {
       body: [
         'The most famous Quran-only teacher in the West was Rashad Khalifa, an Egyptian-born biochemist who led a mosque in Tucson, Arizona, and a group called United Submitters International. He published his own English translation, Quran: The Final Testament.',
         'Khalifa claimed that the Quran contains a mathematical code built on the number 19, which he linked to the verse “Over it are nineteen” (Quran 74:30). By his own account he discovered it in 1974. He counted letters, words and verses and reported that the totals were multiples of 19, and he said this proved the book divine and guarded it against the smallest change.',
-        'The code led him to two further steps. First, he removed two verses from the Quran, the last two of surah 9 (Quran 9:128-129), calling them false insertions, because with them his counts did not come out. Second, in the appendices to his translation he presented himself as “God’s Messenger of the Covenant”. On 31 January 1990 he was found stabbed to death in his mosque. A man who had joined his congregation under a false name was convicted of the murder in 2012.',
+        'The code led him to two further steps. First, he removed two verses from the Quran, the last two of surah 9 (Quran 9:128-129), calling them false insertions, because with them his counts did not come out. Second, in the appendices to his translation he presented himself as “God’s Messenger of the Covenant.” On January 31, 1990, he was found stabbed to death in his mosque. A man who had joined his congregation under a false name was convicted of the murder in 2012.',
         'Do not assume the person you are talking to follows Khalifa. Many Quran-only Muslims reject his code, his deleted verses and his claim to be a messenger. Others you may hear of are Edip Yuksel, a Kurdish author from Turkey who worked with Khalifa at the Tucson mosque, still defends the number code, and later co-authored Quran: A Reformist Translation, and Ahmed Subhy Mansour, a historian who was expelled from al-Azhar University in Egypt in 1987 and jailed for two months for his views, later received asylum in the United States, and founded the International Quranic Center in Virginia.',
       ],
       references: ['Quran 74:30', 'Quran 9:128-129'],
     },
     {
       heading: 'Why they reject the hadith',
-      keyLine: 'Quran-only Muslims reject the hadith on historical and moral grounds, and above all because the Quran calls itself “explained in detail”.',
+      keyLine: 'Quran-only Muslims reject the hadith on historical and moral grounds, and above all because the Quran calls itself “explained in detail.”',
       body: [
         'Their first reason is history. The great collections were compiled about two hundred years after Muhammad, from reports passed on by word of mouth, and Muslim scholars themselves admit that forgery was widespread. The lesson Can the Hadith Be Trusted? covers this. They add that the hadith record Muhammad forbidding his followers to write down anything from him except the Quran (Sahih Muslim 3004), though the same report allows them to narrate from him.',
         'Their second reason is moral. The hadith teach things they cannot believe came from God’s messenger: stoning for adultery (Sahih Muslim 1691), where the Quran prescribes a hundred lashes (Quran 24:2); death for leaving Islam (Sahih al-Bukhari 6922); the marriage to Aisha at six, consummated at nine (Sahih al-Bukhari 5133). They say these reports slander the Prophet, and that the sects and schools of Islam grew out of rival collections.',
@@ -47,7 +47,7 @@ export const quranistOverview: Topic = {
       references: ['Sahih Muslim 3004', 'Sahih Muslim 1691', 'Quran 24:2', 'Sahih al-Bukhari 6922', 'Sahih al-Bukhari 5133', 'Quran 6:114', 'Quran 12:111', 'Quran 16:89', 'Quran 45:6', 'Quran 77:50', 'Quran 6:38'],
     },
     {
-      heading: 'How they pray and practise',
+      heading: 'How they pray and practice',
       keyLine: 'Practice among Quran-only Muslims varies widely, from five daily prayers to three to no set form of prayer.',
       body: [
         'Practice varies widely. Many Quran-only Muslims still pray five times a day in much the usual way. They say they learned this from the unbroken practice of the community, not from hadith books. Khalifa taught five prayers. When asked where the Quran gives the details, he answered that the prayers came down from Abraham (Quran 21:73; 22:78).',
@@ -71,7 +71,7 @@ export const quranistOverview: Topic = {
       body: [
         'First, you can agree with much of what they say. Their criticism of the hadith is largely sound, and you need not defend Bukhari to anyone. Say so. It is rare for a Muslim to hear a Christian begin by agreeing with him.',
         'Second, put the hadith away. “Sahih al-Bukhari says” means nothing here, so most of the lessons on Muhammad’s life cannot be used as they stand. Every argument drawn from the Quran itself still applies in full: its affirmation of the Torah and the Gospel (see The Islamic Dilemma), its denial of the crucifixion, its picture of what Christians believe, and its historical and internal difficulties.',
-        'Third, they have given up the usual escape routes. A Sunni who meets a hard verse turns to the commentaries, to a report about when the verse was revealed, or to the claim that a later verse cancelled it. All of that comes from the tradition. A Quran-only Muslim must answer from the text alone. Hold him to it, gently.',
+        'Third, they have given up the usual escape routes. A Sunni who meets a hard verse turns to the commentaries, to a report about when the verse was revealed, or to the claim that a later verse canceled it. All of that comes from the tradition. A Quran-only Muslim must answer from the text alone. Hold him to it, gently.',
         'The next lesson asks the question that follows: can the Quran in fact stand alone?',
       ],
     },
@@ -86,7 +86,7 @@ export const quranistOverview: Topic = {
       references: ['Quran 6:114', 'Quran 16:89', 'Quran 12:111'],
       followUps: [
         {
-          reply: 'Prayer did not come through hadith. God taught it to Abraham and it has been practised without a break ever since (Quran 21:73; 22:78). Muslims prayed for two hundred years before Bukhari was born.',
+          reply: 'Prayer did not come through hadith. God taught it to Abraham and it has been practiced without a break ever since (Quran 21:73; 22:78). Muslims prayed for two hundred years before Bukhari was born.',
           answer: 'It is true that practice came before the books. But notice what you have just relied on: generations of people handing something on outside the Quran. That is tradition, the thing you set aside. And the Quran says that the prayer of the Meccans at the House “was not except whistling and handclapping” (Quran 8:35), so by its own account the practice of Abraham had not survived intact in Mecca.',
           followUps: [
             {
@@ -122,7 +122,7 @@ export const quranistOverview: Topic = {
       references: ['Quran 45:6', 'Quran 77:50', 'Quran 20:9', 'Quran 39:23'],
       followUps: [
         {
-          reply: 'God knew what was coming. He chose that word so that later generations would recognise the books of hadith when they appeared.',
+          reply: 'God knew what was coming. He chose that word so that later generations would recognize the books of hadith when they appeared.',
           answer: 'If the word were a warning against a class of religious reports, I would expect the Quran to use it that way consistently. It does not. It even uses it for something Muhammad himself said in private: “the Prophet confided to one of his wives a statement” (Quran 66:3). There the hadith of the Prophet is simply a fact of the story, with no blame attached to it. The plain reading is that the word means “statement” throughout.',
           followUps: [
             {
@@ -132,22 +132,22 @@ export const quranistOverview: Topic = {
           ],
         },
         {
-          reply: 'You are leaning on Arabic usage, but you criticise the hadith yourself. Why defend them now?',
+          reply: 'You are leaning on Arabic usage, but you criticize the hadith yourself. Why defend them now?',
           answer: 'I am not defending them. I think the hadith are historically weak, and I say so to Sunni Muslims as well. I only want to be fair to the verse. It would be easy for me to agree with your reading, but I do not think it is what the verse means, and I would rather be straight with you than win a point cheaply.',
         },
       ],
     },
     {
       id: 'qro-3',
-      objection: 'The hadith were written two centuries later, they contradict one another, and they say shameful things about the Prophet. You criticise them yourself. So we agree.',
+      objection: 'The hadith were written two centuries later, they contradict one another, and they say shameful things about the Prophet. You criticize them yourself. So we agree.',
       response:
         'On the hadith we agree more than you might expect. Two hundred years of oral reports, with forgery admitted on every side, is a poor foundation, and I respect you for facing that. Here is my difficulty. The generations who handed down those reports are the same generations who handed down the Quran. The only account of how the Quran was gathered into a book comes from hadith (Sahih al-Bukhari 4986, 4987). If what they passed on cannot be trusted in the one case, why is it trusted in the other?',
       keyPoints: ['Agree honestly about the hadith.', 'The same generations handed down the Quran.', 'The story of the Quran’s collection is itself hadith.'],
       references: ['Sahih al-Bukhari 4986', 'Sahih al-Bukhari 4987'],
       followUps: [
         {
-          reply: 'The Quran is different. It was memorised by thousands and written down in the Prophet’s lifetime. It rests on the whole community, not on single narrators.',
-          answer: 'How do you know it was written down in his lifetime and memorised by thousands? Not from the Quran, which never describes its own collection. You know it from reports. And those reports say that parts were found with one man only: Zayd says he found the end of surah 9 with Abu Khuzaima “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
+          reply: 'The Quran is different. It was memorized by thousands and written down in the Prophet’s lifetime. It rests on the whole community, not on single narrators.',
+          answer: 'How do you know it was written down in his lifetime and memorized by thousands? Not from the Quran, which never describes its own collection. You know it from reports. And those reports say that parts were found with one man only: Zayd says he found the end of surah 9 with Abu Khuzaima “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
           followUps: [
             {
               reply: 'We have manuscripts from the first century of Islam. They prove the text without any hadith.',
@@ -202,7 +202,7 @@ export const quranistOverview: Topic = {
       objection: 'Sunnis follow Bukhari and Shia follow their Imams. We follow God alone. That is pure monotheism, and it is what Jesus taught before Paul and the church added their own traditions.',
       response:
         'I respect the wish to follow God and not men. Jesus himself rebuked those who “disregarded the commandment of God to keep the tradition of men” (Mark 7:8). But the comparison with Christianity does not hold. The New Testament is not a later layer on top of Jesus. It is the testimony of the people who knew him, written while eyewitnesses were alive (Luke 1:1-4; 1 Corinthians 15:3-7). And the Quran itself tells you to believe in what was given to Moses and Jesus (Quran 2:136) and tells the people of the Gospel to judge by it (Quran 5:47).',
-      keyPoints: ['Honour the desire to follow God alone.', 'The New Testament is eyewitness testimony, not a later tradition.', 'The Quran itself sends its reader to the Gospel.'],
+      keyPoints: ['Honor the desire to follow God alone.', 'The New Testament is eyewitness testimony, not a later tradition.', 'The Quran itself sends its reader to the Gospel.'],
       references: ['Mark 7:8', 'Luke 1:1-4', '1 Corinthians 15:3-7', 'Quran 2:136', 'Quran 5:47'],
       followUps: [
         {
@@ -211,11 +211,11 @@ export const quranistOverview: Topic = {
           followUps: [
             {
               reply: 'The Quran says they corrupted it. They “write the scripture with their own hands” and “distort words from their usages” (Quran 2:79; 5:13).',
-              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says some Jews distort words and have “forgotten a portion”. Neither says that the Torah or the Gospel was lost or rewritten, and later in the same surah the Quran tells Jews and Christians they stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). A lost book cannot be upheld.',
+              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says some Jews distort words and have “forgotten a portion.” Neither says that the Torah or the Gospel was lost or rewritten, and later in the same surah the Quran tells Jews and Christians they stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). A lost book cannot be upheld.',
               followUps: [
                 {
                   reply: 'The Quran is the criterion over the earlier books (Quran 5:48). Where they differ from it, they are wrong.',
-                  answer: 'The same verse says the Quran came “confirming that which preceded it of the Scripture”. A book cannot confirm what it also declares false. And the Quran tells Muhammad himself, if he is in doubt, to ask those who have been reading the Scripture before him (Quran 10:94). So let’s do what it says and ask them. The earlier Scripture says that the Messiah was killed and rose again. That is the point where the Quran and the book it confirms part company.',
+                  answer: 'The same verse says the Quran came “confirming that which preceded it of the Scripture.” A book cannot confirm what it also declares false. And the Quran tells Muhammad himself, if he is in doubt, to ask those who have been reading the Scripture before him (Quran 10:94). So let’s do what it says and ask them. The earlier Scripture says that the Messiah was killed and rose again. That is the point where the Quran and the book it confirms part company.',
                 },
               ],
             },
@@ -225,7 +225,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-6',
-      objection: 'The things you criticise in Islam come from the hadith: stoning, killing apostates, child marriage. None of it is in the Quran. So your case against Muhammad falls away.',
+      objection: 'The things you criticize in Islam come from the hadith: stoning, killing apostates, child marriage. None of it is in the Quran. So your case against Muhammad falls away.',
       response:
         'You are right that those come from the hadith, and I will not hold you to books you do not accept. But the Quran on its own still says hard things. It tells husbands to strike wives whose defiance they fear (Quran 4:34). It commands fighting the People of the Scripture “until they give the jizyah willingly while they are humbled” (Quran 9:29). It orders the hands of thieves cut off (Quran 5:38). It forbids a man other men’s wives “except those your right hands possess” (Quran 4:24), that is, his slave women, and it gives Muhammad marriage rights “only for you, excluding the [other] believers” (Quran 33:50).',
       keyPoints: ['Do not use the hadith against someone who rejects them.', 'The Quran alone contains hard commands.', 'Quote the verses, not the commentaries.'],
@@ -265,7 +265,7 @@ export const quranistOverview: Topic = {
         'He accepts the Quran and the hadith alike, but rejects the four schools of Sunni law',
       ],
       answer: 0,
-      explanation: 'The movement has no centre, but this is the position its members share.',
+      explanation: 'The movement has no center, but this is the position its members share.',
     },
     {
       id: 'qro-q2',
@@ -283,7 +283,7 @@ export const quranistOverview: Topic = {
       id: 'qro-q3',
       question: 'Who was Rashad Khalifa?',
       options: [
-        'A historian expelled from al-Azhar who later founded a Quranic centre in Virginia',
+        'A historian expelled from al-Azhar who later founded a Quranic center in Virginia',
         'A Kurdish author from Turkey who later co-authored Quran: A Reformist Translation',
         'An Egyptian-born biochemist in Tucson, Arizona, who taught the Quran alone and the “code 19”',
         'A Pakistani writer who died in 1985 and whose movement, Tolu-e-Islam, still publishes his books',
@@ -297,7 +297,7 @@ export const quranistOverview: Topic = {
       options: [
         'He moved them to the end of another surah',
         'He kept them, and said they completed his count of 19',
-        'He said they cancelled the rest of surah 9',
+        'He said they canceled the rest of surah 9',
         'He removed them from the Quran as false insertions',
       ],
       answer: 3,
@@ -461,7 +461,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-q18',
-      question: 'What is the word “submitters”, which one American group uses for its members?',
+      question: 'What is the word “submitters,” which one American group uses for its members?',
       options: [
         'A name for those who reject hadith even as history',
         'A title given only to followers of the number code',
@@ -469,7 +469,7 @@ export const quranistOverview: Topic = {
         'The English for Ahl al-Quran, “people of the Quran”',
       ],
       answer: 2,
-      explanation: 'One American group calls its members “submitters”, which is simply the word Muslim put into English.',
+      explanation: 'One American group calls its members “submitters,” which is simply the word Muslim put into English.',
     },
     {
       id: 'qro-q19',
@@ -493,7 +493,7 @@ export const quranistOverview: Topic = {
         'They are counted among Sunnis in every country',
       ],
       answer: 0,
-      explanation: 'With no centre, no creed and no roll, there is no way to count them. They are a small minority everywhere.',
+      explanation: 'With no center, no creed and no roll, there is no way to count them. They are a small minority everywhere.',
     },
     {
       id: 'qro-q21',
@@ -625,7 +625,7 @@ export const quranistOverview: Topic = {
         'As a scholar who claimed no revelation',
       ],
       answer: 2,
-      explanation: 'The code led him to remove two verses and to present himself as “God’s Messenger of the Covenant”.',
+      explanation: 'The code led him to remove two verses and to present himself as “God’s Messenger of the Covenant.”',
     },
     {
       id: 'qro-q32',
@@ -646,7 +646,7 @@ export const quranistOverview: Topic = {
         'A Pakistani writer who gave the state authority to apply the Quran',
         'An Egyptian physician who wrote in al-Manar and later withdrew',
         'A Kurdish author who worked with Khalifa and still defends the code',
-        'A historian expelled from al-Azhar who founded a centre in Virginia',
+        'A historian expelled from al-Azhar who founded a center in Virginia',
       ],
       answer: 2,
       explanation: 'Yuksel worked with Khalifa at the Tucson mosque, still defends the number code, and later co-authored Quran: A Reformist Translation.',
@@ -728,7 +728,7 @@ export const quranistOverview: Topic = {
       question: 'How do mainstream scholars reply to the Quran-only use of these verses?',
       options: [
         'The verses speak only of the Torah and say nothing about the Quran',
-        'The verses were cancelled by later verses about obeying the hadith',
+        'The verses were canceled by later verses about obeying the hadith',
         'The same Book commands obedience to the Messenger, which needs the hadith',
         'The hadith were written down before the Quran was, and so they must come first',
       ],
@@ -913,7 +913,7 @@ export const quranistOverview: Topic = {
         'The story of Moses, which it tells without detail',
       ],
       answer: 2,
-      explanation: 'If the Book is “explained in detail”, its central act of worship should be explained. It is commanded constantly and never set out.',
+      explanation: 'If the Book is “explained in detail,” its central act of worship should be explained. It is commanded constantly and never set out.',
     },
     {
       id: 'qro-q56',
@@ -965,7 +965,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-q60',
-      question: 'A friend asks why you, who criticise the hadith, now defend them. What does the lesson reply?',
+      question: 'A friend asks why you, who criticize the hadith, now defend them. What does the lesson reply?',
       options: [
         'I am not defending them; I only want to be fair to the verse',
         'Sunni scholars have told me the verse is about the hadith',

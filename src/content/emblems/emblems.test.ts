@@ -11,7 +11,7 @@ describe('lesson emblems', () => {
     expect(Object.keys(emblems).filter((id) => !ids.includes(id))).toEqual([]);
   });
 
-  it('uses only plain shapes coloured by the five emblem classes', () => {
+  it('uses only plain shapes colored by the five emblem classes', () => {
     for (const [id, art] of Object.entries(emblems)) {
       for (const [, tag] of art.matchAll(/<\/?([a-zA-Z]+)/g)) expect(['path', 'circle', 'rect', 'line', 'ellipse', 'polygon', 'polyline'], id).toContain(tag);
       for (const [, name] of art.matchAll(/\s([a-zA-Z-]+)=/g)) expect(name, id).toMatch(/^(class|d|cx|cy|r|rx|ry|x|y|x1|y1|x2|y2|width|height|points|transform)$/);

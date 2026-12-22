@@ -4,14 +4,14 @@ export const ahmadiyyaJesusInIndia: Topic = {
   id: 'ahmadiyya-jesus-in-india',
   title: 'Did Jesus Die in Kashmir?',
   icon: '🗺',
-  summary: 'Ahmadis teach that Jesus survived the cross, travelled east and lies buried in Srinagar; the evidence that he died is early and strong, and the Kashmir story traces back to a legend of the Buddha.',
+  summary: 'Ahmadis teach that Jesus survived the cross, traveled east and lies buried in Srinagar; the evidence that he died is early and strong, and the Kashmir story traces back to a legend of the Buddha.',
   lesson: [
     {
       heading: 'The claim',
       keyLine: 'Ahmadis teach that Jesus survived the cross and died in Kashmir, which leaves the promised return to be fulfilled by someone else.',
       body: [
-        'Mirza Ghulam Ahmad set out his theory in a book called Jesus in India, written in 1899 and published in 1908, after his death. He wrote that Jesus “did not die on the cross, nor did he go up to the heavens”, but “died at the age of 120 years at Srinagar, Kashmir, where his tomb is still to be found in the Khanyar quarter”.',
-        'The story runs as follows. Jesus was nailed to the cross but fainted and was taken for dead. His friends took him down, laid him in a roomy tomb and treated his wounds with an ointment. He recovered, met his disciples in secret, and left the country. He travelled through Nisibis, Persia and Afghanistan to the Punjab and Kashmir in search of the ten lost tribes of Israel, who Ahmad believed were the ancestors of the Afghans and Kashmiris. They accepted him, and he lived out a long life among them.',
+        'Mirza Ghulam Ahmad set out his theory in a book called Jesus in India, written in 1899 and published in 1908, after his death. He wrote that Jesus “did not die on the cross, nor did he go up to the heavens,” but “died at the age of 120 years at Srinagar, Kashmir, where his tomb is still to be found in the Khanyar quarter.”',
+        'The story runs as follows. Jesus was nailed to the cross but fainted and was taken for dead. His friends took him down, laid him in a roomy tomb and treated his wounds with an ointment. He recovered, met his disciples in secret, and left the country. He traveled through Nisibis, Persia and Afghanistan to the Punjab and Kashmir in search of the ten lost tribes of Israel, who Ahmad believed were the ancestors of the Afghans and Kashmiris. They accepted him, and he lived out a long life among them.',
         'The tomb is a small Muslim shrine in Srinagar called Roza Bal. The man buried there is known as Yuz Asaf. In a work of 1898 Ahmad announced that this was in truth the tomb of Jesus, and the Ahmadiyya community still teaches so.',
         'The theory matters to Ahmadis for a particular reason. Ahmad claimed to be the Promised Messiah. Christians and most Muslims expect Jesus himself to return. If Jesus is dead and buried in Kashmir, he is not coming back, and the promise must be fulfilled by someone else. So the grave in Srinagar supports the claim of Qadian.',
       ],
@@ -20,8 +20,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       heading: 'How Ahmadis argue it',
       keyLine: 'Ahmadis argue from the Quran and from Gospel details, though the Gospels were written to say that Jesus died and rose.',
       body: [
-        'From the Quran, they read “they did not kill him, nor did they crucify him” (Quran 4:157-158) to mean that the Jews did not kill Jesus by any means and did not kill him on the cross. He was put on it, they say, but it only appeared to them that he had died. “Allah raised him to Himself” means that God honoured him, not that he was lifted bodily into the sky. They take “I will take you” (Quran 3:55) as “I will cause you to die”, a natural death at a later time, and they note that the Quran says the messengers before Muhammad have passed away (Quran 3:144).',
-        'From the Gospels, they collect details that seem to them to point to survival. Jesus compared himself to Jonah, who was alive inside the fish (Matthew 12:39-40). He was on the cross for hours when crucifixion often took days, and Pilate was surprised he had died so soon. Pilate’s wife had warned her husband about him. His legs were not broken. Blood flowed from the spear wound. Nicodemus brought a great weight of myrrh and aloes. Afterwards Jesus showed his wounds, ate food and said he was not a spirit. And he had said he was sent to “the lost sheep of the house of Israel” (Matthew 15:24).',
+        'From the Quran, they read “they did not kill him, nor did they crucify him” (Quran 4:157-158) to mean that the Jews did not kill Jesus by any means and did not kill him on the cross. He was put on it, they say, but it only appeared to them that he had died. “Allah raised him to Himself” means that God honored him, not that he was lifted bodily into the sky. They take “I will take you” (Quran 3:55) as “I will cause you to die,” a natural death at a later time, and they note that the Quran says the messengers before Muhammad have passed away (Quran 3:144).',
+        'From the Gospels, they collect details that seem to them to point to survival. Jesus compared himself to Jonah, who was alive inside the fish (Matthew 12:39-40). He was on the cross for hours when crucifixion often took days, and Pilate was surprised he had died so soon. Pilate’s wife had warned her husband about him. His legs were not broken. Blood flowed from the spear wound. Nicodemus brought a great weight of myrrh and aloes. Afterward Jesus showed his wounds, ate food and said he was not a spirit. And he had said he was sent to “the lost sheep of the house of Israel” (Matthew 15:24).',
         'Notice how the Gospels are being used. Every detail is taken from accounts whose whole purpose is to say that Jesus died and rose. The witnesses are trusted for the small points and rejected on the main one. Keep that in mind throughout.',
         'Most Muslims reject the theory as firmly as Christians do. The usual Muslim belief is that Jesus was never crucified at all, that God took him up alive, and that he will descend again (Sahih al-Bukhari 3448). So the Ahmadi account stands against the New Testament, against the mainstream reading of the Quran, and, as we shall see, against the historical evidence.',
       ],
@@ -31,8 +31,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       heading: 'Notovitch and the “unknown life”: a different story',
       keyLine: 'Notovitch’s story of Jesus in India was exposed in its own day, and it contradicts Ahmad’s theory as well.',
       body: [
-        'You may be told that a Russian traveller found proof in Tibet that Jesus lived in India. This is a separate claim and should not be confused with Ahmad’s. In 1894 Nicolas Notovitch published La vie inconnue de Jésus-Christ. He said that while laid up with a broken leg at the Buddhist monastery of Hemis in Ladakh, he had been shown an ancient Life of Saint Issa. According to it, Jesus went to India at thirteen, studied with Hindus and Buddhists, came home at twenty-nine, and was put to death under Pilate.',
-        'The book was exposed in its own day. The Oxford scholar Max Müller examined it in the journal The Nineteenth Century in 1894 and showed how unlikely the story was. Then J. Archibald Douglas, a professor at Agra, travelled to Hemis in 1895 and questioned the chief lama. The lama’s statement was published in the same journal in 1896. He said that no European with a broken leg had been nursed there, that he knew of no such book, and, when Notovitch’s account was read to him, that it was lies. Edgar Goodspeed tells the whole affair in Strange New Gospels.',
+        'You may be told that a Russian traveler found proof in Tibet that Jesus lived in India. This is a separate claim and should not be confused with Ahmad’s. In 1894 Nicolas Notovitch published La vie inconnue de Jésus-Christ. He said that while laid up with a broken leg at the Buddhist monastery of Hemis in Ladakh, he had been shown an ancient Life of Saint Issa. According to it, Jesus went to India at thirteen, studied with Hindus and Buddhists, came home at twenty-nine, and was put to death under Pilate.',
+        'The book was exposed in its own day. The Oxford scholar Max Müller examined it in the journal The Nineteenth Century in 1894 and showed how unlikely the story was. Then J. Archibald Douglas, a professor at Agra, traveled to Hemis in 1895 and questioned the chief lama. The lama’s statement was published in the same journal in 1896. He said that no European with a broken leg had been nursed there, that he knew of no such book, and, when Notovitch’s account was read to him, that it was lies. Edgar Goodspeed tells the whole affair in Strange New Gospels.',
         'Notovitch’s tale also contradicts Ahmad’s. Notovitch puts Jesus in India before his ministry and has him die in Palestine. Ahmad puts him in India after the cross and has him die in Kashmir. The publishers of Jesus in India say plainly that Ahmad rejected Notovitch’s view of when Jesus came. Yet in 1898 Ahmad himself cited the Gospel found in Tibet as proof that Jesus came to India. He, and the popular books that combine the two, join a discredited forgery to a theory that contradicts it.',
       ],
     },
@@ -52,8 +52,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       keyLine: 'A barely living survivor could not have given the disciples the impression that he had conquered death.',
       body: [
         'Suppose he had revived. What would the disciples have seen? A man barely alive, with pierced hands and feet and an open wound in his side, needing to be hidden and nursed for weeks. David Friedrich Strauss, a nineteenth-century critic who did not believe in the resurrection, rejected the swoon theory for this very reason. Such a figure, he argued, could never have given the disciples the impression that he was the conqueror of death and the Prince of life.',
-        'Yet that is the impression they had. Two days after the crucifixion Jesus walked with two of them towards Emmaus, a village about seven miles from Jerusalem (Luke 24:13-15). He came among them when the doors were locked (John 20:19-20). He was seen over forty days (Acts 1:3), and by more than five hundred people at one time (1 Corinthians 15:6). Then he was taken up before their eyes (Acts 1:9-11). Within weeks they were preaching in Jerusalem that God had raised him and that death could not hold him (Acts 2:23-24).',
-        'The swoon theory also makes Jesus a deceiver. On this view he knew he had only fainted, let his followers believe he had risen from the dead, and slipped away while they went out to suffer and die for a falsehood. Ahmadis honour Jesus as a true prophet. A true prophet does not do that.',
+        'Yet that is the impression they had. Two days after the crucifixion Jesus walked with two of them toward Emmaus, a village about seven miles from Jerusalem (Luke 24:13-15). He came among them when the doors were locked (John 20:19-20). He was seen over forty days (Acts 1:3), and by more than five hundred people at one time (1 Corinthians 15:6). Then he was taken up before their eyes (Acts 1:9-11). Within weeks they were preaching in Jerusalem that God had raised him and that death could not hold him (Acts 2:23-24).',
+        'The swoon theory also makes Jesus a deceiver. On this view he knew he had only fainted, let his followers believe he had risen from the dead, and slipped away while they went out to suffer and die for a falsehood. Ahmadis honor Jesus as a true prophet. A true prophet does not do that.',
       ],
       references: ['Luke 24:13-15', 'John 20:19-20', 'Acts 1:3', '1 Corinthians 15:6', 'Acts 1:9-11', 'Acts 2:23-24'],
     },
@@ -63,8 +63,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       body: [
         'The earliest statement of Christian belief is a creed that Paul says he “received” and passed on: “that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve” (1 Corinthians 15:3-7). Paul had it within a few years of the event, from men who were there (Galatians 1:18-19). It says died, buried, raised, appeared.',
         'For the journey to Kashmir there is no source of that kind, or of any kind within many centuries. No early Christian, Jewish, Roman, Persian or Indian writer mentions it. The ancient churches of Persia and India traced their beginnings to apostles such as Thomas. They preached Christ crucified and risen, and none of them ever claimed that Jesus had lived or died among them.',
-        'The story of Yuz Asaf has been traced, and it is not about Jesus. An Arabic book, the Book of Bilawhar and Budhasaf, tells the life of the Buddha in Muslim dress. Budhasaf is the Buddhist title Bodhisattva. In Arabic script the letters b and y differ only by a dot, and the name was miscopied as Yudasaf and then Yuzasaf. The same legend passed into Christian Europe as the tale of Barlaam and Josaphat, and the Catholic Encyclopedia of 1907 already described that tale as a Christianised legend of the Buddha.',
-        'The orientalist David Marshall Lang examined the Kashmir material in The Wisdom of Balahvar (1957). He found that the passages quoted about Yuz Asaf come almost word for word from the Arabic Buddha legend, as preserved by the tenth-century Shia writer Ibn Babawayh, including the hero’s death in Kashmir. Lang suggested that Kashmir was itself a confusion with Kusinara, where the Buddha is said to have died. He concluded that the sources “have no possible bearing on the life of Christ”. The Ahmadiyya community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation”. The older writings cited in Ahmad’s own tract of 1898, Ibn Babawayh and a Kashmiri history of the eighteenth century, speak of a prince or prophet called Yuz Asaf and do not call him Jesus. By Ahmad’s own account, a follower he sent to Srinagar reported that the tomb was known as the grave of a prophet from abroad, though some locals were said to call it the grave of Isa, and Ahmad reasoned that it could only be Jesus.',
+        'The story of Yuz Asaf has been traced, and it is not about Jesus. An Arabic book, the Book of Bilawhar and Budhasaf, tells the life of the Buddha in Muslim dress. Budhasaf is the Buddhist title Bodhisattva. In Arabic script the letters b and y differ only by a dot, and the name was miscopied as Yudasaf and then Yuzasaf. The same legend passed into Christian Europe as the tale of Barlaam and Josaphat, and the Catholic Encyclopedia of 1907 already described that tale as a Christianized legend of the Buddha.',
+        'The orientalist David Marshall Lang examined the Kashmir material in The Wisdom of Balahvar (1957). He found that the passages quoted about Yuz Asaf come almost word for word from the Arabic Buddha legend, as preserved by the tenth-century Shia writer Ibn Babawayh, including the hero’s death in Kashmir. Lang suggested that Kashmir was itself a confusion with Kusinara, where the Buddha is said to have died. He concluded that the sources “have no possible bearing on the life of Christ.” The Ahmadiyya community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation.” The older writings cited in Ahmad’s own tract of 1898, Ibn Babawayh and a Kashmiri history of the eighteenth century, speak of a prince or prophet called Yuz Asaf and do not call him Jesus. By Ahmad’s own account, a follower he sent to Srinagar reported that the tomb was known as the grave of a prophet from abroad, though some locals were said to call it the grave of Isa, and Ahmad reasoned that it could only be Jesus.',
       ],
       references: ['1 Corinthians 15:3-7', 'Galatians 1:18-19'],
     },
@@ -83,8 +83,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       id: 'ahj-1',
       objection: 'Jesus gave only one sign, the sign of Jonah (Matthew 12:39-40). Jonah went into the fish alive, stayed alive and came out alive. So Jesus went into the tomb alive, stayed alive and came out alive. If he had been dead there would be no likeness.',
       response:
-        'Look at what Jesus says the likeness is: “as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth” (Matthew 12:39-40). The comparison is the time and the place, followed by deliverance. He does not say “alive as Jonah was alive”. And we do not have to guess what he meant, because he said it plainly several times: the Son of Man would be killed, and on the third day be raised (Matthew 16:21; 17:22-23).',
-      keyPoints: ['The stated likeness is three days in the depths, then deliverance.', 'Jesus said plainly that he would be killed and raised.', 'Jonah himself called it “the belly of Sheol”.'],
+        'Look at what Jesus says the likeness is: “as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth” (Matthew 12:39-40). The comparison is the time and the place, followed by deliverance. He does not say “alive as Jonah was alive.” And we do not have to guess what he meant, because he said it plainly several times: the Son of Man would be killed, and on the third day be raised (Matthew 16:21; 17:22-23).',
+      keyPoints: ['The stated likeness is three days in the depths, then deliverance.', 'Jesus said plainly that he would be killed and raised.', 'Jonah himself called it “the belly of Sheol.”'],
       references: ['Matthew 12:39-40', 'Matthew 16:21', 'Matthew 17:22-23', 'Jonah 2:1-2', 'Luke 11:29-30'],
       followUps: [
         {
@@ -114,7 +114,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       references: ['Mark 15:44-45', 'John 19:31-35', 'Mark 15:15', 'Mark 15:37-39'],
       followUps: [
         {
-          reply: 'The centurion was a sympathiser. He said, “Truly this man was the Son of God.” Pilate thought Jesus innocent and his wife had dreamed about him. They arranged for him to be taken down early and handed to his friends.',
+          reply: 'The centurion was a sympathizer. He said, “Truly this man was the Son of God.” Pilate thought Jesus innocent and his wife had dreamed about him. They arranged for him to be taken down early and handed to his friends.',
           answer: 'There is no trace of such a plan in any source. Pilate gave way to the crowd, had Jesus flogged and sent him to the cross because he feared a report to Caesar (John 19:12-16). The centurion spoke as he did because he “saw how He had breathed His last” (Mark 15:37-39). It was his reaction to a death. Guards who lost a prisoner could pay for it with their lives (Acts 12:19). And the chief priests, who wanted Jesus dead, were watching closely enough to have the tomb sealed and guarded (Matthew 27:62-66).',
           followUps: [
             {
@@ -123,7 +123,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
               followUps: [
                 {
                   reply: 'Jesus did have help. Nicodemus brought a hundred pounds of myrrh and aloes, which are healing herbs. Books of medicine for a thousand years have described the ointment of Jesus, Marham-i-Isa, made for his wounds.',
-                  answer: 'John says what the spices were for: they “wrapped it in linen cloths with the spices, according to the Jewish burial custom” (John 19:39-40). Myrrh and aloes were used to honour the dead and cover the smell of decay, and nobody dresses wounds with seventy-five pounds of anything. As for the ointment, the medical books that name it come from the medieval Muslim world, many centuries after the event. In Avicenna’s Canon it is the “ointment of the apostles”, said to hold twelve drugs for the twelve apostles, and the recipe goes back to older Greek plasters. That shows how a salve came by a Christian name, not what happened in a tomb in Jerusalem.',
+                  answer: 'John says what the spices were for: they “wrapped it in linen cloths with the spices, according to the Jewish burial custom” (John 19:39-40). Myrrh and aloes were used to honor the dead and cover the smell of decay, and nobody dresses wounds with seventy-five pounds of anything. As for the ointment, the medical books that name it come from the medieval Muslim world, many centuries after the event. In Avicenna’s Canon it is the “ointment of the apostles,” said to hold twelve drugs for the twelve apostles, and the recipe goes back to older Greek plasters. That shows how a salve came by a Christian name, not what happened in a tomb in Jerusalem.',
                 },
               ],
             },
@@ -145,11 +145,11 @@ export const ahmadiyyaJesusInIndia: Topic = {
           followUps: [
             {
               reply: 'They were sincere but mistaken. They saw him alive after the cross and took a recovery for a resurrection.',
-              answer: 'Could they have made that mistake with the man in front of them? Someone who has survived crucifixion needs weeks of nursing, and nobody looks at him and concludes that death has been defeated. Jesus would also have had to leave them in their error. Instead he told them it was written that the Christ would “suffer and rise from the dead on the third day” (Luke 24:46-47). Either he rose, or he told them something he knew to be false, and you honour him as a prophet.',
+              answer: 'Could they have made that mistake with the man in front of them? Someone who has survived crucifixion needs weeks of nursing, and nobody looks at him and concludes that death has been defeated. Jesus would also have had to leave them in their error. Instead he told them it was written that the Christ would “suffer and rise from the dead on the third day” (Luke 24:46-47). Either he rose, or he told them something he knew to be false, and you honor him as a prophet.',
               followUps: [
                 {
                   reply: 'And the ascension is only his departure. He left them on the Mount of Olives, on the road east, and passed out of sight.',
-                  answer: 'Luke says he “was taken up, and a cloud hid Him from their sight”, while they stood looking into the sky, and that two men in white told them he had been taken “into heaven” and would return the same way (Acts 1:9-11). That is not a description of a man walking down a road. Afterwards Stephen and Paul both saw him in glory (Acts 7:55-56; 9:3-5), and neither was looking towards Kashmir.',
+                  answer: 'Luke says he “was taken up, and a cloud hid Him from their sight,” while they stood looking into the sky, and that two men in white told them he had been taken “into heaven” and would return the same way (Acts 1:9-11). That is not a description of a man walking down a road. Afterward Stephen and Paul both saw him in glory (Acts 7:55-56; 9:3-5), and neither was looking toward Kashmir.',
                 },
               ],
             },
@@ -166,8 +166,8 @@ export const ahmadiyyaJesusInIndia: Topic = {
       references: ['Matthew 15:24', 'Matthew 10:5-6', 'Luke 2:36', 'John 10:16', 'Matthew 28:18-20', 'Acts 1:8'],
       followUps: [
         {
-          reply: 'The Afghans and Kashmiris are Israelites. Their own traditions say so, and so do their names and customs. British travellers and scholars noticed it long before Hazrat Ahmad wrote.',
-          answer: 'Some nineteenth-century travellers did say so, and some Afghan tribes have such a tradition. It is a theory built on resemblances between names, and scholars today do not regard it as established. But grant it for the sake of argument. That Israelites lived in a place does not show that Jesus went there. For that you need someone who says he came, and there is no such witness for many centuries. The ancient churches that did reach Persia and India believed that Jesus died and rose, and said that an apostle had brought them the news.',
+          reply: 'The Afghans and Kashmiris are Israelites. Their own traditions say so, and so do their names and customs. British travelers and scholars noticed it long before Hazrat Ahmad wrote.',
+          answer: 'Some nineteenth-century travelers did say so, and some Afghan tribes have such a tradition. It is a theory built on resemblances between names, and scholars today do not regard it as established. But grant it for the sake of argument. That Israelites lived in a place does not show that Jesus went there. For that you need someone who says he came, and there is no such witness for many centuries. The ancient churches that did reach Persia and India believed that Jesus died and rose, and said that an apostle had brought them the news.',
           followUps: [
             {
               reply: 'The records perished when those lands became Buddhist and then Muslim. But traces remain. A Hindu scripture, the Bhavishya Purana, tells of a king meeting Isa-Masih in the mountains.',
@@ -185,7 +185,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       id: 'ahj-5',
       objection: 'The tomb exists. In the Khanyar quarter of Srinagar lies Yuz Asaf, a prophet and prince who came from the west about nineteen hundred years ago and taught in parables. Yuz is Yasu, Jesus, and Asaf means the gatherer. Old Kashmiri histories and local tradition confirm it.',
       response:
-        'I would ask where the story of Yuz Asaf comes from. Scholars have traced it. It is the tale told in an Arabic book, the Book of Bilawhar and Budhasaf, which is the life of the Buddha retold for Muslim readers. Budhasaf is “Bodhisattva”. One dot in Arabic script turns the b into a y, and the name became Yudasaf and Yuzasaf. A prince who gives up his throne, teaches in parables and dies in “Kashmir” after naming a disciple as his successor: that is the Buddha legend. The same tale reached Europe as Barlaam and Josaphat. The old Kashmiri history Hazrat Ahmad quoted calls the man in the tomb Yuz Asaf, a prince and prophet. It does not call him Jesus. That step was taken by Hazrat Ahmad in the 1890s.',
+        'I would ask where the story of Yuz Asaf comes from. Scholars have traced it. It is the tale told in an Arabic book, the Book of Bilawhar and Budhasaf, which is the life of the Buddha retold for Muslim readers. Budhasaf is “Bodhisattva.” One dot in Arabic script turns the b into a y, and the name became Yudasaf and Yuzasaf. A prince who gives up his throne, teaches in parables and dies in “Kashmir” after naming a disciple as his successor: that is the Buddha legend. The same tale reached Europe as Barlaam and Josaphat. The old Kashmiri history Hazrat Ahmad quoted calls the man in the tomb Yuz Asaf, a prince and prophet. It does not call him Jesus. That step was taken by Hazrat Ahmad in the 1890s.',
       keyPoints: ['Yuz Asaf comes from Budhasaf, the Bodhisattva.', 'The story is the Buddha legend in its Arabic form.', 'The older sources Ahmad quoted name Yuz Asaf, not Jesus. The identification is Ahmad’s, from the 1890s.'],
       references: ['1 Corinthians 15:3-7'],
       followUps: [
@@ -201,13 +201,13 @@ export const ahmadiyyaJesusInIndia: Topic = {
         },
         {
           reply: 'Muslim historians wrote about Yuz Asaf centuries before Hazrat Ahmad. Ibn Babawayh in the tenth century describes his journey to Kashmir and his death there. That is independent testimony.',
-          answer: 'It is testimony to the legend, not to Jesus. Ibn Babawayh’s chapter is a version of the Book of Bilawhar and Yudasaf, the Buddha story, and he never says his hero is Jesus. David Marshall Lang set the texts side by side in The Wisdom of Balahvar and found that the Kashmir passage quoted for the tomb is taken almost word for word from that legend. His verdict was that these sources “have no possible bearing on the life of Christ”.',
+          answer: 'It is testimony to the legend, not to Jesus. Ibn Babawayh’s chapter is a version of the Book of Bilawhar and Yudasaf, the Buddha story, and he never says his hero is Jesus. David Marshall Lang set the texts side by side in The Wisdom of Balahvar and found that the Kashmir passage quoted for the tomb is taken almost word for word from that legend. His verdict was that these sources “have no possible bearing on the life of Christ.”',
         },
       ],
     },
     {
       id: 'ahj-6',
-      objection: 'The Quran settles it. In Quran 3:55 God says to Jesus, “I will cause you to die”, and in Quran 5:117 Jesus himself says, “when You caused me to die”. All the messengers before Muhammad have passed away (Quran 3:144). Jesus is dead like every other prophet. He is not sitting alive in the sky.',
+      objection: 'The Quran settles it. In Quran 3:55 God says to Jesus, “I will cause you to die,” and in Quran 5:117 Jesus himself says, “when You caused me to die.” All the messengers before Muhammad have passed away (Quran 3:144). Jesus is dead like every other prophet. He is not sitting alive in the sky.',
       response:
         'On the Arabic you have a real point against the usual Muslim view. The word in Quran 3:55 is the one the Quran most often uses for God taking souls at death (it is also used of sleep), and Christians agree that Jesus died. The Quran even has him speak of “the day I will die and the day I am raised alive” (Quran 19:33). Where we differ is when and how. Nothing in the Quran says plainly that he was nailed to a cross and survived it, and it never names Kashmir (Ahmad found Kashmir in the “high ground” where God sheltered Jesus and his mother). Those readings are no older than the nineteenth century. And the Quran was recited six hundred years after the event, so what actually happened has to be settled by the evidence from the time.',
       keyPoints: ['Agree that the Quran’s wording points to Jesus dying.', 'The swoon and the journey to Kashmir are not in the Quran.', 'What happened is a question of history, and the early evidence is unanimous.'],
@@ -239,7 +239,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       options: [
         'That Jesus was never put on a cross, but was taken up alive to heaven',
         'That Jesus studied in India as a youth, and then died on the cross in Palestine',
-        'That Jesus survived the cross, travelled east and died an old man in Kashmir',
+        'That Jesus survived the cross, traveled east and died an old man in Kashmir',
         'That Jesus died on the cross and his body was later carried to Kashmir',
       ],
       answer: 2,
@@ -298,7 +298,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       question: 'How was Notovitch’s claim exposed?',
       options: [
         'Ahmad visited Hemis himself in 1898 and found that no such manuscript had ever been kept there',
-        'Max Müller criticised it, and J. Archibald Douglas published the Hemis chief lama’s denial',
+        'Max Müller criticized it, and J. Archibald Douglas published the Hemis chief lama’s denial',
         'Edgar Goodspeed went to Hemis in 1895 and questioned the chief lama about it',
         'The chief lama confirmed the book, but Max Müller showed it was a later copy',
       ],
@@ -322,7 +322,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       question: 'Why did the soldiers not break Jesus’ legs (John 19:31-35)?',
       options: [
         'Pilate had ordered that he be taken down alive and unharmed',
-        'The centurion was a sympathiser who wanted him to survive',
+        'The centurion was a sympathizer who wanted him to survive',
         'They saw he was already dead, and a soldier speared his side instead',
         'The Sabbath had already begun, so the soldiers had to stop their work at once',
       ],
@@ -359,7 +359,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       options: [
         'He ate a piece of fish in front of his disciples',
         'He told them he was not a spirit, since a spirit does not have flesh and bones',
-        'He walked about seven miles towards Emmaus with two disciples',
+        'He walked about seven miles toward Emmaus with two disciples',
         'He showed the disciples the wounds in his hands and side',
       ],
       answer: 2,
@@ -387,7 +387,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'It is the Life of Saint Issa that Notovitch said he saw at Hemis',
       ],
       answer: 0,
-      explanation: 'The Catholic Encyclopedia of 1907 already described it as a Christianised legend of the Buddha.',
+      explanation: 'The Catholic Encyclopedia of 1907 already described it as a Christianized legend of the Buddha.',
     },
     {
       id: 'ahj-q14',
@@ -435,7 +435,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'Because he went to find the lost tribes in the east without telling his disciples',
       ],
       answer: 0,
-      explanation: 'He told them the Christ would “suffer and rise from the dead on the third day” (Luke 24:46-47). Ahmadis honour him as a true prophet.',
+      explanation: 'He told them the Christ would “suffer and rise from the dead on the third day” (Luke 24:46-47). Ahmadis honor him as a true prophet.',
     },
     {
       id: 'ahj-q18',
@@ -490,12 +490,12 @@ export const ahmadiyyaJesusInIndia: Topic = {
       question: 'How do Ahmadis read “Allah raised him to Himself” in Quran 4:157-158?',
       options: [
         'God lifted him bodily into the sky, still alive',
-        'God honoured him, rather than lifting him bodily',
+        'God honored him, rather than lifting him bodily',
         'God raised him from the dead on the third day',
         'God carried him by a miracle to Kashmir',
       ],
       answer: 1,
-      explanation: 'Ahmadis say the words mean that God honoured Jesus, not that he was lifted bodily into the sky.',
+      explanation: 'Ahmadis say the words mean that God honored Jesus, not that he was lifted bodily into the sky.',
     },
     {
       id: 'ahj-q23',
@@ -507,7 +507,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'As “I will hide you among the lost tribes”',
       ],
       answer: 1,
-      explanation: 'They take it as “I will cause you to die”, meaning a natural death at a later time.',
+      explanation: 'They take it as “I will cause you to die,” meaning a natural death at a later time.',
     },
     {
       id: 'ahj-q24',
@@ -559,7 +559,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q28',
-      question: 'A friend says a Russian traveller found proof in Tibet that Jesus lived in India, as Ahmadis teach. Which reply follows the lesson?',
+      question: 'A friend says a Russian traveler found proof in Tibet that Jesus lived in India, as Ahmadis teach. Which reply follows the lesson?',
       options: [
         'That book is reliable, and it shows that Jesus died in Kashmir after the cross',
         'That book was exposed in its own day, and it contradicts Ahmad’s story anyway',
@@ -571,7 +571,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q29',
-      question: 'Who travelled to Hemis in 1895 and questioned the chief lama?',
+      question: 'Who traveled to Hemis in 1895 and questioned the chief lama?',
       options: [
         'Max Müller, the Oxford scholar',
         'Edgar Goodspeed, author of Strange New Gospels',
@@ -634,12 +634,12 @@ export const ahmadiyyaJesusInIndia: Topic = {
       question: 'Why does the swoon theory sit badly with the way Ahmadis themselves regard Jesus?',
       options: [
         'They hold that he was divine, and a mere swoon would disprove his divinity',
-        'They honour him as a true prophet, and a true prophet does not deceive',
+        'They honor him as a true prophet, and a true prophet does not deceive',
         'They teach he never claimed to be a prophet at all',
         'They say he rose bodily, which the swoon theory denies',
       ],
       answer: 1,
-      explanation: 'On the swoon view Jesus let his followers believe he had risen. Ahmadis honour Jesus as a true prophet, and a true prophet does not do that.',
+      explanation: 'On the swoon view Jesus let his followers believe he had risen. Ahmadis honor Jesus as a true prophet, and a true prophet does not do that.',
     },
     {
       id: 'ahj-q35',
@@ -699,7 +699,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'That it “may be of Buddhist derivation”',
       ],
       answer: 3,
-      explanation: 'The community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation”.',
+      explanation: 'The community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation.”',
     },
     {
       id: 'ahj-q40',
@@ -747,19 +747,19 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'Because Paul said no Messiah would come again',
       ],
       answer: 2,
-      explanation: 'If Jesus rose, he is alive and will return himself (Acts 1:11), so no one else fulfils his return.',
+      explanation: 'If Jesus rose, he is alive and will return himself (Acts 1:11), so no one else fulfills his return.',
     },
     {
       id: 'ahj-q44',
       question: 'What did Jonah call the place he prayed from, and why does it matter for the sign?',
       options: [
-        '“The belly of Sheol”, the place of the dead',
-        '“The belly of the fish”, a place of safety where he lived on',
-        '“The heart of the earth”, a cave where he hid for three days',
-        '“The depths of the sea”, where he waited to be rescued',
+        '“The belly of Sheol,” the place of the dead',
+        '“The belly of the fish,” a place of safety where he lived on',
+        '“The heart of the earth,” a cave where he hid for three days',
+        '“The depths of the sea,” where he waited to be rescued',
       ],
       answer: 0,
-      explanation: 'Jonah said, “From the belly of Sheol I called for help”, and Sheol is the place of the dead. In his own account he had gone down to death’s realm and been brought up again.',
+      explanation: 'Jonah said, “From the belly of Sheol I called for help,” and Sheol is the place of the dead. In his own account he had gone down to death’s realm and been brought up again.',
     },
     {
       id: 'ahj-q45',
@@ -819,7 +819,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'It was the spice Nicodemus brought to the tomb',
       ],
       answer: 0,
-      explanation: 'The books that name it come from the medieval Muslim world. In Avicenna’s Canon it is the “ointment of the apostles”, which shows how a salve got a Christian name.',
+      explanation: 'The books that name it come from the medieval Muslim world. In Avicenna’s Canon it is the “ointment of the apostles,” which shows how a salve got a Christian name.',
     },
     {
       id: 'ahj-q50',
@@ -839,7 +839,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       options: [
         'They feared the authorities would find him hiding with them',
         'They thought he had come to punish them for running away',
-        'They could not recognise him at first because of the wounds he bore',
+        'They could not recognize him at first because of the wounds he bore',
         'They thought they saw a spirit, because they knew he had died',
       ],
       answer: 3,
@@ -855,7 +855,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'The rulers had already pardoned Jesus and let him go',
       ],
       answer: 1,
-      explanation: 'Within weeks the disciples told the rulers this was Jesus, “whom you crucified but whom God raised”. People protecting a fugitive keep quiet.',
+      explanation: 'Within weeks the disciples told the rulers this was Jesus, “whom you crucified but whom God raised.” People protecting a fugitive keep quiet.',
     },
     {
       id: 'ahj-q53',
@@ -867,7 +867,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'The Gospels say nothing at all about how he finally left them',
       ],
       answer: 2,
-      explanation: 'Luke says he “was taken up, and a cloud hid Him from their sight”, and two men in white said he had been taken “into heaven” (Acts 1:9-11).',
+      explanation: 'Luke says he “was taken up, and a cloud hid Him from their sight,” and two men in white said he had been taken “into heaven” (Acts 1:9-11).',
     },
     {
       id: 'ahj-q54',
@@ -958,10 +958,10 @@ export const ahmadiyyaJesusInIndia: Topic = {
     'Mirza Ghulam Ahmad, Jesus in India (written 1899, published 1908; English translation published by the Ahmadiyya Muslim Community)',
     'David Marshall Lang, The Wisdom of Balahvar: A Christian Legend of the Buddha (1957), with its postscript on the Kashmir shrine',
     'Edgar J. Goodspeed, Strange New Gospels (1931), chapter on Notovitch’s Unknown Life of Jesus Christ',
-    'F. Max Müller, “The Alleged Sojourn of Christ in India”, The Nineteenth Century 36 (1894)',
-    'J. Archibald Douglas, “The Chief Lama of Himis on the Alleged ‘Unknown Life of Christ’”, The Nineteenth Century 39 (1896)',
+    'F. Max Müller, “The Alleged Sojourn of Christ in India,” The Nineteenth Century 36 (1894)',
+    'J. Archibald Douglas, “The Chief Lama of Himis on the Alleged ‘Unknown Life of Christ,’” The Nineteenth Century 39 (1896)',
     'Per Beskow, Strange Tales about Jesus: A Survey of Unfamiliar Gospels (1983)',
-    'William D. Edwards, Wesley J. Gabel and Floyd E. Hosmer, “On the Physical Death of Jesus Christ”, Journal of the American Medical Association (21 March 1986)',
+    'William D. Edwards, Wesley J. Gabel and Floyd E. Hosmer, “On the Physical Death of Jesus Christ,” Journal of the American Medical Association (March 21, 1986)',
     'Gary R. Habermas and Michael R. Licona, The Case for the Resurrection of Jesus (2004)',
   ],
 };

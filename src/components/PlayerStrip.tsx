@@ -2,7 +2,7 @@ import { EdIcon } from 'editorial-ui';
 import { currentStreak, DAILY_GOAL, levelOf, LEVELS, useProgress, xpToday } from '../lib/progress';
 import ProgressBar from './ProgressBar';
 
-/** The learner's standing: level and points, the daily goal, and the run of days practised. */
+/** The learner's standing: level and points, the daily goal, and the run of days practiced. */
 export default function PlayerStrip() {
   const p = useProgress();
   const level = levelOf(p.xp);

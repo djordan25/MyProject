@@ -24,7 +24,7 @@ export const shiaOverview: Topic = {
         'Most Shia are Twelvers. They sum up their faith in five roots of religion (usul al-din): the oneness of God (tawhid), the justice of God (‘adl), prophethood (nubuwwa), the Imamate (imama) and the resurrection and judgment (ma‘ad). Sunnis share three of these. Divine justice as a separate root, and the Imamate, are distinctively Shia. Notice what this means. For a Twelver the Imamate is not a detail of early history. It is part of the foundation.',
         'For a Sunni an imam is usually the man who leads the prayers. For a Twelver the Imam is far more: a successor to the Prophet chosen by God, sinless and protected from error (ma‘sum), who guards the revelation and explains it. He brings no new scripture, because prophethood ended with Muhammad. Each Imam is named by the one before him.',
         'The twelve are Ali (died 661); his sons Hasan (died about 670) and Husayn (killed 680); Ali Zayn al-Abidin (died about 713); Muhammad al-Baqir (died about 733); Ja‘far al-Sadiq (died 765), from whom Twelver law is called Ja‘fari; Musa al-Kazim (died 799); Ali al-Rida (died 818), buried at Mashhad in Iran; Muhammad al-Jawad (died 835); Ali al-Hadi (died 868); Hasan al-Askari (died 874); and Muhammad al-Mahdi, the hidden Imam. Shia tradition holds that nearly all of them were killed or poisoned by the rulers of their day.',
-        'Shia Muslims call Muhammad’s family the People of the House (Ahl al-Bayt). Muhammad, Fatima and the twelve Imams together are “the Fourteen Infallibles”. The chief proof text is Quran 33:33, which says Allah wishes to purify the people of the household. Shia teachers connect it with a report, found even in Sahih Muslim, that Muhammad gathered Ali, Fatima, Hasan and Husayn under his cloak and recited that verse over them (Sahih Muslim 2424).',
+        'Shia Muslims call Muhammad’s family the People of the House (Ahl al-Bayt). Muhammad, Fatima and the twelve Imams together are “the Fourteen Infallibles.” The chief proof text is Quran 33:33, which says Allah wishes to purify the people of the household. Shia teachers connect it with a report, found even in Sahih Muslim, that Muhammad gathered Ali, Fatima, Hasan and Husayn under his cloak and recited that verse over them (Sahih Muslim 2424).',
       ],
       references: ['Quran 33:33', 'Sahih Muslim 2424'],
     },
@@ -33,7 +33,7 @@ export const shiaOverview: Topic = {
       keyLine: 'Twelvers believe the twelfth Imam was hidden by God, is still alive on earth unseen, and will return as the Mahdi.',
       body: [
         'The eleventh Imam, Hasan al-Askari, died in Samarra in Iraq in 874. Twelvers believe he left a young son, Muhammad, whom God hid from the caliph’s agents. For about seventy years the boy is said to have communicated with his followers through four deputies, one after another. This is the lesser occultation (874 to 941). When the fourth deputy, Ali ibn Muhammad al-Samarri, died in 941, no successor was named. The greater occultation began, and it continues today.',
-        'Twelvers believe this twelfth Imam is still alive on earth, unseen, now more than eleven centuries old. He is the Mahdi, “the rightly guided one”, also called al-Qa’im, “the one who will rise”, and the Imam of the Age. He will return to fill the earth with justice as it has been filled with oppression, and Jesus will come down and pray behind him. When Shia Muslims mention him they often add a prayer that God will hasten his appearing.',
+        'Twelvers believe this twelfth Imam is still alive on earth, unseen, now more than eleven centuries old. He is the Mahdi, “the rightly guided one,” also called al-Qa’im, “the one who will rise,” and the Imam of the Age. He will return to fill the earth with justice as it has been filled with oppression, and Jesus will come down and pray behind him. When Shia Muslims mention him they often add a prayer that God will hasten his appearing.',
         'Be accurate about the history. Not all the followers of the eleventh Imam accepted that he had a son. An early Shia writer, al-Nawbakhti, counted fourteen different factions after his death, and the eleventh Imam’s own brother Ja‘far claimed the Imamate for himself. The Twelver view prevailed, and the other groups died out. The next lesson asks what a hidden Imam means for the claim that mankind cannot do without an Imam.',
       ],
     },
@@ -42,9 +42,9 @@ export const shiaOverview: Topic = {
       keyLine: 'Because the Imam is hidden, ordinary believers follow a living jurist.',
       body: [
         'Twelvers accept the Quran and, beside it, reports from the Prophet and the Imams, since an Imam’s word carries the Prophet’s authority. The chief collections are the Four Books: al-Kafi by al-Kulayni (died about 941), Man La Yahduruhu al-Faqih by Ibn Babawayh, known as al-Shaykh al-Saduq (died 991), and Tahdhib al-Ahkam and al-Istibsar, both by al-Tusi (died 1067). Many Shia also treasure Nahj al-Balagha, a collection of sermons and letters attributed to Ali, compiled by al-Sharif al-Radi, who died in 1015. Unlike Sunnis with Bukhari, most Twelver scholars today do not call any of these books wholly sound. Each report is weighed on its own.',
-        'Because the Imam is hidden, ordinary believers follow a living jurist. The most senior are each called a marja‘ al-taqlid, a “source of emulation”, and are popularly known as grand ayatollahs. A believer chooses one, follows his rulings on practice, and usually pays through him the khums, a fifth of yearly surplus income. The great seminaries are at Najaf in Iraq and Qom in Iran. For many years one of the most widely followed has been Ayatollah Ali al-Sistani of Najaf.',
+        'Because the Imam is hidden, ordinary believers follow a living jurist. The most senior are each called a marja‘ al-taqlid, a “source of emulation,” and are popularly known as grand ayatollahs. A believer chooses one, follows his rulings on practice, and usually pays through him the khums, a fifth of yearly surplus income. The great seminaries are at Najaf in Iraq and Qom in Iran. For many years one of the most widely followed has been Ayatollah Ali al-Sistani of Najaf.',
         'This emulation covers law, not the roots of belief. Ayatollah Sistani’s own manual of rulings opens by saying that a Muslim’s belief in the fundamentals of religion must rest on his own insight, and that he may not follow anyone in them. Remember that when a friend says, “Ask my scholar.” Iran is a further case. Since the revolution of 1979, led by Ayatollah Khomeini, a senior cleric has ruled there as Supreme Leader under a doctrine called the guardianship of the jurist. Not all Shia scholars accept that doctrine. Al-Khoei of Najaf, the leading jurist of his day, did not. Never assume a Shia friend supports the government of Iran.',
-        'Devotion centres on the Imams. Each year on Ashura, the tenth day of the month of Muharram, Shia Muslims mourn Husayn with sermons, laments, weeping and processions. Forty days later, at Arba‘in, millions of pilgrims gather at his shrine at Karbala. Visiting the tombs of the Imams (ziyara) at Najaf, Karbala, Kazimayn and Samarra in Iraq and at Mashhad in Iran is a treasured act, and pilgrims ask the Imams to intercede for them with God. The lesson Karbala and the Cross takes this up.',
+        'Devotion centers on the Imams. Each year on Ashura, the tenth day of the month of Muharram, Shia Muslims mourn Husayn with sermons, laments, weeping and processions. Forty days later, at Arba‘in, millions of pilgrims gather at his shrine at Karbala. Visiting the tombs of the Imams (ziyara) at Najaf, Karbala, Kazimayn and Samarra in Iraq and at Mashhad in Iran is a treasured act, and pilgrims ask the Imams to intercede for them with God. The lesson Karbala and the Cross takes this up.',
       ],
     },
     {
@@ -63,7 +63,7 @@ export const shiaOverview: Topic = {
       body: [
         'The Pew study of 2009 estimated between 154 and 200 million Shia Muslims, more than a third of them in Iran, where 90 to 95 percent of Muslims are Shia. Shia are also the majority in Iraq (an estimated 65 to 70 percent of Muslims), Bahrain (65 to 75 percent) and Azerbaijan (65 to 75 percent). Pakistan and India each have many millions, and there are large communities in Yemen, Turkey, Afghanistan, Syria, Saudi Arabia and Kuwait. All such figures are estimates, since few countries count their people by sect.',
         'In Lebanon, Pew estimated that Shia are about half of the country’s Muslims, between one and two million people. Their heartlands are the south, the Bekaa valley in the east and the southern suburbs of Beirut. Two parties speak for most of the community: Amal, founded in 1975 by the cleric Musa al-Sadr, and Hezbollah, which formed with Iranian backing after the Israeli invasion of 1982. Lebanese Shia have also emigrated widely, to West Africa, the Americas and Australia. Do not assume that a Lebanese Shia supports either party.',
-        'In the West, Pew’s 2009 estimates were 200,000 to 400,000 Shia in the United States, 100,000 to 300,000 in the United Kingdom and 400,000 to 600,000 in Germany. Dearborn, Michigan, has long been a centre of Arab American life, and many Lebanese Shia live there. Elsewhere you will meet Iranians, Iraqis, Lebanese, Pakistanis and Afghans. Some are devout. Others, especially among those who left Iran, want nothing to do with the religion of the state they fled. Ask before you assume.',
+        'In the West, Pew’s 2009 estimates were 200,000 to 400,000 Shia in the United States, 100,000 to 300,000 in the United Kingdom and 400,000 to 600,000 in Germany. Dearborn, Michigan, has long been a center of Arab American life, and many Lebanese Shia live there. Elsewhere you will meet Iranians, Iraqis, Lebanese, Pakistanis and Afghans. Some are devout. Others, especially among those who left Iran, want nothing to do with the religion of the state they fled. Ask before you assume.',
       ],
     },
     {
@@ -191,7 +191,7 @@ export const shiaOverview: Topic = {
       objection: 'I am not a scholar. These are questions for the ayatollahs. I follow my marja‘, and he has studied for fifty years.',
       response:
         'I respect that, and I am not asking you to out-argue a scholar. But your own teachers draw a line here. You follow a marja‘ in the practice of the law. In the roots of religion you may not follow anyone. Ayatollah Sistani’s book of rulings opens by saying that a Muslim’s belief in the fundamentals must rest on his own insight. Whether God has spoken, through whom, and how you can stand before him are your questions. No one can answer them for you on the last day.',
-      keyPoints: ['Honour his respect for learning.', 'Twelver teaching forbids emulation in the roots of religion.', 'Each person must answer to God for himself.'],
+      keyPoints: ['Honor his respect for learning.', 'Twelver teaching forbids emulation in the roots of religion.', 'Each person must answer to God for himself.'],
       references: ['Quran 6:164', 'Quran 5:47', '1 Corinthians 15:3-7'],
       followUps: [
         {
@@ -206,7 +206,7 @@ export const shiaOverview: Topic = {
         },
         {
           reply: 'Then give me your questions and I will take them to my shaykh.',
-          answer: 'Please do, and tell me what he says. Here is one to take. The Quran tells the people of the Gospel to judge by it (Quran 5:47), and that Gospel says Jesus was crucified and rose. How do those fit together? And here is something to read while you wait: the Gospel of Luke. It is short, and it is about Jesus, whom you already honour.',
+          answer: 'Please do, and tell me what he says. Here is one to take. The Quran tells the people of the Gospel to judge by it (Quran 5:47), and that Gospel says Jesus was crucified and rose. How do those fit together? And here is something to read while you wait: the Gospel of Luke. It is short, and it is about Jesus, whom you already honor.',
           followUps: [
             {
               reply: 'He will tell me your Gospel was corrupted, so there is nothing worth reading.',
@@ -226,7 +226,7 @@ export const shiaOverview: Topic = {
       followUps: [
         {
           reply: 'The Quran says no bearer of burdens will bear the burden of another.',
-          answer: 'It does (Quran 6:164), and the Bible says something close: a son is not punished for his father’s sin (Ezekiel 18:20). Neither verse is about a sinless one who chooses to stand in for others. Your own tradition honours that kind of choice. You love Husayn because he gave his life when he could have saved it by bowing to Yazid. If giving yourself for others is noble in him, it cannot be unjust in Christ.',
+          answer: 'It does (Quran 6:164), and the Bible says something close: a son is not punished for his father’s sin (Ezekiel 18:20). Neither verse is about a sinless one who chooses to stand in for others. Your own tradition honors that kind of choice. You love Husayn because he gave his life when he could have saved it by bowing to Yazid. If giving yourself for others is noble in him, it cannot be unjust in Christ.',
           followUps: [
             {
               reply: 'Husayn died as a martyr and an example. He did not carry anyone’s sins.',
@@ -333,7 +333,7 @@ export const shiaOverview: Topic = {
         'A collection of reports from the Prophet and the twelve Imams',
       ],
       answer: 1,
-      explanation: 'The phrase means “source of emulation”. Such scholars are popularly called grand ayatollahs.',
+      explanation: 'The phrase means “source of emulation.” Such scholars are popularly called grand ayatollahs.',
     },
     {
       id: 'sho-q9',
@@ -395,7 +395,7 @@ export const shiaOverview: Topic = {
       question: 'Where are the heartlands of Lebanon’s Shia community?',
       options: [
         'Only the city of Beirut, with few Shia anywhere else in Lebanon',
-        'The Chouf mountains, Mount Lebanon and the centre of Beirut',
+        'The Chouf mountains, Mount Lebanon and the center of Beirut',
         'The south, the Bekaa valley and the southern suburbs of Beirut',
         'The north, the coast around Tripoli and the eastern suburbs of Beirut',
       ],
@@ -592,7 +592,7 @@ export const shiaOverview: Topic = {
         'The Aga Khan, the Mahdi and the Imam of the Age',
       ],
       answer: 1,
-      explanation: 'He is the Mahdi, “the rightly guided one”, also called al-Qa’im, “the one who will rise”, and the Imam of the Age.',
+      explanation: 'He is the Mahdi, “the rightly guided one,” also called al-Qa’im, “the one who will rise,” and the Imam of the Age.',
     },
     {
       id: 'sho-q31',
@@ -647,7 +647,7 @@ export const shiaOverview: Topic = {
       question: 'How do most Twelver scholars today regard the Four Books?',
       options: [
         'They call all four wholly sound, as Sunnis do with Bukhari',
-        'They set them aside in favour of the sermons of Ali',
+        'They set them aside in favor of the sermons of Ali',
         'They call al-Kafi wholly sound and weigh the other three',
         'They call none of them wholly sound and weigh each report',
       ],
@@ -682,7 +682,7 @@ export const shiaOverview: Topic = {
       id: 'sho-q38',
       question: 'What happens each year on Ashura?',
       options: [
-        'Millions of pilgrims gather at Mashhad to honour Ali al-Rida',
+        'Millions of pilgrims gather at Mashhad to honor Ali al-Rida',
         'Shia Muslims mourn Husayn with sermons, laments and processions',
         'Shia Muslims mark the start of the greater occultation',
         'Believers pay their khums through the marja‘ they follow',
@@ -803,7 +803,7 @@ export const shiaOverview: Topic = {
       question: 'What does the lesson say about the gospel when you speak with a Shia?',
       options: [
         'It should wait until the Imamate is settled',
-        'It should centre on Husayn, not on the cross',
+        'It should center on Husayn, not on the cross',
         'It does not change with the audience',
         'It should be argued first from Bukhari',
       ],

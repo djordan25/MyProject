@@ -7,7 +7,7 @@ The app shows this text in a popup when a citation is tapped. Run after adding o
     python3 scripts/build-passages.py
 
 Sources:
-  Bible  - Berean Standard Bible (public domain since 30 April 2023, berean.bible), text from the
+  Bible  - Berean Standard Bible (public domain since April 30, 2023, berean.bible), text from the
            npm package "@bible-help/get-bible-verses"
   Quran  - Sahih International English translation, npm package "quran-json"
   Hadith - sunnah.com English text and numbering, npm package "hadith" (SQLite database)

@@ -27,7 +27,7 @@ function pickVoice(): SpeechSynthesisVoice | null {
   if (voice !== undefined && voice !== null) return voice;
   const voices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'));
   const score = (v: SpeechSynthesisVoice) =>
-    (/natural|enhanced|premium|neural/i.test(v.name) ? 4 : 0) + (/en-gb|en-us/i.test(v.lang) ? 2 : 0) + (v.localService ? 1 : 0);
+    (/natural|enhanced|premium|neural/i.test(v.name) ? 4 : 0) + (/en[-_]us/i.test(v.lang) ? 2 : 0) + (v.localService ? 1 : 0);
   voice = voices.sort((a, b) => score(b) - score(a))[0] ?? null;
   return voice;
 }

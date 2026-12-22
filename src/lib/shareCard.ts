@@ -1,6 +1,6 @@
 import type { Objection } from '../content';
 
-/** Fixed light-theme colours, so a shared image looks the same whatever theme the sharer uses. */
+/** Fixed light-theme colors, so a shared image looks the same whatever theme the sharer uses. */
 const C = {
   bg: '#f7f5f0',
   surface: '#ffffff',
@@ -167,7 +167,7 @@ export async function renderShareCard(o: Objection, topic: string): Promise<Blob
 }
 
 /** Shares the image with the phone's share sheet, or downloads it where sharing files is not supported. */
-export async function shareCard(o: Objection, topic: string): Promise<'shared' | 'downloaded' | 'cancelled'> {
+export async function shareCard(o: Objection, topic: string): Promise<'shared' | 'downloaded' | 'canceled'> {
   const blob = await renderShareCard(o, topic);
   const name = `${o.id}.png`;
   const file = new File([blob], name, { type: 'image/png' });
@@ -176,7 +176,7 @@ export async function shareCard(o: Objection, topic: string): Promise<'shared' |
       await navigator.share({ files: [file], title: o.objection });
       return 'shared';
     } catch (e) {
-      if ((e as Error).name === 'AbortError') return 'cancelled';
+      if ((e as Error).name === 'AbortError') return 'canceled';
     }
   }
   const url = URL.createObjectURL(blob);

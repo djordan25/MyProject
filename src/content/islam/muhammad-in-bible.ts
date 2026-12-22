@@ -19,9 +19,9 @@ export const muhammadInBible: Topic = {
       heading: 'Deuteronomy 18:15-18: “a prophet like me”',
       keyLine: 'In Deuteronomy “brothers” means fellow Israelites, so the prophet like Moses comes from within Israel, and the apostles applied it to Jesus.',
       body: [
-        'Moses says: “The LORD your God will raise up for you a prophet like me from among your brothers” (Deuteronomy 18:15). The Hebrew reads more fully, “from your midst, from your brothers”. Muslims argue “brothers” means the Ishmaelites, Israel’s cousins.',
+        'Moses says: “The LORD your God will raise up for you a prophet like me from among your brothers” (Deuteronomy 18:15). The Hebrew reads more fully, “from your midst, from your brothers.” Muslims argue “brothers” means the Ishmaelites, Israel’s cousins.',
         'Context: the prophet comes from within Israel. In the same book, Israel’s king must come “from among your brothers; you are not to set over yourselves a foreigner who is not one of your brothers” (Deuteronomy 17:15). And the Levites “have no inheritance among their brothers” (Deuteronomy 18:2) — the other tribes of Israel. “Brothers” means fellow Israelites.',
-        'The prophet like Moses would be one whom the LORD knew “face to face”, and who did great signs and wonders (Deuteronomy 34:10-12). The Quran itself explains why such miraculous signs were withheld from Muhammad’s audience (Quran 17:59). Jesus performed signs and spoke what the Father gave him (John 12:49).',
+        'The prophet like Moses would be one whom the LORD knew “face to face,” and who did great signs and wonders (Deuteronomy 34:10-12). The Quran itself explains why such miraculous signs were withheld from Muhammad’s audience (Quran 17:59). Jesus performed signs and spoke what the Father gave him (John 12:49).',
         'The apostles applied this prophecy directly to Jesus (Acts 3:22-26).',
       ],
       references: ['Deuteronomy 18:15-18', 'Deuteronomy 17:15', 'Deuteronomy 18:2', 'Deuteronomy 34:10-12', 'Acts 3:22-26', 'John 12:49', 'Quran 17:59'],
@@ -39,10 +39,10 @@ export const muhammadInBible: Topic = {
     },
     {
       heading: 'Song of Songs 5:16: “machamaddim”',
-      keyLine: 'The Hebrew word machamaddim is an ordinary noun meaning “desirable things”, and similar sounds don’t make a prophecy.',
+      keyLine: 'The Hebrew word machamaddim is an ordinary noun meaning “desirable things,” and similar sounds don’t make a prophecy.',
       body: [
         'Some claim the Hebrew word machamaddim (“altogether lovely”) in Song of Songs 5:16 is Muhammad’s name.',
-        'The word is an ordinary Hebrew noun meaning “desirable things”, used elsewhere for precious objects (e.g. 1 Kings 20:6; Lamentations 1:10). It is plural, and in the passage it describes a bridegroom in a love poem. Similar sounds don’t make a prophecy — by that logic many unrelated words could be “prophecies”.',
+        'The word is an ordinary Hebrew noun meaning “desirable things,” used elsewhere for precious objects (e.g. 1 Kings 20:6; Lamentations 1:10). It is plural, and in the passage it describes a bridegroom in a love poem. Similar sounds don’t make a prophecy — by that logic many unrelated words could be “prophecies.”',
       ],
       references: ['Song of Songs 5:16', '1 Kings 20:6', 'Lamentations 1:10'],
     },
@@ -55,7 +55,7 @@ export const muhammadInBible: Topic = {
           followUps: [
             {
               reply: 'Deuteronomy itself calls the Edomites Israel’s brothers (Deuteronomy 2:4; 23:7). So the word reaches beyond Israel to Abraham’s other descendants, and Ishmael was Isaac’s brother.',
-              answer: 'You are right that Edom is called a brother there, and I grant it. But where Deuteronomy means Edom it says so, and it never calls the Ishmaelites Israel’s brothers. The promise itself is tied to Israel. The Hebrew of verse 15 says the prophet comes “from your midst, from your brothers”. And he is promised because Israel at Horeb begged not to hear God’s voice directly, so God undertook to speak to them through a prophet (Deuteronomy 18:16-18). A prophet who stands for Israel where the voice at Horeb stood is a prophet raised up in Israel.',
+              answer: 'You are right that Edom is called a brother there, and I grant it. But where Deuteronomy means Edom it says so, and it never calls the Ishmaelites Israel’s brothers. The promise itself is tied to Israel. The Hebrew of verse 15 says the prophet comes “from your midst, from your brothers.” And he is promised because Israel at Horeb begged not to hear God’s voice directly, so God undertook to speak to them through a prophet (Deuteronomy 18:16-18). A prophet who stands for Israel where the voice at Horeb stood is a prophet raised up in Israel.',
               followUps: [
                 {
                   reply: 'Deuteronomy 34:10 says no prophet like Moses ever arose in Israel. So the prophet like Moses had to come from outside Israel.',
@@ -72,7 +72,7 @@ export const muhammadInBible: Topic = {
           ],
         },
         {
-          reply: 'Christians say Jesus is God. Then he cannot be “a prophet like Moses”. Moses was a man and a servant of God.',
+          reply: 'Christians say Jesus is God. Then he cannot be “a prophet like Moses.” Moses was a man and a servant of God.',
           answer: 'Christians say Jesus is God the Son who became a man, and as a man he was a prophet. He called himself one (Mark 6:4; Luke 13:33), and the crowds said, “Truly this is the Prophet who is to come into the world” (John 6:14). Hebrews makes the very comparison you are asking about: Moses was faithful as a servant in God’s house, Christ as the Son over it (Hebrews 3:5-6). Being more than Moses does not make him less than a prophet like Moses.',
           followUps: [
             {
@@ -102,7 +102,7 @@ export const muhammadInBible: Topic = {
               answer: 'Finish what Jesus is saying. “He will glorify Me by taking from what is Mine and disclosing it to you. Everything that belongs to the Father is Mine” (John 16:14-15). The Advocate’s work is to glorify Jesus and to pass on what belongs to Jesus, who says that all the Father has is his. Muhammad taught that Jesus was only a messenger (Quran 4:171). And “you” means the men at the table, who could not yet bear more (John 16:12).',
               followUps: [
                 {
-                  reply: 'Jesus often spoke to later generations through his disciples. “You” can mean his followers in a later age, and Muhammad’s message is the one that abides for ever.',
+                  reply: 'Jesus often spoke to later generations through his disciples. “You” can mean his followers in a later age, and Muhammad’s message is the one that abides forever.',
                   answer: 'Jesus fixed the time himself. After he rose he told these same men, “Do not leave Jerusalem, but wait for the gift the Father promised… in a few days you will be baptized with the Holy Spirit” (Acts 1:4-5). About ten days later it happened (Acts 2:1-4), and Peter told the crowd that Jesus had “received from the Father the promised Holy Spirit and has poured out what you now see and hear” (Acts 2:33). A promise due in a few days in Jerusalem was not kept six centuries later in Arabia.',
                   followUps: [
                     {
@@ -132,24 +132,24 @@ export const muhammadInBible: Topic = {
         { reply: 'The Greek was changed after Muhammad appeared.', answer: 'Manuscripts of John copied centuries before Muhammad was born already read parakletos. Nobody could alter a text hundreds of years before the reason to alter it existed.',
           followUps: [
             {
-              reply: 'Jesus spoke Aramaic, not Greek. The word he used meant “the praised one”, and the Greek translators garbled it. One of the earliest Muslim biographers, Ibn Ishaq, already found Muhammad in John’s Gospel.',
-              answer: 'Ibn Ishaq is worth reading here, because he supports the Greek text we have. Writing in the eighth century, he quotes John 15:23 onwards from a Syriac version. He says that the Munahhemana in Syriac is Muhammad, and that “in Greek he is the paraclete”. So the earliest known Muslim use of the passage pairs the Greek word with an Aramaic word for a comforter, which fits parakletos and not periklytos. His translator, Alfred Guillaume, notes that the Syriac word here means one who comforts. And in Guillaume’s translation the passage still names the spirit of truth alongside this Comforter, as coming from the Lord’s presence.',
+              reply: 'Jesus spoke Aramaic, not Greek. The word he used meant “the praised one,” and the Greek translators garbled it. One of the earliest Muslim biographers, Ibn Ishaq, already found Muhammad in John’s Gospel.',
+              answer: 'Ibn Ishaq is worth reading here, because he supports the Greek text we have. Writing in the eighth century, he quotes John 15:23 onward from a Syriac version. He says that the Munahhemana in Syriac is Muhammad, and that “in Greek he is the paraclete.” So the earliest known Muslim use of the passage pairs the Greek word with an Aramaic word for a comforter, which fits parakletos and not periklytos. His translator, Alfred Guillaume, notes that the Syriac word here means one who comforts. And in Guillaume’s translation the passage still names the spirit of truth alongside this Comforter, as coming from the Lord’s presence.',
               followUps: [
                 {
                   reply: 'Then take the word as it stands. A comforter and advocate who comes after Jesus with a message for the world is a fair description of Muhammad.',
-                  answer: 'A title can be borrowed. The description cannot. This Advocate is unseen by the world, lives in the disciples and stays with them for ever (John 14:16-17). He is sent by Jesus himself: “I will send Him to you” (John 16:7). Muslims do not believe that Jesus sent Muhammad. And Jesus says who he is: “the Advocate, the Holy Spirit” (John 14:26).',
+                  answer: 'A title can be borrowed. The description cannot. This Advocate is unseen by the world, lives in the disciples and stays with them forever (John 14:16-17). He is sent by Jesus himself: “I will send Him to you” (John 16:7). Muslims do not believe that Jesus sent Muhammad. And Jesus says who he is: “the Advocate, the Holy Spirit” (John 14:26).',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'Leave the Greek. Muhammad is named in the Hebrew of Song of Songs 5:16, where the word is “Muhammadim”. The ending -im is a plural of respect, as in Elohim.',
+          reply: 'Leave the Greek. Muhammad is named in the Hebrew of Song of Songs 5:16, where the word is “Muhammadim.” The ending -im is a plural of respect, as in Elohim.',
           answer: 'The word is machamaddim, the plural of machmad, an ordinary Hebrew noun for something desirable or precious. It is not a name. The same noun is used for the valuables Ben-hadad’s men will carry off (1 Kings 20:6), for Jerusalem’s plundered treasures (Lamentations 1:10) and for Ezekiel’s wife, “the desire of your eyes” (Ezekiel 24:16). If it is Muhammad’s name in one place, it is his name in the others. In the Song a woman is praising her lover’s body from his head to his legs, and ends by saying he is altogether lovely (Song of Songs 5:10-16). The word stands beside a matching plural for sweetness in the same line, so it is not a plural of respect.',
           followUps: [
             {
               reply: 'Names have meanings, and this root is his. Haggai 2:7 uses it again: the “desire of all nations” shall come. That is Ahmad.',
-              answer: 'Sharing three root letters is not a prophecy. The same Hebrew root gives the verb in “You shall not covet” (Exodus 20:17). In Haggai the verb “come” is plural in Hebrew, so the sense is desirable things. That is why modern versions read “they will come with all their treasures”, and the next verse says, “The silver is Mine, and the gold is Mine” (Haggai 2:7-8). The promise is that God will fill “this house” with glory, meaning the temple in Jerusalem that was being rebuilt in Haggai’s day. That temple was destroyed in AD 70, five centuries before Muhammad was born.',
+              answer: 'Sharing three root letters is not a prophecy. The same Hebrew root gives the verb in “You shall not covet” (Exodus 20:17). In Haggai the verb “come” is plural in Hebrew, so the sense is desirable things. That is why modern versions read “they will come with all their treasures,” and the next verse says, “The silver is Mine, and the gold is Mine” (Haggai 2:7-8). The promise is that God will fill “this house” with glory, meaning the temple in Jerusalem that was being rebuilt in Haggai’s day. That temple was destroyed in AD 70, five centuries before Muhammad was born.',
             },
           ],
         },
@@ -166,7 +166,7 @@ export const muhammadInBible: Topic = {
         { reply: 'The servant brings a law to the coastlands. That is the Sharia.', answer: 'The law the coastlands wait for belongs to a servant who does not raise his voice in the streets and will not break a bruised reed (Isaiah 42:2-4). Matthew quotes the passage through to its last line, about the nations putting their hope in him, and says it was fulfilled in Jesus (Matthew 12:15-21). And the same servant goes on to be cut off for the sins of others (Isaiah 53:8), which Islam denies of Jesus and never claims for Muhammad.',
           followUps: [
             {
-              reply: 'Read on. A new song rises from the desert, from the villages of Kedar and the people of Sela, which is Mount Sal in Medina. Then the LORD goes out like a warrior and the idol-worshippers are put to shame (Isaiah 42:10-17). That is Arabia under Muhammad. Jesus never set foot there.',
+              reply: 'Read on. A new song rises from the desert, from the villages of Kedar and the people of Sela, which is Mount Sal in Medina. Then the LORD goes out like a warrior and the idol-worshipers are put to shame (Isaiah 42:10-17). That is Arabia under Muhammad. Jesus never set foot there.',
               answer: 'The song is called for from the ends of the earth: the sea, the islands, the desert, Kedar and Sela together (Isaiah 42:10-12). Kedar is one voice in a worldwide choir. Sela is the Hebrew word for rock, and in the Old Testament it is a place in Edom (2 Kings 14:7). The warrior of verse 13 is the LORD himself, not the servant, who does not raise his voice. And Arabs did join the song through Jesus. They were in the crowd at Pentecost (Acts 2:11), and there were Arab Christians long before Islam.',
               followUps: [
                 {
@@ -183,7 +183,7 @@ export const muhammadInBible: Topic = {
           followUps: [
             {
               reply: 'Genesis says Ishmael lived in the Wilderness of Paran (Genesis 21:21). Ishmael settled in Mecca, so Paran is Mecca.',
-              answer: 'Genesis puts that Paran towards Egypt. The same verse says his mother found him a wife from Egypt, and Ishmael’s descendants settled “from Havilah to Shur, which is near the border of Egypt” (Genesis 25:18). Israel reached Paran soon after leaving Sinai and sent the spies into Canaan from there (Numbers 13:26). That is the desert south of Canaan. Mecca lies many hundreds of miles further south, and nothing in the Bible places Ishmael there. That link comes from Islamic tradition.',
+              answer: 'Genesis puts that Paran toward Egypt. The same verse says his mother found him a wife from Egypt, and Ishmael’s descendants settled “from Havilah to Shur, which is near the border of Egypt” (Genesis 25:18). Israel reached Paran soon after leaving Sinai and sent the spies into Canaan from there (Numbers 13:26). That is the desert south of Canaan. Mecca lies many hundreds of miles further south, and nothing in the Bible places Ishmael there. That link comes from Islamic tradition.',
             },
           ],
         },
@@ -206,7 +206,7 @@ export const muhammadInBible: Topic = {
         'Deuteronomy 18:22',
       ],
       answer: 2,
-      explanation: 'The king must be “from among your brothers… not a foreigner”.',
+      explanation: 'The king must be “from among your brothers… not a foreigner.”',
     },
     {
       id: 'mb-q2',
@@ -314,7 +314,7 @@ export const muhammadInBible: Topic = {
         'Machmad',
       ],
       answer: 1,
-      explanation: 'He writes that “in Greek he is the paraclete”. He pairs it with an Aramaic word for a comforter, which fits parakletos.',
+      explanation: 'He writes that “in Greek he is the paraclete.” He pairs it with an Aramaic word for a comforter, which fits parakletos.',
     },
     {
       id: 'mb-q11',
@@ -347,7 +347,7 @@ export const muhammadInBible: Topic = {
         'A personal name of a man, found only in this one verse',
         'The plural of an ordinary noun for something desirable or precious',
         'A title that the later prophets used again and again for the coming Messiah',
-        'A plural of respect, like Elohim, honouring one man',
+        'A plural of respect, like Elohim, honoring one man',
       ],
       answer: 1,
       explanation: 'The same noun is used for plundered valuables (1 Kings 20:6) and for Ezekiel’s wife, “the desire of your eyes” (Ezekiel 24:16).',
@@ -422,7 +422,7 @@ export const muhammadInBible: Topic = {
         'Machmad',
       ],
       answer: 1,
-      explanation: 'Quran 61:6 has Jesus bring “good tidings of a messenger to come after me, whose name is Ahmad”.',
+      explanation: 'Quran 61:6 has Jesus bring “good tidings of a messenger to come after me, whose name is Ahmad.”',
     },
     {
       id: 'mb-q20',
@@ -458,7 +458,7 @@ export const muhammadInBible: Topic = {
         '“from a people without a scripture”',
       ],
       answer: 0,
-      explanation: 'The Hebrew reads more fully, “from your midst, from your brothers”, which ties the prophet to Israel.',
+      explanation: 'The Hebrew reads more fully, “from your midst, from your brothers,” which ties the prophet to Israel.',
     },
     {
       id: 'mb-q23',
@@ -590,7 +590,7 @@ export const muhammadInBible: Topic = {
         'The name of the LORD, written in Hebrew as YHWH',
       ],
       answer: 3,
-      explanation: 'The passage gives the name: “the name of the LORD”, the covenant name revealed to Moses and written as YHWH. That name never appears in the Quran.',
+      explanation: 'The passage gives the name: “the name of the LORD,” the covenant name revealed to Moses and written as YHWH. That name never appears in the Quran.',
     },
     {
       id: 'mb-q34',
@@ -686,7 +686,7 @@ export const muhammadInBible: Topic = {
         'Because by that logic many unrelated words could be prophecies',
       ],
       answer: 3,
-      explanation: 'Similar sounds don’t make a prophecy. By that logic many unrelated words could be “prophecies”.',
+      explanation: 'Similar sounds don’t make a prophecy. By that logic many unrelated words could be “prophecies.”',
     },
     {
       id: 'mb-q42',
@@ -714,7 +714,7 @@ export const muhammadInBible: Topic = {
     },
     {
       id: 'mb-q44',
-      question: 'A Muslim says Haggai 2:7, “the desire of all nations”, refers to Ahmad. What does the lesson reply?',
+      question: 'A Muslim says Haggai 2:7, “the desire of all nations,” refers to Ahmad. What does the lesson reply?',
       options: [
         'Haggai 2:7 does not appear in the Hebrew text of Haggai at all',
         'The verb “come” is plural, so it means desirable things',
@@ -854,7 +854,7 @@ export const muhammadInBible: Topic = {
         'In Seir, which is the land of the Edomites',
       ],
       answer: 0,
-      explanation: 'Genesis puts them “from Havilah to Shur, which is near the border of Egypt”. Nothing in the Bible places Ishmael at Mecca; that link comes from Islamic tradition.',
+      explanation: 'Genesis puts them “from Havilah to Shur, which is near the border of Egypt.” Nothing in the Bible places Ishmael at Mecca; that link comes from Islamic tradition.',
     },
   ],
 };

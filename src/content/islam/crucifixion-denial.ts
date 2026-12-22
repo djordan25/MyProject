@@ -21,8 +21,8 @@ export const crucifixionDenial: Topic = {
       body: [
         'The Old Testament foretold a suffering, pierced, dying servant (Psalm 22:16-18; Isaiah 53:5-12; Zechariah 12:10).',
         'Jesus repeatedly predicted his own death and resurrection (Mark 8:31; 9:31; 10:33-34). If he was not crucified, Jesus was a false prophet on this point.',
-        'Every main New Testament witness — the four Gospels, Acts, Paul, Peter, Hebrews, Revelation — affirms his death. Paul passes on a creed he had “received”, that “Christ died for our sins” (1 Corinthians 15:3).',
-        'The crucifixion is the centre of the Christian message, not a detail (1 Corinthians 2:2; Galatians 6:14).',
+        'Every main New Testament witness — the four Gospels, Acts, Paul, Peter, Hebrews, Revelation — affirms his death. Paul passes on a creed he had “received,” that “Christ died for our sins” (1 Corinthians 15:3).',
+        'The crucifixion is the center of the Christian message, not a detail (1 Corinthians 2:2; Galatians 6:14).',
       ],
       references: ['Psalm 22:16-18', 'Isaiah 53:5-12', 'Mark 8:31', 'Mark 10:33-34', '1 Corinthians 15:3-4', '1 Corinthians 2:2'],
     },
@@ -53,8 +53,8 @@ export const crucifixionDenial: Topic = {
       id: 'cd-1',
       followUps: [
         {
-          reply: 'Allah honoured Jesus by raising him up alive. That is the greater honour.',
-          answer: 'The Bible agrees that God honoured Jesus by raising him, but after his death, not in place of it (Philippians 2:8-9). And the Quran itself says messengers were killed (Quran 2:87), so death is no dishonour to a messenger of God.',
+          reply: 'Allah honored Jesus by raising him up alive. That is the greater honor.',
+          answer: 'The Bible agrees that God honored Jesus by raising him, but after his death, not in place of it (Philippians 2:8-9). And the Quran itself says messengers were killed (Quran 2:87), so death is no dishonor to a messenger of God.',
           followUps: [
             {
               reply: 'Those were lesser prophets. Jesus was one of the greatest messengers, and Allah has promised, “I will surely overcome, I and My messengers.”',
@@ -62,7 +62,7 @@ export const crucifixionDenial: Topic = {
               followUps: [
                 {
                   reply: 'To die on a cross is to die under God’s curse. Your own Bible says so (Deuteronomy 21:23). How can the Messiah be cursed by God?',
-                  answer: 'Paul quotes that very verse to explain the cross: “Christ redeemed us from the curse of the law by becoming a curse for us” (Galatians 3:13). The curse was ours, and he took it by choice. Isaiah foresaw both how it would look and what it was: “we considered Him stricken by God”, but “He was pierced for our transgressions” (Isaiah 53:4-5). The shame of the cross does not embarrass the gospel. It is the gospel.',
+                  answer: 'Paul quotes that very verse to explain the cross: “Christ redeemed us from the curse of the law by becoming a curse for us” (Galatians 3:13). The curse was ours, and he took it by choice. Isaiah foresaw both how it would look and what it was: “we considered Him stricken by God,” but “He was pierced for our transgressions” (Isaiah 53:4-5). The shame of the cross does not embarrass the gospel. It is the gospel.',
                   followUps: [
                     {
                       reply: 'No soul bears the burden of another (Quran 6:164). To punish an innocent man for the guilty is injustice, not mercy.',
@@ -80,7 +80,7 @@ export const crucifixionDenial: Topic = {
           followUps: [
             {
               reply: 'That verb can also mean taking someone in sleep, or taking him whole, body and soul. Ibn Kathir explains Quran 3:55 as sleep.',
-              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death”. But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death, and the commentators move away from it because Quran 4:157 seems to require it. And if the word does mean death, your reading has to reverse the verse. It says “take” and then “raise”. You need “raise” now and “take” thousands of years later.',
+              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death.” But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death, and the commentators move away from it because Quran 4:157 seems to require it. And if the word does mean death, your reading has to reverse the verse. It says “take” and then “raise.” You need “raise” now and “take” thousands of years later.',
             },
           ],
         },
@@ -100,7 +100,7 @@ export const crucifixionDenial: Topic = {
           followUps: [
             {
               reply: 'Allah deceived no believer. He outplanned the men who came to kill Jesus. Ibn Kathir reports that Jesus told his disciples beforehand, and one of them volunteered to take his likeness.',
-              answer: 'Ibn Kathir does give that report, from Ibn Abbas. Read it to the end. It says that afterwards the followers of Jesus split into three groups, that the two who called him God or the Son of God killed the group who called him God’s servant, and that Islam stayed hidden until Allah sent Muhammad. So on this account the truth about Jesus vanished for six hundred years while the error filled the world. That is the result I am asking you to explain. And no source from the first century, Christian, Jewish or Roman, knows of followers of Jesus who said he was not crucified.',
+              answer: 'Ibn Kathir does give that report, from Ibn Abbas. Read it to the end. It says that afterward the followers of Jesus split into three groups, that the two who called him God or the Son of God killed the group who called him God’s servant, and that Islam stayed hidden until Allah sent Muhammad. So on this account the truth about Jesus vanished for six hundred years while the error filled the world. That is the result I am asking you to explain. And no source from the first century, Christian, Jewish or Roman, knows of followers of Jesus who said he was not crucified.',
               followUps: [
                 {
                   reply: 'That is how Quran 61:14 came true. The real believers in Jesus became dominant when Islam came.',
@@ -130,7 +130,7 @@ export const crucifixionDenial: Topic = {
       objection: 'Someone else — maybe Judas — was made to look like Jesus and crucified instead.',
       response:
         'Think about what that means. God would have deceived Mary, the apostles and everyone present, and then let the deception spread into the world’s largest religion for 600 years before correcting it. And the substitute presumably let himself be crucified without ever saying, “I’m not Jesus!” Every eyewitness source says it was Jesus. One verse written six centuries later can’t overturn that.',
-      keyPoints: ['Makes God the author of Christianity’s “error”.', 'No first-century source supports it.', 'Substitute theory appears nowhere in the Quran by name.'],
+      keyPoints: ['Makes God the author of Christianity’s “error.”', 'No first-century source supports it.', 'Substitute theory appears nowhere in the Quran by name.'],
       references: ['Quran 4:157', 'Quran 3:54', 'John 19:25-27', 'John 19:35'],
     },
     {
@@ -160,7 +160,7 @@ export const crucifixionDenial: Topic = {
       objection: 'Jesus prayed to be saved from death, and God answers prayers — so he wasn’t crucified.',
       response:
         'In Gethsemane Jesus prayed, “not My will, but Yours be done” (Luke 22:42). He submitted to the Father’s will. Hebrews 5:7 says he was heard — he was saved out of death, by resurrection, not from dying. In fact, at his arrest he said, “Shall I not drink the cup the Father has given Me?” (John 18:11).',
-      keyPoints: ['His prayer was submission: “not my will”.', 'Saved out of death through resurrection.', 'John 18:11 — he accepted the cup.'],
+      keyPoints: ['His prayer was submission: “not my will.”', 'Saved out of death through resurrection.', 'John 18:11 — he accepted the cup.'],
       references: ['Luke 22:42', 'Hebrews 5:7', 'John 18:11'],
     },
     {
@@ -178,14 +178,14 @@ export const crucifixionDenial: Topic = {
         },
         {
           reply: 'Jesus himself gave the sign of Jonah. Jonah was alive inside the fish, so Jesus must have been alive inside the tomb.',
-          answer: 'The comparison Jesus draws is the three days: as Jonah was in the fish, so the Son of Man would be “in the heart of the earth” (Matthew 12:40). In the same Gospel he says in plain words that he must be killed and on the third day be raised (Matthew 16:21; 17:22-23). One figure of speech cannot cancel several plain statements. And Jonah’s own prayer speaks of crying out “from the belly of Sheol”, the place of the dead (Jonah 2:2).',
+          answer: 'The comparison Jesus draws is the three days: as Jonah was in the fish, so the Son of Man would be “in the heart of the earth” (Matthew 12:40). In the same Gospel he says in plain words that he must be killed and on the third day be raised (Matthew 16:21; 17:22-23). One figure of speech cannot cancel several plain statements. And Jonah’s own prayer speaks of crying out “from the belly of Sheol,” the place of the dead (Jonah 2:2).',
           followUps: [
             {
               reply: 'Pilate was amazed that he was dead so soon, because crucifixion took days. His legs were not broken, and blood flowed from his side, which shows that his heart was still beating.',
-              answer: 'Pilate’s surprise is the reason he sent for the centurion and had the death confirmed before he released the body (Mark 15:44-45). Jesus had already been flogged (Mark 15:15), which explains how quickly he died. The soldiers left his legs alone because they “saw that He was already dead”, and one of them drove a spear into his side to be certain (John 19:33-34). These men were executioners, and the one who watched says his testimony is true (John 19:35). The details you cite are evidence that he died.',
+              answer: 'Pilate’s surprise is the reason he sent for the centurion and had the death confirmed before he released the body (Mark 15:44-45). Jesus had already been flogged (Mark 15:15), which explains how quickly he died. The soldiers left his legs alone because they “saw that He was already dead,” and one of them drove a spear into his side to be certain (John 19:33-34). These men were executioners, and the one who watched says his testimony is true (John 19:35). The details you cite are evidence that he died.',
               followUps: [
                 {
-                  reply: 'Afterwards he ate, showed his wounds and said that a spirit does not have flesh and bones. That is a living man who never died, keeping out of sight of his enemies.',
+                  reply: 'Afterward he ate, showed his wounds and said that a spirit does not have flesh and bones. That is a living man who never died, keeping out of sight of his enemies.',
                   answer: 'He was showing that he had risen in his body and was not a ghost (Luke 24:39). That is what resurrection means. A man who had barely survived flogging, crucifixion and a spear wound would need weeks of nursing. He would not walk the road to Emmaus that same day (Luke 24:13-15), and he would not convince anyone that he had conquered death. Yet that is what his followers at once proclaimed: God raised him, “because it was impossible for Him to be held” by death (Acts 2:24).',
                 },
               ],
@@ -488,13 +488,13 @@ export const crucifixionDenial: Topic = {
       id: 'cd-q25',
       question: 'How does the lesson describe the place of the crucifixion in the Christian message?',
       options: [
-        'An important detail, but not the centre',
+        'An important detail, but not the center',
         'One theme among many of equal weight',
         'A later addition made by Paul',
-        'The centre of the message, not a detail',
+        'The center of the message, not a detail',
       ],
       answer: 3,
-      explanation: 'The crucifixion is the centre of the Christian message, not a detail (1 Corinthians 2:2; Galatians 6:14).',
+      explanation: 'The crucifixion is the center of the Christian message, not a detail (1 Corinthians 2:2; Galatians 6:14).',
     },
     {
       id: 'cd-q26',
@@ -594,15 +594,15 @@ export const crucifixionDenial: Topic = {
     },
     {
       id: 'cd-q34',
-      question: 'A Muslim says, “Allah honoured Jesus by raising him up alive; that is the greater honour.” Which reply follows the lesson?',
+      question: 'A Muslim says, “Allah honored Jesus by raising him up alive; that is the greater honor.” Which reply follows the lesson?',
       options: [
         '“God raised him, but after his death, not in place of it.”',
-        '“God never honoured Jesus in any special way.”',
+        '“God never honored Jesus in any special way.”',
         '“Jesus was never raised at all; he simply died and stayed dead.”',
-        '“Being raised is no honour for a messenger of God.”',
+        '“Being raised is no honor for a messenger of God.”',
       ],
       answer: 0,
-      explanation: 'The Bible agrees that God honoured Jesus by raising him, but after his death (Philippians 2:8-9). The Quran itself says messengers were killed, so death is no dishonour.',
+      explanation: 'The Bible agrees that God honored Jesus by raising him, but after his death (Philippians 2:8-9). The Quran itself says messengers were killed, so death is no dishonor.',
     },
     {
       id: 'cd-q35',

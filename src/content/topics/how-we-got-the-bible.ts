@@ -18,12 +18,12 @@ export const howWeGotTheBible: Topic = {
     },
     {
       heading: 'Who decided which books belong?',
-      keyLine: 'The churches did not grant these books authority; they recognised the authority the books already had.',
+      keyLine: 'The churches did not grant these books authority; they recognized the authority the books already had.',
       body: [
         'A popular claim says the emperor Constantine, or the Council of Nicaea in AD 325, chose the books of the Bible. This is false. Nicaea met to answer the teaching of Arius about the deity of Christ; it made no decision about which books belong in the Bible.',
-        'The core of the New Testament was recognised long before. Within the New Testament itself, Peter speaks of Paul’s letters alongside “the rest of the Scriptures” (2 Peter 3:15-16), and Paul quotes a saying of Jesus found in Luke as Scripture: “The worker is worthy of his wages” (1 Timothy 5:18; see Luke 10:7).',
+        'The core of the New Testament was recognized long before. Within the New Testament itself, Peter speaks of Paul’s letters alongside “the rest of the Scriptures” (2 Peter 3:15-16), and Paul quotes a saying of Jesus found in Luke as Scripture: “The worker is worthy of his wages” (1 Timothy 5:18; see Luke 10:7).',
         'Around AD 180, Irenaeus wrote that there are four Gospels and only four: Matthew, Mark, Luke and John. A list usually dated to the late second century (the Muratorian fragment) already names most of the New Testament books. In AD 367 Athanasius listed exactly the 27 books we have today.',
-        'The churches did not grant these books authority; they recognised the authority the books already had. They asked: does it come from an apostle or an apostle’s companion? Has it been used by churches everywhere from the beginning? Does it agree with the teaching handed down from the apostles?',
+        'The churches did not grant these books authority; they recognized the authority the books already had. They asked: does it come from an apostle or an apostle’s companion? Has it been used by churches everywhere from the beginning? Does it agree with the teaching handed down from the apostles?',
       ],
       references: ['2 Peter 3:15-16', '1 Timothy 5:18', 'Luke 10:7', 'Galatians 1:8'],
     },
@@ -66,11 +66,11 @@ export const howWeGotTheBible: Topic = {
       followUps: [
         {
           reply: 'But the church still picked the books it liked.',
-          answer: 'The books were recognised because of where they came from, not because they were convenient. They include plenty that embarrasses the church’s first leaders, such as Peter denying Jesus (Mark 14:66-72).',
+          answer: 'The books were recognized because of where they came from, not because they were convenient. They include plenty that embarrasses the church’s first leaders, such as Peter denying Jesus (Mark 14:66-72).',
           followUps: [
             {
               reply: 'The winners write the history. One party won, called itself orthodox, and its books became the Bible. Other Christians, such as the Gnostics, had scriptures of their own.',
-              answer: 'There were rival groups, and that much is true. But “winners” suggests power, and in the second and third centuries, when the four Gospels and Paul’s letters came to be recognised everywhere, the church had none. It was an illegal minority that was persecuted from time to time and could suppress nobody. What settled the matter was a historical question anyone could ask: which books go back to the apostles and their circle? The Gnostic books fail on their dates, not on politics. Even Marcion, whose list of around AD 140 is the earliest we know of, built it from an edited Luke and ten letters of Paul, books that were already in use.',
+              answer: 'There were rival groups, and that much is true. But “winners” suggests power, and in the second and third centuries, when the four Gospels and Paul’s letters came to be recognized everywhere, the church had none. It was an illegal minority that was persecuted from time to time and could suppress nobody. What settled the matter was a historical question anyone could ask: which books go back to the apostles and their circle? The Gnostic books fail on their dates, not on politics. Even Marcion, whose list of around AD 140 is the earliest we know of, built it from an edited Luke and ten letters of Paul, books that were already in use.',
               followUps: [
                 {
                   reply: 'Even so, the list was not settled until the late fourth century. For three hundred years Christians did not know what their Bible was.',
@@ -78,7 +78,7 @@ export const howWeGotTheBible: Topic = {
                   followUps: [
                     {
                       reply: 'So fallible men drew up the list. How do you know they got it right?',
-                      answer: 'In principle they could have erred, and I do not claim that any council is infallible. My confidence rests on things you can check. The tests they applied were historical, and the books they recognised are, with very few exceptions, the earliest we have. No excluded book has a better claim, which you can judge by reading the Gospel of Thomas or the Gospel of Peter. As a Christian I also believe that the God who gave the books saw to it that his people knew them: “My sheep listen to My voice” (John 10:27). But the list stands as history without that.',
+                      answer: 'In principle they could have erred, and I do not claim that any council is infallible. My confidence rests on things you can check. The tests they applied were historical, and the books they recognized are, with very few exceptions, the earliest we have. No excluded book has a better claim, which you can judge by reading the Gospel of Thomas or the Gospel of Peter. As a Christian I also believe that the God who gave the books saw to it that his people knew them: “My sheep listen to My voice” (John 10:27). But the list stands as history without that.',
                     },
                   ],
                 },
@@ -101,7 +101,7 @@ export const howWeGotTheBible: Topic = {
           followUps: [
             {
               reply: 'It has no cross or resurrection because it is the more original. Jesus was first remembered as a teacher of wisdom, and the dying and rising came later.',
-              answer: 'The dates run the other way. The earliest Christian documents we have are Paul’s letters, from the 50s, and they are centred on the cross and the resurrection. The summary he quotes was handed to him within a few years of the events (1 Corinthians 15:3-5). No stage of Christianity that we can document comes before that message. Thomas, on the other hand, seems to know sayings in the edited form that Matthew and Luke gave them, which places it after them. Simon Gathercole and Mark Goodacre each argued this in detail in books published in 2012.',
+              answer: 'The dates run the other way. The earliest Christian documents we have are Paul’s letters, from the 50s, and they are centered on the cross and the resurrection. The summary he quotes was handed to him within a few years of the events (1 Corinthians 15:3-5). No stage of Christianity that we can document comes before that message. Thomas, on the other hand, seems to know sayings in the edited form that Matthew and Luke gave them, which places it after them. Simon Gathercole and Mark Goodacre each argued this in detail in books published in 2012.',
             },
           ],
         },
@@ -111,7 +111,7 @@ export const howWeGotTheBible: Topic = {
           followUps: [
             {
               reply: 'The Gnostic gospels were buried at Nag Hammadi because the church was destroying them. That is suppression.',
-              answer: 'By the late fourth century, when those books were probably buried, bishops had power and used it, and I do not defend every use of it. But by then the books had been rejected for two hundred years, in open argument, by a church that could not destroy anything. Irenaeus answers them by describing and quoting them. And read them. The Gospel of Thomas ends with Jesus saying that Mary must be made male to enter the kingdom, and in the Gospel of Judas he laughs at the disciples’ prayer of thanksgiving over bread and calls the one they pray to “your god”. These are not lost history but another religion using the name of Jesus.',
+              answer: 'By the late fourth century, when those books were probably buried, bishops had power and used it, and I do not defend every use of it. But by then the books had been rejected for two hundred years, in open argument, by a church that could not destroy anything. Irenaeus answers them by describing and quoting them. And read them. The Gospel of Thomas ends with Jesus saying that Mary must be made male to enter the kingdom, and in the Gospel of Judas he laughs at the disciples’ prayer of thanksgiving over bread and calls the one they pray to “your god.” These are not lost history but another religion using the name of Jesus.',
             },
           ],
         },
@@ -131,7 +131,7 @@ export const howWeGotTheBible: Topic = {
           followUps: [
             {
               reply: 'Then for centuries Christians read verses that were not original. How do you know your Bible will not be corrected again?',
-              answer: 'It may be, in small ways, and that is no scandal. Keep the scale in view. Counting the two long passages in Mark and John, the verses in question come to a few dozen out of nearly eight thousand in the New Testament. And the trend of discovery has been towards confirmation. The papyri found in the twentieth century are centuries older than anything the King James translators had, and they did not produce a different New Testament. They showed that the text in our hands is substantially the one read around AD 200.',
+              answer: 'It may be, in small ways, and that is no scandal. Keep the scale in view. Counting the two long passages in Mark and John, the verses in question come to a few dozen out of nearly eight thousand in the New Testament. And the trend of discovery has been toward confirmation. The papyri found in the twentieth century are centuries older than anything the King James translators had, and they did not produce a different New Testament. They showed that the text in our hands is substantially the one read around AD 200.',
               followUps: [
                 {
                   reply: 'Translations differ on things that matter. Isaiah 7:14 says “virgin” in some Bibles and “young woman” in others.',
@@ -142,8 +142,8 @@ export const howWeGotTheBible: Topic = {
           ],
         },
         {
-          reply: 'Some versions are altered to fit a doctrine. The Jehovah’s Witnesses’ Bible says “the Word was a god”.',
-          answer: 'It does, which is why I said mainstream translations. The New World Translation is produced by one organisation and follows its teaching, and its wording of John 1:1 is rejected by the great majority of Greek scholars, whatever their own beliefs. The safeguard is that the Greek text is public. A translation made by a committee from many churches, and open to review by scholars of none, cannot bend the text far without being caught. Compare several and the agreement is plain: “the Word was God” (John 1:1).',
+          reply: 'Some versions are altered to fit a doctrine. The Jehovah’s Witnesses’ Bible says “the Word was a god.”',
+          answer: 'It does, which is why I said mainstream translations. The New World Translation is produced by one organization and follows its teaching, and its wording of John 1:1 is rejected by the great majority of Greek scholars, whatever their own beliefs. The safeguard is that the Greek text is public. A translation made by a committee from many churches, and open to review by scholars of none, cannot bend the text far without being caught. Compare several and the agreement is plain: “the Word was God” (John 1:1).',
         },
       ],
       objection: 'There are so many Bible versions. Which one is the real Bible?',
@@ -176,7 +176,7 @@ export const howWeGotTheBible: Topic = {
           followUps: [
             {
               reply: 'You pick the parts you like and explain away the rest.',
-              answer: 'Anyone who reads a long book has to work out how its parts fit together. The question is whether there is a principle or only a preference, and the Bible gives its own. It is one story that moves towards Christ, who said he came not to abolish the Law and the Prophets but “to fulfill them” (Matthew 5:17). Christians do not offer animal sacrifices because the New Testament says that Christ’s sacrifice was made “once for all” (Hebrews 10:10), not because we find them distasteful. And I am bound by the parts I do not like. Loving enemies and forgiving are harder to live with than the passages critics object to.',
+              answer: 'Anyone who reads a long book has to work out how its parts fit together. The question is whether there is a principle or only a preference, and the Bible gives its own. It is one story that moves toward Christ, who said he came not to abolish the Law and the Prophets but “to fulfill them” (Matthew 5:17). Christians do not offer animal sacrifices because the New Testament says that Christ’s sacrifice was made “once for all” (Hebrews 10:10), not because we find them distasteful. And I am bound by the parts I do not like. Loving enemies and forgiving are harder to live with than the passages critics object to.',
             },
           ],
         },
@@ -247,7 +247,7 @@ export const howWeGotTheBible: Topic = {
         'Eusebius',
       ],
       answer: 0,
-      explanation: 'His list matched what most churches already used, though agreement was not yet complete. The core had been recognised since the second century.',
+      explanation: 'His list matched what most churches already used, though agreement was not yet complete. The core had been recognized since the second century.',
     },
     {
       id: 'hb-q6',
@@ -287,7 +287,7 @@ export const howWeGotTheBible: Topic = {
     },
     {
       id: 'hb-q9',
-      question: 'Which of these was a question the early churches asked when recognising a book?',
+      question: 'Which of these was a question the early churches asked when recognizing a book?',
       options: [
         'Has a council or the bishop of Rome approved it?',
         'Was it first written in the language that Jesus himself spoke?',
@@ -355,7 +355,7 @@ export const howWeGotTheBible: Topic = {
         'A list usually dated to the late second century naming most NT books',
       ],
       answer: 3,
-      explanation: 'If that date is right, it shows that most of the New Testament was recognised well over a century before Nicaea.',
+      explanation: 'If that date is right, it shows that most of the New Testament was recognized well over a century before Nicaea.',
     },
     {
       id: 'hb-q15',
@@ -445,7 +445,7 @@ export const howWeGotTheBible: Topic = {
       id: 'hb-q22',
       question: 'How did the New Testament books first reach the churches?',
       options: [
-        'Copied in one official centre and sent out under its seal',
+        'Copied in one official center and sent out under its seal',
         'Kept by the apostles and released to the churches after Nicaea',
         'Copied by hand on papyrus and carried across the Roman world',
         'Held by the church in Jerusalem, which lent copies to others',
@@ -455,7 +455,7 @@ export const howWeGotTheBible: Topic = {
     },
     {
       id: 'hb-q23',
-      question: 'What does the lesson mean when it says the churches “recognised” the books?',
+      question: 'What does the lesson mean when it says the churches “recognized” the books?',
       options: [
         'The books already had authority, and the churches acknowledged it',
         'The churches gave the books their authority by agreeing on a list',
@@ -463,7 +463,7 @@ export const howWeGotTheBible: Topic = {
         'The churches accepted whichever books their bishops preferred',
       ],
       answer: 0,
-      explanation: 'The churches did not grant these books authority; they recognised the authority the books already had.',
+      explanation: 'The churches did not grant these books authority; they recognized the authority the books already had.',
     },
     {
       id: 'hb-q24',
@@ -587,7 +587,7 @@ export const howWeGotTheBible: Topic = {
     },
     {
       id: 'hb-q34',
-      question: 'Someone points out that the Jehovah’s Witnesses’ Bible says “the Word was a god”. What does the lesson say?',
+      question: 'Someone points out that the Jehovah’s Witnesses’ Bible says “the Word was a god.” What does the lesson say?',
       options: [
         'Every translation bends the text, so theirs is no worse',
         'Its wording is rejected by most Greek scholars, and the Greek is public',
@@ -595,7 +595,7 @@ export const howWeGotTheBible: Topic = {
         'No one can check it, since the Greek text is not available to the public',
       ],
       answer: 1,
-      explanation: 'The New World Translation follows one organisation’s teaching, and its wording of John 1:1 is rejected by the great majority of Greek scholars. Because the Greek text is public, a mainstream translation cannot bend it far without being caught.',
+      explanation: 'The New World Translation follows one organization’s teaching, and its wording of John 1:1 is rejected by the great majority of Greek scholars. Because the Greek text is public, a mainstream translation cannot bend it far without being caught.',
     },
     {
       id: 'hb-q35',
@@ -709,13 +709,13 @@ export const howWeGotTheBible: Topic = {
       id: 'hb-q44',
       question: 'Someone says Jesus was first remembered as a wisdom teacher and the dying and rising came later. What does the lesson reply?',
       options: [
-        'The earliest documents, Paul’s letters, centre on the cross',
+        'The earliest documents, Paul’s letters, center on the cross',
         'Thomas is earlier than Paul’s letters and agrees with the Gospels',
         'The wisdom sayings were added to the Gospels after Paul',
         'No early Christian ever thought of Jesus as a teacher',
       ],
       answer: 0,
-      explanation: 'The earliest Christian documents we have are Paul’s letters, from the 50s, and they are centred on the cross and the resurrection. No stage of Christianity we can document comes before that message.',
+      explanation: 'The earliest Christian documents we have are Paul’s letters, from the 50s, and they are centered on the cross and the resurrection. No stage of Christianity we can document comes before that message.',
     },
     {
       id: 'hb-q45',
@@ -734,7 +734,7 @@ export const howWeGotTheBible: Topic = {
       question: 'What was the Diatessaron?',
       options: [
         'Justin Martyr’s name for the Gospels read on Sundays',
-        'Irenaeus’ defence of there being exactly four Gospels',
+        'Irenaeus’ defense of there being exactly four Gospels',
         'Marcion’s edited version of Luke’s Gospel',
         'Tatian’s weaving of the four Gospels into one narrative',
       ],
@@ -767,7 +767,7 @@ export const howWeGotTheBible: Topic = {
     },
     {
       id: 'hb-q49',
-      question: 'Someone says, “The winners write the history.” What was the church like when the four Gospels came to be recognised everywhere?',
+      question: 'Someone says, “The winners write the history.” What was the church like when the four Gospels came to be recognized everywhere?',
       options: [
         'It was backed by the emperor’s power',
         'It controlled every copy of the Scriptures',
@@ -787,7 +787,7 @@ export const howWeGotTheBible: Topic = {
         'The tests were historical, and no excluded book has a better claim',
       ],
       answer: 3,
-      explanation: 'The lesson does not claim any council is infallible. The tests were historical, the books recognised are with very few exceptions the earliest we have, and no excluded book has a better claim.',
+      explanation: 'The lesson does not claim any council is infallible. The tests were historical, the books recognized are with very few exceptions the earliest we have, and no excluded book has a better claim.',
     },
     {
       id: 'hb-q51',
@@ -811,7 +811,7 @@ export const howWeGotTheBible: Topic = {
         'Only the bishops of Rome had any say in the matter',
       ],
       answer: 0,
-      explanation: 'The books were recognised because of where they came from, and they include plenty that embarrasses the church’s first leaders, such as Peter denying Jesus.',
+      explanation: 'The books were recognized because of where they came from, and they include plenty that embarrasses the church’s first leaders, such as Peter denying Jesus.',
     },
     {
       id: 'hb-q53',

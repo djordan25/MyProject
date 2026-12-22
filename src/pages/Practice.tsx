@@ -35,7 +35,7 @@ export default function Practice() {
     // ?ids=a,b,c narrows practice to those objections (used by the conversation journal).
     const ids = only?.split(',');
     if (ids) return everything.filter(({ o }) => ids.includes(o.id));
-    // Topics still locked on the path stay out of practice, apart from anything already practised.
+    // Topics still locked on the path stay out of practice, apart from anything already practiced.
     return everything.filter(({ o, topicId }) => !locked.has(topicId) || p.drills[o.id]);
   }, [trackId, only, locked]);
 
@@ -117,7 +117,7 @@ export default function Practice() {
           <EdEmptyState
             icon={<EdIcon name={deck.length > 0 ? 'CircleCheck' : 'Inbox'} size="xl" />}
             tone={deck.length > 0 ? 'success' : 'neutral'}
-            title={deck.length > 0 ? 'Round complete' : mode === 'new' ? 'You have practised every objection here' : mode === 'review' ? 'Nothing is due' : mode === 'weak' ? 'No weak spots right now' : 'No objections here yet'}
+            title={deck.length > 0 ? 'Round complete' : mode === 'new' ? 'You have practiced every objection here' : mode === 'review' ? 'Nothing is due' : mode === 'weak' ? 'No weak spots right now' : 'No objections here yet'}
             body={deck.length > 0 || mode !== 'review' ? undefined : 'Objections come back for review based on how confident you said you were.'}
             actions={<EdButton variant="primary" onClick={() => restart(mode)}>Start again</EdButton>}
           />

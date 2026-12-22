@@ -16,8 +16,8 @@ export const quranPreservation: Topic = {
       references: ['Quran 15:9'],
     },
     {
-      heading: 'Uthman standardises — and burns the rest',
-      keyLine: 'Uthman standardised the Quran and had the rival copies burned, so today’s text preserves his edition.',
+      heading: 'Uthman standardizes — and burns the rest',
+      keyLine: 'Uthman standardized the Quran and had the rival copies burned, so today’s text preserves his edition.',
       body: [
         'Under the third caliph Uthman (about 20 years after Muhammad), Muslims in different provinces were reciting the Quran differently. Hudhaifa urged him to “save this nation before they differ about the Book as Jews and the Christians did before” (Sahih al-Bukhari 4987).',
         'Uthman had a committee led by Zaid bin Thabit copy Hafsa’s manuscript, instructing three Quraishi members that where they differed with Zaid, they should write it in the dialect of Quraish (Sahih al-Bukhari 3506). He sent a copy to every province and “ordered that all the other Qur’anic materials, whether written in fragmentary manuscripts or whole copies, be burnt” (Sahih al-Bukhari 4987).',
@@ -42,7 +42,7 @@ export const quranPreservation: Topic = {
       heading: 'The double standard',
       keyLine: 'If burned variants, lost verses and multiple readings don’t disqualify the Quran, then visible variants can’t disqualify the Bible.',
       body: [
-        'Muslims often say the Bible is unreliable because of textual variants. But the Bible’s variants are visible: thousands of manuscripts survive, so scholars can compare them and work back towards the original. The Quran’s rival early copies were ordered burned, and their variants are known mainly from later Muslim reports and one erased manuscript from Sanaa.',
+        'Muslims often say the Bible is unreliable because of textual variants. But the Bible’s variants are visible: thousands of manuscripts survive, so scholars can compare them and work back toward the original. The Quran’s rival early copies were ordered burned, and their variants are known mainly from later Muslim reports and one erased manuscript from Sanaa.',
         'Ask your friend to apply one standard to both books. If burned variants, lost verses and multiple readings don’t disqualify the Quran, then visible variants can’t disqualify the Bible.',
       ],
       references: ['Isaiah 40:8', '1 Peter 1:24-25'],
@@ -56,11 +56,11 @@ export const quranPreservation: Topic = {
           followUps: [
             {
               reply: 'Al-Nawawi explains it. The abrogation came so late in the Prophet’s life that some people had not yet heard of it and went on reciting the verse. Aisha is describing them, not the Quran.',
-              answer: 'That is al-Nawawi’s reading, written six centuries later, and it is the standard one. But look at what it grants: at the Prophet’s death, companions were reciting as Quran words that are not in the Quran, and they only learned otherwise afterwards. Aisha does not say that some people had not heard. She says the verse was “(found) in the Holy Qur’an” (Sahih Muslim 1452). On either reading, what counted as Quran was still being settled after he died.',
+              answer: 'That is al-Nawawi’s reading, written six centuries later, and it is the standard one. But look at what it grants: at the Prophet’s death, companions were reciting as Quran words that are not in the Quran, and they only learned otherwise afterward. Aisha does not say that some people had not heard. She says the verse was “(found) in the Holy Qur’an” (Sahih Muslim 1452). On either reading, what counted as Quran was still being settled after he died.',
               followUps: [
                 {
                   reply: 'Nothing was lost. The Quran itself says Allah abrogates verses and causes them to be forgotten (Quran 2:106). What remains is exactly what He willed to remain, and that is what Quran 15:9 promises.',
-                  answer: 'Then the claim has changed from “not a letter has been lost” to “whatever was lost, God meant to be lost”. No evidence could ever count against the second claim, and any community could make it for any book. A Christian could say it of the Bible, and you would not accept that. Quran 2:106 also says that a verse is only removed for something “better than it or similar to it”. Which verse replaced the five sucklings?',
+                  answer: 'Then the claim has changed from “not a letter has been lost” to “whatever was lost, God meant to be lost.” No evidence could ever count against the second claim, and any community could make it for any book. A Christian could say it of the Bible, and you would not accept that. Quran 2:106 also says that a verse is only removed for something “better than it or similar to it.” Which verse replaced the five sucklings?',
                 },
               ],
             },
@@ -71,8 +71,8 @@ export const quranPreservation: Topic = {
           ],
         },
         {
-          reply: 'Scholars explain the stoning verse. Its wording was abrogated and its ruling kept. That is a recognised kind of abrogation.',
-          answer: 'It is a recognised category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. Umar did not speak like a man who thought the verse withdrawn. He feared that people would one day say, “We do not find the Verse of the Rajam in Allah’s Book,” and go astray (Sahih al-Bukhari 6830).',
+          reply: 'Scholars explain the stoning verse. Its wording was abrogated and its ruling kept. That is a recognized kind of abrogation.',
+          answer: 'It is a recognized category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. Umar did not speak like a man who thought the verse withdrawn. He feared that people would one day say, “We do not find the Verse of the Rajam in Allah’s Book,” and go astray (Sahih al-Bukhari 6830).',
           followUps: [
             {
               reply: 'Umar knew it was abrogated. That is why he never wrote it in, and no companion objected. Their agreement is proof.',
@@ -80,7 +80,7 @@ export const quranPreservation: Topic = {
               followUps: [
                 {
                   reply: 'That report is not in Bukhari or Muslim. You are leaning on a lesser collection.',
-                  answer: 'It is in Sunan Abi Dawud, and it is graded sound. But set it aside, and the point stands on Sahih Muslim alone. Umar says the verse was sent down, that “We recited it, retained it in our memory and understood it”, and that stoning is “a duty laid down in Allah’s Book” (Sahih Muslim 1691). Open the Book, and it is not there.',
+                  answer: 'It is in Sunan Abi Dawud, and it is graded sound. But set it aside, and the point stands on Sahih Muslim alone. Umar says the verse was sent down, that “We recited it, retained it in our memory and understood it,” and that stoning is “a duty laid down in Allah’s Book” (Sahih Muslim 1691). Open the Book, and it is not there.',
                 },
               ],
             },
@@ -100,11 +100,11 @@ export const quranPreservation: Topic = {
           followUps: [
             {
               reply: 'Ibn Mas’ud’s differences were explanatory notes, not Quran. And al-Nawawi and Ibn Hazm say the story about the last two surahs is false.',
-              answer: 'They did reject it. Ibn Hajar, the chief commentator on Bukhari, did not: in Fath al-Bari he holds the reports sound and says sound reports cannot be thrown out without evidence, though he allows that they may be explained in other ways. Bukhari’s own wording has Ubai asked about what “Your brother, Ibn Mas’ud” was saying of those two surahs (Sahih al-Bukhari 4977). As for notes, in Sahih al-Bukhari 4944 Abu ad-Darda testifies that he heard the Prophet recite Quran 92:3 as “By the male and the female”, without the words about “Him Who created”, and he refuses to change. That is a different wording of a verse, held by two companions.',
+              answer: 'They did reject it. Ibn Hajar, the chief commentator on Bukhari, did not: in Fath al-Bari he holds the reports sound and says sound reports cannot be thrown out without evidence, though he allows that they may be explained in other ways. Bukhari’s own wording has Ubai asked about what “Your brother, Ibn Mas’ud” was saying of those two surahs (Sahih al-Bukhari 4977). As for notes, in Sahih al-Bukhari 4944 Abu ad-Darda testifies that he heard the Prophet recite Quran 92:3 as “By the male and the female,” without the words about “Him Who created,” and he refuses to change. That is a different wording of a verse, held by two companions.',
               followUps: [
                 {
                   reply: 'Those wordings belonged to the seven ahruf, all of them revealed. Al-Tabari explains that reciting in seven was a permission, not a duty, so Uthman and the companions were free to keep one.',
-                  answer: 'That is al-Tabari’s view, and I will take it as you state it. He goes on to say that knowledge of the other six was lost, and that no one can recite them today because no record of them remains. So on your own scholar’s account, most of the forms in which the Quran was revealed no longer exist, by a caliph’s decision. That may have been wise, but it is not “every letter preserved”. And no Muslim lets a Christian say that lost readings do not matter because the church agreed to drop them.',
+                  answer: 'That is al-Tabari’s view, and I will take it as you state it. He goes on to say that knowledge of the other six was lost, and that no one can recite them today because no record of them remains. So on your own scholar’s account, most of the forms in which the Quran was revealed no longer exist, by a caliph’s decision. That may have been wise, but it is not “every letter preserved.” And no Muslim lets a Christian say that lost readings do not matter because the church agreed to drop them.',
                 },
               ],
             },
@@ -112,19 +112,19 @@ export const quranPreservation: Topic = {
         },
         {
           reply: 'All the companions agreed with what Uthman did. A consensus like that cannot be wrong.',
-          answer: 'Not all. Ibn Mas’ud “disliked Zaid bin Thabit copying the Musahif”, and told the people of Iraq to keep their own copies and hide them (Jami at-Tirmidhi 3104). Sahih Muslim 2462 records the same, with his question, “After whose mode of recitation you command me to recite?” He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list.',
+          answer: 'Not all. Ibn Mas’ud “disliked Zaid bin Thabit copying the Musahif,” and told the people of Iraq to keep their own copies and hide them (Jami at-Tirmidhi 3104). Sahih Muslim 2462 records the same, with his question, “After whose mode of recitation you command me to recite?” He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list.',
           followUps: [
             {
-              reply: 'Ibn Mas’ud came round in the end. And that same hadith says the best of the companions disliked his stand.',
+              reply: 'Ibn Mas’ud came around in the end. And that same hadith says the best of the companions disliked his stand.',
               answer: 'It does say that, and later Muslim writers such as al-Dhahabi report that he was reconciled. I accept both. His protest still tells us what he knew at the time: that his copy and Zaid’s were not the same, and that he was being told to give up what he had from the Prophet. Agreement reached after one text has been imposed and the rest burned (Sahih al-Bukhari 4987) shows that the community accepted the decision. It cannot show that the copies had agreed.',
             },
           ],
         },
       ],
-      objection: 'Uthman only standardised the Quraysh dialect; the content was the same.',
+      objection: 'Uthman only standardized the Quraysh dialect; the content was the same.',
       response:
         'Then why burn the others? Hudhaifa feared Muslims would “differ about the Book (Qur’an) as Jews and the Christians did before” (Sahih al-Bukhari 4987) — that’s about the text, not accents. And companions like Ibn Mas’ud recited differently and as Sahih al-Bukhari 4977 is usually understood, did not count surahs 113-114 as Quran. I’m not saying the Quran is wildly different — I’m saying letter-perfect preservation isn’t what Bukhari and Muslim describe.',
-      keyPoints: ['Burning implies meaningful differences.', 'Ibn Mas’ud differed on contents.', 'Be measured: challenge “perfect”, not “roughly preserved”.'],
+      keyPoints: ['Burning implies meaningful differences.', 'Ibn Mas’ud differed on contents.', 'Be measured: challenge “perfect,” not “roughly preserved.”'],
       references: ['Sahih al-Bukhari 4987', 'Sahih al-Bukhari 4977'],
     },
     {
@@ -134,11 +134,11 @@ export const quranPreservation: Topic = {
           followUps: [
             {
               reply: 'Hafs and Warsh are not variants. They are readings the Prophet himself taught, all of them revealed and handed down by multitudes.',
-              answer: 'Grant that every accepted reading was revealed. Then “the Quran has no variants” is not true as it stands. There are places where the copies differ in a word, and you hold both words to be revelation. In Quran 43:19 the Hafs reading calls the angels “servants of the Most Merciful”, while the Warsh reading, as printed by the King Fahd Complex in Medina, says they are “with” the Most Merciful. So the accurate claim is “several wordings, all accepted”, not “one text, letter for letter”.',
+              answer: 'Grant that every accepted reading was revealed. Then “the Quran has no variants” is not true as it stands. There are places where the copies differ in a word, and you hold both words to be revelation. In Quran 43:19 the Hafs reading calls the angels “servants of the Most Merciful,” while the Warsh reading, as printed by the King Fahd Complex in Medina, says they are “with” the Most Merciful. So the accurate claim is “several wordings, all accepted,” not “one text, letter for letter.”',
               followUps: [
                 {
                   reply: 'The Quran is kept in hearts, not on paper. Millions know it by heart, and a child can correct an imam who slips. Destroy every book on earth and only the Quran would come back.',
-                  answer: 'Memorisation is impressive, and it does guard a text once the text is fixed. But a memoriser today learns the standard text, in one reading, from a teacher or a printed copy. That shows the standard has been kept, not what came before it. At the source, memory is where the trouble lay: Umar feared that a large part of the Quran would be lost as the reciters died (Sahih al-Bukhari 4986), and Abu Musa said of a whole surah, “I have, however, forgotten it” (Sahih Muslim 1050).',
+                  answer: 'Memorization is impressive, and it does guard a text once the text is fixed. But a memorizer today learns the standard text, in one reading, from a teacher or a printed copy. That shows the standard has been kept, not what came before it. At the source, memory is where the trouble lay: Umar feared that a large part of the Quran would be lost as the reciters died (Sahih al-Bukhari 4986), and Abu Musa said of a whole surah, “I have, however, forgotten it” (Sahih Muslim 1050).',
                   followUps: [
                     {
                       reply: 'A companion forgetting proves nothing. Allah promised the Prophet, “you will not forget” (Quran 87:6), and whatever he was made to forget had been abrogated.',
@@ -163,7 +163,7 @@ export const quranPreservation: Topic = {
       ],
       objection: 'The Bible has thousands of variants; the Quran has none.',
       response:
-        'The Bible’s variants are visible because thousands of manuscripts survived and weren’t destroyed — that’s how scholars can work back towards what the original said. The Quran’s early variant copies were burned (Sahih al-Bukhari 4987), it was revealed in seven ways (Sahih al-Bukhari 4992), and it is still recited in several canonical readings. Apply the same standard to both books, and the Bible comes out very well.',
+        'The Bible’s variants are visible because thousands of manuscripts survived and weren’t destroyed — that’s how scholars can work back toward what the original said. The Quran’s early variant copies were burned (Sahih al-Bukhari 4987), it was revealed in seven ways (Sahih al-Bukhari 4992), and it is still recited in several canonical readings. Apply the same standard to both books, and the Bible comes out very well.',
       keyPoints: ['Visible variants = evidence, not weakness.', 'Quran’s variant copies were burned.', 'Seven ahruf and multiple readings.'],
       references: ['Sahih al-Bukhari 4987', 'Sahih al-Bukhari 4992', 'Isaiah 40:8'],
     },
@@ -229,7 +229,7 @@ export const quranPreservation: Topic = {
       question: 'Whose manuscripts did Uthman’s committee copy from?',
       options: ['Hafsa’s', 'Aisha’s', 'Ali’s', 'Ibn Mas’ud’s'],
       answer: 0,
-      explanation: 'Uthman sent to Hafsa for the manuscripts and returned them to her afterwards (Sahih al-Bukhari 4987).',
+      explanation: 'Uthman sent to Hafsa for the manuscripts and returned them to her afterward (Sahih al-Bukhari 4987).',
     },
     {
       id: 'qp-q7',
@@ -370,7 +370,7 @@ export const quranPreservation: Topic = {
         'That Uthman’s edition was needed',
         'That the Quran is of divine origin',
         'That the Bible was preserved as well',
-        'That memorising it is not needed',
+        'That memorizing it is not needed',
       ],
       answer: 1,
       explanation: 'Many Muslims argue it is proof of its divine origin, while the Bible was corrupted.',
@@ -389,7 +389,7 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q20',
-      question: 'About how long after Muhammad did Uthman standardise the Quran?',
+      question: 'About how long after Muhammad did Uthman standardize the Quran?',
       options: [
         'About 20 years',
         'About 23 years',
@@ -409,7 +409,7 @@ export const quranPreservation: Topic = {
         'That Muslims would differ about the Book as Jews and Christians did',
       ],
       answer: 3,
-      explanation: 'He urged Uthman to “save this nation before they differ about the Book as Jews and the Christians did before”. Fear of the reciters dying was Umar’s, after Yamama.',
+      explanation: 'He urged Uthman to “save this nation before they differ about the Book as Jews and the Christians did before.” Fear of the reciters dying was Umar’s, after Yamama.',
     },
     {
       id: 'qp-q22',
@@ -565,7 +565,7 @@ export const quranPreservation: Topic = {
         'A few dozen',
       ],
       answer: 2,
-      explanation: 'Thousands of manuscripts survive, so scholars can compare them and work back towards the original.',
+      explanation: 'Thousands of manuscripts survive, so scholars can compare them and work back toward the original.',
     },
     {
       id: 'qp-q35',
@@ -577,7 +577,7 @@ export const quranPreservation: Topic = {
         'That the verse was never revealed in the first place',
       ],
       answer: 2,
-      explanation: 'On his reading, at the Prophet’s death companions were reciting as Quran words that are not in the Quran, and only learned otherwise afterwards.',
+      explanation: 'On his reading, at the Prophet’s death companions were reciting as Quran words that are not in the Quran, and only learned otherwise afterward.',
     },
     {
       id: 'qp-q36',
@@ -589,7 +589,7 @@ export const quranPreservation: Topic = {
         'A verse from the Torah',
       ],
       answer: 2,
-      explanation: 'Quran 2:106 says a verse is only removed for something “better than it or similar to it”. So the lesson asks which verse replaced the five sucklings.',
+      explanation: 'Quran 2:106 says a verse is only removed for something “better than it or similar to it.” So the lesson asks which verse replaced the five sucklings.',
     },
     {
       id: 'qp-q37',
@@ -625,7 +625,7 @@ export const quranPreservation: Topic = {
         'A practice taken from the Torah',
       ],
       answer: 2,
-      explanation: 'He calls it “a duty laid down in Allah’s Book”. Open the Book, and it is not there.',
+      explanation: 'He calls it “a duty laid down in Allah’s Book.” Open the Book, and it is not there.',
     },
     {
       id: 'qp-q40',
@@ -649,7 +649,7 @@ export const quranPreservation: Topic = {
         'That people would say he had added to the Book',
       ],
       answer: 3,
-      explanation: 'He would have written it in, were it not that people would say, “Umar made an addition to Allah’s Book”. That is not abrogation.',
+      explanation: 'He would have written it in, were it not that people would say, “Umar made an addition to Allah’s Book.” That is not abrogation.',
     },
     {
       id: 'qp-q42',
@@ -701,7 +701,7 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q46',
-      question: 'A friend says, “Uthman only standardised the Quraysh dialect; the content was the same.” What does the lesson ask first?',
+      question: 'A friend says, “Uthman only standardized the Quraysh dialect; the content was the same.” What does the lesson ask first?',
       options: [
         'Why did Uthman choose Zaid?',
         'Why burn the others?',
@@ -721,7 +721,7 @@ export const quranPreservation: Topic = {
         'They survived with Ibn Mas’ud',
       ],
       answer: 1,
-      explanation: 'Al-Tabari says knowledge of the other six was lost, and no one can recite them today. That is not “every letter preserved”.',
+      explanation: 'Al-Tabari says knowledge of the other six was lost, and no one can recite them today. That is not “every letter preserved.”',
     },
     {
       id: 'qp-q48',
@@ -745,7 +745,7 @@ export const quranPreservation: Topic = {
         'It calls the angels “messengers” of God',
       ],
       answer: 1,
-      explanation: 'Hafs calls the angels “servants of the Most Merciful”, while Warsh says they are “with” the Most Merciful.',
+      explanation: 'Hafs calls the angels “servants of the Most Merciful,” while Warsh says they are “with” the Most Merciful.',
     },
     {
       id: 'qp-q50',
@@ -785,7 +785,7 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q53',
-      question: 'What does memorising the Quran today show, according to the lesson?',
+      question: 'What does memorizing the Quran today show, according to the lesson?',
       options: [
         'That nothing was ever lost at the source',
         'That the standard text has been kept',
@@ -793,11 +793,11 @@ export const quranPreservation: Topic = {
         'That memory never failed the companions',
       ],
       answer: 1,
-      explanation: 'A memoriser learns the standard text, which shows the standard has been kept, not what came before it.',
+      explanation: 'A memorizer learns the standard text, which shows the standard has been kept, not what came before it.',
     },
     {
       id: 'qp-q54',
-      question: 'A friend quotes Quran 87:6, “you will not forget”. What does the lesson point out?',
+      question: 'A friend quotes Quran 87:6, “you will not forget.” What does the lesson point out?',
       options: [
         'That the verse is missing from the Warsh reading',
         'That the next verse adds “Except what Allah should will”',
@@ -805,7 +805,7 @@ export const quranPreservation: Topic = {
         'That the verse was abrogated by Quran 2:106',
       ],
       answer: 1,
-      explanation: 'Quran 87:7 adds “Except what Allah should will”, and the Prophet spoke of verses “which I was caused to forget” (Sahih al-Bukhari 5038).',
+      explanation: 'Quran 87:7 adds “Except what Allah should will,” and the Prophet spoke of verses “which I was caused to forget” (Sahih al-Bukhari 5038).',
     },
   ],
 };

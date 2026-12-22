@@ -64,7 +64,7 @@ export const sunniOverview: Topic = {
       heading: 'Three Sunni claims to answer',
       keyLine: 'Hold a Sunni to his claim for Bukhari, and test the claims about consensus and original Islam by the evidence.',
       body: [
-        'First: “Sahih al-Bukhari is the most authentic book after the Book of Allah.” Accept this as the Sunni position and hold your friend to it. If the book is that sound, its contents stand: the collection of the Quran under threat of loss and the burning of other copies (Sahih al-Bukhari 4986, 4987), the spell on Muhammad (Sahih al-Bukhari 5763), the apostasy ruling. Be accurate about its standing too. Early hadith critics did question some of its reports. Al-Daraqutni, who died in 995, criticised about two hundred narrations in the two Sahihs, almost all on technical points about their chains and not about their content, and al-Nawawi says that all or most of his criticisms were answered. The lessons Can the Hadith Be Trusted? and Uthman’s Burning and the Lost Verses give the detail.',
+        'First: “Sahih al-Bukhari is the most authentic book after the Book of Allah.” Accept this as the Sunni position and hold your friend to it. If the book is that sound, its contents stand: the collection of the Quran under threat of loss and the burning of other copies (Sahih al-Bukhari 4986, 4987), the spell on Muhammad (Sahih al-Bukhari 5763), the apostasy ruling. Be accurate about its standing too. Early hadith critics did question some of its reports. Al-Daraqutni, who died in 995, criticized about two hundred narrations in the two Sahihs, almost all on technical points about their chains and not about their content, and al-Nawawi says that all or most of his criticisms were answered. The lessons Can the Hadith Be Trusted? and Uthman’s Burning and the Lost Verses give the detail.',
         'Second: “The community will never agree on an error.” Look at the proof. The saying as it stands in Sunan Ibn Majah 3950 and Jami at-Tirmidhi 2167 is graded weak. Sunni scholars reply that its many chains support one another, and al-Albani grades the sentence about misguidance sound in both places. Then ask whose agreement counts. In practice it is the agreement of Sunni scholars, with the Shia and others left out, so the rule proves Sunni Islam only to those who are already Sunni. And the classical consensus includes the death penalty for apostasy, which many Sunnis today want to leave behind. A community can agree and be wrong. Sunni scholars agree that Jesus was not crucified (Quran 4:157), against every first-century source that speaks of his death.',
         'Third: “Sunni Islam is simply the original Islam, preserved.” Sunnis do stand in line with the majority of the early community, and their scholars took great care. But the things that mark Sunni Islam took shape over centuries. The jurists behind the four schools died between 767 and 855. The six books were compiled in the ninth century and the first years of the tenth. The creeds took shape in the tenth. The first generation itself was torn by civil war. And Shia and Ibadi Muslims each say the same thing about themselves. The claim has to be tested by the earliest evidence, not assumed.',
       ],
@@ -72,11 +72,11 @@ export const sunniOverview: Topic = {
     },
     {
       heading: 'Bringing it to Christ',
-      keyLine: 'The gospel begins with God coming himself, and the example Christians follow is also the Saviour they trust.',
+      keyLine: 'The gospel begins with God coming himself, and the example Christians follow is also the Savior they trust.',
       body: [
-        'A Sunni is asked to trust a long chain: from Muhammad to his companions, from them to the transmitters, then the compilers, then the schools. What stands at the end of the chain is a law to keep and an example to copy. It does not give assurance. Muhammad himself said, “The deeds of anyone of you will not save you”, and when asked if that included him, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463).',
+        'A Sunni is asked to trust a long chain: from Muhammad to his companions, from them to the transmitters, then the compilers, then the schools. What stands at the end of the chain is a law to keep and an example to copy. It does not give assurance. Muhammad himself said, “The deeds of anyone of you will not save you,” and when asked if that included him, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463).',
         'The gospel does not begin with a chain of men handing down rules. It begins with God coming himself. “In these last days He has spoken to us by His Son” (Hebrews 1:1-2). “The Word became flesh and made His dwelling among us” (John 1:14). Those who saw and touched him wrote down what they had seen (1 John 1:1-3).',
-        'And the example Christians follow is also the Saviour they trust. Jesus asked, “Which of you can prove Me guilty of sin?” (John 8:46). He died for people who had failed to follow any example: “While we were still sinners, Christ died for us” (Romans 5:8). So John can write to ordinary believers “that you may know that you have eternal life” (1 John 5:13). That is where every conversation with a Sunni friend should be heading. See Salvation: Scales or Grace?',
+        'And the example Christians follow is also the Savior they trust. Jesus asked, “Which of you can prove Me guilty of sin?” (John 8:46). He died for people who had failed to follow any example: “While we were still sinners, Christ died for us” (Romans 5:8). So John can write to ordinary believers “that you may know that you have eternal life” (1 John 5:13). That is where every conversation with a Sunni friend should be heading. See Salvation: Scales or Grace?',
       ],
       references: ['Sahih al-Bukhari 6463', 'Hebrews 1:1-2', 'John 1:14', '1 John 1:1-3', 'John 8:46', 'Romans 5:8', '1 John 5:13'],
     },
@@ -95,11 +95,11 @@ export const sunniOverview: Topic = {
           answer: 'That is fair, and I am not issuing rulings. But on apostasy the jurists have done the reading for me. All four schools took these reports (Sahih al-Bukhari 6922, 6878) and reached the same ruling: the man who leaves Islam and will not return is killed. I am quoting what your scholars concluded, not my own reading.',
           followUps: [
             {
-              reply: 'Those rulings assumed an Islamic state at war. Apostasy then meant treason, going over to the enemy. The hadith itself speaks of one who “leaves the Muslims”.',
-              answer: 'One report does add leaving the Muslims (Sahih al-Bukhari 6878), but Ibn Abbas quotes the command with no such condition (Sahih al-Bukhari 6922). The man in Yemen had only gone back to Judaism, with no word of treason or fighting, yet Mu‘adh said, “I will not sit down till he has been killed. This is the judgment of Allah and His Messenger” (Sahih al-Bukhari 6923). And the jurists did not wait for treason. Ibn Rushd records their agreement that the man is killed even if he is taken before he has fought anyone. The Hanafi manual al-Hidaya gives him three days in prison and then death, and quotes this very saying. If apostasy alone was never the offence, the four schools were wrong together for centuries.',
+              reply: 'Those rulings assumed an Islamic state at war. Apostasy then meant treason, going over to the enemy. The hadith itself speaks of one who “leaves the Muslims.”',
+              answer: 'One report does add leaving the Muslims (Sahih al-Bukhari 6878), but Ibn Abbas quotes the command with no such condition (Sahih al-Bukhari 6922). The man in Yemen had only gone back to Judaism, with no word of treason or fighting, yet Mu‘adh said, “I will not sit down till he has been killed. This is the judgment of Allah and His Messenger” (Sahih al-Bukhari 6923). And the jurists did not wait for treason. Ibn Rushd records their agreement that the man is killed even if he is taken before he has fought anyone. The Hanafi manual al-Hidaya gives him three days in prison and then death, and quotes this very saying. If apostasy alone was never the offense, the four schools were wrong together for centuries.',
               followUps: [
                 {
-                  reply: 'The Quran says there is no compulsion in religion (Quran 2:256). The hadith must be read in the light of the Quran.',
+                  reply: 'The Quran says there is no compulsion in religion (Quran 2:256). The hadith must be read in light of the Quran.',
                   answer: 'I am glad you hold to that verse. But you have set a verse of the Quran against a report in Bukhari and let the verse win, and the classical scholars went the other way. Al-Tabari and Ibn Kathir both record the view that this verse was abrogated by the command to fight, and the view that it only covers Jews and Christians who pay the tax. So is Bukhari the most authentic book after the Quran, or a book that needs correcting?',
                 },
               ],
@@ -107,8 +107,8 @@ export const sunniOverview: Topic = {
           ],
         },
         {
-          reply: 'Scholars did criticise a few hadith in Bukhari. Accepting the book does not mean every line is beyond question.',
-          answer: 'True. Al-Daraqutni criticised about two hundred narrations in the two Sahihs, on points about the chains, and later scholars answered most of them. So the claim becomes “almost all of it is sound”. Then who decides which parts are not? If you may set aside the apostasy reports because they are uncomfortable, a Quran-only Muslim may set aside the reports that teach the prayer.',
+          reply: 'Scholars did criticize a few hadith in Bukhari. Accepting the book does not mean every line is beyond question.',
+          answer: 'True. Al-Daraqutni criticized about two hundred narrations in the two Sahihs, on points about the chains, and later scholars answered most of them. So the claim becomes “almost all of it is sound.” Then who decides which parts are not? If you may set aside the apostasy reports because they are uncomfortable, a Quran-only Muslim may set aside the reports that teach the prayer.',
           followUps: [
             {
               reply: 'The scholars decide, by the science of hadith, not by what feels uncomfortable. That is the difference between us and those who reject hadith.',
@@ -148,7 +148,7 @@ export const sunniOverview: Topic = {
           followUps: [
             {
               reply: 'Those are disputes with sects that went astray. The main body has stayed one, and the Prophet told us to follow the great majority.',
-              answer: 'That instruction is part of the same report, graded weak (Sunan Ibn Majah 3950). And Sunnis themselves honour a man for standing against the doctrine that the rulers and their scholars enforced. When the caliphs required judges and scholars to confess that the Quran was created, Ahmad ibn Hanbal refused and was flogged. So truth was not settled by who held the pulpits. Jesus said the way to life is narrow, “and only a few find it” (Matthew 7:13-14).',
+              answer: 'That instruction is part of the same report, graded weak (Sunan Ibn Majah 3950). And Sunnis themselves honor a man for standing against the doctrine that the rulers and their scholars enforced. When the caliphs required judges and scholars to confess that the Quran was created, Ahmad ibn Hanbal refused and was flogged. So truth was not settled by who held the pulpits. Jesus said the way to life is narrow, “and only a few find it” (Matthew 7:13-14).',
             },
           ],
         },
@@ -156,7 +156,7 @@ export const sunniOverview: Topic = {
     },
     {
       id: 'sno-3',
-      objection: 'Sunni Islam is not a sect. It is simply Islam as the Prophet and his companions practised it, handed down unchanged.',
+      objection: 'Sunni Islam is not a sect. It is simply Islam as the Prophet and his companions practiced it, handed down unchanged.',
       response:
         'I respect that Sunnis have worked hard to stay faithful to the first generation. But the things that define Sunni Islam were fixed later. The four schools are named after jurists who died between 767 and 855. The six books were compiled in the ninth century and the first years of the tenth, and the creeds took shape in the tenth. Shia and Ibadi Muslims make the same claim to be the original. So it has to be tested by the earliest evidence. And the earliest generation was not at peace: Uthman was killed by Muslims, and Ali fought Aisha and then Mu‘awiya.',
       keyPoints: ['The schools, the six books and the creeds came generations later.', 'Other Muslim groups claim to be the original too.', 'Test the claim by the earliest evidence.'],
@@ -178,7 +178,7 @@ export const sunniOverview: Topic = {
           followUps: [
             {
               reply: 'Their disputes were political. On the religion itself they were agreed.',
-              answer: 'In Islam the leadership of the community is a religious matter. That is why Sunni and Shia are still divided over it. And their decisions reached the religion itself. Uthman fixed one text of the Quran and ordered every other copy burnt (Sahih al-Bukhari 4987). That was a ruling about the wording of revelation, made by a caliph whom Muslims later killed.',
+              answer: 'In Islam the leadership of the community is a religious matter. That is why Sunni and Shia are still divided over it. And their decisions reached the religion itself. Uthman fixed one text of the Quran and ordered every other copy burned (Sahih al-Bukhari 4987). That was a ruling about the wording of revelation, made by a caliph whom Muslims later killed.',
             },
           ],
         },
@@ -188,7 +188,7 @@ export const sunniOverview: Topic = {
       id: 'sno-4',
       objection: 'You pick out hadith about apostasy and stoning to make Islam look harsh. The Prophet was sent as a mercy to the worlds. There are hundreds of hadith about kindness that you ignore.',
       response:
-        'There are many, and I gladly grant it. He told his followers not to harm a neighbour and to honour a guest (Sahih al-Bukhari 6018). But Sunni doctrine does not let me keep the kind sayings and drop the rest. The whole pattern is binding (Quran 33:21). So the question is whether the whole of it is from God, including “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). Peter says of Jesus, “When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats” (1 Peter 2:21-23). That is the pattern I follow.',
+        'There are many, and I gladly grant it. He told his followers not to harm a neighbor and to honor a guest (Sahih al-Bukhari 6018). But Sunni doctrine does not let me keep the kind sayings and drop the rest. The whole pattern is binding (Quran 33:21). So the question is whether the whole of it is from God, including “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). Peter says of Jesus, “When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats” (1 Peter 2:21-23). That is the pattern I follow.',
       keyPoints: ['Grant the hadith about kindness.', 'Sunni doctrine makes the whole example binding.', 'Set the two examples side by side.'],
       references: ['Sahih al-Bukhari 6018', 'Quran 33:21', 'Sahih al-Bukhari 6922', '1 Peter 2:21-23'],
       followUps: [
@@ -197,12 +197,12 @@ export const sunniOverview: Topic = {
           answer: 'The law of Moses did have those penalties, and I will not hide them (Deuteronomy 13:6-10). They were given to Israel as a nation under the old covenant. Christ fulfilled that law and gave his church no sword: he told the disciple who drew one, “Put your sword back in its place” (Matthew 26:52). The church’s strongest penalty is to put someone out of its fellowship (1 Corinthians 5:12-13), while Islam’s law claims to be final and for all people.',
           followUps: [
             {
-              reply: 'So God commanded stoning and then cancelled it? At least we are consistent with the earlier prophets.',
+              reply: 'So God commanded stoning and then canceled it? At least we are consistent with the earlier prophets.',
               answer: 'God did not change his mind. The law was “our guardian to lead us to Christ” (Galatians 3:24-25), and its penalties show what sin deserves, a curse that Christ took on himself (Galatians 3:13). Now look at your own side. The Quran as you have it contains no verse of stoning, yet Umar says one was revealed, recited and acted on (Sahih al-Bukhari 6830). So by Umar’s account a verse that God revealed and the community obeyed is missing from the book.',
               followUps: [
                 {
-                  reply: 'A verse whose recitation is abrogated while its ruling remains is a recognised category. The scholars explained this long ago.',
-                  answer: 'I know the category. It names the difficulty without removing it. God reveals a verse, the community recites it, its ruling binds for ever, and its words are no longer in the Quran. That sits badly with the promise that Allah guards the Reminder (Quran 15:9). The lesson Uthman’s Burning and the Lost Verses goes into it.',
+                  reply: 'A verse whose recitation is abrogated while its ruling remains is a recognized category. The scholars explained this long ago.',
+                  answer: 'I know the category. It names the difficulty without removing it. God reveals a verse, the community recites it, its ruling binds forever, and its words are no longer in the Quran. That sits badly with the promise that Allah guards the Reminder (Quran 15:9). The lesson Uthman’s Burning and the Lost Verses goes into it.',
                 },
               ],
             },
@@ -260,7 +260,7 @@ export const sunniOverview: Topic = {
       id: 'sno-6',
       objection: 'I already have everything: a preserved Book, a complete law and the best example to follow. What could Christianity add?',
       response:
-        'Sunni Islam gives you guidance: what to believe and what to do. By its own account it cannot tell you that you will be accepted. Muhammad said, “The deeds of anyone of you will not save you”, and of himself, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463). On the Day the deeds are weighed (Quran 23:102-103). Jesus offers himself, not only guidance: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). And his apostle writes “so that you may know that you have eternal life” (1 John 5:13).',
+        'Sunni Islam gives you guidance: what to believe and what to do. By its own account it cannot tell you that you will be accepted. Muhammad said, “The deeds of anyone of you will not save you,” and of himself, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463). On the Day the deeds are weighed (Quran 23:102-103). Jesus offers himself, not only guidance: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). And his apostle writes “so that you may know that you have eternal life” (1 John 5:13).',
       keyPoints: ['Guidance is not assurance.', 'Muhammad said deeds would not save even him.', 'Christ gives himself, and certainty with him.'],
       references: ['Sahih al-Bukhari 6463', 'Quran 23:102-103', 'Matthew 11:28', '1 John 5:13'],
       followUps: [
@@ -282,7 +282,7 @@ export const sunniOverview: Topic = {
         },
         {
           reply: 'Your Bible has been changed, so I cannot trust its promises.',
-          answer: 'The Quran does not say so. It tells Christians of Muhammad’s day, “let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47), and says, “None can alter His words” (Quran 6:115). A complete copy of the New Testament survives from the fourth century, more than two hundred years before Muhammad was born, and papyrus copies of many of its books are older still. The Gospel he pointed to is the one we have. See Answering: “The Bible Has Been Corrupted”.',
+          answer: 'The Quran does not say so. It tells Christians of Muhammad’s day, “let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47), and says, “None can alter His words” (Quran 6:115). A complete copy of the New Testament survives from the fourth century, more than two hundred years before Muhammad was born, and papyrus copies of many of its books are older still. The Gospel he pointed to is the one we have. See Answering: “The Bible Has Been Corrupted.”',
           followUps: [
             {
               reply: 'That verse means the original Gospel given to Jesus, not the four books you carry now.',
@@ -369,7 +369,7 @@ export const sunniOverview: Topic = {
       options: [
         'Umar’s report of the verse commanding stoning (Sahih al-Bukhari 6830)',
         'Mu‘adh insisting a man who returned to Judaism be killed (Sahih al-Bukhari 6923)',
-        'The saying about honouring a guest (Sahih al-Bukhari 6018)',
+        'The saying about honoring a guest (Sahih al-Bukhari 6018)',
         'The report that lists one who “leaves the Muslims” (Sahih al-Bukhari 6878)',
       ],
       answer: 1,
@@ -582,7 +582,7 @@ export const sunniOverview: Topic = {
       options: [
         'That they are equal in authority to the Quran itself',
         'That scholars agree they are the most authentic books after the Quran',
-        'That no earlier scholar had ever criticised any report in them',
+        'That no earlier scholar had ever criticized any report in them',
         'That they are sound in their chains but not in their content',
       ],
       answer: 1,
@@ -778,7 +778,7 @@ export const sunniOverview: Topic = {
         'About twenty, all on technical points in the chains',
       ],
       answer: 1,
-      explanation: 'He criticised about two hundred narrations, almost all on technical points about their chains, and al-Nawawi says all or most were answered.',
+      explanation: 'He criticized about two hundred narrations, almost all on technical points about their chains, and al-Nawawi says all or most were answered.',
     },
     {
       id: 'sno-q44',
@@ -820,7 +820,7 @@ export const sunniOverview: Topic = {
       id: 'sno-q47',
       question: 'By the lesson, what stands at the end of the long chain a Sunni is asked to trust?',
       options: [
-        'A Saviour who gives assurance of Paradise',
+        'A Savior who gives assurance of Paradise',
         'A law to keep and an example to copy',
         'A sure promise of salvation for the faithful',
         'A living teacher who speaks for God today',
@@ -850,7 +850,7 @@ export const sunniOverview: Topic = {
         '“Which of you can prove Me guilty of sin?”',
       ],
       answer: 3,
-      explanation: 'The example Christians follow is also the sinless Saviour they trust.',
+      explanation: 'The example Christians follow is also the sinless Savior they trust.',
     },
     {
       id: 'sno-q50',

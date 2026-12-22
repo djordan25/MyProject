@@ -11,7 +11,7 @@ export const oldTestamentApocrypha: Topic = {
       keyLine: 'These are Jewish books from before or near the time of Jesus; all sides here think them worth reading, and the question is whether they are Scripture.',
       body: [
         'Open a Catholic Bible and you will find seven books in the Old Testament that most Protestant Bibles lack: Tobit, Judith, the Wisdom of Solomon, Sirach (also called Ecclesiasticus), Baruch (which includes the Letter of Jeremiah), and 1 and 2 Maccabees. Esther and Daniel are also longer. Orthodox Bibles have all of these and a few more, such as 1 Esdras, the Prayer of Manasseh, Psalm 151 and 3 Maccabees.',
-        'Protestants usually call these books the Apocrypha, from a Greek word meaning “hidden”. Catholics call them deuterocanonical, a term coined in 1566 for books whose place in the canon was settled later. In Catholic teaching they are no less Scripture than the rest. Orthodox Christians often call them “the books that are read”.',
+        'Protestants usually call these books the Apocrypha, from a Greek word meaning “hidden.” Catholics call them deuterocanonical, a term coined in 1566 for books whose place in the canon was settled later. In Catholic teaching they are no less Scripture than the rest. Orthodox Christians often call them “the books that are read.”',
         'They are Jewish books, written before the time of Jesus or close to it. Sirach was written in Hebrew in Jerusalem early in the second century BC and was put into Greek by the author’s grandson in Egypt. 1 Maccabees, written about 100 BC, tells the story of the Jewish revolt against the Greek kings of Syria. The Wisdom of Solomon was written in Greek, probably at Alexandria and probably in the first century BC. Tobit and Judith are stories of faithful Jews under foreign rule.',
         'This lesson is about a disagreement among Christians, and the books deserve respect. Nobody in this discussion doubts that they are worth reading. The question is whether they are Scripture.',
       ],
@@ -40,8 +40,8 @@ export const oldTestamentApocrypha: Topic = {
       heading: 'Jesus, the apostles and these books',
       keyLine: 'Jesus and the apostles never cite the Apocrypha as Scripture, which is real evidence but falls short of proof.',
       body: [
-        'Jesus and the apostles quote the Old Testament constantly, often with the words “it is written”. Jesus speaks of “the Law of Moses, the Prophets, and the Psalms” (Luke 24:44). Paul says of the Jewish people that “they have been entrusted with the very words of God” (Romans 3:2). Jesus argued with the Pharisees and the Sadducees about many things. The Gospels record no argument about which books were Scripture.',
-        'Protestants often say that the New Testament never quotes the Apocrypha. Put that carefully. No New Testament writer quotes one of these books with a formula such as “it is written” or “Scripture says”. But the writers knew them. Hebrews speaks of those who “were tortured and refused their release, so that they might gain a better resurrection” (Hebrews 11:35), and most commentators see there the martyrs of chapters 6 and 7 of 2 Maccabees. Paul’s account of idolatry in the first chapter of Romans runs close to chapters 13 and 14 of the Wisdom of Solomon. Jesus was in the temple at the Feast of Dedication (John 10:22), the festival whose origin is told in 1 Maccabees.',
+        'Jesus and the apostles quote the Old Testament constantly, often with the words “it is written.” Jesus speaks of “the Law of Moses, the Prophets, and the Psalms” (Luke 24:44). Paul says of the Jewish people that “they have been entrusted with the very words of God” (Romans 3:2). Jesus argued with the Pharisees and the Sadducees about many things. The Gospels record no argument about which books were Scripture.',
+        'Protestants often say that the New Testament never quotes the Apocrypha. Put that carefully. No New Testament writer quotes one of these books with a formula such as “it is written” or “Scripture says.” But the writers knew them. Hebrews speaks of those who “were tortured and refused their release, so that they might gain a better resurrection” (Hebrews 11:35), and most commentators see there the martyrs of chapters 6 and 7 of 2 Maccabees. Paul’s account of idolatry in the first chapter of Romans runs close to chapters 13 and 14 of the Wisdom of Solomon. Jesus was in the temple at the Feast of Dedication (John 10:22), the festival whose origin is told in 1 Maccabees.',
         'The argument from quotation cuts less cleanly than either side would like. Several books that everyone accepts, such as Esther, Ecclesiastes and the Song of Songs, are not quoted in the New Testament either. And Jude quotes a prophecy of Enoch (Jude 1:14-15) in words found in 1 Enoch, a book that is in neither the Catholic nor the Protestant Bible. So being quoted does not make a book Scripture, and not being quoted does not shut a book out.',
         'What can be said is modest. Jesus and the apostles treat the Scriptures of the Jews as a known body of writings. They never cite one of these books as Scripture. They never fault the Jews for having too short a list. That is real evidence, but it falls short of proof.',
       ],
@@ -53,7 +53,7 @@ export const oldTestamentApocrypha: Topic = {
       body: [
         'Christians of the first centuries read their Old Testament in Greek, and many of them quoted these books alongside the others. The historian J. N. D. Kelly, an Anglican, wrote that the Old Testament received in the early church was bulkier than the twenty-two books of the Hebrew Bible. This is the strongest part of the Catholic and Orthodox case, and Protestants should grant it.',
         'Yet when Christians in the East drew up lists, several followed the Hebrew count. Athanasius of Alexandria, in his Easter letter of 367, lists twenty-two Old Testament books. He then names Wisdom, Sirach, Esther, Judith and Tobit as books that are not in the canon but were appointed by the fathers to be read by new believers. His list is not the Protestant one. It includes Baruch and the Letter of Jeremiah, and it leaves Esther out.',
-        'Jerome, who translated the Old Testament from Hebrew into Latin, drew the same kind of line. In a preface written about 391 he said that Wisdom, Sirach, Judith and Tobit “are not in the canon”. In another he said that the church reads such books “for the edification of the people, not to give authority to doctrines of the Church”. Jerome translated Tobit and Judith all the same.',
+        'Jerome, who translated the Old Testament from Hebrew into Latin, drew the same kind of line. In a preface written about 391 he said that Wisdom, Sirach, Judith and Tobit “are not in the canon.” In another he said that the church reads such books “for the edification of the people, not to give authority to doctrines of the Church.” Jerome translated Tobit and Judith all the same.',
         'Augustine took the other view. In his book On Christian Doctrine he lists forty-four Old Testament books, with Tobit, Judith, the two books of Maccabees, Wisdom and Sirach among them. Councils of North African bishops at Hippo in 393 and at Carthage in 397 and 419 gave a list of the same kind, and the canon of 419 asks that it be sent to the bishop of Rome for confirmation. These were regional councils. From then on the Latin Bible carried these books for more than a thousand years, and Jerome’s prefaces were copied with them.',
       ],
     },
@@ -62,9 +62,9 @@ export const oldTestamentApocrypha: Topic = {
       keyLine: 'Luther printed these books in 1534 as useful but not equal to Scripture, and in 1546 Trent declared seven of them sacred and canonical.',
       body: [
         'Both views were alive on the eve of the Reformation. In 1442 the Council of Florence listed Tobit, Judith, Wisdom, Sirach, Baruch and Maccabees with the other books of Scripture. Yet Cardinal Ximenes, in the great Spanish edition of the Bible that Pope Leo X approved in 1520, described them as books outside the canon which the church receives for the edification of the people.',
-        'At the Leipzig debate of 1519 Luther disputed whether 2 Maccabees was canonical. When his complete German Bible appeared in 1534 he did not remove these books. He gathered them between the Testaments under a heading which says that they “are not held equal to the sacred Scriptures, and nevertheless are useful and good to read”.',
-        'Rome answered at the Council of Trent. On 8 April 1546 the council named Tobit, Judith, Wisdom, Sirach, Baruch and the two books of Maccabees among the sacred books, and pronounced an anathema on anyone who would not receive them as sacred and canonical. Catholics see this as confirming the list of Carthage and Florence. From then on Jerome’s position was closed to Catholics. Trent’s list does not include 1 Esdras, 3 Maccabees or the Prayer of Manasseh.',
-        'Protestants went on printing the books. The Church of England’s Articles of Religion say that the church reads them “for example of life and instruction of manners” but does not use them to establish any doctrine. The King James Bible of 1611 printed them between the Testaments. The Westminster Confession of 1647 took a harder line and called them “no part of the Canon of the Scripture”. They dropped out of most English Bibles later. A turning point came in 1826, when the British and Foreign Bible Society, after a long dispute, ruled that its founding law excluded circulating the Apocrypha.',
+        'At the Leipzig debate of 1519 Luther disputed whether 2 Maccabees was canonical. When his complete German Bible appeared in 1534 he did not remove these books. He gathered them between the Testaments under a heading which says that they “are not held equal to the sacred Scriptures, and nevertheless are useful and good to read.”',
+        'Rome answered at the Council of Trent. On April 8, 1546, the council named Tobit, Judith, Wisdom, Sirach, Baruch and the two books of Maccabees among the sacred books, and pronounced an anathema on anyone who would not receive them as sacred and canonical. Catholics see this as confirming the list of Carthage and Florence. From then on Jerome’s position was closed to Catholics. Trent’s list does not include 1 Esdras, 3 Maccabees or the Prayer of Manasseh.',
+        'Protestants went on printing the books. The Church of England’s Articles of Religion say that the church reads them “for example of life and instruction of manners” but does not use them to establish any doctrine. The King James Bible of 1611 printed them between the Testaments. The Westminster Confession of 1647 took a harder line and called them “no part of the Canon of the Scripture.” They dropped out of most English Bibles later. A turning point came in 1826, when the British and Foreign Bible Society, after a long dispute, ruled that its founding law excluded circulating the Apocrypha.',
       ],
     },
     {
@@ -84,12 +84,12 @@ export const oldTestamentApocrypha: Topic = {
       body: [
         'With a Catholic or Orthodox friend, begin with what you share. You have the same twenty-seven New Testament books, the same Law, Prophets and Psalms, and the same Lord. Then be accurate about history. Do not say that Rome added these books at Trent. They had been in the Latin Bible for more than a thousand years. In return you may ask your friend not to say that Luther tore them out. He printed them, and the distinction he drew is as old as Jerome and Athanasius.',
         'State your own position modestly. You might say: “I follow the Scriptures that Jesus and the apostles received from the Jewish people. These books were not in the Hebrew Bible. The New Testament never cites them as Scripture. Teachers as respected as Athanasius and Jerome set them apart. I read them and learn from them, but I do not build doctrine on them.” Admit the weak points before your friend has to raise them.',
-        'With a sceptic or a Muslim friend the point is different. Nothing has been hidden. These books are printed in every Catholic Bible and sold in ordinary bookshops, and the disagreement about them has been carried on in the open since the fourth century. It concerns Jewish books written before Jesus was born. It does not touch the four Gospels or the letters of Paul.',
+        'With a skeptic or a Muslim friend the point is different. Nothing has been hidden. These books are printed in every Catholic Bible and sold in ordinary bookshops, and the disagreement about them has been carried on in the open since the fourth century. It concerns Jewish books written before Jesus was born. It does not touch the four Gospels or the letters of Paul.',
         'And read them. 1 Maccabees tells what happened between the Old Testament and the New. Sirach and Wisdom are full of thought about God, creation and the good life. You can say honestly that a book is not Scripture and still be glad of it, as Paul was glad to quote a Greek poet: “We are His offspring” (Acts 17:28).',
       ],
       argument: [
         'Jesus and the apostles treat the Scriptures of the Jews as a known body of writings, and they never fault the Jews for having too short a list.',
-        'None of these books is in the Hebrew Bible, and no New Testament writer quotes one with a formula such as “it is written” or “Scripture says”.',
+        'None of these books is in the Hebrew Bible, and no New Testament writer quotes one with a formula such as “it is written” or “Scripture says.”',
         'In the fourth century Athanasius and Jerome said that books such as Wisdom, Sirach, Judith and Tobit are not in the canon, though the church reads them.',
         'So there is real evidence, though it falls short of proof, for setting these books apart from Scripture: reading and learning from them, but not building doctrine on them.',
       ],
@@ -123,7 +123,7 @@ export const oldTestamentApocrypha: Topic = {
         {
           reply: 'Jerome himself translated Tobit and Judith, and the whole church went on reading them. In practice he accepted them.',
           answer:
-            'He did translate them, and he valued them, and so do I. But he was explicit about the difference. The church reads these books, he wrote, “for the edification of the people, not to give authority to doctrines of the Church”. That is very nearly what the Church of England said almost twelve hundred years later, and it is how Luther’s Bible and the King James Bible treated them. To read a book in church and to prove doctrine from it are two different things, and Jerome is the one who taught the West to tell them apart.',
+            'He did translate them, and he valued them, and so do I. But he was explicit about the difference. The church reads these books, he wrote, “for the edification of the people, not to give authority to doctrines of the Church.” That is very nearly what the Church of England said almost twelve hundred years later, and it is how Luther’s Bible and the King James Bible treated them. To read a book in church and to prove doctrine from it are two different things, and Jerome is the one who taught the West to tell them apart.',
         },
       ],
     },
@@ -131,7 +131,7 @@ export const oldTestamentApocrypha: Topic = {
       id: 'ota-2',
       objection: 'The apostles used the Greek Septuagint, and the Septuagint contains these books. The New Testament is full of echoes of Wisdom and Sirach. They were part of the apostles’ Bible.',
       response:
-        'The first part is right. The New Testament writers usually quote the Old Testament in Greek, and they knew these books. Hebrews 11 very probably has the martyrs of 2 Maccabees in view. But two things need care. The Greek Bibles that contain these books are Christian copies from the fourth and fifth centuries. They differ from one another, and they include 4 Maccabees, which your church does not accept. They cannot tell us what was in a first-century collection. And knowing a book is different from citing it as Scripture. Jude quotes 1 Enoch (Jude 1:14-15), and neither of us has that in our Bible. No New Testament writer introduces one of these books with “it is written”.',
+        'The first part is right. The New Testament writers usually quote the Old Testament in Greek, and they knew these books. Hebrews 11 very probably has the martyrs of 2 Maccabees in view. But two things need care. The Greek Bibles that contain these books are Christian copies from the fourth and fifth centuries. They differ from one another, and they include 4 Maccabees, which your church does not accept. They cannot tell us what was in a first-century collection. And knowing a book is different from citing it as Scripture. Jude quotes 1 Enoch (Jude 1:14-15), and neither of us has that in our Bible. No New Testament writer introduces one of these books with “it is written.”',
       keyPoints: [
         'Grant that the apostles used the Greek Old Testament and knew these books.',
         'The great Septuagint codices are later Christian copies and do not agree with one another.',
@@ -157,9 +157,9 @@ export const oldTestamentApocrypha: Topic = {
       id: 'ota-3',
       objection: 'In the Orthodox Church these books have been read and prayed in worship from the beginning. Scripture is what the church reads. You are judging the church’s Bible by the synagogue’s.',
       response:
-        'I respect that, and I think Protestants have lost something by no longer reading these books at all. But the Eastern tradition itself keeps a distinction that I would hold on to. Athanasius, in his letter of 367, lists the books of the canon and then names Wisdom, Sirach, Judith and Tobit as books that are not in the canon but were appointed by the fathers to be read. The Orthodox name for them, “the books that are read”, sounds very like that. Bishop Kallistos Ware writes that most Orthodox scholars today place them on a lower footing than the rest of the Old Testament. So I wonder whether we are as far apart as it seems. I read them too. I only decline to prove doctrine from them.',
+        'I respect that, and I think Protestants have lost something by no longer reading these books at all. But the Eastern tradition itself keeps a distinction that I would hold on to. Athanasius, in his letter of 367, lists the books of the canon and then names Wisdom, Sirach, Judith and Tobit as books that are not in the canon but were appointed by the fathers to be read. The Orthodox name for them, “the books that are read,” sounds very like that. Bishop Kallistos Ware writes that most Orthodox scholars today place them on a lower footing than the rest of the Old Testament. So I wonder whether we are as far apart as it seems. I read them too. I only decline to prove doctrine from them.',
       keyPoints: [
-        'Honour the place these books have in Orthodox worship.',
+        'Honor the place these books have in Orthodox worship.',
         'Athanasius distinguished books in the canon from books appointed to be read.',
         'Ware says most Orthodox scholars today give them a lower footing.',
       ],
@@ -317,7 +317,7 @@ export const oldTestamentApocrypha: Topic = {
         'That they were not worth translating into Latin at all',
       ],
       answer: 0,
-      explanation: 'He said they “are not in the canon”, yet he translated Tobit and Judith. Augustine took the other view and listed them with the rest.',
+      explanation: 'He said they “are not in the canon,” yet he translated Tobit and Judith. Augustine took the other view and listed them with the rest.',
     },
     {
       id: 'ota-q7',
@@ -333,7 +333,7 @@ export const oldTestamentApocrypha: Topic = {
     },
     {
       id: 'ota-q8',
-      question: 'What did the Council of Trent decide on 8 April 1546?',
+      question: 'What did the Council of Trent decide on April 8, 1546?',
       options: [
         'That they may be read but not used to establish doctrine',
         'That 1 Esdras and the Prayer of Manasseh are canonical',
@@ -389,7 +389,7 @@ export const oldTestamentApocrypha: Topic = {
         'Books written in Greek rather than in Hebrew',
       ],
       answer: 0,
-      explanation: 'The term was coined in 1566 for books whose place in the canon was settled later. In Catholic teaching they are no less Scripture than the rest; “hidden” is the meaning of “Apocrypha”.',
+      explanation: 'The term was coined in 1566 for books whose place in the canon was settled later. In Catholic teaching they are no less Scripture than the rest; “hidden” is the meaning of “Apocrypha.”',
     },
     {
       id: 'ota-q13',
@@ -569,7 +569,7 @@ export const oldTestamentApocrypha: Topic = {
         'The Prophets, the Psalms, and the Maccabees',
       ],
       answer: 1,
-      explanation: 'Jesus speaks of “the Law of Moses, the Prophets, and the Psalms”. “The books that are read” is the Orthodox name for the books in this lesson.',
+      explanation: 'Jesus speaks of “the Law of Moses, the Prophets, and the Psalms.” “The books that are read” is the Orthodox name for the books in this lesson.',
     },
     {
       id: 'ota-q28',
@@ -581,7 +581,7 @@ export const oldTestamentApocrypha: Topic = {
         'Romans 3:2',
       ],
       answer: 0,
-      explanation: 'Hebrews speaks of those who “were tortured and refused their release”, and most commentators see there the martyrs of 2 Maccabees 6 and 7.',
+      explanation: 'Hebrews speaks of those who “were tortured and refused their release,” and most commentators see there the martyrs of 2 Maccabees 6 and 7.',
     },
     {
       id: 'ota-q29',
@@ -981,7 +981,7 @@ export const oldTestamentApocrypha: Topic = {
     },
     {
       id: 'ota-q62',
-      question: 'A sceptic says the church cut books from the Bible, so who knows what else was cut. What reply follows the lesson?',
+      question: 'A skeptic says the church cut books from the Bible, so who knows what else was cut. What reply follows the lesson?',
       options: [
         'The books were cut, but only because they were found to be forgeries',
         'Nothing was cut in secret: the books are in print and argued openly',
@@ -993,7 +993,7 @@ export const oldTestamentApocrypha: Topic = {
     },
     {
       id: 'ota-q63',
-      question: 'A sceptic asks why he should trust the middle if Christians disagree on the edges. What is the lesson’s reply?',
+      question: 'A skeptic asks why he should trust the middle if Christians disagree on the edges. What is the lesson’s reply?',
       options: [
         'The middle does not depend on the edges',
         'A council has now settled the edges too',

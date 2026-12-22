@@ -20,7 +20,7 @@ export const otherGospels: Topic = {
       keyLine: 'The Gospel of Thomas is a list of sayings with no story, cross or resurrection, and most scholars date it to the second century.',
       body: [
         'This is the most important of the other gospels. The only complete copy is in Coptic, the language of Christian Egypt, in a book copied in the fourth century and found near Nag Hammadi in Upper Egypt late in 1945, most likely in December. Three Greek fragments had already been dug up at Oxyrhynchus, also in Egypt, in 1897 and 1903. They come from three different copies, the oldest written around AD 200 or in the decades after. Nobody knew what they were until the Coptic text was found.',
-        'It is a list of 114 sayings, most of them introduced with the words “Jesus said”. There is no story: no birth, no miracles, no trial, no cross, no resurrection. It opens by calling itself the secret sayings of the living Jesus, written down by Didymus Judas Thomas, and promises that whoever finds the meaning of these sayings will not taste death. Roughly half the sayings resemble ones in Matthew, Mark and Luke. Others are strange to a reader of the New Testament. In the last saying Peter asks that Mary leave because “females are not worthy of life”, and Jesus answers that he will make her male.',
+        'It is a list of 114 sayings, most of them introduced with the words “Jesus said.” There is no story: no birth, no miracles, no trial, no cross, no resurrection. It opens by calling itself the secret sayings of the living Jesus, written down by Didymus Judas Thomas, and promises that whoever finds the meaning of these sayings will not taste death. Roughly half the sayings resemble ones in Matthew, Mark and Luke. Others are strange to a reader of the New Testament. In the last saying Peter asks that Mary leave because “females are not worthy of life,” and Jesus answers that he will make her male.',
         'Its date is disputed, and you should say so. Koester, Stephen Patterson and April DeConick have argued that Thomas, or an early core of it, is independent of the four Gospels and may go back to the first century. Most scholars date the book as we have it to the second century. One reason often given, though it is disputed, is that several sayings seem to follow the wording Matthew and Luke produced when they edited Mark, which would mean the author knew those Gospels. Simon Gathercole and Mark Goodacre set out that case in 2012.',
         'The churches did not receive it for reasons you can check by reading it. It came with no known history linking it to the apostle. It offers life through understanding secret sayings, and it is silent about the death and resurrection that Paul, writing in the 50s, calls “of first importance” (1 Corinthians 15:3). Eusebius, early in the fourth century, lists a Gospel of Thomas among books put forward under apostles’ names that no church writer in the succession had seen fit to mention.',
       ],
@@ -30,9 +30,9 @@ export const otherGospels: Topic = {
       heading: 'The Gospel of Peter',
       keyLine: 'A bishop around AD 200 read the Gospel of Peter, weighed it, and rejected it as not handed down to the churches.',
       body: [
-        'What survives for certain is one portion, found in a grave at Akhmim in Upper Egypt in the winter of 1886 to 1887 and published in 1892. The copy was made in the early Middle Ages. It begins in the middle of the trial of Jesus and breaks off in the middle of a sentence after the resurrection. The narrator speaks as “I, Simon Peter”.',
-        'It tells the passion much as the four Gospels do, with differences. Herod gives the order for the execution, and the blame is moved from Pilate to the Jewish leaders. On the cross Jesus is silent “as though having no pain”, and his cry is “My power, my power, thou hast forsaken me”. Then comes the scene that the four Gospels never describe, the resurrection itself. The guards see three men come out of the tomb, two of them holding up the third, with heads reaching to heaven and beyond, and a cross following them. A voice from heaven asks about preaching to those who sleep, and the cross answers, “Yea”.',
-        'We also know how the book was received, because Eusebius preserves part of a letter by Serapion, bishop of Antioch. Serapion found the church at Rhossus reading a Gospel of Peter. At first he allowed it. When he learned it was being used to support false teaching he borrowed a copy and read it through. He reported that most of it agreed with the true teaching of the Saviour, but that some things had been added, and he rejected it as a writing under Peter’s name that had not been handed down to the churches. So we have an account of how one bishop handled such a book around AD 200. He read it, weighed it, and gave his reasons in a letter.',
+        'What survives for certain is one portion, found in a grave at Akhmim in Upper Egypt in the winter of 1886 to 1887 and published in 1892. The copy was made in the early Middle Ages. It begins in the middle of the trial of Jesus and breaks off in the middle of a sentence after the resurrection. The narrator speaks as “I, Simon Peter.”',
+        'It tells the passion much as the four Gospels do, with differences. Herod gives the order for the execution, and the blame is moved from Pilate to the Jewish leaders. On the cross Jesus is silent “as though having no pain,” and his cry is “My power, my power, thou hast forsaken me.” Then comes the scene that the four Gospels never describe, the resurrection itself. The guards see three men come out of the tomb, two of them holding up the third, with heads reaching to heaven and beyond, and a cross following them. A voice from heaven asks about preaching to those who sleep, and the cross answers, “Yea.”',
+        'We also know how the book was received, because Eusebius preserves part of a letter by Serapion, bishop of Antioch. Serapion found the church at Rhossus reading a Gospel of Peter. At first he allowed it. When he learned it was being used to support false teaching he borrowed a copy and read it through. He reported that most of it agreed with the true teaching of the Savior, but that some things had been added, and he rejected it as a writing under Peter’s name that had not been handed down to the churches. So we have an account of how one bishop handled such a book around AD 200. He read it, weighed it, and gave his reasons in a letter.',
         'Most scholars date the Gospel of Peter to the second century and think it draws on the four Gospels. A minority, John Dominic Crossan the best known, have argued that an older passion account lies behind it.',
       ],
     },
@@ -40,19 +40,19 @@ export const otherGospels: Topic = {
       heading: 'The Gospel of Judas',
       keyLine: 'The Gospel of Judas tells us about a second-century movement, and scholars do not treat it as a source for the historical Judas.',
       body: [
-        'About AD 180 Irenaeus, bishop of Lyon, wrote that a certain group honoured Judas as the one disciple who knew the truth, and that they had produced a “fictitious history” which they called the Gospel of Judas. For centuries that was all anyone knew. Then a Coptic book, now called Codex Tchacos, was reportedly found in Middle Egypt in the 1970s. It passed through dealers’ hands for more than twenty years and was badly damaged before it was restored. Radiocarbon tests placed it in the third or fourth century. The Gospel of Judas in it was published in 2006. Scholars think it was first written in Greek around the middle of the second century.',
+        'About AD 180 Irenaeus, bishop of Lyon, wrote that a certain group honored Judas as the one disciple who knew the truth, and that they had produced a “fictitious history” which they called the Gospel of Judas. For centuries that was all anyone knew. Then a Coptic book, now called Codex Tchacos, was reportedly found in Middle Egypt in the 1970s. It passed through dealers’ hands for more than twenty years and was badly damaged before it was restored. Radiocarbon tests placed it in the third or fourth century. The Gospel of Judas in it was published in 2006. Scholars think it was first written in Greek around the middle of the second century.',
         'It is a set of conversations between Jesus and the disciples, and then with Judas alone, in the days before the Passover. Jesus laughs at the disciples when they give thanks over bread, because they are praying to their own god, the lower being who made this world. He tells Judas about a higher realm and a holy race to which the twelve do not belong. It ends when Judas hands Jesus over, with no crucifixion and no resurrection.',
-        'The first publicity said that the book made Judas a hero who betrayed Jesus at Jesus’ own request. Other scholars, April DeConick among them, replied that the text calls Judas the “thirteenth daimon”, a word they translate “demon”, and shuts him out of the holy race, and many now read him as a tragic or even a dark figure. Either way the book tells us about a second-century movement, usually called Sethian Gnosticism, and its quarrel with the wider church. Scholars do not treat it as a source for the historical Judas. And its teaching that the God of Israel is a lesser being is why no church that read the Old Testament as Scripture could receive it.',
+        'The first publicity said that the book made Judas a hero who betrayed Jesus at Jesus’ own request. Other scholars, April DeConick among them, replied that the text calls Judas the “thirteenth daimon,” a word they translate “demon,” and shuts him out of the holy race, and many now read him as a tragic or even a dark figure. Either way the book tells us about a second-century movement, usually called Sethian Gnosticism, and its quarrel with the wider church. Scholars do not treat it as a source for the historical Judas. And its teaching that the God of Israel is a lesser being is why no church that read the Old Testament as Scripture could receive it.',
       ],
     },
     {
       heading: 'The Gospels of Mary and Philip',
       keyLine: 'Neither the Gospel of Mary nor the Gospel of Philip says in so many words that Jesus and Mary Magdalene were married.',
       body: [
-        'The Gospel of Mary survives in a Coptic book of about the fifth century, bought in Cairo in 1896 and now in Berlin, and in two small Greek fragments from the third century. More than half of it is missing, including the opening pages. Most scholars place its writing in the second century. The risen Saviour teaches the disciples and leaves. Mary, who is never called Magdalene in the text though most readers take her to be, comforts them and tells of a vision in which a soul rises past hostile powers. Andrew and Peter doubt that the Saviour would have said such things privately to a woman. Levi answers that if the Saviour made her worthy, they have no right to reject her.',
-        'The Gospel of Philip is in the same Nag Hammadi book as Thomas. It is a collection of short reflections on sacraments and salvation with no story, and it is usually dated to the late second or the third century and linked with the followers of the teacher Valentinus. It is the source of a famous claim. It calls Mary Magdalene the Lord’s “companion”, and another passage says that he loved her more than the other disciples and used to kiss her often. The papyrus has holes at that point, and the word saying where he kissed her is missing.',
-        'Neither book says in so many words that Jesus and Mary Magdalene were married. The word translated “companion” can mean a partner of several kinds, and in the passage itself the disciples ask why he loves her more than them, which is a question about a favoured disciple. No ancient text, inside or outside the Bible, plainly says that Jesus had a wife, though Karen King has argued that Philip pictures Mary as his spouse.',
-        'These two books do show that some second-century Christians honoured Mary as one who understood Jesus better than the men. The four Gospels honour her too. She was among the women who followed and supported him (Luke 8:2), and she was the first to see him risen and to carry the news: “I have seen the Lord” (John 20:18).',
+        'The Gospel of Mary survives in a Coptic book of about the fifth century, bought in Cairo in 1896 and now in Berlin, and in two small Greek fragments from the third century. More than half of it is missing, including the opening pages. Most scholars place its writing in the second century. The risen Savior teaches the disciples and leaves. Mary, who is never called Magdalene in the text though most readers take her to be, comforts them and tells of a vision in which a soul rises past hostile powers. Andrew and Peter doubt that the Savior would have said such things privately to a woman. Levi answers that if the Savior made her worthy, they have no right to reject her.',
+        'The Gospel of Philip is in the same Nag Hammadi book as Thomas. It is a collection of short reflections on sacraments and salvation with no story, and it is usually dated to the late second or the third century and linked with the followers of the teacher Valentinus. It is the source of a famous claim. It calls Mary Magdalene the Lord’s “companion,” and another passage says that he loved her more than the other disciples and used to kiss her often. The papyrus has holes at that point, and the word saying where he kissed her is missing.',
+        'Neither book says in so many words that Jesus and Mary Magdalene were married. The word translated “companion” can mean a partner of several kinds, and in the passage itself the disciples ask why he loves her more than them, which is a question about a favored disciple. No ancient text, inside or outside the Bible, plainly says that Jesus had a wife, though Karen King has argued that Philip pictures Mary as his spouse.',
+        'These two books do show that some second-century Christians honored Mary as one who understood Jesus better than the men. The four Gospels honor her too. She was among the women who followed and supported him (Luke 8:2), and she was the first to see him risen and to carry the news: “I have seen the Lord” (John 20:18).',
       ],
       references: ['Luke 8:1-3', 'John 20:11-18'],
     },
@@ -71,13 +71,13 @@ export const otherGospels: Topic = {
       heading: 'Why four',
       keyLine: 'No council chose the four Gospels: on most scholars’ dating they are the earliest, and the others were weighed in public argument and left out.',
       body: [
-        'Most scholars, sceptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion. Luke says that his account rests on what was handed down by “the initial eyewitnesses and servants of the word” (Luke 1:2). Of the other gospels, only Thomas has serious defenders of a first-century date, and they are a minority.',
+        'Most scholars, skeptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion. Luke says that his account rests on what was handed down by “the initial eyewitnesses and servants of the word” (Luke 1:2). Of the other gospels, only Thomas has serious defenders of a first-century date, and they are a minority.',
         'The four are also attested early and widely. Around AD 170 Tatian wove them into one continuous story, the Diatessaron. Around AD 180 Irenaeus, in Gaul, argued that there are four Gospels and no more, and he noted that the rival groups each leaned on one of them: the Ebionites on Matthew, Marcion on Luke, the followers of Valentinus on John. The list called the Muratorian fragment, usually dated to the late second century though some scholars put it in the fourth, names Luke and John as the third and fourth Gospels.',
         'The churches’ tests can be seen in what these writers say. Does the book come from an apostle or someone close to the apostles? Has it been handed down and read in the churches from the beginning? Does it agree with the teaching the churches had already received? Serapion applied all three to the Gospel of Peter. The Muratorian list says of another popular book, the Shepherd of Hermas, that it may be read but was written too recently to stand among the prophets and apostles.',
         'No council chose the four. The Council of Nicaea in AD 325 made no ruling about the books of the Bible. When Athanasius listed the twenty-seven books in AD 367 and warned his churches against apocryphal ones, he was a bishop with real authority, and bishops of that time did use it. The books that were left out had been weighed in public argument over the two centuries before.',
       ],
       argument: [
-        'Most scholars, sceptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion.',
+        'Most scholars, skeptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion.',
         'Of the other gospels, only Thomas has serious defenders of a first-century date, and they are a minority.',
         'Winning does not make a party right, but being later does make a source weaker.',
         'So the Gospels the churches kept are the earliest we have, and the other gospels, on most scholars’ dating, are later and weaker sources for Jesus.',
@@ -103,7 +103,7 @@ export const otherGospels: Topic = {
       response:
         'There were other gospels, and I’m glad to talk about any of them. But look at when the sorting happened. By about AD 180 Irenaeus in Gaul treats the four as settled, and Tatian, around AD 170, had already woven those four into one story. At that time Christians were an illegal minority with no power to suppress anything. They argued against the other books in writing, quoting them as they went. The reasons they gave were about history: these four were known to come from the apostles’ circle and had been read in the churches from the start, and the others had appeared later. Which of the others did you have in mind? I would like to look at it with you.',
       keyPoints: [
-        'The four were widely recognised by about AD 180, long before bishops had any power.',
+        'The four were widely recognized by about AD 180, long before bishops had any power.',
         'The other gospels were answered in open argument and are known partly from those answers.',
         'Ask which book they mean and discuss that one.',
       ],
@@ -128,7 +128,7 @@ export const otherGospels: Topic = {
       id: 'og-2',
       objection: 'Scholars say the Gospel of Thomas is as old as the four Gospels, maybe older. It shows the first Christians followed a teacher of wisdom, with no cross and no resurrection.',
       response:
-        'Some scholars do argue that, Helmut Koester and April DeConick among them, and they are serious people. Their case is that some sayings in Thomas look simpler than the versions in Matthew and Luke. Most scholars still date the book to the second century, and many argue that other sayings follow the wording that Matthew and Luke created when they edited Mark. Suppose the early date were right. Thomas would be one more first-century source, and it would still be a list of sayings. The earliest Christian writings we can date are Paul’s letters from the 50s, and they are centred on the cross and the resurrection (1 Corinthians 15:3-5).',
+        'Some scholars do argue that, Helmut Koester and April DeConick among them, and they are serious people. Their case is that some sayings in Thomas look simpler than the versions in Matthew and Luke. Most scholars still date the book to the second century, and many argue that other sayings follow the wording that Matthew and Luke created when they edited Mark. Suppose the early date were right. Thomas would be one more first-century source, and it would still be a list of sayings. The earliest Christian writings we can date are Paul’s letters from the 50s, and they are centered on the cross and the resurrection (1 Corinthians 15:3-5).',
       keyPoints: [
         'Grant that a minority of serious scholars date Thomas, or a core of it, early.',
         'Most date it to the second century, and many argue that it knows Matthew’s and Luke’s editing.',
@@ -165,7 +165,7 @@ export const otherGospels: Topic = {
           followUps: [
             {
               reply: 'Pagels argues that the bishops rejected these books because the books threatened the bishops’ authority. It was about power.',
-              answer: 'There is something in that. A faith in which each person finds the truth within needs no bishop, and bishops noticed. People’s motives are usually mixed. But a motive does not settle whether a judgement was correct. The same churches kept books that shame their own leaders: Peter denies Jesus, and the disciples run away. And the dates are what they are whatever anyone’s motives were. The Gospel of Judas was written in the second century whether Irenaeus liked it or not.',
+              answer: 'There is something in that. A faith in which each person finds the truth within needs no bishop, and bishops noticed. People’s motives are usually mixed. But a motive does not settle whether a judgment was correct. The same churches kept books that shame their own leaders: Peter denies Jesus, and the disciples run away. And the dates are what they are whatever anyone’s motives were. The Gospel of Judas was written in the second century whether Irenaeus liked it or not.',
             },
           ],
         },
@@ -175,7 +175,7 @@ export const otherGospels: Topic = {
       id: 'og-4',
       objection: 'The Gospel of Philip says Mary Magdalene was Jesus’ companion and that he kissed her on the mouth. The Gospel of Mary shows she was the leading apostle until the church wrote her out.',
       response:
-        'Let me say what those books contain. Philip calls Mary Magdalene the Lord’s “companion” and says he loved her more than the other disciples and used to kiss her. The papyrus is damaged there, and the word saying where is missing. “Mouth” is a guess. It never calls her his wife. In the Gospel of Mary, Peter doubts her and Levi defends her. Both are second- or third-century books, so they show what some Christians believed then. They do tell us that Mary was greatly honoured in some circles. She is honoured in the four Gospels as well, as the first witness of the risen Jesus (John 20:18).',
+        'Let me say what those books contain. Philip calls Mary Magdalene the Lord’s “companion” and says he loved her more than the other disciples and used to kiss her. The papyrus is damaged there, and the word saying where is missing. “Mouth” is a guess. It never calls her his wife. In the Gospel of Mary, Peter doubts her and Levi defends her. Both are second- or third-century books, so they show what some Christians believed then. They do tell us that Mary was greatly honored in some circles. She is honored in the four Gospels as well, as the first witness of the risen Jesus (John 20:18).',
       keyPoints: [
         'Philip says “companion” and never says wife. The word after “kiss her” is lost in a gap.',
         'Both books are generally dated to the second century or later.',
@@ -213,7 +213,7 @@ export const otherGospels: Topic = {
         },
         {
           reply: 'The stories in the Quran about Jesus making birds from clay and Mary in the sanctuary show these other gospels did keep true traditions that your church threw out.',
-          answer: 'That is an honest way to put it, and the overlap is real. The clay birds are in the Infancy Gospel of Thomas, and Mary fed in the temple is in the Protoevangelium of James. But read those books whole. In the first the child Jesus strikes a playmate dead. In the second the aim is to honour Mary’s lifelong virginity. Scholars date both to the second century. They were never thrown out of the Bible, because they were never in it. Christians read them as pious stories, and many still do.',
+          answer: 'That is an honest way to put it, and the overlap is real. The clay birds are in the Infancy Gospel of Thomas, and Mary fed in the temple is in the Protoevangelium of James. But read those books whole. In the first the child Jesus strikes a playmate dead. In the second the aim is to honor Mary’s lifelong virginity. Scholars date both to the second century. They were never thrown out of the Bible, because they were never in it. Christians read them as pious stories, and many still do.',
         },
       ],
     },
@@ -295,7 +295,7 @@ export const otherGospels: Topic = {
         'In 1958; Tatian, about AD 170',
       ],
       answer: 1,
-      explanation: 'It is in Codex Tchacos, a Coptic book radiocarbon dated to the third or fourth century. Irenaeus called it a “fictitious history”.',
+      explanation: 'It is in Codex Tchacos, a Coptic book radiocarbon dated to the third or fourth century. Irenaeus called it a “fictitious history.”',
     },
     {
       id: 'og-q6',
@@ -511,7 +511,7 @@ export const otherGospels: Topic = {
         'It may be read but was written too recently, like the Shepherd of Hermas',
       ],
       answer: 1,
-      explanation: 'Serapion found most of it agreed with the true teaching of the Saviour but that some things had been added, and rejected it as not handed down to the churches.',
+      explanation: 'Serapion found most of it agreed with the true teaching of the Savior but that some things had been added, and rejected it as not handed down to the churches.',
     },
     {
       id: 'og-q24',
@@ -607,7 +607,7 @@ export const otherGospels: Topic = {
         'Judas',
       ],
       answer: 0,
-      explanation: 'Andrew and Peter doubt that the Saviour would speak privately to a woman. Levi answers that if the Saviour made her worthy, they have no right to reject her.',
+      explanation: 'Andrew and Peter doubt that the Savior would speak privately to a woman. Levi answers that if the Savior made her worthy, they have no right to reject her.',
     },
     {
       id: 'og-q32',
@@ -638,7 +638,7 @@ export const otherGospels: Topic = {
       question: 'A friend says the Gospel of Philip proves Jesus married Mary Magdalene. Which reply follows the lesson?',
       options: [
         'It does call her his wife, but the book is a late forgery',
-        'It says “companion”, a word of several senses, never wife',
+        'It says “companion,” a word of several senses, never wife',
         'It never mentions Mary Magdalene at all',
         'It says so, but only one scholar believes it',
       ],
@@ -647,7 +647,7 @@ export const otherGospels: Topic = {
     },
     {
       id: 'og-q35',
-      question: 'How do the four Gospels honour Mary Magdalene?',
+      question: 'How do the four Gospels honor Mary Magdalene?',
       options: [
         'As the first to see him risen and carry the news',
         'As the author of a gospel of her own',
@@ -770,7 +770,7 @@ export const otherGospels: Topic = {
       question: 'Which three tests do the early writers show the churches using?',
       options: [
         'Age, length, and the approval of a council of bishops',
-        'Apostolic origin, the emperor’s favour, and use of Greek',
+        'Apostolic origin, the emperor’s favor, and use of Greek',
         'Apostolic origin, use from the start, and sound teaching',
         'Popularity, beauty, and agreement with Thomas',
       ],
@@ -791,7 +791,7 @@ export const otherGospels: Topic = {
     },
     {
       id: 'og-q47',
-      question: 'How do most scholars, sceptical ones included, date the four Gospels?',
+      question: 'How do most scholars, skeptical ones included, date the four Gospels?',
       options: [
         'To the first century, within about seventy years',
         'To the second century, about a hundred years on',
@@ -799,7 +799,7 @@ export const otherGospels: Topic = {
         'To the 40s, before any of Paul’s letters',
       ],
       answer: 0,
-      explanation: 'Most scholars, sceptics included, date them to the first century, within about seventy years of the crucifixion.',
+      explanation: 'Most scholars, skeptics included, date them to the first century, within about seventy years of the crucifixion.',
     },
     {
       id: 'og-q48',
@@ -851,7 +851,7 @@ export const otherGospels: Topic = {
     },
     {
       id: 'og-q52',
-      question: 'Someone speaks of “dozens of suppressed gospels”. What does the lesson advise?',
+      question: 'Someone speaks of “dozens of suppressed gospels.” What does the lesson advise?',
       options: [
         'Agree that dozens of gospels were suppressed by force',
         'Insist that there were no other gospels',
@@ -879,7 +879,7 @@ export const otherGospels: Topic = {
       options: [
         'Monks certainly buried them after 367',
         'Nobody knows who buried them or why',
-        'Bishops buried them to erase them for ever',
+        'Bishops buried them to erase them forever',
         'Their owners buried them around AD 180',
       ],
       answer: 1,
@@ -901,13 +901,13 @@ export const otherGospels: Topic = {
       id: 'og-q56',
       question: 'What are the earliest Christian writings we can date, according to the lesson?',
       options: [
-        'Thomas’s sayings, centred on secret wisdom',
-        'Paul’s letters, centred on Jesus’ sayings and not the cross',
-        'Paul’s letters, centred on the cross and resurrection',
-        'The source Q, centred on the cross',
+        'Thomas’s sayings, centered on secret wisdom',
+        'Paul’s letters, centered on Jesus’ sayings and not the cross',
+        'Paul’s letters, centered on the cross and resurrection',
+        'The source Q, centered on the cross',
       ],
       answer: 2,
-      explanation: 'The earliest datable Christian writings are Paul’s letters from the 50s, and they are centred on the cross and the resurrection.',
+      explanation: 'The earliest datable Christian writings are Paul’s letters from the 50s, and they are centered on the cross and the resurrection.',
     },
     {
       id: 'og-q57',
@@ -938,12 +938,12 @@ export const otherGospels: Topic = {
       question: 'Pagels argues that bishops rejected these books to protect their power. What reply follows the lesson?',
       options: [
         'Bishops had no interest in power, so the charge is simply false',
-        'She is right, so the bishops’ judgement on the books was wrong',
+        'She is right, so the bishops’ judgment on the books was wrong',
         'Motive settles it: books that threaten leaders are always false',
         'Motives may be mixed, but they do not settle whether it was right',
       ],
       answer: 3,
-      explanation: 'There is something in it, and motives are usually mixed. But a motive does not settle whether a judgement was correct, and the dates are what they are.',
+      explanation: 'There is something in it, and motives are usually mixed. But a motive does not settle whether a judgment was correct, and the dates are what they are.',
     },
     {
       id: 'og-q60',

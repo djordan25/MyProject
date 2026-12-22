@@ -4,7 +4,7 @@ export const hardPassages: Topic = {
   id: 'hard-passages',
   title: 'Violence and Slavery in the Bible',
   icon: '⚑',
-  summary: 'The conquest of Canaan and the Bible’s laws on slavery trouble believers and sceptics alike. What the text says, and how to answer honestly.',
+  summary: 'The conquest of Canaan and the Bible’s laws on slavery trouble believers and skeptics alike. What the text says, and how to answer honestly.',
   lesson: [
     {
       heading: 'Start by admitting it is hard',
@@ -18,10 +18,10 @@ export const hardPassages: Topic = {
       heading: 'The conquest of Canaan: what the text says',
       keyLine: 'The conquest of Canaan is presented as God’s judgment on wickedness, after long patience, and it was limited.',
       body: [
-        'It was judgment, not land-grabbing or racial hatred. God told Abraham his descendants would wait four hundred years, “for the iniquity of the Amorites is not yet complete” (Genesis 15:16). Israel was told plainly that it was “because of their wickedness”, not Israel’s goodness (Deuteronomy 9:4-5). That wickedness included burning children as sacrifices (Deuteronomy 12:31).',
+        'It was judgment, not land-grabbing or racial hatred. God told Abraham his descendants would wait four hundred years, “for the iniquity of the Amorites is not yet complete” (Genesis 15:16). Israel was told plainly that it was “because of their wickedness,” not Israel’s goodness (Deuteronomy 9:4-5). That wickedness included burning children as sacrifices (Deuteronomy 12:31).',
         'God was patient first. Centuries passed between his word to Abraham and the judgment. God says elsewhere that when a nation turns from evil he relents (Jeremiah 18:7-8), and that he takes no pleasure in the death of the wicked (Ezekiel 18:23). Nineveh repented and was spared, to Jonah’s annoyance (Jonah 4:11).',
         'Some found a way out. Rahab, a Canaanite, confessed Israel’s God (Joshua 2:9-11) and was spared with her whole family (Joshua 6:25); she appears in the family line of Jesus. The Gibeonites, who obtained a treaty by a trick, were still spared because Israel had sworn an oath to them (Joshua 9:15-20).',
-        'Israel was held to the same standard. God warned that if Israel did the same things, the land would “vomit you out as it spewed out the nations before you” (Leviticus 18:28). Later he did exactly that, by Assyria and Babylon. This was not favouritism.',
+        'Israel was held to the same standard. God warned that if Israel did the same things, the land would “vomit you out as it spewed out the nations before you” (Leviticus 18:28). Later he did exactly that, by Assyria and Babylon. This was not favoritism.',
         'It was limited. The command concerned particular peoples in a particular land at one point in history. It was never a general permission to make war on unbelievers, and nothing like it is given to the church.',
       ],
       references: ['Genesis 15:16', 'Deuteronomy 9:4-5', 'Deuteronomy 12:31', 'Jeremiah 18:7-8', 'Ezekiel 18:23', 'Jonah 4:11', 'Joshua 2:9-11', 'Joshua 6:25', 'Joshua 9:15-20', 'Leviticus 18:24-25', 'Leviticus 18:28'],
@@ -41,7 +41,7 @@ export const hardPassages: Topic = {
       keyLine: 'The law of Moses regulated slavery, which existed everywhere in the ancient world; it did not invent it or call it good.',
       body: [
         'The word “slave” makes us think of the Atlantic slave trade: people kidnapped, sold as property for life, on the basis of race. The law of Moses made the kidnapping on which that trade depended a capital crime: “Whoever kidnaps another man must be put to death, whether he sells him or the man is found in his possession” (Exodus 21:16).',
-        'Much servitude in ancient Israel was debt service. A person who could not pay worked off the debt, and “in the seventh year you must set him free”, and not empty-handed (Deuteronomy 15:12-15). A servant permanently injured by his master went free (Exodus 21:26-27). A slave who fled to Israel for refuge was not to be handed back (Deuteronomy 23:15-16). Israel was to remember that they had been slaves themselves.',
+        'Much servitude in ancient Israel was debt service. A person who could not pay worked off the debt, and “in the seventh year you must set him free,” and not empty-handed (Deuteronomy 15:12-15). A servant permanently injured by his master went free (Exodus 21:26-27). A slave who fled to Israel for refuge was not to be handed back (Deuteronomy 23:15-16). Israel was to remember that they had been slaves themselves.',
         'These laws regulated a practice that existed everywhere in the ancient world; they did not invent it or call it good. Jesus said of another law that Moses permitted something “because of your hardness of heart; but it was not this way from the beginning” (Matthew 19:8). Some laws restrain an evil without approving it.',
         'Be honest about the hard edges: foreign slaves could be held for life, and the laws fall short of what we would want. The direction, though, is clear at several points when set beside the other law codes of the time.',
       ],
@@ -69,14 +69,14 @@ export const hardPassages: Topic = {
       followUps: [
         {
           reply: 'What about the children? They had done nothing.',
-          answer: 'That is the hardest part, and I don’t have a neat answer. I hold to two things: that the Judge of all the earth will do right by every one of them (Genesis 18:25), and that the God who gave that command is the God who later gave his own Son to die for his enemies. I trust what I don’t understand in the light of what I do.',
+          answer: 'That is the hardest part, and I don’t have a neat answer. I hold to two things: that the Judge of all the earth will do right by every one of them (Genesis 18:25), and that the God who gave that command is the God who later gave his own Son to die for his enemies. I trust what I don’t understand in light of what I do.',
           followUps: [
             {
               reply: '“I trust what I don’t understand” is what the follower of any religion says to defend an atrocity. If another faith’s scripture told its people to kill children, you would condemn it at once. This is special pleading.',
               answer: 'It would be, if I had no reasons. I would ask of any such claim who gave the command, on what grounds, for how long, and whether the one who gave it has shown himself good. Here the text says it was the giver of every life, judging real evil after centuries of patience, in one early period of Israel’s history, never extended to anyone since. And he has shown his character in the open, at the cross. I am not saying that killing children is acceptable; I am saying that God alone has authority over life and death (Deuteronomy 32:39), and that no human being may claim it.',
               followUps: [
                 {
-                  reply: 'William Lane Craig says the children went straight to heaven, so they were not wronged. On that reasoning killing children does them a favour. That is monstrous.',
+                  reply: 'William Lane Craig says the children went straight to heaven, so they were not wronged. On that reasoning killing children does them a favor. That is monstrous.',
                   answer: 'That conclusion does not follow, and Craig does not draw it. That God can receive a child who dies gives nobody a right to kill one. “You shall not murder” (Exodus 20:13) stands over every human being. What the point does show is that, if God is there, death is not the last thing that happens to a child. If he is not there, those children and every other child killed in history are simply gone, and nothing will ever be put right for them.',
                 },
               ],
@@ -100,7 +100,7 @@ export const hardPassages: Topic = {
       objection: 'If God commanded killing then, Christians could claim he commands it now.',
       response:
         'The command was tied to one people, one land and one moment in Israel’s history, and the Bible never extends it. Jesus closed that door himself. He rebuked disciples who wanted to destroy a village (Luke 9:54-55), told Peter to put away his sword, and commanded his followers to love their enemies (Matthew 5:44). Anyone claiming God’s command to kill today is contradicting Christ.',
-      keyPoints: ['A one-time command, never generalised.', 'Jesus forbade his followers violence in his cause.', 'To claim otherwise contradicts Christ.'],
+      keyPoints: ['A one-time command, never generalized.', 'Jesus forbade his followers violence in his cause.', 'To claim otherwise contradicts Christ.'],
       references: ['Luke 9:54-55', 'Matthew 5:44', 'Matthew 26:52'],
       followUps: [
         {
@@ -121,7 +121,7 @@ export const hardPassages: Topic = {
         },
         {
           reply: 'If a man today said God had told him to kill, you would call him mad. Why believe it of Moses and Joshua?',
-          answer: 'I would call him mad or wicked, and I would have the Bible’s support. Any claimed word from God has to be tested against what God has already said (Deuteronomy 13:1-3; Galatians 1:8), and his final word is his Son (Hebrews 1:1-2), who forbids it. The conquest was not one man’s private voice. It stood in a line of public events, the exodus and Sinai, witnessed by a whole nation. Whether those happened is a fair question, but there is no road from them to a private licence to kill today.',
+          answer: 'I would call him mad or wicked, and I would have the Bible’s support. Any claimed word from God has to be tested against what God has already said (Deuteronomy 13:1-3; Galatians 1:8), and his final word is his Son (Hebrews 1:1-2), who forbids it. The conquest was not one man’s private voice. It stood in a line of public events, the exodus and Sinai, witnessed by a whole nation. Whether those happened is a fair question, but there is no road from them to a private license to kill today.',
         },
       ],
     },
@@ -142,7 +142,7 @@ export const hardPassages: Topic = {
               answer: 'I feel the force of that, but look at what he did forbid. Kidnapping a person for sale carried death (Exodus 21:16). A runaway slave was not to be sent back but allowed to settle wherever he chose (Deuteronomy 23:15-16), a law with no known parallel in the other codes of the time, though most scholars think it meant slaves escaping from abroad. In a world with no welfare and no bankruptcy courts, working off a debt was how the destitute stayed alive. The law fenced the practice in and pointed beyond it, but I agree that it stops short of abolition.',
               followUps: [
                 {
-                  reply: 'Leviticus 25 lets Israelites buy foreigners, keep them for life and leave them to their children as property. Exodus 21 says a master who beats his slave goes unpunished if the slave survives a day or two, “since the servant is his property”. That is chattel slavery.',
+                  reply: 'Leviticus 25 lets Israelites buy foreigners, keep them for life and leave them to their children as property. Exodus 21 says a master who beats his slave goes unpunished if the slave survives a day or two, “since the servant is his property.” That is chattel slavery.',
                   answer: 'Those are the hardest texts, and I will not dress them up: foreign slaves could be held for life (Leviticus 25:44-46). Notice two things, though. The same passage in Exodus says a master who kills his slave “shall surely be punished” and that one who knocks out a tooth must set the slave free (Exodus 21:20-21, 26-27), so the slave is a person the law protects. And the same book of Leviticus commands Israel to love the foreigner “as yourself” (Leviticus 19:33-34). The law of Moses was not God’s last word, and Jesus said so.',
                   followUps: [
                     {
@@ -157,11 +157,11 @@ export const hardPassages: Topic = {
         },
         {
           reply: 'The New Testament is no better. It tells slaves to obey their masters, even harsh ones. Paul sent a runaway back to his owner, and Jesus never said a word against slavery.',
-          answer: 'Paul was writing to small groups with no vote and no power, in an empire that had crucified six thousand rebel slaves along one road after the revolt of Spartacus. Telling slaves to rise would have been telling them to die. What he did say was radical enough: slaves should take their freedom if they can get it (1 Corinthians 7:21), and masters must stop threatening, because they and their slaves have one Master who has no favourites (Ephesians 6:9). And he sent Onesimus home with a letter asking that he be received “no longer as a slave”, adding that he expected Philemon to do “even more than I ask” (Philemon 1:15-16, 21).',
+          answer: 'Paul was writing to small groups with no vote and no power, in an empire that had crucified six thousand rebel slaves along one road after the revolt of Spartacus. Telling slaves to rise would have been telling them to die. What he did say was radical enough: slaves should take their freedom if they can get it (1 Corinthians 7:21), and masters must stop threatening, because they and their slaves have one Master who has no favorites (Ephesians 6:9). And he sent Onesimus home with a letter asking that he be received “no longer as a slave,” adding that he expected Philemon to do “even more than I ask” (Philemon 1:15-16, 21).',
           followUps: [
             {
               reply: 'Hints in a private letter. Meanwhile slavery went on for another seventeen centuries. If God wanted it ended, he could have said so plainly.',
-              answer: 'It was not a hint to the people who first lived it, in churches where a slave and his owner ate at one table as brothers. At least one preacher drew the conclusion early. In the fourth century the bishop Gregory of Nyssa preached that to own a human being made in God’s image is an offence against God, one of the earliest attacks on slavery itself to survive from the ancient world, though he stood almost alone among the church fathers. Over the following centuries slavery faded from much of Christian Europe. It should have gone faster and further, and the delay is the church’s sin, but its cause was profit, not an unclear Bible.',
+              answer: 'It was not a hint to the people who first lived it, in churches where a slave and his owner ate at one table as brothers. At least one preacher drew the conclusion early. In the fourth century the bishop Gregory of Nyssa preached that to own a human being made in God’s image is an offense against God, one of the earliest attacks on slavery itself to survive from the ancient world, though he stood almost alone among the church fathers. Over the following centuries slavery faded from much of Christian Europe. It should have gone faster and further, and the delay is the church’s sin, but its cause was profit, not an unclear Bible.',
             },
           ],
         },
@@ -181,11 +181,11 @@ export const hardPassages: Topic = {
           followUps: [
             {
               reply: 'It came from the Enlightenment. Secular ideas of human rights ended slavery. The churches had seventeen hundred years and did nothing.',
-              answer: 'Look at who did the work. The first organised protest against slavery in the English colonies came from four Quakers at Germantown in 1688. Most of the founders of the British society set up in 1787 to end the slave trade were Quakers, and Wilberforce, who led the cause in Parliament, was an evangelical. Several great names of the Enlightenment do not fit that story: David Hume, though he criticised slavery, wrote that he suspected black people were naturally inferior to whites, and Thomas Jefferson kept slaves all his life. Some Enlightenment writers did oppose slavery, and they deserve credit, but the British and American movements that ended it were driven largely by Christians.',
+              answer: 'Look at who did the work. The first organized protest against slavery in the English colonies came from four Quakers at Germantown in 1688. Most of the founders of the British society set up in 1787 to end the slave trade were Quakers, and Wilberforce, who led the cause in Parliament, was an evangelical. Several great names of the Enlightenment do not fit that story: David Hume, though he criticized slavery, wrote that he suspected black people were naturally inferior to whites, and Thomas Jefferson kept slaves all his life. Some Enlightenment writers did oppose slavery, and they deserve credit, but the British and American movements that ended it were driven largely by Christians.',
               followUps: [
                 {
                   reply: 'The slave-owners had the better of the biblical argument. They could quote chapter and verse. The abolitionists had to fall back on the “spirit” of the Bible.',
-                  answer: 'They could quote the verses that regulate servitude. But the system they were defending broke the letter of the same law. It was built on kidnapping, which Moses punished with death (Exodus 21:16) and Paul lists among the acts of the lawless (1 Timothy 1:9-10). It hunted down runaways, against Deuteronomy 23:15-16, and it rested on race, when Scripture says God made every nation “from one man” (Acts 17:26). Frederick Douglass, who had been a slave, wrote that the slaveholders had “men-stealers for ministers”, and set their religion against “the Christianity of Christ”.',
+                  answer: 'They could quote the verses that regulate servitude. But the system they were defending broke the letter of the same law. It was built on kidnapping, which Moses punished with death (Exodus 21:16) and Paul lists among the acts of the lawless (1 Timothy 1:9-10). It hunted down runaways, against Deuteronomy 23:15-16, and it rested on race, when Scripture says God made every nation “from one man” (Acts 17:26). Frederick Douglass, who had been a slave, wrote that the slaveholders had “men-stealers for ministers,” and set their religion against “the Christianity of Christ.”',
                 },
               ],
             },
@@ -268,12 +268,12 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q7',
-      question: 'How does Leviticus 18:28 show that the conquest was not favouritism towards Israel?',
+      question: 'How does Leviticus 18:28 show that the conquest was not favoritism toward Israel?',
       options: [
         'It says the Canaanites were driven out because of their race',
         'It says Israel had earned the land by its own goodness and its obedience to God',
         'It warns that the land would vomit Israel out too if Israel did the same things',
-        'It promises Israel the land for ever, whatever Israel goes on to do',
+        'It promises Israel the land forever, whatever Israel goes on to do',
       ],
       answer: 2,
       explanation: 'Israel was held to the same standard, and was later driven out by Assyria and Babylon (Leviticus 18:28).',
@@ -312,7 +312,7 @@ export const hardPassages: Topic = {
         'Lifelong slavery based on a person’s race',
       ],
       answer: 1,
-      explanation: '“In the seventh year you must set him free”, and not empty-handed (Deuteronomy 15:12-15).',
+      explanation: '“In the seventh year you must set him free,” and not empty-handed (Deuteronomy 15:12-15).',
     },
     {
       id: 'hp-q11',
@@ -328,7 +328,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q12',
-      question: 'Jesus said Moses permitted divorce “because of your hardness of heart”. How does that help with the slavery laws?',
+      question: 'Jesus said Moses permitted divorce “because of your hardness of heart.” How does that help with the slavery laws?',
       options: [
         'It shows that hard-hearted people are exempt from God’s law',
         'It shows that some laws restrain an evil without approving it',
@@ -352,7 +352,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q14',
-      question: 'The conquest accounts say Joshua “left no survivors”, yet the same books show those peoples still in the land. How should you use that point?',
+      question: 'The conquest accounts say Joshua “left no survivors,” yet the same books show those peoples still in the land. How should you use that point?',
       options: [
         'As softening the picture without removing the difficulty',
         'As the answer that removes the difficulty entirely',
@@ -404,7 +404,7 @@ export const hardPassages: Topic = {
       options: [
         'A prophecy of holy wars Christians would later fight',
         'A command to take up arms against the Roman occupiers',
-        'A weapon his disciples were to carry for self-defence',
+        'A weapon his disciples were to carry for self-defense',
         'The division that following him brings, even within families',
       ],
       answer: 3,
@@ -561,7 +561,7 @@ export const hardPassages: Topic = {
         'They regulated a common practice without calling it good',
         'They ignored the practice, leaving it to local custom',
         'They invented the practice and called it good for Israel',
-        'They abolished the practice for Israel and its neighbours',
+        'They abolished the practice for Israel and its neighbors',
       ],
       answer: 0,
       explanation: 'These laws regulated a practice that existed everywhere in the ancient world; they did not invent it or call it good.',
@@ -640,7 +640,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q38',
-      question: 'Why does the lesson say it does not follow that killing children does them a favour?',
+      question: 'Why does the lesson say it does not follow that killing children does them a favor?',
       options: [
         'God’s receiving a child gives nobody a right to kill one',
         'Children who die are not received by God at all',
@@ -700,7 +700,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q43',
-      question: 'Who, in the fourth century, preached that owning a human being made in God’s image is an offence against God?',
+      question: 'Who, in the fourth century, preached that owning a human being made in God’s image is an offense against God?',
       options: [
         'Frederick Douglass',
         'Gregory of Nyssa',
@@ -724,7 +724,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q45',
-      question: 'According to the lesson, where did the first organised protest against slavery in the English colonies come from?',
+      question: 'According to the lesson, where did the first organized protest against slavery in the English colonies come from?',
       options: [
         'Frederick Douglass and other former slaves',
         'Gregory of Nyssa’s later followers',
@@ -732,7 +732,7 @@ export const hardPassages: Topic = {
         'Four Quakers at Germantown in 1688',
       ],
       answer: 3,
-      explanation: 'The first organised protest against slavery in the English colonies came from four Quakers at Germantown in 1688.',
+      explanation: 'The first organized protest against slavery in the English colonies came from four Quakers at Germantown in 1688.',
     },
     {
       id: 'hp-q46',
@@ -750,7 +750,7 @@ export const hardPassages: Topic = {
       id: 'hp-q47',
       question: 'Someone says, “Secular Enlightenment ideas ended slavery, not religion.” Which reply follows the lesson?',
       options: [
-        'No Enlightenment writer ever criticised slavery at all',
+        'No Enlightenment writer ever criticized slavery at all',
         'Some Enlightenment writers opposed it, but Christians led the movements',
         'Christians were united against slavery from the very start of the church',
         'Neither the Enlightenment nor the churches played any real part in it',

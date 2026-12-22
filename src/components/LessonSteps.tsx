@@ -134,7 +134,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
             </>
           )}
           <div className="row center">
-            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practise the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
+            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practice the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
             <EdButton asChild variant="secondary"><Link to={`/topic/${topic.id}/quiz`}>Take the quiz</Link></EdButton>
           </div>
           {topic.furtherReading && (

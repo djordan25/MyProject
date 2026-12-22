@@ -5,7 +5,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const START = new Date(2026, 2, 2, 12).getTime();
 const state = (): Progress => JSON.parse(progress.exportJson());
 
-/** Practises once on each listed day (0 = the first day), with the clock set to noon. */
+/** Practices once on each listed day (0 = the first day), with the clock set to noon. */
 function practiseOn(days: number[]) {
   for (const d of days) {
     vi.setSystemTime(START + d * DAY);
@@ -21,7 +21,7 @@ describe('streaks, freezes and points across real days', () => {
   });
   afterEach(() => vi.useRealTimers());
 
-  it('starts with one freeze and counts days practised in a row', () => {
+  it('starts with one freeze and counts days practiced in a row', () => {
     practiseOn([0, 1, 2]);
     expect(currentStreak(state())).toBe(3);
     expect(state().freezes).toBe(1);
@@ -29,7 +29,7 @@ describe('streaks, freezes and points across real days', () => {
 
   it('spends the freeze on a single missed day and keeps the run', () => {
     practiseOn([0, 1]);
-    // Day 2 is missed. On day 3, before practising, the run still shows because a freeze is held.
+    // Day 2 is missed. On day 3, before practicing, the run still shows because a freeze is held.
     vi.setSystemTime(START + 3 * DAY);
     expect(currentStreak(state())).toBe(2);
     practiseOn([3]);
@@ -61,7 +61,7 @@ describe('streaks, freezes and points across real days', () => {
   it('earns a new freeze on the seventh day of a run, and never holds more than one', () => {
     practiseOn([0, 1, 3]);
     expect(state().freezes).toBe(0);
-    // The freeze covered day 2 without counting it, so day 7 is the seventh day actually practised.
+    // The freeze covered day 2 without counting it, so day 7 is the seventh day actually practiced.
     practiseOn([4, 5, 6]);
     expect(state().freezes).toBe(0);
     practiseOn([7]);
@@ -76,10 +76,10 @@ describe('streaks, freezes and points across real days', () => {
     progress.rateDrill('a', 'again');
     progress.rateDrill('b', 'teach');
     expect(state().xp).toBe(2 * XP.drill);
-    // 'a' was rated Again, so it is due at once: practising it again is an on-time review.
+    // 'a' was rated Again, so it is due at once: practicing it again is an on-time review.
     progress.rateDrill('a', 'solid');
     expect(state().xp).toBe(3 * XP.drill + XP.onTime);
-    // 'b' is not due for a fortnight: an early repeat earns the plain amount.
+    // 'b' is not due for two weeks: an early repeat earns the plain amount.
     progress.rateDrill('b', 'solid');
     expect(state().xp).toBe(4 * XP.drill + XP.onTime);
   });

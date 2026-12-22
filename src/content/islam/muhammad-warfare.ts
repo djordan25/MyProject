@@ -49,7 +49,7 @@ export const muhammadWarfare: Topic = {
       heading: 'The contrast with Jesus',
       keyLine: 'Jesus conquered not by killing his enemies but by dying for them.',
       body: [
-        'Jesus had the power to call on “more than twelve legions of angels”, yet told his disciple, “Put your sword back in its place… For all who draw the sword will die by the sword” (Matthew 26:52-53).',
+        'Jesus had the power to call on “more than twelve legions of angels,” yet told his disciple, “Put your sword back in its place… For all who draw the sword will die by the sword” (Matthew 26:52-53).',
         '“My kingdom is not of this world; if it were, My servants would fight” (John 18:36).',
         'When his disciples wanted to call down fire on a village that rejected him, Jesus rebuked them (Luke 9:52-56). He taught, “Love your enemies and pray for those who persecute you” (Matthew 5:44), and prayed for his executioners, “Father, forgive them” (Luke 23:34).',
         'Jesus conquered not by killing his enemies but by dying for them (Romans 5:10). That is the deepest contrast between the two founders.',
@@ -65,7 +65,7 @@ export const muhammadWarfare: Topic = {
           followUps: [
             {
               reply: 'Read the history. The Byzantines were massing against the Muslims, and that is why the Prophet marched to Tabuk. The Quran’s rule is plain: “Fight in the way of Allah those who fight you but do not transgress” (Quran 2:190).',
-              answer: 'Ibn Ishaq’s biography says Muhammad gave orders “to raid the Byzantines”, and it records no battle at Tabuk; al-Waqidi reports a rumour that the Byzantines were massing and says it was not true. He stayed some ten nights, took the poll tax from Ayla, Jarba and Adhruh, and went home, and nothing is said of those towns attacking Medina. That is Quran 9:29 carried out as it is written. Quran 2:190 is an earlier verse, and Surah 9, by one report the last surah to be revealed (Sahih al-Bukhari 4605), gives a different ground for fighting: unbelief.',
+              answer: 'Ibn Ishaq’s biography says Muhammad gave orders “to raid the Byzantines,” and it records no battle at Tabuk; al-Waqidi reports a rumor that the Byzantines were massing and says it was not true. He stayed some ten nights, took the poll tax from Ayla, Jarba and Adhruh, and went home, and nothing is said of those towns attacking Medina. That is Quran 9:29 carried out as it is written. Quran 2:190 is an earlier verse, and Surah 9, by one report the last surah to be revealed (Sahih al-Bukhari 4605), gives a different ground for fighting: unbelief.',
               followUps: [
                 {
                   reply: 'The jurists who made that a standing rule lived in an age of empires at war. Many scholars today, at al-Azhar and elsewhere, teach that jihad is defensive. You are choosing the extremists’ reading.',
@@ -73,7 +73,7 @@ export const muhammadWarfare: Topic = {
                   followUps: [
                     {
                       reply: 'Those conquests freed people from Byzantine and Persian tyranny. Many Christians in Syria and Egypt welcomed the Muslims.',
-                      answer: 'Some Christians who had suffered under Constantinople may well have preferred their new rulers, and historians debate how many. But that defends the conquests as good for the conquered. It no longer says they were self-defence, which is where we began. And the peoples who were freed were then offered the terms of Quran 9:29: the jizyah, paid “while they are humbled”.',
+                      answer: 'Some Christians who had suffered under Constantinople may well have preferred their new rulers, and historians debate how many. But that defends the conquests as good for the conquered. It no longer says they were self-defense, which is where we began. And the peoples who were freed were then offered the terms of Quran 9:29: the jizyah, paid “while they are humbled.”',
                     },
                   ],
                 },
@@ -87,14 +87,14 @@ export const muhammadWarfare: Topic = {
           followUps: [
             {
               reply: 'Those caravans carried wealth taken from the emigrants. Mecca and Medina were at war, and striking the enemy’s trade is part of war.',
-              answer: 'Suppose I grant that for Quraish. It does not cover the rest. The Banu Mustaliq were attacked “without warning while they were heedless”, their fighting men killed and their women and children taken (Sahih al-Bukhari 2541). Ibn Ishaq and al-Waqidi say Muhammad had heard they were gathering against him (al-Waqidi even prefers a report that they were called to Islam first), so call it a strike made in advance. Sahih Muslim 1730 cites this very raid to show that an enemy need not be invited to Islam before he is attacked, and a raid used as a precedent for that is not self-defence.',
+              answer: 'Suppose I grant that for Quraish. It does not cover the rest. The Banu Mustaliq were attacked “without warning while they were heedless,” their fighting men killed and their women and children taken (Sahih al-Bukhari 2541). Ibn Ishaq and al-Waqidi say Muhammad had heard they were gathering against him (al-Waqidi even prefers a report that they were called to Islam first), so call it a strike made in advance. Sahih Muslim 1730 cites this very raid to show that an enemy need not be invited to Islam before he is attacked, and a raid used as a precedent for that is not self-defense.',
             },
           ],
         },
       ],
       objection: 'Muhammad’s wars were all defensive.',
       response:
-        'Some early battles can be described that way (Quran 22:39-40). But Quran 9:29 commands fighting the People of the Scripture because they don’t believe, “until they give the jizyah… while they are humbled” — that isn’t self-defence. Muhammad said he was ordered to fight people until they testify to Islam (Sahih al-Bukhari 25), and Bukhari records a raid on Bani Mustaliq “without warning while they were heedless” (Sahih al-Bukhari 2541).',
+        'Some early battles can be described that way (Quran 22:39-40). But Quran 9:29 commands fighting the People of the Scripture because they don’t believe, “until they give the jizyah… while they are humbled” — that isn’t self-defense. Muhammad said he was ordered to fight people until they testify to Islam (Sahih al-Bukhari 25), and Bukhari records a raid on Bani Mustaliq “without warning while they were heedless” (Sahih al-Bukhari 2541).',
       keyPoints: ['Some early fighting was defensive.', 'Quran 9:29 targets belief, not aggression.', 'Bukhari 25 and 2541.'],
       references: ['Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 2541'],
     },
@@ -151,7 +151,7 @@ export const muhammadWarfare: Topic = {
         },
         {
           reply: 'The Crusades show what Christianity does with power. Jews and Christians lived for centuries under Muslim rule, while Christian Europe expelled its Jews and ran the Inquisition.',
-          answer: 'Jews were often safer under Muslim rulers than in medieval Europe, and Christians should be ashamed of that. But the terms of that safety were those of Quran 9:29: subject peoples paying the jizyah “while they are humbled”. And look at where each wrong comes from. Christians who persecuted were acting against the words of Jesus, while a Muslim ruler who executed an apostate was following Muhammad’s: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). The church is reformed by going back to its founder, so what does Islam find when it goes back to its own?',
+          answer: 'Jews were often safer under Muslim rulers than in medieval Europe, and Christians should be ashamed of that. But the terms of that safety were those of Quran 9:29: subject peoples paying the jizyah “while they are humbled.” And look at where each wrong comes from. Christians who persecuted were acting against the words of Jesus, while a Muslim ruler who executed an apostate was following Muhammad’s: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). The church is reformed by going back to its founder, so what does Islam find when it goes back to its own?',
           followUps: [
             {
               reply: 'The Crusades were not the work of a few bad Christians. A pope proclaimed them and promised forgiveness of sins to those who went.',
@@ -162,18 +162,18 @@ export const muhammadWarfare: Topic = {
       ],
       objection: 'Christians fought the Crusades and many other wars.',
       response:
-        'Yes — and when Christians have killed in Christ’s name, they disobeyed his teaching (Matthew 5:44; 26:52). The question isn’t whether followers of a religion have done evil; all have. It’s what the founder taught and modelled. Jesus died for his enemies; Muhammad led armies against his.',
+        'Yes — and when Christians have killed in Christ’s name, they disobeyed his teaching (Matthew 5:44; 26:52). The question isn’t whether followers of a religion have done evil; all have. It’s what the founder taught and modeled. Jesus died for his enemies; Muhammad led armies against his.',
       keyPoints: ['Admit Christian failures.', 'Judge by the founder’s example.', 'Jesus vs Muhammad, not crusaders vs jihadists.'],
       references: ['Matthew 5:44', 'Matthew 26:52', 'Romans 5:8-10'],
     },
     {
       id: 'mw-4',
       followUps: [
-        { reply: 'Those rules show that Islamic warfare was more humane than others.', answer: 'Perhaps it was, by the standards of the time. But the question is not whether Muhammad fought more gently than his neighbours. It is whether a prophet of God spreads his message by fighting at all. The same hadith that forbids mutilation tells his commanders to fight those who disbelieve (Sahih Muslim 1731). Jesus sent his followers out to teach (Matthew 28:19-20).',
+        { reply: 'Those rules show that Islamic warfare was more humane than others.', answer: 'Perhaps it was, by the standards of the time. But the question is not whether Muhammad fought more gently than his neighbors. It is whether a prophet of God spreads his message by fighting at all. The same hadith that forbids mutilation tells his commanders to fight those who disbelieve (Sahih Muslim 1731). Jesus sent his followers out to teach (Matthew 28:19-20).',
           followUps: [
             {
               reply: 'He did not spread the faith by fighting. “There shall be no compulsion in [acceptance of] the religion” (Quran 2:256). The jizya was a tax for protection, in place of the zakat and the military service that Muslims owed. Conquered peoples kept their religion for centuries.',
-              answer: 'Christians and Jews under Muslim rule were not usually forced to convert, and I grant that. What I said is that he fought to extend his rule. The choice his commanders were to put to an enemy was Islam, the jizya or war (Sahih Muslim 1731), and the jizyah was to be paid “while they are humbled” (Quran 9:29). A tax paid on pain of attack is not a free arrangement. And Quran 9:5 offers the polytheists of Arabia no tax at all: “kill the polytheists wherever you find them”, unless they repent, pray and give zakah.',
+              answer: 'Christians and Jews under Muslim rule were not usually forced to convert, and I grant that. What I said is that he fought to extend his rule. The choice his commanders were to put to an enemy was Islam, the jizya or war (Sahih Muslim 1731), and the jizyah was to be paid “while they are humbled” (Quran 9:29). A tax paid on pain of attack is not a free arrangement. And Quran 9:5 offers the polytheists of Arabia no tax at all: “kill the polytheists wherever you find them,” unless they repent, pray and give zakah.',
               followUps: [
                 {
                   reply: 'Quran 9:5 is about the polytheists who broke their treaties. The verse before it exempts those who kept faith, and the verse after it grants protection to any who ask.',
@@ -189,11 +189,11 @@ export const muhammadWarfare: Topic = {
           followUps: [
             {
               reply: 'By the standards of the seventh century, treason meant death. And the figure of six to nine hundred comes from Ibn Ishaq, whom Malik distrusted. Scholars such as W. N. Arafat doubt the whole account.',
-              answer: 'The number is uncertain, and one sound hadith says four hundred (Jami at-Tirmidhi 1582). Arafat did argue, in 1976, that the traditional account cannot be trusted, and M. J. Kister answered him in detail in 1986. But the event does not rest on Ibn Ishaq: the Quran says “a party you killed, and you took captive a party” (Quran 33:26), and Bukhari records the sentence and Muhammad’s approval of it (Sahih al-Bukhari 3043). As for the standards of the time, that defence gives up the claim that he is the pattern for all time (Quran 33:21).',
+              answer: 'The number is uncertain, and one sound hadith says four hundred (Jami at-Tirmidhi 1582). Arafat did argue, in 1976, that the traditional account cannot be trusted, and M. J. Kister answered him in detail in 1986. But the event does not rest on Ibn Ishaq: the Quran says “a party you killed, and you took captive a party” (Quran 33:26), and Bukhari records the sentence and Muhammad’s approval of it (Sahih al-Bukhari 3043). As for the standards of the time, that defense gives up the claim that he is the pattern for all time (Quran 33:21).',
             },
             {
               reply: 'Deuteronomy 20 lays down that very sentence: the men put to the sword, the women and children taken. If it was just for Moses, it was just for Muhammad.',
-              answer: 'Deuteronomy 20:10-15 is a rule for Israel’s wars under the old covenant, against a city that refuses peace on terms of forced labour and fights. I have said that those wars were bounded and are no pattern for anyone now. If the rule is being borrowed, two things follow. Muslims usually say the Torah has been corrupted, so it is strange to rest a prophet’s justice on it. And the appeal grants my point: Muhammad stands with the warfare of the old covenant, while Jesus brought something new (Matthew 5:44).',
+              answer: 'Deuteronomy 20:10-15 is a rule for Israel’s wars under the old covenant, against a city that refuses peace on terms of forced labor and fights. I have said that those wars were bounded and are no pattern for anyone now. If the rule is being borrowed, two things follow. Muslims usually say the Torah has been corrupted, so it is strange to rest a prophet’s justice on it. And the appeal grants my point: Muhammad stands with the warfare of the old covenant, while Jesus brought something new (Matthew 5:44).',
             },
           ],
         },
@@ -278,7 +278,7 @@ export const muhammadWarfare: Topic = {
       question: 'In Sahih al-Bukhari 25, until when was Muhammad ordered to fight the people?',
       options: [
         'Until the Meccans stopped persecuting the believers and gave back all their property',
-        'Until they testify that none but Allah is worshipped and Muhammad is His Messenger',
+        'Until they testify that none but Allah is worshiped and Muhammad is His Messenger',
         'Until the tribes around Medina stopped gathering armies against him',
         'Until a truce let the believers worship freely in Mecca once more',
       ],
@@ -289,7 +289,7 @@ export const muhammadWarfare: Topic = {
       id: 'mw-q8',
       question: 'How does Sahih al-Bukhari 2541 describe the raid on Bani Mustaliq?',
       options: [
-        'As a defence against a tribe that had attacked Medina',
+        'As a defense against a tribe that had attacked Medina',
         'As a siege that lasted several weeks before surrender',
         'As a punishment for a truce that the tribe had broken',
         'As a sudden attack without warning while they were heedless',
@@ -484,7 +484,7 @@ export const muhammadWarfare: Topic = {
         'Commands to fight first, then permission only, then peace',
         'Permission first, then fighting enjoined, then commands to fight',
         'Fighting forbidden first, then commanded, then forbidden again',
-        'Permission only, never going beyond self-defence',
+        'Permission only, never going beyond self-defense',
       ],
       answer: 1,
       explanation: 'First permission to fight (Quran 22:39-40), then fighting “enjoined upon you” (Quran 2:216), then commands to fight (Quran 9:5; 9:29).',
@@ -527,7 +527,7 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q28',
-      question: 'Quran 47:4 speaks of striking “upon the necks”. What does it go on to say about captives?',
+      question: 'Quran 47:4 speaks of striking “upon the necks.” What does it go on to say about captives?',
       options: [
         'That all captives are to be put to death',
         'That captives may not be taken at all',
@@ -619,7 +619,7 @@ export const muhammadWarfare: Topic = {
         'Malik trusted Ibn Ishaq above other writers',
       ],
       answer: 1,
-      explanation: 'Quran 33:26 says “a party you killed”, and Sahih al-Bukhari 3043 records the sentence and Muhammad’s approval. Arafat doubted the account, and Malik distrusted Ibn Ishaq.',
+      explanation: 'Quran 33:26 says “a party you killed,” and Sahih al-Bukhari 3043 records the sentence and Muhammad’s approval. Arafat doubted the account, and Malik distrusted Ibn Ishaq.',
     },
     {
       id: 'mw-q36',
@@ -691,7 +691,7 @@ export const muhammadWarfare: Topic = {
         'Fire from heaven on his enemies',
       ],
       answer: 1,
-      explanation: 'He could have called on “more than twelve legions of angels”, yet told his disciple to put his sword away.',
+      explanation: 'He could have called on “more than twelve legions of angels,” yet told his disciple to put his sword away.',
     },
     {
       id: 'mw-q42',
@@ -758,16 +758,16 @@ export const muhammadWarfare: Topic = {
       question: 'A friend says many Christians welcomed the Muslim conquests of Syria and Egypt. What does the lesson point out?',
       options: [
         'That no Christian ever welcomed the Muslims',
-        'That this defends them as good, not as self-defence',
-        'That the conquests were therefore self-defence',
+        'That this defends them as good, not as self-defense',
+        'That the conquests were therefore self-defense',
         'That the Byzantines never treated anyone harshly',
       ],
       answer: 1,
-      explanation: 'Some Christians may well have preferred their new rulers, but that argument no longer says the conquests were self-defence.',
+      explanation: 'Some Christians may well have preferred their new rulers, but that argument no longer says the conquests were self-defense.',
     },
     {
       id: 'mw-q48',
-      question: 'Why does the lesson say the raid on Bani Mustaliq was not self-defence, even if it was a strike in advance?',
+      question: 'Why does the lesson say the raid on Bani Mustaliq was not self-defense, even if it was a strike in advance?',
       options: [
         'Because Ibn Ishaq says no one was gathering against him',
         'Because the tribe had already paid the jizyah',
@@ -775,7 +775,7 @@ export const muhammadWarfare: Topic = {
         'Because al-Waqidi says the tribe were Muslims',
       ],
       answer: 2,
-      explanation: 'Sahih Muslim 1730 cites the raid to show an enemy need not be invited to Islam before he is attacked, and a raid used that way is not self-defence.',
+      explanation: 'Sahih Muslim 1730 cites the raid to show an enemy need not be invited to Islam before he is attacked, and a raid used that way is not self-defense.',
     },
     {
       id: 'mw-q49',
@@ -827,7 +827,7 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q53',
-      question: 'A friend quotes Luke 19:27, “bring them here and slay them in front of me”. What does the lesson say?',
+      question: 'A friend quotes Luke 19:27, “bring them here and slay them in front of me.” What does the lesson say?',
       options: [
         'It is the last line of a parable about final judgment',
         'It was an order to the disciples that Jesus later withdrew',
@@ -919,7 +919,7 @@ export const muhammadWarfare: Topic = {
         'When they repent, pray and give zakah',
       ],
       answer: 3,
-      explanation: 'The fighting stops when they “repent, establish prayer, and give zakah”, that is, when they become Muslims. Quran 9:5 offers them no tax at all.',
+      explanation: 'The fighting stops when they “repent, establish prayer, and give zakah,” that is, when they become Muslims. Quran 9:5 offers them no tax at all.',
     },
     {
       id: 'mw-q61',
@@ -927,7 +927,7 @@ export const muhammadWarfare: Topic = {
       options: [
         'Most were not forced to convert, but the choice was Islam, the jizya or war',
         'Many were forced to convert, which shows the verse was never really followed',
-        'No one was forced to convert, so his wars were for defence',
+        'No one was forced to convert, so his wars were for defense',
         'The verse was abrogated, so conversion was usually forced',
       ],
       answer: 0,

@@ -4,7 +4,7 @@ export const gospelOfGrace: Topic = {
   id: 'islam-gospel-of-grace',
   title: 'Salvation: Scales or Grace?',
   icon: '♥',
-  summary: 'Islam offers scales and uncertainty; the gospel offers a Saviour and assurance. This is often where hearts open.',
+  summary: 'Islam offers scales and uncertainty; the gospel offers a Savior and assurance. This is often where hearts open.',
   lesson: [
     {
       heading: 'Salvation in Islam',
@@ -12,7 +12,7 @@ export const gospelOfGrace: Topic = {
       body: [
         'On Judgment Day deeds are weighed: “those whose scales are heavy — it is they who will be the successful. And those whose scales are light — they are the ones who will lose themselves” (Quran 7:8-9; 23:102-103).',
         'Muslims stress that Allah is merciful, and that no one is saved without his mercy. But no Muslim today can know in advance which way the scales will fall, or whether that mercy will be given. Muhammad himself said, “The deeds of anyone of you will not save you,” and when asked “Even you?”, replied, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463; Sahih Muslim 2816).',
-        'He also said, “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger” (Sahih al-Bukhari 1243; see Quran 46:9). Muslims reply that Quran 48:2 later promised him forgiveness, but that promise was to Muhammad. The verses that follow promise the gardens to believers in general, and Quran 19:71 says “there is none of you except he will come to it”, which many Muslims understand as every person passing over Hell before the God-fearing are saved (Quran 19:72).',
+        'He also said, “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger” (Sahih al-Bukhari 1243; see Quran 46:9). Muslims reply that Quran 48:2 later promised him forgiveness, but that promise was to Muhammad. The verses that follow promise the gardens to believers in general, and Quran 19:71 says “there is none of you except he will come to it,” which many Muslims understand as every person passing over Hell before the God-fearing are saved (Quran 19:72).',
       ],
       references: ['Quran 7:8-9', 'Quran 23:102-103', 'Sahih al-Bukhari 6463', 'Sahih Muslim 2816', 'Sahih al-Bukhari 1243', 'Quran 46:9', 'Quran 48:2', 'Quran 19:71-72'],
     },
@@ -60,7 +60,7 @@ export const gospelOfGrace: Topic = {
               followUps: [
                 {
                   reply: 'So you admit a person must turn from sin and do good to enter paradise. That is faith and deeds, which is what Islam teaches.',
-                  answer: 'The difference is the order. In Islam deeds are weighed to decide the verdict (Quran 23:102-103). In the gospel the verdict comes first: “since we have been justified through faith, we have peace with God” (Romans 5:1). Good works follow as the fruit of a new life, and where there is no fruit the faith was never real. We are saved “not by works”, and yet “created in Christ Jesus to do good works” (Ephesians 2:9-10). A tree bears fruit because it is alive, not in order to become alive.',
+                  answer: 'The difference is the order. In Islam deeds are weighed to decide the verdict (Quran 23:102-103). In the gospel the verdict comes first: “since we have been justified through faith, we have peace with God” (Romans 5:1). Good works follow as the fruit of a new life, and where there is no fruit the faith was never real. We are saved “not by works,” and yet “created in Christ Jesus to do good works” (Ephesians 2:9-10). A tree bears fruit because it is alive, not in order to become alive.',
                 },
               ],
             },
@@ -108,7 +108,7 @@ export const gospelOfGrace: Topic = {
           followUps: [
             {
               reply: 'If animal sacrifices could not take away sin, then on your own account God forgave Abraham, Moses and David without any effective sacrifice. He can forgive us the same way.',
-              answer: 'He forgave them on the strength of what Christ would do. Paul says God “in His forbearance … had passed over the sins committed beforehand”, and that the cross was the public demonstration that he was just in doing so (Romans 3:25-26). Abraham was counted righteous for believing God’s promise (Genesis 15:6), and the promise was kept in Christ. The cross reaches backwards as well as forwards.',
+              answer: 'He forgave them on the strength of what Christ would do. Paul says God “in His forbearance … had passed over the sins committed beforehand,” and that the cross was the public demonstration that he was just in doing so (Romans 3:25-26). Abraham was counted righteous for believing God’s promise (Genesis 15:6), and the promise was kept in Christ. The cross reaches backward as well as forward.',
             },
           ],
         },
@@ -144,7 +144,7 @@ export const gospelOfGrace: Topic = {
           followUps: [
             {
               reply: 'The Prophet said that whoever dies believing there is no god but Allah will enter Paradise, even if he has committed adultery and theft (Sahih al-Bukhari 5827). That is assurance.',
-              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe those who worshipped Allah alone being brought out of Hell as mere skeletons after the Fire has consumed them (Sahih al-Bukhari 806), and people taken out by Muhammad’s intercession who will be called “the Hell Fire people” (Sahih al-Bukhari 6566). So the most a Muslim can be sure of is Paradise eventually, perhaps by way of Hell. Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
+              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe those who worshiped Allah alone being brought out of Hell as mere skeletons after the Fire has consumed them (Sahih al-Bukhari 806), and people taken out by Muhammad’s intercession who will be called “the Hell Fire people” (Sahih al-Bukhari 6566). So the most a Muslim can be sure of is Paradise eventually, perhaps by way of Hell. Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
             },
           ],
         },
@@ -160,7 +160,7 @@ export const gospelOfGrace: Topic = {
       followUps: [
         {
           reply: 'Jesus said not one letter of the law would pass away.',
-          answer: 'He said, “until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished” (Matthew 5:18), having just said that he came to fulfil the Law (Matthew 5:17). He did not abolish it; he completed what it pointed to, and on the cross he said, “It is finished” (John 19:30). Accordingly, Peter argued that its yoke should not be laid on Gentile believers (Acts 15:10-11).',
+          answer: 'He said, “until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished” (Matthew 5:18), having just said that he came to fulfill the Law (Matthew 5:17). He did not abolish it; he completed what it pointed to, and on the cross he said, “It is finished” (John 19:30). Accordingly, Peter argued that its yoke should not be laid on Gentile believers (Acts 15:10-11).',
           followUps: [
             {
               reply: 'The line about all foods being clean is Mark’s comment, not Jesus’ words. Years later Peter still said, “I have never eaten anything impure or unclean” (Acts 10:14). So Jesus never taught his disciples to drop the food laws.',
@@ -176,12 +176,12 @@ export const gospelOfGrace: Topic = {
         },
         {
           reply: 'Jesus was circumcised on the eighth day, as God commanded Abraham for every generation (Genesis 17:10-12). Christians gave it up because of Paul. Muslims still keep it.',
-          answer: 'Circumcision was the sign of God’s covenant with Abraham’s family, and Moses had already said what it pointed to: “The LORD your God will circumcise your hearts” (Deuteronomy 30:6). When Gentiles believed, it was Peter and James, not Paul alone, who ruled that they need not be circumcised to be saved (Acts 15:1, 10-11, 19). Christians remain free to circumcise, and many do. Notice too that the Quran never commands it. Muslims practise it on the authority of the hadith, at ages that vary from infancy to adolescence, not on the eighth day that Genesis requires.',
+          answer: 'Circumcision was the sign of God’s covenant with Abraham’s family, and Moses had already said what it pointed to: “The LORD your God will circumcise your hearts” (Deuteronomy 30:6). When Gentiles believed, it was Peter and James, not Paul alone, who ruled that they need not be circumcised to be saved (Acts 15:1, 10-11, 19). Christians remain free to circumcise, and many do. Notice too that the Quran never commands it. Muslims practice it on the authority of the hadith, at ages that vary from infancy to adolescence, not on the eighth day that Genesis requires.',
         },
       ],
       objection: 'Muslims follow Jesus better than Christians do. He was circumcised, never ate pork, and kept the law.',
       response:
-        'Jesus kept the law of Moses perfectly because he came to fulfil it: “I have not come to abolish them, but to fulfill them” (Matthew 5:17). He also taught that food does not defile a person, and Mark adds, “Thus all foods are clean” (Mark 7:18-19). At the Jerusalem council Peter said the yoke of the law should not be laid on Gentile believers, who are saved “through the grace of the Lord Jesus” (Acts 15:10-11). Following Jesus means trusting him as he said, not copying the diet of first-century Jews. And if keeping what Jesus kept is the test, Islam fails it too: Jesus kept the Sabbath and the Passover (Luke 4:16; 22:7-8), and Muslims keep neither.',
+        'Jesus kept the law of Moses perfectly because he came to fulfill it: “I have not come to abolish them, but to fulfill them” (Matthew 5:17). He also taught that food does not defile a person, and Mark adds, “Thus all foods are clean” (Mark 7:18-19). At the Jerusalem council Peter said the yoke of the law should not be laid on Gentile believers, who are saved “through the grace of the Lord Jesus” (Acts 15:10-11). Following Jesus means trusting him as he said, not copying the diet of first-century Jews. And if keeping what Jesus kept is the test, Islam fails it too: Jesus kept the Sabbath and the Passover (Luke 4:16; 22:7-8), and Muslims keep neither.',
       keyPoints: ['Jesus fulfilled the law (Matthew 5:17).', 'All foods declared clean (Mark 7:18-19).', 'Islam keeps neither Sabbath nor Passover.'],
       references: ['Matthew 5:17', 'Mark 7:18-19', 'Acts 15:10-11', 'Colossians 2:16-17', 'Luke 4:16', 'Luke 22:7-8'],
     },
@@ -366,7 +366,7 @@ export const gospelOfGrace: Topic = {
         'It says only prophets are forgiven, so others must hope',
         'It says Allah forgives every sin, idolatry included, to all who ask him sincerely',
         'It says the scales alone decide, and mercy plays no part at all',
-        'It says Allah forgives “for whom He wills”, so no one knows if he is included',
+        'It says Allah forgives “for whom He wills,” so no one knows if he is included',
       ],
       answer: 3,
       explanation: 'Hope is not assurance. Jesus says the believer “has eternal life and will not come under judgment” (John 5:24).',
@@ -399,7 +399,7 @@ export const gospelOfGrace: Topic = {
       id: 'gg-q17',
       question: 'What did Peter say at the Jerusalem council about the law and Gentile believers (Acts 15:10-11)?',
       options: [
-        'They must be circumcised before they can be baptised',
+        'They must be circumcised before they can be baptized',
         'They must keep the whole law of Moses, as the Jerusalem believers did',
         'Its yoke should not be laid on them, for all are saved through grace',
         'They must keep the Sabbath, though they need not be circumcised',
@@ -522,7 +522,7 @@ export const gospelOfGrace: Topic = {
         'Christ died for us once we had repented',
         'Christ died for us while we were still sinners',
         'Christ died for those whose deeds were good',
-        'Christ taught us how to earn God’s favour',
+        'Christ taught us how to earn God’s favor',
       ],
       answer: 1,
       explanation: '“God proves His love for us in this: While we were still sinners, Christ died for us” (Romans 5:8).',
@@ -657,7 +657,7 @@ export const gospelOfGrace: Topic = {
         'Quran 3:50',
       ],
       answer: 2,
-      explanation: 'Quran 37:107 describes God ransoming Abraham’s son “with a great sacrifice”.',
+      explanation: 'Quran 37:107 describes God ransoming Abraham’s son “with a great sacrifice.”',
     },
     {
       id: 'gg-q39',
@@ -693,7 +693,7 @@ export const gospelOfGrace: Topic = {
         'By good deeds that outweighed their sins',
       ],
       answer: 1,
-      explanation: 'God forgave them on the strength of what Christ would do (Romans 3:25-26). The cross reaches backwards as well as forwards.',
+      explanation: 'God forgave them on the strength of what Christ would do (Romans 3:25-26). The cross reaches backward as well as forward.',
     },
     {
       id: 'gg-q42',
@@ -733,7 +733,7 @@ export const gospelOfGrace: Topic = {
     },
     {
       id: 'gg-q45',
-      question: 'A Muslim quotes Quran 39:53, “do not despair of the mercy of Allah”. Which reply follows the lesson?',
+      question: 'A Muslim quotes Quran 39:53, “do not despair of the mercy of Allah.” Which reply follows the lesson?',
       options: [
         'Say the verse is a later addition to the Quran',
         'Respect the call to repent, but hope is not knowing',
@@ -793,7 +793,7 @@ export const gospelOfGrace: Topic = {
     },
     {
       id: 'gg-q50',
-      question: 'On what authority, according to the lesson, do Muslims practise circumcision?',
+      question: 'On what authority, according to the lesson, do Muslims practice circumcision?',
       options: [
         'A command in the Quran',
         'The eighth-day rule of Genesis',
@@ -801,7 +801,7 @@ export const gospelOfGrace: Topic = {
         'The Jerusalem council',
       ],
       answer: 2,
-      explanation: 'The Quran never commands it. Muslims practise it on the authority of the hadith, at ages that vary, not on the eighth day.',
+      explanation: 'The Quran never commands it. Muslims practice it on the authority of the hadith, at ages that vary, not on the eighth day.',
     },
     {
       id: 'gg-q51',
@@ -810,10 +810,10 @@ export const gospelOfGrace: Topic = {
         'That saying was added to Matthew at a later date',
         'He abolished the Law outright, so Christians may now ignore it',
         'He meant only the Ten Commandments, not the rest',
-        'He came to fulfil the Law, and completed what it pointed to',
+        'He came to fulfill the Law, and completed what it pointed to',
       ],
       answer: 3,
-      explanation: 'He had just said he came to fulfil the Law (Matthew 5:17). He did not abolish it; he completed what it pointed to.',
+      explanation: 'He had just said he came to fulfill the Law (Matthew 5:17). He did not abolish it; he completed what it pointed to.',
     },
     {
       id: 'gg-q52',
@@ -867,7 +867,7 @@ export const gospelOfGrace: Topic = {
       id: 'gg-q56',
       question: 'A Muslim says James, Jesus’ brother, had the true teaching and opposed Paul. What does the lesson point to?',
       options: [
-        'James calls Jesus “our glorious Lord”, and his council’s letter calls Paul beloved',
+        'James calls Jesus “our glorious Lord,” and his council’s letter calls Paul beloved',
         'James and Paul were rivals, but Paul’s view won out in the end',
         'James held the Islamic view of Jesus, until Paul’s letters corrected him',
         'James wrote before Paul, so his letter must now be set aside by Christians',

@@ -19,10 +19,10 @@ export const quranistAnswering: Topic = {
       heading: 'The Quran commands obedience to the Messenger',
       keyLine: 'The Quran tells believers to obey and imitate the Messenger, which cannot be done without a reliable record of him.',
       body: [
-        'The Quran does not only say “obey Allah”. Again and again it adds a second name. “Obey Allah and the Messenger” (Quran 3:32). “He who obeys the Messenger has obeyed Allah” (Quran 4:80). Believers do not truly believe until they make Muhammad judge in their disputes and submit to his decision (Quran 4:65). When Allah and his Messenger have decided a matter, a believer has no choice about it (Quran 33:36).',
-        'One verse lists three authorities: “obey Allah and obey the Messenger and those in authority among you”, and tells believers to refer disputes “to Allah and the Messenger” (Quran 4:59). Another says “whatever the Messenger has given you - take; and what he has forbidden you - refrain from” (Quran 59:7). That verse is about sharing out property taken from enemies, but its wording is general, and it shows Muhammad giving and forbidding on his own authority.',
+        'The Quran does not only say “obey Allah.” Again and again it adds a second name. “Obey Allah and the Messenger” (Quran 3:32). “He who obeys the Messenger has obeyed Allah” (Quran 4:80). Believers do not truly believe until they make Muhammad judge in their disputes and submit to his decision (Quran 4:65). When Allah and his Messenger have decided a matter, a believer has no choice about it (Quran 33:36).',
+        'One verse lists three authorities: “obey Allah and obey the Messenger and those in authority among you,” and tells believers to refer disputes “to Allah and the Messenger” (Quran 4:59). Another says “whatever the Messenger has given you - take; and what he has forbidden you - refrain from” (Quran 59:7). That verse is about sharing out property taken from enemies, but its wording is general, and it shows Muhammad giving and forbidding on his own authority.',
         'The Quran also makes him a model and a teacher. “There has certainly been for you in the Messenger of Allah an excellent pattern” (Quran 33:21). He was sent to make clear to people what was sent down to them (Quran 16:44), which Quran-only Muslims take to mean proclaiming it and not explaining it, and to teach them “the Book and wisdom” (Quran 62:2). A pattern has to be seen and an explanation has to be heard. If no reliable record of his conduct and teaching exists, these verses command something that can no longer be done.',
-        'Quran-only Muslims answer that obeying the Messenger simply means obeying the message, since his only duty was to deliver it (Quran 5:99). The objections below take up that reply. Notice for now that the Quran itself mentions revelation Muhammad received that is not in the Quran. God showed him that one of his wives had passed on a secret, and he said, “I was informed by the Knowing, the Acquainted” (Quran 66:3). God appointed the direction the Muslims first prayed towards (Quran 2:143), yet no verse commands it.',
+        'Quran-only Muslims answer that obeying the Messenger simply means obeying the message, since his only duty was to deliver it (Quran 5:99). The objections below take up that reply. Notice for now that the Quran itself mentions revelation Muhammad received that is not in the Quran. God showed him that one of his wives had passed on a secret, and he said, “I was informed by the Knowing, the Acquainted” (Quran 66:3). God appointed the direction the Muslims first prayed toward (Quran 2:143), yet no verse commands it.',
       ],
       references: ['Quran 3:32', 'Quran 4:59', 'Quran 4:65', 'Quran 4:80', 'Quran 33:21', 'Quran 33:36', 'Quran 59:7', 'Quran 16:44', 'Quran 62:2', 'Quran 66:3', 'Quran 2:143'],
     },
@@ -30,7 +30,7 @@ export const quranistAnswering: Topic = {
       heading: 'The book assumes what it does not supply',
       keyLine: 'The Quran commands prayer and mentions people and events without giving the details, and the tradition fills the gaps.',
       body: [
-        'Take worship first. The Quran commands prayer constantly, but it never states how many prayers there are each day, how many cycles each has, or what is to be said. It names a dawn prayer and a night prayer (Quran 24:58) and “the middle prayer” (Quran 2:238), sets times only in general terms (Quran 11:114), and mentions a call to prayer on Friday (Quran 62:9) and shortening the prayer when travelling (Quran 4:101). It assumes the reader knows the rest. It says the pilgrimage falls in “well-known months” (Quran 2:197) and that four months are sacred (Quran 9:36), and names none of them.',
+        'Take worship first. The Quran commands prayer constantly, but it never states how many prayers there are each day, how many cycles each has, or what is to be said. It names a dawn prayer and a night prayer (Quran 24:58) and “the middle prayer” (Quran 2:238), sets times only in general terms (Quran 11:114), and mentions a call to prayer on Friday (Quran 62:9) and shortening the prayer when traveling (Quran 4:101). It assumes the reader knows the rest. It says the pilgrimage falls in “well-known months” (Quran 2:197) and that four months are sacred (Quran 9:36), and names none of them.',
         'Then take people and events. Surah 111 curses a man called Abu Lahab and his wife (Quran 111:1-5). The Quran does not say who he was or what he had done. One verse names a man called Zayd and says God married his former wife to Muhammad after Muhammad had hidden something in his heart (Quran 33:37). The verse implies that Zayd was an adopted son. Who the woman was, what Muhammad had hidden, and why he feared the people are not explained. Surah 66 rebukes Muhammad for forbidding himself something lawful to please his wives, and warns two of them to repent (Quran 66:1-5). What he gave up, which wives, and what the secret was, the Quran does not say.',
         'Surah 30 announces that “The Byzantines have been defeated” and will win again within a few years (Quran 30:2-4). It does not say who defeated them or when, and of the place it says only that it was the nearest land, so the verse cannot be checked as a prophecy from the text alone. Other verses mention Muhammad’s companion in the cave (Quran 9:40), a blind man he turned away from (Quran 80:1-2), and battles at Badr and Hunayn (Quran 3:123; 9:25), with little or no background.',
         'Every one of these gaps is filled by the tradition. The hadith say that Abu Lahab cursed Muhammad when he first called his clan together to warn them (Sahih al-Bukhari 4971), and the biographies add that he was Muhammad’s uncle. They say that the man was Zayd ibn Haritha and the woman Zaynab (Sahih al-Bukhari 7420), and that the matter in surah 66 concerned honey (Sahih al-Bukhari 5267), though the commentaries also give a different story about a slave woman. Remove the tradition and these passages are addressed to people whose situation the reader cannot know. That is not what “explained in detail” means.',
@@ -41,14 +41,14 @@ export const quranistAnswering: Topic = {
       heading: 'The Quran came through the same hands',
       keyLine: 'The Quran and the hadith came down through the same generations of the Muslim community.',
       body: [
-        'The Quran did not arrive as a bound book. It was recited piece by piece over about twenty years, memorised and written on scraps by Muhammad’s companions, and gathered after his death. Apart from the piecemeal revelation, which the Quran itself mentions, that account is known from hadith. Zayd ibn Thabit says he collected it “from (what was written on) palme stalks, thin white stones and also from the men who knew it by heart” (Sahih al-Bukhari 4986). Uthman later had copies made and ordered every other manuscript burned (Sahih al-Bukhari 4987). The lessons From Recitation to Book and Uthman’s Burning and the Lost Verses give the details.',
+        'The Quran did not arrive as a bound book. It was recited piece by piece over about twenty years, memorized and written on scraps by Muhammad’s companions, and gathered after his death. Apart from the piecemeal revelation, which the Quran itself mentions, that account is known from hadith. Zayd ibn Thabit says he collected it “from (what was written on) palme stalks, thin white stones and also from the men who knew it by heart” (Sahih al-Bukhari 4986). Uthman later had copies made and ordered every other manuscript burned (Sahih al-Bukhari 4987). The lessons From Recitation to Book and Uthman’s Burning and the Lost Verses give the details.',
         'So the Quran reached today’s reader through the companions and the generations after them. These are the same generations through whom the reports about Muhammad came down. Even the way the text is pronounced depends on named individuals. The earliest copies had no vowel marks, and the reading printed in most Qurans today is named after the men who passed it on, Hafs from his teacher ‘Asim.',
-        'A Quran-only Muslim will answer that he does not accuse the companions of lying. The Quran, he says, was written early and recited by the whole community, while the hadith were single reports that passed by word of mouth for two centuries and were forged in the companions’ names. That is a real difference and you should grant it. But it does not remove the difficulty. Early manuscripts do show that the text was written down and standardised in the first century of Islam. But who collected it, how, and from what comes from those same reports. If the early Muslims passed things on faithfully, there is no reason to throw out everything they reported except one book. If their reports were so corrupted in two centuries that none can be trusted, then the account of how the Quran was kept safe is under the same cloud. It is hard to trust the postman completely for one letter and not at all for any other.',
+        'A Quran-only Muslim will answer that he does not accuse the companions of lying. The Quran, he says, was written early and recited by the whole community, while the hadith were single reports that passed by word of mouth for two centuries and were forged in the companions’ names. That is a real difference and you should grant it. But it does not remove the difficulty. Early manuscripts do show that the text was written down and standardized in the first century of Islam. But who collected it, how, and from what comes from those same reports. If the early Muslims passed things on faithfully, there is no reason to throw out everything they reported except one book. If their reports were so corrupted in two centuries that none can be trusted, then the account of how the Quran was kept safe is under the same cloud. It is hard to trust the postman completely for one letter and not at all for any other.',
       ],
       argument: [
         'The Quran and the hadith came down through the same generations of the Muslim community.',
         'Quran-only Muslims hold that what those generations reported about Muhammad is too unreliable to use.',
-        'If their reports are that unreliable, the reports of how the Quran was written, collected and standardised are in doubt as well. If they are reliable enough for that, the wholesale rejection of the rest is unjustified.',
+        'If their reports are that unreliable, the reports of how the Quran was written, collected and standardized are in doubt as well. If they are reliable enough for that, the wholesale rejection of the rest is unjustified.',
         'Either way, the Quran cannot be kept as certain while the testimony of those who handed it down is dismissed.',
       ],
       references: ['Sahih al-Bukhari 4986', 'Sahih al-Bukhari 4987'],
@@ -98,7 +98,7 @@ export const quranistAnswering: Topic = {
           followUps: [
             {
               reply: 'His pattern is in the Quran itself: his patience, his trust in God, his steadfastness when the confederate armies came. That is all we need.',
-              answer: 'The verses around it do mention the confederates (Quran 33:22), so that reading has something in its favour. But the Quran tells you almost nothing of what he did there, or anywhere. Where it does speak of his conduct, it often corrects him: he turned away from a blind man (Quran 80:1-2), he forbade himself what God allowed to please his wives (Quran 66:1), and he is told to ask forgiveness for his sin (Quran 47:19). On the Quran alone, the excellent pattern is very thin and partly a warning.',
+              answer: 'The verses around it do mention the confederates (Quran 33:22), so that reading has something in its favor. But the Quran tells you almost nothing of what he did there, or anywhere. Where it does speak of his conduct, it often corrects him: he turned away from a blind man (Quran 80:1-2), he forbade himself what God allowed to please his wives (Quran 66:1), and he is told to ask forgiveness for his sin (Quran 47:19). On the Quran alone, the excellent pattern is very thin and partly a warning.',
               followUps: [
                 {
                   reply: 'That shows the Quran’s honesty. A man who invented it would not have recorded his own faults.',
@@ -109,12 +109,12 @@ export const quranistAnswering: Topic = {
           ],
         },
         {
-          reply: 'The Quran says “obey the Messenger”, never “obey the Prophet”. The messenger is the one carrying the message. As a man, Muhammad had no authority of his own.',
-          answer: 'The distinction does not survive the text. The verse about his example says “in the Messenger of Allah”, so his conduct belongs to the messenger and not only to the man. Believers are told not to raise their voices above “the voice of the Prophet” (Quran 49:2). And women who join the community pledge to the Prophet, “nor will they disobey you in what is right” (Quran 60:12). That is obedience owed to him in person, under the title Prophet.',
+          reply: 'The Quran says “obey the Messenger,” never “obey the Prophet.” The messenger is the one carrying the message. As a man, Muhammad had no authority of his own.',
+          answer: 'The distinction does not survive the text. The verse about his example says “in the Messenger of Allah,” so his conduct belongs to the messenger and not only to the man. Believers are told not to raise their voices above “the voice of the Prophet” (Quran 49:2). And women who join the community pledge to the Prophet, “nor will they disobey you in what is right” (Quran 60:12). That is obedience owed to him in person, under the title Prophet.',
           followUps: [
             {
               reply: 'Even so, God revealed nothing to him except the Quran. “I only follow what is revealed to me” (Quran 6:50).',
-              answer: 'The Quran itself says otherwise. When one of his wives passed on a secret, “Allah showed it to him”, and he told her, “I was informed by the Knowing, the Acquainted” (Quran 66:3). That information is not in the Quran. And God says he appointed the first direction of prayer (Quran 2:143), but no verse appoints it. So by the Quran’s own account Muhammad received guidance from God outside the Book, and his followers were bound by it.',
+              answer: 'The Quran itself says otherwise. When one of his wives passed on a secret, “Allah showed it to him,” and he told her, “I was informed by the Knowing, the Acquainted” (Quran 66:3). That information is not in the Quran. And God says he appointed the first direction of prayer (Quran 2:143), but no verse appoints it. So by the Quran’s own account Muhammad received guidance from God outside the Book, and his followers were bound by it.',
             },
           ],
         },
@@ -124,7 +124,7 @@ export const quranistAnswering: Topic = {
       id: 'qra-2',
       objection: 'I do not need Bukhari to know how to pray. I learned it from my parents, as every Muslim did for two centuries before the hadith books were written. Living practice is not hadith.',
       response:
-        'I accept that, and it is a better answer than most people expect. The prayer was certainly practised before it was written about. But see what it concedes. You depend on something handed down by people, outside the Quran, for the most important duty in your religion. And the people who handed it down are the ones whose word you will not take on anything else. If the community could be trusted to pass on how Muhammad prayed, why not what he said about prayer?',
+        'I accept that, and it is a better answer than most people expect. The prayer was certainly practiced before it was written about. But see what it concedes. You depend on something handed down by people, outside the Quran, for the most important duty in your religion. And the people who handed it down are the ones whose word you will not take on anything else. If the community could be trusted to pass on how Muhammad prayed, why not what he said about prayer?',
       keyPoints: ['Inherited practice is still tradition outside the Quran.', 'The same community handed down the practice and the reports.', 'The “detailed” book leaves its chief duty to custom.'],
       references: ['Quran 2:238', 'Quran 2:239', 'Quran 8:35'],
       followUps: [
@@ -152,9 +152,9 @@ export const quranistAnswering: Topic = {
     },
     {
       id: 'qra-3',
-      objection: 'The Quran is nothing like the hadith. It was written down as it was revealed, memorised by thousands and passed on by the whole community. Hadith are the reports of single men.',
+      objection: 'The Quran is nothing like the hadith. It was written down as it was revealed, memorized by thousands and passed on by the whole community. Hadith are the reports of single men.',
       response:
-        'Ask how you know those three things. The Quran hints at writing in Muhammad’s lifetime (Quran 25:5), which Quran-only Muslims point to, but it does not describe its own collection. The claim that all of it was written during Muhammad’s life, memorised by many and gathered carefully comes from reports handed down by the companions and their students. And those same reports say that parts were found with only one man. Zayd says he found the end of surah 9 with Abu Khuzaima “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986). That is a single report about a single witness, at the foundation of the Book.',
+        'Ask how you know those three things. The Quran hints at writing in Muhammad’s lifetime (Quran 25:5), which Quran-only Muslims point to, but it does not describe its own collection. The claim that all of it was written during Muhammad’s life, memorized by many and gathered carefully comes from reports handed down by the companions and their students. And those same reports say that parts were found with only one man. Zayd says he found the end of surah 9 with Abu Khuzaima “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986). That is a single report about a single witness, at the foundation of the Book.',
       keyPoints: ['Who collected the Quran, and how, is known only from hadith.', 'Those reports include verses found with one man.', 'Reject the reports and no account of the collection is left.'],
       references: ['Sahih al-Bukhari 4986', 'Sahih al-Bukhari 4987'],
       followUps: [
@@ -164,7 +164,7 @@ export const quranistAnswering: Topic = {
           followUps: [
             {
               reply: 'The evidence is the Quran in our hands. Sunni and Shia, who agree on nothing else, share the same text. Enemies do not agree on a forgery.',
-              answer: 'They do share it, and that is worth saying. It shows the text has been stable since it was standardised. It cannot show what happened before, or that what was standardised is all that Muhammad recited and nothing else. And agreement on a text does not prove it came from God. Catholics, Orthodox and Protestants have disagreed sharply and still share one New Testament. So the question becomes what the text says, and whether what it says is true.',
+              answer: 'They do share it, and that is worth saying. It shows the text has been stable since it was standardized. It cannot show what happened before, or that what was standardized is all that Muhammad recited and nothing else. And agreement on a text does not prove it came from God. Catholics, Orthodox and Protestants have disagreed sharply and still share one New Testament. So the question becomes what the text says, and whether what it says is true.',
               followUps: [
                 {
                   reply: 'It is true because no one can produce anything like it, and because it contains no contradiction (Quran 4:82).',
@@ -228,7 +228,7 @@ export const quranistAnswering: Topic = {
               followUps: [
                 {
                   reply: 'It was the church that decided which books went into your Bible, centuries later. Men chose your scripture.',
-                  answer: 'The churches recognised books they had been reading since the apostles’ time. The four Gospels and Paul’s letters were in use across the Christian world long before any council listed them. But suppose your point stood. It would apply to the Quran with more force, because there a ruler chose one text and destroyed the alternatives. I would rather set the two collections side by side and ask which gives better evidence for what it claims. The Foundations lesson How We Got the Bible goes through this.',
+                  answer: 'The churches recognized books they had been reading since the apostles’ time. The four Gospels and Paul’s letters were in use across the Christian world long before any council listed them. But suppose your point stood. It would apply to the Quran with more force, because there a ruler chose one text and destroyed the alternatives. I would rather set the two collections side by side and ask which gives better evidence for what it claims. The Foundations lesson How We Got the Bible goes through this.',
                 },
               ],
             },
@@ -308,13 +308,13 @@ export const quranistAnswering: Topic = {
       id: 'qra-q4',
       question: 'Why does Quran 66:3 matter in this discussion?',
       options: [
-        'It shows the Quran calling itself hadith, “the best statement”, in plain words',
+        'It shows the Quran calling itself hadith, “the best statement,” in plain words',
         'It shows God appointing the first direction of prayer in a verse of its own',
         'It shows the Prophet’s wives being told to write down his sayings for later',
         'It shows Muhammad receiving information from God that is not in the Quran',
       ],
       answer: 3,
-      explanation: 'He says, “I was informed by the Knowing, the Acquainted”, so on the Quran’s own account there was revelation outside the Book.',
+      explanation: 'He says, “I was informed by the Knowing, the Acquainted,” so on the Quran’s own account there was revelation outside the Book.',
     },
     {
       id: 'qra-q5',
@@ -382,7 +382,7 @@ export const quranistAnswering: Topic = {
       options: [
         'If they were companions, all their reports are sound; if they came later, none of them can be trusted',
         'If they were Sunni, the Shia cannot trust their Quran; if they were Shia, the Sunnis cannot trust it',
-        'If they memorised the Quran faithfully, they cannot have forged a single hadith, so every hadith they passed on is sound',
+        'If they memorized the Quran faithfully, they cannot have forged a single hadith, so every hadith they passed on is sound',
         'If their reports are reliable, rejecting the rest is unjustified; if not, the Quran’s collection is in doubt too',
       ],
       answer: 3,
@@ -574,7 +574,7 @@ export const quranistAnswering: Topic = {
       options: [
         'God appointed the first direction of prayer, though no verse commands it',
         'God appointed five daily prayers in a single verse that names each one of them',
-        'The Kaaba was always the only direction the Muslims prayed towards',
+        'The Kaaba was always the only direction the Muslims prayed toward',
         'The direction of prayer is left to each believer to decide alone',
       ],
       answer: 0,
@@ -838,7 +838,7 @@ export const quranistAnswering: Topic = {
       options: [
         'The verse is addressed only to the confederate armies of that day',
         'The verse speaks of the Prophet’s wives and of no one else',
-        'The verse was cancelled by a later verse about his death',
+        'The verse was canceled by a later verse about his death',
         'The pattern is for anyone whose hope is in Allah and the Last Day',
       ],
       answer: 3,
@@ -858,7 +858,7 @@ export const quranistAnswering: Topic = {
     },
     {
       id: 'qra-q50',
-      question: 'A friend says the Quran says “obey the Messenger”, never “obey the Prophet”. What does the lesson point to?',
+      question: 'A friend says the Quran says “obey the Messenger,” never “obey the Prophet.” What does the lesson point to?',
       options: [
         'Quran 6:50, which says he followed only what was revealed to him',
         'Women pledge to the Prophet that they will not disobey him in what is right',
@@ -910,11 +910,11 @@ export const quranistAnswering: Topic = {
       options: [
         'Nothing at all about the history of the text of the Quran',
         'That the Shia once had a different text, later given up',
-        'The text has been stable since it was standardised, not what came before',
+        'The text has been stable since it was standardized, not what came before',
         'The text was certainly sent down by God, exactly as it now stands in print',
       ],
       answer: 2,
-      explanation: 'Shared text shows stability after standardising. Catholics, Orthodox and Protestants also share one New Testament.',
+      explanation: 'Shared text shows stability after standardizing. Catholics, Orthodox and Protestants also share one New Testament.',
     },
     {
       id: 'qra-q55',
@@ -968,7 +968,7 @@ export const quranistAnswering: Topic = {
       id: 'qra-q59',
       question: 'A friend says the church chose the books of the Bible centuries later. What does the lesson reply?',
       options: [
-        'The churches recognised books they had read since the apostles’ time',
+        'The churches recognized books they had read since the apostles’ time',
         'The church picked the books by a vote, long after the apostles',
         'One ruler chose a single text and destroyed all the alternatives',
         'A council chose the books centuries later, but chose them wisely',

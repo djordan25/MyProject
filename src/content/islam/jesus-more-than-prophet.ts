@@ -14,7 +14,7 @@ export const jesusMoreThanProphet: Topic = {
         'Called “a pure boy” (Quran 19:19). The Quran never records Jesus sinning or asking forgiveness, while it tells Muhammad to ask forgiveness for his sin (Quran 47:19). Sahih al-Bukhari 3431 says every child is touched by Satan at birth, except Mary and her son.',
         'Creates life from clay and gives life to the dead (Quran 3:49; 5:110). The Quran adds “by permission of Allah” — yet no other prophet is described as giving life this way.',
         'Raised to Allah (Quran 4:158), alive as most Muslims hold, and a sign of the Hour (Quran 43:61) — commonly understood by Muslims as his return. Sahih al-Bukhari 3448: he will descend and judge justly.',
-        'Ask your Muslim friend: no other prophet is called God’s Word, said to give life, or expected to return. Why is Jesus so unique? Use this as a conversation opener, not a proof. Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah”, and the Quran’s titles do not mean to them what they mean in the Bible. The proof is what Jesus himself said and did, below.',
+        'Ask your Muslim friend: no other prophet is called God’s Word, said to give life, or expected to return. Why is Jesus so unique? Use this as a conversation opener, not a proof. Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah,” and the Quran’s titles do not mean to them what they mean in the Bible. The proof is what Jesus himself said and did, below.',
       ],
       references: ['Quran 3:45-49', 'Quran 4:171', 'Quran 19:19', 'Quran 4:158', 'Quran 43:61', 'Sahih al-Bukhari 3431', 'Sahih al-Bukhari 3448'],
     },
@@ -24,7 +24,7 @@ export const jesusMoreThanProphet: Topic = {
       body: [
         'He forgave sins committed against others, and his critics rightly asked, “Who can forgive sins but God alone?” (Mark 2:5-12).',
         'He claimed to be Lord of the Sabbath (Mark 2:28), which God instituted.',
-        'He will judge all people, and all are to honour the Son as they honour the Father (John 5:22-23).',
+        'He will judge all people, and all are to honor the Son as they honor the Father (John 5:22-23).',
         'He received worship — from the disciples (Matthew 14:33; 28:9, 17) and from Thomas, who called him “My Lord and my God!” (John 20:28). Jesus did not correct him. The Greek word for worship can also mean bowing to a king or master, yet Peter and an angel refused it (Acts 10:25-26; Revelation 22:8-9).',
       ],
       references: ['Mark 2:5-12', 'Mark 2:28', 'John 5:22-23', 'Matthew 14:33', 'Matthew 28:9', 'John 20:28', 'Acts 10:25-26', 'Revelation 22:8-9'],
@@ -35,7 +35,7 @@ export const jesusMoreThanProphet: Topic = {
       body: [
         '“Before Abraham was born, I am” (John 8:58) — echoing God’s “I am” in Exodus 3:14 and his “I am He” in Isaiah. The crowd picked up stones to stone him.',
         '“I and the Father are one” — again they picked up stones, “because You, who are a man, declare Yourself to be God” (John 10:30-33).',
-        'Before the high priest, asked if he was the Christ, the Son of the Blessed, Jesus answered “I am”, and claimed to be the Son of Man who would sit at God’s right hand and come with the clouds of heaven (Mark 14:61-64; Daniel 7:13-14). He was condemned for blasphemy.',
+        'Before the high priest, asked if he was the Christ, the Son of the Blessed, Jesus answered “I am,” and claimed to be the Son of Man who would sit at God’s right hand and come with the clouds of heaven (Mark 14:61-64; Daniel 7:13-14). He was condemned for blasphemy.',
         '“Anyone who has seen Me has seen the Father” (John 14:9).',
       ],
       references: ['John 8:58', 'Exodus 3:14', 'John 10:30-33', 'Mark 14:61-64', 'Daniel 7:13-14', 'John 14:9'],
@@ -72,7 +72,7 @@ export const jesusMoreThanProphet: Topic = {
           followUps: [
             {
               reply: 'Jesus said, “I can do nothing by Myself” (John 5:30) and “the Father is greater than I” (John 14:28). He fell on his face and prayed (Matthew 26:39). God does not pray to God.',
-              answer: 'Read the whole of John 5. The same speech says, “whatever the Father does, the Son also does”, that the Son “gives life to whom He wishes”, and that all must “honor the Son just as they honor the Father” (John 5:19-23), which no prophet could say. “Nothing by Myself” is a claim that he never acts apart from the Father, not a confession of weakness. And he prays because he truly became a man: he who existed in the form of God “emptied Himself, taking the form of a servant” (Philippians 2:6-7). As a man he obeys and prays, and the Father is greater than he is.',
+              answer: 'Read the whole of John 5. The same speech says, “whatever the Father does, the Son also does,” that the Son “gives life to whom He wishes,” and that all must “honor the Son just as they honor the Father” (John 5:19-23), which no prophet could say. “Nothing by Myself” is a claim that he never acts apart from the Father, not a confession of weakness. And he prays because he truly became a man: he who existed in the form of God “emptied Himself, taking the form of a servant” (Philippians 2:6-7). As a man he obeys and prays, and the Father is greater than he is.',
               followUps: [
                 {
                   reply: 'That is later theology read back into the text. In Mark, the earliest Gospel, Jesus makes no such claims. He says, “Why do you call Me good? … No one is good except God alone” (Mark 10:18).',
@@ -90,7 +90,7 @@ export const jesusMoreThanProphet: Topic = {
         },
         {
           reply: 'Elijah and Elisha raised the dead as well. Raising the dead does not make a man divine.',
-          answer: 'Look at how each did it. Elijah “cried out to the LORD”, and “the LORD listened to the voice of Elijah” (1 Kings 17:21-22). Jesus gives the order himself: “Young man… I tell you, get up!” (Luke 7:14). And he says what no prophet said: “I am the resurrection and the life. Whoever believes in Me will live, even though he dies” (John 11:25). Elijah asked God for a life, while Jesus claims to be the source of life and says he has authority to lay down his own life and take it up again (John 10:18).',
+          answer: 'Look at how each did it. Elijah “cried out to the LORD,” and “the LORD listened to the voice of Elijah” (1 Kings 17:21-22). Jesus gives the order himself: “Young man… I tell you, get up!” (Luke 7:14). And he says what no prophet said: “I am the resurrection and the life. Whoever believes in Me will live, even though he dies” (John 11:25). Elijah asked God for a life, while Jesus claims to be the source of life and says he has authority to lay down his own life and take it up again (John 10:18).',
           followUps: [
             {
               reply: 'At the tomb of Lazarus Jesus prayed first and thanked God for hearing him (John 11:41). That is what Elijah did.',
@@ -108,10 +108,10 @@ export const jesusMoreThanProphet: Topic = {
     {
       id: 'jp-2',
       followUps: [
-        { reply: 'Adam was also created by the word “Be”.', answer: 'Yes (Quran 3:59), and yet the Quran never calls Adam God’s Word. Only Jesus is given that title (Quran 3:45; 4:171). Being made by a word and being called the Word are different things.',
+        { reply: 'Adam was also created by the word “Be.”', answer: 'Yes (Quran 3:59), and yet the Quran never calls Adam God’s Word. Only Jesus is given that title (Quran 3:45; 4:171). Being made by a word and being called the Word are different things.',
           followUps: [
             {
-              reply: 'It is a title of honour, as Abraham is called the friend of Allah. The same verse goes on to say he was only a messenger and that Allah has no son (Quran 4:171). And Allah breathed of his spirit into Adam too (Quran 15:29).',
+              reply: 'It is a title of honor, as Abraham is called the friend of Allah. The same verse goes on to say he was only a messenger and that Allah has no son (Quran 4:171). And Allah breathed of his spirit into Adam too (Quran 15:29).',
               answer: 'You are right that the Quran denies that Jesus is divine, and I am not claiming it teaches otherwise. But the title did not start with the Quran. Christians had been calling Jesus the Word of God for five hundred years and meant something definite by it (John 1:1), and the Quran keeps the title without saying why this one man should bear it. Here is a question in return: is Allah’s word created or uncreated? Sunni teaching is that the Quran, as Allah’s speech, is uncreated and eternal, so most Muslims already hold that God’s Word can be eternal without being a second god.',
               followUps: [
                 {
@@ -129,13 +129,13 @@ export const jesusMoreThanProphet: Topic = {
           ],
         },
         {
-          reply: 'In the Greek of John 1:1 the Word is “with God”, so he is someone other than God. And the last clause has no “the” before God. It means the Word was divine, or a god.',
+          reply: 'In the Greek of John 1:1 the Word is “with God,” so he is someone other than God. And the last clause has no “the” before God. It means the Word was divine, or a god.',
           answer: 'The Word is with God because he is distinct from the Father, which is what Christians believe. The missing article is ordinary Greek: a noun placed before the verb to describe the subject normally drops it, and John uses “God” without the article for the Father in the same chapter (John 1:6, 18). Had John added it, he would have said the Word was the very one he was with. And the next verse rules out a lesser, created god: “without Him nothing was made that has been made” (John 1:3), so he is not among the things made. At the end of the Gospel Thomas says to him, “My Lord and my God!” (John 20:28), and there the Greek has the article.',
         },
       ],
       objection: '“Word of God” in Quran 4:171 just means Jesus was created by God’s command “Be!”',
       response:
-        'Every person is created by God’s command — yet the Quran gives only Jesus the title “His word”. (Adam, too, receives God’s breath, Quran 15:29, so rest the point on “word”, not on “a soul from Him”.) That uniqueness points somewhere. The Gospel of John explains it: “In the beginning was the Word, and the Word was with God, and the Word was God… The Word became flesh” (John 1:1, 14). God’s Word is eternal, as God himself is.',
+        'Every person is created by God’s command — yet the Quran gives only Jesus the title “His word.” (Adam, too, receives God’s breath, Quran 15:29, so rest the point on “word,” not on “a soul from Him.”) That uniqueness points somewhere. The Gospel of John explains it: “In the beginning was the Word, and the Word was with God, and the Word was God… The Word became flesh” (John 1:1, 14). God’s Word is eternal, as God himself is.',
       keyPoints: ['Only Jesus has this title.', 'John 1:1, 14 explains it.', 'God’s Word is not a created thing.'],
       references: ['Quran 4:171', 'Quran 3:59', 'John 1:1-14'],
     },
@@ -145,7 +145,7 @@ export const jesusMoreThanProphet: Topic = {
         { reply: 'Ezekiel is called “son of man” too.', answer: 'Ezekiel is addressed as a son of man, meaning a human being. Jesus calls himself the Son of Man who will sit at the right hand of God and come with the clouds of heaven (Mark 14:62). That is the figure of Daniel 7:13-14, not Ezekiel, and the high priest understood the difference.',
           followUps: [
             {
-              reply: 'Daniel 7 explains its own vision. The one like a son of man stands for “the saints of the Most High”, who receive the kingdom (Daniel 7:18, 27). It is a picture of Israel, not of a divine person.',
+              reply: 'Daniel 7 explains its own vision. The one like a son of man stands for “the saints of the Most High,” who receive the kingdom (Daniel 7:18, 27). It is a picture of Israel, not of a divine person.',
               answer: 'The saints do receive the kingdom, as a people share in the rule of their king. But look at how the figure is drawn. He comes with the clouds of heaven, and in the Old Testament it is the LORD who rides the clouds (Psalm 104:3; Isaiah 19:1). All peoples “serve” him (Daniel 7:14), which is the word Daniel uses for the service his friends refused to give to any god but their own (Daniel 3:17-18, 28). And whatever others made of the vision, Jesus applied it to himself as a person: “you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven” (Mark 14:62).',
               followUps: [
                 {
@@ -158,7 +158,7 @@ export const jesusMoreThanProphet: Topic = {
         },
         {
           reply: 'The Son of Man is also the one who has nowhere to lay his head, who suffers and is killed, and who does not know the hour (Mark 13:32). God does not suffer, die or lack knowledge.',
-          answer: 'Both sets of sayings are in the same Gospels, and I accept both. The Son of Man who will come “in the clouds with great power and glory” (Mark 13:26) came first “to serve, and to give His life as a ransom for many” (Mark 10:45). God the Son took a real human life, with hunger, sleep, learning and death. Notice also where Mark 13:32 places him: not the angels, “nor the Son, but only the Father”. The Son stands above the angels, next to the Father. That is not how one speaks of a prophet.',
+          answer: 'Both sets of sayings are in the same Gospels, and I accept both. The Son of Man who will come “in the clouds with great power and glory” (Mark 13:26) came first “to serve, and to give His life as a ransom for many” (Mark 10:45). God the Son took a real human life, with hunger, sleep, learning and death. Notice also where Mark 13:32 places him: not the angels, “nor the Son, but only the Father.” The Son stands above the angels, next to the Father. That is not how one speaks of a prophet.',
           followUps: [
             {
               reply: 'You cannot have it both ways. Either he knows all things and is God, or he does not and is a man.',
@@ -167,7 +167,7 @@ export const jesusMoreThanProphet: Topic = {
           ],
         },
       ],
-      objection: 'Jesus called himself “Son of Man”, which shows he was just a human.',
+      objection: 'Jesus called himself “Son of Man,” which shows he was just a human.',
       response:
         'The phrase can simply mean a human being, but Jesus tied it to Daniel 7:13-14, where one like a son of man comes with the clouds of heaven and receives everlasting dominion, glory and the service of all nations. When Jesus applied that title to himself before the high priest, he was condemned for blasphemy (Mark 14:62-64). It’s one of the highest claims he made.',
       keyPoints: ['Background: Daniel 7:13-14.', 'Receives everlasting dominion and service.', 'Led to the blasphemy charge.'],
@@ -185,7 +185,7 @@ export const jesusMoreThanProphet: Topic = {
         'Quran 19:19',
       ],
       answer: 1,
-      explanation: '“His word” is a title the Quran gives to no other prophet. Adam too receives God’s breath (Quran 15:29), so the point rests on “word”.',
+      explanation: '“His word” is a title the Quran gives to no other prophet. Adam too receives God’s breath (Quran 15:29), so the point rests on “word.”',
     },
     {
       id: 'jp-q2',
@@ -237,7 +237,7 @@ export const jesusMoreThanProphet: Topic = {
     },
     {
       id: 'jp-q6',
-      question: 'When Jesus told the paralysed man his sins were forgiven, what did the scribes say (Mark 2:7)?',
+      question: 'When Jesus told the paralyzed man his sins were forgiven, what did the scribes say (Mark 2:7)?',
       options: [
         '“This man is a great prophet.”',
         '“Let him be made king.”',
@@ -249,11 +249,11 @@ export const jesusMoreThanProphet: Topic = {
     },
     {
       id: 'jp-q7',
-      question: 'According to John 5:23, how are people to honour the Son?',
+      question: 'According to John 5:23, how are people to honor the Son?',
       options: [
-        'Just as they honour the Father',
-        'Just as they honour Moses and the prophets',
-        'Just as they honour the angels of heaven',
+        'Just as they honor the Father',
+        'Just as they honor Moses and the prophets',
+        'Just as they honor the angels of heaven',
         'As a servant of God, but no more',
       ],
       answer: 0,
@@ -304,7 +304,7 @@ export const jesusMoreThanProphet: Topic = {
         'He claimed to be the Messiah, which was blasphemy in itself',
         'He said he would sit at God’s right hand and come with the clouds',
         'He called himself a son of man, as Ezekiel was called',
-        'He forgave the sins of a paralysed man before the council',
+        'He forgave the sins of a paralyzed man before the council',
       ],
       answer: 1,
       explanation: 'Claiming to be the Messiah was not blasphemy. Claiming the place of the figure in Daniel 7:13-14, beside God, was.',
@@ -335,10 +335,10 @@ export const jesusMoreThanProphet: Topic = {
     },
     {
       id: 'jp-q15',
-      question: 'Why does John 1:3 rule out the reading that the Word was “a god”, a lesser created being?',
+      question: 'Why does John 1:3 rule out the reading that the Word was “a god,” a lesser created being?',
       options: [
         'Because it says the Word was the first thing God made',
-        'Because it calls the Word “God”, with the article, in the Greek text',
+        'Because it calls the Word “God,” with the article, in the Greek text',
         'Because it says that nothing that was made was made without him',
         'Because it says the Word came after John the Baptist',
       ],
@@ -379,7 +379,7 @@ export const jesusMoreThanProphet: Topic = {
         'Equal to the disciples, and no higher',
       ],
       answer: 0,
-      explanation: 'The verse names not the angels, “nor the Son, but only the Father”. The Son who became man accepted human limits: he “emptied Himself, taking the form of a servant” (Philippians 2:6-7).',
+      explanation: 'The verse names not the angels, “nor the Son, but only the Father.” The Son who became man accepted human limits: he “emptied Himself, taking the form of a servant” (Philippians 2:6-7).',
     },
     {
       id: 'jp-q19',
@@ -410,7 +410,7 @@ export const jesusMoreThanProphet: Topic = {
         '“In the name of the Father”',
       ],
       answer: 2,
-      explanation: 'The Quran adds “by permission of Allah”, yet no other prophet is described as giving life this way.',
+      explanation: 'The Quran adds “by permission of Allah,” yet no other prophet is described as giving life this way.',
     },
     {
       id: 'jp-q22',
@@ -434,7 +434,7 @@ export const jesusMoreThanProphet: Topic = {
         'That Muhammad is also called God’s Word in the Quran',
       ],
       answer: 0,
-      explanation: 'Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah”, and the titles do not mean to them what they mean in the Bible.',
+      explanation: 'Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah,” and the titles do not mean to them what they mean in the Bible.',
     },
     {
       id: 'jp-q24',
@@ -455,7 +455,7 @@ export const jesusMoreThanProphet: Topic = {
         'Intercede for all of the prophets',
         'Rebuild the temple in Jerusalem',
         'Descend and judge justly',
-        'Hand judgement over to Muhammad',
+        'Hand judgment over to Muhammad',
       ],
       answer: 2,
       explanation: 'Sahih al-Bukhari 3448 says he will descend and judge justly.',
@@ -479,10 +479,10 @@ export const jesusMoreThanProphet: Topic = {
         'All people',
         'Only the people of Israel',
         'Only those who reject the prophets',
-        'No one, since judgement is the Father’s',
+        'No one, since judgment is the Father’s',
       ],
       answer: 0,
-      explanation: 'He will judge all people, and all are to honour the Son as they honour the Father.',
+      explanation: 'He will judge all people, and all are to honor the Son as they honor the Father.',
     },
     {
       id: 'jp-q28',
@@ -525,7 +525,7 @@ export const jesusMoreThanProphet: Topic = {
       question: 'How did the crowd respond when Jesus said, “Before Abraham was born, I am”?',
       options: [
         'They picked up stones to stone him',
-        'They fell down and worshipped him',
+        'They fell down and worshiped him',
         'They asked him for a sign from heaven',
         'They agreed that he was a prophet',
       ],
@@ -734,11 +734,11 @@ export const jesusMoreThanProphet: Topic = {
         'Adam too receives God’s breath (Quran 15:29)',
       ],
       answer: 3,
-      explanation: 'Adam, too, receives God’s breath (Quran 15:29), so the point rests on “word”, a title the Quran gives only to Jesus.',
+      explanation: 'Adam, too, receives God’s breath (Quran 15:29), so the point rests on “word,” a title the Quran gives only to Jesus.',
     },
     {
       id: 'jp-q49',
-      question: 'A Muslim says Adam was also created by the word “Be”. Which reply follows the lesson?',
+      question: 'A Muslim says Adam was also created by the word “Be.” Which reply follows the lesson?',
       options: [
         'Adam was not created by God’s word at all',
         'The Quran calls Adam God’s Word as well, in the same verse',
@@ -800,7 +800,7 @@ export const jesusMoreThanProphet: Topic = {
       id: 'jp-q54',
       question: 'Why does it matter that the figure in Daniel 7 comes with the clouds of heaven?',
       options: [
-        'Clouds are where the angels of judgement live',
+        'Clouds are where the angels of judgment live',
         'In the Old Testament the LORD rides the clouds',
         'Prophets were often carried up in clouds',
         'It shows he is only a picture of Israel',

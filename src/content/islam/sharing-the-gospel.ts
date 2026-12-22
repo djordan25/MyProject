@@ -11,7 +11,7 @@ export const sharingTheGospel: Topic = {
       keyLine: 'Showing that Islam’s claims fail does not make anyone a Christian, so aim for your friend to come to know Jesus.',
       body: [
         'Everything else in this course removes obstacles. Showing that Islam’s claims fail does not make anyone a Christian; a person can leave Islam and believe nothing at all. The aim is that your friend comes to know Jesus, who said, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6).',
-        'So in every conversation, look for the moment to move from “Islam is mistaken about this” to “here is who Jesus is and what he has done”. Paul’s summary is the place to land: “Christ died for our sins according to the Scriptures… He was buried… He was raised on the third day” (1 Corinthians 15:3-4).',
+        'So in every conversation, look for the moment to move from “Islam is mistaken about this” to “here is who Jesus is and what he has done.” Paul’s summary is the place to land: “Christ died for our sins according to the Scriptures… He was buried… He was raised on the third day” (1 Corinthians 15:3-4).',
       ],
       references: ['John 14:6', '1 Corinthians 15:3-4', 'Romans 1:16'],
     },
@@ -101,8 +101,8 @@ export const sharingTheGospel: Topic = {
           answer: 'Islam says the same of itself: “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85). So we agree that not every way can be right. The only question is which claim is true, and that is worth examining together.',
           followUps: [
             {
-              reply: 'But we honour Jesus too. We believe in his virgin birth and his miracles, and that he is the Messiah. Muslims love Jesus more than many Christians do.',
-              answer: 'I am glad you honour him, and it gives us a great deal to talk about. But honouring someone means taking him at his word. He said he would be killed and rise again (Mark 8:31), and he said, “unless you believe that I am He, you will die in your sins” (John 8:24). To call him a prophet and set aside what he said about himself is to honour someone other than the Jesus who spoke.',
+              reply: 'But we honor Jesus too. We believe in his virgin birth and his miracles, and that he is the Messiah. Muslims love Jesus more than many Christians do.',
+              answer: 'I am glad you honor him, and it gives us a great deal to talk about. But honoring someone means taking him at his word. He said he would be killed and rise again (Mark 8:31), and he said, “unless you believe that I am He, you will die in your sins” (John 8:24). To call him a prophet and set aside what he said about himself is to honor someone other than the Jesus who spoke.',
               followUps: [
                 {
                   reply: 'Those words were put into his mouth later. The true Jesus is the one the Quran describes.',
@@ -128,7 +128,7 @@ export const sharingTheGospel: Topic = {
       followUps: [
         {
           reply: 'Would I have to change my name and leave my culture?',
-          answer: 'No. Following Jesus does not mean becoming Western. The first Christians were Middle Eastern, and God’s people come from every nation, tribe, people and language (Revelation 7:9). You would give up what dishonours God, as every believer must, and keep everything good in your culture.',
+          answer: 'No. Following Jesus does not mean becoming Western. The first Christians were Middle Eastern, and God’s people come from every nation, tribe, people and language (Revelation 7:9). You would give up what dishonors God, as every believer must, and keep everything good in your culture.',
           followUps: [
             {
               reply: 'Would I have to eat pork and drink alcohol? Would I have to stop fasting and praying?',
@@ -136,7 +136,7 @@ export const sharingTheGospel: Topic = {
               followUps: [
                 {
                   reply: 'Could I believe in secret, and keep going to the mosque so that my family does not find out?',
-                  answer: 'Many people begin quietly, and God is patient with them. Nicodemus first came to Jesus at night, and Joseph of Arimathea was a disciple “secretly for fear” (John 3:1-2; 19:38). You do not have to tell everyone on the first day, and Jesus told his followers to be wise about danger (Matthew 10:16). But he also said he will confess before his Father those who confess him before men (Matthew 10:32). So it cannot stay hidden for ever, and I do not think you could go on reciting a creed you no longer believed. We would work out each step together, with people who have walked this road.',
+                  answer: 'Many people begin quietly, and God is patient with them. Nicodemus first came to Jesus at night, and Joseph of Arimathea was a disciple “secretly for fear” (John 3:1-2; 19:38). You do not have to tell everyone on the first day, and Jesus told his followers to be wise about danger (Matthew 10:16). But he also said he will confess before his Father those who confess him before men (Matthew 10:32). So it cannot stay hidden forever, and I do not think you could go on reciting a creed you no longer believed. We would work out each step together, with people who have walked this road.',
                 },
               ],
             },
@@ -155,7 +155,7 @@ export const sharingTheGospel: Topic = {
       ],
       objection: 'If I became a Christian, what would I even have to do?',
       response:
-        'Not a list of rituals. You would turn to God, admitting your sin, and trust Jesus: that he died for you and rose again, and that he is Lord (Romans 10:9). Then you would be baptised and join his people, and begin to follow him. It is a gift you receive (Romans 6:23), not a ladder you climb. Would you like to pray about it now, or read more of the Gospel first?',
+        'Not a list of rituals. You would turn to God, admitting your sin, and trust Jesus: that he died for you and rose again, and that he is Lord (Romans 10:9). Then you would be baptized and join his people, and begin to follow him. It is a gift you receive (Romans 6:23), not a ladder you climb. Would you like to pray about it now, or read more of the Gospel first?',
       keyPoints: ['Repent and trust Jesus as Lord.', 'A gift, not a set of rituals.', 'Offer a clear next step.'],
       references: ['Romans 10:9', 'Romans 6:23', 'Matthew 28:19'],
     },
@@ -406,7 +406,7 @@ export const sharingTheGospel: Topic = {
         'A way to avoid speaking about the cross at all',
       ],
       answer: 1,
-      explanation: 'In every conversation, look for the moment to move from “Islam is mistaken about this” to “here is who Jesus is and what he has done”.',
+      explanation: 'In every conversation, look for the moment to move from “Islam is mistaken about this” to “here is who Jesus is and what he has done.”',
     },
     {
       id: 'sg-q22',
@@ -643,10 +643,10 @@ export const sharingTheGospel: Topic = {
         'God has no say in where anyone is born',
         'God set our times and places so we would seek him',
         'Where we are born decides what is true for each of us',
-        'God has chosen some nations to be lost for ever',
+        'God has chosen some nations to be lost forever',
       ],
       answer: 1,
-      explanation: 'God set the times and places where people live “that they would seek Him”. This conversation may be God coming near.',
+      explanation: 'God set the times and places where people live “that they would seek Him.” This conversation may be God coming near.',
     },
     {
       id: 'sg-q42',
@@ -658,7 +658,7 @@ export const sharingTheGospel: Topic = {
         'It respects his devotion, then asks a question as a friend',
       ],
       answer: 3,
-      explanation: 'It begins, “I respect that devotion, and I mean it”, and then asks whether he knows what God will say to him.',
+      explanation: 'It begins, “I respect that devotion, and I mean it,” and then asks whether he knows what God will say to him.',
     },
     {
       id: 'sg-q43',
@@ -686,19 +686,19 @@ export const sharingTheGospel: Topic = {
     },
     {
       id: 'sg-q45',
-      question: 'A friend says, “We honour Jesus too; Muslims love him more than many Christians do.” Which reply follows the lesson?',
+      question: 'A friend says, “We honor Jesus too; Muslims love him more than many Christians do.” Which reply follows the lesson?',
       options: [
-        'Honouring him means taking him at his word',
-        'Honouring him as a prophet is quite enough',
-        'Muslims do not really honour Jesus at all',
+        'Honoring him means taking him at his word',
+        'Honoring him as a prophet is quite enough',
+        'Muslims do not really honor Jesus at all',
         'The Quran’s Jesus is the same as the Gospels’',
       ],
       answer: 0,
-      explanation: 'The lesson is glad they honour him, but to set aside what he said about himself is to honour someone other than the Jesus who spoke.',
+      explanation: 'The lesson is glad they honor him, but to set aside what he said about himself is to honor someone other than the Jesus who spoke.',
     },
     {
       id: 'sg-q46',
-      question: 'A friend quotes Quran 109:6, “For you is your religion, and for me is my religion”, and wants to stop. What does the lesson do?',
+      question: 'A friend quotes Quran 109:6, “For you is your religion, and for me is my religion,” and wants to stop. What does the lesson do?',
       options: [
         'Leaves it there, and nothing changes between you',
         'Keeps pressing, since the truth is at stake',
@@ -727,7 +727,7 @@ export const sharingTheGospel: Topic = {
         'Keeping a new list of rituals and rules',
         'Turning to God, admitting sin, and trusting Jesus',
         'Changing your name and leaving your culture behind you',
-        'Earning God’s favour one step at a time',
+        'Earning God’s favor one step at a time',
       ],
       answer: 1,
       explanation: 'Not a list of rituals: you turn to God, admitting your sin, and trust Jesus, that he died for you, rose again, and is Lord (Romans 10:9).',
@@ -763,7 +763,7 @@ export const sharingTheGospel: Topic = {
         'You must tell everyone on the very first day',
         'Faith is private and never needs to be confessed',
         'Keep reciting the creed, since God looks only at the heart',
-        'Many begin quietly, but it cannot stay hidden for ever',
+        'Many begin quietly, but it cannot stay hidden forever',
       ],
       answer: 3,
       explanation: 'God is patient, as with Nicodemus and Joseph of Arimathea, but Jesus will confess before his Father those who confess him before men (Matthew 10:32).',

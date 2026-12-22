@@ -18,13 +18,13 @@ export const resurrection: Topic = {
       heading: 'The minimal facts',
       keyLine: 'The minimal facts approach uses only facts that are well-evidenced and accepted by the vast majority of critical scholars.',
       body: [
-        'Gary Habermas popularised an approach using only facts that are well-evidenced and accepted by the vast majority of critical scholars, including sceptics:',
+        'Gary Habermas popularized an approach using only facts that are well-evidenced and accepted by the vast majority of critical scholars, including skeptics:',
       ],
       argument: [
         'Jesus died by crucifixion.',
         'His disciples sincerely believed he rose and appeared to them.',
         'Paul, a persecutor of the church, was suddenly converted.',
-        'James, Jesus’ sceptical brother, was converted (granted by most scholars who discuss it, though fewer do).',
+        'James, Jesus’ skeptical brother, was converted (granted by most scholars who discuss it, though fewer do).',
         'The tomb was empty (not strictly one of the minimal facts: about three quarters of the publications Habermas surveyed accept it).',
       ],
     },
@@ -33,7 +33,7 @@ export const resurrection: Topic = {
       keyLine: 'Natural alternatives each explain one or two of the facts at best, while the resurrection explains them all.',
       body: [
         'Any theory has to explain all the facts. Natural alternatives each explain one or two at best:',
-        'Hallucination: hallucinations are normally individual, not group experiences, and wouldn’t empty a tomb or convert hostile sceptics like Paul and James.',
+        'Hallucination: hallucinations are normally individual, not group experiences, and wouldn’t empty a tomb or convert hostile skeptics like Paul and James.',
         'Stolen body / conspiracy: the disciples were willing to suffer and die for the claim, and the deaths of Peter, Paul and James are well attested; people don’t die for what they know is a lie.',
         'Swoon (Jesus didn’t really die): Roman executioners were expert, and a half-dead man would not inspire belief in a glorious resurrection.',
         'Wrong tomb: the authorities could simply have produced the body.',
@@ -46,7 +46,7 @@ export const resurrection: Topic = {
       body: [
         'The resurrection was first preached in Jerusalem, a short walk from the tomb, within weeks of the crucifixion. If the body had still been there, the authorities could have ended the movement in an afternoon by producing it.',
         'Instead, the earliest reply on record is that the disciples stole the body (Matthew 28:12-13). That is an explanation of an empty tomb, not a denial of one.',
-        'The burial itself is credible. All four Gospels say Jesus was buried by Joseph of Arimathea, “a prominent Council member” (Mark 15:43): a named member of the very council that condemned him. Christians are unlikely to have invented a favourable role for one of its members.',
+        'The burial itself is credible. All four Gospels say Jesus was buried by Joseph of Arimathea, “a prominent Council member” (Mark 15:43): a named member of the very council that condemned him. Christians are unlikely to have invented a favorable role for one of its members.',
       ],
       references: ['Matthew 28:12-13', 'Mark 15:43', 'Acts 2:29-32'],
     },
@@ -79,16 +79,16 @@ export const resurrection: Topic = {
           answer: 'Grief visions nearly always come to individuals. They seldom come to groups at the same time (1 Corinthians 15:5-8), they do not convince enemies like Paul, and they do not empty a tomb.',
           followUps: [
             {
-              reply: 'Group experiences are documented. Crowds have reported seeing the Virgin Mary, and mass hysteria is a recognised thing. A small, frightened, grieving sect is exactly where you would expect it.',
+              reply: 'Group experiences are documented. Crowds have reported seeing the Virgin Mary, and mass hysteria is a recognized thing. A small, frightened, grieving sect is exactly where you would expect it.',
               answer: 'Where crowds report visions, they have mostly gathered expecting one, and what they say they saw usually differs from person to person. The disciples were not expecting this: Most Jews looked for a resurrection of everyone at the end of the age, not of one man in the middle of history, and when the women brought the news the others “did not believe” them (Luke 24:11). The appearances were also spread over weeks, to individuals and groups, indoors and outdoors, with conversation and shared meals (Acts 1:3; 10:40-41). That is a different thing from one excited crowd on one occasion, and the tomb was still empty.',
               followUps: [
                 {
-                  reply: 'Paul’s own experience was a vision: a light and a voice on the road. He lists it beside the others with the same word, “appeared”. So the earliest witness is telling us that all of the appearances were visions of that kind.',
-                  answer: 'The word is the ordinary one for being seen, and it does not tell us how. Paul marks his own case as the odd one out: “last of all He appeared to me also, as to one of untimely birth” (1 Corinthians 15:5-8). Even that was not private, since his companions saw the light and heard the sound (Acts 9:7; 22:9). And look at what he says happened to Jesus: he died, “He was buried”, and “He was raised” (1 Corinthians 15:3-5). To a Pharisee, a man who is buried and then raised has left his grave.',
+                  reply: 'Paul’s own experience was a vision: a light and a voice on the road. He lists it beside the others with the same word, “appeared.” So the earliest witness is telling us that all of the appearances were visions of that kind.',
+                  answer: 'The word is the ordinary one for being seen, and it does not tell us how. Paul marks his own case as the odd one out: “last of all He appeared to me also, as to one of untimely birth” (1 Corinthians 15:5-8). Even that was not private, since his companions saw the light and heard the sound (Acts 9:7; 22:9). And look at what he says happened to Jesus: he died, “He was buried,” and “He was raised” (1 Corinthians 15:3-5). To a Pharisee, a man who is buried and then raised has left his grave.',
                   followUps: [
                     {
-                      reply: 'Paul says the body is raised “a spiritual body” and that “flesh and blood cannot inherit the kingdom of God”. The touching and eating come decades later in Luke and John. The first belief was in a spiritual exaltation, and the physical stories grew afterwards.',
-                      answer: 'In Paul “spiritual” does not mean made of spirit. He uses the same pair of words for the “natural man” and the “spiritual man”, and both of those have bodies (1 Corinthians 2:14-15). A spiritual body is a body given life by God’s Spirit, and “flesh and blood” is his phrase for our present mortal state: he goes straight on to say that this mortal body “must be clothed” with immortality, not swapped for something else (1 Corinthians 15:50-53). He expects Christ to “transform our lowly bodies to be like His glorious body” (Philippians 3:20-21). As N. T. Wright has argued at length, “resurrection” in the ancient world always meant bodies, never the survival of a soul.',
+                      reply: 'Paul says the body is raised “a spiritual body” and that “flesh and blood cannot inherit the kingdom of God.” The touching and eating come decades later in Luke and John. The first belief was in a spiritual exaltation, and the physical stories grew afterward.',
+                      answer: 'In Paul “spiritual” does not mean made of spirit. He uses the same pair of words for the “natural man” and the “spiritual man,” and both of those have bodies (1 Corinthians 2:14-15). A spiritual body is a body given life by God’s Spirit, and “flesh and blood” is his phrase for our present mortal state: he goes straight on to say that this mortal body “must be clothed” with immortality, not swapped for something else (1 Corinthians 15:50-53). He expects Christ to “transform our lowly bodies to be like His glorious body” (Philippians 3:20-21). As N. T. Wright has argued at length, “resurrection” in the ancient world always meant bodies, never the survival of a soul.',
                     },
                   ],
                 },
@@ -103,7 +103,7 @@ export const resurrection: Topic = {
       ],
       objection: 'The disciples just hallucinated.',
       response:
-        'Hallucinations are private experiences, like dreams — as a rule you can’t share them with a group. Yet appearances were to groups, including over 500 at once. Hallucinations also don’t explain the empty tomb, or why enemies like Paul and sceptics like James came to believe.',
+        'Hallucinations are private experiences, like dreams — as a rule you can’t share them with a group. Yet appearances were to groups, including over 500 at once. Hallucinations also don’t explain the empty tomb, or why enemies like Paul and skeptics like James came to believe.',
       keyPoints: [
         'Group appearances (1 Cor 15:5-7).',
         'Doesn’t explain the empty tomb.',
@@ -184,7 +184,7 @@ export const resurrection: Topic = {
       followUps: [
         {
           reply: 'Then someone else moved the body.',
-          answer: 'Whoever moved it could have said so once the preaching began, and the authorities had every reason to find out. And a missing body explains only an empty tomb. It does not explain why so many people, including a persecutor and a sceptic, became convinced they had seen him alive.',
+          answer: 'Whoever moved it could have said so once the preaching began, and the authorities had every reason to find out. And a missing body explains only an empty tomb. It does not explain why so many people, including a persecutor and a skeptic, became convinced they had seen him alive.',
           followUps: [
             {
               reply: 'There was probably no tomb to empty. The Romans left crucified men on the cross for the birds, or threw them into a common pit. John Dominic Crossan and Bart Ehrman both argue that the burial by Joseph is a later invention.',
@@ -221,7 +221,7 @@ export const resurrection: Topic = {
               answer: 'Mark does seem to have ended at 16:8, at least in the form we have it, but he knows about the appearances, because the messenger at the tomb announces one: “He is going ahead of you into Galilee. There you will see Him” (Mark 16:6-8). And the appearances cannot have been added after Mark, since Paul wrote down his list of them years before Mark’s Gospel and had received it long before that. The later Gospels give more detail, but even John never describes the resurrection itself. For real legend, read the second-century Gospel of Peter, where two figures as tall as the sky lead a third out of the tomb and a cross follows them and speaks.',
               followUps: [
                 {
-                  reply: 'Paul’s list only says “appeared”. No tomb, no touching, no eating. Those physical details are the legendary layer.',
+                  reply: 'Paul’s list only says “appeared.” No tomb, no touching, no eating. Those physical details are the legendary layer.',
                   answer: 'A creed is a summary: it says who saw him, not what it was like. But Paul, who passes the list on, spends the rest of the chapter explaining what “raised” means, and his answer is a body, changed and made imperishable (1 Corinthians 15:42-44). There is no trace anywhere of an earlier preaching in which Jesus was alive but his body lay in the grave. Luke’s account of the first sermon has Peter say that his body did not “see decay” (Acts 2:31-32). The details fill in the creed without changing its claim.',
                 },
               ],
@@ -233,8 +233,8 @@ export const resurrection: Topic = {
           answer: 'The likenesses fade when you read the myths. Osiris does not come back to this world but becomes lord of the dead, and Mithras does not die at all. Several of these stories follow the yearly death and return of the crops, and none is about a recent man executed under a named governor. The first Christians were also Jews in Jerusalem, who detested pagan worship. T. N. D. Mettinger, a Swedish scholar who argues that a few such gods did exist, still concludes that there is no clear evidence that the resurrection of Jesus was built out of them.',
           followUps: [
             {
-              reply: 'Justin Martyr admitted it. He told the pagans that in saying Christ died and rose, “we propound nothing different from what you believe regarding those whom you esteem sons of Jupiter”.',
-              answer: 'Read what Justin is doing. He is writing to the emperor around AD 150 to argue that Christians should not be punished for beliefs no stranger than those the empire honours, which is a plea for fair treatment and not an admission of borrowing. Later in the same work he says the myths were imitations spread by demons and that those who tell them offer no proof. In any case the question is where the belief began, and it began among Jews in Jerusalem within weeks of the crucifixion, a century before Justin.',
+              reply: 'Justin Martyr admitted it. He told the pagans that in saying Christ died and rose, “we propound nothing different from what you believe regarding those whom you esteem sons of Jupiter.”',
+              answer: 'Read what Justin is doing. He is writing to the emperor around AD 150 to argue that Christians should not be punished for beliefs no stranger than those the empire honors, which is a plea for fair treatment and not an admission of borrowing. Later in the same work he says the myths were imitations spread by demons and that those who tell them offer no proof. In any case the question is where the belief began, and it began among Jews in Jerusalem within weeks of the crucifixion, a century before Justin.',
             },
           ],
         },
@@ -253,8 +253,8 @@ export const resurrection: Topic = {
           answer: 'Perhaps for a morning. But Peter and another disciple went to check and found the grave-cloths lying there (John 20:3-8), and the question could have been settled by anyone who cared to look. The preaching went on for decades in the same city.',
           followUps: [
             {
-              reply: 'By the time the preaching began, seven weeks had passed. A body would have been past recognising, so the authorities had nothing useful to produce.',
-              answer: 'They did not need a face. A crucified man’s remains, lying in the tomb of a known councillor where he had been laid seven weeks earlier, would have been enough to embarrass the preachers in front of the whole city. Nobody produced anything, then or later. The reply the opponents actually gave was that the disciples had taken the body (Matthew 28:12-13). You do not accuse people of emptying a tomb that you could show to be full.',
+              reply: 'By the time the preaching began, seven weeks had passed. A body would have been past recognizing, so the authorities had nothing useful to produce.',
+              answer: 'They did not need a face. A crucified man’s remains, lying in the tomb of a known councilor where he had been laid seven weeks earlier, would have been enough to embarrass the preachers in front of the whole city. Nobody produced anything, then or later. The reply the opponents actually gave was that the disciples had taken the body (Matthew 28:12-13). You do not accuse people of emptying a tomb that you could show to be full.',
             },
           ],
         },
@@ -307,7 +307,7 @@ export const resurrection: Topic = {
         'He went with Peter to the tomb and saw the grave-cloths.',
       ],
       answer: 2,
-      explanation: 'James had not believed in his brother (John 7:5), yet he became a leader of the church. A sceptic is not primed to see someone he has rejected.',
+      explanation: 'James had not believed in his brother (John 7:5), yet he became a leader of the church. A skeptic is not primed to see someone he has rejected.',
     },
     {
       id: 'res-q5',
@@ -383,7 +383,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q11',
-      question: 'In 1 Corinthians 15:20 Paul calls the risen Christ “the firstfruits of those who have fallen asleep”. What does that mean?',
+      question: 'In 1 Corinthians 15:20 Paul calls the risen Christ “the firstfruits of those who have fallen asleep.” What does that mean?',
       options: [
         'His rising was a picture of the yearly return of the crops',
         'He rose only in the memory of those who followed him',
@@ -407,7 +407,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q13',
-      question: 'A sceptic says Paul believed only in a “spiritual” resurrection because he speaks of “a spiritual body”. What does Paul mean by the phrase?',
+      question: 'A skeptic says Paul believed only in a “spiritual” resurrection because he speaks of “a spiritual body.” What does Paul mean by the phrase?',
       options: [
         'A spirit that survives without a body of any kind',
         'A body that exists only in the minds of believers',
@@ -506,7 +506,7 @@ export const resurrection: Topic = {
       question: 'According to the lesson, Christianity stands or falls on what?',
       options: [
         'The virgin birth of Jesus',
-        'The fulfilment of prophecy',
+        'The fulfillment of prophecy',
         'The miracles of his ministry',
         'The resurrection of Jesus',
       ],
@@ -531,11 +531,11 @@ export const resurrection: Topic = {
       options: [
         'It is well evidenced and accepted by most critical scholars',
         'It is taught in all four Gospels and in the creeds of the church',
-        'Christian scholars accept it, though sceptics dispute it',
+        'Christian scholars accept it, though skeptics dispute it',
         'Archaeology has proved it beyond any possible doubt',
       ],
       answer: 0,
-      explanation: 'The approach uses only facts that are well evidenced and accepted by the vast majority of critical scholars, including sceptics.',
+      explanation: 'The approach uses only facts that are well evidenced and accepted by the vast majority of critical scholars, including skeptics.',
     },
     {
       id: 'res-q24',
@@ -578,8 +578,8 @@ export const resurrection: Topic = {
       question: 'Before his conversion, what was Paul, according to the minimal facts?',
       options: [
         'A persecutor of the church',
-        'A sceptical brother of Jesus',
-        'A councillor who buried Jesus',
+        'A skeptical brother of Jesus',
+        'A councilor who buried Jesus',
         'A disciple who denied Jesus',
       ],
       answer: 0,
@@ -655,7 +655,7 @@ export const resurrection: Topic = {
         'Joseph had followed Jesus openly from the start in Galilee',
       ],
       answer: 0,
-      explanation: 'Joseph was a named member of the very council that condemned Jesus, and Christians are unlikely to have invented a favourable role for one of its members.',
+      explanation: 'Joseph was a named member of the very council that condemned Jesus, and Christians are unlikely to have invented a favorable role for one of its members.',
     },
     {
       id: 'res-q34',
@@ -791,7 +791,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q45',
-      question: 'A sceptic says Paul’s experience on the road was a private vision. What does the lesson point out?',
+      question: 'A skeptic says Paul’s experience on the road was a private vision. What does the lesson point out?',
       options: [
         'It came first, before the rest of the appearances',
         'His companions saw the light and heard the sound',
@@ -803,7 +803,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q46',
-      question: 'What does Paul mean by “flesh and blood”, according to the lesson?',
+      question: 'What does Paul mean by “flesh and blood,” according to the lesson?',
       options: [
         'Any body at all, which the soul leaves behind',
         'Sinful desires, which the Spirit takes away',
@@ -815,7 +815,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q47',
-      question: 'A sceptic explains each appearance by a different person’s psychology. What does the lesson observe first?',
+      question: 'A skeptic explains each appearance by a different person’s psychology. What does the lesson observe first?',
       options: [
         'The theory fits Paul well, since he was a tormented man',
         'James was primed to see his brother after grieving him',
@@ -935,7 +935,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q57',
-      question: 'A sceptic says Joseph Smith also died for claims he could have known were invented. Which point does the lesson make?',
+      question: 'A skeptic says Joseph Smith also died for claims he could have known were invented. Which point does the lesson make?',
       options: [
         'He recanted all of his claims publicly, shortly before he died',
         'He was executed after a fair trial for his claims',
@@ -1031,7 +1031,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q65',
-      question: 'A sceptic says Mark, ending at 16:8, knows nothing of any appearances. What does the lesson reply?',
+      question: 'A skeptic says Mark, ending at 16:8, knows nothing of any appearances. What does the lesson reply?',
       options: [
         'Mark tells of guards and an earthquake at the tomb',
         'Paul wrote his list only after reading Mark',
@@ -1063,14 +1063,14 @@ export const resurrection: Topic = {
         'As a sign that he himself doubted the resurrection',
       ],
       answer: 1,
-      explanation: 'Justin was asking the emperor not to punish Christians for beliefs no stranger than those the empire honours. Later in the same work he calls the myths imitations.',
+      explanation: 'Justin was asking the emperor not to punish Christians for beliefs no stranger than those the empire honors. Later in the same work he calls the myths imitations.',
     },
     {
       id: 'res-q68',
       question: 'What does T. N. D. Mettinger conclude, according to the lesson?',
       options: [
         'There were never any dying and rising gods in the ancient world',
-        'The resurrection of Jesus was plainly modelled on the Osiris myth',
+        'The resurrection of Jesus was plainly modeled on the Osiris myth',
         'There is no clear evidence the resurrection was built from such gods',
         'The death and rising of Mithras was the main source of the Easter story',
       ],
@@ -1103,12 +1103,12 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q71',
-      question: 'Someone says a body would be past recognising after seven weeks. What does the lesson reply?',
+      question: 'Someone says a body would be past recognizing after seven weeks. What does the lesson reply?',
       options: [
         'The authorities did produce a body, but it came too late to help',
         'The preaching began two days later, not seven weeks',
         'Seven weeks is too short for a body to change at all',
-        'Remains in a known councillor’s tomb would have been enough',
+        'Remains in a known councilor’s tomb would have been enough',
       ],
       answer: 3,
       explanation: 'They did not need a face: a crucified man’s remains in the known tomb would have embarrassed the preachers. Nobody produced anything.',

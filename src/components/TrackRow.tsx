@@ -6,7 +6,7 @@ import { trackCompletion, trackSeals } from '../lib/trackProgress';
 import Seal from './Seal';
 import TopicIcon from './TopicIcon';
 
-/** A track as a list row: icon (or its gold-equivalent seal), title, summary and a labelled readiness meter. */
+/** A track as a list row: icon (or its gold-equivalent seal), title, summary and a labeled readiness meter. */
 export default function TrackRow({ track }: { track: Track }) {
   const p = useProgress();
   const done = trackCompletion(p, track);

@@ -13,7 +13,7 @@ import NotFound from './NotFound';
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
 
-/** The end-of-track exam. Nothing is marked until the end; then every miss is shown with its answer and its lesson. */
+/** The end-of-track exam. Nothing is graded until the end; then every miss is shown with its answer and its lesson. */
 export default function Exam() {
   const track = getTrack(useParams().trackId);
   // Keyed, so that moving to another track's exam starts from that track's own attempt.
@@ -62,15 +62,15 @@ function TrackExam({ track }: { track: Track }) {
           <h2>{count} questions from {lessons === 1 ? 'the whole lesson' : `all ${lessons} lessons`}</h2>
           <ul>
             <li>About two thirds are multiple choice. The rest are from memory: a missing word with its first letter given, or an argument to put in order.</li>
-            <li>Nothing is marked until the end, and you cannot go back to a question.</li>
-            <li>Score {pct(EXAM_PASS)} to pass and earn the track’s exam seal. You can sit it as often as you like, with new questions each time.</li>
+            <li>Nothing is graded until the end, and you cannot go back to a question.</li>
+            <li>Score {pct(EXAM_PASS)} to pass and earn the track’s exam seal. You can take it as often as you like, with new questions each time.</li>
             <li>No time limit. If you leave, your place is kept on this device.</li>
           </ul>
           {status.best > 0 && <p className="muted">Your best so far: {pct(status.best)}.</p>}
           <div className="row end">
             {saved && <EdButton variant="secondary" onClick={start}>Start again</EdButton>}
             <EdButton variant="primary" onClick={saved ? () => setAttempt(saved) : start}>
-              {saved ? `Carry on from question ${saved.answers.length + 1}` : 'Start the exam'}
+              {saved ? `Continue from question ${saved.answers.length + 1}` : 'Start the exam'}
             </EdButton>
           </div>
         </section>
@@ -154,7 +154,7 @@ function Result({ track, attempt: { items, answers }, onAgain }: { track: Track;
           {missed.length > 0 && 'The questions you missed are below, and will come back in your reviews.'}
         </p>
         <div className="row center">
-          <EdButton variant={passed ? 'secondary' : 'primary'} onClick={onAgain}>Sit a new exam</EdButton>
+          <EdButton variant={passed ? 'secondary' : 'primary'} onClick={onAgain}>Take a new exam</EdButton>
           <EdButton asChild variant={passed ? 'primary' : 'secondary'}><Link to={`/track/${track.id}`}>Back to the track</Link></EdButton>
         </div>
       </section>

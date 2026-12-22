@@ -34,7 +34,7 @@ export const quranHistory: Topic = {
     },
     {
       heading: 'Mary, sister of Aaron',
-      keyLine: 'The Quran calls Mary “sister of Aaron”, which many Muslim commentators and some Western scholars read as descent, not confusion.',
+      keyLine: 'The Quran calls Mary “sister of Aaron,” which many Muslim commentators and some Western scholars read as descent, not confusion.',
       body: [
         'As covered in The Quran Misunderstands Christianity, the Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12) — the family of Moses’ sister Miriam, some 1,200 to 1,400 years earlier (Numbers 26:59). Christians raised this problem in Muhammad’s own day, and he replied that people used to be named after earlier prophets and righteous men (Sahih Muslim 2135). Many Muslim commentators take “sister of Aaron” to mean a descendant of Aaron, others (al-Tabari among them) a kinsman of her own day named Aaron, and some Western scholars, Suleiman Mourad among them, also read the titles as claims of descent rather than confusion.',
       ],
@@ -45,7 +45,7 @@ export const quranHistory: Topic = {
       keyLine: 'The Quran attributes to Jews a belief no Jewish source records and to Christians a belief no Christian church has taught.',
       body: [
         '“The Jews say, ‘Ezra is the son of Allah’” (Quran 9:30). No Jewish source records any Jewish group holding this belief. The Jewish scriptures present Ezra as a scribe and priest (Ezra 7:6, 11), and Judaism has always rejected any human as God’s son in that sense.',
-        'Likewise the Quran pictures Christians worshipping Jesus and his mother as two gods besides Allah (Quran 5:116) — a belief no Christian church has taught. Some Muslim commentators reply that the verse rebukes exaggerated devotion to Mary rather than describing a creed.',
+        'Likewise the Quran pictures Christians worshiping Jesus and his mother as two gods besides Allah (Quran 5:116) — a belief no Christian church has taught. Some Muslim commentators reply that the verse rebukes exaggerated devotion to Mary rather than describing a creed.',
       ],
       references: ['Quran 9:30', 'Ezra 7:6', 'Ezra 7:11', 'Quran 5:116'],
     },
@@ -84,7 +84,7 @@ export const quranHistory: Topic = {
         { reply: 'Then how did Muhammad know that Pharaoh had a chief minister at all?', answer: 'Every king has ministers; that is not hidden knowledge. What needs explaining is why this one carries the name of the villain of the book of Esther (Esther 3:1) and is told to build a tower to reach heaven, like the builders of Babel (Genesis 11:4). Two Bible stories from other centuries have been joined to a third.',
           followUps: [
             {
-              reply: 'It goes further than that. Maurice Bucaille found the name Haman in a hieroglyphic inscription now in Vienna, with the title “chief of the quarry workers”. Nobody could read hieroglyphs in the Prophet’s day.',
+              reply: 'It goes further than that. Maurice Bucaille found the name Haman in a hieroglyphic inscription now in Vienna, with the title “chief of the quarry workers.” Nobody could read hieroglyphs in the Prophet’s day.',
               answer: 'That claim is still repeated, but the Muslim website Islamic Awareness, which once put it forward as a possibility, has withdrawn it. The site reports that the Egyptologist Jürgen Osing examined it: the name on the Vienna doorpost is written ḥmn-ḥ, and the final letter belongs to the name, which the Vienna museum reads, with a question mark, as Hemen-hetep. Its owner was an overseer of quarry workers, a post of local importance, not a confidant of Pharaoh. The site now says the identification is no longer a possibility. A different name, for a man who was not a minister, is not evidence of hidden knowledge.',
               followUps: [
                 {
@@ -106,7 +106,7 @@ export const quranHistory: Topic = {
           ],
         },
       ],
-      objection: 'Haman was an Egyptian title; Egyptian inscriptions mention a “Haman”.',
+      objection: 'Haman was an Egyptian title; Egyptian inscriptions mention a “Haman.”',
       response:
         'That claim is disputed, and even if a similar-sounding name existed, it doesn’t give us a Haman as Pharaoh’s chief minister building a tower to see God. Meanwhile we have a well-known Haman in Esther 3:1 and a famous tower in Genesis 11:4. The parallels point to blended biblical stories rather than independent revelation.',
       keyPoints: ['Similar sounds ≠ the same person.', 'Esther 3:1 and Genesis 11:4.', 'Blending explains it best.'],
@@ -123,15 +123,15 @@ export const quranHistory: Topic = {
               followUps: [
                 {
                   reply: 'Those were slips, and some came before prophethood. Making an idol is shirk, the one sin no prophet could commit. That is why the Exodus story cannot be true.',
-                  answer: 'Exodus does not say that Aaron worshipped the calf. It says he gave way to a crowd, built an altar before the calf and then made a feeble excuse (Exodus 32:21-24). The Quran agrees about the pressure: Aaron says the people “were about to kill me” (Quran 7:150). So both books show a frightened man who failed to stop an evil, and they differ only on how far he went. The older account, written by his own people, does not spare him, and God still made him high priest.',
+                  answer: 'Exodus does not say that Aaron worshiped the calf. It says he gave way to a crowd, built an altar before the calf and then made a feeble excuse (Exodus 32:21-24). The Quran agrees about the pressure: Aaron says the people “were about to kill me” (Quran 7:150). So both books show a frightened man who failed to stop an evil, and they differ only on how far he went. The older account, written by his own people, does not spare him, and God still made him high priest.',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'A Samiri in the time of Moses is no anachronism. The name may come from an older tribe or place, or from an Egyptian word for a foreigner. The commentators say he came from a people who worshipped cows.',
-          answer: 'The commentators do offer origins, and they differ: Ibn Kathir reports from Ibn Abbas that the man was from Bajarma, and from Qatadah that he was from a village called Samarra. Guesses that differ show that no one knew. Now look at his punishment, which is to say for life, “No contact” (Quran 20:97). That fits the Samaritans of later times, who lived apart from their Jewish neighbours (John 4:9). The Muslim scholar al-Biruni, writing about the year 1000, records that the Samaritans were also known as al-lamasasiyya, a name that echoes the Quran’s phrase. And the Bible ties Samaria to calf worship in a later century, when Jeroboam set up golden calves and Hosea spoke of the “calf of Samaria” (1 Kings 12:28; Hosea 8:5-6).',
+          reply: 'A Samiri in the time of Moses is no anachronism. The name may come from an older tribe or place, or from an Egyptian word for a foreigner. The commentators say he came from a people who worshiped cows.',
+          answer: 'The commentators do offer origins, and they differ: Ibn Kathir reports from Ibn Abbas that the man was from Bajarma, and from Qatadah that he was from a village called Samarra. Guesses that differ show that no one knew. Now look at his punishment, which is to say for life, “No contact” (Quran 20:97). That fits the Samaritans of later times, who lived apart from their Jewish neighbors (John 4:9). The Muslim scholar al-Biruni, writing about the year 1000, records that the Samaritans were also known as al-lamasasiyya, a name that echoes the Quran’s phrase. And the Bible ties Samaria to calf worship in a later century, when Jeroboam set up golden calves and Hosea spoke of the “calf of Samaria” (1 Kings 12:28; Hosea 8:5-6).',
           followUps: [
             {
               reply: 'That is guesswork about sources. You cannot show that the Prophet ever heard such things.',
@@ -140,9 +140,9 @@ export const quranHistory: Topic = {
           ],
         },
       ],
-      objection: 'Samiri is just a personal name, not “Samaritan”.',
+      objection: 'Samiri is just a personal name, not “Samaritan.”',
       response:
-        'Some Muslim scholars suggest that, but “the Samiri” has the form of a name of origin — “the one from Samaria”. Even if it were a personal name, the Bible says Aaron made the calf (Exodus 32:1-4), and the Quran nowhere mentions that.',
+        'Some Muslim scholars suggest that, but “the Samiri” has the form of a name of origin — “the one from Samaria.” Even if it were a personal name, the Bible says Aaron made the calf (Exodus 32:1-4), and the Quran nowhere mentions that.',
       keyPoints: ['“The Samiri” describes origin.', 'Samaria came centuries later.', 'Exodus 32: Aaron made the calf.'],
       references: ['Quran 20:85', '1 Kings 16:24', 'Exodus 32:1-4'],
     },
@@ -153,11 +153,11 @@ export const quranHistory: Topic = {
           followUps: [
             {
               reply: 'Arabic often names a whole people when it means some of them. “The Jews say” can mean that certain Jews said it, as when the Quran says the Jews say that Allah’s hand is chained (Quran 5:64).',
-              answer: 'Arabic can speak that way, and I grant it. But look at what this verse is doing. It follows the command to fight the People of the Scripture (Quran 9:29) and states the charge against them, ending, “May Allah destroy them” (Quran 9:30). It sets the saying beside “The Messiah is the son of Allah”, which Christians everywhere do confess, so a hearer takes both as what each community holds. If only a few men in Medina ever said it, the verse has charged a whole people with the words of a handful.',
+              answer: 'Arabic can speak that way, and I grant it. But look at what this verse is doing. It follows the command to fight the People of the Scripture (Quran 9:29) and states the charge against them, ending, “May Allah destroy them” (Quran 9:30). It sets the saying beside “The Messiah is the son of Allah,” which Christians everywhere do confess, so a hearer takes both as what each community holds. If only a few men in Medina ever said it, the verse has charged a whole people with the words of a handful.',
               followUps: [
                 {
                   reply: 'Jewish writings do exalt Ezra. In 4 Ezra he is taken up to heaven, and some Jews gave such figures a rank close to God. There may well have been Jews in Arabia who called him son of God in that sense.',
-                  answer: 'Some modern scholars, Gordon Newby among them, have suggested something like that. It remains a guess, because no Jewish text, from Arabia or anywhere else, calls Ezra the son of God. Honouring a scribe is a different thing, and Judaism’s daily confession is that “The LORD our God, the LORD is One” (Deuteronomy 6:4). When a verse can be rescued only by a sect that left no trace, the evidence for the charge is the charge itself.',
+                  answer: 'Some modern scholars, Gordon Newby among them, have suggested something like that. It remains a guess, because no Jewish text, from Arabia or anywhere else, calls Ezra the son of God. Honoring a scribe is a different thing, and Judaism’s daily confession is that “The LORD our God, the LORD is One” (Deuteronomy 6:4). When a verse can be rescued only by a sect that left no trace, the evidence for the charge is the charge itself.',
                 },
               ],
             },
@@ -170,7 +170,7 @@ export const quranHistory: Topic = {
       ],
       objection: 'Maybe some small Jewish sect in Arabia called Ezra the son of God.',
       response:
-        'Quran 9:30 doesn’t say “some Jews”; it says “the Jews say”, side by side with “the Christians say the Messiah is the son of Allah” — presented as the standard belief of each community. No Jewish source records Jews believing this, before or after Muhammad.',
+        'Quran 9:30 doesn’t say “some Jews”; it says “the Jews say,” side by side with “the Christians say the Messiah is the son of Allah” — presented as the standard belief of each community. No Jewish source records Jews believing this, before or after Muhammad.',
       keyPoints: ['The verse speaks generally.', 'Paired with mainstream Christian belief.', 'No historical evidence.'],
       references: ['Quran 9:30', 'Ezra 7:6'],
     },
@@ -189,7 +189,7 @@ export const quranHistory: Topic = {
               answer: 'Ibn Kathir does argue that. But Genesis 22 follows Genesis 21, where Isaac is born and Ishmael is sent away (Genesis 21:14), so the whole story would have to be moved, not one name changed. No copy of Genesis has Ishmael here: not the Hebrew, not the Greek translation made before Christ, not the Samaritan text. Hebrews and James name Isaac centuries before Islam (Hebrews 11:17; James 2:21). At that date there was no Arab claim to envy, and so no motive to change the name.',
               followUps: [
                 {
-                  reply: 'The Quran settles it. After the story of the sacrifice it says, “And We gave him good tidings of Isaac” (Quran 37:112). Isaac is promised afterwards, so the son on the altar was Ishmael.',
+                  reply: 'The Quran settles it. After the story of the sacrifice it says, “And We gave him good tidings of Isaac” (Quran 37:112). Isaac is promised afterward, so the son on the altar was Ishmael.',
                   answer: 'That is the strongest argument for Ishmael, and most Muslims hold it today. The early commentators were divided. Al-Tabari sets out both views and judges that Isaac fits the plain sense of the Quran better. His reason is that the boy who is ransomed is the son of the “good tidings” (Quran 37:101), and wherever else the Quran announces a son to Abraham, that son is Isaac (Quran 11:71). He reads Quran 37:112 as tidings of Isaac’s prophethood, given after the ordeal.',
                   followUps: [
                     {
@@ -344,7 +344,7 @@ export const quranHistory: Topic = {
       options: [
         'Denied that Jesus was born of a virgin',
         'Taken Ezra as a second son of Allah besides Jesus',
-        'Worshipped Mary alone as the one true God',
+        'Worshiped Mary alone as the one true God',
         'Taken Jesus and his mother as gods besides Allah',
       ],
       answer: 3,
@@ -355,7 +355,7 @@ export const quranHistory: Topic = {
       question: 'A Muslim says some small Jewish sect may have called Ezra the son of God. What is the difficulty?',
       options: [
         'Ezra is not a figure found anywhere in the Jewish scriptures',
-        'The verse speaks of “the Jews”, paired with what Christians say',
+        'The verse speaks of “the Jews,” paired with what Christians say',
         'Jewish sources record the sect, but say it meant something else',
         'The verse is addressed to Christians, not to Jews',
       ],
@@ -415,7 +415,7 @@ export const quranHistory: Topic = {
       question: 'What does Quran 2:127 say Abraham and Ishmael did?',
       options: [
         'Fought the idolaters of Mecca together',
-        'Travelled together to the wilderness of Paran',
+        'Traveled together to the wilderness of Paran',
         'Built a tower to reach the heavens',
         'Raised the foundations of the House',
       ],
@@ -432,7 +432,7 @@ export const quranHistory: Topic = {
         'Muslims already admit these passages are mistaken',
       ],
       answer: 0,
-      explanation: 'The lesson says these “are not matters of faith but of checkable fact”, so anyone can test them.',
+      explanation: 'The lesson says these “are not matters of faith but of checkable fact,” so anyone can test them.',
     },
     {
       id: 'qh-q20',
@@ -444,7 +444,7 @@ export const quranHistory: Topic = {
         'Use words borrowed from other languages',
       ],
       answer: 2,
-      explanation: 'The lesson’s test is external consistency: an all-knowing God “should not misplace people in history or misreport what others believed”.',
+      explanation: 'The lesson’s test is external consistency: an all-knowing God “should not misplace people in history or misreport what others believed.”',
     },
     {
       id: 'qh-q21',
@@ -456,7 +456,7 @@ export const quranHistory: Topic = {
         'Some eight to ten centuries',
       ],
       answer: 3,
-      explanation: 'The Bible’s Haman served the Persian king Xerxes, “some eight to ten centuries after Moses, in a different empire”.',
+      explanation: 'The Bible’s Haman served the Persian king Xerxes, “some eight to ten centuries after Moses, in a different empire.”',
     },
     {
       id: 'qh-q22',
@@ -488,7 +488,7 @@ export const quranHistory: Topic = {
       options: [
         'Aaron, the brother of Moses',
         'Haman, the minister of Pharaoh',
-        '“The Samiri”, the Samaritan',
+        '“The Samiri,” the Samaritan',
         'Omri, the founder of Samaria',
       ],
       answer: 2,
@@ -516,7 +516,7 @@ export const quranHistory: Topic = {
         'To say for life, “No contact”',
       ],
       answer: 3,
-      explanation: 'His punishment is to say “No contact”, which fits the Samaritans of later times, who lived apart from their Jewish neighbours.',
+      explanation: 'His punishment is to say “No contact,” which fits the Samaritans of later times, who lived apart from their Jewish neighbors.',
     },
     {
       id: 'qh-q27',
@@ -524,7 +524,7 @@ export const quranHistory: Topic = {
       options: [
         'They were also known as al-lamasasiyya',
         'They came from a village called Samarra',
-        'They had worshipped a calf at Sinai',
+        'They had worshiped a calf at Sinai',
         'They were Egyptians who left with Moses',
       ],
       answer: 0,
@@ -532,7 +532,7 @@ export const quranHistory: Topic = {
     },
     {
       id: 'qh-q28',
-      question: 'A Muslim friend says Samiri is just a personal name, not “Samaritan”. Which reply follows the lesson?',
+      question: 'A Muslim friend says Samiri is just a personal name, not “Samaritan.” Which reply follows the lesson?',
       options: [
         'Then the Quran agrees with Exodus about who made the calf',
         'Muslim scholars all agree that it means “Samaritan”',
@@ -564,23 +564,23 @@ export const quranHistory: Topic = {
         'Say Aaron was never a prophet or a priest',
       ],
       answer: 0,
-      explanation: 'The lesson calls this “a judgment about what prophets ought to be like, not evidence about what happened”.',
+      explanation: 'The lesson calls this “a judgment about what prophets ought to be like, not evidence about what happened.”',
     },
     {
       id: 'qh-q31',
       question: 'According to the lesson, what does Exodus actually say Aaron did?',
       options: [
-        'Bowed down and worshipped the calf as his own god',
+        'Bowed down and worshiped the calf as his own god',
         'Refused the people outright and was nearly killed for it',
         'Hid in his tent until Moses came down from the mountain',
         'Gave way to a crowd and built an altar before the calf',
       ],
       answer: 3,
-      explanation: 'Exodus does not say Aaron worshipped the calf; he gave way to a crowd, built an altar before it and made a feeble excuse.',
+      explanation: 'Exodus does not say Aaron worshiped the calf; he gave way to a crowd, built an altar before it and made a feeble excuse.',
     },
     {
       id: 'qh-q32',
-      question: 'Besides “sister of Aaron”, what does the Quran call Mary the mother of Jesus?',
+      question: 'Besides “sister of Aaron,” what does the Quran call Mary the mother of Jesus?',
       options: [
         'Daughter of Joachim',
         'Daughter of Imran',
@@ -636,7 +636,7 @@ export const quranHistory: Topic = {
         'Muslim commentators all agree that it is a mistake',
       ],
       answer: 1,
-      explanation: 'Mary is daughter of Imran and sister of Aaron, and in the Torah Amram is the father of Aaron, Moses and Miriam: “a father, a brother and a name”.',
+      explanation: 'Mary is daughter of Imran and sister of Aaron, and in the Torah Amram is the father of Aaron, Moses and Miriam: “a father, a brother and a name.”',
     },
     {
       id: 'qh-q37',
@@ -813,7 +813,7 @@ export const quranHistory: Topic = {
         'It still fits the ancient picture of the sky',
         'It matches modern astronomy exactly',
         'It shows the verse is meant only as poetry',
-        'It settles the question in the Quran’s favour',
+        'It settles the question in the Quran’s favor',
       ],
       answer: 0,
       explanation: 'Even so, the lesson says, the description fits the ancient world’s picture of the sky, not reality.',

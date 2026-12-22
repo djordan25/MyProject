@@ -10,7 +10,7 @@ export const scienceAndFaith: Topic = {
       heading: 'The myth of a war',
       keyLine: 'Modern science grew up in a Christian culture, and many of its founders were believers in God',
       body: [
-        'Many people assume science and Christian faith have always been enemies. Historians of science do not tell it that way. The picture of a long “warfare” was popularised by two nineteenth-century books, and it does not fit the record.',
+        'Many people assume science and Christian faith have always been enemies. Historians of science do not tell it that way. The picture of a long “warfare” was popularized by two nineteenth-century books, and it does not fit the record.',
         'Modern science grew up in a Christian culture, and many of its founders were believers in God: Kepler, Boyle, Newton, Faraday and Maxwell among them. They expected nature to be orderly and understandable because they believed a rational God had made it, and they saw their work as studying his handiwork. “The heavens declare the glory of God” (Psalm 19:1).',
         'The verse “Great are the works of the LORD; they are pondered by all who delight in them” (Psalm 111:2) was carved, in Latin, on the doors of the Cavendish Laboratory in Cambridge, where the electron was discovered.',
       ],
@@ -45,11 +45,11 @@ export const scienceAndFaith: Topic = {
     },
     {
       heading: 'Genesis, evolution and the age of the earth',
-      keyLine: 'A sceptic does not have to settle the age of the earth before considering whether Jesus rose from the dead.',
+      keyLine: 'A skeptic does not have to settle the age of the earth before considering whether Jesus rose from the dead.',
       body: [
         'Christians who take the Bible seriously hold different views here. Some believe the earth is young and the days of Genesis were ordinary days. Some believe the earth is old and the days are long ages or a literary framework. Some believe God created through an evolutionary process.',
         'All of them affirm what Scripture is clearest about: God made everything that exists (Genesis 1:1; Hebrews 11:3), human beings are made in his image, and something has gone wrong with us that we cannot fix ourselves.',
-        'Know your own view and be able to explain it. But do not let this become the barrier. A sceptic does not have to settle the age of the earth before considering whether Jesus rose from the dead. Keep the conversation on the central claim.',
+        'Know your own view and be able to explain it. But do not let this become the barrier. A skeptic does not have to settle the age of the earth before considering whether Jesus rose from the dead. Keep the conversation on the central claim.',
       ],
       references: ['Genesis 1:1', 'Hebrews 11:3', 'Genesis 1:27'],
     },
@@ -93,7 +93,7 @@ export const scienceAndFaith: Topic = {
           followUps: [
             {
               reply: 'Psychology and evolution explain why people believe in God. We see agents everywhere and we want a father. So the belief is an illusion.',
-              answer: 'Explaining how a belief arises does not show that it is false. Evolution also inclines us to believe in other minds and in solid objects, and we do not call those illusions. The argument also runs both ways: one could say that people disbelieve because they want no one to answer to. And if God made us to know him, a natural bent towards belief is what we should expect to find. Scripture says he “has also set eternity in the hearts of men” (Ecclesiastes 3:11).',
+              answer: 'Explaining how a belief arises does not show that it is false. Evolution also inclines us to believe in other minds and in solid objects, and we do not call those illusions. The argument also runs both ways: one could say that people disbelieve because they want no one to answer to. And if God made us to know him, a natural bent toward belief is what we should expect to find. Scripture says he “has also set eternity in the hearts of men” (Ecclesiastes 3:11).',
             },
           ],
         },
@@ -131,7 +131,7 @@ export const scienceAndFaith: Topic = {
         },
         {
           reply: 'If God can step in at any moment, science becomes impossible. No experiment could be trusted.',
-          answer: 'That would follow only if miracles were frequent and random. The Christian claim is the reverse: God upholds a regular order, and acts in exceptional ways rarely and for a purpose, as signs. A miracle can only be recognised as one against a background of regularity. That is why belief in miracles never hindered the pioneers of science. Boyle, Faraday and Maxwell all believed that Christ rose from the dead, and all expected their experiments to give the same result twice.',
+          answer: 'That would follow only if miracles were frequent and random. The Christian claim is the reverse: God upholds a regular order, and acts in exceptional ways rarely and for a purpose, as signs. A miracle can only be recognized as one against a background of regularity. That is why belief in miracles never hindered the pioneers of science. Boyle, Faraday and Maxwell all believed that Christ rose from the dead, and all expected their experiments to give the same result twice.',
           followUps: [
             {
               reply: 'Then show me one now. Why did miracles stop when cameras arrived?',
@@ -170,8 +170,8 @@ export const scienceAndFaith: Topic = {
           answer: 'That assumes Genesis 1 must be read as a scientific report of six ordinary days, and that every other reading is a retreat forced on Christians by Darwin. It is not. Augustine, early in the fifth century, argued in The Literal Meaning of Genesis that the days were not ordinary days at all, and he warned Christians against making confident claims about nature that would bring Scripture into ridicule. Christians disagreed about the days long before modern science. What Genesis plainly teaches no discovery has touched: one God made everything, made it good, and made us in his image.',
           followUps: [
             {
-              reply: 'Genetics shows there was never a single first couple. No Adam means no fall, and no fall means no need of a saviour.',
-              answer: 'Christians are working on that question, and there is more than one answer on the table. Some dispute the genetic argument. Others accept it and point out that it concerns our genes, not our family tree: the biologist S. Joshua Swamidass has argued in The Genealogical Adam and Eve (2019) that one couple living some six thousand years ago could be ancestors of everyone alive by the time of Christ, without contradicting the genetic evidence. But the need for a saviour does not wait on genetics. That “all have sinned” (Romans 3:23) is the Christian doctrine anyone can check, beginning with himself.',
+              reply: 'Genetics shows there was never a single first couple. No Adam means no fall, and no fall means no need of a savior.',
+              answer: 'Christians are working on that question, and there is more than one answer on the table. Some dispute the genetic argument. Others accept it and point out that it concerns our genes, not our family tree: the biologist S. Joshua Swamidass has argued in The Genealogical Adam and Eve (2019) that one couple living some six thousand years ago could be ancestors of everyone alive by the time of Christ, without contradicting the genetic evidence. But the need for a savior does not wait on genetics. That “all have sinned” (Romans 3:23) is the Christian doctrine anyone can check, beginning with himself.',
             },
           ],
         },
@@ -225,7 +225,7 @@ export const scienceAndFaith: Topic = {
           followUps: [
             {
               reply: 'The more eminent the scientist, the less likely he is to believe. The people who know most about nature have found no God in it.',
-              answer: 'Surveys of elite bodies do show that. In 1998 Edward Larson and Larry Witham reported in Nature that only about seven per cent of the members of the United States National Academy of Sciences who answered them believed in a personal God. But the sociologist Elaine Ecklund, who surveyed scientists at leading American universities, found that for most of those she interviewed it was not science itself that had led them away from religion. The best predictor of a scientist’s faith was the home he or she grew up in (Science vs. Religion, 2010). And skill in physics or biology is not skill in philosophy or history, which is where the question of God is argued. There are believers at the top as well, such as Francis Collins, who led the Human Genome Project.',
+              answer: 'Surveys of elite bodies do show that. In 1998 Edward Larson and Larry Witham reported in Nature that only about seven percent of the members of the United States National Academy of Sciences who answered them believed in a personal God. But the sociologist Elaine Ecklund, who surveyed scientists at leading American universities, found that for most of those she interviewed it was not science itself that had led them away from religion. The best predictor of a scientist’s faith was the home he or she grew up in (Science vs. Religion, 2010). And skill in physics or biology is not skill in philosophy or history, which is where the question of God is argued. There are believers at the top as well, such as Francis Collins, who led the Human Genome Project.',
             },
           ],
         },
@@ -249,7 +249,7 @@ export const scienceAndFaith: Topic = {
   quiz: [
     {
       id: 'sf-q1',
-      question: 'What mainly popularised the idea of a long war between science and Christianity?',
+      question: 'What mainly popularized the idea of a long war between science and Christianity?',
       options: [
         'Two seventeenth-century books',
         'Two nineteenth-century books',
@@ -317,7 +317,7 @@ export const scienceAndFaith: Topic = {
         'It rejects natural causes for events inside nature',
       ],
       answer: 0,
-      explanation: 'A gap argument says “we do not know, therefore God”. This one says what is known requires a cause beyond space, time and matter.',
+      explanation: 'A gap argument says “we do not know, therefore God.” This one says what is known requires a cause beyond space, time and matter.',
     },
     {
       id: 'sf-q7',
@@ -337,7 +337,7 @@ export const scienceAndFaith: Topic = {
       options: [
         'That water boils when it is heated enough at sea level',
         'That nature is orderly and human minds can reach the truth about it',
-        'That the planets travel round the sun in regular orbits',
+        'That the planets travel around the sun in regular orbits',
         'That DNA carries an organism’s genetic information',
       ],
       answer: 1,
@@ -393,7 +393,7 @@ export const scienceAndFaith: Topic = {
     },
     {
       id: 'sf-q13',
-      question: 'Which two authors popularised the picture of a long war between science and Christianity?',
+      question: 'Which two authors popularized the picture of a long war between science and Christianity?',
       options: [
         'Isaac Newton and Robert Boyle',
         'Charles Darwin and Asa Gray',
@@ -429,7 +429,7 @@ export const scienceAndFaith: Topic = {
     },
     {
       id: 'sf-q16',
-      question: 'Biologists call mutations “random”. Why does that not show that no one is behind the process?',
+      question: 'Biologists call mutations “random.” Why does that not show that no one is behind the process?',
       options: [
         'It means biologists have shown that no one at all intended the outcome',
         'It means they do not arise to meet the organism’s needs, nothing more',
@@ -497,7 +497,7 @@ export const scienceAndFaith: Topic = {
         'They hold instead that the church always led science forward',
       ],
       answer: 2,
-      explanation: 'Historians of science do not tell it that way. The picture was popularised by two nineteenth-century books.',
+      explanation: 'Historians of science do not tell it that way. The picture was popularized by two nineteenth-century books.',
     },
     {
       id: 'sf-q22',
@@ -621,15 +621,15 @@ export const scienceAndFaith: Topic = {
     },
     {
       id: 'sf-q32',
-      question: 'A sceptic wants to argue about the age of the earth before anything else. What does the lesson advise?',
+      question: 'A skeptic wants to argue about the age of the earth before anything else. What does the lesson advise?',
       options: [
         'Settle the age of the earth first, and only then turn to Jesus',
         'Know your view, but keep the conversation on the resurrection',
         'Refuse to discuss Genesis at all, since it is a side issue',
-        'Agree with whatever view of the earth the sceptic holds',
+        'Agree with whatever view of the earth the skeptic holds',
       ],
       answer: 1,
-      explanation: 'A sceptic does not have to settle the age of the earth before considering whether Jesus rose from the dead.',
+      explanation: 'A skeptic does not have to settle the age of the earth before considering whether Jesus rose from the dead.',
     },
     {
       id: 'sf-q33',
@@ -797,7 +797,7 @@ export const scienceAndFaith: Topic = {
         'God upholds a regular order and acts rarely, for a purpose',
       ],
       answer: 3,
-      explanation: 'A miracle can only be recognised against a background of regularity. Boyle, Faraday and Maxwell believed Christ rose and still expected repeatable results.',
+      explanation: 'A miracle can only be recognized against a background of regularity. Boyle, Faraday and Maxwell believed Christ rose and still expected repeatable results.',
     },
     {
       id: 'sf-q47',
@@ -866,7 +866,7 @@ export const scienceAndFaith: Topic = {
         'Genetics proves beyond doubt that there was never a single first couple',
         'Our genes show that we all descend from one couple alone',
         'One couple could be ancestors of everyone alive by the time of Christ',
-        'The need for a saviour depends on what genetics shows',
+        'The need for a savior depends on what genetics shows',
       ],
       answer: 2,
       explanation: 'He argues that one couple some six thousand years ago could be ancestors of all alive by Christ’s time, without contradicting the genetic evidence.',
@@ -912,12 +912,12 @@ export const scienceAndFaith: Topic = {
       question: 'What did Larson and Witham report in Nature in 1998?',
       options: [
         'Most of the Academy members who answered believed in a personal God',
-        'About seven per cent of Academy members who answered believed in a personal God',
+        'About seven percent of Academy members who answered believed in a personal God',
         'Most scientists at leading universities had lost their faith through science',
         'Elite scientists were more likely to believe in God than other people',
       ],
       answer: 1,
-      explanation: 'Only about seven per cent of responding members of the National Academy of Sciences believed in a personal God.',
+      explanation: 'Only about seven percent of responding members of the National Academy of Sciences believed in a personal God.',
     },
     {
       id: 'sf-q57',
