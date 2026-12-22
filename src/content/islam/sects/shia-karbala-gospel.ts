@@ -10,9 +10,9 @@ export const shiaKarbalaGospel: Topic = {
       heading: 'What happened at Karbala',
       keyLine: 'Husayn, Muhammad’s grandson, was killed with his men at Karbala, and Sunnis also regard it as a crime.',
       body: [
-        'In 680 the caliph Mu‘awiya died and his son Yazid took his place. Husayn, the son of Ali and Fatima and the grandson of Muhammad, refused to give Yazid his allegiance. The people of Kufa in Iraq wrote inviting him to come and lead them. He set out from Mecca with his family and a small band of followers. On the way he learned that Yazid’s governor had killed his envoy in Kufa and that the city would not rise.',
+        'In 680 the caliph Mu‘awiya died and his son Yazid took his place. Husayn, the son of Ali and Fatima and the grandson of Muhammad, refused to give Yazid his allegiance. The people of Kufa in Iraq wrote inviting him to be their leader. He set out from Mecca with his family and a small band of followers. On the way he learned that Yazid’s governor had killed his envoy in Kufa and that the city would not rise.',
         'He went on. At Karbala, near the Euphrates, his party was surrounded by a far larger army. On the tenth day of the month of Muharram, October 10, 680, Husayn and his fighting men were killed. The Twelver scholar Tabataba’i puts them at fewer than ninety. Among the dead were boys of his family and, Shia tradition says, his infant son. The bodies were beheaded. The women and children, with Husayn’s sister Zaynab and his sick son Ali, who became the fourth Imam, were led as prisoners to Kufa and then to Yazid in Damascus.',
-        'Sunnis also regard this as a crime. Sahih al-Bukhari records that Husayn’s head was brought on a tray to the governor, who poked at it with a stick (Sahih al-Bukhari 3748), and that Abdullah bin Umar said bitterly that the people of Iraq “murdered the son of the daughter of Allah’s Messenger” (Sahih al-Bukhari 3753). Hardly any Muslim you meet will defend what was done.',
+        'Sunnis also regard this as a crime. Sahih al-Bukhari records that Husayn’s head was brought to the governor and set in a basin, and that the governor poked at it (Sahih al-Bukhari 3748). It also has Abdullah bin Umar answer a man who asked about the rules of pilgrimage, apparently about killing a fly. The people of Iraq ask about flies, he said, yet they killed the son of the Prophet’s daughter (Sahih al-Bukhari 3753). Hardly any Muslim you meet will defend what was done.',
       ],
       references: ['Sahih al-Bukhari 3748', 'Sahih al-Bukhari 3753'],
     },
@@ -90,7 +90,7 @@ export const shiaKarbalaGospel: Topic = {
       followUps: [
         {
           reply: 'Our traditions say more than that. Imam al-Rida taught that the great sacrifice by which Allah ransomed Abraham’s son points to Husayn. His death had a place in God’s plan from the beginning.',
-          answer: 'I know that report, which al-Saduq records. It says that Abraham’s grief over Husayn was accepted in place of his grief for his son. I find it striking, because it senses that the ram on the mountain pointed forward to a greater death, and Christians believe exactly that. But the Quran’s words are, “We ransomed him with a great sacrifice” (Quran 37:107), and a ransom is paid for someone, to set him free. That report gives Husayn the title and names no payment for sin. The gospel says that Jesus “gave Himself as a ransom for all” (1 Timothy 2:6).',
+          answer: 'I know that report, which al-Saduq records. It says that Abraham’s grief over Husayn was accepted in place of his grief for his son. I find it striking, because it senses that the ram on the mountain pointed forward to a greater death, and Christians believe exactly that. But look at the Quran’s words: “We redeemed him with a great sacrifice” (Quran 37:107). Pickthall’s older translation has “ransomed him with a tremendous victim,” where the victim is the animal that is slaughtered. Either way it is a ransom, and a ransom is paid for someone, to set him free. That report gives Husayn the title and names no payment for sin. The gospel says that Jesus “gave Himself as a ransom for all” (1 Timothy 2:6).',
           followUps: [
             {
               reply: 'No one can pay for another’s sins. Each soul carries its own burden. Husayn’s death earns him the right to intercede. It does not pay a debt.',
@@ -145,7 +145,7 @@ export const shiaKarbalaGospel: Topic = {
           answer: 'Many do, and I think they are mistaken, for the same reason. I can ask a living friend to pray with me. But the Bible gives no command and no example of calling on those who have died, and it says there is one mediator. So I am not asking you to give up something I keep for myself. I say to you what I would say to them. Go straight to God through Christ: “He is able to save completely those who draw near to God through Him” (Hebrews 7:25).',
           followUps: [
             {
-              reply: 'The martyrs are not dead. The Quran says they are alive with their Lord.',
+              reply: 'The martyrs are not dead. The Quran says they are living, and that their Lord provides for them.',
               answer: 'It does say that (Quran 3:169), and the Bible also teaches that those who die in faith are with God. But to be alive with God is not to hear the prayers of millions of pilgrims in many lands at once, as only God can. The Quran rebukes the pagans of Mecca for saying of those they called on, “These are our intercessors with Allah” (Quran 10:18). I know you do not worship the Imams as they worshiped idols. Still, the principle is worth weighing: God wants to be asked himself.',
             },
           ],
@@ -162,7 +162,7 @@ export const shiaKarbalaGospel: Topic = {
       followUps: [
         {
           reply: 'Husayn was an Imam. Jesus was one of the greatest messengers, and Allah gives His messengers victory. The Quran says so.',
-          answer: 'The Quran also says, more than once, that prophets were killed. It charges the Israelites: “a party [of messengers] you denied and another party you killed” (Quran 2:87; see 3:21). So the Quran has no rule that God always rescues his messengers from death. And the gospel does not end at the cross. That is where the victory lies: “God raised Him from the dead, releasing Him from the agony of death, because it was impossible for Him to be held in its clutches” (Acts 2:24).',
+          answer: 'The Quran also says, more than once, that prophets were killed. It charges the Israelites with rejecting some of their messengers and killing others: “some ye disbelieve and some ye slay” (Quran 2:87; see 3:21). So the Quran has no rule that God always rescues his messengers from death. And the gospel does not end at the cross. That is where the victory lies: “God raised Him from the dead, releasing Him from the agony of death, because it was impossible for Him to be held in its clutches” (Acts 2:24).',
           followUps: [
             {
               reply: 'Dying is one thing. Crucifixion is a shameful, accursed death. Your own Bible says that one who is hung on a tree is cursed.',
@@ -170,11 +170,11 @@ export const shiaKarbalaGospel: Topic = {
               followUps: [
                 {
                   reply: 'That is a fine explanation. But the Quran says plainly that they did not kill him or crucify him, and I must believe Allah’s word over yours.',
-                  answer: 'I am not asking you to take my word. I am asking which witness is better placed to know. The Quran speaks six hundred years after the event, in one verse, and says the matter was made unclear to those who were there (Quran 4:157). The Gospels come from the generation that saw it. And the Quran has Jesus say, “peace is on me the day I was born and the day I will die and the day I am raised alive” (Quran 19:33). Birth, death, raising to life: that is the order the Gospels give.',
+                  answer: 'I am not asking you to take my word. I am asking which witness is better placed to know. The Quran speaks six hundred years after the event, in one verse, which itself says that “it appeared so unto them” (Quran 4:157). The Gospels come from the generation that saw it. And the Quran has Jesus say, “Peace on me the day I was born, and the day I die, and the day I shall be raised alive” (Quran 19:33). Birth, death, raising to life: that is the order the Gospels give.',
                   followUps: [
                     {
                       reply: 'That verse speaks of the death he will die after he returns at the end of time. He has not died yet.',
-                      answer: 'Compare what the same chapter says of John the Baptist a few verses earlier, in the same form of words: peace on him “the day he was born and the day he dies and the day he is raised alive” (Quran 19:15). No one says John’s death still lies in the future. The natural reading is the same for both: a birth, a death and a rising, in that order. To move the death of Jesus two thousand years forward you need a report from outside the Quran.',
+                      answer: 'Compare what the same chapter says of John the Baptist a few verses earlier, in the same form of words: peace on him “the day he was born, and the day he dieth and the day he shall be raised alive” (Quran 19:15). No one says John’s death still lies in the future. The natural reading is the same for both: a birth, a death and a rising, in that order. To move the death of Jesus two thousand years forward you need a report from outside the Quran.',
                     },
                   ],
                 },
@@ -602,7 +602,7 @@ export const shiaKarbalaGospel: Topic = {
       id: 'shk-q26',
       question: 'In a saying recorded by al-Saduq, what does the eighth Imam link Husayn with?',
       options: [
-        'The martyrs who are alive with their Lord in the Quran',
+        'The martyrs whom the Quran calls living, not dead',
         'The “great sacrifice” by which God ransomed Abraham’s son',
         'The lamb led to the slaughter in the prophet Isaiah',
         'The prophets whom the Israelites denied and killed',
@@ -992,7 +992,7 @@ export const shiaKarbalaGospel: Topic = {
         'It says no prophet was ever killed by his own people',
       ],
       answer: 0,
-      explanation: 'Quran 2:87 charges the Israelites with killing a party of messengers, so the Quran has no rule that God always rescues them.',
+      explanation: 'Quran 2:87 charges the Israelites with killing some of the messengers sent to them, so the Quran has no rule that God always rescues them.',
     },
     {
       id: 'shk-q59',
@@ -1000,7 +1000,7 @@ export const shiaKarbalaGospel: Topic = {
       options: [
         'Quran 19:15 shows that John, like Jesus, has not yet died',
         'Both place the prophet’s death at the end of time, after his return',
-        'Both use the same words, and no one puts John’s death in the future',
+        'Both use the same form of words, and no one puts John’s death in the future',
         'Both show that Jesus and John were raised alive before they died',
       ],
       answer: 2,

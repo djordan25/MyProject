@@ -20,8 +20,8 @@ export const sunniOverview: Topic = {
       keyLine: 'Sunni scholars name four sources of law: the Quran, Muhammad’s example, consensus and analogy.',
       body: [
         'Sunni scholars name four sources of the law. The jurist al-Shafi‘i, who died in 820, is traditionally credited with setting them in order.',
-        'The first is the Quran. The second is the Sunna, known through the hadith. Sunnis hold that Muhammad’s example binds every Muslim, because the Quran says so: “He who obeys the Messenger has obeyed Allah” (Quran 4:80), and “whatever the Messenger has given you - take; and what he has forbidden you - refrain from” (Quran 59:7). Six hadith collections have special standing. They were compiled by al-Bukhari (died 870), Muslim (died 875), Abu Dawud, al-Tirmidhi, al-Nasa’i and Ibn Majah. The first two are called the two Sahihs, the two sound books, and stand above the rest. The thirteenth-century scholar al-Nawawi wrote that the scholars agree they are the most authentic books after the Quran and that the community has received them with acceptance.',
-        'The third source is consensus (ijma‘). If the qualified scholars of a generation agree on a matter, that agreement is binding. The proof usually given is a saying of Muhammad: “My nation will not unite on misguidance, so if you see them differing, follow the great majority” (Sunan Ibn Majah 3950; see also Jami at-Tirmidhi 2167 and Sunan Abi Dawud 4253), together with the Quran’s warning to anyone who “follows other than the way of the believers” (Quran 4:115).',
+        'The first is the Quran. The second is the Sunna, known through the hadith. Sunnis hold that Muhammad’s example binds every Muslim, because the Quran says so: “Whoso obeyeth the messenger obeyeth Allah” (Quran 4:80), and “whatsoever the messenger giveth you, take it. And whatsoever he forbiddeth, abstain (from it)” (Quran 59:7). Six hadith collections have special standing. They were compiled by al-Bukhari (died 870), Muslim (died 875), Abu Dawud, al-Tirmidhi, al-Nasa’i and Ibn Majah. The first two are called the two Sahihs, the two sound books, and stand above the rest. The thirteenth-century scholar al-Nawawi wrote that the scholars agree they are the most authentic books after the Quran and that the community has received them with acceptance.',
+        'The third source is consensus (ijma‘). If the qualified scholars of a generation agree on a matter, that agreement is binding. The proof usually given is a saying of Muhammad that his community will not agree on error, and that when Muslims differ they should keep to the great majority (Sunan Ibn Majah 3950; see also Jami at-Tirmidhi 2167 and Sunan Abi Dawud 4253). To this is added the Quran’s warning to anyone who “followeth other than the believer’s way,” that is, who takes a path other than the one believers take (Quran 4:115).',
         'The fourth is analogy (qiyas): extending a known ruling to a new case that shares its reason. Wine is forbidden, so other intoxicants are forbidden. The lesson Can the Hadith Be Trusted? asks how reliable the hadith are. Here the point is simpler. This is what a Sunni is committed to.',
       ],
       references: ['Quran 4:80', 'Quran 59:7', 'Quran 4:115', 'Sunan Ibn Majah 3950', 'Jami at-Tirmidhi 2167', 'Sunan Abi Dawud 4253'],
@@ -48,9 +48,9 @@ export const sunniOverview: Topic = {
       heading: 'The example that binds',
       keyLine: 'Sunni doctrine ties the believer to Muhammad’s recorded life as the pattern for all time, hard parts included.',
       body: [
-        'The Sunni name carries a doctrine with it. The Quran says: “There has certainly been for you in the Messenger of Allah an excellent pattern” (Quran 33:21). Sunni scholars take the Sunna to be revelation alongside the Quran. Muhammad is reported to have said, “I have been given the Qur’an and something like it” (Sunan Abi Dawud 4604). So the believer has no choice once Allah and his Messenger have decided a matter (Quran 33:36).',
-        'It follows that a Sunni cannot wave away a hard hadith in the two Sahihs. Take apostasy. Muhammad said, “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). He listed “the one who reverts from Islam (apostate) and leaves the Muslims” among the three whose blood may be shed (Sahih al-Bukhari 6878). When Mu‘adh found a man in Yemen who had become a Muslim and then gone back to Judaism, he said, “I will not sit down till he has been killed. This is the judgment of Allah and His Messenger” (Sahih al-Bukhari 6923). The four schools drew the same ruling from these reports: the man who leaves Islam and does not return is to be killed. The twelfth-century jurist Ibn Rushd records that the jurists agreed on this, even where the man had not taken up arms. They differed over a woman. Most would kill her too, and the Hanafis imprisoned her until she returned.',
-        'Other examples are treated in the main track. Umar said that a verse commanding stoning was revealed and that Muhammad carried it out (Sahih al-Bukhari 6830). Aisha said Muhammad married her at six and consummated the marriage at nine (Sahih al-Bukhari 5133). Muhammad said he was commanded to fight people until they confess Islam (Sahih al-Bukhari 25). See Testing Muhammad’s Prophethood and Muhammad: Prophet or Warlord?',
+        'The Sunni name carries a doctrine with it. The Quran says: “Verily in the messenger of Allah ye have a good example” (Quran 33:21). Sunni scholars take the Sunna to be revelation alongside the Quran. Muhammad is reported to have said that he was given the Book and, along with it, something like it (Sunan Abi Dawud 4604). So the believer has no choice once Allah and his Messenger have decided a matter (Quran 33:36).',
+        'It follows that a Sunni cannot wave away a hard hadith in the two Sahihs. Take apostasy. Muhammad said that whoever changes his religion is to be killed (Sahih al-Bukhari 6922). The Arabic says only “his religion,” and the jurists took it to mean a Muslim who leaves Islam. He also listed the man who leaves the religion and abandons the community among the three whose blood may be shed (Sahih al-Bukhari 6878). When Mu‘adh found a man in Yemen who had become a Muslim and then gone back to Judaism, he refused to take a seat until the man was put to death. He called it “the judgment of Allah and His Messenger,” and it was done (Sahih al-Bukhari 6923). The four schools drew the same ruling from these reports: the man who leaves Islam and does not return is to be killed. The twelfth-century jurist Ibn Rushd records that the jurists agreed on this, even where the man had not taken up arms. They differed over a woman. Most would kill her too, and the Hanafis imprisoned her until she returned.',
+        'Other examples are treated in the main track. Umar said that a verse commanding stoning was revealed and that Muhammad carried it out (Sahih al-Bukhari 6830). Aisha said Muhammad married her at six and that she was brought to him as his wife at nine, which is understood as the consummation (Sahih al-Bukhari 5133). Muhammad said he was commanded to fight people until they confess Islam, pray and give alms, and that their lives and goods are then safe (Sahih al-Bukhari 25). See Testing Muhammad’s Prophethood and Muhammad: Prophet or Warlord?',
         'The point is not that every Sunni wants these things. Many are troubled by them. The point is that Sunni doctrine ties the believer to one man’s recorded life as the pattern for all time, and the record includes these things. Christians are also called to follow an example: Christ “suffered for you, leaving you an example, that you should follow in His footsteps” (1 Peter 2:21-23). Put the two examples side by side.',
       ],
       argument: [
@@ -74,7 +74,7 @@ export const sunniOverview: Topic = {
       heading: 'Bringing it to Christ',
       keyLine: 'The gospel begins with God coming himself, and the example Christians follow is also the Savior they trust.',
       body: [
-        'A Sunni is asked to trust a long chain: from Muhammad to his companions, from them to the transmitters, then the compilers, then the schools. What stands at the end of the chain is a law to keep and an example to copy. It does not give assurance. Muhammad himself said, “The deeds of anyone of you will not save you,” and when asked if that included him, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463).',
+        'A Sunni is asked to trust a long chain: from Muhammad to his companions, from them to the transmitters, then the compilers, then the schools. What stands at the end of the chain is a law to keep and an example to copy. It does not give assurance. Muhammad himself told his followers that none of them would be saved by what he had done. When asked if that included him, he said that it did, unless Allah wrapped him in mercy (Sahih al-Bukhari 6463).',
         'The gospel does not begin with a chain of men handing down rules. It begins with God coming himself. “In these last days He has spoken to us by His Son” (Hebrews 1:1-2). “The Word became flesh and made His dwelling among us” (John 1:14). Those who saw and touched him wrote down what they had seen (1 John 1:1-3).',
         'And the example Christians follow is also the Savior they trust. Jesus asked, “Which of you can prove Me guilty of sin?” (John 8:46). He died for people who had failed to follow any example: “While we were still sinners, Christ died for us” (Romans 5:8). So John can write to ordinary believers “that you may know that you have eternal life” (1 John 5:13). That is where every conversation with a Sunni friend should be heading. See Salvation: Scales or Grace?',
       ],
@@ -86,7 +86,7 @@ export const sunniOverview: Topic = {
       id: 'sno-1',
       objection: 'Sahih al-Bukhari is the most authentic book after the Book of Allah. The whole community has accepted it for a thousand years. You have nothing like it.',
       response:
-        'I know that is the Sunni view, and I am glad to take it as your standard. Two things follow from it. First, the book was compiled more than two centuries after Muhammad, so its authority rests on scholars judging chains of narrators long after the events. Second, if it is that sound, then everything in it stands, including what is hard: that Uthman burned the other copies of the Quran (Sahih al-Bukhari 4987), that Muhammad was under a spell (Sahih al-Bukhari 5763), and that he said, “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). As for having nothing like it, the accounts of Jesus were written within the lifetime of those who knew him (Luke 1:1-4).',
+        'I know that is the Sunni view, and I am glad to take it as your standard. Two things follow from it. First, the book was compiled more than two centuries after Muhammad, so its authority rests on scholars judging chains of narrators long after the events. Second, if it is that sound, then everything in it stands, including what is hard: that Uthman burned the other copies of the Quran (Sahih al-Bukhari 4987), that Muhammad was under a spell (Sahih al-Bukhari 5763), and that he said whoever changes his religion is to be killed (Sahih al-Bukhari 6922). As for having nothing like it, the accounts of Jesus were written within the lifetime of those who knew him (Luke 1:1-4).',
       keyPoints: ['Accept Bukhari as their standard.', 'Its authority rests on judgments made two centuries later.', 'If it is sound, its hard reports stand too.'],
       references: ['Sahih al-Bukhari 4987', 'Sahih al-Bukhari 5763', 'Sahih al-Bukhari 6922', 'Luke 1:1-4'],
       followUps: [
@@ -95,8 +95,8 @@ export const sunniOverview: Topic = {
           answer: 'That is fair, and I am not issuing rulings. But on apostasy the jurists have done the reading for me. All four schools took these reports (Sahih al-Bukhari 6922, 6878) and reached the same ruling: the man who leaves Islam and will not return is killed. I am quoting what your scholars concluded, not my own reading.',
           followUps: [
             {
-              reply: 'Those rulings assumed an Islamic state at war. Apostasy then meant treason, going over to the enemy. The hadith itself speaks of one who “leaves the Muslims.”',
-              answer: 'One report does add leaving the Muslims (Sahih al-Bukhari 6878), but Ibn Abbas quotes the command with no such condition (Sahih al-Bukhari 6922). The man in Yemen had only gone back to Judaism, with no word of treason or fighting, yet Mu‘adh said, “I will not sit down till he has been killed. This is the judgment of Allah and His Messenger” (Sahih al-Bukhari 6923). And the jurists did not wait for treason. Ibn Rushd records their agreement that the man is killed even if he is taken before he has fought anyone. The Hanafi manual al-Hidaya gives him three days in prison and then death, and quotes this very saying. If apostasy alone was never the offense, the four schools were wrong together for centuries.',
+              reply: 'Those rulings assumed an Islamic state at war. Apostasy then meant treason, going over to the enemy. The hadith itself speaks of one who abandons the community.',
+              answer: 'One report does add abandoning the community (Sahih al-Bukhari 6878), but Ibn Abbas quotes the command with no such condition (Sahih al-Bukhari 6922). The man in Yemen had only gone back to Judaism, with no word of treason or fighting, yet Mu‘adh would not even sit until he was dead, and said that Allah and his Messenger had so judged (Sahih al-Bukhari 6923). And the jurists did not wait for treason. Ibn Rushd records their agreement that the man is killed even if he is taken before he has fought anyone. The Hanafi manual al-Hidaya gives him three days in prison and then death, and quotes this very saying. If apostasy alone was never the offense, the four schools were wrong together for centuries.',
               followUps: [
                 {
                   reply: 'The Quran says there is no compulsion in religion (Quran 2:256). The hadith must be read in light of the Quran.',
@@ -127,8 +127,8 @@ export const sunniOverview: Topic = {
       references: ['Sunan Ibn Majah 3950', 'Jami at-Tirmidhi 2167', 'Acts 17:11'],
       followUps: [
         {
-          reply: 'The saying has so many chains that its meaning is established beyond doubt. And the Quran supports it: whoever follows other than the way of the believers is headed for Hell (Quran 4:115).',
-          answer: 'I know that scholars have long used that verse for consensus. But read it whole. It condemns a person who “opposes the Messenger after guidance has become clear to him” and so leaves the believers’ way. It is about deserting Muhammad. It does not say that later jurists cannot agree on a mistake. For that the doctrine needs the hadith, and so we are back to a saying whose separate chains are graded weak.',
+          reply: 'The saying has so many chains that its meaning is established beyond doubt. And the Quran supports it: whoever leaves the believers’ way is headed for Hell (Quran 4:115).',
+          answer: 'I know that scholars have long used that verse for consensus. But read it whole. It condemns a person who “opposeth the messenger” after the guidance has been made clear to him, and who takes a path other than the believers’. The two go together, and the verse is about turning against Muhammad. It does not say that later jurists cannot agree on a mistake. For that the doctrine needs the hadith, and so we are back to a saying whose separate chains are graded weak.',
           followUps: [
             {
               reply: 'Whatever the proof, look at the fact. For fourteen centuries Muslims have agreed on the Quran, the five prayers and the pillars. That agreement is the sign.',
@@ -174,7 +174,7 @@ export const sunniOverview: Topic = {
         },
         {
           reply: 'The Prophet told us to hold to his Sunna and the Sunna of the rightly guided caliphs. That is exactly what we do.',
-          answer: 'The report says, “those of you who live after me will see great disagreement. You must then follow my sunnah and that of the rightly-guided caliphs” (Sunan Abi Dawud 4607). So it expects disagreement, and it came in the caliphs’ own time. Uthman was besieged and killed by Muslims, and Ali fought Aisha, Talha and al-Zubayr, and then Mu‘awiya. When the rightly guided are at war with other companions, whose Sunna do I follow?',
+          answer: 'The report says that those who outlive Muhammad will see much disagreement, and that they must then hold to his Sunna and to that of the rightly guided caliphs (Sunan Abi Dawud 4607). So it expects disagreement, and it came in the caliphs’ own time. Uthman was besieged and killed by Muslims, and Ali fought Aisha, Talha and al-Zubayr, and then Mu‘awiya. When the rightly guided are at war with other companions, whose Sunna do I follow?',
           followUps: [
             {
               reply: 'Their disputes were political. On the religion itself they were agreed.',
@@ -188,7 +188,7 @@ export const sunniOverview: Topic = {
       id: 'sno-4',
       objection: 'You pick out hadith about apostasy and stoning to make Islam look harsh. The Prophet was sent as a mercy to the worlds. There are hundreds of hadith about kindness that you ignore.',
       response:
-        'There are many, and I gladly grant it. He told his followers not to harm a neighbor and to honor a guest (Sahih al-Bukhari 6018). But Sunni doctrine does not let me keep the kind sayings and drop the rest. The whole pattern is binding (Quran 33:21). So the question is whether the whole of it is from God, including “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). Peter says of Jesus, “When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats” (1 Peter 2:21-23). That is the pattern I follow.',
+        'There are many, and I gladly grant it. He told his followers not to harm a neighbor and to honor a guest (Sahih al-Bukhari 6018). But Sunni doctrine does not let me keep the kind sayings and drop the rest. The whole pattern is binding (Quran 33:21). So the question is whether the whole of it is from God, including the order to kill whoever changes his religion (Sahih al-Bukhari 6922). Peter says of Jesus, “When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats” (1 Peter 2:21-23). That is the pattern I follow.',
       keyPoints: ['Grant the hadith about kindness.', 'Sunni doctrine makes the whole example binding.', 'Set the two examples side by side.'],
       references: ['Sahih al-Bukhari 6018', 'Quran 33:21', 'Sahih al-Bukhari 6922', '1 Peter 2:21-23'],
       followUps: [
@@ -260,13 +260,13 @@ export const sunniOverview: Topic = {
       id: 'sno-6',
       objection: 'I already have everything: a preserved Book, a complete law and the best example to follow. What could Christianity add?',
       response:
-        'Sunni Islam gives you guidance: what to believe and what to do. By its own account it cannot tell you that you will be accepted. Muhammad said, “The deeds of anyone of you will not save you,” and of himself, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463). On the Day the deeds are weighed (Quran 23:102-103). Jesus offers himself, not only guidance: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). And his apostle writes “so that you may know that you have eternal life” (1 John 5:13).',
+        'Sunni Islam gives you guidance: what to believe and what to do. By its own account it cannot tell you that you will be accepted. Muhammad said that no one’s deeds would save him, not even his own, unless Allah covered him with mercy (Sahih al-Bukhari 6463). On the Day the deeds are weighed (Quran 23:102-103). Jesus offers himself, not only guidance: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). And his apostle writes “so that you may know that you have eternal life” (1 John 5:13).',
       keyPoints: ['Guidance is not assurance.', 'Muhammad said deeds would not save even him.', 'Christ gives himself, and certainty with him.'],
       references: ['Sahih al-Bukhari 6463', 'Quran 23:102-103', 'Matthew 11:28', '1 John 5:13'],
       followUps: [
         {
           reply: 'That hadith teaches humility. We do rely on Allah’s mercy, and he has promised Paradise to those who believe and do good. That is assurance enough.',
-          answer: 'I am glad you rely on mercy. But on what ground is it given to you, and do you know that you have it? The Quran has Muhammad say, “nor do I know what will be done with me or with you” (Quran 46:9), and in Bukhari a man does the deeds of Paradise until he is a cubit from it, and then what was written overtakes him (Sahih al-Bukhari 3208). In the gospel mercy has a ground that can be known: “While we were still sinners, Christ died for us” (Romans 5:8).',
+          answer: 'I am glad you rely on mercy. But on what ground is it given to you, and do you know that you have it? The Quran has Muhammad say, “nor know I what will be done with me or with you” (Quran 46:9), and in Bukhari a man may live until he is a cubit from Paradise, or a cubit from the Fire, and then what was written for him overtakes him and he crosses to the other side (Sahih al-Bukhari 3208). That may give a sinner hope, but it leaves no one sure. In the gospel mercy has a ground that can be known: “While we were still sinners, Christ died for us” (Romans 5:8).',
           followUps: [
             {
               reply: 'That verse was early. Later Allah forgave the Prophet his past and future sins (Quran 48:2). And certainty would make people careless. The believer lives between fear and hope.',
@@ -282,11 +282,11 @@ export const sunniOverview: Topic = {
         },
         {
           reply: 'Your Bible has been changed, so I cannot trust its promises.',
-          answer: 'The Quran does not say so. It tells Christians of Muhammad’s day, “let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47), and says, “None can alter His words” (Quran 6:115). A complete copy of the New Testament survives from the fourth century, more than two hundred years before Muhammad was born, and papyrus copies of many of its books are older still. The Gospel he pointed to is the one we have. See Answering: “The Bible Has Been Corrupted.”',
+          answer: 'The Quran does not say so. It tells Christians of Muhammad’s day, “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47), and says, “There is naught that can change His words” (Quran 6:115). A complete copy of the New Testament survives from the fourth century, more than two hundred years before Muhammad was born, and papyrus copies of many of its books are older still. The Gospel he pointed to is the one we have. See Answering: “The Bible Has Been Corrupted.”',
           followUps: [
             {
               reply: 'That verse means the original Gospel given to Jesus, not the four books you carry now.',
-              answer: 'The verse speaks to people living in Muhammad’s time and tells them to judge by what is in the Gospel. They could only judge by the book in their hands. The Quran also tells Muhammad, if he is in doubt, to “ask those who have been reading the Scripture before you” (Quran 10:94). That makes no sense if the Scripture they were reading had been lost. The lesson The Islamic Dilemma follows this through.',
+              answer: 'The verse speaks to people living in Muhammad’s time and tells them to judge by what is in the Gospel. They could only judge by the book in their hands. The Quran also tells Muhammad, if he is in doubt, to “question those who read the Scripture (that was) before thee” (Quran 10:94). That makes no sense if the Scripture they were reading had been lost. The lesson The Islamic Dilemma follows this through.',
             },
           ],
         },
@@ -346,7 +346,7 @@ export const sunniOverview: Topic = {
     },
     {
       id: 'sno-q6',
-      question: 'Which verse calls Muhammad “an excellent pattern” for believers?',
+      question: 'Which verse calls Muhammad “a good example” for believers?',
       options: ['Quran 33:21', 'Quran 2:256', 'Quran 4:157', 'Quran 15:9'],
       answer: 0,
       explanation: 'Quran 33:21. Sunni doctrine takes his recorded example as binding, which is why hard hadith cannot be waved away.',
@@ -357,7 +357,7 @@ export const sunniOverview: Topic = {
       options: [
         'That he should be left to Allah’s judgment on the Last Day',
         'That he should be imprisoned until he returns to Islam',
-        '“Whoever changed his Islamic religion, then kill him”',
+        'That whoever changes his religion should be killed',
         'That he should be sent away from the land of the Muslims',
       ],
       answer: 2,
@@ -370,14 +370,14 @@ export const sunniOverview: Topic = {
         'Umar’s report of the verse commanding stoning (Sahih al-Bukhari 6830)',
         'Mu‘adh insisting a man who returned to Judaism be killed (Sahih al-Bukhari 6923)',
         'The saying about honoring a guest (Sahih al-Bukhari 6018)',
-        'The report that lists one who “leaves the Muslims” (Sahih al-Bukhari 6878)',
+        'The report that lists one who abandons the community (Sahih al-Bukhari 6878)',
       ],
       answer: 1,
-      explanation: 'The man had only gone back to his former religion. Mu‘adh called his death “the judgment of Allah and His Messenger” (Sahih al-Bukhari 6923).',
+      explanation: 'The man had only gone back to his former religion. Mu‘adh said that Allah and his Messenger had judged it so.',
     },
     {
       id: 'sno-q9',
-      question: 'As it stands in Sunan Ibn Majah 3950, how is the chain of “My nation will not unite on misguidance” graded?',
+      question: 'As it stands in Sunan Ibn Majah 3950, how is the chain of the saying that the community will not agree on error graded?',
       options: [
         'Sound, and accepted without dispute by every hadith scholar',
         'Fabricated, and so set aside by Sunni scholars long ago',
@@ -550,7 +550,7 @@ export const sunniOverview: Topic = {
         'Because al-Bukhari placed it first in his collection',
       ],
       answer: 0,
-      explanation: 'Sunnis point to the Quran itself: “He who obeys the Messenger has obeyed Allah” (Quran 4:80).',
+      explanation: 'Sunnis point to the Quran itself: “Whoso obeyeth the messenger obeyeth Allah” (Quran 4:80).',
     },
     {
       id: 'sno-q25',
@@ -570,7 +570,7 @@ export const sunniOverview: Topic = {
       options: [
         'A ruling of the first four caliphs, recorded by al-Bukhari in his Sahih',
         'A decree of al-Shafi‘i accepted by all four schools of law',
-        'A saying of Muhammad that his nation will not unite on misguidance',
+        'A saying of Muhammad that his community will not agree on error',
         'The agreement of the companions on the day Muhammad died',
       ],
       answer: 2,
@@ -688,13 +688,13 @@ export const sunniOverview: Topic = {
       id: 'sno-q36',
       question: 'What did Muhammad reportedly say he had been given (Sunan Abi Dawud 4604)?',
       options: [
-        'The Qur’an and something like it',
-        'The Qur’an and the law of Moses',
-        'The Qur’an and nothing besides it',
-        'The Qur’an and the four schools',
+        'The Book, and something like it besides',
+        'The Book, and the law of Moses with it',
+        'The Book, and nothing else besides it',
+        'The Book, and the four schools of law',
       ],
       answer: 0,
-      explanation: 'Sunni scholars take the Sunna to be revelation alongside the Quran, and this saying is one reason.',
+      explanation: 'The Book is the Quran. Sunni scholars take the Sunna to be revelation alongside it, and this saying is one reason.',
     },
     {
       id: 'sno-q37',

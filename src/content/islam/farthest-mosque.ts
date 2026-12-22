@@ -10,7 +10,7 @@ export const farthestMosque: Topic = {
       heading: 'The verse and why it matters',
       keyLine: 'Muslims understand the Quran’s “farthest mosque” as the site of the Jewish temple in Jerusalem, and a great deal rests on that.',
       body: [
-        'The Quran says that God took his servant by night “from al-Masjid al-Haram to al-Masjid al-Aqsa” (Quran 17:1). The first name means the Sacred Mosque, the sanctuary at Mecca. The second means “the farthest mosque,” or more exactly “the farthest place of prostration.” Muslims understand it as the site of the Jewish temple in Jerusalem, which they call Bayt al-Maqdis, the Holy House.',
+        'The Quran says that God carried his servant by night “from the Sacred Mosque, to the Farthest Mosque” (Quran 17:1). In Arabic the first is al-Masjid al-Haram, the sanctuary at Mecca. The second is al-Masjid al-Aqsa, “the farthest mosque,” or more exactly “the farthest place of prostration.” Muslims understand it as the site of the Jewish temple in Jerusalem, which they call Bayt al-Maqdis, the Holy House.',
         'A great deal rests on this. Jerusalem is for most Muslims the third holiest place on earth. A hadith allows a special journey for worship to only three mosques: the one at Mecca, the Prophet’s mosque at Medina, and al-Aqsa (Sahih al-Bukhari 1189). The mosque that stands on the Temple Mount today bears the name from this verse.',
         'Two cautions before we begin. This subject touches the most disputed piece of ground in the world, and a conversation about history can turn into a quarrel about politics in a moment. Stay with what the sources say. And be aware that the best-known Christian argument on this subject is a weak one, as we shall see.',
       ],
@@ -29,8 +29,8 @@ export const farthestMosque: Topic = {
       keyLine: 'Do not argue that the al-Aqsa Mosque was built too late, because masjid means a place of worship and need not be a building.',
       body: [
         'Many Christians put it this way: the al-Aqsa Mosque was not built until long after Muhammad died, so the Quran has made a mistake, or the verse was written later. Do not use this argument.',
-        'The Arabic word masjid means a place where people bow down in worship. It does not have to be a building. The same verse calls the sanctuary at Mecca a masjid at a time when it was an open space around the Kaaba and was still, on the Muslim account, full of idols. A Muslim will answer, rightly, that the verse refers to the holy site and not to a building put up afterward. A few verses later the same surah speaks of the masjid of the Children of Israel, which their enemies entered and laid waste (Quran 17:7). The translation used in this app renders the word there as “the temple in Jerusalem.”',
-        'There is a narrower point that can fairly be made. The hadith have Muhammad say that he tied his mount “to the ring used by the prophets” and that “I entered the mosque” and prayed there (Sahih Muslim 162). In 621 the Mount was an abandoned ruin, so it is fair to ask what he entered. But a Muslim can reply that he means the sacred enclosure, and the point does not carry much weight.',
+        'The Arabic word masjid means a place where people bow down in worship. It does not have to be a building. Pickthall’s translation of the verse has “the Far distant place of worship,” with no mosque in it at all. The same verse calls the sanctuary at Mecca a masjid at a time when it was an open space around the Kaaba and was still, on the Muslim account, full of idols. A Muslim will answer, rightly, that the verse refers to the holy site and not to a building put up afterward. A few verses later the same surah speaks of the masjid of the Children of Israel, which their enemies entered as they laid waste all they had conquered (Quran 17:7). Both translations in this app render the word there as “the Temple,” meaning the one in Jerusalem.',
+        'There is a narrower point that can fairly be made. One hadith has Muhammad say that he tied his mount to a ring that the prophets had used, went into the mosque (masjid), and prayed there (Sahih Muslim 162). In 621 the Mount was an abandoned ruin, so it is fair to ask what he entered. But a Muslim can reply that he means the sacred enclosure, and the point does not carry much weight.',
       ],
       references: ['Quran 17:7', 'Sahih Muslim 162'],
     },
@@ -38,7 +38,7 @@ export const farthestMosque: Topic = {
       heading: 'Is the farthest mosque in Jerusalem?',
       keyLine: 'The Quran never names Jerusalem, so the link between the “farthest mosque” and the city depends on tradition outside the Quran.',
       body: [
-        'The Quran never names Jerusalem, here or anywhere else. That the “farthest mosque” is the Temple Mount is the teaching of the hadith and the commentators. It is a natural reading, since the verse speaks of a place “whose surroundings We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed (Quran 21:71).',
+        'The Quran never names Jerusalem, here or anywhere else. That the “farthest mosque” is the Temple Mount is the teaching of the hadith and the commentators. It is a natural reading, since the verse speaks of a place “whose precincts We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed (Quran 21:71).',
         'It has been questioned all the same. Since 1916 many Western scholars have argued that the verse first referred to a sanctuary in heaven, and that it was attached to Jerusalem later, perhaps under the Umayyad caliphs, who ruled from Syria and built the Dome of the Rock. They pointed out that the long inscriptions inside the Dome quote many passages that are in the Quran but do not quote this verse or mention the Night Journey. Other scholars, such as Uri Rubin and Angelika Neuwirth, have argued that Jerusalem was meant from the beginning, and the earliest Muslim commentaries that survive all read it so.',
         'This is an open question among historians, and you should not claim more than that. What can be said is that the link between the verse and Jerusalem depends on tradition outside the Quran, and that the earliest great monument on the site does not make the link.',
       ],
@@ -47,10 +47,10 @@ export const farthestMosque: Topic = {
       heading: 'The forty years',
       keyLine: 'Read beside the Quran, the plain sense of a trusted hadith puts the Kaaba and the temple forty years apart, which does not fit the history.',
       body: [
-        'A hadith in both of the most trusted collections raises a problem of its own. A companion named Abu Dharr asked Muhammad which mosque was built first on earth. He answered that it was the Sacred Mosque. Abu Dharr asked which came next, and he said al-Aqsa. Asked how long there was between the two, he said, “Forty years” (Sahih al-Bukhari 3366; Sahih Muslim 520).',
+        'A hadith in both of the most trusted collections raises a problem of its own. A companion named Abu Dharr asked Muhammad which mosque was set up first on earth. He answered that it was the Sacred Mosque. Abu Dharr asked which came next, and he said al-Aqsa. Asked how long there was between the two, he said, “Forty years” (Sahih al-Bukhari 3366; Sahih Muslim 520).',
         'The Quran says that Abraham and Ishmael raised the foundations of the house at Mecca (Quran 2:127). The temple in Jerusalem was built by Solomon, as the Bible records (1 Kings 6:1) and as another hadith also says (Sunan Ibn Majah 1408). Abraham and Solomon lived roughly a thousand years apart.',
-        'Muslim scholars saw the difficulty long ago. Ibn al-Jawzi and Ibn Hajar answered that the hadith is speaking of the first foundations, not of Abraham’s and Solomon’s buildings. On one view Adam founded the first, and he or one of his children the second, forty years later. On another, held by Ibn al-Qayyim, Jacob founded the sanctuary at Jerusalem forty years after his grandfather Abraham built the Kaaba, and Solomon only rebuilt it.',
-        'Weigh that answer fairly. It is possible, and it shows that Muslims have not ignored the problem. But nothing in the Quran or the Bible says that Adam or Jacob built a sanctuary at Jerusalem. Genesis has Jacob set up a stone pillar at Bethel, about ten miles to the north, and call it God’s house (Genesis 28:18-22). The plain sense of the hadith, read beside the Quran, is that the Kaaba and the temple were built forty years apart, and that does not fit the history.',
+        'Muslim scholars saw the difficulty long ago. Ibn al-Jawzi and Ibn Hajar answered that the hadith is speaking of the first foundations, not of Abraham’s and Solomon’s buildings. The Arabic verb means “set up,” which leaves room for that. On one view Adam founded the first, and he or one of his children the second, forty years later. On another, held by Ibn al-Qayyim, Jacob founded the sanctuary at Jerusalem forty years after his grandfather Abraham built the Kaaba, and Solomon only rebuilt it.',
+        'Weigh that answer fairly. It is possible, and it shows that Muslims have not ignored the problem. But nothing in the Quran or the Bible says that Adam or Jacob built a sanctuary at Jerusalem. Genesis has Jacob set up a stone pillar at Bethel, about ten miles to the north, and call it God’s house (Genesis 28:18-22). The plain sense of the hadith, read beside the Quran, is that the Kaaba and the temple were set up forty years apart, and that does not fit the history.',
       ],
       references: ['Sahih al-Bukhari 3366', 'Quran 2:127', '1 Kings 6:1', 'Sunan Ibn Majah 1408'],
     },
@@ -156,7 +156,7 @@ export const farthestMosque: Topic = {
       id: 'fm-5',
       objection: 'When the Quraysh doubted him, the Prophet described Jerusalem to them exactly. He could only have known it if he had been there.',
       response:
-        'The hadith says, “Allah displayed Jerusalem in front of me, and I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says he could not recall the things they asked about and was greatly distressed until God raised the city before his eyes (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who traveled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, neither report says that the description changed the minds of the Quraysh. A description whose effect on its hearers is not recorded cannot be offered as proof to us.',
+        'The hadith says that God showed him Jerusalem, and “I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says that they asked about things he had not fixed in his mind, and that he was more distressed than ever before until God raised the city for him to see (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who traveled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, neither report says that the description changed the minds of the Quraysh. A description whose effect on its hearers is not recorded cannot be offered as proof to us.',
       keyPoints: [
         'By the hadith’s own account he described a vision shown to him then, not a memory of the visit.',
         'The description itself is not recorded, so it cannot be checked.',
@@ -222,7 +222,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q5',
-      question: 'According to Sahih al-Bukhari 3366, how long was there between the building of the Sacred Mosque and al-Aqsa?',
+      question: 'According to Sahih al-Bukhari 3366, how long was it from the setting up of the Sacred Mosque to that of al-Aqsa?',
       options: ['Forty days', 'Forty years', 'Four hundred years', 'A thousand years'],
       answer: 1,
       explanation: 'The same answer is given in Sahih Muslim 520.',
@@ -462,10 +462,10 @@ export const farthestMosque: Topic = {
         'That God himself restored it after their exile',
         'That it was the farthest mosque of the Night Journey',
         'That it was built forty years after the Kaaba',
-        'That their enemies entered it and laid it waste',
+        'That their enemies entered it, as they had before',
       ],
       answer: 3,
-      explanation: 'A few verses after the Night Journey verse, the same surah speaks of the masjid of the Children of Israel, which their enemies entered and laid waste.',
+      explanation: 'A few verses after the Night Journey verse, the same surah speaks of the masjid of the Children of Israel, which their enemies entered a second time, laying waste all they had conquered.',
     },
     {
       id: 'fm-q26',
@@ -489,7 +489,7 @@ export const farthestMosque: Topic = {
         'The Dome of the Rock quotes the verse in full above the rock',
       ],
       answer: 2,
-      explanation: 'The verse speaks of a place “whose surroundings We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed.',
+      explanation: 'The verse speaks of a place “whose precincts We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed.',
     },
     {
       id: 'fm-q28',
@@ -553,7 +553,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q33',
-      question: 'In the hadith of the forty years, who asked Muhammad which mosque was built first on earth?',
+      question: 'In the hadith of the forty years, who asked Muhammad which mosque was set up first on earth?',
       options: [
         'Abu Bakr',
         'Ibn Hajar',
@@ -609,7 +609,7 @@ export const farthestMosque: Topic = {
         'It speaks of forty generations, not forty years',
       ],
       answer: 1,
-      explanation: 'The plain sense, read beside the Quran, is that the Kaaba and the temple were built forty years apart, and that does not fit the history.',
+      explanation: 'The plain sense, read beside the Quran, is that the Kaaba and the temple were set up forty years apart, and that does not fit the history.',
     },
     {
       id: 'fm-q38',
@@ -844,12 +844,12 @@ export const farthestMosque: Topic = {
       question: 'According to Sahih Muslim 172, how did Muhammad first respond when the Quraysh asked about Jerusalem?',
       options: [
         'He answered every one of their questions at once from memory',
-        'He could not recall what they asked and was distressed',
+        'He was distressed, for he had not kept such details in mind',
         'He asked Abu Bakr to describe the city for him',
         'He refused to answer people who doubted him',
       ],
       answer: 1,
-      explanation: 'That version says he could not recall the things they asked about and was greatly distressed until God raised the city before his eyes.',
+      explanation: 'That version says they asked about things he had not fixed in his mind, and he was in great distress until God raised the city for him to see.',
     },
     {
       id: 'fm-q58',

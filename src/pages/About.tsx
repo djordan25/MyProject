@@ -29,13 +29,17 @@ export default function About() {
         <h2>Sources and translations</h2>
         <p><strong>Bible:</strong> Berean Standard Bible (public domain). Lesson quotations and popups use the same text.</p>
         <p>
-          <strong>Quran:</strong> Sahih International translation. Words in [square brackets] are the translators’
-          additions and are not in the Arabic.
+          <strong>Quran:</strong> <em>The Meaning of the Glorious Koran</em> by Marmaduke Pickthall (1930, public domain
+          in the United States), an English Muslim, checked against scans of the 1930 edition. Lessons quote it unless
+          they say otherwise. Words in (parentheses) are his additions and are not in the Arabic. His English is
+          old-fashioned, so each popup also shows a modern translation: Translation by Talal Itani,{' '}
+          <a href="https://www.clearquran.com" target="_blank" rel="noopener noreferrer">ClearQuran.com</a>.
         </p>
         <p>
           <strong>Hadith:</strong> Sahih al-Bukhari and Sahih Muslim, the two collections Sunni Muslims regard as most
-          authentic, in the English text and numbering used by sunnah.com. Words in (parentheses) are the translator’s
-          explanations.
+          authentic, numbered as on sunnah.com. The English translations are under copyright, so popups give our own
+          short summary, written from the Arabic, with a link to the full text. A summary is not a translation: follow
+          the link before you rely on the exact words. Lessons quote a few words where the wording itself matters.
         </p>
         <p>
           These three are the backbone of the Islam Specialization. Some lessons also cite other hadith collections
@@ -57,8 +61,9 @@ export default function About() {
         <h2>How accuracy is checked</h2>
         <p>
           Every reference must point to a real verse or hadith, and every quotation that is followed by a reference
-          must match the wording of that passage; the app’s automated tests fail otherwise. Tap any reference to read
-          the passage yourself, and follow the link in the popup to see it in context.
+          must match the wording of that passage; the app’s automated tests fail otherwise. Each hadith summary was
+          compared with the Arabic and then checked a second time. Tap any reference to read the passage or its summary,
+          and follow the link in the popup to see it in context.
         </p>
         <p>No tool replaces your own checking. If something looks wrong, read the source and correct it.</p>
       </section>

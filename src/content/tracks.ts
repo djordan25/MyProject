@@ -56,7 +56,7 @@ export const tracks: Track[] = [
     summary: 'An in-depth course on engaging Muslims: why Islam’s claims fail, why the arguments for it don’t hold, and why Christianity is true.',
     intro: [
       'The backbone of this specialization is three sources: the Bible, the Quran, and the two hadith collections Sunni Muslims regard as most authentic, Sahih al-Bukhari and Sahih Muslim. These are sources a Muslim cannot simply dismiss. Some lessons also draw on other hadith collections (with their grading shown), classical Muslim commentaries and biographies, and manuscript scholarship. Each is named for what it is, so you know how much weight it carries.',
-      'Quran quotations follow the Sahih International translation, and words in [brackets] are the translators’ additions. Hadith numbers follow sunnah.com. Bible quotations follow the Berean Standard Bible. Tap any citation to read the passage.',
+      'Quran quotations follow Marmaduke Pickthall’s 1930 translation, and words in (parentheses) are his additions. Where his English is hard to follow, a lesson may quote Talal Itani’s ClearQuran instead. Hadith numbers follow sunnah.com. Bible quotations follow the Berean Standard Bible. Tap a Bible or Quran citation to read the passage, or a hadith citation to read our summary with a link to the full text.',
       '“Always be prepared to give a defense… But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
     ],
     sections: [

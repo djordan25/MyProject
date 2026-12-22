@@ -11,6 +11,16 @@ fetch() { # fetch <npm package> <directory name>
   (cd "$dir" && npm pack "$1" --silent >/dev/null && tar xzf ./*.tgz && rm ./*.tgz)
   echo "fetched $2"
 }
-fetch quran-json quran-json
 fetch hadith hadith
 fetch @bible-help/get-bible-verses bsb
+if [ ! -f .sources/pickthall/pg16955.txt ]; then
+  mkdir -p .sources/pickthall
+  curl -fsSL -o .sources/pickthall/pg16955.txt https://www.gutenberg.org/cache/epub/16955/pg16955.txt
+  echo "fetched pickthall"
+fi
+if [ ! -f .sources/clearquran/clearquran-allah-edition.txt ]; then
+  mkdir -p .sources/clearquran
+  curl -fsSL -o .sources/clearquran/text.zip https://d.clearquran.com/text/clearquran-txt-allah-edition.zip
+  unzip -qo .sources/clearquran/text.zip -d .sources/clearquran && rm .sources/clearquran/text.zip
+  echo "fetched clearquran"
+fi

@@ -20,7 +20,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       heading: 'How Ahmadis argue it',
       keyLine: 'Ahmadis argue from the Quran and from Gospel details, though the Gospels were written to say that Jesus died and rose.',
       body: [
-        'From the Quran, they read “they did not kill him, nor did they crucify him” (Quran 4:157-158) to mean that the Jews did not kill Jesus by any means and did not kill him on the cross. He was put on it, they say, but it only appeared to them that he had died. “Allah raised him to Himself” means that God honored him, not that he was lifted bodily into the sky. They take “I will take you” (Quran 3:55) as “I will cause you to die,” a natural death at a later time, and they note that the Quran says the messengers before Muhammad have passed away (Quran 3:144).',
+        'From the Quran, they read “they did not kill him, nor did they crucify him” (Quran 4:157-158) to mean that the Jews did not kill Jesus by any means and did not kill him on the cross. He was put on it, they say, and the next words, “it appeared so unto them,” mean that he only seemed to have died. “Allah took him up unto Himself” means that God honored him, not that he was lifted bodily into the sky. They take God’s promise to Jesus in Quran 3:55 as “I will cause you to die,” a natural death at a later time. Translators differ here: Pickthall has “I am gathering thee,” but ClearQuran has “I am terminating your life.” They also note that the Quran says the messengers before Muhammad have passed away (Quran 3:144).',
         'From the Gospels, they collect details that seem to them to point to survival. Jesus compared himself to Jonah, who was alive inside the fish (Matthew 12:39-40). He was on the cross for hours when crucifixion often took days, and Pilate was surprised he had died so soon. Pilate’s wife had warned her husband about him. His legs were not broken. Blood flowed from the spear wound. Nicodemus brought a great weight of myrrh and aloes. Afterward Jesus showed his wounds, ate food and said he was not a spirit. And he had said he was sent to “the lost sheep of the house of Israel” (Matthew 15:24).',
         'Notice how the Gospels are being used. Every detail is taken from accounts whose whole purpose is to say that Jesus died and rose. The witnesses are trusted for the small points and rejected on the main one. Keep that in mind throughout.',
         'Most Muslims reject the theory as firmly as Christians do. The usual Muslim belief is that Jesus was never crucified at all, that God took him up alive, and that he will descend again (Sahih al-Bukhari 3448). So the Ahmadi account stands against the New Testament, against the mainstream reading of the Quran, and, as we shall see, against the historical evidence.',
@@ -97,7 +97,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
               followUps: [
                 {
                   reply: 'The rule is the Quran. Whatever in the Gospels agrees with the Quran is true, and the Quran says he was not killed.',
-                  answer: 'That is an honest answer, and it shows where the theory comes from. It is not drawn from the Gospels or from history. It is drawn from one reading of the Quran and then looked for in the Gospels. Most Muslims read that verse quite differently and say he was never on the cross. And the Quran itself tells its reader, when in doubt, to “ask those who have been reading the Scripture before you” (Quran 10:94). They answer with one voice that he died and rose.',
+                  answer: 'That is an honest answer, and it shows where the theory comes from. It is not drawn from the Gospels or from history. It is drawn from one reading of the Quran and then looked for in the Gospels. Most Muslims read that verse quite differently and say he was never on the cross. And the Quran itself tells its reader, when in doubt, to “question those who read the Scripture before thee” (Quran 10:94). They answer with one voice that he died and rose.',
                 },
               ],
             },
@@ -209,7 +209,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       id: 'ahj-6',
       objection: 'The Quran settles it. In Quran 3:55 God says to Jesus, “I will cause you to die,” and in Quran 5:117 Jesus himself says, “when You caused me to die.” All the messengers before Muhammad have passed away (Quran 3:144). Jesus is dead like every other prophet. He is not sitting alive in the sky.',
       response:
-        'On the Arabic you have a real point against the usual Muslim view. The word in Quran 3:55 is the one the Quran most often uses for God taking souls at death (it is also used of sleep), and Christians agree that Jesus died. The Quran even has him speak of “the day I will die and the day I am raised alive” (Quran 19:33). Where we differ is when and how. Nothing in the Quran says plainly that he was nailed to a cross and survived it, and it never names Kashmir (Ahmad found Kashmir in the “high ground” where God sheltered Jesus and his mother). Those readings are no older than the nineteenth century. And the Quran was recited six hundred years after the event, so what actually happened has to be settled by the evidence from the time.',
+        'On the Arabic you have a real point against the usual Muslim view. The word in Quran 3:55 is the one the Quran most often uses for God taking souls at death (it is also used of sleep), and ClearQuran translates it “I am terminating your life.” Christians agree that Jesus died. The Quran even has him speak of “the day I die, and the day I shall be raised alive” (Quran 19:33). Where we differ is when and how. Nothing in the Quran says plainly that he was nailed to a cross and survived it, and it never names Kashmir (Ahmad found Kashmir in the “high ground” where God sheltered Jesus and his mother). Those readings are no older than the nineteenth century. And the Quran was recited six hundred years after the event, so what actually happened has to be settled by the evidence from the time.',
       keyPoints: ['Agree that the Quran’s wording points to Jesus dying.', 'The swoon and the journey to Kashmir are not in the Quran.', 'What happened is a question of history, and the early evidence is unanimous.'],
       references: ['Quran 3:55', 'Quran 5:117', 'Quran 19:33', 'Quran 4:157-158'],
       followUps: [
@@ -487,7 +487,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q22',
-      question: 'How do Ahmadis read “Allah raised him to Himself” in Quran 4:157-158?',
+      question: 'How do Ahmadis read “Allah took him up unto Himself” in Quran 4:157-158?',
       options: [
         'God lifted him bodily into the sky, still alive',
         'God honored him, rather than lifting him bodily',
@@ -499,7 +499,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q23',
-      question: 'How do Ahmadis take “I will take you” in Quran 3:55?',
+      question: 'Pickthall translates God’s words to Jesus in Quran 3:55 as “I am gathering thee.” How do Ahmadis take them?',
       options: [
         'As “I will lift you up alive into heaven”',
         'As “I will cause you to die” at a later time',
@@ -783,7 +783,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'That the Quran tells its readers to set the earlier Scripture aside completely',
       ],
       answer: 1,
-      explanation: 'The theory is not drawn from the Gospels or history but from one reading of the Quran. The Quran itself says to “ask those who have been reading the Scripture before you” (Quran 10:94).',
+      explanation: 'The theory is not drawn from the Gospels or history but from one reading of the Quran. The Quran itself says to “question those who read the Scripture before thee” (Quran 10:94).',
     },
     {
       id: 'ahj-q47',

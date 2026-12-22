@@ -98,7 +98,7 @@ export const sharingTheGospel: Topic = {
       followUps: [
         {
           reply: 'It is arrogant to say that only your way is right.',
-          answer: 'Islam says the same of itself: “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85). So we agree that not every way can be right. The only question is which claim is true, and that is worth examining together.',
+          answer: 'Islam says the same of itself: “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). Some translate the word there as surrender to God, but Muslims have usually understood it of their own religion. So we agree that not every way can be right. The only question is which claim is true, and that is worth examining together.',
           followUps: [
             {
               reply: 'But we honor Jesus too. We believe in his virgin birth and his miracles, and that he is the Messiah. Muslims love Jesus more than many Christians do.',
@@ -113,7 +113,7 @@ export const sharingTheGospel: Topic = {
           ],
         },
         {
-          reply: 'The Quran says, “For you is your religion, and for me is my religion” (Quran 109:6). Let us leave it there.',
+          reply: 'The Quran says, “Unto you your religion, and unto me my religion” (Quran 109:6). Let us leave it there.',
           answer: 'If you want to leave it there, I will, and nothing changes between us. I would never want you to feel pushed. I speak about Jesus because I care what happens to you, as you would warn me if you thought I was in danger. If you ever want to read a Gospel together, or just to ask a question, I am here.',
         },
       ],
@@ -698,7 +698,7 @@ export const sharingTheGospel: Topic = {
     },
     {
       id: 'sg-q46',
-      question: 'A friend quotes Quran 109:6, “For you is your religion, and for me is my religion,” and wants to stop. What does the lesson do?',
+      question: 'A friend quotes Quran 109:6, “Unto you your religion, and unto me my religion,” and wants to stop. What does the lesson do?',
       options: [
         'Leaves it there, and nothing changes between you',
         'Keeps pressing, since the truth is at stake',

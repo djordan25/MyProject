@@ -75,7 +75,7 @@ export const noiOverview: Topic = {
       heading: 'Outside Islam, and what that means for conversation',
       keyLine: 'Sunni and Shia Muslims regard the Nation’s teachings as outside Islam, so meet its members in the Bible, which they often know well.',
       body: [
-        'Sunni and Shia Muslims regard these teachings as outside Islam, for reasons that lie on the surface of the Quran. It says of Allah, “There is nothing like unto Him” (Quran 42:11), that “He neither begets nor is born” (Quran 112:3), and that he is “the Ever-Living who does not die” (Quran 25:58). To associate anything with Allah, which is how Muslims regard calling a man God, is the sin the Quran says he does not forgive (Quran 4:48). It calls Muhammad the “last of the prophets” (Quran 33:40), and the hadith have him say, “There will be no prophet after me” (Sahih al-Bukhari 3455). It teaches a bodily resurrection in which Allah reassembles the bones (Quran 75:3-4). And it treats the variety of human colors as one of God’s signs (Quran 30:22), with no hint of a devil race.',
+        'Sunni and Shia Muslims regard these teachings as outside Islam, for reasons that lie on the surface of the Quran. It says of Allah, “There is nothing like Him” (Quran 42:11), that “He begetteth not nor was begotten” (Quran 112:3), so he is nobody’s father and nobody’s son, and that he is “the Living One Who dieth not” (Quran 25:58). To associate anything with Allah, which is how Muslims regard calling a man God, is the sin the Quran says he does not forgive (Quran 4:48). It calls Muhammad the “Seal of the Prophets” (Quran 33:40), which most Muslims take to mean the last of them, and in the hadith he says that no prophet comes after him (Sahih al-Bukhari 3455). It teaches a bodily resurrection in which Allah reassembles the bones (Quran 75:3-4). And it treats the variety of human colors as one of God’s signs (Quran 30:22), with no hint of a devil race.',
         'Elijah Muhammad knew this. He wrote that “the Orthodox Muslims will have to bow to the choice of Allah,” and that Allah would bring about “a new Islam.” Malcolm X wrote that the story of Yakub “infuriated the Muslims of the East.” Two of the men closest to Elijah Muhammad, his best-known minister and his own son, both left his doctrine for the Islam of the Quran.',
         'For a Christian this changes the conversation. Most of the main Islam track argues from what Sunni Muslims hold: that the hadith in Bukhari and Muslim are reliable, that Muhammad of Arabia is the final prophet and the model for all time, that the Quran is perfectly preserved. A member of the Nation may hold none of these in the usual sense. His authority is the teaching of Elijah Muhammad, and now of Louis Farrakhan. Quoting Bukhari to him is like quoting it to a man who has never heard of it.',
         'What he does know, often very well, is the Bible. The Nation’s ministers preach from it constantly. So that is where to meet him: on who God is, on whether evil belongs to one race, on what resurrection means, and on who Jesus is. First ask what he himself believes. Some who sell The Final Call hold every word of Elijah Muhammad’s teaching. Others value the discipline and the pride and have hardly thought about Yakub. Find out before you answer. The next lesson, Answering the Nation of Islam, takes up the arguments.',
@@ -89,10 +89,10 @@ export const noiOverview: Topic = {
       objection:
         'We are Muslims. We believe in Allah, we read the Holy Quran, we pray, we fast and our people go to Mecca. Who are you, a Christian, to tell us we are not real Muslims?',
       response:
-        'It isn’t my place to rule on that, and I’m not trying to take your name from you. I only notice what each side says in its own words. The Muslim Program says that Allah appeared in the person of Master Fard Muhammad in 1930. The Quran says of Allah, “There is nothing like unto Him” (Quran 42:11), that “He neither begets nor is born” (Quran 112:3), and that Muhammad is the “last of the prophets” (Quran 33:40). Malcolm X and Elijah Muhammad’s own son Warith Deen Mohammed both left the Nation’s teaching for the Islam of those verses. I would like to understand how you hold them together.',
+        'It isn’t my place to rule on that, and I’m not trying to take your name from you. I only notice what each side says in its own words. The Muslim Program says that Allah appeared in the person of Master Fard Muhammad in 1930. The Quran says of Allah, “There is nothing like Him” (Quran 42:11), that “He begetteth not nor was begotten” (Quran 112:3), and that Muhammad is the “Seal of the Prophets” (Quran 33:40). Malcolm X and Elijah Muhammad’s own son Warith Deen Mohammed both left the Nation’s teaching for the Islam of those verses. I would like to understand how you hold them together.',
       keyPoints: [
         'Do not argue about the name. Compare the Nation’s own statement of belief with the Quran.',
-        'God in the person of a man, and a messenger after Muhammad, contradict Quran 42:11, 112:3 and 33:40.',
+        'God in the person of a man, and a messenger after Muhammad, contradict Quran 42:11, 112:3 and 33:40 as Muslims read them.',
         'Malcolm X and Warith Deen Mohammed both left the doctrine for Sunni Islam.',
       ],
       references: ['Quran 42:11', 'Quran 112:3', 'Quran 33:40', 'Quran 5:3', 'Acts 17:11', 'John 1:14', '1 Corinthians 15:3-8'],
@@ -101,7 +101,7 @@ export const noiOverview: Topic = {
           reply:
             'That is the old Islam of the Arabs. The Messenger taught that Allah is bringing a new Islam, and that the orthodox will have to bow to Allah’s choice. No Arab came looking for us in the wilderness of North America. Master Fard did.',
           answer:
-            'Elijah Muhammad did write that, and Malcolm X told the Muslims in Mecca that their neglect of black Americans was their own fault. But a new Islam with God in a new person and a new messenger is a different religion under the same name. The Quran says the religion was finished in Muhammad’s day: “This day I have perfected for you your religion” (Quran 5:3). If the Quran is right, there is no room for a later Islam, and if the Messenger was right, the Quran was wrong about itself.',
+            'Elijah Muhammad did write that, and Malcolm X told the Muslims in Mecca that their neglect of black Americans was their own fault. But a new Islam with God in a new person and a new messenger is a different religion under the same name. The Quran says the religion was finished in Muhammad’s day: “This day have I perfected your religion for you” (Quran 5:3). If the Quran is right, there is no room for a later Islam, and if the Messenger was right, the Quran was wrong about itself.',
           followUps: [
             {
               reply:
@@ -512,7 +512,7 @@ export const noiOverview: Topic = {
         'Quran 25:58',
       ],
       answer: 2,
-      explanation: 'Quran 33:40 calls Muhammad the last of the prophets. See also Sahih al-Bukhari 3455.',
+      explanation: 'Quran 33:40 calls Muhammad the “Seal of the Prophets,” which they take to mean the last. See also Sahih al-Bukhari 3455.',
     },
     {
       id: 'noi-q15',

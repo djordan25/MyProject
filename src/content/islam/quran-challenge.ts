@@ -10,7 +10,7 @@ export const quranChallenge: Topic = {
       heading: 'The challenge',
       keyLine: 'Many Muslims see the Quran’s inimitability (i’jaz), above all its eloquence, as the miracle proving Islam.',
       body: [
-        'The Quran challenges doubters: “produce a surah the like thereof” (Quran 2:23); “bring forth a surah like it” (Quran 10:38); even if mankind and jinn joined together, they could not produce its like (Quran 17:88). Many Muslims see the Quran’s inimitability (i’jaz), above all its eloquence, as the miracle proving Islam.',
+        'The Quran challenges doubters: “produce a surah of the like thereof” (Quran 2:23); “bring a surah like unto it” (Quran 10:38); even if mankind and jinn joined together, they could not produce its like (Quran 17:88). Many Muslims see the Quran’s inimitability (i’jaz), above all its eloquence, as the miracle proving Islam.',
       ],
       references: ['Quran 2:23-24', 'Quran 10:38', 'Quran 17:88'],
     },
@@ -21,7 +21,7 @@ export const quranChallenge: Topic = {
         'No criteria: what counts as “like it”? Rhyme? Length? Rhetoric? Without objective criteria, the challenge can never be met, because the judge — a believing Muslim — decides. A test that cannot fail is not a test.',
         'Uniqueness is not divinity: every great author is unique. No one can produce another Shakespeare play “like it.” That shows genius, not revelation.',
         'Eloquence is not truth: a beautifully written statement can still be false. The real test is whether the Quran’s claims are true — about Jesus, about the Bible, about history.',
-        'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and some verses were lost (see Quran Preservation). Which form is the inimitable one?',
+        'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and they describe verses once recited that are no longer in the text (see Uthman’s Burning and the Lost Verses). Which form is the inimitable one?',
       ],
       references: ['Sahih al-Bukhari 4992'],
     },
@@ -29,17 +29,17 @@ export const quranChallenge: Topic = {
       heading: 'The “no contradictions” claim',
       keyLine: 'The Quran claims to have no contradiction yet has later verses replacing earlier ones, which Muslim scholars say is not contradiction.',
       body: [
-        'Quran 4:82 says that if it were from other than Allah, “they would have found within it much contradiction.” But the Quran contains abrogation — later verses replacing earlier ones (Quran 2:106; 16:101). When opponents noticed verses changing, they called Muhammad an inventor (Quran 16:101). Muslim scholars reply that abrogation replaces one ruling with another, each right for its time, and is not contradiction.',
+        'Quran 4:82 says that if it were from other than Allah, “they would have found therein much incongruity,” that is, contradiction. ClearQuran has “much discrepancy.” But the Quran contains abrogation — later verses replacing earlier ones (Quran 2:106; 16:101). When opponents noticed verses changing, they accused Muhammad of making it up (Quran 16:101). Muslim scholars reply that abrogation replaces one ruling with another, each right for its time, and is not contradiction.',
         'The Quran’s own internal tension on the earlier scriptures — affirming them (Quran 5:47) while contradicting them — is a further example (see The Islamic Dilemma).',
       ],
       references: ['Quran 4:82', 'Quran 2:106', 'Quran 16:101', 'Quran 5:47'],
     },
     {
       heading: 'The prophecy of the Byzantines (Quran 30:2-4)',
-      keyLine: 'The Quran’s prediction of a Byzantine recovery was unclear to its first hearers and is too general to require God.',
+      keyLine: 'The Quran’s prediction of a Byzantine recovery gave only a loose range of years and is too general to require God.',
       body: [
-        '“The Byzantines have been defeated in the nearest land. But they, after their defeat, will overcome within three to nine years” (Quran 30:2-4). Muslims point to Byzantium’s later victory over Persia as fulfillment.',
-        'The hadith show how unclear the prediction was to those who first heard it. Abu Bakr wagered with the Meccans that the Romans would win. One report says he set the term at five years and another at six; the time passed with no Roman victory, and the Meccans collected their winnings before the Romans prevailed, in the seventh year by the second report (Jami at-Tirmidhi 3193; 3194). A prophecy whose first hearers could not tell when it would come true is hard to call precise.',
+        '“The Romans have been defeated, In the nearer land, and they, after their defeat will be victorious, Within ten years” (Quran 30:2-4). The Romans here are the Byzantines. The Arabic for the time is bid‘, a word usually explained as three to nine years; ClearQuran has “In a few years.” Muslims point to Byzantium’s later victory over Persia as fulfillment.',
+        'The hadith show how loose the timing was. Abu Bakr wagered with the Meccans that the Romans would win. In one report he set the term at five years, it ran out with no Roman victory, and Muhammad then asked why he had not set something under ten (Jami at-Tirmidhi 3193). In another, the Meccans themselves said the word means three to nine years and asked for a middle figure. Both sides settled on six. The six ran out, the Meccans took the stake, and Rome won in the seventh year (Jami at-Tirmidhi 3194). Be fair: the seventh year falls inside three to nine, and that report says many people became Muslims then. But the two reports tell the wager differently, and a range that wide is hard to call precise.',
         'This is a general prediction about an ongoing war between two superpowers that had traded victories for centuries. Predicting that one side would recover is not the kind of specific, unlikely prophecy that requires God.',
         'Compare biblical prophecy: specific details given centuries in advance — the Messiah’s birthplace (Micah 5:2), his pierced hands and feet and divided garments (Psalm 22:16-18), his death for sins and burial with the rich (Isaiah 53:5-9).',
       ],
@@ -50,19 +50,19 @@ export const quranChallenge: Topic = {
     {
       id: 'qc-1',
       followUps: [
-        { reply: 'You can’t judge the Quran because you don’t know Arabic.', answer: 'Then the proof only works for Arabic speakers, yet Muhammad is told to say, “O mankind, indeed I am the Messenger of Allah to you all” (Quran 7:158). A miracle most of the world must take on someone else’s word is a weak proof. What the Quran says about Jesus can be tested by anyone.',
+        { reply: 'You can’t judge the Quran because you don’t know Arabic.', answer: 'Then the proof only works for Arabic speakers, yet Muhammad is told to say, “O mankind! Lo! I am the messenger of Allah to you all” (Quran 7:158). A miracle most of the world must take on someone else’s word is a weak proof. What the Quran says about Jesus can be tested by anyone.',
           followUps: [
             {
               reply: 'I am not asking you to judge. The Arabs of Mecca were masters of the language and his sworn enemies. One short surah would have ended his mission. They chose years of war instead, because they knew they could not do it.',
-              answer: 'The Quran itself records that some of them said they could: “We have heard. If we willed, we could say [something] like this” (Quran 8:31). Ibn Ishaq names one, al-Nadr ibn al-Harith, who told Persian tales after Muhammad’s sermons and said Muhammad could not tell a better story than he could. He was captured at Badr and put to death. What rivals such as Musaylima composed reaches us only through Muslim writers who quoted them to mock them. When the challengers are dead and the record is kept by the winners, silence proves little.',
+              answer: 'The Quran itself records that some of them said they could: “We have heard. If we wish we can speak the like of this” (Quran 8:31). Ibn Ishaq names one, al-Nadr ibn al-Harith, who told Persian tales after Muhammad’s sermons and said Muhammad could not tell a better story than he could. He was captured at Badr and put to death. What rivals such as Musaylima composed reaches us only through Muslim writers who quoted them to mock them. When the challengers are dead and the record is kept by the winners, silence proves little.',
               followUps: [
                 {
                   reply: 'Even his enemies admitted its power. Hardened poets were overcome when they heard it, and Western scholars of Arabic praise its style to this day.',
-                  answer: 'I accept that it moved people and still does. But being moved is not evidence that the speaker is God. Muhammad himself said, “Some eloquent speech is as effective as magic” (Sahih al-Bukhari 5767). And Muslims have not always agreed on what exactly cannot be imitated. The early Mu‘tazilite theologian al-Nazzam taught that the Arabs could have matched it, and that God turned them away from trying. Most later scholars rejected his view, but if a Muslim theologian could hold it, the miracle is not plain on the face of the text.',
+                  answer: 'I accept that it moved people and still does. But being moved is not evidence that the speaker is God. Muhammad himself said that some eloquence is a kind of magic (Sahih al-Bukhari 5767). And Muslims have not always agreed on what exactly cannot be imitated. The early Mu‘tazilite theologian al-Nazzam taught that the Arabs could have matched it, and that God turned them away from trying. Most later scholars rejected his view, but if a Muslim theologian could hold it, the miracle is not plain on the face of the text.',
                   followUps: [
                     {
                       reply: 'Then stop arguing and try. Produce three lines to match the shortest surah.',
-                      answer: 'Tell me first what would count and who will judge. If I match the rhyme you will say the meaning is thin, and if I match the meaning you will say I copied. Every attempt from Musaylima’s day to ours has been dismissed, because the judge already believes it cannot be done. Yet by one sound hadith a human sentence did match: Umar says he gave a warning to the Prophet’s wives, and then “this verse (the same as I had said) was revealed” (Sahih al-Bukhari 402). If Umar’s words can stand in the Quran, the gap between human speech and the Quran is not what the challenge claims.',
+                      answer: 'Tell me first what would count and who will judge. If I match the rhyme you will say the meaning is thin, and if I match the meaning you will say I copied. Every attempt from Musaylima’s day to ours has been dismissed, because the judge already believes it cannot be done. Yet by one sound hadith a human sentence did match: Umar says he warned the Prophet’s wives that if he divorced them, his Lord might give him better wives instead, and that the verse then came down (Sahih al-Bukhari 402). His sentence is almost word for word the opening of Surah 66, verse 5. Muslims see that as an honor God gave Umar. But if Umar’s words can stand in the Quran, the gap between human speech and the Quran is not what the challenge claims.',
                     },
                   ],
                 },
@@ -72,7 +72,7 @@ export const quranChallenge: Topic = {
         },
         {
           reply: 'A play by Shakespeare can be imitated, and scholars argue over which lines are his. Nobody has ever been unable to tell the Quran from other speech.',
-          answer: 'The hadith say otherwise. Ibn Mas‘ud was one of the foremost reciters among the companions, and he held that the last two surahs were not part of the Quran. Ubayy had to settle the matter by appeal to what the Prophet told him, not by their style (Sahih al-Bukhari 4977). If a leading companion could not tell by ear whether two surahs were Quran, the difference is not as self-evident as the challenge needs it to be.',
+          answer: 'The hadith say otherwise. Ibn Mas‘ud was one of the foremost reciters among the companions, and he is reported to have held that the last two surahs were not part of the Quran. That is how Sahih al-Bukhari 4977 is usually understood, though the report does not spell out his words. When Ubayy was asked about it, he answered from what the Prophet had told him, not from their style. If a leading companion could not tell by ear whether two surahs were Quran, the difference is not as self-evident as the challenge needs it to be.',
         },
       ],
       objection: 'No one in 1,400 years has met the Quran’s challenge.',
@@ -92,7 +92,7 @@ export const quranChallenge: Topic = {
               followUps: [
                 {
                   reply: 'Joseph Smith could read, and he had the English Bible to imitate. Muhammad could not read at all. The Quran calls him the unlettered prophet.',
-                  answer: 'Reading is not how the material reached him, as his critics said at the time (Quran 16:103). And “unlettered” may not mean what you think. The Quran uses the same word for the Arabs as a people, those who had not been given a scripture, in contrast to those who had (Quran 62:2; 3:20). Many scholars take the title to mean the prophet from a people without a scripture. Whichever it means, a man does not need letters to compose and recite. The poets of Arabia showed that.',
+                  answer: 'Reading is not how the material reached him, as his critics said at the time (Quran 16:103). And the Arabic word, ummi, may not mean what you think. Pickthall translates “the Prophet who can neither read nor write,” and ClearQuran “the Unlettered Prophet” (Quran 7:157). One verse does use the word for people who know the Scripture only by hearsay (Quran 2:78), which fits your reading. But the Quran also uses it for the Arabs as a people, and sets them beside those who had been given a scripture (Quran 62:2; 3:20). Many scholars take the title to mean the prophet from a people without a scripture. Whichever it means, a man does not need letters to compose and recite. The poets of Arabia showed that.',
                 },
               ],
             },
@@ -100,7 +100,7 @@ export const quranChallenge: Topic = {
         },
         {
           reply: 'He had no reason to invent it. He was known as the Trustworthy, he was offered wealth and power to stop, and he bore years of persecution instead.',
-          answer: 'I am not accusing him of a calculated fraud. A man can be sincere and mistaken. By the hadith’s own account his first reaction to the experience in the cave was fear, and he said, “I fear that something may happen to me” (Sahih al-Bukhari 3). Many founders of religions have suffered for what they taught, which shows that they believed it. Whether it is true has to be tested another way: by whether it agrees with what God had already revealed (Galatians 1:8).',
+          answer: 'I am not accusing him of a calculated fraud. A man can be sincere and mistaken. By the hadith’s own account his first reaction to the experience in the cave was fear, and he told his wife Khadija that he had been afraid for himself (Sahih al-Bukhari 3). Many founders of religions have suffered for what they taught, which shows that they believed it. Whether it is true has to be tested another way: by whether it agrees with what God had already revealed (Galatians 1:8).',
           followUps: [
             {
               reply: 'Your own argument for Jesus uses the same reasoning. You say the apostles would not have died for a lie.',
@@ -118,15 +118,15 @@ export const quranChallenge: Topic = {
     {
       id: 'qc-3',
       followUps: [
-        { reply: 'No one could have guessed it. Persia had crushed the Byzantines.', answer: 'The verse gives itself a wide window, “within three to nine years” (Quran 30:4), for one of two empires that had been trading victories for generations to win the next round. That is a forecast, not a miracle. Compare a prophecy that names the town where the Messiah would be born, about seven centuries ahead (Micah 5:2).',
+        { reply: 'No one could have guessed it. Persia had crushed the Byzantines.', answer: 'The verse gives itself a wide window, “Within ten years” (Quran 30:4), or three to nine as the Arabic word is usually explained, for one of two empires that had been trading victories for generations to win the next round. That is a forecast, not a miracle. Compare a prophecy that names the town where the Messiah would be born, about seven centuries ahead (Micah 5:2).',
           followUps: [
             {
               reply: 'It was not an even contest. Persia had taken Jerusalem and was overrunning the empire. Even Gibbon wrote that no prophecy could have been more distant from its accomplishment.',
-              answer: 'Gibbon’s sentence begins, “At the time when this prediction is said to have been delivered.” The dating rests on later tradition, and the tradition is not of one mind: one report graded sound says these verses were revealed on the day of Badr, when the Romans had already won (Jami at-Tirmidhi 3192). Grant the usual dating, and the numbers are still loose. Jerusalem fell in 614, and Heraclius did not break Persia until the battle of Nineveh at the end of 627. That is thirteen years, not three to nine.',
+              answer: 'Gibbon’s sentence begins, “At the time when this prediction is said to have been delivered.” The dating rests on later tradition, and the tradition is not of one mind. One report has the passage come down on the day of Badr, after a Roman victory (Jami at-Tirmidhi 3192). It rests on an unusual reading, “the Romans have conquered,” so I will not lean on it. Grant the usual dating, and the numbers are still loose. Jerusalem fell in 614, and Heraclius did not break Persia until the battle of Nineveh at the end of 627. That is thirteen years, not three to nine.',
               followUps: [
                 {
                   reply: 'Count from the right points. Heraclius began winning in 622, and the tide had turned by 624, the year of Badr, when the believers rejoiced as the verse says.',
-                  answer: 'That is my difficulty. To make it fit, you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterward is not precise. The first hearers could not make it fit either. Abu Bakr set his wager at five or six years, the time ran out with no Roman victory, and Muhammad then told him the word could mean anything from three to nine (Jami at-Tirmidhi 3191; 3193; 3194).',
+                  answer: 'That is my difficulty. To make it fit, you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterward is not precise. The reports of Abu Bakr’s wager show the same looseness. In one he set five years, and only when they ran out did Muhammad say it should have been something under ten (Jami at-Tirmidhi 3193). In another both sides knew the word meant three to nine and settled on six, and Rome won in the seventh year (Jami at-Tirmidhi 3194). I grant that the seventh year fits the word. But neither report names the victory that counted, except that a later narrator had heard it was at the time of Badr.',
                 },
               ],
             },
@@ -153,7 +153,7 @@ export const quranChallenge: Topic = {
   quiz: [
     {
       id: 'qc-q1',
-      question: 'Which verse claims mankind and jinn together could not produce the like of the Quran?',
+      question: 'Which verse says that mankind and jinn together could never match the Quran?',
       options: [
         'Quran 16:103',
         'Quran 8:31',
@@ -221,7 +221,7 @@ export const quranChallenge: Topic = {
         'That they were too obscure for anyone to follow',
       ],
       answer: 0,
-      explanation: '“We have heard. If we willed, we could say [something] like this” (Quran 8:31). The first hearers were not all convinced the challenge was unanswerable.',
+      explanation: '“We have heard. If we wish we can speak the like of this” (Quran 8:31). The first hearers were not all convinced the challenge was unanswerable.',
     },
     {
       id: 'qc-q7',
@@ -240,12 +240,12 @@ export const quranChallenge: Topic = {
       question: 'What does Quran 4:82 offer as a test of the Quran’s origin?',
       options: [
         'If it were not from Allah, no one could produce a surah like it',
-        'If it were not from Allah, it would contain much contradiction',
+        'If it were not from Allah, readers would find contradictions in it',
         'If it were not from Allah, its enemies would have matched it',
         'If it were not from Allah, it would not have been preserved',
       ],
       answer: 1,
-      explanation: 'Yet the Quran itself speaks of verses replaced by other verses (Quran 2:106; 16:101).',
+      explanation: 'The words are “much incongruity” in Pickthall and “much discrepancy” in ClearQuran. Yet the Quran itself speaks of verses replaced by other verses (Quran 2:106; 16:101).',
     },
     {
       id: 'qc-q9',
@@ -254,10 +254,10 @@ export const quranChallenge: Topic = {
         'Exactly seven years',
         'Within one generation',
         'Within five or six years of the defeat',
-        'Within three to nine years',
+        'A few years, usually explained as three to nine',
       ],
       answer: 3,
-      explanation: 'A wide window, in a war between two empires that had traded victories for generations.',
+      explanation: 'The Arabic word is bid‘. Pickthall has “Within ten years” and ClearQuran “In a few years.” That is a wide window, in a war between two empires that had traded victories for generations.',
     },
     {
       id: 'qc-q10',
@@ -269,7 +269,7 @@ export const quranChallenge: Topic = {
         'The Meccans refused to take the bet',
       ],
       answer: 2,
-      explanation: 'He set five years in one report and six in another. A prophecy whose first hearers could not tell when it was due is hard to call precise.',
+      explanation: 'The term was five years in one report and six in the other. In the second, Rome won in the seventh year, which is inside the usual three to nine.',
     },
     {
       id: 'qc-q11',
@@ -302,14 +302,14 @@ export const quranChallenge: Topic = {
         'That the Prophet rebuked him for speaking first',
         'That he later wrote the same words into the Quran with his own hand',
         'That the verse came first and he only repeated it',
-        'That a verse was revealed in the same words he had used',
+        'That a verse matching his warning was then revealed',
       ],
       answer: 3,
-      explanation: 'He says “this verse (the same as I had said) was revealed” (Sahih al-Bukhari 402). By this sound hadith a human sentence did match the Quran.',
+      explanation: 'His sentence is almost word for word the opening of Surah 66, verse 5. By this sound hadith (Sahih al-Bukhari 402) a human sentence did match the Quran.',
     },
     {
       id: 'qc-q14',
-      question: 'What did Ibn Mas‘ud hold about the last two surahs, according to Sahih al-Bukhari 4977?',
+      question: 'What did Ibn Mas‘ud hold about the last two surahs, as Sahih al-Bukhari 4977 is usually understood?',
       options: [
         'That they were the oldest surahs',
         'That they should be recited in every prayer',
@@ -317,7 +317,7 @@ export const quranChallenge: Topic = {
         'That they were written by Ubayy',
       ],
       answer: 2,
-      explanation: 'A leading reciter among the companions could not tell by style alone, and the question was settled by appeal to what the Prophet had said.',
+      explanation: 'The report does not spell out his words. But the answer given to him rests on what the Prophet had said, not on the style of the surahs.',
     },
     {
       id: 'qc-q15',
@@ -341,19 +341,19 @@ export const quranChallenge: Topic = {
         'It proves the challenge was met by seven of the companions',
       ],
       answer: 1,
-      explanation: 'The hadith show that recitation differed in seven modes (Sahih al-Bukhari 4992), and some verses were lost. So which form is the inimitable one?',
+      explanation: 'The hadith show that recitation differed in seven modes (Sahih al-Bukhari 4992), and that some verses once recited are no longer in the text. So which form is the inimitable one?',
     },
     {
       id: 'qc-q17',
       question: 'What does Quran 2:23 challenge doubters to do?',
       options: [
-        'Produce a surah the like thereof',
+        'Produce a single surah like it',
         'Produce a book of law like it',
-        'Find much contradiction within it',
+        'Find a contradiction within it',
         'Recite it in seven different ways',
       ],
       answer: 0,
-      explanation: 'The Quran challenges doubters: “produce a surah the like thereof” (Quran 2:23).',
+      explanation: 'The Quran challenges doubters: “produce a surah of the like thereof” (Quran 2:23).',
     },
     {
       id: 'qc-q18',
@@ -407,13 +407,13 @@ export const quranChallenge: Topic = {
       id: 'qc-q22',
       question: 'Besides the seven modes of recitation, what else does the lesson say the hadith show?',
       options: [
-        'That some verses were lost',
+        'That some verses once recited are now missing',
         'That the modes were all identical in wording',
         'That it was first composed in Syriac',
         'That no verse was ever replaced',
       ],
       answer: 0,
-      explanation: 'The hadith show recitation differed in seven modes, and some verses were lost. So which form is the inimitable one?',
+      explanation: 'The hadith show recitation differed in seven modes, and that some verses once recited are no longer in the text. So which form is the inimitable one?',
     },
     {
       id: 'qc-q23',
@@ -429,15 +429,15 @@ export const quranChallenge: Topic = {
     },
     {
       id: 'qc-q24',
-      question: 'According to Quran 16:101, what did opponents call Muhammad when they noticed verses changing?',
+      question: 'According to Quran 16:101, what did opponents accuse Muhammad of when they noticed verses changing?',
       options: [
-        'A teller of Persian tales',
-        'A reciter of old poems',
-        'An inventor',
-        'A mere copyist',
+        'Telling Persian tales',
+        'Reciting old poems',
+        'Making it up',
+        'Copying other books',
       ],
       answer: 2,
-      explanation: 'When opponents noticed verses changing, they called Muhammad an inventor (Quran 16:101).',
+      explanation: 'Pickthall’s wording is “thou art but inventing” (Quran 16:101). Muslim scholars reply that each ruling was right for its time.',
     },
     {
       id: 'qc-q25',
@@ -473,19 +473,19 @@ export const quranChallenge: Topic = {
         'In the seventh year',
       ],
       answer: 3,
-      explanation: 'One report says he set the term at five years and another at six. The Meccans collected their winnings before the Romans prevailed, in the seventh year by the second report.',
+      explanation: 'The Meccans had already taken the stake when the six years ran out. The seventh year does fall inside the usual three to nine, and the lesson grants that.',
     },
     {
       id: 'qc-q28',
       question: 'What does the lesson conclude from the story of Abu Bakr’s wager?',
       options: [
         'The prophecy came true well within the term that Abu Bakr set',
-        'The first hearers could not tell when it would come true',
+        'The range of years was too loose to be called precise',
         'The Meccans would not accept it as a fair wager',
         'The prophecy was fulfilled in its very first year',
       ],
       answer: 1,
-      explanation: 'The hadith show how unclear the prediction was to those who first heard it. A prophecy whose first hearers could not tell when it would come true is hard to call precise.',
+      explanation: 'The lesson grants that a win in the seventh year falls inside three to nine. But the two reports tell the wager differently, and a range that wide is hard to call precise.',
     },
     {
       id: 'qc-q29',
@@ -539,13 +539,13 @@ export const quranChallenge: Topic = {
       id: 'qc-q33',
       question: 'According to Sahih al-Bukhari 5767, what did Muhammad say about eloquent speech?',
       options: [
-        'Some eloquent speech is as effective as magic',
+        'Some eloquent speech is a kind of magic',
         'All eloquent speech comes in the end from God',
         'Eloquence belongs to the Quran and to no other',
         'Eloquent speech is the sure mark of a poet',
       ],
       answer: 0,
-      explanation: 'Muhammad himself said, “Some eloquent speech is as effective as magic” (Sahih al-Bukhari 5767). Being moved is not evidence that the speaker is God.',
+      explanation: 'He said it when people marveled at the way two visitors from the east spoke. Being moved is not evidence that the speaker is God.',
     },
     {
       id: 'qc-q34',
@@ -629,7 +629,7 @@ export const quranChallenge: Topic = {
         'The prophet sent to all of mankind at once',
       ],
       answer: 1,
-      explanation: 'The Quran uses the same word for the Arabs as a people who had not been given a scripture. Many scholars take the title to mean the prophet from a people without a scripture.',
+      explanation: 'The Arabic word is ummi. The Quran uses it for the Arabs as a people, beside those who had been given a scripture (Quran 62:2; 3:20). Many scholars take the title to mean the prophet from a people without a scripture.',
     },
     {
       id: 'qc-q41',
@@ -637,11 +637,11 @@ export const quranChallenge: Topic = {
       options: [
         'Joy that God had at last spoken to him there',
         'Certainty that he had seen an angel',
-        'Fear that something might happen to him',
+        'Fear for himself, which he told his wife',
         'Anger at the idol-worship of Mecca',
       ],
       answer: 2,
-      explanation: 'His first reaction was fear: “I fear that something may happen to me” (Sahih al-Bukhari 3). A man can be sincere and mistaken.',
+      explanation: 'He told Khadija that he had been afraid for himself (Sahih al-Bukhari 3). A man can be sincere and mistaken.',
     },
     {
       id: 'qc-q42',
@@ -665,7 +665,7 @@ export const quranChallenge: Topic = {
         'Gibbon showed they were revealed before 614',
       ],
       answer: 1,
-      explanation: 'The dating rests on later tradition, and one report graded sound says the verses were revealed on the day of Badr, when the Romans had already won.',
+      explanation: 'The dating rests on later tradition, and one report places the passage on the day of Badr, after a Roman victory (Jami at-Tirmidhi 3192). That report has an unusual reading, “the Romans have conquered,” so the lesson does not lean on it.',
     },
     {
       id: 'qc-q44',

@@ -39,7 +39,7 @@ export const archaeologyIslam: Topic = {
       body: [
         'The Dome of the Rock stands on the Temple Mount in Jerusalem. Its mosaic inscription, about 240 meters long, gives the date 72 of the Muslim era, which is AD 691–2. It is the oldest dated monument of Islam, and it holds the oldest securely dated passages that also appear in the Quran.',
         'Much of the inscription is addressed to Christians. It says that the Messiah, Jesus son of Mary, was only a messenger of God. It tells the People of the Book not to say “three.” And it says that God is far above having a son (compare Quran 4:171; 19:35). In a city full of churches, Islam’s first great monument declares that Jesus is not the Son of God.',
-        'The wording is close to the Quran but not always identical. In the Quran Jesus says “peace is on me the day I was born” (Quran 19:33). The Dome has “peace be upon him the day he was born,” which is the form the Quran uses of John the Baptist (Quran 19:15), here applied to Jesus. Some scholars see in such differences a text that was not yet fixed. Others, such as Estelle Whelan, argue that the builders were adapting a text they already knew, as a preacher does. Either way, these parts of the Quran existed by 691–2.',
+        'The wording is close to the Quran but not always identical. In the Quran Jesus says “Peace on me the day I was born” (Quran 19:33). The Dome has “peace be upon him the day he was born,” which is the form the Quran uses of John the Baptist (Quran 19:15), here applied to Jesus. Some scholars see in such differences a text that was not yet fixed. Others, such as Estelle Whelan, argue that the builders were adapting a text they already knew, as a preacher does. Either way, these parts of the Quran existed by 691–2.',
       ],
       references: ['Quran 4:171', 'Quran 19:33'],
     },
@@ -47,9 +47,9 @@ export const archaeologyIslam: Topic = {
       heading: 'Mecca before Islam',
       keyLine: 'What the evidence does not support is the picture of Mecca as a great international market.',
       body: [
-        'Muslim tradition describes Mecca as an ancient sanctuary founded by Abraham and, in Muhammad’s day, a rich center of the caravan trade. The Quran speaks of the “Mother of Cities” (Quran 42:7), which Muslims take to be Mecca.',
+        'Muslim tradition describes Mecca as an ancient sanctuary founded by Abraham and, in Muhammad’s day, a rich center of the caravan trade. The Quran speaks of “the mother-town” (Quran 42:7), in Arabic umm al-qura, the mother of towns, which Muslims take to be Mecca.',
         'In 1987 Patricia Crone examined that picture in a book called Meccan Trade and the Rise of Islam. She argued that Mecca did not lie on the natural route of the incense trade, which had in any case declined long before; that what the Meccans traded, according to the Muslim sources themselves, was mostly leather, cloth and other humble goods; and that no Greek, Latin or Syriac writer mentions Mecca or its tribe, the Quraysh, before the conquests, although such writers took a close interest in Arabia. Not every historian agrees with her. Glen Bowersock, for one, thinks that Mecca’s trade was larger than she allowed. The geographer Ptolemy, in the second century, lists a place called Macoraba, which has usually been identified with Mecca, and by many historians still is. Crone rejected this, and a detailed study by Ian Morris in 2018 concluded that the case for it is weak and should be given up unless it can be better defended. A Syriac chronicle of about 660 knows of a sanctuary of Abraham in the desert but does not name the place. The earliest outside writer who certainly uses the name Mecca is a Latin chronicle composed in Spain about 741, though a Syriac apocalypse that many scholars date to the 690s may name it earlier, and Jacob of Edessa, who died in 708, names the Kaaba.',
-        'Crone later drew attention to the Quran’s own descriptions. The people it argues with are farmers. They grow grain, grapes, olives and pomegranates (Quran 6:136-141; 36:33-35). Of the ruins of Lot’s people it says, “you pass by them in the morning” and at night (Quran 37:137-138). Yet the Quran itself calls the valley of the sanctuary “an uncultivated valley” (Quran 14:37), and Mecca is about seven hundred miles from the Dead Sea, where tradition places Lot’s cities.',
+        'Crone later drew attention to the Quran’s own descriptions. The people it argues with are farmers. They grow grain, grapes, olives and pomegranates (Quran 6:136-141; 36:33-35). Of the ruins of Lot’s people it says, “you pass by them in the morning” and at night (Quran 37:137-138). Yet the Quran itself calls the valley of the sanctuary “an uncultivable valley” (Quran 14:37), and Mecca is about seven hundred miles from the Dead Sea, where tradition places Lot’s cities.',
         'There are answers. The town of Ta’if, in the hills not far from Mecca, is fertile. The Meccans traveled to trade, and the Quran mentions their winter and summer journeys (Quran 106:1-2). Silence in foreign writers proves little about a small town. Many historians still hold that the Quran began in western Arabia. What the evidence does not support is the picture of Mecca as a great international market. And the claim that Abraham founded its sanctuary rests on the Quran and later Muslim tradition alone.',
       ],
       references: ['Quran 42:7', 'Quran 14:37', 'Quran 37:137-138'],
@@ -70,7 +70,7 @@ export const archaeologyIslam: Topic = {
       heading: 'Abraha and the elephant',
       keyLine: 'Inscriptions confirm Abraha and a campaign to the north, but they do not confirm the attack on Mecca.',
       body: [
-        'Surah 105 asks whether the hearer has considered how God dealt with “the companions of the elephant” (Quran 105:1). Muslim tradition explains that Abraha, the Christian ruler of Yemen, marched on Mecca with an elephant to destroy the Kaaba, and that this happened in the year Muhammad was born, about 570.',
+        'Surah 105 asks whether the hearer has considered how God dealt with “the People of the Elephant” (Quran 105:1). Muslim tradition explains that Abraha, the Christian ruler of Yemen, marched on Mecca with an elephant to destroy the Kaaba, and that this happened in the year Muhammad was born, about 570.',
         'Abraha is a real figure. His inscriptions survive, among them a long one about repairs to the great dam at Marib. Another, at a well called Murayghan in south-west Arabia, records a campaign into central Arabia and is dated to the year that corresponds to AD 552. It does not mention Mecca, the Kaaba or an elephant. His dated inscriptions run to the end of the 550s, and historians put the end of his reign in the 560s.',
         'So the inscriptions confirm the man and a campaign to the north. They do not confirm the attack on Mecca. And if the campaign of 552 is what lies behind the story, the tradition that Muhammad was born in the year of the elephant cannot stand as it is, since he would then have died at about eighty and not at sixty-three. But Christian Robin, who published a second inscription from Murayghan, holds that the campaign of 552 was not the march on Mecca, and thinks a later one plausible though unrecorded.',
       ],
@@ -166,7 +166,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-4',
       objection: 'The Dome of the Rock carries verses of the Quran from the year 72. That proves the Quran was complete and unchanged from the beginning.',
       response:
-        'It proves something real, but less than that. The inscription is dated 691–2 and contains passages that match the Quran closely, so those passages existed by then. Together with the early manuscripts, it rules out a late date for the Quran. But the inscription is not a copy of the Quran. It joins passages from different surahs, and in places the wording differs. Where the Quran has Jesus say “peace is on me the day I was born” (Quran 19:33), the Dome has “peace be upon him the day he was born,” the form the Quran uses of John the Baptist (Quran 19:15). Scholars differ on whether that is free adaptation or a text not yet fixed. It cannot show that the whole Quran was complete, and still less that nothing had ever changed. And notice what the builders chose to write. Much of it is about Jesus: that he was only a messenger, that God has no son, that Christians must not say “three.” Islam’s first monument is an argument with the gospel.',
+        'It proves something real, but less than that. The inscription is dated 691–2 and contains passages that match the Quran closely, so those passages existed by then. Together with the early manuscripts, it rules out a late date for the Quran. But the inscription is not a copy of the Quran. It joins passages from different surahs, and in places the wording differs. Where the Quran has Jesus say “Peace on me the day I was born” (Quran 19:33), the Dome has “peace be upon him the day he was born,” the form the Quran uses of John the Baptist (Quran 19:15). Scholars differ on whether that is free adaptation or a text not yet fixed. It cannot show that the whole Quran was complete, and still less that nothing had ever changed. And notice what the builders chose to write. Much of it is about Jesus: that he was only a messenger, that God has no son, that Christians must not say “three.” Islam’s first monument is an argument with the gospel.',
       keyPoints: [
         'The Dome shows that parts of the Quran existed by 691–2.',
         'Its wording is close to the Quran but not identical.',
@@ -184,7 +184,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-5',
       objection: 'Archaeology confirms the Quran. It said that Pharaoh’s body would be preserved as a sign for later generations, and his mummy was found in the nineteenth century.',
       response:
-        'The verse says, “today We will save you in body that you may be to those who succeed you a sign” (Quran 10:92). It does not say that the body would be embalmed, lost, and found again twelve centuries after Muhammad. Classical commentators such as Ibn Kathir took it to mean that the sea cast his body up, so that the Israelites could see he was dead. The modern reading was made popular by a French doctor, Maurice Bucaille, in 1976. And think about what was found. The mummies of many Egyptian kings survive, because the Egyptians embalmed their kings, and the ancient world knew that they did. Genesis records that Jacob and Joseph were embalmed in Egypt (Genesis 50:2-3; 50:26), and the Greek historian Herodotus describes the method. So a preserved Pharaoh is what anyone would have expected. The Quran does not say which Pharaoh it means, and no study of the royal mummies has shown that any of these kings drowned.',
+        'The verse says, “this day We save thee in thy body that thou mayst be a portent for those after thee” (Quran 10:92). That is, Pharaoh’s body is saved as a sign to those who come later. ClearQuran has “We will preserve your body,” but the Arabic verb means to save or rescue. Neither wording says that the body would be embalmed, lost, and found again twelve centuries after Muhammad. Classical commentators such as Ibn Kathir took it to mean that the sea cast his body up, so that the Israelites could see he was dead. The modern reading was made popular by a French doctor, Maurice Bucaille, in 1976. And think about what was found. The mummies of many Egyptian kings survive, because the Egyptians embalmed their kings, and the ancient world knew that they did. Genesis records that Jacob and Joseph were embalmed in Egypt (Genesis 50:2-3; 50:26), and the Greek historian Herodotus describes the method. So a preserved Pharaoh is what anyone would have expected. The Quran does not say which Pharaoh it means, and no study of the royal mummies has shown that any of these kings drowned.',
       keyPoints: [
         'Quran 10:92 says nothing of embalming or of a discovery centuries later.',
         'Classical commentators read it as the body being cast ashore.',
@@ -570,7 +570,7 @@ export const archaeologyIslam: Topic = {
         'The form used of Moses',
       ],
       answer: 1,
-      explanation: 'In the Quran Jesus says “peace is on me.” The Dome’s wording is the form the Quran uses of John the Baptist, here applied to Jesus.',
+      explanation: 'In the Quran Jesus says “Peace on me.” The Dome’s wording is the form the Quran uses of John the Baptist, here applied to Jesus.',
     },
     {
       id: 'ia-q27',
@@ -654,7 +654,7 @@ export const archaeologyIslam: Topic = {
         'It puts Lot’s ruined cities just outside Medina',
       ],
       answer: 1,
-      explanation: 'Its opponents grow grain, grapes and olives, yet it calls the sanctuary’s valley “an uncultivated valley.”',
+      explanation: 'Its opponents grow grain, grapes and olives, yet it calls the sanctuary’s valley “an uncultivable valley.”',
     },
     {
       id: 'ia-q34',
@@ -970,7 +970,7 @@ export const archaeologyIslam: Topic = {
     },
     {
       id: 'ia-q60',
-      question: 'What does the surah about the companions of the elephant itself name?',
+      question: 'What does the surah about the people of the elephant itself name?',
       options: [
         'No king, no city and no date',
         'Abraha and the year of the elephant',

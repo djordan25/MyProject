@@ -37,12 +37,12 @@ export const quranistOverview: Topic = {
     },
     {
       heading: 'Why they reject the hadith',
-      keyLine: 'Quran-only Muslims reject the hadith on historical and moral grounds, and above all because the Quran calls itself “explained in detail.”',
+      keyLine: 'Quran-only Muslims reject the hadith on historical and moral grounds, and above all because the Quran calls itself “fully explained.”',
       body: [
         'Their first reason is history. The great collections were compiled about two hundred years after Muhammad, from reports passed on by word of mouth, and Muslim scholars themselves admit that forgery was widespread. The lesson Can the Hadith Be Trusted? covers this. They add that the hadith record Muhammad forbidding his followers to write down anything from him except the Quran (Sahih Muslim 3004), though the same report allows them to narrate from him.',
         'Their second reason is moral. The hadith teach things they cannot believe came from God’s messenger: stoning for adultery (Sahih Muslim 1691), where the Quran prescribes a hundred lashes (Quran 24:2); death for leaving Islam (Sahih al-Bukhari 6922); the marriage to Aisha at six, consummated at nine (Sahih al-Bukhari 5133). They say these reports slander the Prophet, and that the sects and schools of Islam grew out of rival collections.',
-        'Their third reason, and the one they care about most, is the Quran’s description of itself. It is “the Book explained in detail” (Quran 6:114). It is “a detailed explanation of all things” (Quran 12:111) and was sent down “as clarification for all things” (Quran 16:89). If that is true, they ask, what is left for a second source to explain?',
-        'They also point to verses that use the Arabic word hadith, which means a statement or account: “Then in what statement after Allah and His verses will they believe?” (Quran 45:6; see also 77:50). And they quote “We have not neglected in the Register a thing” (Quran 6:38), though many commentators take “the Register” there to mean God’s record of all things and not the Quran. Use the first three verses when you state their case, because those plainly say what they claim. Mainstream scholars reply that the same Book commands obedience to the Messenger, and that obeying him requires the hadith.',
+        'Their third reason, and the one they care about most, is the Quran’s description of itself. It is a Scripture “fully explained” (Quran 6:114), or in another translation “explained in detail.” It is “a detailed explanation of everything” (Quran 12:111) and was sent down “as an exposition of all things” (Quran 16:89). If that is true, they ask, what is left for a second source to explain?',
+        'They also point to verses that use the Arabic word hadith, which means a statement or account: “In what statement, after this, will they believe?” (Quran 77:50). Quran 45:6 asks the same about what people will believe after God and his signs. There Pickthall translates the word as “fact” and ClearQuran as “message.” And they quote “We have neglected nothing in the Book” (Quran 6:38), though many commentators take “the Book” there to mean God’s record of all things and not the Quran. Pickthall adds “(of Our decrees)” in that sense, while ClearQuran has “the Scripture.” Use the first three verses when you state their case, because those plainly say what they claim. Mainstream scholars reply that the same Book commands obedience to the Messenger, and that obeying him requires the hadith.',
       ],
       references: ['Sahih Muslim 3004', 'Sahih Muslim 1691', 'Quran 24:2', 'Sahih al-Bukhari 6922', 'Sahih al-Bukhari 5133', 'Quran 6:114', 'Quran 12:111', 'Quran 16:89', 'Quran 45:6', 'Quran 77:50', 'Quran 6:38'],
     },
@@ -79,15 +79,15 @@ export const quranistOverview: Topic = {
   objections: [
     {
       id: 'qro-1',
-      objection: 'The Quran says it is complete, fully detailed and a clarification of all things (Quran 6:114; 16:89). A book like that needs no second source.',
+      objection: 'The Quran says it is fully explained and that it explains all things (Quran 6:114; 16:89). A book like that needs no second source.',
       response:
-        'I agree that this is what those verses say, and I think you read them more plainly than Muslims who say the Quran cannot be understood without the hadith. So let’s test the claim against the book. Prayer is one of the duties the Quran commands most often. Where does it tell you how many times a day to pray, what to say, or how many cycles to perform? If the Book is “explained in detail” (Quran 6:114), I would expect its central act of worship to be explained.',
+        'I agree that this is what those verses say, and I think you read them more plainly than Muslims who say the Quran cannot be understood without the hadith. So let’s test the claim against the book. Prayer is one of the duties the Quran commands most often. Where does it tell you how many times a day to pray, what to say, or how many cycles to perform? If the Book is “fully explained” (Quran 6:114), I would expect its central act of worship to be explained.',
       keyPoints: ['Grant what the verses say.', 'Test the claim against the book’s contents.', 'Prayer is commanded constantly and never set out.'],
       references: ['Quran 6:114', 'Quran 16:89', 'Quran 12:111'],
       followUps: [
         {
           reply: 'Prayer did not come through hadith. God taught it to Abraham and it has been practiced without a break ever since (Quran 21:73; 22:78). Muslims prayed for two hundred years before Bukhari was born.',
-          answer: 'It is true that practice came before the books. But notice what you have just relied on: generations of people handing something on outside the Quran. That is tradition, the thing you set aside. And the Quran says that the prayer of the Meccans at the House “was not except whistling and handclapping” (Quran 8:35), so by its own account the practice of Abraham had not survived intact in Mecca.',
+          answer: 'It is true that practice came before the books. But notice what you have just relied on: generations of people handing something on outside the Quran. That is tradition, the thing you set aside. And the Quran says that the prayer of the Meccans at the House “is naught but whistling and hand-clapping” (Quran 8:35), so by its own account the practice of Abraham had not survived intact in Mecca.',
           followUps: [
             {
               reply: 'Inherited practice is not the same as hadith. A whole community cannot forget how it prays. A single narrator can invent a saying.',
@@ -103,11 +103,11 @@ export const quranistOverview: Topic = {
         },
         {
           reply: 'The Quran gives everything God requires: the times, the washing, the direction, standing, bowing and prostrating. What it leaves out, it leaves free on purpose.',
-          answer: 'Then the number of cycles, the words and the five fixed prayers are all optional, and most of your fellow Muslims have added to God’s religion. That is a consistent position. But the Quran itself seems to assume more than it states. It speaks of “the middle prayer” (Quran 2:238) without saying how many there are, of shortening the prayer on a journey (Quran 4:101) without saying from what, and tells the believers to pray “as He has taught you” (Quran 2:239). Where did he teach it?',
+          answer: 'Then the number of cycles, the words and the five fixed prayers are all optional, and most of your fellow Muslims have added to God’s religion. That is a consistent position. But the Quran itself seems to assume more than it states. It speaks of “the midmost prayer” (Quran 2:238) without saying how many there are, of shortening the prayer on a journey (Quran 4:101) without saying from what, and tells the believers to pray “as He hath taught you” (Quran 2:239). Where did he teach it?',
           followUps: [
             {
-              reply: 'He taught it in the Quran. “The middle prayer” can simply mean the best prayer, or the one between dawn and night.',
-              answer: 'Perhaps. But see what has happened. Sincere readers using the Quran alone cannot agree whether God wants three prayers a day or five, or what the middle one is. After fourteen centuries that question is still open for you. I do not say this to score a point. I say it because a book that leaves its readers there is not the clarification of all things.',
+              reply: 'He taught it in the Quran. “The midmost prayer” can simply mean the best prayer, or the one between dawn and night.',
+              answer: 'Perhaps. But see what has happened. Sincere readers using the Quran alone cannot agree whether God wants three prayers a day or five, or what the middle one is. After fourteen centuries that question is still open for you. I do not say this to score a point. I say it because a book that leaves its readers there has not explained all things.',
             },
           ],
         },
@@ -115,19 +115,19 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-2',
-      objection: 'The Quran itself condemns the hadith: “Then in what statement after Allah and His verses will they believe?” (Quran 45:6). The word there is hadith.',
+      objection: 'The Quran itself condemns the hadith. It asks in which hadith people will believe, once they have God and his signs (Quran 45:6). That is the very word it uses.',
       response:
-        'The word is hadith, yes. In Arabic it is the ordinary word for a statement, a story or a piece of news, and that is how the Quran uses it. It asks, “has the story of Moses reached you?” (Quran 20:9), and the word for “story” is hadith. It calls itself “the best statement” (Quran 39:23), again hadith. When this verse was recited there were no hadith collections to condemn. It rebukes people who would not believe the Quran. It says nothing about reports of what Muhammad said and did.',
+        'The word is hadith, yes. In Arabic it is the ordinary word for a statement, a story or a piece of news, and that is how the Quran uses it. It asks, “has the story of Moses reached you?” (Quran 20:9), and the word for “story” is hadith. It calls itself “the fairest of statements” (Quran 39:23), again hadith. When this verse was recited there were no hadith collections to condemn. It rebukes people who would not believe the Quran. It says nothing about reports of what Muhammad said and did.',
       keyPoints: ['Hadith is the everyday Arabic word for a statement or story.', 'The Quran uses it of itself and of the story of Moses.', 'The verse rebukes unbelief in the Quran.'],
       references: ['Quran 45:6', 'Quran 77:50', 'Quran 20:9', 'Quran 39:23'],
       followUps: [
         {
           reply: 'God knew what was coming. He chose that word so that later generations would recognize the books of hadith when they appeared.',
-          answer: 'If the word were a warning against a class of religious reports, I would expect the Quran to use it that way consistently. It does not. It even uses it for something Muhammad himself said in private: “the Prophet confided to one of his wives a statement” (Quran 66:3). There the hadith of the Prophet is simply a fact of the story, with no blame attached to it. The plain reading is that the word means “statement” throughout.',
+          answer: 'If the word were a warning against a class of religious reports, I would expect the Quran to use it that way consistently. It does not. It even uses it for something Muhammad himself said in private: “the Prophet confided a fact unto one of his wives” (Quran 66:3). The word translated “fact” is hadith, and no blame is attached to it. The plain reading is that the word means “statement” throughout.',
           followUps: [
             {
-              reply: 'Whatever the word means, the point of the verse stands. After God’s verses no other source is needed. “Is it other than Allah I should seek as judge?” (Quran 6:114).',
-              answer: 'I think that is the strongest form of your case. But the same book says that people do not truly believe until they make Muhammad the judge of their disputes and accept his ruling without resentment (Quran 4:65), and it says “whatever the Messenger has given you - take; and what he has forbidden you - refrain from” (Quran 59:7). So the Quran points to God alone as judge and also to a man’s decisions. The next lesson looks at how you hold those together without a record of what he decided.',
+              reply: 'Whatever the word means, the point of the verse stands. After God’s verses no other source is needed. “Shall I seek a judge other than Allah?” (Quran 6:114).',
+              answer: 'I think that is the strongest form of your case. But the same book says that nobody is a believer without letting Muhammad settle his disputes and accepting the ruling without resentment (Quran 4:65), and it says “whatsoever the messenger giveth you, take it. And whatsoever he forbiddeth, abstain” (Quran 59:7). So the Quran points to God alone as judge and also to a man’s decisions. The next lesson looks at how you hold those together without a record of what he decided.',
             },
           ],
         },
@@ -147,15 +147,15 @@ export const quranistOverview: Topic = {
       followUps: [
         {
           reply: 'The Quran is different. It was memorized by thousands and written down in the Prophet’s lifetime. It rests on the whole community, not on single narrators.',
-          answer: 'How do you know it was written down in his lifetime and memorized by thousands? Not from the Quran, which never describes its own collection. You know it from reports. And those reports say that parts were found with one man only: Zayd says he found the end of surah 9 with Abu Khuzaima “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
+          answer: 'How do you know it was written down in his lifetime and memorized by thousands? Not from the Quran, which never describes its own collection. You know it from reports. And those reports say that one passage was found with one man only: Zayd says he came upon the end of surah 9 with Abu Khuzaima and nobody else (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
           followUps: [
             {
               reply: 'We have manuscripts from the first century of Islam. They prove the text without any hadith.',
               answer: 'Early manuscripts exist, and they show that most of the text is early. I grant that gladly. But they also show differences in wording and spelling, and one famous manuscript has an erased lower text that does not match the standard one (see What the Manuscripts Show). Manuscripts cannot tell you which reading is the original, who chose the standard text, or why the other copies disappeared. For that you need the reports, and the reports say Uthman ordered the other copies burned (Sahih al-Bukhari 4987).',
               followUps: [
                 {
-                  reply: 'I do not need history. God promised: “Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9).',
-                  answer: 'That is using the Quran to prove the Quran, which only persuades someone who already believes it. And the Quran’s claim is wider than that one verse. The same book says God sent down the Torah and the Gospel, and that “None can alter His words” (Quran 6:115). If no one can alter the words of God, then the Gospel in the hands of Christians in Muhammad’s day was sound. That Gospel says Jesus died for our sins and rose again.',
+                  reply: 'I do not need history. God promised that he himself would guard the Quran (Quran 15:9).',
+                  answer: 'That is using the Quran to prove the Quran, which only persuades someone who already believes it. And the Quran’s claim is wider than that one verse. The same book says God sent down the Torah and the Gospel, and that “There is naught that can change His words” (Quran 6:115). If nothing can change the words of God, then the Gospel in the hands of Christians in Muhammad’s day was sound. That Gospel says Jesus died for our sins and rose again.',
                 },
               ],
             },
@@ -187,7 +187,7 @@ export const quranistOverview: Topic = {
         },
         {
           reply: 'Leave the disputed counts aside. The simple facts stand. There are 114 surahs, which is 19 times 6. The opening formula has 19 letters. The Quran itself says, “Over it are nineteen.”',
-          answer: 'In a long text there are thousands of things one could count: letters, words, verses, surahs, sums of verse numbers. About one count in nineteen will be a multiple of 19 by chance. If you are free to pick the ones that work and pass over the ones that do not, you will always find a pattern. And in its setting “Over it are nineteen” (Quran 74:30) is about the keepers of Hell. The next verse speaks of the angels who guard the Fire and says their number was given as a trial (Quran 74:31). It says nothing about counting letters.',
+          answer: 'In a long text there are thousands of things one could count: letters, words, verses, surahs, sums of verse numbers. About one count in nineteen will be a multiple of 19 by chance. If you are free to pick the ones that work and pass over the ones that do not, you will always find a pattern. And in its setting “Over it are nineteen” (Quran 74:30) is about the keepers of Hell. The next verse speaks of the angels who guard the Fire and says their number was given as “a stumbling-block for those who disbelieve” (Quran 74:31). It says nothing about counting letters.',
           followUps: [
             {
               reply: 'Chance cannot explain so many patterns at once. Mathematicians have looked at this.',
@@ -207,15 +207,15 @@ export const quranistOverview: Topic = {
       followUps: [
         {
           reply: 'The Gospel the Quran means is the revelation God gave to Jesus, not four biographies and the letters of Paul.',
-          answer: 'Look at who the verse addresses. “Let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47) is spoken to Christians in Muhammad’s time. They could only judge by a Gospel they possessed, and the only Gospel they possessed is the one we have. Copies older than Muhammad still exist. The lesson The Islamic Dilemma sets this out. You of all people cannot bring in a later commentary to make the verse mean something else.',
+          answer: 'Look at who the verse addresses. “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47) is spoken to Christians in Muhammad’s time. They could only judge by a Gospel they possessed, and the only Gospel they possessed is the one we have. Copies older than Muhammad still exist. The lesson The Islamic Dilemma sets this out. You of all people cannot bring in a later commentary to make the verse mean something else.',
           followUps: [
             {
-              reply: 'The Quran says they corrupted it. They “write the scripture with their own hands” and “distort words from their usages” (Quran 2:79; 5:13).',
-              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says some Jews distort words and have “forgotten a portion.” Neither says that the Torah or the Gospel was lost or rewritten, and later in the same surah the Quran tells Jews and Christians they stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). A lost book cannot be upheld.',
+              reply: 'The Quran says they corrupted it. They “write the Scripture with their hands” and “change words from their context” (Quran 2:79; 5:13).',
+              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says that Israelites who broke their covenant twist words out of their context and have forgotten a part of what they were told. Neither says that the Torah or the Gospel as a book was lost or rewritten, and later in the same surah the Quran tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel” (Quran 5:68). A lost book cannot be upheld.',
               followUps: [
                 {
-                  reply: 'The Quran is the criterion over the earlier books (Quran 5:48). Where they differ from it, they are wrong.',
-                  answer: 'The same verse says the Quran came “confirming that which preceded it of the Scripture.” A book cannot confirm what it also declares false. And the Quran tells Muhammad himself, if he is in doubt, to ask those who have been reading the Scripture before him (Quran 10:94). So let’s do what it says and ask them. The earlier Scripture says that the Messiah was killed and rose again. That is the point where the Quran and the book it confirms part company.',
+                  reply: 'The Quran stands as judge over the earlier books (Quran 5:48). Where they differ from it, they are wrong.',
+                  answer: 'Translators differ on that phrase. Pickthall has “a watcher over it,” and ClearQuran goes further, with “superseding it.” But in both translations the same verse says the Quran came to confirm the Scripture before it. A book cannot confirm what it also declares false. And the Quran tells Muhammad himself, if he is in doubt, to question those who read the Scripture before him (Quran 10:94). So let’s do what it says and ask them. The earlier Scripture says that the Messiah was killed and rose again. That is the point where the Quran and the book it confirms part company.',
                 },
               ],
             },
@@ -227,16 +227,16 @@ export const quranistOverview: Topic = {
       id: 'qro-6',
       objection: 'The things you criticize in Islam come from the hadith: stoning, killing apostates, child marriage. None of it is in the Quran. So your case against Muhammad falls away.',
       response:
-        'You are right that those come from the hadith, and I will not hold you to books you do not accept. But the Quran on its own still says hard things. It tells husbands to strike wives whose defiance they fear (Quran 4:34). It commands fighting the People of the Scripture “until they give the jizyah willingly while they are humbled” (Quran 9:29). It orders the hands of thieves cut off (Quran 5:38). It forbids a man other men’s wives “except those your right hands possess” (Quran 4:24), that is, his slave women, and it gives Muhammad marriage rights “only for you, excluding the [other] believers” (Quran 33:50).',
+        'You are right that those come from the hadith, and I will not hold you to books you do not accept. But the Quran on its own still says hard things. It tells husbands to strike wives whose defiance they fear (Quran 4:34). It commands fighting the People of the Scripture “until they pay the tribute readily, being brought low” (Quran 9:29), the tribute being the jizyah. It orders the hands of thieves cut off (Quran 5:38). It forbids a man other men’s wives “save those (captives) whom your right hands possess” (Quran 4:24), that is, his slave women, and it gives Muhammad marriage rights “for thee only, not for the believers” (Quran 33:50), that is, for him and for no other Muslim.',
       keyPoints: ['Do not use the hadith against someone who rejects them.', 'The Quran alone contains hard commands.', 'Quote the verses, not the commentaries.'],
       references: ['Quran 4:34', 'Quran 9:29', 'Quran 5:38', 'Quran 4:24', 'Quran 33:50', 'Quran 9:13', 'Quran 8:12'],
       followUps: [
         {
           reply: 'Those verses belong to particular situations. Quran 9:29 is about enemies who had attacked the Muslims. It is not a standing order.',
-          answer: 'Where does the Quran say so? Earlier in the surah it does speak of idolaters who broke their oaths and attacked first (Quran 9:13). But this verse turns to a different group, the People of the Scripture, and the story of an attack by them comes from the biographies and the commentaries, which you have set aside. On the text alone, the verse gives its own reason for the fighting, and the reason is what those people believe: they “do not believe in Allah or in the Last Day” and “do not adopt the religion of truth” (Quran 9:29). Nothing in the verse mentions an attack.',
+          answer: 'Where does the Quran say so? Earlier in the surah it does speak of idolaters who broke their oaths and attacked first (Quran 9:13). But this verse turns to a different group, the People of the Scripture, and the story of an attack by them comes from the biographies and the commentaries, which you have set aside. On the text alone, the verse gives its own reason for the fighting, and the reason is what those people believe and practice: they “believe not in Allah nor the Last Day” and “follow not the Religion of Truth” (Quran 9:29). Nothing in the verse mentions an attack.',
           followUps: [
             {
-              reply: 'The Quran explains itself. “Fight in the way of Allah those who fight you but do not transgress” (Quran 2:190). That verse limits every other.',
+              reply: 'The Quran explains itself. “Fight in the way of Allah against those who fight against you, but begin not hostilities” (Quran 2:190). That verse limits every other.',
               answer: 'It may. Or the command to fight until tribute is paid may be the later word. The Quran is not arranged in the order it was given, and the dates of its surahs come from tradition. Without them, you cannot show from the text which verse governs which. Muslims have read it both ways, and for centuries the jurists took the command to fight until tribute is paid as a standing rule. The difference is life or death for the people concerned.',
               followUps: [
                 {
@@ -249,7 +249,7 @@ export const quranistOverview: Topic = {
         },
         {
           reply: 'The Arabic in Quran 4:34 does not mean strike. The verb has many meanings in the Quran, and here it means to leave or separate from them: first advice, then separate beds, then separation.',
-          answer: 'Some modern translators say so, among them the Reformist Translation, and I understand why. The verb does have other senses, such as setting out on a journey or giving an example. But the standard dictionary of the Quran’s vocabulary (Badawi and Abdel Haleem) lists this verse under striking, the sense the verb has in “strike [them] upon the necks” (Quran 8:12). For divorce and separation the Quran has other words. And Muslim readers took it as striking for many centuries. I would rather you were right. But a book that is “clarification for all things” (Quran 16:89) should not leave it unclear whether a man may hit his wife.',
+          answer: 'Some modern translators say so, among them the Reformist Translation, and I understand why. The verb does have other senses, such as setting out on a journey or giving an example. But the standard dictionary of the Quran’s vocabulary (Badawi and Abdel Haleem) lists this verse under striking, the sense the verb has in “smite the necks” (Quran 8:12). In 4:34 Pickthall has “scourge them” and ClearQuran “strike them.” For divorce and separation the Quran has other words. And Muslim readers took it as striking for many centuries. I would rather you were right. But a book that is “an exposition of all things” (Quran 16:89) should not leave it unclear whether a man may hit his wife.',
         },
       ],
     },
@@ -269,7 +269,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-q2',
-      question: 'Which verse calls the Quran “the Book explained in detail”?',
+      question: 'Which verse calls the Quran a Scripture “fully explained”?',
       options: [
         'Quran 45:6',
         'Quran 6:114',
@@ -409,7 +409,7 @@ export const quranistOverview: Topic = {
         'That relies on tradition outside the Quran, which says Meccan prayer had become whistling and handclapping',
       ],
       answer: 3,
-      explanation: 'Inherited practice is still human transmission outside the “fully detailed” book.',
+      explanation: 'Inherited practice is still human transmission outside the “fully explained” book.',
     },
     {
       id: 'qro-q14',
@@ -697,23 +697,23 @@ export const quranistOverview: Topic = {
         'The Quran’s description of itself',
       ],
       answer: 3,
-      explanation: 'History and morals are the first two reasons. The one they care about most is that the Quran calls itself fully detailed.',
+      explanation: 'History and morals are the first two reasons. The one they care about most is that the Quran calls itself fully explained.',
     },
     {
       id: 'qro-q38',
       question: 'When you state the Quran-only case fairly, which verses does the lesson tell you to use?',
       options: [
         'Quran 6:114, 12:111 and 16:89, which plainly say what they claim',
-        'Quran 6:38, since there “the Register” plainly means the Quran',
+        'Quran 6:38, since “the Book” there plainly means the Quran',
         'Quran 45:6 and 77:50, since hadith there plainly means reports',
         'Quran 74:30, since its nineteen plainly supports the code',
       ],
       answer: 0,
-      explanation: 'Those three verses plainly describe the Quran as detailed and clarifying. Many commentators take “the Register” in 6:38 as God’s record of all things.',
+      explanation: 'Those three verses plainly describe the Quran as detailed and as explaining all things. Many commentators take “the Book” in 6:38 as God’s record of all things.',
     },
     {
       id: 'qro-q39',
-      question: 'How do many commentators take “the Register” in Quran 6:38?',
+      question: 'How do many commentators take “the Book” in Quran 6:38?',
       options: [
         'As the Quran, which has neglected nothing',
         'As God’s record of all things, not the Quran',
@@ -913,7 +913,7 @@ export const quranistOverview: Topic = {
         'The story of Moses, which it tells without detail',
       ],
       answer: 2,
-      explanation: 'If the Book is “explained in detail,” its central act of worship should be explained. It is commanded constantly and never set out.',
+      explanation: 'If the Book is “fully explained,” its central act of worship should be explained. It is commanded constantly and never set out.',
     },
     {
       id: 'qro-q56',
@@ -922,10 +922,10 @@ export const quranistOverview: Topic = {
         'It lists five prayers by name, but gives no times for any of them',
         'It says that prayer may be left out altogether on a journey',
         'It gives every word to be said in prayer, but never the number of cycles in each one',
-        'It speaks of “the middle prayer” and of shortening prayer without explaining them',
+        'It speaks of “the midmost prayer” and of shortening prayer without explaining them',
       ],
       answer: 3,
-      explanation: 'It mentions the middle prayer, shortening on a journey and praying “as He has taught you” (Quran 2:239), without saying more.',
+      explanation: 'It mentions the middle prayer, shortening on a journey and praying “as He hath taught you” (Quran 2:239), without saying more.',
     },
     {
       id: 'qro-q57',
@@ -957,11 +957,11 @@ export const quranistOverview: Topic = {
       options: [
         'It uses the word to condemn reports about what the Prophet said',
         'It shows that the Quran never uses the word of the Prophet at all',
-        'It is the verse in which the Quran calls itself “the best statement”',
+        'It is the verse in which the Quran calls itself “the fairest of statements”',
         'It uses the word for something Muhammad said in private, with no blame',
       ],
       answer: 3,
-      explanation: 'There the Prophet’s hadith is simply part of the story, with no blame. The Quran calls itself “the best statement” in Quran 39:23.',
+      explanation: 'There the Prophet’s hadith is simply part of the story, with no blame. The Quran calls itself “the fairest of statements” in Quran 39:23.',
     },
     {
       id: 'qro-q60',
@@ -1009,7 +1009,7 @@ export const quranistOverview: Topic = {
         'That verse is missing from the earliest manuscripts of the Quran',
       ],
       answer: 0,
-      explanation: 'The lesson adds that the Quran says “None can alter His words” (Quran 6:115), which bears on the Gospel too.',
+      explanation: 'The lesson adds that the Quran says “There is naught that can change His words” (Quran 6:115), which bears on the Gospel too.',
     },
     {
       id: 'qro-q64',
@@ -1045,7 +1045,7 @@ export const quranistOverview: Topic = {
         'The verses of surah 74, which number nineteen',
       ],
       answer: 1,
-      explanation: 'The next verse speaks of the angels who guard the Fire and says their number was given as a trial (Quran 74:31).',
+      explanation: 'The next verse speaks of the angels who guard the Fire and says their number was given as a stumbling-block for unbelievers (Quran 74:31).',
     },
     {
       id: 'qro-q67',
@@ -1073,7 +1073,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-q69',
-      question: 'A friend cites Quran 5:48, where the Quran is criterion over earlier books. What does the lesson note?',
+      question: 'A friend cites Quran 5:48 to say the Quran is judge over the earlier books. What does the lesson note?',
       options: [
         'The same verse says the earlier books had been lost long before',
         'The same verse says the Quran came confirming the Scripture before it',
@@ -1081,7 +1081,7 @@ export const quranistOverview: Topic = {
         'The same verse says Christians had rewritten their Gospel',
       ],
       answer: 1,
-      explanation: 'A book cannot confirm what it also declares false. Quran 10:94 even tells Muhammad to ask those who read the earlier Scripture.',
+      explanation: 'A book cannot confirm what it also declares false. Quran 10:94 even tells Muhammad, if in doubt, to ask those who read the earlier Scripture.',
     },
     {
       id: 'qro-q70',
@@ -1102,7 +1102,7 @@ export const quranistOverview: Topic = {
         'That they had broken their oaths of peace',
         'That they had attacked the Muslims first',
         'No reason of any kind is given in it',
-        'What they believe; it mentions no attack',
+        'What they believe and practice; it mentions no attack',
       ],
       answer: 3,
       explanation: 'The story of an attack comes from the biographies and commentaries. Quran 9:13 speaks of idolaters who broke their oaths.',

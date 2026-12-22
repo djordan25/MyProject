@@ -9,8 +9,12 @@ The app shows this text in a popup when a citation is tapped. Run after adding o
 Sources:
   Bible  - Berean Standard Bible (public domain since April 30, 2023, berean.bible), text from the
            npm package "@bible-help/get-bible-verses"
-  Quran  - Sahih International English translation, npm package "quran-json"
-  Hadith - sunnah.com English text and numbering, npm package "hadith" (SQLite database)
+  Quran  - Marmaduke Pickthall, The Meaning of the Glorious Koran (Knopf, 1930; public domain), text from Project
+           Gutenberg 16955 with the 1930 wording restored from scripts/pickthall-1930.json. Under it, the ClearQuran
+           translation by Talal Itani (CC BY-ND 4.0, commercial use allowed: keep the words unchanged and credit it).
+  Hadith - our own summaries, src/content/data/hadith-summaries.json. The English translations on sunnah.com are under
+           copyright, so their text is never written into the app. The npm package "hadith" is used here only to
+           check the grades and the short quotations in the lessons, which are listed in hadith-quotes.json.
 """
 import json, os, re, sqlite3, sys
 from pathlib import Path
@@ -78,7 +82,38 @@ def collect_citations():
     return sorted(refs)
 
 
-quran = {s['id']: s for s in json.loads((SRC / 'quran-json/package/dist/quran_en.json').read_text())}
+DATA = ROOT / 'src/content/data'
+SUMMARIES = json.loads((DATA / 'hadith-summaries.json').read_text(encoding='utf8'))
+FIXES = json.loads((ROOT / 'scripts/pickthall-1930.json').read_text(encoding='utf8'))
+
+
+def load_pickthall():
+    """Verse -> text from the side-by-side Gutenberg file, where Pickthall's lines start with 'P:'."""
+    out, cur, on = {}, None, False
+    for line in (SRC / 'pickthall/pg16955.txt').read_text(encoding='utf-8-sig').splitlines():
+        if m := re.match(r'(\d{3})\.(\d{3})', line):
+            cur, on = f'{int(m[1])}:{int(m[2])}', False
+        elif line.startswith('P:'):
+            on, out[cur] = True, line[2:].strip()
+        elif not line.strip() or re.match(r'[YS]:', line):
+            on = False
+        elif on:
+            out[cur] += ' ' + line.strip()
+    out.update(FIXES['corrections'])
+    return {r: curly(t) for r, t in out.items()}
+
+
+def curly(t):
+    t = re.sub(r'(^|[\s(])"', r'\1“', t).replace('"', '”')
+    return re.sub(r"(^|[\s(])'(?!l-)", r'\1‘', t).replace("'", '’').replace(' - ', ' — ')
+
+
+pickthall = load_pickthall()
+clear = {}
+for line in (SRC / 'clearquran/clearquran-allah-edition.txt').read_text(encoding='utf-8-sig').splitlines():
+    if len(p := line.split('|', 2)) == 3:
+        clear[f'{p[0]}:{p[1]}'] = p[2]
+unchecked = set()
 db = sqlite3.connect(f"file:{SRC / 'hadith/package/data/hadith.db'}?mode=ro", uri=True)
 BSB_DIR = SRC / 'bsb/package/data'
 bsb_verses = json.loads((BSB_DIR / 'berean/berean_verses.json').read_text(encoding='utf8'))['verses']
@@ -113,18 +148,22 @@ def build(ref):
     if m:
         s, a = int(m[1]), int(m[2])
         b = int(m[3] or a)
-        return {'src': 'Quran · Sahih International', 'v': [[f'{s}:{i}', quran[s]['verses'][i - 1]['translation']] for i in range(a, b + 1)]}
+        refs = [f'{s}:{i}' for i in range(a, b + 1)]
+        unchecked.update(r for r in refs if r not in FIXES['checked'])
+        return {'src': 'Quran · Pickthall, 1930', 'v': [[r, pickthall[r]] for r in refs], 'c': [[r, clear[r]] for r in refs]}
     m = re.fullmatch(r'(Sahih al-Bukhari|Sahih Muslim) (\d+)', ref)
     if m:
         h = hadith(m[1], m[2])
-        return h and {'src': f'{m[1]} · sunnah.com English', 't': h[0]}
+        full_text[ref] = h and h[0]
+        return ref in SUMMARIES and {'src': f'{m[1]} · our summary', 's': SUMMARIES[ref]}
     m = re.fullmatch(rf'({other_pat}) (\d+)', ref)
     if m:
         h = hadith(OTHER[m[1]], m[2])
-        if not h:
+        if not h or ref not in SUMMARIES:
             return None
+        full_text[ref] = h[0]
         grade = re.sub(r'\((Darussalam)\)\s*\(\1\)', r'(\1)', h[1])
-        return {'src': f'{m[1]} · sunnah.com English' + (f' · graded {grade}' if grade else ''), 't': h[0]}
+        return {'src': f'{m[1]} · our summary' + (f' · graded {grade}' if grade else ''), 's': SUMMARIES[ref]}
     m = re.fullmatch(rf'({book_pat}) (\d+):(\d+)(?:-(\d+))?((?:, ?\d+(?:-\d+)?)*)', ref)
     if m:
         book, ch = ALIASES.get(m[1], m[1]), int(m[2])
@@ -153,6 +192,30 @@ def build(ref):
     return None
 
 
+def words(t, drop=False):
+    t = re.sub("[’'`]", '', t.lower())
+    if drop:
+        t = re.sub(r'\[[^\]]*\]|\([^)]*\)', ' ', t)
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
+
+
+def hadith_quotes():
+    """Hadith -> the short quotations from it in the content, each found word for word in the cited hadith."""
+    out = {}
+    for f in sorted((ROOT / 'src/content').rglob('*.ts')):
+        if f.name.endswith('.test.ts'):
+            continue
+        text = f.read_text(encoding='utf8')
+        cited = [r for r in set(inline_citations(text)) | set(re.findall(r"'([^']+)'", ' '.join(REF_LIST.findall(text)))) if full_text.get(r)]
+        for q in re.findall(r'“([^”]{8,})”', text):
+            for piece in (w for x in re.split(r'…|\.\.\.', q) if len((w := words(x)).split()) >= 2):
+                for r in cited:
+                    if any(f' {piece} ' in f' {words(full_text[r], d)} ' for d in (False, True)):
+                        out.setdefault(r, set()).add(piece)
+    return {r: sorted(v) for r, v in sorted(out.items())}
+
+
+full_text = {}
 passages, missing = {}, []
 for r in collect_citations():
     p = build(r)
@@ -161,6 +224,11 @@ tmp = OUT.with_suffix(f'.{os.getpid()}.tmp')
 tmp.write_text(json.dumps(passages, ensure_ascii=False, separators=(',', ':'), sort_keys=True), encoding='utf8')
 os.replace(tmp, OUT)  # atomic, so a reader never sees a half-written file
 print(f'wrote {len(passages)} passages to {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)')
+(DATA / 'hadith-quotes.json').write_text(json.dumps(hadith_quotes(), ensure_ascii=False, indent=1) + '\n', encoding='utf8')
+if unused := sorted(set(SUMMARIES) - set(passages)):
+    print('UNUSED SUMMARIES:', ', '.join(unused))
+if unchecked:
+    print('NOT YET COMPARED WITH THE 1930 PRINTING (see scripts/pickthall-1930.json):', ', '.join(sorted(unchecked)))
 if missing:
     print('MISSING:', ', '.join(missing))
     sys.exit(1)

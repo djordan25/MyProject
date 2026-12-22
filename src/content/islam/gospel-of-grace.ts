@@ -10,9 +10,9 @@ export const gospelOfGrace: Topic = {
       heading: 'Salvation in Islam',
       keyLine: 'In Islam deeds are weighed and no one is saved without Allah’s mercy, yet no Muslim today can know in advance if that mercy will be given.',
       body: [
-        'On Judgment Day deeds are weighed: “those whose scales are heavy — it is they who will be the successful. And those whose scales are light — they are the ones who will lose themselves” (Quran 7:8-9; 23:102-103).',
-        'Muslims stress that Allah is merciful, and that no one is saved without his mercy. But no Muslim today can know in advance which way the scales will fall, or whether that mercy will be given. Muhammad himself said, “The deeds of anyone of you will not save you,” and when asked “Even you?”, replied, “No, even I (will not be saved) unless and until Allah bestows His Mercy on me” (Sahih al-Bukhari 6463; Sahih Muslim 2816).',
-        'He also said, “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger” (Sahih al-Bukhari 1243; see Quran 46:9). Muslims reply that Quran 48:2 later promised him forgiveness, but that promise was to Muhammad. The verses that follow promise the gardens to believers in general, and Quran 19:71 says “there is none of you except he will come to it,” which many Muslims understand as every person passing over Hell before the God-fearing are saved (Quran 19:72).',
+        'On Judgment Day deeds are weighed. “Those whose scales are heavy, they are the successful. And those whose scales are light are those who lose their souls” (Quran 23:102-103; see 7:8-9).',
+        'Muslims stress that Allah is merciful, and that no one is saved without his mercy. But no Muslim today can know in advance which way the scales will fall, or whether that mercy will be given. Muhammad himself told his followers that none of them would be saved by their own deeds. Asked whether that was true of him too, he said that it was, unless Allah covered him with mercy (Sahih al-Bukhari 6463; Sahih Muslim 2816).',
+        'The Quran tells him to say, “I do not know what will be done with me, or with you” (Quran 46:9). A hadith has him say the same of himself after a faithful companion, Uthman ibn Maz’un, had died (Sahih al-Bukhari 1243), though al-Bukhari notes that other narrators have him say it of Uthman. Muslims reply that Quran 48:2 later promised him forgiveness, but that promise was to Muhammad. The verses that follow promise the gardens to believers in general, and Quran 19:71 says of Hell, “There is not one of you but shall approach it” (ClearQuran: “will go down to it”), which many Muslims understand as every person passing over Hell before the God-fearing are saved (Quran 19:72).',
       ],
       references: ['Quran 7:8-9', 'Quran 23:102-103', 'Sahih al-Bukhari 6463', 'Sahih Muslim 2816', 'Sahih al-Bukhari 1243', 'Quran 46:9', 'Quran 48:2', 'Quran 19:71-72'],
     },
@@ -103,8 +103,8 @@ export const gospelOfGrace: Topic = {
           ],
         },
         {
-          reply: 'Quran 37:107 is about a test of Abraham’s obedience, not payment for sin. The Quran says of sacrifices, “Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you” (Quran 22:37).',
-          answer: 'I agree that the Quran does not teach atonement by sacrifice, and I am not claiming that it does. My point is smaller. The Quran’s own word is “ransomed”: a son lives because another died in his place. So a substitute is not foreign to God’s ways even in your book, and Muslims remember it every year. The Bible agrees that an animal could never be enough: “it is impossible for the blood of bulls and goats to take away sins” (Hebrews 10:4). Those sacrifices pointed forward to the one who could (John 1:29).',
+          reply: 'Quran 37:107 is about a test of Abraham’s obedience, not payment for sin. The Quran says that the flesh and blood of the animals never reach Allah. What reaches him is your devotion (Quran 22:37).',
+          answer: 'I agree that the Quran does not teach atonement by sacrifice, and I am not claiming that it does. My point is smaller. The Quran’s own word means “ransomed” or “redeemed”: a son lives because another died in his place. So a substitute is not foreign to God’s ways even in your book, and Muslims remember it every year. The Bible agrees that an animal could never be enough: “it is impossible for the blood of bulls and goats to take away sins” (Hebrews 10:4). Those sacrifices pointed forward to the one who could (John 1:29).',
           followUps: [
             {
               reply: 'If animal sacrifices could not take away sin, then on your own account God forgave Abraham, Moses and David without any effective sacrifice. He can forgive us the same way.',
@@ -131,20 +131,20 @@ export const gospelOfGrace: Topic = {
               answer: 'Read the next sentence in Philippians: “For it is God who works in you to will and to act on behalf of His good purpose” (Philippians 2:13). We work out what God has worked in, and the fear is reverence, not doubt about the outcome. 1 Corinthians 9 shows that assurance did not make Paul careless. But ask him directly where he is going, and he answers: “there is laid up for me the crown of righteousness, which the Lord, the righteous Judge, will award to me on that day” (2 Timothy 4:8). He adds that the same crown is for all who long for Christ’s appearing.',
               followUps: [
                 {
-                  reply: 'Muslims have a promise too. Allah promises gardens to those who believe and do righteous deeds, “and who is more truthful than Allah in statement” (Quran 4:122).',
-                  answer: 'The promise is conditional on your deeds proving enough and on Allah’s will, and no Muslim today can know either in advance. The Quran warns that “no one feels secure from the plan of Allah except the losing people” (Quran 7:99). Muhammad said a man may do the deeds of the people of Paradise until he is a cubit or two away from it, and then what was written for him overtakes him, so that he does the deeds of the people of the Fire and enters it (Sahih al-Bukhari 6594). That is why Muslim teachers say a believer must live between fear and hope. Jesus says the one who believes “has eternal life and will not come under judgment” (John 5:24).',
+                  reply: 'Muslims have a promise too. Allah promises gardens to those who believe and do righteous deeds, and nobody speaks more truly than Allah (Quran 4:122).',
+                  answer: 'The promise is conditional on your deeds proving enough and on Allah’s will, and no Muslim today can know either in advance. The Quran warns that “None feel safe from Allah’s plan except the losing people” (Quran 7:99). Muhammad said that someone can live like those bound for Paradise until he is an arm’s length or two from it, and then what was written for him overtakes him: he turns to the deeds of those bound for the Fire, and goes in (Sahih al-Bukhari 6594). That is why Muslim teachers say a believer must live between fear and hope. Jesus says the one who believes “has eternal life and will not come under judgment” (John 5:24).',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'We are not without hope. Allah says, “do not despair of the mercy of Allah. Indeed, Allah forgives all sins” (Quran 39:53).',
-          answer: 'That is a call to repent, and I respect every Muslim who takes sin seriously enough to hear it. But hope is not the same as knowing. The Quran also says Allah forgives what is less than idolatry “for whom He wills” (Quran 4:48), and though Muslims are taught that God accepts sincere repentance, no one is told whether he is among them. Before the promise of Quran 48:2, even Muhammad said he did not know what Allah would do with him (Sahih al-Bukhari 1243). The gospel gives a promise that rests on a finished work, written “so that you may know that you have eternal life” (1 John 5:13).',
+          reply: 'We are not without hope. Allah says, “do not despair of Allah’s mercy, for Allah forgives all sins” (Quran 39:53).',
+          answer: 'That is a call to repent, and I respect every Muslim who takes sin seriously enough to hear it. But hope is not the same as knowing. The Quran also says Allah forgives what is less than idolatry “to whomever He wills” (Quran 4:48), and though Muslims are taught that God accepts sincere repentance, no one is told whether he is among them. Before the promise of Quran 48:2, even Muhammad was told to say that he did not know what would be done with him (Quran 46:9). The gospel gives a promise that rests on a finished work, written “so that you may know that you have eternal life” (1 John 5:13).',
           followUps: [
             {
               reply: 'The Prophet said that whoever dies believing there is no god but Allah will enter Paradise, even if he has committed adultery and theft (Sahih al-Bukhari 5827). That is assurance.',
-              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe those who worshiped Allah alone being brought out of Hell as mere skeletons after the Fire has consumed them (Sahih al-Bukhari 806), and people taken out by Muhammad’s intercession who will be called “the Hell Fire people” (Sahih al-Bukhari 6566). So the most a Muslim can be sure of is Paradise eventually, perhaps by way of Hell. Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
+              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe people who worshiped Allah being brought out of Hell charred, with all but the marks of their prostration burned (Sahih al-Bukhari 806), and others who are taken out by Muhammad’s intercession and are known in Paradise as the people of Hell (Sahih al-Bukhari 6566). So the most a Muslim can be sure of is Paradise eventually, perhaps by way of Hell. Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
             },
           ],
         },
@@ -164,7 +164,7 @@ export const gospelOfGrace: Topic = {
           followUps: [
             {
               reply: 'The line about all foods being clean is Mark’s comment, not Jesus’ words. Years later Peter still said, “I have never eaten anything impure or unclean” (Acts 10:14). So Jesus never taught his disciples to drop the food laws.',
-              answer: 'You are right that the comment is Mark’s, and that the disciples were slow to see what Jesus meant. What Jesus said was that nothing going into a man defiles him, because evil comes from the heart (Mark 7:18-23). The consequence was made plain to Peter later by a voice from heaven: “Do not call anything impure that God has made clean” (Acts 10:15). Either way the teaching came from the Lord. And the Quran itself has Jesus say that he came “to make lawful for you some of what was forbidden to you” (Quran 3:50).',
+              answer: 'You are right that the comment is Mark’s, and that the disciples were slow to see what Jesus meant. What Jesus said was that nothing going into a man defiles him, because evil comes from the heart (Mark 7:18-23). The consequence was made plain to Peter later by a voice from heaven: “Do not call anything impure that God has made clean” (Acts 10:15). Either way the teaching came from the Lord. And the Quran itself has Jesus say that he came “to make lawful some of that which was forbidden unto you” (Quran 3:50).',
               followUps: [
                 {
                   reply: 'The real followers of Jesus were the Jerusalem believers under James, and they were “zealous for the law” (Acts 21:20). Paul was the one who threw the law away.',
@@ -217,13 +217,13 @@ export const gospelOfGrace: Topic = {
       id: 'gg-q1',
       question: 'According to Sahih al-Bukhari 6463, could Muhammad be saved by his own deeds?',
       options: [
-        'No, not unless Allah bestows His mercy on him',
+        'No, not unless Allah covered him with mercy',
         'Yes, because his past and future sins were already forgiven',
         'Yes, because a prophet’s good deeds always outweigh his sins',
         'No, not unless his good deeds outweighed his sins',
       ],
       answer: 0,
-      explanation: '“No, even I… unless and until Allah bestows His mercy on me.”',
+      explanation: 'He told his followers that no one’s deeds would save him, and that this was true even of himself.',
     },
     {
       id: 'gg-q2',
@@ -270,15 +270,15 @@ export const gospelOfGrace: Topic = {
     },
     {
       id: 'gg-q6',
-      question: 'What did Muhammad say about his own future in Sahih al-Bukhari 1243?',
+      question: 'What does Quran 46:9 tell Muhammad to say about his own future?',
       options: [
-        'That he did not know what Allah would do with him',
-        'That he would intercede for every Muslim',
-        'That he was certain of Paradise, as Allah’s Messenger',
-        'That his good deeds outweighed his sins and he was safe',
+        'That he does not know what will be done with him',
+        'That he will intercede for every Muslim',
+        'That he is certain of Paradise, as Allah’s Messenger',
+        'That his good deeds outweigh his sins and he is safe',
       ],
       answer: 0,
-      explanation: 'Compare Quran 46:9. Muslims point to Quran 48:2, which is addressed to Muhammad; the verses after it promise the gardens to believers in general.',
+      explanation: 'Sahih al-Bukhari 1243 has a similar saying, though some narrators apply it to a companion who had died. Muslims point to Quran 48:2, which is addressed to Muhammad; the verses after it promise the gardens to believers in general.',
     },
     {
       id: 'gg-q7',
@@ -366,7 +366,7 @@ export const gospelOfGrace: Topic = {
         'It says only prophets are forgiven, so others must hope',
         'It says Allah forgives every sin, idolatry included, to all who ask him sincerely',
         'It says the scales alone decide, and mercy plays no part at all',
-        'It says Allah forgives “for whom He wills,” so no one knows if he is included',
+        'It says Allah forgives “to whomever He wills,” so no one knows if he is included',
       ],
       answer: 3,
       explanation: 'Hope is not assurance. Jesus says the believer “has eternal life and will not come under judgment” (John 5:24).',
@@ -393,7 +393,7 @@ export const gospelOfGrace: Topic = {
         'Coming to the scales, from which only the prophets are exempt',
       ],
       answer: 1,
-      explanation: '“And there is none of you except he will come to it” (Quran 19:71). Only then are those who feared Allah saved (Quran 19:72).',
+      explanation: '“There is not one of you but shall approach it” (Quran 19:71). Only then are those who feared Allah saved (Quran 19:72).',
     },
     {
       id: 'gg-q17',
@@ -733,7 +733,7 @@ export const gospelOfGrace: Topic = {
     },
     {
       id: 'gg-q45',
-      question: 'A Muslim quotes Quran 39:53, “do not despair of the mercy of Allah.” Which reply follows the lesson?',
+      question: 'A Muslim quotes Quran 39:53, “do not despair of Allah’s mercy.” Which reply follows the lesson?',
       options: [
         'Say the verse is a later addition to the Quran',
         'Respect the call to repent, but hope is not knowing',

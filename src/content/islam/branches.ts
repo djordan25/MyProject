@@ -76,11 +76,11 @@ export const branchesOfIslam: Topic = {
       followUps: [
         {
           reply: 'Our Imams explained the Quran, and they taught that the Gospel was changed.',
-          answer: 'Then the question is whether that teaching fits the Quran’s own words. It tells the people of the Gospel to judge by it (Quran 5:47) and says none can alter Allah’s words (Quran 6:115). If a later teacher says the opposite, which do you follow: the teacher or the Quran?',
+          answer: 'Then the question is whether that teaching fits the Quran’s own words. It tells the people of the Gospel to judge by it (Quran 5:47) and says that nothing can change Allah’s words (Quran 6:115). If a later teacher says the opposite, which do you follow: the teacher or the Quran?',
           followUps: [
             {
               reply: 'Quran 6:115 is about Allah’s decrees and promises, not about books. And the Quran itself says they write the scripture with their own hands (Quran 2:79).',
-              answer: 'Take 6:115 that way if you wish. Quran 2:79 condemns people who write something themselves and say, “This is from Allah.” That is forgery by some, and it assumes there is a real Scripture to counterfeit. It does not say the Torah or the Gospel was lost. And the commands remain: the people of the Gospel are to judge by it (Quran 5:47), and the People of the Scripture stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). Those commands were given in the seventh century.',
+              answer: 'Take 6:115 that way if you wish. Quran 2:79 condemns some who “write the Scripture with their hands” and then say, “This is from Allah.” That reads most naturally as forgery by some, and it assumes there is a real Scripture to counterfeit. It does not say the Torah or the Gospel was lost. And the commands remain: the people of the Gospel are to judge by it (Quran 5:47), and the People of the Scripture have no basis until they uphold the Torah and the Gospel (Quran 5:68). Those commands were given in the seventh century.',
               followUps: [
                 {
                   reply: 'The book you hold is the work of Paul and the church councils. It is not the Injil that was given to Isa.',
@@ -132,7 +132,7 @@ export const branchesOfIslam: Topic = {
           followUps: [
             {
               reply: 'Differences among the scholars are a mercy. The Quran is one, and that is what counts.',
-              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah and obey the Messenger,” and where you disagree, “refer it to Allah and the Messenger” (Quran 4:59). If the two largest bodies of Muslims cannot agree on what the Messenger said, that command cannot be carried out with confidence. That is the difficulty, and it comes from inside Islam.',
+              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah, and obey the messenger,” and where you disagree, “refer it to Allah and the messenger” (Quran 4:59). If the two largest bodies of Muslims cannot agree on what the Messenger said, that command cannot be carried out with confidence. That is the difficulty, and it comes from inside Islam.',
             },
           ],
         },
@@ -361,7 +361,7 @@ export const branchesOfIslam: Topic = {
         'Quran 6:115',
       ],
       answer: 1,
-      explanation: '“And let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47). Arguments from the Quran apply to Sunni and Shia alike.',
+      explanation: '“Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47). Arguments from the Quran apply to Sunni and Shia alike.',
     },
     {
       id: 'ib-q20',
@@ -733,7 +733,7 @@ export const branchesOfIslam: Topic = {
         'Christians changing the Gospel at councils',
       ],
       answer: 0,
-      explanation: 'Quran 2:79 condemns people who write something themselves and say it is from Allah. That is forgery by some, and it assumes there is a real Scripture to counterfeit.',
+      explanation: 'Quran 2:79 condemns some who write out scripture themselves and say it is from Allah. The lesson reads that as forgery by some, and it assumes there is a real Scripture to counterfeit.',
     },
     {
       id: 'ib-q51',

@@ -17,7 +17,7 @@ export const quranHistory: Topic = {
       heading: 'Haman in Pharaoh’s court',
       keyLine: 'The Quran puts Haman in Pharaoh’s court, but the Bible’s Haman served a Persian king some eight to ten centuries after Moses.',
       body: [
-        'The Quran has Pharaoh command “Haman” to build a tower so he can look at the God of Moses (Quran 28:38; 40:36-37).',
+        'The Quran has Pharaoh command “Haman” to build a tower so that he can see the God of Moses (Quran 28:38; 40:36-37).',
         'In the Bible, Haman is an official of the Persian king Xerxes, called Ahasuerus in older translations (Esther 3:1) — some eight to ten centuries after Moses, in a different empire. And a tower to reach the heavens recalls the tower of Babel (Genesis 11:4).',
         'Some Muslims point to an Egyptian name that sounds similar. But no evidence shows a Haman as Pharaoh’s chief minister building a tower to reach God. The simplest explanation is that biblical stories were blended together.',
       ],
@@ -25,9 +25,9 @@ export const quranHistory: Topic = {
     },
     {
       heading: 'The Samaritan at Mount Sinai',
-      keyLine: 'The Quran places a Samaritan at the golden calf, yet Samaria was founded centuries after Moses and Samaritans came later still.',
+      keyLine: 'The Quran seems to place a Samaritan at the golden calf, yet Samaria was founded centuries after Moses and Samaritans came later still.',
       body: [
-        'In the Quran, the golden calf incident involves “the Samiri” — the Samaritan — who led Israel astray while Moses was away (Quran 20:85; 20:95-97).',
+        'In the Quran, a man called al-Samiri leads Israel astray with the golden calf while Moses is away (Quran 20:85; 20:95-97). Pickthall leaves the name as it is, “As-Samiri,” and ClearQuran translates it “the Samarian.” It has the form of a name of origin: the man from Samaria, or the Samaritan.',
         'But the city of Samaria was founded by King Omri centuries after Moses (1 Kings 16:24), and Samaritans as a people came later still. A Samaritan at Sinai is an anachronism. (In Exodus 32, it is Aaron who makes the calf.)',
       ],
       references: ['Quran 20:85', 'Quran 20:95-97', '1 Kings 16:24', 'Exodus 32:1-4'],
@@ -36,7 +36,7 @@ export const quranHistory: Topic = {
       heading: 'Mary, sister of Aaron',
       keyLine: 'The Quran calls Mary “sister of Aaron,” which many Muslim commentators and some Western scholars read as descent, not confusion.',
       body: [
-        'As covered in The Quran Misunderstands Christianity, the Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12) — the family of Moses’ sister Miriam, some 1,200 to 1,400 years earlier (Numbers 26:59). Christians raised this problem in Muhammad’s own day, and he replied that people used to be named after earlier prophets and righteous men (Sahih Muslim 2135). Many Muslim commentators take “sister of Aaron” to mean a descendant of Aaron, others (al-Tabari among them) a kinsman of her own day named Aaron, and some Western scholars, Suleiman Mourad among them, also read the titles as claims of descent rather than confusion.',
+        'As covered in The Quran Misunderstands Christianity, the Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12) — the family of Moses’ sister Miriam, some 1,200 to 1,400 years earlier (Numbers 26:59). People in Najran, a Christian center in Arabia, raised this problem in Muhammad’s own day, and he replied that people used to be named after earlier prophets and righteous men (Sahih Muslim 2135). Many Muslim commentators take “sister of Aaron” to mean a descendant of Aaron, others (al-Tabari among them) a kinsman of her own day named Aaron, and some Western scholars, Suleiman Mourad among them, also read the titles as claims of descent rather than confusion.',
       ],
       references: ['Quran 19:28', 'Quran 66:12', 'Numbers 26:59', 'Sahih Muslim 2135'],
     },
@@ -44,7 +44,7 @@ export const quranHistory: Topic = {
       heading: 'Beliefs no one held',
       keyLine: 'The Quran attributes to Jews a belief no Jewish source records and to Christians a belief no Christian church has taught.',
       body: [
-        '“The Jews say, ‘Ezra is the son of Allah’” (Quran 9:30). No Jewish source records any Jewish group holding this belief. The Jewish scriptures present Ezra as a scribe and priest (Ezra 7:6, 11), and Judaism has always rejected any human as God’s son in that sense.',
+        '“The Jews say: Ezra is the son of Allah” (Quran 9:30). No Jewish source records any Jewish group holding this belief. The Jewish scriptures present Ezra as a scribe and priest (Ezra 7:6, 11), and Judaism has always rejected any human as God’s son in that sense.',
         'Likewise the Quran pictures Christians worshiping Jesus and his mother as two gods besides Allah (Quran 5:116) — a belief no Christian church has taught. Some Muslim commentators reply that the verse rebukes exaggerated devotion to Mary rather than describing a creed.',
       ],
       references: ['Quran 9:30', 'Ezra 7:6', 'Ezra 7:11', 'Quran 5:116'],
@@ -62,7 +62,7 @@ export const quranHistory: Topic = {
       heading: 'A promise the Gospel never made',
       keyLine: 'The Quran says the Gospel promises Paradise to those who fight in Allah’s cause, but the Gospel contains no such promise.',
       body: [
-        'Quran 9:111 says Allah has purchased the believers’ lives in exchange for Paradise: “They fight in the cause of Allah, so they kill and are killed. [It is] a true promise [binding] upon Him in the Torah and the Gospel and the Qur’an.”',
+        'Quran 9:111 says Allah has purchased the believers’ lives in exchange for Paradise: “They shall fight in the way of Allah and shall slay and be slain. It is a promise which is binding on Him in the Torah and the Gospel and the Qur’an.”',
         'The Gospel contains no such promise. Jesus told Peter to put away his sword (Matthew 26:52; John 18:10-11) and taught, “Love your enemies” (Matthew 5:44). Paradise is promised to those who trust in Christ, not to those who kill for him (John 3:16; Luke 23:42-43).',
       ],
       references: ['Quran 9:111', 'Matthew 26:52', 'Matthew 5:43-44', 'Luke 23:42-43'],
@@ -71,7 +71,7 @@ export const quranHistory: Topic = {
       heading: 'Shooting stars as missiles',
       keyLine: 'The Quran says the stars are made into things thrown at devils, which fits the ancient world’s picture of the sky, not reality.',
       body: [
-        'The Quran says the stars of the nearest heaven are made into things “thrown at the devils” to stop them eavesdropping on the angels (Quran 67:5; 37:6-10).',
+        'The Quran says Allah decorated the lowest heaven with lamps, the stars, and “made them missiles for the devils” (Quran 67:5), to stop the devils eavesdropping on the angels (Quran 37:6-10).',
         'Shooting stars are small rocks burning up in our atmosphere; stars are distant suns. Ibn Kathir says it is meteors taken from the stars, not the stars themselves, that are thrown; even so, the description fits the ancient world’s picture of the sky, not reality.',
       ],
       references: ['Quran 67:5', 'Quran 37:6-10'],
@@ -101,7 +101,7 @@ export const quranHistory: Topic = {
           followUps: [
             {
               reply: 'The Prophet answered that about Mary himself. People used to be named after the prophets and the righteous who went before them (Sahih Muslim 2135).',
-              answer: 'He did, and that hadith shows that the Christians of Najran saw the problem at once. The answer can cover “sister of Aaron” as a manner of speaking. It covers the rest less easily: commentators must suppose that Mary’s father was a second ‘Imran, while earlier Christian tradition calls him Joachim. Mary is “the daughter of ‘Imran” (Quran 66:12), and her mother is “the wife of ‘Imran” (Quran 3:35), while in the Torah Amram is the father of Aaron, Moses and their sister Miriam (Numbers 26:59). A father, a brother and a name, all from the family of Moses, is more than an honorific.',
+              answer: 'He did, and that hadith shows that people in Najran, a Christian center, had already seen the problem. The answer can cover “sister of Aaron” as a manner of speaking. It covers the rest less easily: commentators must suppose that Mary’s father was a second ‘Imran, while earlier Christian tradition calls him Joachim. Mary is “the daughter of ‘Imran” (Quran 66:12), and her mother is “the wife of ‘Imran” (Quran 3:35), while in the Torah Amram is the father of Aaron, Moses and their sister Miriam (Numbers 26:59). A father, a brother and a name, all from the family of Moses, is more than an honorific.',
             },
           ],
         },
@@ -119,11 +119,11 @@ export const quranHistory: Topic = {
           followUps: [
             {
               reply: 'The Quran clears him. Aaron warned them, and they nearly killed him (Quran 20:90; 7:150). Your Torah slanders the prophets, Lot and David as well as Aaron. That is a mark of its corruption.',
-              answer: 'Even the Quran does not leave Aaron simply in the clear. Moses seizes him by the head in anger, and then prays, “My Lord, forgive me and my brother” (Quran 7:151). Nor does the Quran teach that prophets cannot sin gravely: Adam “disobeyed his Lord and erred” (Quran 20:121), and Moses killed a man and asked forgiveness (Quran 28:15-16). A record that tells the failures of its own heroes is behaving like an honest record. Flattering the founders is what we would expect from people who had altered a text.',
+              answer: 'Even the Quran does not leave Aaron simply in the clear. Moses seizes him by the head in anger, and then prays, “My Lord, forgive me and my brother” (Quran 7:151). Nor does the Quran teach that prophets cannot sin gravely: Adam “disobeyed his Lord, so went astray” (Quran 20:121), and Moses killed a man and asked forgiveness (Quran 28:15-16). A record that tells the failures of its own heroes is behaving like an honest record. Flattering the founders is what we would expect from people who had altered a text.',
               followUps: [
                 {
                   reply: 'Those were slips, and some came before prophethood. Making an idol is shirk, the one sin no prophet could commit. That is why the Exodus story cannot be true.',
-                  answer: 'Exodus does not say that Aaron worshiped the calf. It says he gave way to a crowd, built an altar before the calf and then made a feeble excuse (Exodus 32:21-24). The Quran agrees about the pressure: Aaron says the people “were about to kill me” (Quran 7:150). So both books show a frightened man who failed to stop an evil, and they differ only on how far he went. The older account, written by his own people, does not spare him, and God still made him high priest.',
+                  answer: 'Exodus does not say that Aaron worshiped the calf. It says he gave way to a crowd, built an altar before the calf and then made a feeble excuse (Exodus 32:21-24). The Quran agrees about the pressure: Aaron says the people “almost killed me” (Quran 7:150). So both books show a frightened man who failed to stop an evil, and they differ only on how far he went. The older account, written by his own people, does not spare him, and God still made him high priest.',
                 },
               ],
             },
@@ -131,7 +131,7 @@ export const quranHistory: Topic = {
         },
         {
           reply: 'A Samiri in the time of Moses is no anachronism. The name may come from an older tribe or place, or from an Egyptian word for a foreigner. The commentators say he came from a people who worshiped cows.',
-          answer: 'The commentators do offer origins, and they differ: Ibn Kathir reports from Ibn Abbas that the man was from Bajarma, and from Qatadah that he was from a village called Samarra. Guesses that differ show that no one knew. Now look at his punishment, which is to say for life, “No contact” (Quran 20:97). That fits the Samaritans of later times, who lived apart from their Jewish neighbors (John 4:9). The Muslim scholar al-Biruni, writing about the year 1000, records that the Samaritans were also known as al-lamasasiyya, a name that echoes the Quran’s phrase. And the Bible ties Samaria to calf worship in a later century, when Jeroboam set up golden calves and Hosea spoke of the “calf of Samaria” (1 Kings 12:28; Hosea 8:5-6).',
+          answer: 'The commentators do offer origins, and they differ: Ibn Kathir reports from Ibn Abbas that the man was from Bajarma, and from Qatadah that he was from a village called Samarra. Guesses that differ show that no one knew. Now look at his punishment, which is to say for life, “No contact” (Quran 20:97; Pickthall has “Touch me not!”). That fits the Samaritans of later times, who lived apart from their Jewish neighbors (John 4:9). The Muslim scholar al-Biruni, writing about the year 1000, records that the Samaritans were also known as al-lamasasiyya, a name that echoes the Quran’s phrase. And the Bible ties Samaria to calf worship in a later century, when Jeroboam set up golden calves and Hosea spoke of the “calf of Samaria” (1 Kings 12:28; Hosea 8:5-6).',
           followUps: [
             {
               reply: 'That is guesswork about sources. You cannot show that the Prophet ever heard such things.',
@@ -149,11 +149,11 @@ export const quranHistory: Topic = {
     {
       id: 'qh-3',
       followUps: [
-        { reply: 'Islamic sources name the Jews of Medina who said it.', answer: 'Muslim writers do name individuals, and they do not agree: al-Tabari reports that some said it was one man, Finhas, and others that it was a group of four or five men of Medina, the account Ibn Ishaq gives. But the Quran does not say that a few men in Medina said it. It says, “The Jews say, ‘Ezra is the son of Allah’” (Quran 9:30), alongside what Christians say of the Messiah. A claim about a whole people cannot rest on a handful of names recorded by their opponents generations later.',
+        { reply: 'Islamic sources name the Jews of Medina who said it.', answer: 'Muslim writers do name individuals, and they do not agree: al-Tabari reports that some said it was one man, Finhas, and others that it was a group of four or five men of Medina, the account Ibn Ishaq gives. But the Quran does not say that a few men in Medina said it. It says, “The Jews say: Ezra is the son of Allah” (Quran 9:30), alongside what Christians say of the Messiah. A claim about a whole people cannot rest on a handful of names recorded by their opponents generations later.',
           followUps: [
             {
-              reply: 'Arabic often names a whole people when it means some of them. “The Jews say” can mean that certain Jews said it, as when the Quran says the Jews say that Allah’s hand is chained (Quran 5:64).',
-              answer: 'Arabic can speak that way, and I grant it. But look at what this verse is doing. It follows the command to fight the People of the Scripture (Quran 9:29) and states the charge against them, ending, “May Allah destroy them” (Quran 9:30). It sets the saying beside “The Messiah is the son of Allah,” which Christians everywhere do confess, so a hearer takes both as what each community holds. If only a few men in Medina ever said it, the verse has charged a whole people with the words of a handful.',
+              reply: 'Arabic often names a whole people when it means some of them. “The Jews say” can mean that certain Jews said it, as when the Quran says the Jews say that Allah’s hand is tied (Quran 5:64).',
+              answer: 'Arabic can speak that way, and I grant it. The verb is even in the past tense, and ClearQuran has “The Jews said.” But the same past verb is used of the Christians, and theirs is a standing confession. Look also at what this verse is doing. It follows the command to fight the People of the Scripture (Quran 9:29) and states the charge against them, adding, “May Allah assail them!” (Quran 9:30; Pickthall has “Allah (Himself) fighteth against them”). It sets the saying beside “The Messiah is the son of Allah,” which Christians everywhere do confess, so a hearer takes both as what each community holds. If only a few men in Medina ever said it, the verse has charged a whole people with the words of a handful.',
               followUps: [
                 {
                   reply: 'Jewish writings do exalt Ezra. In 4 Ezra he is taken up to heaven, and some Jews gave such figures a rank close to God. There may well have been Jews in Arabia who called him son of God in that sense.',
@@ -189,12 +189,12 @@ export const quranHistory: Topic = {
               answer: 'Ibn Kathir does argue that. But Genesis 22 follows Genesis 21, where Isaac is born and Ishmael is sent away (Genesis 21:14), so the whole story would have to be moved, not one name changed. No copy of Genesis has Ishmael here: not the Hebrew, not the Greek translation made before Christ, not the Samaritan text. Hebrews and James name Isaac centuries before Islam (Hebrews 11:17; James 2:21). At that date there was no Arab claim to envy, and so no motive to change the name.',
               followUps: [
                 {
-                  reply: 'The Quran settles it. After the story of the sacrifice it says, “And We gave him good tidings of Isaac” (Quran 37:112). Isaac is promised afterward, so the son on the altar was Ishmael.',
-                  answer: 'That is the strongest argument for Ishmael, and most Muslims hold it today. The early commentators were divided. Al-Tabari sets out both views and judges that Isaac fits the plain sense of the Quran better. His reason is that the boy who is ransomed is the son of the “good tidings” (Quran 37:101), and wherever else the Quran announces a son to Abraham, that son is Isaac (Quran 11:71). He reads Quran 37:112 as tidings of Isaac’s prophethood, given after the ordeal.',
+                  reply: 'The Quran settles it. After the story of the sacrifice it says, “And We gave him good news of Isaac” (Quran 37:112). Isaac is promised afterward, so the son on the altar was Ishmael.',
+                  answer: 'That is the strongest argument for Ishmael, and most Muslims hold it today. The early commentators were divided. Al-Tabari sets out both views and judges that Isaac fits the plain sense of the Quran better. His reason is that the boy who is ransomed is the son of the “good news” (Quran 37:101), and wherever else the Quran announces a son to Abraham, that son is Isaac (Quran 11:71). He reads Quran 37:112 as news of Isaac’s prophethood, given after the ordeal. The Arabic allows that: it says only “good news of Isaac, a prophet” (Quran 37:112). Pickthall has “tidings of the birth of Isaac,” but “the birth” is his addition.',
                   followUps: [
                     {
                       reply: 'Al-Tabari was misled by reports from Jewish converts such as Ka‘b al-Ahbar. Later scholars saw through them, and that is why the Muslim world settled on Ishmael.',
-                      answer: 'Later scholars do say that, and some reports for Isaac did come through converts. But al-Tabari’s stated reason is not a report. It is the Quran’s own usage: the son of the good tidings is Isaac. And if the first Muslims heard “Isaac” from Jews and Christians and saw no clash with the Quran, that shows what the earlier Scripture said in their day. Quran 10:94 sends the doubter to those who read that Scripture.',
+                      answer: 'Later scholars do say that, and some reports for Isaac did come through converts. But al-Tabari’s stated reason is not a report. It is the Quran’s own usage: the son of the good news is Isaac. And if the first Muslims heard “Isaac” from Jews and Christians and saw no clash with the Quran, that shows what the earlier Scripture said in their day. Quran 10:94 sends the doubter to those who read that Scripture.',
                     },
                   ],
                 },
@@ -204,11 +204,11 @@ export const quranHistory: Topic = {
         },
         {
           reply: 'It hardly matters which son it was. The lesson is Abraham’s submission.',
-          answer: 'It matters for where the story leads. On the way up the mountain Abraham says, “God Himself will provide the lamb” (Genesis 22:8), and a ram dies in the son’s place (Genesis 22:13). The Quran keeps the heart of it: “And We ransomed him with a great sacrifice” (Quran 37:107). A ram is not a greater thing than a prophet’s son, so what is the great sacrifice? The New Testament answers, “the Lamb of God, who takes away the sin of the world” (John 1:29): God spared Abraham’s son, and “did not spare His own Son” (Romans 8:32).',
+          answer: 'It matters for where the story leads. On the way up the mountain Abraham says, “God Himself will provide the lamb” (Genesis 22:8), and a ram dies in the son’s place (Genesis 22:13). The Quran keeps the heart of it: “And We redeemed him with a great sacrifice” (Quran 37:107). A ram is not a greater thing than a prophet’s son, so what is the great sacrifice? The New Testament answers, “the Lamb of God, who takes away the sin of the world” (John 1:29): God spared Abraham’s son, and “did not spare His own Son” (Romans 8:32).',
           followUps: [
             {
-              reply: 'The great sacrifice is the ram, great because Allah sent it, and we remember it every year at Eid al-Adha. No one needs to die for another’s sin. “No bearer of burdens will bear the burden of another” (Quran 6:164).',
-              answer: 'Muslim commentators do take it as the ram, and Eid keeps the memory alive. But think about what is remembered: a life was owed, and God himself supplied another to die in its place. That is ransom, the Quran’s own word in that verse, and it is one bearing what another owed. If that means nothing, the story has no point. If it means something, a ram can be the sign of it but not the substance, and Abraham named the place for what God would yet do: “The LORD Will Provide” (Genesis 22:14).',
+              reply: 'The great sacrifice is the ram, great because Allah sent it, and we remember it every year at Eid al-Adha. No one needs to die for another’s sin. The Quran says that no soul carries another’s load (Quran 6:164).',
+              answer: 'Muslim commentators do take it as the ram, and Eid keeps the memory alive. But think about what is remembered: a life was owed, and God himself supplied another to die in its place. That is ransom, the Quran’s own word in that verse (Pickthall has “We ransomed him”), and it is one bearing what another owed. If that means nothing, the story has no point. If it means something, a ram can be the sign of it but not the substance, and Abraham named the place for what God would yet do: “The LORD Will Provide” (Genesis 22:14).',
             },
           ],
         },
@@ -287,13 +287,13 @@ export const quranHistory: Topic = {
       id: 'qh-q7',
       question: 'According to Sahih Muslim 2135, who raised the “sister of Aaron” problem in Muhammad’s own day?',
       options: [
-        'The Christians of Najran',
+        'The people of Najran',
         'The Jews of Khaybar',
         'The Quraish of Mecca',
         'The Jewish tribes of Medina',
       ],
       answer: 0,
-      explanation: 'Muhammad replied that people used to be named after the prophets and pious persons who had gone before them.',
+      explanation: 'Najran was a Christian center in Arabia. Muhammad replied that people used to be named after earlier prophets and righteous men.',
     },
     {
       id: 'qh-q8',
@@ -302,7 +302,7 @@ export const quranHistory: Topic = {
         'Build a great temple to house the golden calf',
         'Write to Xerxes, the king of Persia',
         'Raise up a statue of Pharaoh as a god',
-        'Build a tower to look at the God of Moses',
+        'Build a tower to see the God of Moses',
       ],
       answer: 3,
       explanation: 'A tower to reach the heavens recalls Babel (Genesis 11:4), and the name Haman recalls the minister in Esther 3:1.',
@@ -333,7 +333,7 @@ export const quranHistory: Topic = {
         'Signs that mark the months',
         'Pillars that hold up the sky',
         'Things thrown at the devils',
-        'Lamps for the angels',
+        'Windows for the angels',
       ],
       answer: 2,
       explanation: 'Shooting stars are small rocks burning up in our atmosphere, and stars are distant suns. The picture is that of the ancient world.',
@@ -379,7 +379,7 @@ export const quranHistory: Topic = {
       question: 'What does Quran 10:94 tell Muhammad to do if he is in doubt about what has been revealed to him?',
       options: [
         'Wait until the angel Gabriel comes again to explain it to him',
-        'Ask those who have been reading the Scripture before him',
+        'Question those who read the Scripture that came before him',
         'Set aside the earlier Scripture as corrupted',
         'Consult the elders of the Quraish in Mecca',
       ],
@@ -488,11 +488,11 @@ export const quranHistory: Topic = {
       options: [
         'Aaron, the brother of Moses',
         'Haman, the minister of Pharaoh',
-        '“The Samiri,” the Samaritan',
+        'Al-Samiri, the man of Samaria',
         'Omri, the founder of Samaria',
       ],
       answer: 2,
-      explanation: 'The Quran names “the Samiri” — the Samaritan (Quran 20:85), whereas Exodus says Aaron made the calf.',
+      explanation: 'The Quran names al-Samiri (Quran 20:85), which ClearQuran translates “the Samarian,” whereas Exodus says Aaron made the calf.',
     },
     {
       id: 'qh-q25',
@@ -592,7 +592,7 @@ export const quranHistory: Topic = {
     },
     {
       id: 'qh-q33',
-      question: 'How did Muhammad answer the Christians who raised the “sister of Aaron” problem?',
+      question: 'How did Muhammad answer the people of Najran who raised the “sister of Aaron” problem?',
       options: [
         'The Christians had misread the genealogy in their Gospels',
         'The Torah had been changed on this point by its copyists',
@@ -828,7 +828,7 @@ export const quranHistory: Topic = {
         'To mark the turning of the months and seasons',
       ],
       answer: 2,
-      explanation: 'The stars of the nearest heaven are made into things “thrown at the devils” to stop them eavesdropping on the angels (Quran 67:5; 37:6-10).',
+      explanation: 'Allah “made them missiles for the devils” (Quran 67:5), to stop the devils eavesdropping on the angels (Quran 37:6-10).',
     },
     {
       id: 'qh-q53',

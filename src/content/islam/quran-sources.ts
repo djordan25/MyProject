@@ -29,7 +29,7 @@ export const quranSources: Topic = {
       heading: 'Mary in the temple',
       keyLine: 'The Quran’s account of Mary in Zechariah’s care is not in the Bible and closely follows the Protoevangelium of James.',
       body: [
-        'The Quran says Mary was dedicated before birth, placed in Zechariah’s care, and miraculously provided with food in her chamber (Quran 3:35-37), and that men “cast their pens” to decide who would be responsible for her (Quran 3:44).',
+        'The Quran says Mary was dedicated before birth, placed in Zechariah’s care, and miraculously provided with food in the sanctuary (Quran 3:35-37), and that men “threw their pens,” a way of casting lots, to decide who would be responsible for her (Quran 3:44).',
         'None of this is in the Bible. It closely follows the Protoevangelium of James (later second century), in which Mary is raised in the temple and fed by an angel, and lots are cast with rods to choose her guardian.',
       ],
       references: ['Quran 3:35-37', 'Quran 3:44', 'Luke 1:26-38'],
@@ -48,8 +48,8 @@ export const quranSources: Topic = {
       heading: 'Jewish legends',
       keyLine: 'Several Quranic stories parallel Jewish legend, not the Bible, and one verse presents a rabbinic teaching as God’s decree.',
       body: [
-        'Cain and the raven: in the Quran, Allah sends a crow to show Cain how to bury Abel (Quran 5:31). Genesis has no raven (Genesis 4:8-12); a raven teaching burial appears in Jewish legend (where it is Adam who learns from it). Be careful with this one: the Jewish book that records it, Pirke de-Rabbi Eliezer, was completed after Islam began, so it cannot be shown that the Quran drew on it. The stronger example follows in the next verse.',
-        'The next verse is even more revealing. Quran 5:32 says, “We decreed upon the Children of Israel that whoever kills a soul… it is as if he had slain mankind entirely.” That sentence is not in the Torah — it comes from the Mishnah (Sanhedrin 4:5, compiled about AD 200), in a rabbinic passage that discusses Cain and Abel and the creation of a single Adam. The Quran presents a rabbinic teaching as God’s decree.',
+        'Cain and the raven: in the Quran, Allah sends a raven to show Cain how to bury Abel (Quran 5:31). Genesis has no raven (Genesis 4:8-12); a raven teaching burial appears in Jewish legend (where it is Adam who learns from it). Be careful with this one: the Jewish book that records it, Pirke de-Rabbi Eliezer, was completed after Islam began, so it cannot be shown that the Quran drew on it. The stronger example follows in the next verse.',
+        'The next verse is even more revealing. Quran 5:32 says, “We decreed for the Children of Israel that whosoever killeth a human being… it shall be as if he had killed all mankind.” (The words left out make an exception for punishing murder or “corruption in the earth.”) That sentence is not in the Torah — it comes from the Mishnah (Sanhedrin 4:5, compiled about AD 200), in a rabbinic passage that discusses Cain and Abel and the creation of a single Adam. The Quran presents a rabbinic teaching as God’s decree.',
         'Abraham in the fire: in the Quran, Abraham smashes idols and is thrown into a fire that Allah makes cool (Quran 21:68-69). Genesis says nothing of this. It is a Jewish midrash (Genesis Rabbah), possibly arising from the name “Ur” of the Chaldeans, which resembles a word for fire (Genesis 15:7).',
         'Solomon, the hoopoe and the Queen of Sheba (Quran 27:20-44) closely parallels a story in the Targum Sheni to Esther, a Jewish expansion whose date is debated (it may be later than the Quran), though it is often thought to draw on older Jewish lore — not the account in 1 Kings 10.',
         'Satan refusing to bow to Adam (Quran 2:34; 7:11-12) matches the Life of Adam and Eve, a Jewish-Christian legend, not Genesis.',
@@ -69,8 +69,8 @@ export const quranSources: Topic = {
       heading: 'Muhammad’s contemporaries noticed',
       keyLine: 'Muhammad’s opponents said he was repeating old legends, and Jewish and Christian stories circulated around him.',
       body: [
-        'His opponents said: “Legends of the former peoples which he has written down, and they are dictated to him morning and afternoon” (Quran 25:5; cf. 16:24). They claimed a human taught him (Quran 16:103).',
-        'And Muhammad encouraged his followers to “tell others the stories of Bani Israel… for it is not sinful to do so” (Sahih al-Bukhari 3461). Jewish and Christian stories clearly circulated in his environment.',
+        'His opponents called his message “fables of the men of old” (Quran 25:5; cf. 16:24), stories he had had written down and that were read out to him morning and evening. They claimed a human taught him (Quran 16:103).',
+        'And Muhammad told his followers that they could relate things from the Children of Israel and that there was no harm in it (Sahih al-Bukhari 3461). Jewish and Christian stories clearly circulated in his environment.',
       ],
       references: ['Quran 25:5', 'Quran 16:24', 'Quran 16:103', 'Sahih al-Bukhari 3461'],
     },
@@ -91,7 +91,7 @@ export const quranSources: Topic = {
       followUps: [
         {
           reply: 'Then how did Muhammad know stories that are not in the Bible?',
-          answer: 'Because those stories were being told around him. His own critics said he was repeating “legends of the former peoples” (Quran 25:5), and he allowed his followers to pass on the stories of the Israelites (Sahih al-Bukhari 3461).',
+          answer: 'Because those stories were being told around him. His own critics said he was repeating “fables of the men of old” (Quran 25:5), and he allowed his followers to pass on the stories of the Israelites (Sahih al-Bukhari 3461).',
           followUps: [
             {
               reply: 'The Quran answers that charge itself. The man they pointed to spoke a foreign tongue, and the Quran is in clear Arabic (Quran 16:103).',
@@ -113,7 +113,7 @@ export const quranSources: Topic = {
         },
         {
           reply: 'Your own Bible quotes books outside the canon. Jude quotes the Book of Enoch. So a true saying can survive in an uninspired book.',
-          answer: 'Jude does quote a line that is also found in 1 Enoch (Jude 1:14-15), and Paul quotes pagan poets (Acts 17:28; Titus 1:12). Quoting a sentence as true does not endorse the book. What the Quran does is different. It retells these stories at length as history and says the knowledge came from God, not from anyone’s report: “That is from the news of the unseen which We reveal to you” (Quran 3:44). That is said about the casting of lots for Mary, a scene from the Protoevangelium of James.',
+          answer: 'Jude does quote a line that is also found in 1 Enoch (Jude 1:14-15), and Paul quotes pagan poets (Acts 17:28; Titus 1:12). Quoting a sentence as true does not endorse the book. What the Quran does is different. It retells these stories at length as history and says the knowledge came from God, not from anyone’s report: “This is of the tidings of things hidden. We reveal it unto thee” (Quran 3:44). That is said about the casting of lots for Mary, a scene from the Protoevangelium of James.',
           followUps: [
             {
               reply: 'Then Allah revealed the true account, and the Protoevangelium happens to preserve part of it. Agreement with an older book does not prove dependence on it.',
@@ -137,7 +137,7 @@ export const quranSources: Topic = {
           followUps: [
             {
               reply: 'Mecca was a pagan town with no church and no synagogue. Name the person who is supposed to have taught him.',
-              answer: 'The Islamic sources name several. His wife’s cousin Waraqa was a Christian who “used to write the writing with Hebrew letters. He would write from the Gospel in Hebrew” (Sahih al-Bukhari 3). A Christian convert wrote for the Prophet, then left Islam saying, “Muhammad knows nothing but what I have written for him” (Sahih al-Bukhari 3617); the hadith goes on to tell how God caused him to die and the earth cast out his body. In Medina the Jews “used to recite the Torah in Hebrew and they used to explain it in Arabic to the Muslims” (Sahih al-Bukhari 4485). I don’t need one teacher, only a setting where these stories were told, and the hadith describe it.',
+              answer: 'The Islamic sources mention several people. His wife’s cousin Waraqa was a Christian who knew Hebrew writing and copied out parts of the Gospel (Sahih al-Bukhari 3). Another Christian became a Muslim and wrote for the Prophet, then went back to his old faith, saying, “Muhammad knows nothing but what I have written for him” (Sahih al-Bukhari 3617); in fairness, the hadith goes on to tell how the earth threw out his body each time he was buried. And the People of the Book used Hebrew to read the Torah and Arabic to explain it to the Muslims (Sahih al-Bukhari 4485). I don’t need one teacher, only a setting where these stories were told, and the hadith describe it.',
               followUps: [
                 {
                   reply: 'Waraqa died a few days after the first revelation. The same hadith says so. He cannot be the source of twenty-three years of Quran.',
@@ -145,7 +145,7 @@ export const quranSources: Topic = {
                   followUps: [
                     {
                       reply: 'If any man had been feeding him stories, the Quraysh would have produced that man and finished him. They never could.',
-                      answer: 'They made the accusation again and again, and the Quran records it: that other people helped him (Quran 25:4), that a human being taught him (Quran 16:103), that these were legends of the former peoples (Quran 6:25; 8:31; 25:5). The Quran’s reply each time is a denial, not a disproof. The people who said it were his own townsmen, who knew whom he met. That is testimony from his own time, preserved in the Quran itself.',
+                      answer: 'They made the accusation again and again, and the Quran records it: that other people helped him (Quran 25:4), that a human being taught him (Quran 16:103), that these were old fables (Quran 6:25; 8:31; 25:5). The Quran’s reply is a denial, or an appeal to its clear Arabic, not a disproof. The people who said it were his own townsmen, who knew whom he met. That is testimony from his own time, preserved in the Quran itself.',
                     },
                   ],
                 },
@@ -166,8 +166,8 @@ export const quranSources: Topic = {
       ],
       objection: 'Muhammad was illiterate, so he couldn’t have read these books.',
       response:
-        'He didn’t need to read them. These stories circulated orally among Jews and Christians in Arabia, and the Quran itself says his opponents accused him of being taught by a foreigner and of repeating “legends of the former peoples” (Quran 16:103; 25:5). Muhammad also told his followers to retell the stories of the Israelites (Sahih al-Bukhari 3461).',
-      keyPoints: ['Oral circulation, not reading.', 'Opponents noticed (16:103; 25:5).', 'Bukhari 3461: retell Israelite stories.'],
+        'He didn’t need to read them. These stories circulated orally among Jews and Christians in Arabia, and the Quran itself says his opponents accused him of being taught by a foreigner and of repeating “fables of the men of old” (Quran 16:103; 25:5). Muhammad also allowed his followers to pass on what the Israelites told (Sahih al-Bukhari 3461).',
+      keyPoints: ['Oral circulation, not reading.', 'Opponents noticed (16:103; 25:5).', 'Bukhari 3461: Israelite stories allowed.'],
       references: ['Quran 16:103', 'Quran 25:5', 'Sahih al-Bukhari 3461'],
     },
     {
@@ -220,7 +220,7 @@ export const quranSources: Topic = {
     },
     {
       id: 'qs-q2',
-      question: 'Quran 5:32 (“whoever kills a soul… as if he had slain mankind”) matches…',
+      question: 'Quran 5:32 (“whosoever killeth a human being… it shall be as if he had killed all mankind”) matches…',
       options: [
         'A rabbinic teaching in the Mishnah',
         'The Torah’s account of Cain and Abel',
@@ -261,10 +261,10 @@ export const quranSources: Topic = {
         'Poetry inspired by the jinn',
         'Fragments of Greek philosophy',
         'Teachings copied from the Mishnah',
-        'Legends of the former peoples',
+        'Fables of the men of old',
       ],
       answer: 3,
-      explanation: '“Legends of the former peoples which he has written down.”',
+      explanation: 'They said he had had them written down and dictated to him morning and evening.',
     },
     {
       id: 'qs-q6',
@@ -297,7 +297,7 @@ export const quranSources: Topic = {
         'Adam teaches him, as in Genesis',
         'An angel comes and digs the grave',
         'He is shown the way in a dream',
-        'Allah sends a crow to show him',
+        'Allah sends a raven to show him',
       ],
       answer: 3,
       explanation: 'Quran 5:31. Genesis has no bird in the story (Genesis 4:8-12); a raven that teaches burial appears in Jewish legend, in a book finished after Islam began.',
@@ -384,7 +384,7 @@ export const quranSources: Topic = {
         'Biblical writers never quote any book outside the Bible',
       ],
       answer: 1,
-      explanation: 'Paul quotes pagan poets in the same way (Acts 17:28). The Quran says of the casting of lots for Mary, “That is from the news of the unseen which We reveal to you” (Quran 3:44).',
+      explanation: 'Paul quotes pagan poets in the same way (Acts 17:28). The Quran says of the casting of lots for Mary, “This is of the tidings of things hidden. We reveal it unto thee” (Quran 3:44).',
     },
     {
       id: 'qs-q16',
@@ -511,7 +511,7 @@ export const quranSources: Topic = {
         'Her mother chose him before her birth',
       ],
       answer: 2,
-      explanation: 'The Quran says men “cast their pens” to decide (Quran 3:44); in the Protoevangelium, lots are cast with rods.',
+      explanation: 'The Quran says men “threw their pens” to decide (Quran 3:44); in the Protoevangelium, lots are cast with rods.',
     },
     {
       id: 'qs-q27',
@@ -739,19 +739,19 @@ export const quranSources: Topic = {
         'That a human being taught him',
       ],
       answer: 3,
-      explanation: 'His opponents claimed a human taught him (Quran 16:103) and called his recitations legends of the former peoples.',
+      explanation: 'His opponents claimed a human taught him (Quran 16:103) and called his recitations old fables.',
     },
     {
       id: 'qs-q46',
-      question: 'What did Muhammad tell his followers about the stories of Bani Israel (Sahih al-Bukhari 3461)?',
+      question: 'What did Muhammad tell his followers about stories from the Children of Israel (Sahih al-Bukhari 3461)?',
       options: [
         'Never to repeat the stories of the Jews',
         'To read them only in the Hebrew text',
-        'To tell them, for it is not sinful to do so',
+        'That there is no harm in passing them on',
         'To test them against the Torah first',
       ],
       answer: 2,
-      explanation: 'He encouraged his followers to “tell others the stories of Bani Israel… for it is not sinful to do so.”',
+      explanation: 'He told them to relate things from the Children of Israel and said there was no harm in it. His words are often read as permission.',
     },
     {
       id: 'qs-q47',

@@ -10,7 +10,7 @@ export const quranReadings: Topic = {
       heading: 'What your friend has been told',
       keyLine: 'Muslim scholars have always taught that the Quran is recited in several authorized readings, not one text identical to the letter.',
       body: [
-        'Many Muslims grow up hearing that there is one Quran, the same in every mosque and every country, down to the last letter. The verse most often quoted is “Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9). The sameness of the text is then offered as proof that the book is from God, and set against a Bible said to exist in many conflicting versions.',
+        'Many Muslims grow up hearing that there is one Quran, the same in every mosque and every country, down to the last letter. The verse most often quoted is “We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9), where “the Reminder” is taken to be the Quran. The sameness of the text is then offered as proof that the book is from God, and set against a Bible said to exist in many conflicting versions.',
         'There is real substance behind the confidence. The written consonants of the Quran have been remarkably stable since the first century of Islam, and a Muslim in Jakarta and a Muslim in Istanbul will very probably open the same printed text. Say so plainly.',
         'But the simple form of the claim is not what Muslim scholarship teaches. Muslim scholars have always taught that the Quran is recited in several authorized readings, called qira’at, which differ from one another in a great many details of pronunciation and in some words. Printed Qurans in more than one of these readings are in use today. The earlier lessons touched on this. This one sets it out in order.',
       ],
@@ -20,8 +20,8 @@ export const quranReadings: Topic = {
       heading: 'Seven ahruf: what the hadith say',
       keyLine: 'The hadith say the Quran was revealed in seven ways, and Muslim scholars have never agreed what the seven were.',
       body: [
-        'The starting point is a hadith. Umar heard another companion, Hisham bin Hakim, reciting Surat al-Furqan in a way he had not been taught, and dragged him to Muhammad. Muhammad heard each man recite and said of each, “It was revealed in this way” (Sahih al-Bukhari 4992). He then explained that the Quran had been revealed to be recited in seven ways. The Arabic word is ahruf (singular harf), and it is hard to translate: “ways,” “modes,” “styles” and “dialects” are all used.',
-        'Other reports agree. Muhammad said that Gabriel recited to him in one way, and that he kept asking for more until Gabriel recited “in seven different ways” (Sahih al-Bukhari 4991). In another report he pleads that his people cannot manage one way only, and is told at last that in whichever of the seven they recite, “they would be right” (Sahih Muslim 821). The reason given is ease for the people.',
+        'The starting point is a hadith. Umar heard another companion, Hisham bin Hakim, recite Surah 25, al-Furqan, differently from how he had been taught, and dragged him to Muhammad. Muhammad heard each man in turn and said of both that the surah had been revealed that way (Sahih al-Bukhari 4992). He then explained that the Quran had been sent down in seven ways. The Arabic word is ahruf (singular harf), and it is hard to translate: “ways,” “modes,” “styles” and “dialects” are all used.',
+        'Other reports agree. Muhammad said that Gabriel first taught him to recite in one way, and that he kept asking for more until there were seven (Sahih al-Bukhari 4991). In another report he pleads that his people cannot manage one way only, and is told at last that whichever of the seven they use, they have it right (Sahih Muslim 821). The reason given is ease for the people.',
         'What were the seven? Muslim scholars have never agreed. The Sudanese scholar Ahmad Ali al-Imam reports that Ibn Hibban counted thirty-five views and al-Suyuti about forty. The most common view was seven Arab dialects. Others said seven kinds of content, such as commands and prohibitions, and others seven kinds of difference in wording. Ibn al-Jazari (d. 1429), the great later authority on the readings, wrote that he had thought about the difficulty of this hadith for some thirty years. He set aside the dialect view, because Umar and Hisham were both men of Quraysh and spoke the same dialect.',
       ],
       references: ['Sahih al-Bukhari 4992', 'Sahih al-Bukhari 4991', 'Sahih Muslim 821'],
@@ -62,9 +62,9 @@ export const quranReadings: Topic = {
       keyLine: 'Most differences between the readings are of pronunciation, but in some places two printed Qurans do not have the same words.',
       body: [
         'Be honest about proportion first. The great majority of differences are of pronunciation: how long a vowel is held, whether a glottal stop is sounded, how two consonants run together. They do not touch the meaning. Differences of wording are far fewer. Yasin Dutton notes that the index to Ibn Mujahid’s book lists some seven hundred places where the seven readings differ, about forty of them in the written consonants, in a text of roughly 77,000 words. Van Putten speaks of thousands of words affected across the readings. Most of these change the sense slightly or not at all.',
-        'Some can be checked by anyone with two printed copies. The verse numbers given here are those of a Hafs copy. Printed Warsh and al-Duri copies count the verses a little differently, so several of these verses carry a number one lower there: if a verse does not seem to match, look at the one before it. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, where Nafi‘ and most of the ten readers have maliki, “king.” In the Hafs text of another verse God gives a command: “And take, [O believers], from the standing place of Abraham a place of prayer” (Quran 2:125). In Nafi‘’s reading, which Warsh and Qalun transmit, the verb is in the past tense: people took it as a place of prayer.',
-        'In the Hafs text, devout men fought beside a prophet: “with him fought many religious scholars” (Quran 3:146). Nafi‘, Ibn Kathir and Abu ‘Amr read the verb as “was killed.” Hafs opens another verse with a report, “The Prophet said” (Quran 21:4). Most of the other readers have a command, “Say,” and here even Shu‘ba, the other transmitter from ‘Asim, differs from Hafs. In the law on fasting, Hafs speaks of “a ransom [as substitute] of feeding a poor person [each day]” (Quran 2:184), while Nafi‘’s reading has the plural, poor people.',
-        'A few differences are in the consonants themselves. “Said” and “Say” above is one, recorded early as a difference between the copies of Kufa and Basra. In Hafs the Arabic has the pronoun huwa, “He,” in the words translated “then indeed, Allah is the Free of need, the Praiseworthy” (Quran 57:24). In the reading of Nafi‘ and Ibn ‘Amir the word is absent, and the early Muslim scholar Abu ‘Ubayd (d. 838) recorded that the copies of Medina and Syria were written without it and those of Iraq with it. Researchers count about forty such places where the copies sent to the different cities differed by a letter or a short word. None of these examples changes a doctrine, but each is a place where two printed copies of the Quran do not have the same words.',
+        'Some can be checked by anyone with two printed copies. The verse numbers given here are those of a Hafs copy. Printed Warsh and al-Duri copies count the verses a little differently, so several of these verses carry a number one lower there: if a verse does not seem to match, look at the one before it. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, where Nafi‘ and most of the ten readers have maliki, “king.” In the Hafs text of another verse God gives a command: “Take as your place of worship the place where Abraham stood” (Quran 2:125). In Nafi‘’s reading, which Warsh and Qalun transmit, the verb is in the past tense: people took it as a place of prayer.',
+        'In the Hafs text, devout men fought beside a prophet: “a number of devoted men who fought (beside him)” (Quran 3:146). The Arabic verb is qatala. Nafi‘, Ibn Kathir and Abu ‘Amr read the verb as “was killed.” That is qutila, the same written skeleton with other vowels. Hafs opens another verse with a report, “He said” (Quran 21:4), meaning the Prophet. Most of the other readers have a command, “Say,” and here even Shu‘ba, the other transmitter from ‘Asim, differs from Hafs. In the law on fasting, Hafs speaks of “a ransom: the feeding of a man in need” (Quran 2:184), while Nafi‘’s reading has the plural, poor people. The two English translations quoted in this app, Pickthall and ClearQuran, follow the Hafs wording in all of these verses.',
+        'A few differences are in the consonants themselves. “He said” and “Say” above is one, recorded early as a difference between the copies of Kufa and Basra. Another comes at the end of Quran 57:24. Taken word for word, Hafs says that Allah, He is the Self-Sufficient, the Praiseworthy. In the reading of Nafi‘ and Ibn ‘Amir the word for “He,” huwa, is absent. English translations usually hide the difference, because the sense is the same: “Allah is the Absolute, the Owner of Praise” (Quran 57:24). But the early Muslim scholar Abu ‘Ubayd (d. 838) recorded that the copies of Medina and Syria were written without it and those of Iraq with it. Researchers count about forty such places where the copies sent to the different cities differed by a letter or a short word. None of these examples changes a doctrine, but each is a place where two printed copies of the Quran do not have the same words.',
       ],
       references: ['Quran 1:4', 'Quran 2:125', 'Quran 3:146', 'Quran 21:4', 'Quran 2:184', 'Quran 57:24'],
     },
@@ -72,9 +72,9 @@ export const quranReadings: Topic = {
       heading: 'The Muslim explanation, and where it strains',
       keyLine: 'Muslim scholars teach one revelation in several authorized wordings, which is not the same as one text identical to the letter.',
       body: [
-        'Muslim scholars have a considered account of all this, and you should be able to give it fairly. Every one of the ten readings, they teach, was recited by the Prophet and came down from him through so many reciters in each generation that error or collusion is ruled out. The term for this is mutawatir. The readers chose among what they had received and invented nothing, and Uthman’s script was written to carry these recitations. The readings may differ in meaning but never contradict one another, and Ibn al-Jazari appealed here to the Quran’s own test: “If it had been from [any] other than Allah, they would have found within it much contradiction” (Quran 4:82). On this account, “one Quran” means one revelation, recited in the ways God authorized.',
+        'Muslim scholars have a considered account of all this, and you should be able to give it fairly. Every one of the ten readings, they teach, was recited by the Prophet and came down from him through so many reciters in each generation that error or collusion is ruled out. The term for this is mutawatir. The readers chose among what they had received and invented nothing, and Uthman’s script was written to carry these recitations. The readings may differ in meaning but never contradict one another, and Ibn al-Jazari appealed here to the Quran’s own test: “If it had been from other than Allah they would have found therein much incongruity” (Quran 4:82), which he took to mean contradiction. On this account, “one Quran” means one revelation, recited in the ways God authorized.',
         'That account is coherent, and a Christian does not need to show that it is false. Three things sit awkwardly with it. First, it is not the claim most Muslims are given. “One revelation in several authorized wordings” is a different statement from “one text, identical to the letter.” Only the first is what the scholars teach.',
-        'Second, the list of readings has a history. The seven were set out about three hundred years after Muhammad, by one scholar, with the state behind him. In 935 the reciter Ibn Shanabudh was tried and flogged for reciting in public worship readings of Ibn Mas‘ud and others that did not fit Uthman’s script, and he recanted. Another expert, Ibn Miqsam, was made to recant for holding that any reading the script allowed was acceptable if it was good Arabic. A little earlier, al-Tabari had rejected a reading of Abu ‘Amr in Quran 19:19 which Ibn Mujahid kept. And van Putten, pointing to Shady Nasser’s study, notes that the belief in mass transmission of the readings seems to have developed some time after the readers were canonized.',
+        'Second, the list of readings has a history. The seven were set out about three hundred years after Muhammad, by one scholar, with the state behind him. In 935 the reciter Ibn Shanabudh was tried and flogged for reciting in public worship readings of Ibn Mas‘ud and others that did not fit Uthman’s script, and he recanted. Another expert, Ibn Miqsam, was made to recant for holding that any reading the script allowed was acceptable if it was good Arabic. A little earlier, al-Tabari had rejected a reading of Abu ‘Amr in Quran 19:19 which Ibn Mujahid kept. There the angel tells Mary he has come so “that I may bestow on thee” a son (Quran 19:19), and Abu ‘Amr has “that He may bestow.” And van Putten, pointing to Shady Nasser’s study, notes that the belief in mass transmission of the readings seems to have developed some time after the readers were canonized.',
         'Third, the differences are not only in the reciting. The written copies of the different cities differed in about forty places, and the reciters of each city generally followed their own copy. Muslim scholars recorded this openly, and many hold that the copies were written differently on purpose, to carry more of the revealed readings. Researchers who have studied the pattern think small copying slips the likelier cause. Either way, the copies were not identical to the letter.',
       ],
       references: ['Quran 4:82', 'Quran 19:19'],
@@ -102,13 +102,13 @@ export const quranReadings: Topic = {
       id: 'qrd-1',
       objection: 'There is only one Quran. Go to any mosque in the world and you will find the same book, letter for letter.',
       response:
-        'In most mosques you will find the same printed text, and I grant that gladly. It is the transmission called Hafs from ‘Asim. But in much of North and West Africa you would more likely be handed Warsh from Nafi‘, in Libya often Qalun, and in Sudan al-Duri. Muslim scholars accept all of these, and they do not have the same wording in every place. In Quran 1:4 one says “master” and another “king.” In Quran 57:24 one has a word that the other lacks. I am not calling any of them corrupt. I am saying that “letter for letter” is not what your own scholars teach.',
+        'In most mosques you will find the same printed text, and I grant that gladly. It is the transmission called Hafs from ‘Asim. But in much of North and West Africa you would more likely be handed Warsh from Nafi‘, in Libya often Qalun, and in Sudan al-Duri. Muslim scholars accept all of these, and they do not have the same wording in every place. In Quran 1:4 one says “master” and another “king.” In Quran 57:24 one has a word, “He,” that the other lacks. I am not calling any of them corrupt. I am saying that “letter for letter” is not what your own scholars teach.',
       keyPoints: ['Hafs is one transmission among several in use.', 'Warsh, Qalun and al-Duri are recited and printed today.', 'Muslim scholars accept them all, with their differences.'],
       references: ['Quran 1:4', 'Quran 57:24'],
       followUps: [
         {
           reply: 'Those are only differences of pronunciation, like accents. An Englishman and an American read the same book aloud differently.',
-          answer: 'For most of the differences that is a fair picture, and I would say so to any Christian who exaggerates them. Vowel length, the glottal stop and the like make up the great bulk. But some are differences of words. In Quran 3:146 Hafs has men who fought, and Nafi‘’s reading has “was killed.” In Quran 2:125 Hafs has a command and Nafi‘ a past tense. An accent does not turn “fought” into “was killed.”',
+          answer: 'For most of the differences that is a fair picture, and I would say so to any Christian who exaggerates them. Vowel length, the glottal stop and the like make up the great bulk. But some are differences of words. In Quran 3:146 Hafs has men who “fought,” and Nafi‘’s reading has “was killed.” In Quran 2:125 Hafs has a command and Nafi‘ a past tense. An accent does not turn “fought” into “was killed.”',
           followUps: [
             {
               reply: 'Both readings were revealed. Gabriel taught the Prophet both, so both are the Quran, and there is no contradiction between them.',
@@ -207,7 +207,7 @@ export const quranReadings: Topic = {
         },
         {
           reply: 'In law the readings help each other. Scholars use one reading to explain another.',
-          answer: 'They do, and that is a real use. Take Quran 2:184. Hafs speaks of feeding a poor person and Nafi‘’s reading of poor people in the plural, in a verse that sets out a duty. Jurists can reconcile the two. Still, a Muslim who knows only the Hafs text and one who knows only Warsh have read slightly different words in a legal verse. In practice that is a small matter. For the claim that every Muslim reads exactly the same words, it matters.',
+          answer: 'They do, and that is a real use. Take Quran 2:184. Hafs speaks of feeding one needy man and Nafi‘’s reading of poor people in the plural, in a verse that sets out a duty. Jurists can reconcile the two. Still, a Muslim who knows only the Hafs text and one who knows only Warsh have read slightly different words in a legal verse. In practice that is a small matter. For the claim that every Muslim reads exactly the same words, it matters.',
         },
       ],
     },
@@ -236,7 +236,7 @@ export const quranReadings: Topic = {
         'That each way was revealed, and the Quran came in seven ways',
       ],
       answer: 3,
-      explanation: 'Of each he said, “It was revealed in this way” (Sahih al-Bukhari 4992). The Arabic word for the seven ways is ahruf.',
+      explanation: 'He told each man that the surah had been revealed that way (Sahih al-Bukhari 4992). The Arabic word for the seven ways is ahruf.',
     },
     {
       id: 'qrd-q2',
@@ -356,7 +356,7 @@ export const quranReadings: Topic = {
         'Quran 57:24',
       ],
       answer: 0,
-      explanation: 'The verse most often quoted is “Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9).',
+      explanation: 'The verse most often quoted is “We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9).',
     },
     {
       id: 'qrd-q12',
@@ -392,7 +392,7 @@ export const quranReadings: Topic = {
         'Surat Yasin',
       ],
       answer: 0,
-      explanation: 'Umar heard Hisham reciting Surat al-Furqan in a way he had not been taught, and took him to Muhammad.',
+      explanation: 'Umar heard Hisham recite Surah 25 differently from how he himself had been taught, and took him to Muhammad.',
     },
     {
       id: 'qrd-q15',
@@ -662,13 +662,13 @@ export const quranReadings: Topic = {
       id: 'qrd-q37',
       question: 'In Quran 21:4, how do Hafs and most of the other readers differ?',
       options: [
-        'Hafs has “Say”; most others have “The Prophet said”',
-        'Hafs and Shu‘ba both have “said”; the rest “Say”',
-        'Hafs has “The Prophet said”; most others have “Say”',
-        'Hafs has “said”; most others have “was killed”',
+        'Hafs has “Say”; most others have “He said”',
+        'Hafs and Shu‘ba both have “He said”; the rest “Say”',
+        'Hafs has “He said”; most others have “Say”',
+        'Hafs has “He said”; most others have “was killed”',
       ],
       answer: 2,
-      explanation: 'Hafs opens the verse with a report, “The Prophet said.” Most other readers have a command, “Say,” and here even Shu‘ba differs from Hafs.',
+      explanation: 'Hafs opens the verse with a report, “He said,” meaning the Prophet. Most other readers have a command, “Say,” and here even Shu‘ba differs from Hafs.',
     },
     {
       id: 'qrd-q38',
@@ -866,7 +866,7 @@ export const quranReadings: Topic = {
       id: 'qrd-q54',
       question: 'A friend says a permission no longer used is not a loss. What does the lesson point out?',
       options: [
-        'Muhammad said of Hisham’s way, “It was revealed in this way”',
+        'Muhammad said that Hisham’s way was itself revealed',
         'Muhammad called the other ways permitted paraphrases',
         'No hadith speaks of more than one way of reciting',
         'Uthman’s copies still hold all seven ahruf in full',

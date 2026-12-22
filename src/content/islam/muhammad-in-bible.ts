@@ -10,7 +10,7 @@ export const muhammadInBible: Topic = {
       heading: 'Why Muslims look for Muhammad in the Bible',
       keyLine: 'The Quran says Muhammad is found written in the Torah and the Gospel, so it is fair to ask whether he is there.',
       body: [
-        'The Quran says the unlettered prophet is one “whom they find written in what they have of the Torah and the Gospel” (Quran 7:157), and that Jesus brought “good tidings of a messenger to come after me, whose name is Ahmad” (Quran 61:6).',
+        'The Quran says the unlettered prophet is one “whom they will find described in the Torah and the Gospel (which are) with them” (Quran 7:157); the Arabic word for “described” is literally “written.” It also says that Jesus brought “good news of a messenger who will come after me, whose name is Ahmad” (Quran 61:6, ClearQuran). Ahmad means “most praised,” and Pickthall translates the name as “the Praised One.”',
         'Notice that these verses assume the Torah and Gospel in Christian and Jewish hands were reliable enough to find Muhammad in them (see The Islamic Dilemma). So the question is fair: is he there?',
       ],
       references: ['Quran 7:157', 'Quran 61:6'],
@@ -63,7 +63,7 @@ export const muhammadInBible: Topic = {
                   followUps: [
                     {
                       reply: 'Muhammad did work miracles. The moon was split for the people of Mecca, and the Quran itself is his greatest sign.',
-                      answer: 'The hadith do report the splitting of the moon (Sahih al-Bukhari 3637), and the Quran’s surah The Moon opens by saying the moon has split. But when the Quran records people asking him for a sign, its answer is that he is only a warner (Quran 13:7; 29:50). Those two do not sit easily together. And Deuteronomy’s measure is more than a wonder. It is a man with whom God speaks face to face (Numbers 12:8), while the Quran says Allah speaks to no human being except by revelation, from behind a partition or through a messenger (Quran 42:51). Jesus said of Moses, “he wrote about Me” (John 5:46), and Peter named Jesus as that prophet soon after the resurrection (Acts 3:22-26).',
+                      answer: 'The hadith do report the splitting of the moon (Sahih al-Bukhari 3637), and the Quran’s surah The Moon opens by saying the moon has split. But when the Quran records people asking him for a sign, its answer is that he is only a warner (Quran 13:7; 29:50). Those two do not sit easily together. And Deuteronomy’s measure is more than a wonder. It is a man with whom God speaks face to face (Numbers 12:8), while the Quran says Allah speaks to no human being except by revelation, from behind a veil or through a messenger (Quran 42:51). Jesus said of Moses, “he wrote about Me” (John 5:46), and Peter named Jesus as that prophet soon after the resurrection (Acts 3:22-26).',
                     },
                   ],
                 },
@@ -98,7 +98,7 @@ export const muhammadInBible: Topic = {
         { reply: 'The Advocate speaks what he hears. The Holy Spirit does not speak.', answer: 'The Holy Spirit speaks throughout the New Testament: “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul’” (Acts 13:2). And Jesus says this Advocate will be in the disciples (John 14:17). That cannot be said of any man.',
           followUps: [
             {
-              reply: '“He will not speak on His own, but He will speak what He hears” (John 16:13). That is how the Quran describes Muhammad: he does not speak from his own inclination, it is revelation (Quran 53:3-4). And he guided people into all truth with a complete law.',
+              reply: '“He will not speak on His own, but He will speak what He hears” (John 16:13). That is how the Quran describes Muhammad: he does not speak out of his own desire, but only what is revealed to him (Quran 53:3-4). And he guided people into all truth with a complete law.',
               answer: 'Finish what Jesus is saying. “He will glorify Me by taking from what is Mine and disclosing it to you. Everything that belongs to the Father is Mine” (John 16:14-15). The Advocate’s work is to glorify Jesus and to pass on what belongs to Jesus, who says that all the Father has is his. Muhammad taught that Jesus was only a messenger (Quran 4:171). And “you” means the men at the table, who could not yet bear more (John 16:12).',
               followUps: [
                 {
@@ -422,11 +422,11 @@ export const muhammadInBible: Topic = {
         'Machmad',
       ],
       answer: 1,
-      explanation: 'Quran 61:6 has Jesus bring “good tidings of a messenger to come after me, whose name is Ahmad.”',
+      explanation: 'Quran 61:6 has Jesus bring good news of a messenger “whose name is Ahmad” (ClearQuran). Pickthall translates the name: “the Praised One.”',
     },
     {
       id: 'mb-q20',
-      question: 'How does Quran 7:157 describe the prophet whom they find written in the Torah and the Gospel?',
+      question: 'What does Quran 7:157 call the prophet who, it says, is described in the Torah and the Gospel?',
       options: [
         'The prophet like Moses',
         'The Spirit of truth',
@@ -434,7 +434,7 @@ export const muhammadInBible: Topic = {
         'The desire of all nations',
       ],
       answer: 2,
-      explanation: 'The Quran says the unlettered prophet is one “whom they find written in what they have of the Torah and the Gospel” (Quran 7:157).',
+      explanation: 'ClearQuran has “the Unlettered Prophet”; Pickthall has “the Prophet who can neither read nor write.” Both translate the Arabic word ummi (Quran 7:157).',
     },
     {
       id: 'mb-q21',

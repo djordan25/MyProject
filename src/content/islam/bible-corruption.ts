@@ -48,7 +48,7 @@ export const bibleCorruption: Topic = {
               followUps: [
                 {
                   reply: 'The Quran confirms the original Torah given to Moses, not the book that is in your hands.',
-                  answer: 'The Quran speaks of the Torah that existed in Muhammad’s day. It asks why the Jews come to him for judgment “while they have the Torah, in which is the judgement of Allah” (Quran 5:43), and it challenges them, “So bring the Torah and recite it” (Quran 3:93). In the hadith Muhammad has the Torah brought and judges a case by what is read from it (Sahih al-Bukhari 6841). In another report he sets it on a cushion and says, “I believed in you and in Him Who revealed you” (Sunan Abi Dawud 4449). That was the seventh century, and copies of the Torah from before the time of Jesus survive among the Dead Sea Scrolls.',
+                  answer: 'The Quran speaks of the Torah that existed in Muhammad’s day. It asks why the Jews come to him for judgment “when they have the Torah, wherein Allah hath delivered judgment” (Quran 5:43), and it challenges them, “Produce the Torah and read it” (Quran 3:93). In the hadith Muhammad has the Torah brought and judges a case by what is read from it (Sahih al-Bukhari 6841). In another report he sets it on a cushion and says that he believes in it and in the One who sent it down (Sunan Abi Dawud 4449). That was the seventh century, and copies of the Torah from before the time of Jesus survive among the Dead Sea Scrolls.',
                 },
               ],
             },
@@ -66,24 +66,24 @@ export const bibleCorruption: Topic = {
       followUps: [
         {
           reply: 'Then who are the people writing the book with their own hands?',
-          answer: 'The verse does not say, and it does not name the Torah or the Gospel. The verse before it speaks of people who know the Scripture only through wishful thinking (Quran 2:78). Whoever they were, the Quran goes on to say the Jews have the Torah, “in which is the judgement of Allah” (Quran 5:43), and tells Christians to judge by the Gospel (Quran 5:47).',
+          answer: 'The verse does not say. It speaks of some who “write the Scripture with their hands” (Quran 2:79), and it names neither the Torah nor the Gospel. The verse before it speaks of people who know the Scripture only from hearsay (Quran 2:78). Whoever they were, the Quran goes on to say the Jews have the Torah, “wherein Allah hath delivered judgment” (Quran 5:43), and tells Christians to judge by the Gospel (Quran 5:47).',
           followUps: [
             {
-              reply: 'Other verses say it outright: they “distort words from their [proper] usages” (Quran 4:46; 5:13). That is corruption of the text.',
-              answer: 'Look at the kind of distortion those verses describe. In Quran 4:46 it is done in speech: they say “We hear and disobey,” “twisting their tongues.” Another verse speaks of those “who alter the Scripture with their tongues” (Quran 3:78). A third says they “have forgotten a portion” of what they were given (Quran 5:13), which is neglect, not rewriting. A comment preserved in the Book of Tawhid in al-Bukhari’s Sahih explains that they distort by misinterpreting, since no one can remove the wording of a book of Allah. Whether that comment is from Ibn Abbas or from al-Bukhari himself is debated, but it stands in Islam’s most trusted collection.',
+              reply: 'Other verses say it outright: they “change words from their context” (Quran 4:46; 5:13). That is corruption of the text.',
+              answer: 'Look at the kind of distortion those verses describe. In Quran 4:46 it is done in speech: they say “We hear and disobey,” “distorting with their tongues.” So where Pickthall has “change,” ClearQuran says that they take words “out of context.” Another verse speaks of those “who distort the Scripture with their tongues” (Quran 3:78). A third says they “forget a part” of what they were given (Quran 5:13), which is neglect, not rewriting. A comment preserved in the Book of Tawhid in al-Bukhari’s Sahih explains that they distort by misinterpreting, since no one can remove the wording of a book of Allah. Whether that comment is from Ibn Abbas or from al-Bukhari himself is debated, but it stands in Islam’s most trusted collection.',
               followUps: [
                 {
                   reply: 'The great scholars, Ibn Hazm above all, proved that the text itself was corrupted.',
-                  answer: 'Ibn Hazm of Cordoba, who died in 1064, did argue at length that the text was corrupted. That is four centuries after Muhammad. He had read the Bible and found that it does not say what the Quran says is in it, and he put the choice bluntly: either Jews and Christians altered their books, or the Quran is false. He also complains that some Muslims of his own day denied that the books had been altered. The earliest Quran commentators mostly describe the People of the Book hiding or misreading what their books said, though the charge of altering the text was also made early. The Quran itself never plainly says that the text of the Torah or the Gospel was rewritten. It says, “None can alter His words” (Quran 6:115).',
+                  answer: 'Ibn Hazm of Cordoba, who died in 1064, did argue at length that the text was corrupted. That is four centuries after Muhammad. He had read the Bible and found that it does not say what the Quran says is in it, and he put the choice bluntly: either Jews and Christians altered their books, or the Quran is false. He also complains that some Muslims of his own day denied that the books had been altered. The earliest Quran commentators mostly describe the People of the Book hiding or misreading what their books said, though the charge of altering the text was also made early. The Quran speaks of some who changed or twisted words, but it never plainly says that the text of the Torah or the Gospel was rewritten. It says, “There is naught that can change His words” (Quran 6:115).',
                 },
               ],
             },
           ],
         },
       ],
-      objection: 'Quran 2:79 condemns those who write the book with their own hands — that’s the Bible.',
+      objection: 'Quran 2:79 condemns those who “write the Scripture with their hands” — that’s the Bible.',
       response:
-        'The verse condemns people who write something and falsely claim it’s from God. That describes a forgery by some people, not the genuine Torah, which the Quran says contains “the judgement of Allah” (Quran 5:43-44).',
+        'The verse condemns people who write something and falsely claim it’s from God. That describes a forgery by some people, not the genuine Torah, “wherein is guidance and a light” (Quran 5:43-44). The verse does not say that the genuine book was lost or replaced.',
       keyPoints: ['A forgery by some, not the real Torah.', 'The Quran still affirms the Torah (5:43).', 'No mention of changing all copies.'],
       references: ['Quran 2:79', 'Quran 5:43'],
     },
@@ -190,11 +190,11 @@ export const bibleCorruption: Topic = {
       followUps: [
         {
           reply: 'So Muhammad did not trust your scripture.',
-          answer: 'In that hadith he tells Muslims to say, “We believe in Allah and what is revealed to us” (Sahih al-Bukhari 4485), quoting a verse that goes on to affirm what was given to Moses and Jesus (Quran 2:136). Withholding judgment on the Jews’ explanations in Arabic is not the same as calling the Torah corrupt.',
+          answer: 'In that hadith he tells Muslims to say that they believe in Allah and in what has been sent down (Sahih al-Bukhari 4485). Those are words from a verse that goes on to affirm what was given to Moses and Jesus (Quran 2:136). In another version they are to add that they believe in what was sent down to the People of the Book as well (Sahih al-Bukhari 7362). Withholding judgment on explanations in Arabic is not the same as calling the Torah corrupt.',
           followUps: [
             {
-              reply: 'Ibn Abbas was clearer. He said Allah has told you that the people of the scripture “changed their scripture and distorted it” (Sahih al-Bukhari 7363).',
-              answer: 'He did say that, and I do not hide it. It is the opinion of a Companion, not a saying of Muhammad, and he gives his source: the verse about people who write a book with their own hands (Quran 2:79). His purpose is to stop Muslims seeking guidance from Jews and Christians now that they have the Quran. Compare what Muhammad himself did. When a case came to him he asked what was in the Torah, had it brought and read, and judged by it (Sahih al-Bukhari 6841). And the Quran sends Muhammad himself to “those who have been reading the Scripture before you” (Quran 10:94). The Prophet’s practice and the Quran’s words carry more weight than a Companion’s warning.',
+              reply: 'Ibn Abbas was clearer. He said that the People of the Book altered and changed the Book of Allah itself (Sahih al-Bukhari 7363).',
+              answer: 'He did say that, and I do not hide it. It is the opinion of a Companion, not a saying of Muhammad. He says that Allah had told the Muslims this, and his next words echo the verse about people who “write the Scripture with their hands” (Quran 2:79). That verse does not say that every copy was changed. His purpose is to stop Muslims seeking guidance from Jews and Christians now that they have the Quran. Compare what Muhammad himself did. When a case came to him he asked what was in the Torah, had it brought and read, and judged by it (Sahih al-Bukhari 6841). And the Quran sends Muhammad himself to “those who read the Scripture (that was) before thee” (Quran 10:94). The Prophet’s practice and the Quran’s words carry more weight than a Companion’s warning.',
               followUps: [
                 {
                   reply: 'Quran 10:94 is only hypothetical. The Prophet never doubted and never asked.',
@@ -207,7 +207,7 @@ export const bibleCorruption: Topic = {
       ],
       objection: 'Muhammad told us not to believe or disbelieve the People of the Book (Sahih al-Bukhari 4485).',
       response:
-        'That hadith is about Jews explaining the Torah in Arabic — commentary Muslims couldn’t verify — not a verdict that the scripture itself was corrupt. And the Quran is more direct: it tells Christians to judge by the Gospel (Quran 5:47) and Muhammad to ask those who read the earlier scripture (Quran 10:94). The Quran outranks a hadith.',
+        'That hadith is about the Torah being read in Hebrew and explained in Arabic — commentary most Muslims could hardly verify — not a verdict that the scripture itself was corrupt. And the Quran is more direct: it tells Christians to judge by the Gospel (Quran 5:47) and Muhammad to ask those who read the earlier scripture (Quran 10:94). The Quran outranks a hadith.',
       keyPoints: ['Context: Arabic explanations of Hebrew text.', 'Not a verdict of corruption.', 'Quran 5:47 and 10:94 affirm the text.'],
       references: ['Sahih al-Bukhari 4485', 'Quran 5:47', 'Quran 10:94'],
     },
@@ -323,12 +323,12 @@ export const bibleCorruption: Topic = {
       question: 'What situation is Sahih al-Bukhari 4485 about?',
       options: [
         'A ruling that the text of the Torah had been corrupted',
-        'Jews reading the Torah in Hebrew and explaining it in Arabic',
+        'The Torah being read in Hebrew and explained in Arabic',
         'Jews bringing the Torah to Muhammad to judge a case',
         'Companions warning Muslims not to seek guidance from Jews and Christians',
       ],
       answer: 1,
-      explanation: 'Muslims could not check the explanations, so they were told neither to believe nor to disbelieve them. It is not a verdict on the text.',
+      explanation: 'They were told neither to accept the explanations nor to call them false, most likely because they could not check them. It is not a verdict on the text.',
     },
     {
       id: 'bc-q9',
@@ -364,7 +364,7 @@ export const bibleCorruption: Topic = {
         'He asked the Jews to recite it, then corrected its text',
       ],
       answer: 2,
-      explanation: 'Compare Quran 5:43: the Jews “have the Torah, in which is the judgement of Allah.”',
+      explanation: 'Compare Quran 5:43: the Jews “have the Torah, wherein Allah hath delivered judgment.”',
     },
     {
       id: 'bc-q12',
@@ -403,7 +403,7 @@ export const bibleCorruption: Topic = {
       options: [
         'Rewriting the words of the Torah scrolls',
         'Twisting words with the tongue in speech',
-        'Forgetting a portion of what they were given',
+        'Forgetting a part of what they were given',
         'Writing a book and claiming it was from Allah',
       ],
       answer: 1,
@@ -443,7 +443,7 @@ export const bibleCorruption: Topic = {
         'An early commentator who said the Jews only misread their books',
       ],
       answer: 2,
-      explanation: 'He wrote four centuries after Muhammad. The Quran itself never plainly says the text of the Torah or the Gospel was rewritten; it says none can alter Allah’s words (Quran 6:115).',
+      explanation: 'He wrote four centuries after Muhammad. The Quran itself never plainly says the text of the Torah or the Gospel was rewritten; it says that nothing can change Allah’s words (Quran 6:115).',
     },
     {
       id: 'bc-q19',
@@ -563,7 +563,7 @@ export const bibleCorruption: Topic = {
         'The Quran confirms only the Gospel, and says nothing of the Torah',
       ],
       answer: 1,
-      explanation: 'The Quran asks why the Jews come to Muhammad “while they have the Torah, in which is the judgement of Allah” (Quran 5:43).',
+      explanation: 'The Quran asks why the Jews come to Muhammad “when they have the Torah, wherein Allah hath delivered judgment” (Quran 5:43).',
     },
     {
       id: 'bc-q29',
@@ -575,7 +575,7 @@ export const bibleCorruption: Topic = {
         'People who write something and falsely claim it is from God',
       ],
       answer: 3,
-      explanation: 'It describes a forgery by some people, not the genuine Torah, which the Quran says contains “the judgement of Allah.”',
+      explanation: 'It describes a forgery by some people, not the genuine Torah, which the Quran says holds Allah’s own judgment (Quran 5:43).',
     },
     {
       id: 'bc-q30',
@@ -735,7 +735,7 @@ export const bibleCorruption: Topic = {
     },
     {
       id: 'bc-q43',
-      question: 'What does the lesson say about Ibn Abbas’s claim that the People of the Book “changed their scripture” (Sahih al-Bukhari 7363)?',
+      question: 'What does the lesson say about Ibn Abbas’s claim that the People of the Book altered the Book of Allah (Sahih al-Bukhari 7363)?',
       options: [
         'It is a forged report, and so it can safely be ignored',
         'It is a Companion’s opinion, not Muhammad’s saying',

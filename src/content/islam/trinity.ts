@@ -197,7 +197,7 @@ export const trinity: Topic = {
           followUps: [
             {
               reply: 'Your own Bible says God is not the author of confusion (1 Corinthians 14:33). A doctrine nobody can explain is confusion.',
-              answer: 'That verse is about disorderly church meetings: “God is not a God of disorder, but of peace” (1 Corinthians 14:33). A truth that goes beyond us is not the same as a contradiction. Islam has such truths too. The Quran says that Allah is established above the Throne and that he created Adam with his hands (Quran 20:5; 38:75), and a classical Sunni answer is to affirm such verses “without asking how.” If a Muslim may confess what God has revealed about himself without fully grasping it, so may a Christian.',
+              answer: 'That verse is about disorderly church meetings: “God is not a God of disorder, but of peace” (1 Corinthians 14:33). A truth that goes beyond us is not the same as a contradiction. Islam has such truths too. The Quran says that Allah is established on the Throne and that he created Adam with his hands (Quran 20:5; 38:75), and a classical Sunni answer is to affirm such verses “without asking how.” If a Muslim may confess what God has revealed about himself without fully grasping it, so may a Christian.',
             },
           ],
         },
@@ -224,7 +224,7 @@ export const trinity: Topic = {
       ],
       objection: 'Pure monotheism (tawhid) is simpler and more natural than the Trinity.',
       response:
-        'Simpler doesn’t mean truer — the question is what God has revealed. And notice the Quran itself speaks of God’s Word and Spirit in exalted ways: Jesus is “His word” and “a soul from Him” (Quran 4:171), and God supported Jesus with the “Pure Spirit” (Quran 2:87). The Bible reveals who that Word and Spirit truly are: God himself.',
+        'Simpler doesn’t mean truer — the question is what God has revealed. And notice the Quran itself speaks of God’s Word and Spirit in exalted ways: Jesus is “His word” and “a spirit from Him” (Quran 4:171), and God supported Jesus with “the Holy Spirit” (Quran 2:87), whom Muslims usually take to be the angel Gabriel. The Bible reveals who that Word and Spirit truly are: God himself.',
       keyPoints: ['Simplicity isn’t the test; revelation is.', 'Quran 4:171 — Word and Spirit.', 'The Bible identifies them as God.'],
       references: ['Quran 4:171', 'Quran 2:87', 'John 1:1', 'John 14:26'],
     },
@@ -245,7 +245,7 @@ export const trinity: Topic = {
                   followUps: [
                     {
                       reply: 'That is different. Islam removed the idols and restored the religion of Abraham.',
-                      answer: 'That is the Muslim claim, and I understand it. My point is about the argument. Islam kept rites that the pagan Arabs practiced before Muhammad. Walking between Safa and Marwa was one of the ceremonies of the pre-Islamic period (Sahih al-Bukhari 1648), and of the Black Stone Umar said, “I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah’s Messenger kissing you I would not have kissed you” (Sahih al-Bukhari 1597). You would say that resemblance to paganism does not prove pagan origin. I agree. So the same charge against the Trinity has to be dropped, and the real question is what the Scriptures teach.',
+                      answer: 'That is the Muslim claim, and I understand it. My point is about the argument. Islam kept rites that the pagan Arabs practiced before Muhammad. Muhammad’s companion Anas said the Muslims had disliked walking between Safa and Marwa, because it was a rite of the pagan age, until the Quran approved it (Sahih al-Bukhari 1648). And Umar told the Black Stone that it was only a stone, with no power to harm or help, and that he kissed it only because he had seen the Prophet do so (Sahih al-Bukhari 1597). You would say that resemblance to paganism does not prove pagan origin. I agree. So the same charge against the Trinity has to be dropped, and the real question is what the Scriptures teach.',
                     },
                   ],
                 },
@@ -931,12 +931,12 @@ export const trinity: Topic = {
       question: 'Which titles does Quran 4:171 give Jesus, according to the lesson?',
       options: [
         '“The First and the Last”',
-        '“His word” and “a soul from Him”',
+        '“His word” and “a spirit from Him”',
         '“Lord of all” and “Author of life”',
         '“The God who sees me”',
       ],
       answer: 1,
-      explanation: 'Jesus is “His word” and “a soul from Him” (Quran 4:171). The Bible reveals who that Word and Spirit truly are.',
+      explanation: 'Jesus is “His word” and “a spirit from Him” (Quran 4:171). The Bible reveals who that Word and Spirit truly are.',
     },
     {
       id: 'tr-q59',

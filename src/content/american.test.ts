@@ -5,7 +5,6 @@ const files = import.meta.glob<string>(['../**/*.{ts,tsx}', '../../README.md', '
 
 /** Quotations, titles and names that keep the spelling they were published with, and one stored id. */
 const KEPT = [
-  'judgement of Allah', // Quran 5:43, Sahih International
   'right to be worshipped but Allah', // Sahih al-Bukhari 25
   'judged amongst them', // Sahih al-Bukhari 3043
   'whole copies, be burnt”', // Sahih al-Bukhari 4987

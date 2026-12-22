@@ -148,7 +148,7 @@ export const crossAndResurrection: Topic = {
               followUps: [
                 {
                   reply: 'The word of God should not need that kind of harmonizing. The Quran tells its stories without such differences.',
-                  answer: 'It does not. The Quran tells of Moses at the fire three times, and the words spoken to him differ each time: “Indeed, I am your Lord, so remove your sandals” (Quran 20:12), “O Moses, indeed it is I - Allah, the Exalted in Might, the Wise” (Quran 27:9), and “O Moses, indeed I am Allah, Lord of the worlds” (Quran 28:30). Muslims say, reasonably, that each passage gives part of what was said. That is all I am saying about the Gospels. If selective reporting is a contradiction, it is one in the Quran too.',
+                  answer: 'It does not. The Quran tells of Moses at the fire three times, and the words spoken to him differ each time: “I am your Lord. Take off your shoes” (Quran 20:12), “O Moses, it is I, Allah, the Almighty, the Wise” (Quran 27:9), and “O Moses, it is I, Allah, the Lord of the Worlds” (Quran 28:30). Muslims say, reasonably, that each passage gives part of what was said. That is all I am saying about the Gospels. If selective reporting is a contradiction, it is one in the Quran too.',
                 },
               ],
             },

@@ -22,7 +22,7 @@ export const understandingIslam: Topic = {
         'The Quran: believed to be the literal, uncreated word of Allah, revealed to Muhammad through the angel Gabriel (Jibril) between roughly AD 610 and 632. It has 114 surahs (chapters).',
         'The Sunnah: the example of Muhammad — what he said, did and approved — recorded in the hadith. Most of Islamic practice (how to pray, fast, etc.) comes from the hadith, not the Quran alone. The Quran itself commands obedience to the Messenger (Quran 3:32).',
         'Sunni Muslims (the large majority) regard Sahih al-Bukhari and Sahih Muslim as the two most authentic hadith collections. That is why this course leans on them first: a Sunni Muslim cannot simply dismiss them.',
-        'A note on translation: Quran quotations here follow Sahih International, a widely used translation made by Muslims. Words in [square brackets] are the translators’ additions and are not in the Arabic. Sometimes they soften a difficulty, so notice them.',
+        'A note on translation: Quran quotations here follow Marmaduke Pickthall, a British convert to Islam, whose translation came out in 1930. His English is old-fashioned (“ye” means “you,” and “hath” means “has”), so where it is hard to follow a lesson may quote Talal Itani’s modern ClearQuran. Each Quran popup shows both. Words in (parentheses) are Pickthall’s additions and are not in the Arabic. Sometimes they soften a difficulty or settle a question that the Arabic leaves open, so notice them. ClearQuran does not mark its additions in this way, so compare the two.',
       ],
       references: ['Quran 3:32', 'Quran 15:9'],
     },
@@ -52,7 +52,7 @@ export const understandingIslam: Topic = {
       keyLine: 'Muslims honor Jesus as one of the greatest prophets, but the Quran denies that he is the Son of God or was crucified.',
       body: [
         'Muslims honor Jesus (Isa) as one of the greatest prophets. The Quran affirms his virgin birth (Quran 3:47), calls him the Messiah and “a word from Him” (Quran 3:45), and credits him with miracles including healing and raising the dead (Quran 3:49).',
-        'But the Quran denies that Jesus is the Son of God (Quran 19:88-92), denies that he was crucified (Quran 4:157), and insists he was “but a messenger” (Quran 5:75).',
+        'But the Quran denies that Jesus is the Son of God (Quran 19:88-92), denies that he was crucified (Quran 4:157), and insists he was “only a messenger” (Quran 5:75).',
         'This gives you common ground: a Muslim already respects Jesus. Your task is to show that the Jesus of history — and even hints in the Quran itself — point to far more than a prophet.',
       ],
       references: ['Quran 3:45-49', 'Quran 4:157', 'Quran 5:75', 'Quran 19:88-92'],
@@ -80,7 +80,7 @@ export const understandingIslam: Topic = {
           followUps: [
             {
               reply: 'You read them in English. The Quran can only be understood in Arabic, and with the scholars to explain it.',
-              answer: 'I use Sahih International, a translation made by Muslims, and I check the classical commentators such as Ibn Kathir. The Quran says it was made “easy for remembrance” (Quran 54:17) and that Muhammad was sent to all mankind (Quran 34:28). Most Muslims are not Arabs and meet the Quran in translation too. If the translation misleads at a particular verse, show me where and I will look again.',
+              answer: 'I use Pickthall, a translation made by a Muslim, compare it with a modern one, and check the classical commentators such as Ibn Kathir. The Quran says it was made “easy to remember” (Quran 54:17) and that Muhammad was sent to all mankind (Quran 34:28). Most Muslims are not Arabs and meet the Quran in translation too. If the translation misleads at a particular verse, show me where and I will look again.',
               followUps: [
                 {
                   reply: 'A translation still gives you verses without their context. You need to know when and why each verse was revealed.',
@@ -116,11 +116,11 @@ export const understandingIslam: Topic = {
           followUps: [
             {
               reply: 'The prayer was handed down by the practice of the whole community, generation after generation. That is not hadith.',
-              answer: 'Then you already accept guidance from outside the Quran, carried by the community. That is what the hadith claim to be. The Quran itself points to instruction it does not contain: it speaks of the direction of prayer “which you used to face” (Quran 2:143), yet no verse of the Quran commands that first direction. Muhammad was giving binding instruction that is not in the book.',
+              answer: 'Then you already accept guidance from outside the Quran, carried by the community. That is what the hadith claim to be. The Quran itself points to instruction it does not contain: it speaks of the direction of prayer “which ye formerly observed” (Quran 2:143), yet no verse of the Quran commands that first direction. Muhammad was giving binding instruction that is not in the book.',
               followUps: [
                 {
                   reply: 'To obey the Messenger is to obey the message he delivered, which is the Quran. His only duty was to deliver it.',
-                  answer: 'The Quran asks for more than that. It says they do not truly believe until they make Muhammad judge of their disputes and accept his decisions without resistance (Quran 4:65). It calls him “an excellent pattern” (Quran 33:21) and says he was sent to make clear to the people what was sent down to them (Quran 16:44). Decisions, a pattern of life and explanations are not the text of the Quran. Without some record of them, those verses cannot be obeyed today.',
+                  answer: 'The Quran asks for more than that. It says people are not believers until they let Muhammad judge their disputes and accept his decisions with no ill feeling (Quran 4:65). It calls him “a good example” (Quran 33:21) and says the revelation came to him so that he could explain it to mankind (Quran 16:44). Decisions, a pattern of life and explanations are not the text of the Quran. Without some record of them, those verses cannot be obeyed today.',
                 },
               ],
             },
@@ -167,7 +167,7 @@ export const understandingIslam: Topic = {
           answer: 'I am glad the Quran defends the virgin birth. But to honor a man is to take him at his word, and Jesus said he must be killed and rise again (Mark 8:31) and that he came “to give His life as a ransom for many” (Mark 10:45). He spoke of his death as the hour when he would be glorified (John 12:23-24). To say it never happened does not rescue his honor. It removes the thing he said he came to do.',
           followUps: [
             {
-              reply: 'When Jesus returns he will break the cross and rule as a Muslim. That will show whose Jesus is the real one.',
+              reply: 'When Jesus returns he will rule as a Muslim and break the cross. That will show whose Jesus is the real one.',
               answer: 'That is from the hadith: the son of Mary will descend as a just ruler and break the cross (Sahih al-Bukhari 2222). Notice what Islam grants here. Jesus is alive now, and he, not Muhammad, is the one who comes back at the end to rule. The Bible says the same and gives the reason: God will judge the world by the man he has appointed, and he has given proof of this “by raising Him from the dead” (Acts 17:31). Why is it Jesus who returns?',
             },
           ],
@@ -243,15 +243,15 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q7',
-      question: 'In the Sahih International translation, what do words in [square brackets] show?',
+      question: 'In Pickthall’s translation, what do words in (parentheses) show?',
       options: [
         'Words Muhammad spoke to explain the verse',
         'Words found only in the oldest Arabic manuscripts',
         'Words taken from the Sahih hadith',
-        'Words the translators added, not in the Arabic',
+        'Words the translator added, not in the Arabic',
       ],
       answer: 3,
-      explanation: 'The brackets mark the translators’ additions. Sometimes they soften a difficulty, so notice them.',
+      explanation: 'Pickthall marks his own additions with parentheses. Sometimes they soften a difficulty, so notice them.',
     },
     {
       id: 'iu-q8',
@@ -339,7 +339,7 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q15',
-      question: 'Which verse says the Messiah, son of Mary, “was not but a messenger”?',
+      question: 'Which verse says the Messiah, son of Mary, “was no other than a messenger”?',
       options: [
         'Quran 3:45',
         'Quran 3:49',
@@ -347,7 +347,7 @@ export const understandingIslam: Topic = {
         'Quran 5:75',
       ],
       answer: 3,
-      explanation: 'The Quran insists Jesus was “but a messenger” (Quran 5:75), though it gives him the titles Messiah and “a word from Him” (Quran 3:45).',
+      explanation: 'The Quran insists Jesus was “only a messenger” (Quran 5:75), though it gives him the titles Messiah and “a word from Him” (Quran 3:45).',
     },
     {
       id: 'iu-q16',
@@ -519,15 +519,15 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q30',
-      question: 'Who made the Sahih International translation of the Quran that the lesson quotes?',
+      question: 'Who was Marmaduke Pickthall, whose translation of the Quran the lesson follows?',
       options: [
-        'Muslim translators',
-        'Secular academics',
-        'Christian scholars',
-        'The commentator Ibn Kathir',
+        'A British convert to Islam',
+        'A secular academic',
+        'A Christian missionary',
+        'A classical commentator',
       ],
       answer: 0,
-      explanation: 'Sahih International is a widely used translation made by Muslims.',
+      explanation: 'Pickthall was a British convert to Islam, and his translation came out in 1930. A Muslim cannot say that it was made by Islam’s critics.',
     },
     {
       id: 'iu-q31',
@@ -803,7 +803,7 @@ export const understandingIslam: Topic = {
         'Most have memorized the whole Quran in Arabic',
       ],
       answer: 1,
-      explanation: 'Most Muslims are not Arabs and meet the Quran in translation too. The Quran also says it was made “easy for remembrance” (Quran 54:17).',
+      explanation: 'Most Muslims are not Arabs and meet the Quran in translation too. The Quran also says it was made “easy to remember” (Quran 54:17).',
     },
     {
       id: 'iu-q54',
@@ -879,7 +879,7 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q60',
-      question: 'What does the lesson draw from the Quran’s mention of a direction of prayer “which you used to face” (Quran 2:143)?',
+      question: 'What does the lesson draw from the Quran’s mention of a direction of prayer “which ye formerly observed” (Quran 2:143)?',
       options: [
         'The direction of prayer never changed',
         'The Quran gives every detail of the prayer',

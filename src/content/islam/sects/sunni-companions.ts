@@ -11,7 +11,7 @@ export const sunniCompanions: Topic = {
       keyLine: 'Everything in Sunni Islam passes through Muhammad’s companions, so doubt about them touches all they handed on.',
       body: [
         'A companion (sahabi) is a person who met Muhammad as a believer and died a Muslim. That is the definition given by the Sunni scholar Ibn Hajar, who died in 1449, and it takes in many thousands of people. Sunni doctrine holds that all of them are upright (‘udul). In practice this means that a hadith scholar examines every narrator in a chain for honesty and memory until he reaches the companion at the top. The companion’s honesty is taken as given.',
-        'The texts behind the doctrine are well known. Muhammad said, “The best people are those of my generation, and then those who will come after them” (Sahih al-Bukhari 6429; see also Sahih Muslim 2533). He said, “Do not abuse my companions for if any one of you spent gold equal to Uhud (in Allah’s Cause) it would not be equal to a Mud or even a half Mud spent by one of them” (Sahih al-Bukhari 3673). The Quran says Allah is pleased with the first emigrants and helpers (Quran 9:100) and with those who pledged themselves under the tree (Quran 48:18).',
+        'The texts behind the doctrine are well known. Muhammad ranked his own generation as the best of people, then the next, and then the one after that (Sahih al-Bukhari 6429; see also Sahih Muslim 2533). He forbade insulting his companions. If a later Muslim gave away a mountain of gold the size of Uhud, he said, it would not match the small measure, or even the half measure, that one of them gave (Sahih al-Bukhari 3673). The Quran says Allah is pleased with the first emigrants and helpers (Quran 9:100) and with those who pledged themselves under the tree (Quran 48:18).',
         'Everything in Sunni Islam passes through these people. Every hadith begins with a companion. The Quran itself was gathered and copied by companions (Sahih al-Bukhari 4986, 4987). An early hadith master, Abu Zur‘a al-Razi, is reported to have said that anyone who belittles a companion is attacking the witnesses in order to bring down the Quran and the Sunna. The creed of al-Tahawi, which is accepted across the Sunni schools, calls love of the companions part of faith and hatred of them unbelief and hypocrisy.',
         'So this is not a side issue. If the witnesses are in doubt, so is what they handed on. The question for this lesson is what the Sunni books themselves say about them. The hard facts below nearly all come from Sahih al-Bukhari and Sahih Muslim, and nothing comes from Shia books.',
       ],
@@ -21,10 +21,10 @@ export const sunniCompanions: Topic = {
       heading: 'The succession: the shed and the inheritance',
       keyLine: 'Bukhari records that the best generation was divided over power from the first day, and over property soon after.',
       body: [
-        'Muhammad died in 632 without an agreed successor. Days before, he asked for writing materials to set down “a statement after which you will not go astray.” Umar said he was very ill and that “we have got Allah’s Book with us and that is sufficient for us.” The companions quarreled at the bedside, Muhammad sent them out, and Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
-        'Umar later told the story of the succession from the pulpit. As soon as Muhammad was dead, the men of Medina met in a roofed shed to choose a leader of their own. Abu Bakr and Umar hurried there. Umar says, “‘Ali and Zubair and whoever was with them, opposed us.” One of the men of Medina proposed, “There should be one ruler from us and one from you.” Voices rose, Umar feared a split, and he took Abu Bakr’s hand and pledged allegiance on the spot. He admitted afterward that the pledge “was given suddenly and it was successful. No doubt, it was like that, but Allah saved (the people) from its evil” (Sahih al-Bukhari 6830).',
-        'Then came the inheritance. Fatima, Muhammad’s daughter, asked Abu Bakr for her share of her father’s lands. Abu Bakr refused, saying he had heard Muhammad say that prophets leave no inheritance. “Therefore Fatima left Abu Bakr and did not speak to him till she died” (Sahih al-Bukhari 6725). She lived six months more. Ali buried her at night without telling Abu Bakr, and only after her death did he give his own pledge (Sahih al-Bukhari 4240). Yet Muhammad had said, “Fatima is a part of me, and he who makes her angry, makes me angry” (Sahih al-Bukhari 3714).',
-        'Sunnis answer that Abu Bakr was obeying what he had heard from Muhammad, and that the saying about Fatima’s anger was spoken when Ali proposed to take a second wife. Some read “did not speak to him” as meaning that she did not raise the inheritance again. Many cite a report in al-Bayhaqi, outside the six books, that Abu Bakr visited Fatima in her last illness and she was reconciled to him. Ibn Hajar accepts it, while noting that its chain is incomplete: it stops at a narrator of the next generation. The Shia read these events very differently (see Ali, Ghadir Khumm and the Imamate). You do not need to decide who was right. Notice only what Bukhari records: the best generation was divided over power from the first day, and over property soon after.',
+        'Muhammad died in 632 without an agreed successor. Days before, he asked for writing materials so that he could leave them something to keep them from going astray. Umar said that the pain had overcome him, and that they had the Book of Allah, which was enough. The companions quarreled at the bedside and Muhammad sent them out. Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
+        'Umar later told the story of the succession from the pulpit. As soon as Muhammad was dead, the men of Medina met in a roofed shed to choose a leader of their own. Abu Bakr and Umar hurried there. Umar says that the men of Medina opposed them, and that Ali, al-Zubayr and those with them stayed away. One of the men of Medina proposed two rulers, one from each side. Voices rose, Umar feared a split, and he took Abu Bakr’s hand and pledged allegiance on the spot. He admitted afterward that the pledge had been a sudden, unplanned thing, though he said that Allah had kept them from the harm of it and that no one among them was Abu Bakr’s equal (Sahih al-Bukhari 6830).',
+        'Then came the inheritance. Fatima, Muhammad’s daughter, asked Abu Bakr for her share of her father’s lands. Abu Bakr refused, saying he had heard Muhammad say that what he left was not to be inherited but given as charity. Fatima broke with Abu Bakr and never spoke to him again (Sahih al-Bukhari 6725). She lived six months more. Ali buried her by night and did not tell Abu Bakr, and only after her death did he give his own pledge (Sahih al-Bukhari 4240). Yet Muhammad had said that Fatima was part of him, and that to anger her was to anger him (Sahih al-Bukhari 3714).',
+        'Sunnis answer that Abu Bakr was obeying what he had heard from Muhammad, and that the saying about Fatima’s anger was spoken when Ali proposed to take a second wife. Some take the report that she did not speak to him to mean that she did not raise the inheritance again. Many cite a report in al-Bayhaqi, outside the six books, that Abu Bakr visited Fatima in her last illness and she was reconciled to him. Ibn Hajar accepts it, while noting that its chain is incomplete: it stops at a narrator of the next generation. The Shia read these events very differently (see Ali, Ghadir Khumm and the Imamate). You do not need to decide who was right. Notice only what Bukhari records: the best generation was divided over power from the first day, and over property soon after.',
       ],
       references: ['Sahih al-Bukhari 114', 'Sahih al-Bukhari 6830', 'Sahih al-Bukhari 6725', 'Sahih al-Bukhari 4240', 'Sahih al-Bukhari 3714'],
     },
@@ -32,21 +32,21 @@ export const sunniCompanions: Topic = {
       heading: 'Uthman, the Camel and Siffin',
       keyLine: 'Leading companions went to war with one another, and companions killed companions at the Camel and at Siffin.',
       body: [
-        'Abu Bakr ruled for two years and Umar for ten. Umar was stabbed at prayer in 644 by a non-Arab unbeliever (Sahih al-Bukhari 3700). The third caliph, Uthman, was not killed by an outsider. In 656 Muslims from the provinces besieged him in his house in Medina and killed him. Bukhari mentions the siege (Sahih al-Bukhari 695) and calls what followed “the first civil strife,” which “took place because of the murder of ‘Uthman” (Sahih al-Bukhari 4024).',
-        'Ali became caliph, and within months he faced an army led by Aisha, Muhammad’s widow, with Talha and al-Zubayr, two of the most senior companions. They met near Basra in 656. The battle is named after the camel Aisha rode. Before it, Ali’s envoy Ammar told the people of Kufa that Aisha was the Prophet’s wife in this world and the next, “But Allah has put you to test whether you obey Him … or her” (Sahih al-Bukhari 7100). Al-Zubayr said to his son on the day, “Today one will be killed either as an oppressor or as an oppressed one” (Sahih al-Bukhari 3129). Talha and al-Zubayr both died. Ali, Talha and al-Zubayr are all on the list of ten men whom Muhammad promised Paradise (Sunan Abi Dawud 4649).',
-        'The next year Ali fought Mu‘awiya, the governor of Syria and a kinsman of Uthman, at Siffin on the Euphrates (Sahih al-Bukhari 4844, 7308). Ammar died there in Ali’s army. Muhammad had told him, “A group of rebels would kill you” (Sahih Muslim 2916), and had said of him, “He will be inviting them … to Paradise and they will invite him to Hell-fire” (Sahih al-Bukhari 447). Muslim historians give the dead at the Camel in thousands and at Siffin in tens of thousands. The numbers are uncertain. That companions killed companions in both battles is not.',
-        'Ali was murdered in 661 by a Muslim from a group that had broken with him. His son Hasan made peace with Mu‘awiya (Sahih al-Bukhari 2704), who founded the Umayyad dynasty. Under the Umayyads a governor of Medina ordered a companion to curse Ali (Sahih Muslim 2409).',
+        'Abu Bakr ruled for two years and Umar for ten. Umar was stabbed at prayer in 644 by a non-Arab unbeliever (Sahih al-Bukhari 3700). The third caliph, Uthman, was not killed by an outsider. In 656 Muslims from the provinces besieged him in his house in Medina and killed him. Bukhari mentions the siege (Sahih al-Bukhari 695). He also passes on a saying of the early scholar Sa‘id ibn al-Musayyab in which the killing of Uthman is the first strife, or fitna, among Muslims (Sahih al-Bukhari 4024).',
+        'Ali became caliph, and within months he faced an army led by Aisha, Muhammad’s widow, with Talha and al-Zubayr, two of the most senior companions. They met near Basra in 656. The battle is named after the camel Aisha rode. Before it, Ali’s envoy Ammar told the people of Kufa that Aisha was the Prophet’s wife in this world and the next, but that Allah was testing them to see whether they would obey him or her (Sahih al-Bukhari 7100). Al-Zubayr told his son that anyone killed that day would die “either as an oppressor or as an oppressed one,” and that he expected to die wronged himself (Sahih al-Bukhari 3129). Talha and al-Zubayr both died. Ali, Talha and al-Zubayr are all on the list of ten, Muhammad himself among them, who are promised Paradise (Sunan Abi Dawud 4649).',
+        'The next year Ali fought Mu‘awiya, the governor of Syria and a kinsman of Uthman, at Siffin on the Euphrates. Bukhari has the memories of Abu Wa’il, who was there and said what an evil thing Siffin was (Sahih al-Bukhari 7308; see also 4844). Ammar died there in Ali’s army. Muhammad had told him that the party in the wrong would kill him (Sahih Muslim 2916), and that he would be calling them to Paradise while they called him to the Fire (Sahih al-Bukhari 447). Muslim historians give the dead at the Camel in thousands and at Siffin in tens of thousands. The numbers are uncertain. That companions killed companions in both battles is not.',
+        'Ali was murdered in 661 by a Muslim from a group that had broken with him. His son Hasan made peace with Mu‘awiya (Sahih al-Bukhari 2704), who founded the Umayyad dynasty. Under the Umayyads a governor of Medina ordered a companion, Sahl ibn Sa‘d, to curse Ali. Sahl refused (Sahih Muslim 2409).',
       ],
-      references: ['Sahih al-Bukhari 3700', 'Sahih al-Bukhari 695', 'Sahih al-Bukhari 4024', 'Sahih al-Bukhari 7100', 'Sahih al-Bukhari 3129', 'Sunan Abi Dawud 4649', 'Sahih al-Bukhari 4844', 'Sahih Muslim 2916', 'Sahih al-Bukhari 447', 'Sahih al-Bukhari 2704', 'Sahih Muslim 2409'],
+      references: ['Sahih al-Bukhari 3700', 'Sahih al-Bukhari 695', 'Sahih al-Bukhari 4024', 'Sahih al-Bukhari 7100', 'Sahih al-Bukhari 3129', 'Sunan Abi Dawud 4649', 'Sahih al-Bukhari 4844', 'Sahih al-Bukhari 7308', 'Sahih Muslim 2916', 'Sahih al-Bukhari 447', 'Sahih al-Bukhari 2704', 'Sahih Muslim 2409'],
     },
     {
       heading: 'What Muhammad is reported to have said about it',
       keyLine: 'Sunni books record Muhammad warning Muslims not to kill one another and saying some companions would be taken from him.',
       body: [
-        'The same books record Muhammad’s warnings. At his last pilgrimage he said, “Do not (become infidels) revert to disbelief after me by striking the necks (cutting the throats) of one another” (Sahih al-Bukhari 121). He said, “Abusing a Muslim is Fusuq (an evil doing) and killing him is Kufr (disbelief)” (Sahih al-Bukhari 48).',
-        'And he said, “When two Muslims fight (meet) each other with their swords, both the murderer as well as the murdered will go to the Hell-fire” (Sahih al-Bukhari 31; see also Sahih Muslim 2888). Look at how that report comes to us. A man was on his way to fight for Ali. The companion Abu Bakra stopped him and quoted this saying to turn him back. So a companion applied it to the companions’ own war.',
-        'Then there is the hadith of the Pond, the basin where Muhammad will meet his people on the Last Day. “Some of my companions will come to me at my Lake Fount, and after I recognize them, they will then be taken away from me, whereupon I will say, ‘My companions!’ Then it will be said, ‘You do not know what they innovated (new things) in the religion after you’” (Sahih al-Bukhari 6582). Other versions add that “they turned apostate as renegades” (Sahih al-Bukhari 6585), and one ends, “I did not see anyone of them escaping except a few who were like camels without a shepherd” (Sahih al-Bukhari 6587).',
-        'Be fair about how Sunnis read this. One version in Bukhari carries a narrator’s note: “Those were the apostates who renegade from Islam during the Caliphate of Abu Bakr who fought them” (Sahih al-Bukhari 3447). That is the standard Sunni answer, and the objections below weigh it. Notice also the words of al-Bara, who had pledged under the tree. When a younger man congratulated him on it he replied, “You do not know what we have done after him” (Sahih al-Bukhari 4170). And the Quran says there were hypocrites in Medina whom Muhammad himself could not identify (Quran 9:101).',
+        'The same books record Muhammad’s warnings. At his last pilgrimage he told the crowd not to turn back into unbelievers once he was gone, striking one another’s necks (Sahih al-Bukhari 121). He also said that insulting a Muslim is wickedness (fusuq) and that fighting him is unbelief (kufr) (Sahih al-Bukhari 48). The Arabic word there means fighting, though a common English version has “killing.”',
+        'And he said that if two Muslims face each other with swords, the killer and the killed are both in the Fire. The killed man is there too because he was eager to kill the other (Sahih al-Bukhari 31; see also Sahih Muslim 2888). Look at how that report comes to us. A man was on his way to fight for Ali. The companion Abu Bakra stopped him and quoted this saying to turn him back. So a companion applied it to the companions’ own war.',
+        'Then there is the hadith of the Pond, the basin where Muhammad will meet his people on the Last Day. Some of his companions will come to him there. He will recognize them, and they will be pulled away from him. He will call out, “My companions!” and be told that he does not know what new things they did after he was gone (Sahih al-Bukhari 6582). Other versions add that they turned back on their heels, that is, went back on their faith (Sahih al-Bukhari 6585). One ends with Muhammad saying that he thinks only a few of them will get away, no more than the strays of a herd of camels (Sahih al-Bukhari 6587).',
+        'Be fair about how Sunnis read this. One version in Bukhari carries a narrator’s note that these are the people who left Islam in Abu Bakr’s time and whom Abu Bakr fought (Sahih al-Bukhari 3447). That is the standard Sunni answer, and the objections below weigh it. Notice also the words of al-Bara, who had pledged under the tree. When a younger man congratulated him on it he replied, “You do not know what we have done after him” (Sahih al-Bukhari 4170). In Arabic he uses the same verb as the hadith of the Pond. And the Quran says there were hypocrites in Medina whom Muhammad himself could not identify (Quran 9:101).',
       ],
       references: ['Sahih al-Bukhari 121', 'Sahih al-Bukhari 48', 'Sahih al-Bukhari 31', 'Sahih Muslim 2888', 'Sahih al-Bukhari 6582', 'Sahih al-Bukhari 6585', 'Sahih al-Bukhari 6587', 'Sahih al-Bukhari 3447', 'Sahih al-Bukhari 4170', 'Quran 9:101'],
     },
@@ -55,8 +55,8 @@ export const sunniCompanions: Topic = {
       keyLine: 'Sunni scholars have real answers about the companions, and some are sound as far as they go, but others strain.',
       body: [
         'Sunni scholars have faced these reports for a thousand years, and you should know their answers before you raise the subject. First, uprightness does not mean sinlessness. It means that the companions did not lie about the Prophet. Second, the wars were ijtihad, an honest effort to reach the right judgment. Muhammad said that a judge who reasons and is right has two rewards, and one who reasons and is wrong still has one (Sahih al-Bukhari 7352). Most Sunnis hold that Ali was in the right and Mu‘awiya mistaken but excused.',
-        'Third, the Quran calls both sides believers: “if two factions among the believers should fight, then make settlement between the two” (Quran 49:9). Fourth, the people turned from the Pond are the tribes who left Islam after Muhammad died. Fifth, Muslims are told to hold their tongues about what passed between the companions and to think well of all of them.',
-        'These answers deserve respect, and some of them are sound as far as they go. A sinner can tell the truth. But see where they strain. The saying about two rewards is about a ruling given by someone in authority. To cover two Muslim armies and their dead with it is a long stretch, when Muhammad also spoke directly about Muslims who meet with swords. A companion applied that saying to this very war, though most of the others did not. The same verse that calls both sides believers also says that one side may be the oppressor and must be fought. And the rule of silence is a rule against looking at the evidence.',
+        'Third, the Quran calls both sides believers: “if two parties of believers fall to fighting, then make peace between them” (Quran 49:9). Fourth, the people turned from the Pond are the tribes who left Islam after Muhammad died. Fifth, Muslims are told to hold their tongues about what passed between the companions and to think well of all of them.',
+        'These answers deserve respect, and some of them are sound as far as they go. A sinner can tell the truth. But see where they strain. The saying about two rewards is about a ruling given by someone in authority. To cover two Muslim armies and their dead with it is a long stretch, when Muhammad also spoke directly about Muslims who meet with swords. A companion applied that saying to this very war, though most of the others did not. The same verse that calls both sides believers also says that one side may be in the wrong and must be fought. And the rule of silence is a rule against looking at the evidence.',
         'There is a deeper difficulty. Apart from the Quran’s praise of groups among them, the reports that commend the companions come to us through the companions. So their good character rests largely on their own word, and the rule that all are upright was fixed by the scholars whose whole discipline depended on it.',
       ],
       argument: [
@@ -93,27 +93,27 @@ export const sunniCompanions: Topic = {
       id: 'snc-1',
       objection: 'Allah himself praised the companions in the Quran. He is pleased with them and they with him (Quran 9:100; 48:18). Who are you to find fault with people Allah is pleased with?',
       response:
-        'Those verses are real praise, and I am not cursing anyone. I am reading what Bukhari records. But look at how exact the verses are. One speaks of the first emigrants and helpers and “those who followed them with good conduct” (Quran 9:100). The other speaks of those who pledged under the tree, at that moment (Quran 48:18). The Quran also rebukes companions. At Uhud, “Among you are some who desire this world” (Quran 3:152). At Hunayn they turned and fled (Quran 9:25). And there were hypocrites in Medina of whom it says, “You, [O Muhammad], do not know them” (Quran 9:101). The Quran does not teach that every companion was upright.',
+        'Those verses are real praise, and I am not cursing anyone. I am reading what Bukhari records. But look at how exact the verses are. One speaks of the first emigrants and helpers and “those who followed them in goodness” (Quran 9:100). The other speaks of those who pledged under the tree, at that moment (Quran 48:18). The Quran also rebukes companions. At Uhud, “Some of you desired the world” (Quran 3:152). At Hunayn they turned and fled (Quran 9:25). And it tells Muhammad that there were hypocrites in Medina whom he did not know (Quran 9:101). The Quran does not teach that every companion was upright.',
       keyPoints: ['The praise is real but specific.', 'The Quran also rebukes companions.', 'Hypocrites in Medina were unknown even to Muhammad (Quran 9:101).'],
       references: ['Quran 9:100', 'Quran 48:18', 'Quran 3:152', 'Quran 9:25', 'Quran 9:101'],
       followUps: [
         {
           reply: 'Those rebukes ended in forgiveness. The same verse about Uhud says Allah has already forgiven them. Their sins are pardoned and their rank stands.',
-          answer: 'It does say that, and it makes my point. They were sinners who needed forgiving, as we all are. But pardon for breaking ranks at Uhud is not a certificate for what happened thirty years later at the Camel and Siffin. Al-Bara had pledged under the tree, and when he was congratulated on it he said, “You do not know what we have done after him” (Sahih al-Bukhari 4170).',
+          answer: 'It does say that, and it makes my point. They were sinners who needed forgiving, as we all are. But pardon for breaking ranks at Uhud is not a certificate for what happened thirty years later at the Camel and Siffin. Al-Bara had pledged under the tree, and when he was congratulated on it he answered that the other man had no idea what they had done since Muhammad died (Sahih al-Bukhari 4170).',
           followUps: [
             {
               reply: 'Al-Bara spoke from humility. The pious always think little of their own deeds.',
-              answer: 'Perhaps so. I cannot see his heart. But his words point to things done after Muhammad that his admirer did not know of, and what the companions did after Muhammad includes the civil wars. And the hadith of the Pond says nearly the same thing from the other side: “You do not know what they innovated (new things) in the religion after you” (Sahih al-Bukhari 6582). Two reports in Bukhari say that after Muhammad some who had been with him went wrong.',
+              answer: 'Perhaps so. I cannot see his heart. But his words point to things done after Muhammad that his admirer did not know of, and what the companions did after Muhammad includes the civil wars. And the hadith of the Pond says nearly the same thing from the other side, with the same Arabic verb: Muhammad is told that he does not know what new things they did after him (Sahih al-Bukhari 6582). Two reports in Bukhari point the same way: after Muhammad, some who had been with him went wrong.',
             },
           ],
         },
         {
-          reply: 'Allah describes them as “forceful against the disbelievers, merciful among themselves” (Quran 48:29). That is Allah’s own description.',
+          reply: 'Allah describes them as “hard against the disbelievers and merciful among themselves” (Quran 48:29). That is Allah’s own description.',
           answer: 'Then set it beside Basra and Siffin. Were they merciful among themselves there? Either the verse describes them as they were when it came down and gives no guarantee for the future, or the history contradicts it. You need not take my word for the history. Ammar told the people of Kufa that Allah was testing them, whether they would obey him or Aisha (Sahih al-Bukhari 7100).',
           followUps: [
             {
-              reply: 'The verse ends with a promise of forgiveness and a great reward for them. The Arabic word “among them” there explains who is meant. It does not mean only some of them.',
-              answer: 'I accept that Sunni commentators read it that way, and I will not rest anything on one preposition. My point comes from the description itself. The verse says they were merciful to one another. Bukhari has al-Zubayr say on the day of the Camel, “Today one will be killed either as an oppressor or as an oppressed one” (Sahih al-Bukhari 3129). Both cannot describe the same people at the same time.',
+              reply: 'The verse ends with a promise of forgiveness and a great reward for them. The Arabic word minhum, “of them,” only explains who is meant. It does not mean just some of them.',
+              answer: 'Pickthall’s English does have “such of them as believe.” But I accept that Sunni commentators read it your way, and I will not rest anything on one preposition. My point comes from the description itself. The verse says they were merciful to one another. Bukhari has al-Zubayr say on the day of the Camel that every man killed would be a wrongdoer or a man wronged (Sahih al-Bukhari 3129). Both cannot describe the same people at the same time.',
             },
           ],
         },
@@ -123,7 +123,7 @@ export const sunniCompanions: Topic = {
       id: 'snc-2',
       objection: 'What happened between the companions was ijtihad. Each side sincerely sought the truth. The Prophet said that the one who judges and is right has two rewards and the one who errs has one. So both sides are rewarded.',
       response:
-        'I know that hadith (Sahih al-Bukhari 7352). It is about someone in authority giving a ruling. To stretch it over two armies and thousands of dead is a long step. And Muhammad spoke directly about Muslims who take up swords against each other: “When two Muslims fight (meet) each other with their swords, both the murderer as well as the murdered will go to the Hell-fire” (Sahih al-Bukhari 31). Abu Bakra quoted that to stop a man from joining Ali’s army. A companion applied it to this very war.',
+        'I know that hadith (Sahih al-Bukhari 7352). It is about someone in authority giving a ruling. To stretch it over two armies and thousands of dead is a long step. And Muhammad spoke directly about Muslims who take up swords against each other: both the killer and the killed are in the Fire (Sahih al-Bukhari 31). Abu Bakra quoted that to stop a man from joining Ali’s army. A companion applied it to this very war.',
       keyPoints: ['The two-rewards hadith is about a ruling, not a battle.', 'The two-swords hadith speaks of Muslims fighting Muslims.', 'A companion applied it to Ali’s war.'],
       references: ['Sahih al-Bukhari 7352', 'Sahih al-Bukhari 31', 'Sahih al-Bukhari 48', 'Sahih al-Bukhari 121'],
       followUps: [
@@ -133,11 +133,11 @@ export const sunniCompanions: Topic = {
           followUps: [
             {
               reply: 'Abu Bakra’s view was his own ijtihad. Greater companions than he did fight. Ali was the rightful caliph, and the Quran commands fighting the faction that transgresses (Quran 49:9).',
-              answer: 'Then one side was the faction that transgresses, and that verse does not reward both sides. It says, “fight against the one that oppresses” (Quran 49:9). The hadith tell us which side that was. Muhammad told Ammar, “A group of rebels would kill you” (Sahih Muslim 2916), and Ammar died at Siffin in Ali’s army, killed by men who Bukhari says would be inviting him to Hell-fire (Sahih al-Bukhari 447). How is that side upright and rewarded?',
+              answer: 'Then one side was the faction that transgresses, and that verse does not reward both sides. It says, “fight ye that which doeth wrong” (Quran 49:9), that is, fight the side in the wrong. The hadith tell us which side that was. Muhammad told Ammar that the party in the wrong would kill him (Sahih Muslim 2916), and the Arabic word there comes from the same root as the verse. Ammar died at Siffin in Ali’s army, killed by men who, as Bukhari has it, were calling him to the Fire (Sahih al-Bukhari 447). How is that side upright and rewarded?',
               followUps: [
                 {
                   reply: 'The verse still calls both factions believers. A sin, even a grave one, does not take a Muslim out of Islam. That is the Sunni position against the Kharijites.',
-                  answer: 'I agree, and I am not saying they stopped being Muslims. I am saying something smaller. Men who did what Muhammad called kufr, killing a Muslim (Sahih al-Bukhari 48), cannot also be witnesses whose uprightness is beyond question. Sinners who are still believers: that is what Christians say of everyone. But then the rule that all the companions are upright has gone, and with it the reason for taking their reports unexamined.',
+                  answer: 'I agree, and I am not saying they stopped being Muslims. I am saying something smaller. Muhammad called fighting a Muslim kufr (Sahih al-Bukhari 48). Take that, as your scholars do, for a grave sin and not for leaving Islam. Even so, men who did it cannot also be witnesses whose uprightness is beyond question. Sinners who are still believers: that is what Christians say of everyone. But then the rule that all the companions are upright has gone, and with it the reason for taking their reports unexamined.',
                 },
               ],
             },
@@ -145,7 +145,7 @@ export const sunniCompanions: Topic = {
         },
         {
           reply: 'They were reconciled. Ali treated Aisha with honor and sent her home under escort. Hasan made peace with Mu‘awiya, just as the Prophet had foretold.',
-          answer: 'Bukhari does record Hasan’s peace and the saying about him (Sahih al-Bukhari 2704), and I am glad of every reconciliation. But that peace came after Ali had been murdered and after the dead of two battles. It did not hold. Under the Umayyads a governor of Medina ordered a companion to curse Ali (Sahih Muslim 2409). And in 680 Hasan’s brother Husayn was killed at Karbala by the army of Mu‘awiya’s son.',
+          answer: 'Bukhari does record Hasan’s peace and the saying about him (Sahih al-Bukhari 2704), and I am glad of every reconciliation. But that peace came after Ali had been murdered and after the dead of two battles. It did not hold. Under the Umayyads a governor of Medina ordered a companion to curse Ali, though he refused (Sahih Muslim 2409). And in 680 Hasan’s brother Husayn was killed at Karbala by the army of Mu‘awiya’s son.',
           followUps: [
             {
               reply: 'Yazid was not a companion, and Sunnis do not defend what was done at Karbala.',
@@ -159,29 +159,29 @@ export const sunniCompanions: Topic = {
       id: 'snc-3',
       objection: 'The hadith of the Pond is about the tribes who left Islam after the Prophet died and whom Abu Bakr fought. It is not about the great companions. Bukhari itself says so.',
       response:
-        'You are right that this is the Sunni reading, and Bukhari gives it as a narrator’s note (Sahih al-Bukhari 3447). I take it seriously. But weigh three things. Muhammad recognizes these people and calls them “My companions.” The charge in one version is that they “innovated (new things) in the religion” (Sahih al-Bukhari 6582), which fits people who stayed inside Islam and changed it better than tribes who walked away. And another version says only a few escape (Sahih al-Bukhari 6587). Even on your reading, people who had met Muhammad as believers ended in the Fire. So being his companion was no guarantee.',
+        'You are right that this is the Sunni reading, and Bukhari gives it as a narrator’s note (Sahih al-Bukhari 3447). I take it seriously. It has support too, since several versions say these people turned back on their heels (Sahih al-Bukhari 6585). But weigh three things. Muhammad recognizes them and calls them “My companions.” He is surprised, and has to be told what they did after him (Sahih al-Bukhari 6582). And another version says that only a few escape (Sahih al-Bukhari 6587). Even on your reading, people who had met Muhammad as believers ended in the Fire. So being his companion was no guarantee.',
       keyPoints: ['Grant that Bukhari records the Sunni reading.', 'Muhammad calls them his companions and is surprised.', 'Even on that reading, companionship guaranteed nothing.'],
       references: ['Sahih al-Bukhari 3447', 'Sahih al-Bukhari 6582', 'Sahih al-Bukhari 6585', 'Sahih al-Bukhari 6587'],
       followUps: [
         {
           reply: 'A companion, by definition, is one who died as a Muslim. Those who apostatized were never companions in the technical sense.',
-          answer: 'Then the definition is doing all the work: all companions are upright, because anyone who turned out badly is no longer counted as a companion. That is a circle. And in the hadith Muhammad himself is taken by surprise, just as the Quran says of the hypocrites in Medina, “You, [O Muhammad], do not know them” (Quran 9:101). If he could not tell, how could hadith scholars two centuries later?',
+          answer: 'Then the definition is doing all the work: all companions are upright, because anyone who turned out badly is no longer counted as a companion. That is a circle. And in the hadith Muhammad himself is taken by surprise, just as the Quran tells him of hypocrites in Medina whom he did not know (Quran 9:101). If he could not tell, how could hadith scholars two centuries later?',
           followUps: [
             {
               reply: 'The Prophet told Hudhayfa the names of the hypocrites, and none of them narrates hadith. The scholars checked.',
-              answer: 'Muslim does record that Hudhayfa was told of twelve hypocrites among the companions (Sahih Muslim 2779). So there were at least twelve, by your own book, and the report does not name them. As for checking, the Sunni rule is that a companion’s honesty is not put to the test. That is what “all upright” means. The scholars examined each narrator in the chain until they reached a companion, and there the examination stopped.',
+              answer: 'Muslim does record that Hudhayfa was told of twelve hypocrites among the companions (Sahih Muslim 2779). So there were twelve, by your own book, and the report does not name them. As for checking, the Sunni rule is that a companion’s honesty is not put to the test. That is what “all upright” means. The scholars examined each narrator in the chain until they reached a companion, and there the examination stopped.',
               followUps: [
                 {
                   reply: 'The scholars did compare the companions’ reports with one another. And Allah has vouched for them in the Quran, which is worth more than any human examination.',
-                  answer: 'The Quran praises groups at particular moments, and in the same passage says there were hypocrites among them (Quran 9:100; 9:101). It vouches for no single narrator. Take al-Walid ibn ‘Uqba, a companion by the Sunni definition. Classical commentators say the verse “if there comes to you a disobedient one with information, investigate” (Quran 49:6) came down about him, and Muslim records that he was flogged for drinking after he had led the dawn prayer (Sahih Muslim 1707). So the Quran itself tells believers to check a companion’s report.',
+                  answer: 'The Quran praises groups at particular moments, and in the same passage says there were hypocrites among them (Quran 9:100; 9:101). It vouches for no single narrator. Take al-Walid ibn ‘Uqba, a companion by the Sunni definition. Classical commentators say the verse “If an evil-liver bring you tidings, verify it” (Quran 49:6), that is, check the news a wicked man brings you, came down about him, and Muslim records that he was flogged for drinking after he had led the dawn prayer (Sahih Muslim 1707). So the Quran itself tells believers to check a companion’s report.',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'The word “innovated” there means their apostasy. The other narrations say plainly that they turned apostate.',
-          answer: 'Some versions do say so (Sahih al-Bukhari 6585). Others speak only of innovating (Sahih al-Bukhari 6582) or of those who “changed” after him (Sahih al-Bukhari 6584). Grant your reading all the same. People who prayed behind Muhammad, whom he knew by face, are driven from the Pond. Then no one can say of any companion, simply because he was a companion, that his word is beyond question.',
+          reply: 'The new things they did were their apostasy. The other narrations say plainly that they turned apostate.',
+          answer: 'Some versions do say so (Sahih al-Bukhari 6585). Others say only that they did new things (Sahih al-Bukhari 6582) or that they changed after him (Sahih al-Bukhari 6584). Grant your reading all the same. People whom Muhammad recognizes and calls his companions are driven from the Pond. Then no one can say of any companion, simply because he was a companion, that his word is beyond question.',
           followUps: [
             {
               reply: 'None of that touches Abu Bakr, Umar, Uthman or Ali. They were promised Paradise by name.',
@@ -205,7 +205,7 @@ export const sunniCompanions: Topic = {
           followUps: [
             {
               reply: 'Their quarrel was over politics, not over their honesty as reporters. No companion ever lied about the Prophet.',
-              answer: 'That is the very thing that needs showing, and it cannot be shown by reports that come through the companions themselves. In the introduction to Sahih Muslim, Ibn Sirin says that people did not ask for chains of narrators until the strife broke out. Then they said, name your men to us. Sunni scholars usually take that strife to be the first civil war, though some academics date it to the second, in the 680s. So reports could no longer be taken on trust. And companions corrected one another. When Aisha heard what Umar and his son reported about the dead being punished for their family’s weeping, she said, “By Allah, Allah’s Messenger did not say that a believer is punished by the weeping of his relatives” (Sahih al-Bukhari 1288).',
+              answer: 'That is the very thing that needs showing, and it cannot be shown by reports that come through the companions themselves. In the introduction to Sahih Muslim, Ibn Sirin says that people did not ask for chains of narrators until the strife broke out. Then they said, name your men to us. Sunni scholars usually take that strife to be the first civil war, though some academics date it to the second, in the 680s. So reports could no longer be taken on trust. And companions corrected one another. Umar had reported Muhammad as saying that the dead are punished for their family’s weeping. When Aisha was told of it, she swore that Muhammad had not said this of a believer. What he said, by her account, was that Allah adds to an unbeliever’s punishment in this way (Sahih al-Bukhari 1288).',
               followUps: [
                 {
                   reply: 'A slip of memory is not a lie. Uprightness means they did not lie on purpose, and the scholars compared their reports.',
@@ -217,7 +217,7 @@ export const sunniCompanions: Topic = {
         },
         {
           reply: 'Abu Bakr was right about the inheritance. Prophets leave no heirs. Fatima’s anger was only human, and she was reconciled to him before she died.',
-          answer: 'I am not judging who was right about the land. The report of a reconciliation is in al-Bayhaqi, outside the six books, and Ibn Hajar, who accepts it, grants that its chain is incomplete. Bukhari says she did not speak to him till she died (Sahih al-Bukhari 6725), and that Ali held back his pledge for those six months and buried her at night without telling Abu Bakr (Sahih al-Bukhari 4240). Whoever was right, Muhammad’s daughter and his closest friend were divided within months of his death. That is my only point.',
+          answer: 'I am not judging who was right about the land. The report of a reconciliation is in al-Bayhaqi, outside the six books, and Ibn Hajar, who accepts it, grants that its chain is incomplete. Bukhari says that she never spoke to him again (Sahih al-Bukhari 6725), and that Ali held back his pledge for those six months and buried her by night, unknown to Abu Bakr (Sahih al-Bukhari 4240). Whoever was right, Muhammad’s daughter and his closest friend were divided within months of his death. That is my only point.',
           followUps: [
             {
               reply: 'Ali did give his pledge in the end and served under the three caliphs before him. That shows there was no lasting quarrel.',
@@ -273,11 +273,11 @@ export const sunniCompanions: Topic = {
       followUps: [
         {
           reply: 'The Quran is mass-transmitted. It does not depend on the character of any one companion.',
-          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that “a large part of the Qur’an may be lost,” and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burned (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Burning and the Lost Verses.',
+          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that much of the Quran would be lost, and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burned (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Burning and the Lost Verses.',
           followUps: [
             {
               reply: 'All the companions accepted Uthman’s copy. Their agreement is the guarantee.',
-              answer: 'Their agreement is worth as much as their uprightness, and that is the thing in question. And Uthman is the caliph whom Muslims besieged in his own house (Sahih al-Bukhari 695). His murder began the first civil war (Sahih al-Bukhari 4024). I cannot treat that generation as beyond question on the text and plainly divided on everything else.',
+              answer: 'Their agreement is worth as much as their uprightness, and that is the thing in question. And Uthman is the caliph whom Muslims besieged in his own house (Sahih al-Bukhari 695). A report in Bukhari calls his killing the first strife among Muslims (Sahih al-Bukhari 4024), and civil war followed. I cannot treat that generation as beyond question on the text and plainly divided on everything else.',
             },
           ],
         },
@@ -311,13 +311,13 @@ export const sunniCompanions: Topic = {
       id: 'snc-q2',
       question: 'Which saying is the main hadith behind the Sunni view of the first generation?',
       options: [
-        '“Fatima is a part of me, and he who makes her angry, makes me angry”',
-        '“The best people are those of my generation”',
-        '“A group of rebels would kill you”',
-        '“Abusing a Muslim is Fusuq (an evil doing)”',
+        'That whoever makes Fatima angry has made him angry',
+        'That the people of his own generation are the best',
+        'That the party in the wrong would kill Ammar',
+        'That insulting a fellow Muslim is wickedness',
       ],
       answer: 1,
-      explanation: 'Sahih al-Bukhari 6429 and Sahih Muslim 2533.',
+      explanation: 'He ranked his own generation first, then the two after it (Sahih al-Bukhari 6429; Sahih Muslim 2533).',
     },
     {
       id: 'snc-q3',
@@ -338,22 +338,22 @@ export const sunniCompanions: Topic = {
         'Abu Bakr gave her the land after Ali spoke for her',
         'She took her case to Umar, who ruled in her favor',
         'She was reconciled to him within the month',
-        'She left him and did not speak to him till she died',
+        'She broke with him and never spoke to him again',
       ],
       answer: 3,
-      explanation: 'Muhammad had said, “Fatima is a part of me, and he who makes her angry, makes me angry” (Sahih al-Bukhari 3714).',
+      explanation: 'Muhammad had said that Fatima was part of him and that to anger her was to anger him (Sahih al-Bukhari 3714).',
     },
     {
       id: 'snc-q5',
-      question: 'In Umar’s own account (Sahih al-Bukhari 6830), what did he admit about the pledge of allegiance to Abu Bakr?',
+      question: 'In Umar’s own account (Sahih al-Bukhari 6830), what did he admit about the pledge given to Abu Bakr?',
       options: [
         'That it followed long consultation with Ali and al-Zubayr',
         'That Muhammad had named Abu Bakr in a written statement',
-        'That it was given suddenly, though Allah saved the people from its evil',
+        'That it was sudden and unplanned, though Allah kept them from harm',
         'That the men of Medina were the first to propose Abu Bakr',
       ],
       answer: 2,
-      explanation: 'He also says that Ali and al-Zubayr opposed them, and that the men of Medina wanted a ruler of their own.',
+      explanation: 'He also says that Ali and al-Zubayr stayed away, and that the men of Medina wanted a ruler of their own.',
     },
     {
       id: 'snc-q6',
@@ -365,7 +365,7 @@ export const sunniCompanions: Topic = {
         'Soldiers of Mu‘awiya, on their way to Siffin',
       ],
       answer: 1,
-      explanation: 'Bukhari mentions the siege (Sahih al-Bukhari 695) and calls his murder the cause of the first civil strife (Sahih al-Bukhari 4024).',
+      explanation: 'Bukhari mentions the siege (Sahih al-Bukhari 695) and has a report that calls his killing the first strife among Muslims (Sahih al-Bukhari 4024).',
     },
     {
       id: 'snc-q7',
@@ -389,7 +389,7 @@ export const sunniCompanions: Topic = {
         'The one who struck first bears all the blame',
       ],
       answer: 2,
-      explanation: 'Muhammad said, “both the murderer as well as the murdered will go to the Hell-fire” (Sahih al-Bukhari 31). Abu Bakra quoted it to turn a man back from fighting for Ali.',
+      explanation: 'He said the killed man is there too because he was eager to kill the other (Sahih al-Bukhari 31). Abu Bakra quoted the saying to turn a man back from fighting for Ali.',
     },
     {
       id: 'snc-q9',
@@ -401,19 +401,19 @@ export const sunniCompanions: Topic = {
         'Ammar quoted it to the people of Kufa before the Camel',
       ],
       answer: 0,
-      explanation: 'So a companion applied the saying to the companions’ own war, which is why the later exception for them is hard to maintain.',
+      explanation: 'Sahih Muslim 2888 names Ali as the man he was going to help. So a companion applied the saying to the companions’ own war, which is why the later exception for them is hard to maintain.',
     },
     {
       id: 'snc-q10',
       question: 'In the hadith of the Pond (Sahih al-Bukhari 6582), why are some of Muhammad’s companions taken away from him?',
       options: [
         'They had not made the pilgrimage with him',
-        'They innovated in the religion after him',
+        'They did new things after he was gone',
         'They had not pledged under the tree with him',
         'They had been too slow to give their pledge',
       ],
       answer: 1,
-      explanation: 'He is told, “You do not know what they innovated (new things) in the religion after you” (Sahih al-Bukhari 6582).',
+      explanation: 'He calls them his companions and is told that he does not know what they did after him (Sahih al-Bukhari 6582). Other versions say that they turned back from their faith.',
     },
     {
       id: 'snc-q11',
@@ -449,7 +449,7 @@ export const sunniCompanions: Topic = {
         'That none were left after the emigration',
       ],
       answer: 2,
-      explanation: '“You, [O Muhammad], do not know them” (Quran 9:101). If he could not tell, later scholars could not either.',
+      explanation: 'The verse tells Muhammad that he does not know them, but that Allah does (Quran 9:101). If he could not tell, later scholars could not either.',
     },
     {
       id: 'snc-q14',
@@ -457,11 +457,11 @@ export const sunniCompanions: Topic = {
       options: [
         'That he would die in his bed',
         'That he would become caliph',
-        'That a group of rebels would kill him',
+        'That the party in the wrong would kill him',
         'That he would be the first to enter Paradise',
       ],
       answer: 2,
-      explanation: 'Sahih Muslim 2916. Bukhari adds that he would be inviting them to Paradise and they would be inviting him to Hell-fire (Sahih al-Bukhari 447).',
+      explanation: 'See Sahih Muslim 2916. Bukhari adds that Ammar would be calling them to Paradise while they called him to the Fire (Sahih al-Bukhari 447).',
     },
     {
       id: 'snc-q15',
@@ -570,7 +570,7 @@ export const sunniCompanions: Topic = {
       id: 'snc-q24',
       question: 'In the shed, what did one of the men of Medina propose?',
       options: [
-        '“There should be one ruler from us and one from you”',
+        'That each side should have a ruler of its own',
         'That Abu Bakr and Umar should rule together',
         'That the choice should wait until Ali arrived',
         'That Ali should rule, as Muhammad had wished before he died',
@@ -664,7 +664,7 @@ export const sunniCompanions: Topic = {
     },
     {
       id: 'snc-q32',
-      question: 'Who said to his son on the day of the Camel, “Today one will be killed either as an oppressor or as an oppressed one”?',
+      question: 'Who told his son on the day of the Camel that anyone killed would be either a wrongdoer or a man wronged?',
       options: [
         'Al-Zubayr',
         'Ali’s envoy Ammar',
@@ -672,7 +672,7 @@ export const sunniCompanions: Topic = {
         'Abu Bakra',
       ],
       answer: 0,
-      explanation: 'Al-Zubayr said it (Sahih al-Bukhari 3129). He and Talha both died in the battle.',
+      explanation: 'Al-Zubayr said it, and he expected to be one of the wronged (Sahih al-Bukhari 3129). He and Talha both died in the battle.',
     },
     {
       id: 'snc-q33',
@@ -684,7 +684,7 @@ export const sunniCompanions: Topic = {
         'A governor of Medina ordered a companion to curse Ali',
       ],
       answer: 3,
-      explanation: 'Hasan had made peace with Mu‘awiya, who founded the Umayyad dynasty, yet under the Umayyads a companion was ordered to curse Ali.',
+      explanation: 'Hasan had made peace with Mu‘awiya, who founded the Umayyad dynasty, yet under the Umayyads a companion, Sahl ibn Sa‘d, was ordered to curse Ali. He refused.',
     },
     {
       id: 'snc-q34',
@@ -692,44 +692,44 @@ export const sunniCompanions: Topic = {
       options: [
         'Not to abuse his companions after he was gone',
         'To obey whoever would rule as caliph after him',
-        'Not to revert to disbelief by striking one another’s necks',
+        'Not to turn back to unbelief and kill one another',
         'To hold to Allah’s Book alone, which would be enough for them',
       ],
       answer: 2,
-      explanation: 'He warned, “Do not (become infidels) revert to disbelief after me by striking the necks (cutting the throats) of one another.”',
+      explanation: 'He told them not to become unbelievers again once he was gone, striking one another’s necks.',
     },
     {
       id: 'snc-q35',
-      question: 'In Sahih al-Bukhari 48, what does Muhammad call killing a Muslim?',
+      question: 'In Sahih al-Bukhari 48, what does Muhammad call fighting a Muslim?',
       options: [
-        'Fusuq (an evil doing)',
-        'Kufr (disbelief)',
+        'Fusuq (wickedness)',
+        'Kufr (unbelief)',
         'An error that ijtihad excuses',
-        'A lesser sin than abusing him',
+        'A lesser sin than insulting him',
       ],
       answer: 1,
-      explanation: '“Abusing a Muslim is Fusuq (an evil doing) and killing him is Kufr (disbelief).”',
+      explanation: 'He calls insulting a Muslim fusuq and fighting him kufr. The Arabic word means fighting, though a common English version has “killing.”',
     },
     {
       id: 'snc-q36',
       question: 'In one version of the hadith of the Pond (Sahih al-Bukhari 6587), who escapes?',
       options: [
-        'Only a few, like camels without a shepherd',
+        'Only a few, like the strays of a herd of camels',
         'All but a few of them, who had turned apostate',
         'All who had pledged under the tree',
         'Only the ten who were promised Paradise',
       ],
       answer: 0,
-      explanation: 'That version ends, “I did not see anyone of them escaping except a few who were like camels without a shepherd.”',
+      explanation: 'That version ends with Muhammad saying that he thinks very few of them will get away, as few as stray camels.',
     },
     {
       id: 'snc-q37',
       question: 'When a younger man congratulated al-Bara on pledging under the tree, what did he reply?',
       options: [
-        '“The praise belongs to the Prophet, not to us”',
-        '“Allah has forgiven us all that we did after him”',
-        '“We were the best of all the generations”',
-        '“You do not know what we have done after him”',
+        'That the praise belonged to the Prophet, not to them',
+        'That Allah had forgiven all that they did after him',
+        'That they were the best of all the generations',
+        'That the man did not know what they had done since',
       ],
       answer: 3,
       explanation: 'Al-Bara had himself pledged under the tree (Sahih al-Bukhari 4170). His words point to things done after Muhammad.',
@@ -871,9 +871,9 @@ export const sunniCompanions: Topic = {
       question: 'What is the Sunnis’ own word for these early conflicts?',
       options: [
         'Ijtihad, an honest effort',
-        'Kufr, disbelief',
+        'Kufr, unbelief',
         'Fitna, a trial',
-        'Fusuq, an evil doing',
+        'Fusuq, wickedness',
       ],
       answer: 2,
       explanation: 'Many Sunnis feel these events as a grief. Their own word for them is fitna, a trial.',

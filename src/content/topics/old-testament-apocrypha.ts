@@ -210,12 +210,12 @@ export const oldTestamentApocrypha: Topic = {
         {
           reply: 'A book from God would not leave its followers unsure which pages are his. That uncertainty is a sign that the Scripture was not preserved.',
           answer:
-            'I see why it looks that way, but being unsure about the standing of seven books is a different thing from losing or changing the text. Nobody says these books were altered. The question is only how to class them. And the Quran itself speaks of the Scriptures that Jews and Christians had in the seventh century as something they could be told to follow: “let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47). The Gospels that Christians had then are the Gospels we have now, and they are the same in a Catholic Bible and a Protestant one.',
+            'I see why it looks that way, but being unsure about the standing of seven books is a different thing from losing or changing the text. Nobody says these books were altered. The question is only how to class them. And the Quran itself speaks of the Scriptures that Jews and Christians had in the seventh century as something they could be told to follow: “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47). The Gospels that Christians had then are the Gospels we have now, and they are the same in a Catholic Bible and a Protestant one.',
           followUps: [
             {
               reply: 'That verse refers to the original Gospel given to Jesus, not to the books of your church.',
               answer:
-                'I know many Muslims read it that way, and I don’t want to tell you what your own book means. I would only ask how the people of the Gospel in Muhammad’s day could be told to judge by a book they no longer had. The same surah tells Jews and Christians that they stand on nothing “until you uphold [the law of] the Torah, the Gospel” (Quran 5:68). That is a separate conversation, and a good one to have. For today my point is smaller. The disagreement among Christians is about Tobit and Maccabees. It is not about Matthew, Mark, Luke and John.',
+                'I know many Muslims read it that way, and I don’t want to tell you what your own book means. I would only ask how the people of the Gospel in Muhammad’s day could be told to judge by a book they no longer had. The same surah tells Jews and Christians that they stand on nothing “till ye observe the Torah and the Gospel” (Quran 5:68). That is a separate conversation, and a good one to have. For today my point is smaller. The disagreement among Christians is about Tobit and Maccabees. It is not about Matthew, Mark, Luke and John.',
             },
           ],
         },
