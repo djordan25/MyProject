@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { topics } from '../content';
-import { recallItems, recallRound, wordMatches } from './recall';
+import { recallItems, recallRound, sectionOf, wordMatches } from './recall';
 
 describe('recall practice', () => {
   it('builds sound items for every lesson', () => {
@@ -30,6 +30,26 @@ describe('recall practice', () => {
     expect(wordMatches('canon', 'creed')).toBe(false);
     expect(wordMatches('', 'creed')).toBe(false);
     expect(wordMatches('creeds', 'creed')).toBe(false);
+  });
+
+  it('never prints a key line before asking for its missing word', () => {
+    for (const t of topics) {
+      const round = recallRound([t], { quizLog: {}, quizDue: {} }, 100);
+      round.forEach((r, i) => {
+        if (r.kind === 'verse') expect(round.slice(i).some((x) => x.kind === 'key' && sectionOf(x) === sectionOf(r)), r.id).toBe(false);
+      });
+    }
+  });
+
+  it('keeps a due item first and a full round, whichever item is due', () => {
+    for (const t of topics) {
+      const all = recallItems(t);
+      for (const { id } of all) {
+        const round = recallRound([t], { quizLog: { [id]: 0 }, quizDue: {} }, 8);
+        expect(round[0].id).toBe(id);
+        expect(round.length, id).toBeGreaterThanOrEqual(Math.min(8, all.length - 1));
+      }
+    }
   });
 
   it('asks what is due first, then what has not been tried', () => {

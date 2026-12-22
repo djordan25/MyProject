@@ -2,7 +2,7 @@ import { ownTopics, type Topic, type Track } from '../content';
 import { trackPath, type StepState } from './path';
 import { EXAM_PASS, type Progress } from './progress';
 import { shuffleOptions } from './quizDraw';
-import { recallItems, type RecallItem } from './recall';
+import { onePerSection, recallItems, type RecallItem } from './recall';
 import { shuffle } from './shuffle';
 
 /**
@@ -42,23 +42,12 @@ const asChoice = (r: Extract<RecallItem, { kind: 'verse' }>): ChoiceItem => ({
   explanation: `The lesson cites ${r.options[r.answer]} for this point.`,
 });
 
-/** One recall item per section at most: "name the passage" prints the key line that "fill the gap" asks for. */
-function recallPool(topic: Topic): RecallItem[] {
-  const seen = new Set<string>();
-  return shuffle(recallItems(topic)).filter((r) => {
-    const section = r.id.replace(/:[^:]*$/, '');
-    if (seen.has(section)) return false;
-    seen.add(section);
-    return true;
-  });
-}
-
 /** A fresh exam: questions shared evenly between the lessons, then put in random order. */
 export function drawExam(topics: Topic[]): ExamItem[] {
   if (!topics.length) return [];
   const count = examLength(topics.length);
   const fromMemory = new Set(shuffle(Array.from({ length: count }, (_, i) => i)).slice(0, Math.round(count / 3)));
-  const pools = shuffle(topics).map((t) => ({ id: t.id, quiz: shuffle(t.quiz), recall: recallPool(t) }));
+  const pools = shuffle(topics).map((t) => ({ id: t.id, quiz: shuffle(t.quiz), recall: onePerSection(shuffle(recallItems(t))) }));
   const items: ExamItem[] = [];
   for (let i = 0; i < count; i++) {
     const pool = pools[i % pools.length];

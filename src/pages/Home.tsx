@@ -54,7 +54,7 @@ export default function Home() {
     .find((t) => t.step || t.exam);
   const step = lead?.step;
   const session = buildSession(p, audience);
-  const reviews = session.drills.filter((d) => d.kind === 'review').length + session.quizReviews;
+  const reviews = session.drills.filter((d) => d.kind === 'review').length + session.quizReviews + session.recall.length;
 
   // The step on the path, kept as the second choice when reviews come first.
   const path: Next | null = doubt

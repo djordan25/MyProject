@@ -12,9 +12,9 @@ export function shuffleOptions(q: QuizQuestion): QuizQuestion {
 export const missedIn = (bank: readonly QuizQuestion[], p: Pick<Progress, 'quizLog'>): QuizQuestion[] =>
   bank.filter((q) => p.quizLog?.[q.id] === 0);
 
-/** Questions answered before that are due again (every missed one is), those waiting longest first. */
-export function dueIn(bank: readonly QuizQuestion[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): QuizQuestion[] {
-  const when = (q: QuizQuestion) => (p.quizLog?.[q.id] === 0 ? -Infinity : (p.quizDue?.[q.id]?.due ?? 0));
+/** Questions (or recall items) answered before that are due again (every missed one is): missed ones, then those waiting longest. */
+export function dueIn<T extends { id: string }>(bank: readonly T[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): T[] {
+  const when = (q: T) => (p.quizLog?.[q.id] === 0 ? -Infinity : (p.quizDue?.[q.id]?.due ?? 0));
   return bank.filter((q) => questionDue(p, q.id, now)).sort((a, b) => when(a) - when(b));
 }
 

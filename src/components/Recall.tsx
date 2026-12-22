@@ -8,7 +8,10 @@ import { buzz } from '../lib/haptics';
 import RefText from './RefText';
 
 interface Props {
-  topics: Topic[];
+  /** Draw a round from these topics, */
+  topics?: Topic[];
+  /** or ask exactly these items (the daily session). */
+  fixed?: RecallItem[];
   count?: number;
   onFinish?: (correct: number, total: number) => void;
 }
@@ -16,12 +19,12 @@ interface Props {
 const LABEL = { key: 'Fill the gap', order: 'Put the steps in order', verse: 'Name the passage' };
 
 /** A round of recall practice: answers come from memory, not from a list. Each answer is scheduled for review. */
-export default function Recall({ topics, count = 8, onFinish }: Props) {
+export default function Recall({ topics = [], fixed, count = 8, onFinish }: Props) {
   const [round, setRound] = useState(0);
   // Drawn once per round. Keyed on the topic ids, not the array, so that saving an answer (which re-renders the page
   // with a new array) does not redraw the round mid-answer.
   const ids = topics.map((t) => t.id).join(',');
-  const items = useMemo(() => recallRound(topics, currentProgress(), count), [ids, count, round]);
+  const items = useMemo(() => fixed ?? recallRound(topics, currentProgress(), count), [ids, fixed, count, round]);
   const [i, setI] = useState(0);
   const [result, setResult] = useState<boolean | null>(null);
   const [correct, setCorrect] = useState(0);
@@ -69,7 +72,7 @@ export default function Recall({ topics, count = 8, onFinish }: Props) {
       {result !== null && (
         <div className="row end">
           <EdButton variant="primary" trailingIcon={<EdIcon name="ArrowRight" size="sm" />} onClick={next}>
-            {i + 1 < items.length ? 'Next' : 'See results'}
+            {i + 1 < items.length ? 'Next' : fixed ? 'Carry on' : 'See results'}
           </EdButton>
         </div>
       )}

@@ -1,5 +1,6 @@
 import type { Topic } from '../content';
 import { questionDue, type Progress } from './progress';
+import { dueIn } from './quizDraw';
 import { shuffle } from './shuffle';
 
 /**
@@ -99,11 +100,44 @@ export function wordMatches(typed: string, word: string): boolean {
   return distance(a, b) <= slack;
 }
 
-/** A round of recall items: those due for review first, then ones never tried, then the rest; random within each. */
+/** The lesson section an item comes from: its id without the kind. */
+export const sectionOf = (r: { id: string }): string => r.id.replace(/:[^:]*$/, '');
+
+/** Keeps the first item from each section: "name the passage" prints the key line that "fill the gap" asks for. */
+export const onePerSection = (items: RecallItem[]): RecallItem[] =>
+  items.filter((r, i) => items.findIndex((x) => sectionOf(x) === sectionOf(r)) === i);
+
+/** Recall items from any lesson that are due again, missed ones first, then those waiting longest; one per section. */
+export function dueRecall(topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): RecallItem[] {
+  // Only lessons with a due item are built, because home asks this on every render.
+  const ids = new Set(Object.keys(p.quizLog ?? {}).filter((id) => id.startsWith('recall:') && questionDue(p, id, now)).map((id) => id.split(':')[1]));
+  return ids.size ? onePerSection(dueIn(topics.filter((t) => ids.has(t.id)).flatMap(recallItems), p, now)) : [];
+}
+
+/** Random order, but where a section has both, its gap comes before the passage item that prints the whole line. */
+function gapsFirst(items: RecallItem[]): RecallItem[] {
+  const out = shuffle(items);
+  out.forEach((r, i) => {
+    const j = r.kind === 'verse' ? out.findIndex((x, k) => k > i && x.kind === 'key' && sectionOf(x) === sectionOf(r)) : -1;
+    if (j > 0) [out[i], out[j]] = [out[j], out[i]];
+  });
+  return out;
+}
+
+/**
+ * A round of recall items: those due for review first, then ones never tried, then the rest; random within each.
+ * A section's gap is left for another round if its passage is asked first because it is due.
+ */
 export function recallRound(topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, count: number, now = Date.now()): RecallItem[] {
   const all = topics.flatMap(recallItems);
-  const due = shuffle(all.filter((r) => questionDue(p, r.id, now)));
-  const fresh = shuffle(all.filter((r) => p.quizLog?.[r.id] === undefined));
-  const rest = shuffle(all.filter((r) => p.quizLog?.[r.id] === 1 && !questionDue(p, r.id, now)));
-  return [...due, ...fresh, ...rest].slice(0, count);
+  const due = gapsFirst(all.filter((r) => questionDue(p, r.id, now)));
+  const fresh = gapsFirst(all.filter((r) => p.quizLog?.[r.id] === undefined));
+  const rest = gapsFirst(all.filter((r) => p.quizLog?.[r.id] === 1 && !questionDue(p, r.id, now)));
+  const shown = new Set<string>();
+  return [...due, ...fresh, ...rest]
+    .filter((r) => {
+      if (r.kind === 'verse') shown.add(sectionOf(r));
+      return r.kind !== 'key' || !shown.has(sectionOf(r));
+    })
+    .slice(0, count);
 }

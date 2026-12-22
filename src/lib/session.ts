@@ -4,6 +4,7 @@ import { isDue, type Progress } from './progress';
 import { lockedTopicIds } from './path';
 import { verseId } from './verses';
 import { drawQuestions, dueIn } from './quizDraw';
+import { dueRecall, type RecallItem } from './recall';
 
 export interface SessionDrill {
   objection: Objection;
@@ -16,6 +17,8 @@ export interface Session {
   quiz: QuizQuestion[];
   /** How many of the quiz questions are reviews that had come due. */
   quizReviews: number;
+  /** Recall items ("From memory") that had come due. */
+  recall: RecallItem[];
   minutes: number;
   /** A saved memory verse that is due, if any. */
   verse: string | null;
@@ -24,9 +27,10 @@ export interface Session {
 const MAX_REVIEWS = 3;
 const QUIZ = 2;
 const QUIZ_REVIEWS = 5;
+const RECALL_REVIEWS = 3;
 
 /**
- * Today's practice: up to three due reviews (oldest first), one new objection, then the quiz: up to five questions
+ * Today's practice: up to three due reviews (oldest first), one new objection, up to three recall items that are due, then the quiz: up to five questions
  * from any lesson that are due again, topped up to at least two with questions on the same topics as the objections.
  */
 export function buildSession(p: Progress, audience: Audience | null = null, now = Date.now()): Session {
@@ -60,12 +64,14 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
   const pool = ordered.filter((t) => topicIds.has(t.id)).flatMap((t) => t.quiz).filter((q) => !asked.has(q.id));
   const quiz = [...reviews, ...drawQuestions(pool, Math.max(0, QUIZ - reviews.length), p, now)];
 
-  const minutes = drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil(quiz.length / 2);
+  const recall = dueRecall(ordered, p, now).slice(0, RECALL_REVIEWS);
+
+  const minutes = drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil((quiz.length + recall.length) / 2);
   // The saved verse that has waited longest, if one is due.
   const verse =
     (p.verses ?? [])
       .filter((r) => isDue(p, verseId(r), now))
       .sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0))[0] ?? null;
 
-  return { drills, quiz, quizReviews: reviews.length, verse, minutes: minutes + (verse ? 1 : 0) };
+  return { drills, quiz, quizReviews: reviews.length, recall, verse, minutes: minutes + (verse ? 1 : 0) };
 }
