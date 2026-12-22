@@ -344,6 +344,8 @@ select {
 .option::before { content: attr(data-key); font: var(--ed-font-weight-medium) 11px/1 var(--ed-font-mono); color: var(--ed-color-text-muted); width: 20px; height: 20px; display: grid; place-items: center; border: 1px solid var(--ed-color-hairline-strong); border-radius: var(--ed-radius-sm); flex: none; }
 .option:hover:not(:disabled) { border-color: var(--ed-color-brand); background: var(--ed-color-row-hover); }
 .option:disabled { cursor: default; }
+.option.picked { border-color: var(--ed-color-brand); background: var(--ed-color-row-hover); }
+.option.picked::before { border-color: var(--ed-color-brand); background: var(--ed-color-brand); color: var(--ed-color-brand-contrast); }
 .option.correct { background: var(--ed-color-status-success-bg); border-color: var(--ed-color-status-success); }
 .option.correct::before { border-color: var(--ed-color-status-success); color: var(--ed-color-status-success); }
 .option.wrong { background: var(--ed-color-status-danger-bg); border-color: var(--ed-color-status-danger); }
@@ -352,6 +354,11 @@ select {
 .quiz .reveal p { font-size: var(--ed-font-size-lg); line-height: 1.6; }
 .quiz-result { text-align: center; }
 /* Recall practice: answers from memory. */
+.exam-review { margin-bottom: var(--ed-space-4); }
+.exam-review h3 { margin: 0; }
+.exam-review ul { list-style: none; margin: 0; padding: 0; }
+.exam-review ul > li { padding: var(--ed-space-4) 0; border-top: 1px solid var(--ed-color-hairline); }
+.exam-review li p { margin: 0 0 var(--ed-space-2); line-height: 1.5; }
 .recall-heading { margin: var(--ed-space-1) 0 0; }
 .recall .recall-line { font-weight: var(--ed-font-weight-regular); line-height: 1.5; }
 .recall-gap { font-family: var(--ed-font-mono); letter-spacing: 0.08em; color: var(--ed-color-brand); white-space: nowrap; }

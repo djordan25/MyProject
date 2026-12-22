@@ -38,7 +38,7 @@ export default function ProgressPage() {
           <section key={track.id}>
             <div className="progress-head">
               <h2><TopicIcon glyph={track.icon} size="sm" />{track.title}</h2>
-              <span className="mono muted">{pct}% ready</span>
+              <span className="mono muted">{pct}% ready{p.exams[track.id] !== undefined && ` · exam ${Math.round(p.exams[track.id] * 100)}%`}</span>
             </div>
             <ProgressBar value={pct / 100} label={`${track.title} readiness`} />
             <div className="spacer" />

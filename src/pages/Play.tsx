@@ -6,6 +6,8 @@ import { nextStep } from '../lib/path';
 import { HAND } from '../lib/games';
 import PlayerStrip from '../components/PlayerStrip';
 import BossRow from '../components/BossRow';
+import ExamRow from '../components/ExamRow';
+import { examStatus } from '../lib/exam';
 
 interface Game {
   to: string;
@@ -35,17 +37,19 @@ export default function Play() {
     const step = nextStep(p, t);
     return step?.kind === 'boss' && step.state === 'open' ? [step] : [];
   });
+  const exams = tracks.filter((t) => examStatus(p, t).state === 'open');
 
   return (
     <>
       <h1>Games</h1>
       <p className="muted">Short rounds that rehearse what you have learned. Points are for right answers, never for tapping through.</p>
       <PlayerStrip />
-      {bosses.length > 0 && (
+      {bosses.length + exams.length > 0 && (
         <>
           <div className="section-head"><h2>Open challenges</h2></div>
           <div className="list">
             {bosses.map((b) => <BossRow key={b.key} step={b} />)}
+            {exams.map((t) => <ExamRow key={t.id} track={t} named />)}
           </div>
         </>
       )}

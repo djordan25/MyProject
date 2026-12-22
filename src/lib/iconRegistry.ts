@@ -76,6 +76,8 @@ import {
   House as HouseIcon,
   MapPin as MapPinIcon,
   Puzzle as PuzzleIcon,
+  Brain as BrainIcon,
+  GraduationCap as GraduationCapIcon,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -162,4 +164,6 @@ export const ICONS: Record<string, LucideIcon> = {
   House: HouseIcon,
   MapPin: MapPinIcon,
   Puzzle: PuzzleIcon,
+  Brain: BrainIcon,
+  GraduationCap: GraduationCapIcon,
 };
