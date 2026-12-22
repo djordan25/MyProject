@@ -41,6 +41,8 @@ export interface Progress {
   frozen: string[];
   /** Best score (0..1) in each section challenge, keyed trackId:sectionIndex. */
   bosses: Record<string, number>;
+  /** Best score (0..1) in each track's final exam, keyed by track. */
+  exams: Record<string, number>;
   /** Best score in each game, keyed by game (and topic where it has one). */
   games: Record<string, number>;
   /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
@@ -102,7 +104,7 @@ export function daysPractised(p: Progress, now = Date.now()): number {
 }
 
 /** Points for each kind of work. Drills pay the same whatever the self-rating, so there is no reason to inflate it. */
-export const XP = { lesson: 20, drill: 5, onTime: 3, quizCorrect: 2, quizPass: 15, gameCorrect: 2, bossPass: 40, bossRepeat: 10 } as const;
+export const XP = { lesson: 20, drill: 5, onTime: 3, quizCorrect: 2, quizPass: 15, gameCorrect: 2, bossPass: 40, bossRepeat: 10, examPass: 100, examRepeat: 20 } as const;
 /** Points that complete a day's goal. */
 export const DAILY_GOAL = 30;
 /** Most streak freezes that can be held at once. */
@@ -217,7 +219,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, games: {}, quizLog: {}, quizDue: {},
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {},
 };
 
 function load(): Progress {
@@ -297,6 +299,12 @@ export const progress = {
     const xp = score >= BOSS_PASS ? (prev >= BOSS_PASS ? XP.bossRepeat : XP.bossPass) : 0;
     set(touch({ ...state, bosses: { ...state.bosses, [key]: Math.max(score, prev) } }, xp));
   },
+  /** Records a track exam: points for each right answer, and a bonus for passing (in full the first time). */
+  recordExam: (trackId: string, score: number, correct: number) => {
+    const prev = state.exams[trackId] ?? 0;
+    const bonus = score >= EXAM_PASS ? (prev >= EXAM_PASS ? XP.examRepeat : XP.examPass) : 0;
+    set(touch({ ...state, exams: { ...state.exams, [trackId]: Math.max(score, prev) } }, correct * XP.quizCorrect + bonus));
+  },
   /** Logs a real conversation. Tagged objections already practised become due now, so practice follows real life. */
   addConversation: (c: Omit<Conversation, 'id'>) => {
     const now = Date.now();
@@ -371,6 +379,8 @@ export function topicCompletion(p: Progress, topicId: string, objectionIds: stri
 export const SEAL_QUIZ = 0.8;
 /** Score that passes a section challenge. */
 export const BOSS_PASS = 0.8;
+/** Score that passes a track's final exam. */
+export const EXAM_PASS = 0.8;
 /** Days a review may run late before a topic's seal fades. */
 export const FADE_AFTER_DAYS = 7;
 

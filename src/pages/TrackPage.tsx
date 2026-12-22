@@ -3,7 +3,9 @@ import { getTrack, subtracksOf } from '../content';
 import { useProgress } from '../lib/progress';
 import { trackSeals } from '../lib/trackProgress';
 import { trackPath, trackRank } from '../lib/path';
+import { examStatus } from '../lib/exam';
 import BossRow from '../components/BossRow';
+import ExamRow from '../components/ExamRow';
 import Trail from '../components/Trail';
 import { EdButton, EdIcon } from 'editorial-ui';
 import Seal from '../components/Seal';
@@ -31,6 +33,9 @@ export default function TrackPage() {
       <p className="muted seal-line">
         {seals.sealed === seals.total ? <><Seal tone="track" size={20} /> Track complete: every topic sealed.</> : `${seals.sealed} of ${seals.total} topics sealed. A topic earns its seal when the lesson is read, the quiz is 80% or better, and every objection is Solid.`}
       </p>
+      {examStatus(p, track).state === 'cleared' && (
+        <p className="muted seal-line"><Seal tone="track" size={20} /> Final exam passed, best {Math.round(p.exams[track.id] * 100)}%.</p>
+      )}
       <p className="path-line">
         <span className="rank-chip">{rank.name}</span>
         <span className="muted">
@@ -85,6 +90,14 @@ export default function TrackPage() {
           </div>
         </section>
       ))}
+      <section className="track-section">
+        <h2 className="section-title">Final exam</h2>
+        <p className="muted">
+          Questions from every lesson {subs.length ? 'on this path (each sub-track has its own exam)' : 'above'}, with nothing marked until the end.
+          Score 80% to earn the exam seal.
+        </p>
+        <div className="list path"><ExamRow track={track} next={!upNext && examStatus(p, track).state === 'open'} /></div>
+      </section>
       {subs.length > 0 && (
         <section className="track-section">
           <h2 className="section-title">

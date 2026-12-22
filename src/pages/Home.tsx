@@ -4,6 +4,7 @@ import { EdButton, EdIcon } from 'editorial-ui';
 import { getTopic, trackForTopic, type Topic, type Track } from '../content';
 import { currentStreak, DAILY_GOAL, levelOf, useProgress, warmedUpToday, xpToday } from '../lib/progress';
 import { nextStep, stepLink, topicCleared, topicStarted, trackRank } from '../lib/path';
+import { examStatus } from '../lib/exam';
 import { buildSession } from '../lib/session';
 import { AUDIENCES, DOUBTS_FIRST, orderedTracks, useAudience } from '../lib/profile';
 import Onboarding from '../components/Onboarding';
@@ -47,7 +48,11 @@ export default function Home() {
 
   const tracks = orderedTracks(audience);
   const doubt = audience === 'doubts' ? DOUBTS_FIRST.map((id) => getTopic(id)).find((t) => t && !topicCleared(p, t)) : undefined;
-  const step = tracks.map((t) => nextStep(p, t)).find(Boolean);
+  // The first track with something left to do: a step of its path, or then its final exam.
+  const lead = tracks
+    .map((track) => ({ track, step: nextStep(p, track), exam: examStatus(p, track).state === 'open' }))
+    .find((t) => t.step || t.exam);
+  const step = lead?.step;
   const session = buildSession(p, audience);
   const reviews = session.drills.filter((d) => d.kind === 'review').length + session.quizReviews;
 
@@ -58,7 +63,9 @@ export default function Home() {
       ? { eyebrow: topicStarted(p, step.topic) ? 'Continue' : p.xp ? 'Next lesson' : 'Start here', title: step.topic.title, why: step.topic.summary, to: stepLink(step), button: topicStarted(p, step.topic) ? 'Continue the lesson' : 'Start the lesson', topic: step.topic, track: trackForTopic(step.topic.id) }
       : step
         ? { eyebrow: 'Section challenge', title: step.section.title, why: 'You have cleared every topic in this section. Pass the challenge to open the next one.', to: stepLink(step), button: 'Take the challenge', track: step.track }
-        : null;
+        : lead
+          ? { eyebrow: 'Final exam', title: lead.track.title, why: 'You have cleared the whole track. The exam draws on every lesson in it: score 80% to earn the seal.', to: `/exam/${lead.track.id}`, button: 'Go to the exam', track: lead.track }
+          : null;
   // The warm-up leads only until it has been done today: a backlog must never stand between the learner and the path.
   const warmFirst = reviews > 0 && (!warmedUpToday(p) || !path);
   const next: Next | null = warmFirst
@@ -84,7 +91,7 @@ export default function Home() {
       {next ? (
         <section className="card next-card">
           <div className="next-art">
-            {next.topic ? <Emblem topic={next.topic} size={96} /> : <span className="next-glyph"><EdIcon name={warmFirst ? 'RotateCcw' : 'Swords'} size="lg" aria-hidden /></span>}
+            {next.topic ? <Emblem topic={next.topic} size={96} /> : <span className="next-glyph"><EdIcon name={warmFirst ? 'RotateCcw' : next.to.startsWith('/exam') ? 'GraduationCap' : 'Swords'} size="lg" aria-hidden /></span>}
           </div>
           <div className="eyebrow">{next.eyebrow}</div>
           <h1>{next.title}</h1>

@@ -1,0 +1,62 @@
+import { describe, expect, it } from 'vitest';
+import { getTrack, tracks } from '../content';
+import { drawExam, examLength, examLessons, examStatus } from './exam';
+import { trackPath } from './path';
+import { emptyProgress, progress, XP, type Progress } from './progress';
+
+const section = (id: string) => id.replace(/:[^:]*$/, '');
+
+describe('track exams', () => {
+  it('covers every lesson of every track evenly, with about a third from memory and no repeats', () => {
+    for (const track of tracks) {
+      const lessons = examLessons(track);
+      for (let k = 0; k < 5; k++) {
+        const exam = drawExam(lessons);
+        expect(exam, track.id).toHaveLength(examLength(lessons.length));
+        expect(new Set(exam.map((x) => x.id)).size, track.id).toBe(exam.length);
+        const per = lessons.map((t) => exam.filter((x) => x.topicId === t.id).length);
+        expect(Math.min(...per), track.id).toBeGreaterThan(0);
+        expect(Math.max(...per) - Math.min(...per), track.id).toBeLessThanOrEqual(1);
+        const recall = exam.filter((x) => x.id.startsWith('recall:'));
+        expect(recall.length, track.id).toBeGreaterThanOrEqual(3);
+        expect(recall.length, track.id).toBeLessThanOrEqual(Math.round(exam.length / 3));
+        // Two recall items on one section could give each other away.
+        expect(new Set(recall.map((x) => section(x.id))).size, track.id).toBe(recall.length);
+      }
+    }
+  });
+
+  it('keeps the right answer when it draws a quiz question', () => {
+    const lessons = examLessons(getTrack('foundations')!);
+    const bank = new Map(lessons.flatMap((t) => t.quiz).map((q) => [q.id, q]));
+    for (const x of drawExam(lessons)) {
+      const q = bank.get(x.id);
+      if (q && x.kind === 'choice') expect(x.options[x.answer]).toBe(q.options[q.answer]);
+    }
+  });
+
+  it('opens when the whole path is cleared, and stays open once sat', () => {
+    const track = getTrack('islam-sunni')!;
+    const empty = emptyProgress();
+    expect(examStatus(empty, track).state).toBe('locked');
+    const quizBest = Object.fromEntries(examLessons(track).map((t) => [t.id, 1]));
+    expect(examStatus({ ...empty, quizBest }, track)).toMatchObject({ state: 'locked', left: 1 });
+    const bosses = Object.fromEntries(trackPath(empty, track).flat().flatMap((s) => (s.kind === 'boss' ? [[s.key, 1]] : [])));
+    const done: Progress = { ...empty, quizBest, bosses };
+    expect(examStatus(done, track).state).toBe('open');
+    expect(examStatus({ ...empty, exams: { [track.id]: 0 } }, track).state).toBe('open');
+    expect(examStatus({ ...done, exams: { [track.id]: 0.8 } }, track).state).toBe('cleared');
+  });
+
+  it('pays the pass bonus in full once, and keeps the best score', () => {
+    const now = () => JSON.parse(progress.exportJson()) as Progress;
+    progress.reset();
+    progress.recordExam('t', 0.5, 15);
+    expect(now().xp).toBe(15 * XP.quizCorrect);
+    progress.recordExam('t', 0.9, 27);
+    progress.recordExam('t', 0.8, 24);
+    expect(now().xp).toBe(66 * XP.quizCorrect + XP.examPass + XP.examRepeat);
+    expect(now().exams.t).toBe(0.9);
+    progress.reset();
+  });
+});

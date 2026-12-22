@@ -24,6 +24,7 @@ import BuildGame from './pages/BuildGame';
 import TimelinePage from './pages/TimelinePage';
 import MapGame from './pages/MapGame';
 import Boss from './pages/Boss';
+import Exam from './pages/Exam';
 import Seal from './components/Seal';
 import { PassageProvider } from './components/PassagePopup';
 import XpToast from './components/XpToast';
@@ -39,11 +40,11 @@ const NAV: { to: string; label: string; icon: EdIconName }[] = [
 /** Home stays active while browsing a track or topic. */
 const isActive = (to: string, path: string) =>
   to === '/'
-    ? path === '/' || path.startsWith('/track') || path.startsWith('/topic') || path.startsWith('/boss')
+    ? path === '/' || path.startsWith('/track') || path.startsWith('/topic') || path.startsWith('/boss') || path.startsWith('/exam')
     : to === '/practice'
       ? ['/practice', '/verses'].some((x) => path.startsWith(x))
       : to === '/play'
-        ? ['/play', '/quiz'].some((x) => path.startsWith(x))
+        ? ['/play', '/quiz', '/recall'].some((x) => path.startsWith(x))
       : path.startsWith(to) || (to === '/progress' && path.startsWith('/journal'));
 
 export default function App() {
@@ -96,6 +97,7 @@ export default function App() {
             <Route path="/timeline" element={<TimelinePage />} />
             <Route path="/play/where" element={<MapGame />} />
             <Route path="/boss/:trackId/:section" element={<Boss />} />
+            <Route path="/exam/:trackId" element={<Exam />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

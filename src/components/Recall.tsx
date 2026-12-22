@@ -77,11 +77,11 @@ export default function Recall({ topics, count = 8, onFinish }: Props) {
   );
 }
 
-type Step<K extends RecallItem['kind']> = { item: Extract<RecallItem, { kind: K }>; result: boolean | null; onAnswer: (right: boolean) => void };
+type Step<K extends RecallItem['kind']> = { item: Extract<RecallItem, { kind: K }>; result: boolean | null; onAnswer: (right: boolean, given?: string) => void; /** In an exam the answer is not shown, and a gap always gives its first letter, so that a fair synonym is not marked wrong. */ exam?: boolean };
 
-function KeyGap({ item, result, onAnswer }: Step<'key'>) {
+export function KeyGap({ item, result, onAnswer, exam }: Step<'key'>) {
   const [typed, setTyped] = useState('');
-  const [hint, setHint] = useState(false);
+  const [hint, setHint] = useState(Boolean(exam));
   const blank = hint ? `${item.word[0]}${'_'.repeat(Math.max(item.word.length - 1, 2))}` : '_'.repeat(Math.max(item.word.length, 4));
   return (
     <>
@@ -94,14 +94,14 @@ function KeyGap({ item, result, onAnswer }: Step<'key'>) {
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            if (typed.trim()) onAnswer(wordMatches(typed, item.word));
+            if (typed.trim()) onAnswer(wordMatches(typed, item.word), typed.trim());
           }}
         >
           <EdTextField label="The missing word" fullWidth autoComplete="off" autoCapitalize="none" value={typed} onChange={(e) => setTyped(e.target.value)} />
           <div className="row end">
             {!hint && <EdButton type="button" variant="secondary" onClick={() => setHint(true)}>First letter</EdButton>}
-            <EdButton type="button" variant="secondary" onClick={() => onAnswer(false)}>Show me</EdButton>
-            <EdButton type="submit" variant="primary" disabled={!typed.trim()}>Check</EdButton>
+            <EdButton type="button" variant="secondary" onClick={() => onAnswer(false)}>{exam ? 'Skip' : 'Show me'}</EdButton>
+            <EdButton type="submit" variant="primary" disabled={!typed.trim()}>{exam ? 'Answer' : 'Check'}</EdButton>
           </div>
         </form>
       ) : (
@@ -113,7 +113,7 @@ function KeyGap({ item, result, onAnswer }: Step<'key'>) {
   );
 }
 
-function OrderSteps({ item, result, onAnswer }: Step<'order'>) {
+export function OrderSteps({ item, result, onAnswer, exam }: Step<'order'>) {
   const [pool] = useState(() => {
     // Never start in the right order.
     let s = shuffle(item.steps);
@@ -150,7 +150,7 @@ function OrderSteps({ item, result, onAnswer }: Step<'order'>) {
           <div className="row end">
             {built.length > 0 && <EdButton variant="secondary" onClick={() => setBuilt([])}>Start over</EdButton>}
             <EdButton variant="primary" disabled={left.length > 0} onClick={() => onAnswer(built.every((s, k) => s === item.steps[k]))}>
-              Check
+              {exam ? 'Answer' : 'Check'}
             </EdButton>
           </div>
         </>
