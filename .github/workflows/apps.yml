@@ -17,13 +17,14 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: apps-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   android:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # An older web view, which leaves room for the phone's bars itself, and a newer one, where the app draws behind them.
+        api: ['35', '37.0']
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -46,7 +47,8 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: throwaway
           ANDROID_KEY_ALIAS: throwaway
           ANDROID_KEY_PASSWORD: throwaway
-      - uses: actions/upload-artifact@v4
+      - if: matrix.api == '35'
+        uses: actions/upload-artifact@v4
         with: { name: android-test-app, path: android/app/build/outputs/apk/debug/app-debug.apk }
       - name: Allow the emulator to use hardware acceleration
         run: |
@@ -55,7 +57,7 @@ jobs:
           sudo udevadm trigger --name-match=kvm
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           profile: pixel_6
@@ -63,7 +65,7 @@ jobs:
           script: node .github/device-checks/android.mjs
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: android-screens, path: screens }
+        with: { name: 'android-screens-${{ matrix.api }}', path: screens }
 
   ios:
     runs-on: macos-latest

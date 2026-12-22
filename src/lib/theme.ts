@@ -23,7 +23,8 @@ function paint() {
 
 if (typeof window !== 'undefined' && window.matchMedia) {
   const mq = window.matchMedia('(prefers-color-scheme: dark)');
-  const onChange = () => current === 'auto' && paint();
+  // Repainted even when the theme is fixed, because the phone resets its own bars when its setting changes.
+  const onChange = () => paint();
   // Safari before 14 only has the deprecated addListener.
   if (mq.addEventListener) mq.addEventListener('change', onChange);
   else mq.addListener?.(onChange);

@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="splash_background">#F8FAFD</color>
+    <!-- Behind the status and navigation bars: the same as the app's top bar. -->
+    <color name="bars">#FFFFFF</color>
 </resources>

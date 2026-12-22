@@ -1,6 +1,6 @@
 /** What the phone app does that a website cannot. Reached only through lib/native, so the website never loads it. */
 import { App as Phone } from '@capacitor/app';
-import { Capacitor, SystemBars, SystemBarsStyle } from '@capacitor/core';
+import { Capacitor, registerPlugin, SystemBars, SystemBarsStyle } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
 import { LocalNotifications } from '@capacitor/local-notifications';
@@ -18,8 +18,13 @@ const quiet = () => undefined;
 
 /* ---------- Screen, sound and touch ---------- */
 
-export function setBars(theme: 'light' | 'dark'): void {
-  void SystemBars.setStyle({ style: theme === 'dark' ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(quiet);
+/** Android only (BarColorPlugin.java). */
+const BarColor = registerPlugin<{ set(o: { color: string }): Promise<void> }>('BarColor');
+
+export async function setBars(theme: 'light' | 'dark'): Promise<void> {
+  const dark = theme === 'dark';
+  await SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(quiet);
+  if (Capacitor.getPlatform() === 'android') await BarColor.set({ color: dark ? '#0e1216' : '#ffffff' }).catch(quiet);
 }
 
 export function haptic(kind: Buzz): void {

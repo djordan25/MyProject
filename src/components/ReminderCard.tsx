@@ -68,7 +68,7 @@ export default function ReminderCard({ offer = false }: { offer?: boolean }) {
   }
 
   return (
-    <section>
+    <section className="reminder-section">
       <h2>Daily reminder</h2>
       <div className="card reminder">
         <EdSwitch layout="row" label="Remind me to practice" description="Once a day, skipped on days you have already practiced." checked={s.on && !blocked} onCheckedChange={(on) => void turn(on)} />

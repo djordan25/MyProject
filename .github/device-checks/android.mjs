@@ -121,6 +121,10 @@ await run('location.hash = "#/about"');
 await sleep(1000);
 shot('5-dark');
 check('follows the phone’s dark setting', (await run('return document.documentElement.dataset.theme')) === 'dark');
+// The app's own light theme on a phone set to dark: the bars must follow the app.
+await run(`[...document.querySelectorAll('.theme-toggle')][0].click()`);
+await sleep(1500);
+shot('5-light-on-dark-phone');
 await run(`document.querySelector('a[href^="https://www.clearquran"]').click()`);
 await sleep(3000);
 check('outside links leave the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));

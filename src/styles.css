@@ -333,6 +333,7 @@ select {
 }
 .deck-count { font: 11px/16px var(--ed-font-mono); color: var(--ed-color-text-muted); margin: 0 0 var(--ed-space-2); }
 
+.reminder-section { margin-top: var(--ed-space-6); }
 .reminder { display: flex; flex-direction: column; gap: var(--ed-space-3); }
 .reminder h2, .reminder p { margin: 0; }
 .reminder h2 { display: flex; align-items: center; gap: var(--ed-space-2); font-size: var(--ed-font-size-lg); }
