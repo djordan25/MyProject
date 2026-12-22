@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Drill from '../components/Drill';
 import Quiz from '../components/Quiz';
+import Recall from '../components/Recall';
 import VerseDrill from '../components/VerseDrill';
 import { EdButton, EdProgressSegmented, EdStat, EdStatGrid } from 'editorial-ui';
 import Seal from '../components/Seal';
@@ -12,7 +13,7 @@ import { useAudience } from '../lib/profile';
 
 const LABEL = { review: 'Review', new: 'New objection', refresh: 'Refresher' };
 
-/** Today's practice: a few due reviews, one new objection, quiz questions that are due (or two new ones), then a summary. */
+/** Today's practice: a few due reviews, one new objection, recall items that are due, quiz questions that are due (or two new ones), then a summary. */
 export default function Session() {
   const p = useProgress();
   const audience = useAudience();
@@ -21,13 +22,15 @@ export default function Session() {
   const [format] = useDrillFormat();
   const [step, setStep] = useState(0);
   const [solid, setSolid] = useState(0);
+  const [recalled, setRecalled] = useState<number | null>(null);
   const [quizScore, setQuizScore] = useState<number | null>(null);
 
-  const { drills, quiz, verse } = session;
-  const total = drills.length + (verse ? 1 : 0) + (quiz.length ? 1 : 0);
+  const { drills, quiz, recall, verse } = session;
+  const total = drills.length + (verse ? 1 : 0) + (recall.length ? 1 : 0) + (quiz.length ? 1 : 0);
   const inDrills = step < drills.length;
   const inVerse = Boolean(verse) && step === drills.length;
-  const inQuiz = quiz.length > 0 && step === drills.length + (verse ? 1 : 0);
+  const inRecall = recall.length > 0 && step === drills.length + (verse ? 1 : 0);
+  const inQuiz = quiz.length > 0 && step === drills.length + (verse ? 1 : 0) + (recall.length ? 1 : 0);
   const done = step >= total;
 
   // Once this round's reviews are answered (they come first), home stops asking for a warm-up today,
@@ -51,6 +54,7 @@ export default function Session() {
             <EdStat label="Days this week" value={`${daysPractised(p)}/7`} />
           </EdStatGrid>
         </div>
+        {recalled !== null && <p className="muted">From memory: {recalled} of {recall.length} correct.</p>}
         {quizScore !== null && <p className="muted">Quiz: {Math.round(quizScore * quiz.length)} of {quiz.length} correct.</p>}
         <p className="done-verse">“…with gentleness and respect.”<span className="mono">1 Pet 3:15</span></p>
         <div className="row center">
@@ -83,6 +87,16 @@ export default function Session() {
         />
       )}
       {inVerse && verse && <VerseDrill refName={verse} onRated={() => setStep(step + 1)} />}
+      {inRecall && (
+        <Recall
+          fixed={recall}
+          onFinish={(correct) => {
+            setRecalled(correct);
+            progress.award(correct * XP.quizCorrect);
+            setStep(step + 1);
+          }}
+        />
+      )}
       {inQuiz && (
         <Quiz
           questions={quiz}
