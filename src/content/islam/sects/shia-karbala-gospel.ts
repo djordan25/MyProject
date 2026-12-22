@@ -11,28 +11,28 @@ export const shiaKarbalaGospel: Topic = {
       keyLine: 'Husayn, Muhammad’s grandson, was killed with his men at Karbala, and Sunnis also regard it as a crime.',
       body: [
         'In 680 the caliph Mu‘awiya died and his son Yazid took his place. Husayn, the son of Ali and Fatima and the grandson of Muhammad, refused to give Yazid his allegiance. The people of Kufa in Iraq wrote inviting him to come and lead them. He set out from Mecca with his family and a small band of followers. On the way he learned that Yazid’s governor had killed his envoy in Kufa and that the city would not rise.',
-        'He went on. At Karbala, near the Euphrates, his party was surrounded by a far larger army. On the tenth day of the month of Muharram, 10 October 680, Husayn and his fighting men were killed. The Twelver scholar Tabataba’i puts them at fewer than ninety. Among the dead were boys of his family and, Shia tradition says, his infant son. The bodies were beheaded. The women and children, with Husayn’s sister Zaynab and his sick son Ali, who became the fourth Imam, were led as prisoners to Kufa and then to Yazid in Damascus.',
+        'He went on. At Karbala, near the Euphrates, his party was surrounded by a far larger army. On the tenth day of the month of Muharram, October 10, 680, Husayn and his fighting men were killed. The Twelver scholar Tabataba’i puts them at fewer than ninety. Among the dead were boys of his family and, Shia tradition says, his infant son. The bodies were beheaded. The women and children, with Husayn’s sister Zaynab and his sick son Ali, who became the fourth Imam, were led as prisoners to Kufa and then to Yazid in Damascus.',
         'Sunnis also regard this as a crime. Sahih al-Bukhari records that Husayn’s head was brought on a tray to the governor, who poked at it with a stick (Sahih al-Bukhari 3748), and that Abdullah bin Umar said bitterly that the people of Iraq “murdered the son of the daughter of Allah’s Messenger” (Sahih al-Bukhari 3753). Hardly any Muslim you meet will defend what was done.',
       ],
       references: ['Sahih al-Bukhari 3748', 'Sahih al-Bukhari 3753'],
     },
     {
       heading: 'What Ashura means to a Shia',
-      keyLine: 'The tenth of Muharram is called Ashura, and for Shia Muslims it is the centre of the year.',
+      keyLine: 'The tenth of Muharram is called Ashura, and for Shia Muslims it is the center of the year.',
       body: [
-        'The tenth of Muharram is called Ashura, and for Shia Muslims it is the centre of the year. In the days leading up to it they gather to hear the story told, and they weep. There are laments, processions and chest-beating, and in some places plays that act out the events. Karbala is not remembered as a distant battle. It is felt as a present grief.',
+        'The tenth of Muharram is called Ashura, and for Shia Muslims it is the center of the year. In the days leading up to it they gather to hear the story told, and they weep. There are laments, processions and chest-beating, and in some places plays that act out the events. Karbala is not remembered as a distant battle. It is felt as a present grief.',
         'It carries several meanings at once. It is innocent suffering: the purest of men, with his children, killed by the powerful. It is a stand against tyranny: Husayn chose death over bowing to an unjust ruler, and Shia movements for justice have drawn on him ever since. A well-known slogan says that every day is Ashura and every land is Karbala.',
-        'It is also a source of hope before God. The tenth-century collection Kamil al-Ziyarat gives sayings attributed to the Imams that whoever weeps for Husayn will be rewarded with paradise, and that visiting his grave wipes away sins. Shia Muslims look to the Prophet, Fatima and the Imams to intercede for them at the judgment. Al-Saduq records a saying of the eighth Imam that links Husayn with the “great sacrifice” by which God ransomed Abraham’s son. The scholar Mahmoud Ayoub called this strand of Shia devotion “redemptive suffering”. He places it within intercession, though later Shia devotion can also speak of Husayn giving his life as a ransom for his community’s sins.',
+        'It is also a source of hope before God. The tenth-century collection Kamil al-Ziyarat gives sayings attributed to the Imams that whoever weeps for Husayn will be rewarded with paradise, and that visiting his grave wipes away sins. Shia Muslims look to the Prophet, Fatima and the Imams to intercede for them at the judgment. Al-Saduq records a saying of the eighth Imam that links Husayn with the “great sacrifice” by which God ransomed Abraham’s son. The scholar Mahmoud Ayoub called this strand of Shia devotion “redemptive suffering.” He places it within intercession, though later Shia devotion can also speak of Husayn giving his life as a ransom for his community’s sins.',
         'And it looks forward. The wrong done at Karbala has never been put right, so the Shia long for the Mahdi, who will fill the earth with justice. Like Sunnis, they also expect Jesus to return (Sahih al-Bukhari 2222 gives the Sunni form of that hope). In the Shia telling he will come down and pray behind the Mahdi.',
       ],
       references: ['Quran 37:107', 'Sahih al-Bukhari 2222', 'Sunan Abi Dawud 4284'],
     },
     {
       heading: 'Speak with respect',
-      keyLine: 'Honour Husayn’s stand and your friend’s grief sincerely, and still be clear about what the Bible says of Christ.',
+      keyLine: 'Honor Husayn’s stand and your friend’s grief sincerely, and still be clear about what the Bible says of Christ.',
       body: [
-        'Begin by honouring what can be honoured. Husayn refused to call evil good and paid for it with his life. You can say so sincerely. The grief of your friend is real, and Scripture tells us to “weep with those who weep” (Romans 12:15). Jesus himself wept at a grave (John 11:35).',
-        'Do not mock the mourning, however strange it looks to you. Do not say that Husayn is “the Shia Jesus”, and do not treat Karbala as a mere illustration for your sermon. Ask your friend to tell you the story and what it means to him. You will learn where his heart is, and he will know that you listened.',
+        'Begin by honoring what can be honored. Husayn refused to call evil good and paid for it with his life. You can say so sincerely. The grief of your friend is real, and Scripture tells us to “weep with those who weep” (Romans 12:15). Jesus himself wept at a grave (John 11:35).',
+        'Do not mock the mourning, however strange it looks to you. Do not say that Husayn is “the Shia Jesus,” and do not treat Karbala as a mere illustration for your sermon. Ask your friend to tell you the story and what it means to him. You will learn where his heart is, and he will know that you listened.',
         'Then be clear. Respect for Husayn does not require you to blur what the Bible says about Christ. The kindest thing you can do is to show how far the cross goes beyond anything a martyr’s death can do.',
       ],
       references: ['Romans 12:15', 'John 11:35'],
@@ -63,7 +63,7 @@ export const shiaKarbalaGospel: Topic = {
       keyLine: 'In the Bible Jesus returns as king and judge, and the one who will judge the oppressor also died for sinners.',
       body: [
         'The longing for justice is right, and the Bible shares it. The martyrs in heaven cry, “How long, O Lord, holy and true, until You avenge our blood?” (Revelation 6:10). God has promised an answer, and has named the one who will bring it.',
-        'In the Bible Jesus does not return as a helper to another man. He returns as king. John saw heaven opened and a rider called Faithful and True: “With righteousness He judges and wages war”, and on his robe is written “KING OF KINGS AND LORD OF LORDS” (Revelation 19:11-16). All the dead stand before the throne to be judged (Revelation 20:11-12). God “has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead” (Acts 17:31).',
+        'In the Bible Jesus does not return as a helper to another man. He returns as king. John saw heaven opened and a rider called Faithful and True: “With righteousness He judges and wages war,” and on his robe is written “KING OF KINGS AND LORD OF LORDS” (Revelation 19:11-16). All the dead stand before the throne to be judged (Revelation 20:11-12). God “has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead” (Acts 17:31).',
         'After judgment comes a world made new. “He will wipe away every tear from their eyes, and there will be no more death or mourning or crying or pain” (Revelation 21:4). A people who have wept for more than thirteen centuries can understand that promise. Tell them who makes it, and that the one who will judge the oppressor is the same one who died for sinners.',
       ],
       references: ['Revelation 6:9-10', 'Revelation 19:11-16', 'Revelation 20:11-12', 'Acts 17:31', 'Revelation 21:1-5'],
@@ -84,8 +84,8 @@ export const shiaKarbalaGospel: Topic = {
       id: 'shk-1',
       objection: 'Husayn knew he would be killed, and he went. He gave himself and his family so that the religion of his grandfather would not die under Yazid. His blood saved Islam. That is sacrifice enough for us.',
       response:
-        'I honour what he did. A man who will not bow to a tyrant, and pays for it with his life, deserves respect from anyone. But ask what his death achieved. On your own account it exposed Yazid and woke the conscience of the Muslims. That is the work of a martyr, a witness. It saved a cause. It did not take away one sin. Scripture says more than that of Jesus: “Christ also suffered for sins once for all, the righteous for the unrighteous, to bring you to God” (1 Peter 3:18). I need more than an example of courage. I need my guilt removed.',
-      keyPoints: ['Honour Husayn’s courage sincerely.', 'A martyr’s death bears witness. It does not atone.', 'Christ suffered for sins, to bring us to God.'],
+        'I honor what he did. A man who will not bow to a tyrant, and pays for it with his life, deserves respect from anyone. But ask what his death achieved. On your own account it exposed Yazid and woke the conscience of the Muslims. That is the work of a martyr, a witness. It saved a cause. It did not take away one sin. Scripture says more than that of Jesus: “Christ also suffered for sins once for all, the righteous for the unrighteous, to bring you to God” (1 Peter 3:18). I need more than an example of courage. I need my guilt removed.',
+      keyPoints: ['Honor Husayn’s courage sincerely.', 'A martyr’s death bears witness. It does not atone.', 'Christ suffered for sins, to bring us to God.'],
       references: ['1 Peter 3:18', 'Quran 37:107', '1 Timothy 2:5-6', 'Isaiah 53:6', 'Isaiah 53:7-10', 'Mark 2:5'],
       followUps: [
         {
@@ -98,7 +98,7 @@ export const shiaKarbalaGospel: Topic = {
               followUps: [
                 {
                   reply: 'Isaiah could be speaking of any righteous sufferer. Why not of Husayn himself?',
-                  answer: 'Read the chapter and see whether it fits. The servant does not open his mouth before his killers, and he is given a grave with a rich man. His life is made a guilt offering, and afterwards “He will prolong His days” (Isaiah 53:10). Husayn died fighting, sword in hand, and no one says that he rose from his grave on the third day. Jesus was silent before his judges (Mark 14:61), was laid in a rich man’s tomb (Matthew 27:57-60), and rose.',
+                  answer: 'Read the chapter and see whether it fits. The servant does not open his mouth before his killers, and he is given a grave with a rich man. His life is made a guilt offering, and afterward “He will prolong His days” (Isaiah 53:10). Husayn died fighting, sword in hand, and no one says that he rose from his grave on the third day. Jesus was silent before his judges (Mark 14:61), was laid in a rich man’s tomb (Matthew 27:57-60), and rose.',
                 },
               ],
             },
@@ -106,7 +106,7 @@ export const shiaKarbalaGospel: Topic = {
         },
         {
           reply: 'Without Karbala there would be no true Islam today. That is salvation.',
-          answer: 'It may have saved a community and its memory. I am asking about something else: what happens when you stand before God. On that day the question will not be whether Islam survived Yazid. It will be whether your sins are forgiven. Has anyone told you, with God’s authority, that they are? Jesus said to a paralysed man, “Son, your sins are forgiven” (Mark 2:5).',
+          answer: 'It may have saved a community and its memory. I am asking about something else: what happens when you stand before God. On that day the question will not be whether Islam survived Yazid. It will be whether your sins are forgiven. Has anyone told you, with God’s authority, that they are? Jesus said to a paralyzed man, “Son, your sins are forgiven” (Mark 2:5).',
           followUps: [
             {
               reply: 'Only Allah forgives sins. No man can say that.',
@@ -129,7 +129,7 @@ export const shiaKarbalaGospel: Topic = {
           answer: 'Suppose they are as holy as you believe. A holy man’s request does not deal with my guilt. If the Judge is just, as you insist he is, he cannot overlook sin because a friend of his asks him to. Something must be done about the sin itself. That is why the New Testament joins Christ’s pleading to his sacrifice: “we have an advocate before the Father—Jesus Christ, the Righteous One. He Himself is the atoning sacrifice for our sins” (1 John 2:1-2).',
           followUps: [
             {
-              reply: 'Allah forgives whom He wills. Intercession is His mercy reaching us through those He honours.',
+              reply: 'Allah forgives whom He wills. Intercession is His mercy reaching us through those He honors.',
               answer: 'Then how will you know that it has reached you? You weep for Husayn and visit his shrine in hope, and I do not doubt your love. Your books promise much to those who weep, in reports whose strength your own scholars must weigh. But no report tells you that your name is among those the Imams will plead for. The Christian is told now, before the judgment: “there is now no condemnation for those who are in Christ Jesus” (Romans 8:1). It is the difference between hoping an advocate will take your case and knowing the case is already won.',
               followUps: [
                 {
@@ -146,7 +146,7 @@ export const shiaKarbalaGospel: Topic = {
           followUps: [
             {
               reply: 'The martyrs are not dead. The Quran says they are alive with their Lord.',
-              answer: 'It does say that (Quran 3:169), and the Bible also teaches that those who die in faith are with God. But to be alive with God is not to hear the prayers of millions of pilgrims in many lands at once, as only God can. The Quran rebukes the pagans of Mecca for saying of those they called on, “These are our intercessors with Allah” (Quran 10:18). I know you do not worship the Imams as they worshipped idols. Still, the principle is worth weighing: God wants to be asked himself.',
+              answer: 'It does say that (Quran 3:169), and the Bible also teaches that those who die in faith are with God. But to be alive with God is not to hear the prayers of millions of pilgrims in many lands at once, as only God can. The Quran rebukes the pagans of Mecca for saying of those they called on, “These are our intercessors with Allah” (Quran 10:18). I know you do not worship the Imams as they worshiped idols. Still, the principle is worth weighing: God wants to be asked himself.',
             },
           ],
         },
@@ -154,7 +154,7 @@ export const shiaKarbalaGospel: Topic = {
     },
     {
       id: 'shk-3',
-      objection: 'Allah honours His messengers. He would never hand a great prophet over to be stripped, mocked and nailed to a cross by his enemies. The Quran says He raised Jesus to Himself. That is how God treats those He loves.',
+      objection: 'Allah honors His messengers. He would never hand a great prophet over to be stripped, mocked and nailed to a cross by his enemies. The Quran says He raised Jesus to Himself. That is how God treats those He loves.',
       response:
         'May I ask you something as a Shia? You believe that the grandson of the Prophet, a sinless Imam, was surrounded and killed, that his head was cut off and carried to the governor, and that the women of his house were led away as prisoners. You do not think this shows that God abandoned him. You think it shows his greatness. Then you of all people know that suffering at the hands of the wicked is no sign of God’s displeasure. If God could permit Karbala for a purpose, he could permit the cross for a greater one.',
       keyPoints: ['Karbala itself shows that God lets the righteous suffer.', 'The Quran says that prophets were killed.', 'The cross was followed by resurrection and exaltation.'],
@@ -166,7 +166,7 @@ export const shiaKarbalaGospel: Topic = {
           followUps: [
             {
               reply: 'Dying is one thing. Crucifixion is a shameful, accursed death. Your own Bible says that one who is hung on a tree is cursed.',
-              answer: 'It does, and the apostles did not hide it. Paul quotes that very line: “Christ redeemed us from the curse of the law by becoming a curse for us” (Galatians 3:13). The shame is the point, for he took the curse that lay on us for our sins. Husayn’s death was shameful in the world’s eyes, and you glory in it. We glory in the cross for a deeper reason, because there the curse was carried away, and afterwards “God exalted Him to the highest place” (Philippians 2:9).',
+              answer: 'It does, and the apostles did not hide it. Paul quotes that very line: “Christ redeemed us from the curse of the law by becoming a curse for us” (Galatians 3:13). The shame is the point, for he took the curse that lay on us for our sins. Husayn’s death was shameful in the world’s eyes, and you glory in it. We glory in the cross for a deeper reason, because there the curse was carried away, and afterward “God exalted Him to the highest place” (Philippians 2:9).',
               followUps: [
                 {
                   reply: 'That is a fine explanation. But the Quran says plainly that they did not kill him or crucify him, and I must believe Allah’s word over yours.',
@@ -187,7 +187,7 @@ export const shiaKarbalaGospel: Topic = {
           answer: 'It is astonishing, and Christians have never thought it a small thing. But ask what kind of greatness you want God to have. A king who stays in his palace while his people perish is great in one way, and a king who comes down among them and takes the blow meant for them is great in a higher way. The Son of God took our nature so that he could die, and “He humbled Himself and became obedient to death—even death on a cross” (Philippians 2:8). The divine nature did not die. He died as man, for men.',
           followUps: [
             {
-              reply: 'God does not need to suffer in order to forgive. He says “Be”, and it is.',
+              reply: 'God does not need to suffer in order to forgive. He says “Be,” and it is.',
               answer: 'He creates with a word. To forgive justly is another matter, because justice is at stake, and your own tradition insists that God never acts unjustly. Consider also what the cross tells you that a bare decree could not: “God proves His love for us in this: While we were still sinners, Christ died for us” (Romans 5:8). You know from Karbala that love is measured by what it is willing to suffer. The gospel says God’s own love has been shown in that way.',
             },
           ],
@@ -212,7 +212,7 @@ export const shiaKarbalaGospel: Topic = {
               followUps: [
                 {
                   reply: 'You said it yourself: authority was given to him. So he is under the One who gave it, a servant like the Mahdi.',
-                  answer: 'He is the Son who obeys the Father, and Christians gladly say so. But see what is given: all authority in heaven and on earth, and the judgment of every person. “The Father judges no one, but has assigned all judgment to the Son, so that all may honor the Son just as they honor the Father” (John 5:22-23). No mere servant may be honoured just as God is honoured. So either Jesus spoke blasphemy, or he is the one before whom the Mahdi, and you and I, will stand.',
+                  answer: 'He is the Son who obeys the Father, and Christians gladly say so. But see what is given: all authority in heaven and on earth, and the judgment of every person. “The Father judges no one, but has assigned all judgment to the Son, so that all may honor the Son just as they honor the Father” (John 5:22-23). No mere servant may be honored just as God is honored. So either Jesus spoke blasphemy, or he is the one before whom the Mahdi, and you and I, will stand.',
                 },
               ],
             },
@@ -232,9 +232,9 @@ export const shiaKarbalaGospel: Topic = {
     },
     {
       id: 'shk-5',
-      objection: 'Husayn also knew he would die and went willingly. He too was innocent, he too was betrayed by those who had invited him, and he too was killed by a corrupt power. If that makes Jesus a saviour, it makes Husayn one. The truth is that you took a martyr and made him a god.',
+      objection: 'Husayn also knew he would die and went willingly. He too was innocent, he too was betrayed by those who had invited him, and he too was killed by a corrupt power. If that makes Jesus a savior, it makes Husayn one. The truth is that you took a martyr and made him a god.',
       response:
-        'The likenesses are real, and I am glad of them, because they mean the gospel is not strange to you. The differences lie in what each said about his own death and in what happened afterwards. Jesus said beforehand that he would give his life “as a ransom for many” (Mark 10:45), that no one took it from him, and that he had authority to take it up again (John 10:17-18). Then he rose. Husayn made no such claims, and he lies buried at Karbala. We did not make a martyr into a god. The first disciples were strict Jewish believers in one God, and they worshipped Jesus because they met him alive from the dead.',
+        'The likenesses are real, and I am glad of them, because they mean the gospel is not strange to you. The differences lie in what each said about his own death and in what happened afterward. Jesus said beforehand that he would give his life “as a ransom for many” (Mark 10:45), that no one took it from him, and that he had authority to take it up again (John 10:17-18). Then he rose. Husayn made no such claims, and he lies buried at Karbala. We did not make a martyr into a god. The first disciples were strict Jewish believers in one God, and they worshiped Jesus because they met him alive from the dead.',
       keyPoints: ['Admit the parallels gladly.', 'Jesus said his death was a ransom and that he would rise.', 'The resurrection is why Christians worship him. Later legend is not the cause.'],
       references: ['Mark 10:45', 'John 10:17-18', 'Luke 22:42', 'Psalm 22:24', 'John 20:28', '1 Corinthians 15:3-7', 'Mark 14:61-62'],
       followUps: [
@@ -264,7 +264,7 @@ export const shiaKarbalaGospel: Topic = {
       id: 'shk-6',
       objection: 'Even if I wanted to believe you, I could never leave the People of the House. To become a Christian would be to turn my back on Husayn, on my mother’s tears every Muharram, on my whole people. It would make me a traitor.',
       response:
-        'Thank you for saying that so honestly. I will not pretend the cost is small. Jesus did not pretend either: “Anyone who loves his father or mother more than Me is not worthy of Me” (Matthew 10:37). But think what following him would and would not mean. It would not mean despising courage, or siding with tyrants, or ceasing to love your family. It would mean trusting Jesus alone for forgiveness and worshipping him as Lord. And he does not leave those who pay that price without a family: “no one who has left home or brothers or sisters or mother or father … for My sake and for the gospel will fail to receive a hundredfold” (Mark 10:29-30).',
+        'Thank you for saying that so honestly. I will not pretend the cost is small. Jesus did not pretend either: “Anyone who loves his father or mother more than Me is not worthy of Me” (Matthew 10:37). But think what following him would and would not mean. It would not mean despising courage, or siding with tyrants, or ceasing to love your family. It would mean trusting Jesus alone for forgiveness and worshiping him as Lord. And he does not leave those who pay that price without a family: “no one who has left home or brothers or sisters or mother or father … for My sake and for the gospel will fail to receive a hundredfold” (Mark 10:29-30).',
       keyPoints: ['Do not make light of the cost.', 'Following Christ is not siding with oppressors or despising family.', 'Christ promises a new family, and himself.'],
       references: ['Matthew 10:37', 'Mark 10:29-30', 'Luke 14:28', 'Matthew 11:28', 'Matthew 5:11', 'John 6:37', 'John 14:6', 'John 11:25-26'],
       followUps: [
@@ -274,7 +274,7 @@ export const shiaKarbalaGospel: Topic = {
           followUps: [
             {
               reply: 'And Husayn? Must I say that he died for nothing?',
-              answer: 'No. You may go on honouring a man who would not bow to injustice. What I ask you to lay down is the hope that his death, or your tears for it, can make you right with God. That weight was never his to carry. If Husayn loved God as you believe, he would not wish to stand where only God’s Messiah can stand. There is one who can carry that weight, and he says, “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
+              answer: 'No. You may go on honoring a man who would not bow to injustice. What I ask you to lay down is the hope that his death, or your tears for it, can make you right with God. That weight was never his to carry. If Husayn loved God as you believe, he would not wish to stand where only God’s Messiah can stand. There is one who can carry that weight, and he says, “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
               followUps: [
                 {
                   reply: 'My community would say I had gone over to the side of those who killed him.',
@@ -285,8 +285,8 @@ export const shiaKarbalaGospel: Topic = {
           ],
         },
         {
-          reply: 'Why can I not keep both? I will honour Jesus more than before, and keep my Imams.',
-          answer: 'You may honour whoever is honourable. What you cannot do is divide your trust. If Jesus is one helper among fourteen, you have not yet believed what he said about himself: “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). He does not ask for a higher place on the list. He asks to be your only mediator and your Lord. I would rather tell you that plainly now than have you find it out later.',
+          reply: 'Why can I not keep both? I will honor Jesus more than before, and keep my Imams.',
+          answer: 'You may honor whoever is honorable. What you cannot do is divide your trust. If Jesus is one helper among fourteen, you have not yet believed what he said about himself: “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). He does not ask for a higher place on the list. He asks to be your only mediator and your Lord. I would rather tell you that plainly now than have you find it out later.',
           followUps: [
             {
               reply: 'That is a hard saying.',
@@ -308,7 +308,7 @@ export const shiaKarbalaGospel: Topic = {
         'At Damascus in 680',
       ],
       answer: 0,
-      explanation: 'On the tenth of Muharram, 10 October 680, by the army of the caliph Yazid.',
+      explanation: 'On the tenth of Muharram, October 10, 680, by the army of the caliph Yazid.',
     },
     {
       id: 'shk-q2',
@@ -332,7 +332,7 @@ export const shiaKarbalaGospel: Topic = {
         'The tenth of Muharram, when Shia Muslims celebrate Husayn’s victory',
       ],
       answer: 2,
-      explanation: 'It is the centre of the Shia year, marked by gatherings, laments, weeping and processions.',
+      explanation: 'It is the center of the Shia year, marked by gatherings, laments, weeping and processions.',
     },
     {
       id: 'shk-q4',
@@ -365,7 +365,7 @@ export const shiaKarbalaGospel: Topic = {
         'Polite distance: avoid the story of Karbala and speak only of Christ',
         'Respect for his courage, while leaving the cross aside so as not to offend',
         'Sincere respect for his courage, together with clarity about Christ',
-        'Calling Husayn “the Shia Jesus”, to build a bridge to the gospel',
+        'Calling Husayn “the Shia Jesus,” to build a bridge to the gospel',
       ],
       answer: 2,
       explanation: 'Scripture says, “weep with those who weep” (Romans 12:15). Respect does not require blurring the gospel.',
@@ -495,8 +495,8 @@ export const shiaKarbalaGospel: Topic = {
       question: 'A friend asks, “Must I say Husayn died for nothing?” Which answer is best?',
       options: [
         'No. Husayn’s death atoned for his own community, though not for the whole world',
-        'No. He may honour Husayn’s courage, but not rest his hope of forgiveness on that death or his tears',
-        'Yes. To honour Husayn at all would divide his trust between Husayn and Christ, which is not allowed',
+        'No. He may honor Husayn’s courage, but not rest his hope of forgiveness on that death or his tears',
+        'Yes. To honor Husayn at all would divide his trust between Husayn and Christ, which is not allowed',
         'No. His tears for Husayn may still help make him right with God, so long as he trusts Christ too',
       ],
       answer: 1,
@@ -912,11 +912,11 @@ export const shiaKarbalaGospel: Topic = {
     },
     {
       id: 'shk-q52',
-      question: 'A friend asks why he cannot honour Jesus more and keep his Imams too. Which reply follows the lesson?',
+      question: 'A friend asks why he cannot honor Jesus more and keep his Imams too. Which reply follows the lesson?',
       options: [
         'He may, just as many Christians ask the saints to pray for them',
-        'He may honour the honourable, but Christ asks to be his only mediator',
-        'He must give up honouring Husayn’s courage and stop speaking of him',
+        'He may honor the honorable, but Christ asks to be his only mediator',
+        'He must give up honoring Husayn’s courage and stop speaking of him',
         'He may keep the Imams as mediators, so long as Jesus is first among them',
       ],
       answer: 1,
@@ -1008,7 +1008,7 @@ export const shiaKarbalaGospel: Topic = {
     },
     {
       id: 'shk-q60',
-      question: 'A friend says God need not suffer to forgive; he says “Be”, and it is. What does the lesson reply?',
+      question: 'A friend says God need not suffer to forgive; he says “Be,” and it is. What does the lesson reply?',
       options: [
         'Forgiveness needs no justice at all, only God’s mercy',
         'The cross was a decree, just like the creation of the world',
@@ -1028,7 +1028,7 @@ export const shiaKarbalaGospel: Topic = {
         'They saw him as the greatest of the martyrs',
       ],
       answer: 0,
-      explanation: 'They were strict Jewish believers in one God. The resurrection is why they worshipped him, not later legend.',
+      explanation: 'They were strict Jewish believers in one God. The resurrection is why they worshiped him, not later legend.',
     },
     {
       id: 'shk-q62',
@@ -1047,7 +1047,7 @@ export const shiaKarbalaGospel: Topic = {
       question: 'A friend compares Christians to the extremists who made Ali more than a servant of God. What test does the lesson propose?',
       options: [
         'Whether Jesus disowned those who called him God',
-        'Whether Paul disowned the disciples who worshipped Jesus',
+        'Whether Paul disowned the disciples who worshiped Jesus',
         'Whether Ali disowned the Imams who came after him',
         'Whether Thomas was the first disciple to worship Jesus',
       ],

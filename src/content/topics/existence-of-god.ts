@@ -47,7 +47,7 @@ export const existenceOfGod: Topic = {
       heading: 'The Moral Argument',
       keyLine: 'Some things are really wrong whatever anyone thinks, and without God it is hard to ground moral values like that.',
       body: [
-        'Most people recognise that some things — torturing children for fun, for example — are really wrong, not just unfashionable. That is a claim about objective moral values: true regardless of anyone’s opinion.',
+        'Most people recognize that some things — torturing children for fun, for example — are really wrong, not just unfashionable. That is a claim about objective moral values: true regardless of anyone’s opinion.',
         'Without God, it is hard to ground such values; morality seems to reduce to evolutionary instinct or social convention. God, whose nature is the standard of goodness, provides a firm foundation.',
         'Key distinction: the argument is not that atheists cannot be moral or know right from wrong. It is about what makes moral claims objectively true (moral ontology), not how we come to know them (moral epistemology).',
       ],
@@ -64,7 +64,7 @@ export const existenceOfGod: Topic = {
       body: [
         'The Kalam argument depends on the universe having a beginning. A second argument does not. Everything we know of exists either because it must, by its own nature, or because something else explains it. If numbers exist, they exist by necessity: nothing made the number seven. A house, by contrast, exists because someone built it.',
         'The universe is not the kind of thing that has to exist. It could have been different, or not been at all. So its existence calls for an explanation outside itself: something that exists by its own nature, beyond space, time and matter. That is what people have always meant by God.',
-        'This holds even if the universe had no first moment. A chain of causes stretching back for ever would still leave the question of why there is a chain.',
+        'This holds even if the universe had no first moment. A chain of causes stretching back forever would still leave the question of why there is a chain.',
       ],
       argument: [
         'Everything that exists has an explanation of its existence, either in its own nature or in an external cause.',
@@ -134,7 +134,7 @@ export const existenceOfGod: Topic = {
       response:
         'The premise isn’t that everything needs a cause — only that whatever begins to exist does. God, by definition, is eternal and never began to exist, so he doesn’t need a cause. In fact, many atheists used to say the same about the universe; the evidence that the universe had a beginning is what makes the question pressing.',
       keyPoints: [
-        'Correct the misquote: “whatever begins to exist”, not “everything”.',
+        'Correct the misquote: “whatever begins to exist,” not “everything.”',
         'God is uncaused because he is eternal.',
         'Something must be eternal — the question is whether it is the universe or God.',
       ],
@@ -238,7 +238,7 @@ export const existenceOfGod: Topic = {
           followUps: [
             {
               reply: 'Physicists such as Stephen Hawking and Lawrence Krauss say physics can explain how a universe comes from nothing.',
-              answer: 'Look at what they mean by nothing. Hawking and Leonard Mlodinow wrote in The Grand Design (2010), “Because there is a law like gravity, the universe can and will create itself from nothing”. A law of gravity is not nothing. Krauss’s “nothing”, in A Universe from Nothing (2012), is a quantum vacuum or the laws of quantum physics, and those are something too. It was a philosopher of physics, David Albert, who made this point most sharply, in his review of Krauss’s book in the New York Times. He was not arguing for God.',
+              answer: 'Look at what they mean by nothing. Hawking and Leonard Mlodinow wrote in The Grand Design (2010), “Because there is a law like gravity, the universe can and will create itself from nothing.” A law of gravity is not nothing. Krauss’s “nothing,” in A Universe from Nothing (2012), is a quantum vacuum or the laws of quantum physics, and those are something too. It was a philosopher of physics, David Albert, who made this point most sharply, in his review of Krauss’s book in the New York Times. He was not arguing for God.',
               followUps: [
                 {
                   reply: 'Then the laws of physics are brute facts. Explanation has to stop somewhere, and that is where it stops.',
@@ -263,7 +263,7 @@ export const existenceOfGod: Topic = {
       response:
         'Science explains how processes within the universe work, and that’s wonderful. But the question here is why there is a universe at all, and why its laws are suited to life. Science describes the laws; it can’t explain why there are laws or why anything exists. Many of the founders of modern science believed in God, and several historians argue that this belief led them to expect a rational, orderly creation.',
       keyPoints: [
-        'Science answers “how”, not ultimate “why”.',
+        'Science answers “how,” not ultimate “why.”',
         'Laws of nature describe; they do not create.',
         'Christian theism helped motivate early science, several historians argue.',
       ],
@@ -272,7 +272,7 @@ export const existenceOfGod: Topic = {
       id: 'eog-5',
       objection: 'If the universe needs a designer, then who designed the designer?',
       response:
-        'To recognise that something is the best explanation, you do not need an explanation of the explanation. If archaeologists dig up arrowheads, they rightly conclude people made them, even if they know nothing of who those people were. And the question assumes God is one more thing inside the chain of things that need causes. The argument is that the chain has to end in something that does not need one: a being that exists by its own nature.',
+        'To recognize that something is the best explanation, you do not need an explanation of the explanation. If archaeologists dig up arrowheads, they rightly conclude people made them, even if they know nothing of who those people were. And the question assumes God is one more thing inside the chain of things that need causes. The argument is that the chain has to end in something that does not need one: a being that exists by its own nature.',
       keyPoints: ['An explanation can be good without being explained.', 'God is not one more caused thing.', 'The chain must end in something uncaused.'],
       followUps: [
         {
@@ -285,7 +285,7 @@ export const existenceOfGod: Topic = {
               followUps: [
                 {
                   reply: 'Each state of the universe is explained by the state before it. Once every part is explained, nothing is left over to explain.',
-                  answer: 'Leibniz answered that with a picture. Imagine a geometry book that was copied from an earlier copy, and that one from an earlier one, back for ever. Each copy is explained by the one before. We still have not explained why there are any such books, or why they contain geometry and not something else. Explaining each member by another member does not explain why the series exists.',
+                  answer: 'Leibniz answered that with a picture. Imagine a geometry book that was copied from an earlier copy, and that one from an earlier one, back forever. Each copy is explained by the one before. We still have not explained why there are any such books, or why they contain geometry and not something else. Explaining each member by another member does not explain why the series exists.',
                   followUps: [
                     {
                       reply: 'If God exists by necessity and explains the universe, then the universe is necessary too, and nothing could have been otherwise.',
@@ -299,7 +299,7 @@ export const existenceOfGod: Topic = {
         },
         {
           reply: 'The arrowhead comparison fails. We know that people exist and make arrowheads. We have no experience of gods making universes.',
-          answer: 'That is David Hume’s objection, and it proves too much. We often infer causes of a kind we have never observed. Physicists inferred the neutrino from its effects a quarter of a century before one was detected, and astronomers searching for alien signals would recognise intelligence without ever having met an alien. What an inference needs is that the cause explains the evidence better than its rivals. And we have no experience of universes arising by chance or from a multiverse either, so the objection would rule out every explanation alike.',
+          answer: 'That is David Hume’s objection, and it proves too much. We often infer causes of a kind we have never observed. Physicists inferred the neutrino from its effects a quarter of a century before one was detected, and astronomers searching for alien signals would recognize intelligence without ever having met an alien. What an inference needs is that the cause explains the evidence better than its rivals. And we have no experience of universes arising by chance or from a multiverse either, so the objection would rule out every explanation alike.',
         },
       ],
     },
@@ -336,7 +336,7 @@ export const existenceOfGod: Topic = {
       id: 'eog-7',
       objection: 'There is simply no evidence for God.',
       response:
-        'May I ask what kind of evidence you would accept? I ask because I think there is a good deal: a universe that began, laws balanced for life, a moral law we all appeal to, minds that can reason, and the life, death and resurrection of Jesus in history. You may not find it convincing, and we can talk about why. But “no evidence” is a different claim from “evidence I am not persuaded by”.',
+        'May I ask what kind of evidence you would accept? I ask because I think there is a good deal: a universe that began, laws balanced for life, a moral law we all appeal to, minds that can reason, and the life, death and resurrection of Jesus in history. You may not find it convincing, and we can talk about why. But “no evidence” is a different claim from “evidence I am not persuaded by.”',
       keyPoints: ['Ask what would count as evidence.', 'List the evidence: beginning, fine-tuning, morality, mind, Jesus.', 'Unpersuaded is not the same as no evidence.'],
       references: ['Romans 1:20', 'Acts 17:30-31'],
       followUps: [
@@ -488,7 +488,7 @@ export const existenceOfGod: Topic = {
       id: 'eog-q10',
       question: 'Someone says, “Evolution explains why we have a moral sense.” Why does that not answer the moral argument?',
       options: [
-        'Evolution cannot explain any human feeling or behaviour',
+        'Evolution cannot explain any human feeling or behavior',
         'The moral argument says atheists have no moral sense',
         'A moral sense that evolved proves that morality is objective after all',
         'It may explain why we feel things are wrong, not make them wrong',
@@ -527,7 +527,7 @@ export const existenceOfGod: Topic = {
         'With the man God raised; with the God who made the world',
         'With the law of Moses; with the temple in Jerusalem',
         'With the God who made the world; with the man God raised',
-        'With his own conversion; with a call to be baptised',
+        'With his own conversion; with a call to be baptized',
       ],
       answer: 2,
       explanation: 'He began with the God who made the world and gives life to all (Acts 17:24-25), and ended with the man God raised from the dead. The arguments for a Creator lead on to Jesus.',
@@ -578,7 +578,7 @@ export const existenceOfGod: Topic = {
         'Once every state is explained by an earlier one, nothing is left to explain',
       ],
       answer: 1,
-      explanation: 'Leibniz’s picture: a book copied from an earlier copy for ever still leaves unexplained why there are any such books.',
+      explanation: 'Leibniz’s picture: a book copied from an earlier copy forever still leaves unexplained why there are any such books.',
     },
     {
       id: 'eog-q18',
@@ -609,7 +609,7 @@ export const existenceOfGod: Topic = {
       question: 'According to the lesson, why does it often help to begin with the existence of God?',
       options: [
         'The Bible cannot be discussed at all until God has been proved to exist',
-        'Most sceptics already trust the Bible but doubt that God exists',
+        'Most skeptics already trust the Bible but doubt that God exists',
         'Many conversations stall because the person doubts God exists at all',
         'The arguments for God also prove the resurrection of Jesus',
       ],
@@ -944,7 +944,7 @@ export const existenceOfGod: Topic = {
       id: 'eog-q48',
       question: 'Someone says, “Then the universe itself could be the thing that needs no cause.” What does the lesson reply?',
       options: [
-        'It has existed for ever, and something eternal cannot need a cause',
+        'It has existed forever, and something eternal cannot need a cause',
         'Only living things need causes, and it is not alive',
         'Nothing in the world needs a cause, so the question is idle',
         'It shows no sign of having to exist: it began and is running down',
@@ -1010,7 +1010,7 @@ export const existenceOfGod: Topic = {
         'Between no evidence and evidence one is not persuaded by',
       ],
       answer: 3,
-      explanation: '“No evidence” is a different claim from “evidence I am not persuaded by”. Unpersuaded is not the same as no evidence.',
+      explanation: '“No evidence” is a different claim from “evidence I am not persuaded by.” Unpersuaded is not the same as no evidence.',
     },
     {
       id: 'eog-q54',
@@ -1038,7 +1038,7 @@ export const existenceOfGod: Topic = {
     },
     {
       id: 'eog-q56',
-      question: 'Krauss writes of a universe from “nothing”. What point did David Albert make most sharply?',
+      question: 'Krauss writes of a universe from “nothing.” What point did David Albert make most sharply?',
       options: [
         'The universe did come from absolutely nothing',
         'Physics shows that God created the universe',

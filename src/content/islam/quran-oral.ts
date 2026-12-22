@@ -10,7 +10,7 @@ export const quranOral: Topic = {
       heading: 'Revealed piece by piece, recited from memory',
       keyLine: 'Some passages were written on whatever was at hand, but there was no complete, bound Quran when Muhammad died in AD 632.',
       body: [
-        'Muslims believe the Quran was revealed to Muhammad in portions over about 23 years (Quran 17:106; 25:32). It was recited aloud and memorised; Muhammad was even told not to hurry his tongue while receiving it (Quran 75:16-19).',
+        'Muslims believe the Quran was revealed to Muhammad in portions over about 23 years (Quran 17:106; 25:32). It was recited aloud and memorized; Muhammad was even told not to hurry his tongue while receiving it (Quran 75:16-19).',
         'Some passages were written on whatever was at hand, but there was no complete, bound Quran when Muhammad died in AD 632. Zaid bin Thabit later gathered it from palm stalks, “thin white stones and also from the men who knew it by heart” (Sahih al-Bukhari 4986).',
         'The Quran says, “upon Us is its collection” (Quran 75:17). Muslims usually read this as collection in Muhammad’s memory. Yet the hadith show the actual collection was a human effort, carried out after the Prophet’s death, under pressure, from scattered materials and fallible memories.',
       ],
@@ -18,21 +18,21 @@ export const quranOral: Topic = {
     },
     {
       heading: 'The battle of Yamama: reciters killed',
-      keyLine: 'The Quran’s survival depended on living memorisers, and the leading companions feared its loss when reciters died.',
+      keyLine: 'The Quran’s survival depended on living memorizers, and the leading companions feared its loss when reciters died.',
       body: [
-        'Shortly after Muhammad’s death, the hadith report, many of the Qurra’ — the men who had memorised the Quran — were killed fighting at Yamama. Umar came to Abu Bakr alarmed: casualties were heavy among the reciters, and he feared that if more fell in other battles before it was collected, “a large part of the Qur’an may be lost” (Sahih al-Bukhari 4986).',
-        'Notice what this admits: the Quran’s survival depended on living memorisers, and when they died, its loss was a real danger in the minds of the leading companions.',
+        'Shortly after Muhammad’s death, the hadith report, many of the Qurra’ — the men who had memorized the Quran — were killed fighting at Yamama. Umar came to Abu Bakr alarmed: casualties were heavy among the reciters, and he feared that if more fell in other battles before it was collected, “a large part of the Qur’an may be lost” (Sahih al-Bukhari 4986).',
+        'Notice what this admits: the Quran’s survival depended on living memorizers, and when they died, its loss was a real danger in the minds of the leading companions.',
         'Abu Bakr hesitated — “How can you do something which Allah’s Messenger did not do?” Zaid said that moving a mountain would have been easier than this task (Sahih al-Bukhari 4986).',
       ],
       references: ['Sahih al-Bukhari 4986'],
     },
     {
       heading: 'Verses found with only one man',
-      keyLine: 'By Zaid’s own report, two Quran passages were each found with only one man, which raises a question about mass memorisation.',
+      keyLine: 'By Zaid’s own report, two Quran passages were each found with only one man, which raises a question about mass memorization.',
       body: [
         'Zaid found the last verses of Surat at-Tawba with only one person, Abu Khuzaima al-Ansari, “and I did not find it with anybody other than him” (Sahih al-Bukhari 4986).',
         'Later, when copying the manuscripts, Zaid missed a verse of Surat al-Ahzab (Quran 33:23) that he used to hear the Prophet recite, and found it only with Khuzaima bin Thabit (Sahih al-Bukhari 4988).',
-        'If the Quran was mass-memorised by thousands, why could some verses be found with only one man?',
+        'If the Quran was mass-memorized by thousands, why could some verses be found with only one man?',
       ],
       references: ['Sahih al-Bukhari 4986', 'Sahih al-Bukhari 4988', 'Quran 33:23'],
     },
@@ -69,7 +69,7 @@ export const quranOral: Topic = {
               followUps: [
                 {
                   reply: 'Zaid was not short of men who knew those verses. He knew them himself. He means that he found them in writing with only one man, because he would accept nothing without a written copy.',
-                  answer: 'That is the usual explanation, and for Quran 33:23 the report supports it, since Zaid says he used to hear the Prophet recite it (Sahih al-Bukhari 4988). Take it as given. Then the written record of those verses hung on one man’s copy, and the verse was left out at the first pass: Zaid says it “was missed by me when we copied the Qur’an”. Careful men were doing their best with what had survived. That is an honourable picture, but it is not a guarantee.',
+                  answer: 'That is the usual explanation, and for Quran 33:23 the report supports it, since Zaid says he used to hear the Prophet recite it (Sahih al-Bukhari 4988). Take it as given. Then the written record of those verses hung on one man’s copy, and the verse was left out at the first pass: Zaid says it “was missed by me when we copied the Qur’an.” Careful men were doing their best with what had survived. That is an honorable picture, but it is not a guarantee.',
                 },
               ],
             },
@@ -86,7 +86,7 @@ export const quranOral: Topic = {
           ],
         },
       ],
-      objection: 'The whole Quran was memorised by thousands of companions, so nothing could be lost.',
+      objection: 'The whole Quran was memorized by thousands of companions, so nothing could be lost.',
       response:
         'If that were true, Umar wouldn’t have feared that a large part of the Quran might be lost when the reciters died at Yamama, and Zaid wouldn’t have found some verses with only one man (Sahih al-Bukhari 4986, 4988). Those are reports in Bukhari, the hadith collection Sunni Muslims trust most. They show the Quran’s preservation was fragile, not guaranteed.',
       keyPoints: ['Umar feared loss after Yamama.', 'Verses found with one man only.', 'Source: Sahih al-Bukhari, not critics.'],
@@ -99,7 +99,7 @@ export const quranOral: Topic = {
           followUps: [
             {
               reply: 'It was all written down in his lifetime. It was simply not bound in one volume, because revelation could still come while he lived. Abu Bakr hesitated over making a book, not over finding the text.',
-              answer: 'That explains why there was no book, and it is reasonable. But Zaid’s task was not binding. He says he went “looking for the Qur’an”, gathering it from palm stalks, thin white stones and “from the men who knew it by heart” (Sahih al-Bukhari 4986). Nobody searches men’s memories for a text that already lies complete in writing. And the yearly review with Gabriel was a recitation (Sahih al-Bukhari 4998), which left no checked manuscript behind.',
+              answer: 'That explains why there was no book, and it is reasonable. But Zaid’s task was not binding. He says he went “looking for the Qur’an,” gathering it from palm stalks, thin white stones and “from the men who knew it by heart” (Sahih al-Bukhari 4986). Nobody searches men’s memories for a text that already lies complete in writing. And the yearly review with Gabriel was a recitation (Sahih al-Bukhari 4998), which left no checked manuscript behind.',
               followUps: [
                 {
                   reply: 'Zaid was the Prophet’s scribe and was present at the final review with Gabriel. That is why he was chosen, and why his collection matches it.',
@@ -127,7 +127,7 @@ export const quranOral: Topic = {
           followUps: [
             {
               reply: 'Nothing binding was lost. The seven were a permission. Uthman kept the one in the tongue of Quraish, in which the Quran first came down, and the companions agreed.',
-              answer: 'Al-Tabari says much the same, and adds that knowledge of the other six has perished; most Muslim scholars hold that Uthman’s text keeps as much of the seven as its script allows. But dialect does not explain the hadith. Umar and Hisham were both men of Quraish, and still they recited the surah differently (Sahih al-Bukhari 4992). The Muslim scholar Ibn al-Jazari made that very point against the dialect theory. So the differences were of wording, between two speakers of one dialect, and of each the Prophet said, “It was revealed in this way”.',
+              answer: 'Al-Tabari says much the same, and adds that knowledge of the other six has perished; most Muslim scholars hold that Uthman’s text keeps as much of the seven as its script allows. But dialect does not explain the hadith. Umar and Hisham were both men of Quraish, and still they recited the surah differently (Sahih al-Bukhari 4992). The Muslim scholar Ibn al-Jazari made that very point against the dialect theory. So the differences were of wording, between two speakers of one dialect, and of each the Prophet said, “It was revealed in this way.”',
               followUps: [
                 {
                   reply: 'They are still all from Allah. Several revealed wordings is not corruption. You have four Gospels that tell the same events in different words.',
@@ -138,8 +138,8 @@ export const quranOral: Topic = {
           ],
         },
         {
-          reply: 'The differences were trifles, one word in place of another with the same meaning, like two ways of saying “come here”. The meaning never changed.',
-          answer: 'Some reports say exactly that. In Sunan Abi Dawud 1477 the Prophet tells Ubai that each mode is sound whether he says “all-hearing and all-knowing” or “all-powerful and all-wise”, so long as he does not turn mercy into punishment. Think about what that allows: a reciter may end a verse with one pair of divine names or with another. That is handing on the sense with freedom in the words. Muslims criticise the Gospels for exactly this, and it cannot be squared with a Quran fixed to the letter.',
+          reply: 'The differences were trifles, one word in place of another with the same meaning, like two ways of saying “come here.” The meaning never changed.',
+          answer: 'Some reports say exactly that. In Sunan Abi Dawud 1477 the Prophet tells Ubai that each mode is sound whether he says “all-hearing and all-knowing” or “all-powerful and all-wise,” so long as he does not turn mercy into punishment. Think about what that allows: a reciter may end a verse with one pair of divine names or with another. That is handing on the sense with freedom in the words. Muslims criticize the Gospels for exactly this, and it cannot be squared with a Quran fixed to the letter.',
           followUps: [
             {
               reply: 'That freedom was for the first generation only, while the Prophet was there to approve each wording. It ended with the final review.',
@@ -313,7 +313,7 @@ export const quranOral: Topic = {
       id: 'qo-q15',
       question: 'How does the lesson contrast the way the New Testament was handed on?',
       options: [
-        'It was memorised first and written down only centuries later',
+        'It was memorized first and written down only centuries later',
         'Most was written within eyewitnesses’ lifetime and copied too widely to control',
         'One bishop gathered the copies and had all the others burned',
         'It was kept in a single copy until a church council approved it',
@@ -355,7 +355,7 @@ export const quranOral: Topic = {
         'Teach it to anyone outside Mecca',
       ],
       answer: 2,
-      explanation: 'It was recited aloud and memorised, and he was told not to hurry his tongue while receiving it.',
+      explanation: 'It was recited aloud and memorized, and he was told not to hurry his tongue while receiving it.',
     },
     {
       id: 'qo-q19',
@@ -386,12 +386,12 @@ export const quranOral: Topic = {
       question: 'Who were the Qurra’ killed at Yamama?',
       options: [
         'Scribes who had written down the Quran',
-        'Men who had memorised the Quran',
+        'Men who had memorized the Quran',
         'Commanders of the army of Medina',
         'Judges appointed by Abu Bakr',
       ],
       answer: 1,
-      explanation: 'The Qurra’ were the men who had memorised the Quran, and many were killed fighting at Yamama.',
+      explanation: 'The Qurra’ were the men who had memorized the Quran, and many were killed fighting at Yamama.',
     },
     {
       id: 'qo-q22',
@@ -423,11 +423,11 @@ export const quranOral: Topic = {
       options: [
         'That the Quran was safe in writing all along',
         'That only a few verses were ever at risk',
-        'That the Quran’s survival depended on living memorisers',
+        'That the Quran’s survival depended on living memorizers',
         'That the reciters at Yamama had made mistakes',
       ],
       answer: 2,
-      explanation: 'The Quran’s survival depended on living memorisers, and its loss was a real danger in the minds of the leading companions.',
+      explanation: 'The Quran’s survival depended on living memorizers, and its loss was a real danger in the minds of the leading companions.',
     },
     {
       id: 'qo-q25',
@@ -469,13 +469,13 @@ export const quranOral: Topic = {
       id: 'qo-q28',
       question: 'What question does the lesson ask about verses found with only one man?',
       options: [
-        'If thousands memorised the Quran, why only one man?',
+        'If thousands memorized the Quran, why only one man?',
         'If the verses were forged, who forged them?',
         'If Zaid knew them, why did he not write them?',
         'If Hafsa had a copy, why did Zaid not use it?',
       ],
       answer: 0,
-      explanation: 'If the Quran was mass-memorised by thousands, it is hard to see why some verses could be found with only one man.',
+      explanation: 'If the Quran was mass-memorized by thousands, it is hard to see why some verses could be found with only one man.',
     },
     {
       id: 'qo-q29',
@@ -487,7 +487,7 @@ export const quranOral: Topic = {
         'Uthman allowed seven copies to remain',
       ],
       answer: 1,
-      explanation: 'Gabriel recited it in one way, and Muhammad kept asking for more until it was recited “in seven different ways”.',
+      explanation: 'Gabriel recited it in one way, and Muhammad kept asking for more until it was recited “in seven different ways.”',
     },
     {
       id: 'qo-q30',
@@ -655,7 +655,7 @@ export const quranOral: Topic = {
         'Zaid only had to bind pages already in order',
       ],
       answer: 0,
-      explanation: 'That explains why there was no book. But Zaid went “looking for the Qur’an”, even from “the men who knew it by heart”, and nobody searches memories for a text already complete in writing.',
+      explanation: 'That explains why there was no book. But Zaid went “looking for the Qur’an,” even from “the men who knew it by heart,” and nobody searches memories for a text already complete in writing.',
     },
     {
       id: 'qo-q44',
@@ -679,7 +679,7 @@ export const quranOral: Topic = {
         'Ibn Abbas in Musnad Ahmad 3422',
       ],
       answer: 1,
-      explanation: 'Bukhari says only that Zaid wrote down revelation. The claim comes from later writers such as al-Baghawi, who introduces it with “it is said”.',
+      explanation: 'Bukhari says only that Zaid wrote down revelation. The claim comes from later writers such as al-Baghawi, who introduces it with “it is said.”',
     },
     {
       id: 'qo-q46',
@@ -739,7 +739,7 @@ export const quranOral: Topic = {
         'Not reciting before the final review',
       ],
       answer: 1,
-      explanation: 'Each mode is sound whether one says “all-hearing and all-knowing” or “all-powerful and all-wise”, so long as mercy is not turned into punishment.',
+      explanation: 'Each mode is sound whether one says “all-hearing and all-knowing” or “all-powerful and all-wise,” so long as mercy is not turned into punishment.',
     },
     {
       id: 'qo-q51',

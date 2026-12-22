@@ -8,15 +8,15 @@ export const ancientWriters: Topic = {
   lesson: [
     {
       heading: 'What outside sources can and cannot do',
-      keyLine: 'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshipped.',
+      keyLine: 'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshiped.',
       body: [
         'Almost everything we know about Jesus comes from the New Testament, and that is no embarrassment: its books are the earliest and fullest sources there are. But people often ask whether anyone else noticed him. A handful of writers who were not Christians did, within about a century of the crucifixion. This lesson sets out what they say, what each is worth, and where writers outside the Bible seem to count against it.',
-        'Keep the claim modest. These writers do not prove that Jesus rose from the dead or that he is the Son of God. What they do is confirm the frame of the story from the outside: that Jesus lived in Judea, was executed under Pontius Pilate in the reign of Tiberius, and was worshipped as divine within a lifetime. Several of them were hostile, which makes their agreement on these points worth more, not less.',
+        'Keep the claim modest. These writers do not prove that Jesus rose from the dead or that he is the Son of God. What they do is confirm the frame of the story from the outside: that Jesus lived in Judea, was executed under Pontius Pilate in the reign of Tiberius, and was worshiped as divine within a lifetime. Several of them were hostile, which makes their agreement on these points worth more, not less.',
         'Two rules keep you honest. Quote only what a source says, give its date, and say how it has come down to us. And do not use weak sources. Some that appear in popular lists are too late, too vague or too uncertain to carry weight, and a well-read friend will know it.',
       ],
       argument: [
         'Hostile or indifferent writers had no reason to invent facts that helped Christians.',
-        'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshipped.',
+        'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshiped.',
         'So the outline of the Gospel story does not rest on Christian testimony alone.',
       ],
       references: ['Luke 1:1-4'],
@@ -28,7 +28,7 @@ export const ancientWriters: Topic = {
         'Tacitus was a Roman senator and the leading historian of his age. He wrote his Annals about AD 116. Describing how Nero blamed the Christians for the fire of Rome in AD 64, he explains where their name came from: “Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus” (Annals 15.44). He goes on to call the movement “a most mischievous superstition” that broke out again in Judea and reached Rome. Tacitus despised Christians. He is not passing on their preaching with approval.',
         'Pliny the Younger was governor of Bithynia, in what is now northern Turkey. About AD 112 he wrote to the emperor Trajan to ask how Christians should be dealt with. He had questioned people who said they had once been Christians, and reports that they used to meet on a fixed day before dawn, sing a hymn to Christ “as to a god” (in his Latin, Christo quasi deo), and bind themselves by oath not to steal, commit adultery or break their word (Letters 10.96). That is worship of Christ as divine, in a province far from Judea, about eighty years after the crucifixion.',
         'Suetonius, writing about AD 120, says that the emperor Claudius expelled the Jews from Rome because of disturbances “at the instigation of Chrestus” (Claudius 25). Most historians take this as a garbled reference to disputes about Christ among the Jews of Rome, though it is not certain. Luke mentions the same expulsion: Aquila and Priscilla had left Italy “because Claudius had ordered all the Jews to leave Rome” (Acts 18:2). Suetonius also notes that under Nero punishment was inflicted on the Christians, “a class of men given to a new and mischievous superstition” (Nero 16).',
-        'Later in the second century the satirist Lucian of Samosata mocks Christians for worshipping “that crucified sophist” and living by his laws (The Passing of Peregrinus 13).',
+        'Later in the second century the satirist Lucian of Samosata mocks Christians for worshiping “that crucified sophist” and living by his laws (The Passing of Peregrinus 13).',
       ],
       references: ['Acts 18:2', 'Luke 3:1'],
     },
@@ -40,7 +40,7 @@ export const ancientWriters: Topic = {
         'The short passage is the secure one. Josephus reports that in AD 62 the high priest Ananus had a man stoned whom he identifies as “the brother of Jesus, who was called Christ, whose name was James” (Antiquities 20.200). The passage is about the high priest, not about Jesus, and it takes no Christian line. Nearly all scholars accept it as genuine. Paul, writing about AD 50, says he met this same man: “James, the Lord’s brother” (Galatians 1:19).',
         'The longer passage (Antiquities 18.63-64) is a different matter. As it stands in the manuscripts it says “He was the Christ” and that he appeared alive on the third day, which a Jew who had not become a Christian would not have written. Most scholars conclude that Christian copyists touched up a paragraph that was originally neutral: that Jesus was a wise man and a teacher, that he won many followers, that Pilate condemned him to the cross when the leading men accused him, and that the “tribe of Christians” named after him had not died out. A minority think the whole paragraph was forged, and some now argue that nearly all of it is genuine. Do not quote the paragraph as it stands as though Josephus had confessed the faith. Use the James passage first.',
         'Josephus also describes John the Baptist as a good man who called the Jews to virtue and to baptism, and says that Herod Antipas had him put to death at the fortress of Machaerus because he feared John’s hold over the crowds (Antiquities 18.116-119). The Gospels give the occasion, which was John’s rebuke of Herod’s marriage to his brother’s wife (Mark 6:17-18). Josephus gives the politics. The reasons differ but can be fitted together, and neither writer is copying the other.',
-        'A much later Jewish source, the Babylonian Talmud, preserves a tradition that “on the eve of the Passover Yeshu was hanged”, for practising sorcery and leading Israel astray (Sanhedrin 43a). It was written down centuries after the event and its details are confused, so it is not independent evidence. It is probably a reply to the Christian story and not a separate memory. Its interest lies in how it replies. It does not deny that Jesus lived, that he did remarkable things, or that he was put to death at Passover. It explains them another way.',
+        'A much later Jewish source, the Babylonian Talmud, preserves a tradition that “on the eve of the Passover Yeshu was hanged,” for practicing sorcery and leading Israel astray (Sanhedrin 43a). It was written down centuries after the event and its details are confused, so it is not independent evidence. It is probably a reply to the Christian story and not a separate memory. Its interest lies in how it replies. It does not deny that Jesus lived, that he did remarkable things, or that he was put to death at Passover. It explains them another way.',
       ],
       references: ['Galatians 1:19', 'Mark 6:17-18'],
     },
@@ -60,7 +60,7 @@ export const ancientWriters: Topic = {
       keyLine: 'Leave weak sources such as Thallus aside and lead with Tacitus, then Josephus on James, then Pliny.',
       body: [
         'Thallus is sometimes quoted as a first-century pagan witness to the darkness at the crucifixion. His work is lost. All we have on this point is a remark by the Christian writer Julius Africanus, about AD 220, itself preserved only by a Byzantine chronicler some six hundred years later, that Thallus explained the darkness as an eclipse. We do not know when Thallus wrote or exactly what he said. Treat it as a curiosity, not as evidence.',
-        'Mara bar Serapion, a Syrian writing to his son from prison at some time between the late first century and the third, asks what the Jews gained by executing “their wise king”, and sets him beside Socrates and Pythagoras. He does not name Jesus, the date of the letter is uncertain, and the reference is probable and no more. If you mention it, say so.',
+        'Mara bar Serapion, a Syrian writing to his son from prison at some time between the late first century and the third, asks what the Jews gained by executing “their wise king,” and sets him beside Socrates and Pythagoras. He does not name Jesus, the date of the letter is uncertain, and the reference is probable and no more. If you mention it, say so.',
         'The letters said to be from Pontius Pilate, from Lentulus, and between Jesus and King Abgar are later inventions. Never use them.',
         'The safest order is Tacitus, then Josephus on James, then Pliny. All three are early, their texts are secure, and none was a friend of the church.',
       ],
@@ -95,17 +95,17 @@ export const ancientWriters: Topic = {
       id: 'aw-2',
       objection: 'The passage about Jesus in Josephus is a Christian forgery. Even your own scholars admit it.',
       response:
-        'Part of it is, and I would not quote it as it stands. No Jew who had not become a Christian would write “He was the Christ”. But most scholars, Jewish and secular as well as Christian, think there was an original paragraph that copyists later improved, because much of the wording sounds like Josephus and not like a Christian confession: Jesus is “a wise man”. And there is a second passage that does not depend on the first. When Josephus reports the death of James in AD 62, he identifies him as “the brother of Jesus, who was called Christ” (Antiquities 20.200). “Who was called Christ” is a detached way of speaking, not a confession of faith. Very few scholars doubt that line, though some recent articles argue that it was added.',
+        'Part of it is, and I would not quote it as it stands. No Jew who had not become a Christian would write “He was the Christ.” But most scholars, Jewish and secular as well as Christian, think there was an original paragraph that copyists later improved, because much of the wording sounds like Josephus and not like a Christian confession: Jesus is “a wise man.” And there is a second passage that does not depend on the first. When Josephus reports the death of James in AD 62, he identifies him as “the brother of Jesus, who was called Christ” (Antiquities 20.200). “Who was called Christ” is a detached way of speaking, not a confession of faith. Very few scholars doubt that line, though some recent articles argue that it was added.',
       keyPoints: [
         'The longer passage has been touched up; do not quote it as it stands.',
         'Most scholars accept an original core that mentioned Jesus’ execution under Pilate.',
-        'The James passage, “the brother of Jesus, who was called Christ”, is almost universally accepted.',
+        'The James passage, “the brother of Jesus, who was called Christ,” is almost universally accepted.',
       ],
       references: ['Galatians 1:19'],
       followUps: [
         {
           reply: 'The Christian writer Origen says Josephus did not believe Jesus was the Christ, and nobody quotes the passage before Eusebius in the fourth century. So Eusebius invented it.',
-          answer: 'Origen’s remark fits an original neutral paragraph, though it does not prove one. Writing about AD 248, he says that Josephus did not accept Jesus as the Christ, and he refers to Josephus on the death of James, though in words that our copies do not contain (Against Celsus 1.47). That is what we would expect if Origen’s copy had a paragraph about Jesus without the words “He was the Christ”. It is true that Eusebius, early in the fourth century, is the first writer to quote the paragraph in its present form. A tenth-century Arabic version, quoted by a bishop named Agapius, softens the most Christian phrases: it has “he was perhaps the Messiah”. It was once thought to be independent, but later study traces it to a Syriac translation of Eusebius, so it cannot settle the question. Most scholars still think the likeliest account is a real passage, later touched up.',
+          answer: 'Origen’s remark fits an original neutral paragraph, though it does not prove one. Writing about AD 248, he says that Josephus did not accept Jesus as the Christ, and he refers to Josephus on the death of James, though in words that our copies do not contain (Against Celsus 1.47). That is what we would expect if Origen’s copy had a paragraph about Jesus without the words “He was the Christ.” It is true that Eusebius, early in the fourth century, is the first writer to quote the paragraph in its present form. A tenth-century Arabic version, quoted by a bishop named Agapius, softens the most Christian phrases: it has “he was perhaps the Messiah.” It was once thought to be independent, but later study traces it to a Syriac translation of Eusebius, so it cannot settle the question. Most scholars still think the likeliest account is a real passage, later touched up.',
           followUps: [
             {
               reply: 'A touched-up passage is worthless. You cannot know which words are original.',
@@ -119,7 +119,7 @@ export const ancientWriters: Topic = {
       id: 'aw-3',
       objection: 'Tacitus was writing eighty years later and only repeating what Christians told him. That is hearsay, not evidence.',
       response:
-        'He was writing about eighty years later, which is not long for an ancient historian: the fullest surviving account of the emperor Tiberius, Tacitus’s own, was written at the same distance. We do not know where he got the information, and it may well have come, directly or indirectly, from Christians. He had governed the province of Asia, where there were Christians in several cities, at about the time his friend Pliny was questioning Christians in the province next door. But look at how he uses it. He calls Christianity “a most mischievous superstition” and says Christians were “hated for their abominations”. A man who thought that was not taking their word on trust, and what he reports is what a Roman would care about: who the founder was, which governor executed him, and under which emperor. He states it as plain fact, and no Roman or Jewish writer of the time says otherwise.',
+        'He was writing about eighty years later, which is not long for an ancient historian: the fullest surviving account of the emperor Tiberius, Tacitus’s own, was written at the same distance. We do not know where he got the information, and it may well have come, directly or indirectly, from Christians. He had governed the province of Asia, where there were Christians in several cities, at about the time his friend Pliny was questioning Christians in the province next door. But look at how he uses it. He calls Christianity “a most mischievous superstition” and says Christians were “hated for their abominations.” A man who thought that was not taking their word on trust, and what he reports is what a Roman would care about: who the founder was, which governor executed him, and under which emperor. He states it as plain fact, and no Roman or Jewish writer of the time says otherwise.',
       keyPoints: [
         'Eighty years is a normal distance for ancient history.',
         'Tacitus was hostile, and reports what a Roman official would want to know.',
@@ -133,7 +133,7 @@ export const ancientWriters: Topic = {
         },
         {
           reply: 'The whole passage was inserted by Christians, like the one in Josephus.',
-          answer: 'The passage stands in our oldest manuscript, of the eleventh century, the style is Tacitus’s own, and the great majority of scholars accept it. The only alteration there is that “Chrestians” was corrected to “Christians”. The name Christus was not touched. More to the point, no Christian would have written it. The passage calls Christianity a superstition and an evil, and says Christians were hated for their abominations. Forgers flatter. Compare what a Christian hand did to Josephus, where Jesus becomes “the Christ”. In Tacitus, Christianity is an evil that began in Judea.',
+          answer: 'The passage stands in our oldest manuscript, of the eleventh century, the style is Tacitus’s own, and the great majority of scholars accept it. The only alteration there is that “Chrestians” was corrected to “Christians.” The name Christus was not touched. More to the point, no Christian would have written it. The passage calls Christianity a superstition and an evil, and says Christians were hated for their abominations. Forgers flatter. Compare what a Christian hand did to Josephus, where Jesus becomes “the Christ.” In Tacitus, Christianity is an evil that began in Judea.',
         },
       ],
     },
@@ -141,17 +141,17 @@ export const ancientWriters: Topic = {
       id: 'aw-4',
       objection: 'Pliny, Suetonius and Lucian only show that Christians existed. Nobody denies that. They say nothing about Jesus himself.',
       response:
-        'Agreed, for the most part, and it is better to say so than to stretch them. They are evidence about the first Christians, not independent evidence about the life of Jesus. But what they show about those Christians matters. Within about eighty years, in a province hundreds of miles from Judea, people of every age and rank were singing hymns to Christ “as to a god”, and Pliny had heard that real Christians could not be made to curse him. That is early and widespread, and it is the same devotion we find in Paul’s letters within about thirty years of the cross (Philippians 2:10-11).',
+        'Agreed, for the most part, and it is better to say so than to stretch them. They are evidence about the first Christians, not independent evidence about the life of Jesus. But what they show about those Christians matters. Within about eighty years, in a province hundreds of miles from Judea, people of every age and rank were singing hymns to Christ “as to a god,” and Pliny had heard that real Christians could not be made to curse him. That is early and widespread, and it is the same devotion we find in Paul’s letters within about thirty years of the cross (Philippians 2:10-11).',
       keyPoints: [
         'Concede it: these three are evidence about Christians, not about Jesus’ life.',
-        'They show Christ worshipped as divine early, and far from Judea.',
+        'They show Christ worshiped as divine early, and far from Judea.',
         'That matches Paul’s letters, which are earlier still.',
       ],
       references: ['Philippians 2:10-11', 'Acts 18:2'],
       followUps: [
         {
           reply: 'People worship all sorts of invented figures. Devotion proves nothing about history.',
-          answer: 'By itself, no. But invented gods are usually placed in a distant past, or in no time at all. These worshippers named a man who had been executed by a known governor within living memory, and they made that shameful death the centre of their message (1 Corinthians 1:23). Their critics, from Tacitus to the Talmud, never answered that the man had not existed. They answered that he was a criminal or a sorcerer.',
+          answer: 'By itself, no. But invented gods are usually placed in a distant past, or in no time at all. These worshipers named a man who had been executed by a known governor within living memory, and they made that shameful death the center of their message (1 Corinthians 1:23). Their critics, from Tacitus to the Talmud, never answered that the man had not existed. They answered that he was a criminal or a sorcerer.',
         },
       ],
     },
@@ -159,7 +159,7 @@ export const ancientWriters: Topic = {
       id: 'aw-5',
       objection: 'Luke says Jesus was born during the census of Quirinius, which Josephus dates to AD 6. Matthew says he was born under Herod, who died in 4 BC. The Gospels fail their own history test.',
       response:
-        'This is a real difficulty and I will not pretend otherwise. Josephus does date a census under Quirinius to AD 6, and Herod had died about ten years before. Several answers have been offered. Some scholars translate Luke’s Greek as “this census took place before Quirinius was governor of Syria”, though most think that strains the wording. Quirinius was on campaign in Asia Minor in earlier years, and some suggest he held authority in Syria then, though no ancient source says so. And Luke plainly knows of the census of AD 6, because he mentions it in Acts as the one that provoked a revolt (Acts 5:37). None of these is proven. What I would say is that one unresolved date, in a writer who is right about so many governors, titles and places, is a reason for caution and not for throwing him out.',
+        'This is a real difficulty and I will not pretend otherwise. Josephus does date a census under Quirinius to AD 6, and Herod had died about ten years before. Several answers have been offered. Some scholars translate Luke’s Greek as “this census took place before Quirinius was governor of Syria,” though most think that strains the wording. Quirinius was on campaign in Asia Minor in earlier years, and some suggest he held authority in Syria then, though no ancient source says so. And Luke plainly knows of the census of AD 6, because he mentions it in Acts as the one that provoked a revolt (Acts 5:37). None of these is proven. What I would say is that one unresolved date, in a writer who is right about so many governors, titles and places, is a reason for caution and not for throwing him out.',
       keyPoints: [
         'Admit the difficulty: Josephus dates Quirinius’s census to AD 6.',
         'Luke knows that census and mentions it separately in Acts 5:37.',
@@ -169,7 +169,7 @@ export const ancientWriters: Topic = {
       followUps: [
         {
           reply: 'Rome never held an empire-wide census, and nobody was made to travel to an ancestral town. Luke invented it to get Jesus to Bethlehem.',
-          answer: 'Luke does not say there was one census on a single day. Augustus did have the provinces registered one by one, at different times. The registrations are best attested in Egypt, where from at least AD 33 they came round every fourteen years, and an edict of the governor of Egypt in AD 104 orders everyone who is away from their own district to return home to be registered. That is a return to one’s home, not to an ancestor’s town, so it is a partial parallel and not a proof. There is a harder point, which you have not raised. Under Herod, Judea was a client kingdom and not a province, and historians of Rome doubt that a Roman census would have been taken there. I do not have a good answer to that.',
+          answer: 'Luke does not say there was one census on a single day. Augustus did have the provinces registered one by one, at different times. The registrations are best attested in Egypt, where from at least AD 33 they came around every fourteen years, and an edict of the governor of Egypt in AD 104 orders everyone who is away from their own district to return home to be registered. That is a return to one’s home, not to an ancestor’s town, so it is a partial parallel and not a proof. There is a harder point, which you have not raised. Under Herod, Judea was a client kingdom and not a province, and historians of Rome doubt that a Roman census would have been taken there. I do not have a good answer to that.',
         },
         {
           reply: 'Why not admit that Luke simply got it wrong?',
@@ -221,7 +221,7 @@ export const ancientWriters: Topic = {
       options: [
         'That he lived, was executed under Pilate, and was seen alive on the third day',
         'That he was born in Bethlehem while Quirinius was governor of Syria',
-        'That he lived, was executed under Pilate, and was soon worshipped as divine',
+        'That he lived, was executed under Pilate, and was soon worshiped as divine',
         'Only that Christians existed, since none of them names Jesus himself',
       ],
       answer: 2,
@@ -255,10 +255,10 @@ export const ancientWriters: Topic = {
       id: 'aw-q4',
       question: 'Of Josephus’s two passages about Jesus, which is the secure one to quote first?',
       options: [
-        'The paragraph in Antiquities 18 that says of Jesus, “He was the Christ”, as it stands',
+        'The paragraph in Antiquities 18 that says of Jesus, “He was the Christ,” as it stands',
         'The account of John the Baptist’s death at the fortress of Machaerus',
         'The line that Pilate condemned Jesus when the leading men accused him',
-        'The report that James, “the brother of Jesus, who was called Christ”, was stoned',
+        'The report that James, “the brother of Jesus, who was called Christ,” was stoned',
       ],
       answer: 3,
       explanation: 'The James passage (Antiquities 20.200) is almost universally accepted. The longer paragraph was touched up by Christian copyists and should not be quoted as it stands.',
@@ -273,7 +273,7 @@ export const ancientWriters: Topic = {
         'That they were all Jews living in the province of Judea',
       ],
       answer: 2,
-      explanation: 'Pliny’s letter (Letters 10.96) shows Christ worshipped as divine in a province far from Judea, about eighty years after the crucifixion.',
+      explanation: 'Pliny’s letter (Letters 10.96) shows Christ worshiped as divine in a province far from Judea, about eighty years after the crucifixion.',
     },
     {
       id: 'aw-q6',
@@ -281,7 +281,7 @@ export const ancientWriters: Topic = {
       options: [
         'Say that Josephus never dates a census under Quirinius at all',
         'Admit the difficulty, mention the proposed solutions, and note that none is certain',
-        'Say the Greek must mean “before Quirinius was governor”, which settles the matter',
+        'Say the Greek must mean “before Quirinius was governor,” which settles the matter',
         'Give up Luke as a historian, since one wrong date discredits him',
       ],
       answer: 1,
@@ -449,11 +449,11 @@ export const ancientWriters: Topic = {
       options: [
         'Refusing to admit that their founder had died',
         'Following a “wise king” whom the Jews had executed',
-        'Worshipping “that crucified sophist” and living by his laws',
+        'Worshiping “that crucified sophist” and living by his laws',
         'Meeting before dawn to sing hymns in Bithynia',
       ],
       answer: 2,
-      explanation: 'Later in the second century Lucian mocks Christians for worshipping “that crucified sophist” and living by his laws. The “wise king” is Mara bar Serapion’s phrase.',
+      explanation: 'Later in the second century Lucian mocks Christians for worshiping “that crucified sophist” and living by his laws. The “wise king” is Mara bar Serapion’s phrase.',
     },
     {
       id: 'aw-q21',
@@ -495,7 +495,7 @@ export const ancientWriters: Topic = {
       id: 'aw-q24',
       question: 'Why is the short James passage in Josephus treated as secure?',
       options: [
-        'It calls Jesus “the Christ”, just as the longer passage does',
+        'It calls Jesus “the Christ,” just as the longer passage does',
         'It is about the high priest, takes no Christian line, and nearly all scholars accept it',
         'It praises Jesus as a wise man and a teacher who won a great many followers among the Jews',
         'Paul quotes it word for word in his letter to the Galatians',
@@ -517,7 +517,7 @@ export const ancientWriters: Topic = {
     },
     {
       id: 'aw-q26',
-      question: 'A friend quotes Josephus’s longer passage, “He was the Christ”, to show that Josephus believed. What does the lesson advise?',
+      question: 'A friend quotes Josephus’s longer passage, “He was the Christ,” to show that Josephus believed. What does the lesson advise?',
       options: [
         'Do not quote it as it stands; use the James passage first',
         'Quote it in full, since scholars now accept it as genuine',
@@ -557,7 +557,7 @@ export const ancientWriters: Topic = {
       options: [
         'It denies that he did anything remarkable',
         'It credits them to the power of God',
-        'It says his followers invented the stories of his deeds long afterwards',
+        'It says his followers invented the stories of his deeds long afterward',
         'It does not deny them, but explains them another way',
       ],
       answer: 3,
@@ -604,7 +604,7 @@ export const ancientWriters: Topic = {
       question: 'What does the lesson say an honest account should do with places where an outside writer seems to count against the Bible?',
       options: [
         'Include them',
-        'Leave them out, as they help sceptics',
+        'Leave them out, as they help skeptics',
         'Treat them all as fully solved',
         'Treat them as proof outside writers are useless',
       ],
@@ -689,7 +689,7 @@ export const ancientWriters: Topic = {
       options: [
         'Paul mentions in passing Jesus’ birth, brothers, last supper and burial',
         'Paul retells the whole story of Jesus’ life from birth to burial in his letters',
-        'Paul travelled with Jesus during his ministry in Galilee',
+        'Paul traveled with Jesus during his ministry in Galilee',
         'Grant it, since Paul shows no interest in a human Jesus',
       ],
       answer: 0,
@@ -721,7 +721,7 @@ export const ancientWriters: Topic = {
     },
     {
       id: 'aw-q43',
-      question: 'A sceptic says a touched-up passage is worthless, since nobody knows which words are original. Which reply follows the lesson?',
+      question: 'A skeptic says a touched-up passage is worthless, since nobody knows which words are original. Which reply follows the lesson?',
       options: [
         'Insist that scholars can now restore every original word',
         'Agree, and give up any appeal to Josephus at all',
@@ -789,7 +789,7 @@ export const ancientWriters: Topic = {
         'The name of Pilate was written in later',
       ],
       answer: 1,
-      explanation: 'The only alteration is that “Chrestians” was corrected to “Christians”. The name Christus was not touched.',
+      explanation: 'The only alteration is that “Chrestians” was corrected to “Christians.” The name Christus was not touched.',
     },
     {
       id: 'aw-q49',
@@ -813,7 +813,7 @@ export const ancientWriters: Topic = {
         'Point out that Pliny met Jesus’ disciples in Judea',
       ],
       answer: 2,
-      explanation: 'Concede it: they are evidence about Christians, not about Jesus’ life. But they show Christ worshipped as divine early and far from Judea.',
+      explanation: 'Concede it: they are evidence about Christians, not about Jesus’ life. But they show Christ worshiped as divine early and far from Judea.',
     },
     {
       id: 'aw-q51',
@@ -825,11 +825,11 @@ export const ancientWriters: Topic = {
         'They kept his shameful death hidden from outsiders',
       ],
       answer: 1,
-      explanation: 'Invented gods are usually placed in a distant past. These worshippers named a man executed by a known governor within living memory and made his death the centre of their message.',
+      explanation: 'Invented gods are usually placed in a distant past. These worshipers named a man executed by a known governor within living memory and made his death the center of their message.',
     },
     {
       id: 'aw-q52',
-      question: 'Some translate Luke’s Greek as “this census took place before Quirinius was governor of Syria”. How does the lesson treat that?',
+      question: 'Some translate Luke’s Greek as “this census took place before Quirinius was governor of Syria.” How does the lesson treat that?',
       options: [
         'As a proposal most scholars think strains the wording',
         'As the accepted reading that settles the problem',
@@ -937,7 +937,7 @@ export const ancientWriters: Topic = {
     },
     {
       id: 'aw-q61',
-      question: 'A sceptic says, “If Luke can be wrong about Theudas, why trust him about anything?” Which reply follows the lesson?',
+      question: 'A skeptic says, “If Luke can be wrong about Theudas, why trust him about anything?” Which reply follows the lesson?',
       options: [
         'Judge him as you would any historian of his time: by the whole',
         'Luke, unlike Josephus, has no disputed passages at all',

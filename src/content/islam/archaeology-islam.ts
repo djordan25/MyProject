@@ -19,7 +19,7 @@ export const archaeologyIslam: Topic = {
       heading: 'What the earliest objects confirm',
       keyLine: 'The earliest dated objects are a real confirmation of the Muslim account: its calendar from AD 622 and the caliphs Umar and Mu‘awiya.',
       body: [
-        'The oldest dated document in Arabic is a papyrus from Egypt, a receipt for sheep handed over to an Arab commander, written in Greek and Arabic in AD 643. It opens “In the name of God” and is dated “year twenty-two”. The oldest securely dated inscription of the Muslim era, cut on a rock in north-west Arabia by a man named Zuhayr, says that he wrote it “at the time Umar died”, in the year twenty-four, which is AD 644. Two dated inscriptions name the caliph Mu‘awiya and call him “commander of the believers”: one at the hot baths of Gadara in Palestine, dated 662–3, and one on a dam near Ta’if, dated 677–8.',
+        'The oldest dated document in Arabic is a papyrus from Egypt, a receipt for sheep handed over to an Arab commander, written in Greek and Arabic in AD 643. It opens “In the name of God” and is dated “year twenty-two.” The oldest securely dated inscription of the Muslim era, cut on a rock in north-west Arabia by a man named Zuhayr, says that he wrote it “at the time Umar died,” in the year twenty-four, which is AD 644. Two dated inscriptions name the caliph Mu‘awiya and call him “commander of the believers”: one at the hot baths of Gadara in Palestine, dated 662–3, and one on a dam near Ta’if, dated 677–8.',
         'These are a real confirmation of the Muslim account. Within about ten years of Muhammad’s death the Arabs were counting years from a new starting point, and it works out to AD 622, the year tradition gives for his migration to Medina. Umar and Mu‘awiya are real, and they ruled when tradition says they did. The conquests happened as the outside writers also report.',
       ],
     },
@@ -28,8 +28,8 @@ export const archaeologyIslam: Topic = {
       keyLine: 'The public Islam we know, with Muhammad’s name set beside God’s, comes into view about two generations after his death.',
       body: [
         'What the earliest objects leave out is just as interesting. For about sixty years after the migration, no dated inscription, coin or papyrus that has been published names Muhammad as God’s messenger or uses the word Islam. A few earlier coins carry the bare name Muhammad, but specialists take it to be a governor’s. The inscriptions call on God and ask his forgiveness. The first coins the Arabs issued copied Roman and Persian ones, some with the cross or the Persian fire altar still on them. The inscription at Gadara is in Greek and begins with a cross.',
-        'In the 680s and 690s that changes. A silver coin struck in Persia in 685–6 carries the words “Muhammad is the messenger of God”. It was issued by a governor of Ibn al-Zubayr, a rival who claimed the caliphate. In 691–2 the caliph Abd al-Malik built the Dome of the Rock in Jerusalem, with a long inscription that names Muhammad several times. A few years later he replaced the old coinage with coins that carry no image at all, only religious texts.',
-        'Historians explain the sixty years in different ways. Jeremy Johns, who set the evidence out, thinks that the early Arab state was loose and weak and had not yet developed the means of proclaiming its faith in public. Fred Donner thinks that the first community was a movement of “Believers” which only later marked itself off as a separate religion called Islam. A few writers go much further and say that Muhammad’s role was built up afterwards. The outside writers of the previous lesson, who name him by about 640, count against that last view.',
+        'In the 680s and 690s that changes. A silver coin struck in Persia in 685–6 carries the words “Muhammad is the messenger of God.” It was issued by a governor of Ibn al-Zubayr, a rival who claimed the caliphate. In 691–2 the caliph Abd al-Malik built the Dome of the Rock in Jerusalem, with a long inscription that names Muhammad several times. A few years later he replaced the old coinage with coins that carry no image at all, only religious texts.',
+        'Historians explain the sixty years in different ways. Jeremy Johns, who set the evidence out, thinks that the early Arab state was loose and weak and had not yet developed the means of proclaiming its faith in public. Fred Donner thinks that the first community was a movement of “Believers” which only later marked itself off as a separate religion called Islam. A few writers go much further and say that Muhammad’s role was built up afterward. The outside writers of the previous lesson, who name him by about 640, count against that last view.',
         'What can safely be said is this. The public Islam we know, with Muhammad’s name set beside God’s and the words of the Quran on monuments, comes into view about two generations after his death, in the reign of Abd al-Malik.',
       ],
     },
@@ -37,9 +37,9 @@ export const archaeologyIslam: Topic = {
       heading: 'The Dome of the Rock',
       keyLine: 'In a city full of churches, Islam’s first great monument declares that Jesus is not the Son of God.',
       body: [
-        'The Dome of the Rock stands on the Temple Mount in Jerusalem. Its mosaic inscription, about 240 metres long, gives the date 72 of the Muslim era, which is AD 691–2. It is the oldest dated monument of Islam, and it holds the oldest securely dated passages that also appear in the Quran.',
-        'Much of the inscription is addressed to Christians. It says that the Messiah, Jesus son of Mary, was only a messenger of God. It tells the People of the Book not to say “three”. And it says that God is far above having a son (compare Quran 4:171; 19:35). In a city full of churches, Islam’s first great monument declares that Jesus is not the Son of God.',
-        'The wording is close to the Quran but not always identical. In the Quran Jesus says “peace is on me the day I was born” (Quran 19:33). The Dome has “peace be upon him the day he was born”, which is the form the Quran uses of John the Baptist (Quran 19:15), here applied to Jesus. Some scholars see in such differences a text that was not yet fixed. Others, such as Estelle Whelan, argue that the builders were adapting a text they already knew, as a preacher does. Either way, these parts of the Quran existed by 691–2.',
+        'The Dome of the Rock stands on the Temple Mount in Jerusalem. Its mosaic inscription, about 240 meters long, gives the date 72 of the Muslim era, which is AD 691–2. It is the oldest dated monument of Islam, and it holds the oldest securely dated passages that also appear in the Quran.',
+        'Much of the inscription is addressed to Christians. It says that the Messiah, Jesus son of Mary, was only a messenger of God. It tells the People of the Book not to say “three.” And it says that God is far above having a son (compare Quran 4:171; 19:35). In a city full of churches, Islam’s first great monument declares that Jesus is not the Son of God.',
+        'The wording is close to the Quran but not always identical. In the Quran Jesus says “peace is on me the day I was born” (Quran 19:33). The Dome has “peace be upon him the day he was born,” which is the form the Quran uses of John the Baptist (Quran 19:15), here applied to Jesus. Some scholars see in such differences a text that was not yet fixed. Others, such as Estelle Whelan, argue that the builders were adapting a text they already knew, as a preacher does. Either way, these parts of the Quran existed by 691–2.',
       ],
       references: ['Quran 4:171', 'Quran 19:33'],
     },
@@ -47,10 +47,10 @@ export const archaeologyIslam: Topic = {
       heading: 'Mecca before Islam',
       keyLine: 'What the evidence does not support is the picture of Mecca as a great international market.',
       body: [
-        'Muslim tradition describes Mecca as an ancient sanctuary founded by Abraham and, in Muhammad’s day, a rich centre of the caravan trade. The Quran speaks of the “Mother of Cities” (Quran 42:7), which Muslims take to be Mecca.',
+        'Muslim tradition describes Mecca as an ancient sanctuary founded by Abraham and, in Muhammad’s day, a rich center of the caravan trade. The Quran speaks of the “Mother of Cities” (Quran 42:7), which Muslims take to be Mecca.',
         'In 1987 Patricia Crone examined that picture in a book called Meccan Trade and the Rise of Islam. She argued that Mecca did not lie on the natural route of the incense trade, which had in any case declined long before; that what the Meccans traded, according to the Muslim sources themselves, was mostly leather, cloth and other humble goods; and that no Greek, Latin or Syriac writer mentions Mecca or its tribe, the Quraysh, before the conquests, although such writers took a close interest in Arabia. Not every historian agrees with her. Glen Bowersock, for one, thinks that Mecca’s trade was larger than she allowed. The geographer Ptolemy, in the second century, lists a place called Macoraba, which has usually been identified with Mecca, and by many historians still is. Crone rejected this, and a detailed study by Ian Morris in 2018 concluded that the case for it is weak and should be given up unless it can be better defended. A Syriac chronicle of about 660 knows of a sanctuary of Abraham in the desert but does not name the place. The earliest outside writer who certainly uses the name Mecca is a Latin chronicle composed in Spain about 741, though a Syriac apocalypse that many scholars date to the 690s may name it earlier, and Jacob of Edessa, who died in 708, names the Kaaba.',
         'Crone later drew attention to the Quran’s own descriptions. The people it argues with are farmers. They grow grain, grapes, olives and pomegranates (Quran 6:136-141; 36:33-35). Of the ruins of Lot’s people it says, “you pass by them in the morning” and at night (Quran 37:137-138). Yet the Quran itself calls the valley of the sanctuary “an uncultivated valley” (Quran 14:37), and Mecca is about seven hundred miles from the Dead Sea, where tradition places Lot’s cities.',
-        'There are answers. The town of Ta’if, in the hills not far from Mecca, is fertile. The Meccans travelled to trade, and the Quran mentions their winter and summer journeys (Quran 106:1-2). Silence in foreign writers proves little about a small town. Many historians still hold that the Quran began in western Arabia. What the evidence does not support is the picture of Mecca as a great international market. And the claim that Abraham founded its sanctuary rests on the Quran and later Muslim tradition alone.',
+        'There are answers. The town of Ta’if, in the hills not far from Mecca, is fertile. The Meccans traveled to trade, and the Quran mentions their winter and summer journeys (Quran 106:1-2). Silence in foreign writers proves little about a small town. Many historians still hold that the Quran began in western Arabia. What the evidence does not support is the picture of Mecca as a great international market. And the claim that Abraham founded its sanctuary rests on the Quran and later Muslim tradition alone.',
       ],
       references: ['Quran 42:7', 'Quran 14:37', 'Quran 37:137-138'],
     },
@@ -59,8 +59,8 @@ export const archaeologyIslam: Topic = {
       keyLine: 'Jews and Christians had been in Arabia for centuries, and their stories were being told all around Muhammad.',
       body: [
         'Muslims commonly call the time before Muhammad the “age of ignorance” and picture Arabia as given over to idols. Inscriptions tell a more mixed story.',
-        'In the south, ancient Yemen left thousands of inscriptions. In its kingdom of Himyar, from about AD 380, the inscriptions to the old gods stop. The kings had adopted a form of Judaism, or a faith of their own modelled on it, and God is soon called Rahmanan, “the Merciful”, the same word as the Quran’s al-Rahman. After Christians from Ethiopia conquered Himyar in the 520s, royal inscriptions open in the name of Rahmanan and his Messiah.',
-        'In the north, three dated inscriptions in the Arabic script, from 512 to 568, come from Syria, and two of them are on Christian shrines. And in recent years short Arabic inscriptions of the fifth and sixth centuries have been found in Arabia itself, the oldest dated to 470. Some are marked with crosses, and one on a road north of Ta’if, undated but from before Islam, says “May our Lord bless you”.',
+        'In the south, ancient Yemen left thousands of inscriptions. In its kingdom of Himyar, from about AD 380, the inscriptions to the old gods stop. The kings had adopted a form of Judaism, or a faith of their own modeled on it, and God is soon called Rahmanan, “the Merciful,” the same word as the Quran’s al-Rahman. After Christians from Ethiopia conquered Himyar in the 520s, royal inscriptions open in the name of Rahmanan and his Messiah.',
+        'In the north, three dated inscriptions in the Arabic script, from 512 to 568, come from Syria, and two of them are on Christian shrines. And in recent years short Arabic inscriptions of the fifth and sixth centuries have been found in Arabia itself, the oldest dated to 470. Some are marked with crosses, and one on a road north of Ta’if, undated but from before Islam, says “May our Lord bless you.”',
         'The Quran’s own picture fits this better than the popular one does. Its opponents believe that Allah created the heavens and the earth (Quran 29:61), and they treat their lesser gods as intercessors with him (Quran 10:18; 39:3).',
         'This matters for a common argument: that an unlettered man in a pagan town could not have known the stories of the prophets unless God revealed them. Jews and Christians had been in Arabia for centuries. Their stories, including the legends listed in the lesson on borrowed stories, were being told all around him.',
       ],
@@ -100,7 +100,7 @@ export const archaeologyIslam: Topic = {
   objections: [
     {
       id: 'ia-1',
-      objection: 'Mecca is the Mother of Cities, a centre of trade and pilgrimage since the time of Abraham. Even the Greek geographer Ptolemy put it on his map.',
+      objection: 'Mecca is the Mother of Cities, a center of trade and pilgrimage since the time of Abraham. Even the Greek geographer Ptolemy put it on his map.',
       response:
         'Mecca certainly existed in Muhammad’s day, and I would never say otherwise. The Quran names it (Quran 48:24), and the Quran is early. What the evidence does not support is the grander picture. Ptolemy lists a place called Macoraba, which many people take to be Mecca, but the most careful recent study found the case for that weak. No Greek, Roman or Syriac writer before the conquests clearly mentions Mecca or the Quraysh, although they wrote a good deal about Arabia. And the historian Patricia Crone showed from the Muslim sources themselves that what the Meccans traded was mostly leather and cloth, not the spices of legend. As for Abraham, the claim that he built the sanctuary is not found anywhere before the Quran, some two and a half thousand years after his time. Genesis, which is far older, says that Ishmael grew up in the wilderness of Paran and took a wife from Egypt (Genesis 21:20-21).',
       keyPoints: [
@@ -116,7 +116,7 @@ export const archaeologyIslam: Topic = {
           followUps: [
             {
               reply: 'The Arabs always knew that they were Abraham’s children through Ishmael. That memory is evidence.',
-              answer: 'It is evidence that the idea was old, and I grant that much. Jews had been calling the Arabs children of Ishmael for centuries. Josephus does so in the first century (Antiquities 1.220-221). And a Syriac chronicle of about 660 says that the Arabs honoured a sanctuary of Abraham in the desert. But an old belief about descent is not a record that Abraham travelled hundreds of miles into Arabia and built a house there. Genesis follows Abraham’s journeys closely, from Haran to Canaan, the Negev and Egypt, and never takes him into Arabia.',
+              answer: 'It is evidence that the idea was old, and I grant that much. Jews had been calling the Arabs children of Ishmael for centuries. Josephus does so in the first century (Antiquities 1.220-221). And a Syriac chronicle of about 660 says that the Arabs honored a sanctuary of Abraham in the desert. But an old belief about descent is not a record that Abraham traveled hundreds of miles into Arabia and built a house there. Genesis follows Abraham’s journeys closely, from Haran to Canaan, the Negev and Egypt, and never takes him into Arabia.',
             },
           ],
         },
@@ -166,7 +166,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-4',
       objection: 'The Dome of the Rock carries verses of the Quran from the year 72. That proves the Quran was complete and unchanged from the beginning.',
       response:
-        'It proves something real, but less than that. The inscription is dated 691–2 and contains passages that match the Quran closely, so those passages existed by then. Together with the early manuscripts, it rules out a late date for the Quran. But the inscription is not a copy of the Quran. It joins passages from different surahs, and in places the wording differs. Where the Quran has Jesus say “peace is on me the day I was born” (Quran 19:33), the Dome has “peace be upon him the day he was born”, the form the Quran uses of John the Baptist (Quran 19:15). Scholars differ on whether that is free adaptation or a text not yet fixed. It cannot show that the whole Quran was complete, and still less that nothing had ever changed. And notice what the builders chose to write. Much of it is about Jesus: that he was only a messenger, that God has no son, that Christians must not say “three”. Islam’s first monument is an argument with the gospel.',
+        'It proves something real, but less than that. The inscription is dated 691–2 and contains passages that match the Quran closely, so those passages existed by then. Together with the early manuscripts, it rules out a late date for the Quran. But the inscription is not a copy of the Quran. It joins passages from different surahs, and in places the wording differs. Where the Quran has Jesus say “peace is on me the day I was born” (Quran 19:33), the Dome has “peace be upon him the day he was born,” the form the Quran uses of John the Baptist (Quran 19:15). Scholars differ on whether that is free adaptation or a text not yet fixed. It cannot show that the whole Quran was complete, and still less that nothing had ever changed. And notice what the builders chose to write. Much of it is about Jesus: that he was only a messenger, that God has no son, that Christians must not say “three.” Islam’s first monument is an argument with the gospel.',
       keyPoints: [
         'The Dome shows that parts of the Quran existed by 691–2.',
         'Its wording is close to the Quran but not identical.',
@@ -193,8 +193,8 @@ export const archaeologyIslam: Topic = {
       references: ['Quran 10:92', 'Genesis 50:2-3'],
       followUps: [
         {
-          reply: 'The Quran calls the ruler in Joseph’s time “king” and the ruler in Moses’ time “Pharaoh”. Egyptologists say that the title Pharaoh was used of the king only from the New Kingdom, after Joseph. The Bible gets this wrong and the Quran gets it right.',
-          answer: 'It is a neat observation, and the fact about the title is correct. “Pharaoh” means “great house”, and it came to be used of the king himself only in the New Kingdom. But see how much weight it can bear. Genesis also calls Joseph’s ruler “the king of Egypt” (Genesis 40:1; 41:46), and when it says Pharaoh it is using the title its readers knew, as we might say that President Lincoln was born in Kentucky. The Quran, for its part, uses Pharaoh as though it were a man’s name, and only for the ruler who opposed Moses. And beside that ruler it places a minister called Haman, who belongs to Persia many centuries later, as the lesson on historical errors shows. That does not look like inside knowledge of the Egyptian court.',
+          reply: 'The Quran calls the ruler in Joseph’s time “king” and the ruler in Moses’ time “Pharaoh.” Egyptologists say that the title Pharaoh was used of the king only from the New Kingdom, after Joseph. The Bible gets this wrong and the Quran gets it right.',
+          answer: 'It is a neat observation, and the fact about the title is correct. “Pharaoh” means “great house,” and it came to be used of the king himself only in the New Kingdom. But see how much weight it can bear. Genesis also calls Joseph’s ruler “the king of Egypt” (Genesis 40:1; 41:46), and when it says Pharaoh it is using the title its readers knew, as we might say that President Lincoln was born in Kentucky. The Quran, for its part, uses Pharaoh as though it were a man’s name, and only for the ruler who opposed Moses. And beside that ruler it places a minister called Haman, who belongs to Persia many centuries later, as the lesson on historical errors shows. That does not look like inside knowledge of the Egyptian court.',
         },
       ],
     },
@@ -202,7 +202,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-6',
       objection: 'Arabia before Islam was sunk in idolatry and ignorance, and Muhammad could not read. Where could the Quran’s knowledge of the earlier prophets have come from, if not from God?',
       response:
-        'From the Jews and Christians of Arabia, who had been there for centuries. This is where inscriptions help. In Yemen the kings of Himyar gave up the old gods around AD 380 and adopted a form of Judaism, or a faith modelled on it. Their inscriptions soon call God Rahmanan, the Merciful, which is the Quran’s al-Rahman. In the sixth century Yemen was ruled by Christians, whose inscriptions open in the name of Rahmanan and his Messiah. Dated inscriptions in the Arabic script from sixth-century Syria include two on Christian shrines, and still older Arabic inscriptions, some with crosses, are being found in Arabia itself. The Quran agrees with this picture. It says that Muhammad’s opponents already believed Allah made the heavens and the earth (Quran 29:61). So the stories of Abraham, Moses and Jesus did not need to come down from heaven. They were being told all around him.',
+        'From the Jews and Christians of Arabia, who had been there for centuries. This is where inscriptions help. In Yemen the kings of Himyar gave up the old gods around AD 380 and adopted a form of Judaism, or a faith modeled on it. Their inscriptions soon call God Rahmanan, the Merciful, which is the Quran’s al-Rahman. In the sixth century Yemen was ruled by Christians, whose inscriptions open in the name of Rahmanan and his Messiah. Dated inscriptions in the Arabic script from sixth-century Syria include two on Christian shrines, and still older Arabic inscriptions, some with crosses, are being found in Arabia itself. The Quran agrees with this picture. It says that Muhammad’s opponents already believed Allah made the heavens and the earth (Quran 29:61). So the stories of Abraham, Moses and Jesus did not need to come down from heaven. They were being told all around him.',
       keyPoints: [
         'Inscriptions show Jewish and Christian belief across Arabia long before Muhammad.',
         'God was called “the Merciful” in Yemen two centuries before the Quran.',
@@ -244,7 +244,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-8',
       objection: 'You admit that archaeology has not confirmed Abraham or the exodus. So you cannot complain that there is no evidence for Abraham in Mecca.',
       response:
-        'That is a fair hit, and I accept the principle. Abraham lived in tents and left nothing to dig up, in Canaan or anywhere else. I do not reject the story of the Kaaba because nobody has found his footprints. My reason is different. The written record of Abraham in Genesis is older than the Quran by a thousand years or more. It follows his movements in detail, through Canaan, the Negev and Egypt. It says that Ishmael grew up in the wilderness of Paran and took a wife from Egypt (Genesis 21:20-21), and it spreads his descendants widely, from the border of Egypt towards Assyria (Genesis 25:18). Nowhere does it bring Abraham to Mecca. The claim that Abraham built a house of God at Mecca appears for the first time in the Quran. When a much later source contradicts a much earlier one about where a man lived, a historian goes with the earlier unless he has a reason not to. That is a judgement about texts, not about ruins.',
+        'That is a fair hit, and I accept the principle. Abraham lived in tents and left nothing to dig up, in Canaan or anywhere else. I do not reject the story of the Kaaba because nobody has found his footprints. My reason is different. The written record of Abraham in Genesis is older than the Quran by a thousand years or more. It follows his movements in detail, through Canaan, the Negev and Egypt. It says that Ishmael grew up in the wilderness of Paran and took a wife from Egypt (Genesis 21:20-21), and it spreads his descendants widely, from the border of Egypt toward Assyria (Genesis 25:18). Nowhere does it bring Abraham to Mecca. The claim that Abraham built a house of God at Mecca appears for the first time in the Quran. When a much later source contradicts a much earlier one about where a man lived, a historian goes with the earlier unless he has a reason not to. That is a judgment about texts, not about ruins.',
       keyPoints: [
         'Accept the principle: tent-dwellers leave nothing to excavate.',
         'The argument is from texts: Genesis is far older and never brings Abraham to Mecca.',
@@ -330,14 +330,14 @@ export const archaeologyIslam: Topic = {
         'Moses: that Pharaoh’s body was kept as a sign',
       ],
       answer: 0,
-      explanation: 'It tells the People of the Book not to say “three”. Islam’s first monument addresses the gospel.',
+      explanation: 'It tells the People of the Book not to say “three.” Islam’s first monument addresses the gospel.',
     },
     {
       id: 'ia-q7',
       question: 'What did Patricia Crone argue in Meccan Trade and the Rise of Islam?',
       options: [
         'That Mecca did not yet exist as a town in Muhammad’s day',
-        'That Mecca was no great trade centre, and pre-conquest writers ignore it',
+        'That Mecca was no great trade center, and pre-conquest writers ignore it',
         'That Islam began at Petra, where the first mosques point',
         'That Mecca grew rich as a market for incense and spices, as tradition says',
       ],
@@ -373,7 +373,7 @@ export const archaeologyIslam: Topic = {
       question: 'Why should you not use the argument that the first mosques face Petra?',
       options: [
         'Satellite measurements show that the earliest mosques all face Mecca exactly',
-        'It is sound, but Muslims would take offence and stop listening to you',
+        'It is sound, but Muslims would take offense and stop listening to you',
         'Specialists reject it: early mosques were set by the sun, not calculation',
         'Crone showed that the Quran’s farms fit Petra, not Mecca',
       ],
@@ -382,7 +382,7 @@ export const archaeologyIslam: Topic = {
     },
     {
       id: 'ia-q11',
-      question: 'A Muslim says the discovery of Pharaoh’s mummy fulfils Quran 10:92. What is the best reply?',
+      question: 'A Muslim says the discovery of Pharaoh’s mummy fulfills Quran 10:92. What is the best reply?',
       options: [
         'The royal mummies are later forgeries, not ancient at all',
         'It says nothing of embalming or rediscovery; kings were routinely embalmed',
@@ -450,7 +450,7 @@ export const archaeologyIslam: Topic = {
         'Commander of the believers',
       ],
       answer: 3,
-      explanation: 'Both dated inscriptions name Mu‘awiya and call him “commander of the believers”.',
+      explanation: 'Both dated inscriptions name Mu‘awiya and call him “commander of the believers.”',
     },
     {
       id: 'ia-q17',
@@ -526,7 +526,7 @@ export const archaeologyIslam: Topic = {
     },
     {
       id: 'ia-q23',
-      question: 'What counts against the view that Muhammad’s role was built up afterwards?',
+      question: 'What counts against the view that Muhammad’s role was built up afterward?',
       options: [
         'Outside writers name him by about 640',
         'A silver coin of 685–6 struck in Persia',
@@ -540,13 +540,13 @@ export const archaeologyIslam: Topic = {
       id: 'ia-q24',
       question: 'How long is the mosaic inscription of the Dome of the Rock?',
       options: [
-        'About 24 metres',
-        'About 72 metres',
-        'About 240 metres',
-        'About 2 kilometres',
+        'About 24 meters',
+        'About 72 meters',
+        'About 240 meters',
+        'About 2 kilometers',
       ],
       answer: 2,
-      explanation: 'The inscription is about 240 metres long and gives the date 72 of the Muslim era.',
+      explanation: 'The inscription is about 240 meters long and gives the date 72 of the Muslim era.',
     },
     {
       id: 'ia-q25',
@@ -562,7 +562,7 @@ export const archaeologyIslam: Topic = {
     },
     {
       id: 'ia-q26',
-      question: 'The Dome says of Jesus, “peace be upon him the day he was born”. In the Quran, whose form is that?',
+      question: 'The Dome says of Jesus, “peace be upon him the day he was born.” In the Quran, whose form is that?',
       options: [
         'The form used of Jesus himself',
         'The form used of John the Baptist',
@@ -570,7 +570,7 @@ export const archaeologyIslam: Topic = {
         'The form used of Moses',
       ],
       answer: 1,
-      explanation: 'In the Quran Jesus says “peace is on me”. The Dome’s wording is the form the Quran uses of John the Baptist, here applied to Jesus.',
+      explanation: 'In the Quran Jesus says “peace is on me.” The Dome’s wording is the form the Quran uses of John the Baptist, here applied to Jesus.',
     },
     {
       id: 'ia-q27',
@@ -602,7 +602,7 @@ export const archaeologyIslam: Topic = {
       options: [
         'That it is certainly Mecca, as most hold',
         'That it was Petra, not Mecca at all',
-        'That it proves Mecca was a trade centre',
+        'That it proves Mecca was a trade center',
         'That the case for it being Mecca is weak',
       ],
       answer: 3,
@@ -654,7 +654,7 @@ export const archaeologyIslam: Topic = {
         'It puts Lot’s ruined cities just outside Medina',
       ],
       answer: 1,
-      explanation: 'Its opponents grow grain, grapes and olives, yet it calls the sanctuary’s valley “an uncultivated valley”.',
+      explanation: 'Its opponents grow grain, grapes and olives, yet it calls the sanctuary’s valley “an uncultivated valley.”',
     },
     {
       id: 'ia-q34',
@@ -662,7 +662,7 @@ export const archaeologyIslam: Topic = {
       options: [
         'That Mecca was a great international market',
         'That the Quran began in western Arabia',
-        'That the Meccans travelled in order to trade',
+        'That the Meccans traveled in order to trade',
         'That Mecca existed in Muhammad’s own day',
       ],
       answer: 0,
@@ -702,7 +702,7 @@ export const archaeologyIslam: Topic = {
         '“Rahmanan and his Messiah”',
       ],
       answer: 1,
-      explanation: 'It says “May our Lord bless you”. Some of these early Arabic inscriptions are marked with crosses.',
+      explanation: 'It says “May our Lord bless you.” Some of these early Arabic inscriptions are marked with crosses.',
     },
     {
       id: 'ia-q38',
@@ -834,7 +834,7 @@ export const archaeologyIslam: Topic = {
         'That Josephus places Abraham’s sanctuary at Mecca',
       ],
       answer: 0,
-      explanation: 'Jews called the Arabs children of Ishmael for centuries, but an old belief about descent is not a record that Abraham travelled into Arabia and built a house there.',
+      explanation: 'Jews called the Arabs children of Ishmael for centuries, but an old belief about descent is not a record that Abraham traveled into Arabia and built a house there.',
     },
     {
       id: 'ia-q49',
@@ -900,7 +900,7 @@ export const archaeologyIslam: Topic = {
       id: 'ia-q54',
       question: 'How does the lesson say the Quran pictures Christian belief?',
       options: [
-        'As worshipping Father, Son and Holy Spirit as one God',
+        'As worshiping Father, Son and Holy Spirit as one God',
         'As taking Jesus and his mother as gods beside God',
         'As teaching that Jesus was only a messenger',
         'As denying that God made heaven and earth',
@@ -918,11 +918,11 @@ export const archaeologyIslam: Topic = {
         'Dan Gibson, in a recent film',
       ],
       answer: 1,
-      explanation: 'Bucaille popularised it in 1976. Ibn Kathir read the verse as the sea casting the body ashore.',
+      explanation: 'Bucaille popularized it in 1976. Ibn Kathir read the verse as the sea casting the body ashore.',
     },
     {
       id: 'ia-q56',
-      question: 'A Muslim says the Quran rightly calls Joseph’s ruler “king” and Moses’ ruler “Pharaoh”, unlike the Bible. What does the lesson point out?',
+      question: 'A Muslim says the Quran rightly calls Joseph’s ruler “king” and Moses’ ruler “Pharaoh,” unlike the Bible. What does the lesson point out?',
       options: [
         'The title Pharaoh was used of kings from the start',
         'Genesis never uses the title Pharaoh for any ruler',
@@ -930,7 +930,7 @@ export const archaeologyIslam: Topic = {
         'The Quran calls both rulers “Pharaoh” throughout',
       ],
       answer: 2,
-      explanation: 'The fact about the title is correct, but Genesis also says “the king of Egypt”, and the Quran places Haman beside Pharaoh.',
+      explanation: 'The fact about the title is correct, but Genesis also says “the king of Egypt,” and the Quran places Haman beside Pharaoh.',
     },
     {
       id: 'ia-q57',
@@ -998,7 +998,7 @@ export const archaeologyIslam: Topic = {
     'Robert G. Hoyland, “New Documentary Texts and the Early Islamic State” (Bulletin of the School of Oriental and African Studies, 2006)',
     'Patricia Crone, Meccan Trade and the Rise of Islam, and “How Did the Quranic Pagans Make a Living?” (2005)',
     'Ian D. Morris, “Mecca and Macoraba” (Al-‘Usur al-Wusta, 2018)',
-    'Christian Julien Robin, “Arabia and Ethiopia”, in The Oxford Handbook of Late Antiquity',
+    'Christian Julien Robin, “Arabia and Ethiopia,” in The Oxford Handbook of Late Antiquity',
     'Estelle Whelan, “Forgotten Witness: Evidence for the Early Codification of the Qur’an” (Journal of the American Oriental Society, 1998)',
     'David A. King, “The Petra Fallacy” (2018), a reply to Dan Gibson',
     'Fred M. Donner, Muhammad and the Believers: At the Origins of Islam',

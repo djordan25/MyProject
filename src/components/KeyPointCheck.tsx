@@ -8,13 +8,13 @@ interface Props {
   onChange: (checked: number[]) => void;
 }
 
-/** The learner ticks which key points their own answer covered, and sees a score. */
+/** The learner checks which key points their own answer covered, and sees a score. */
 export default function KeyPointCheck({ points, checked, onChange }: Props) {
   const toggle = (i: number) => onChange(checked.includes(i) ? checked.filter((x) => x !== i) : [...checked, i]);
   const n = checked.length;
   return (
     <div className="kpc-wrap">
-      <span className="eyebrow">Key points · tick what your answer covered</span>
+      <span className="eyebrow">Key points · check what your answer covered</span>
       <div className="kpc">
         {points.map((k, i) => (
           <EdCheckbox key={k} checked={checked.includes(i)} onCheckedChange={() => toggle(i)} label={<RefText text={k} />} />

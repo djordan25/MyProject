@@ -4,13 +4,13 @@ export const farthestMosque: Topic = {
   id: 'islam-farthest-mosque',
   title: 'The Farthest Mosque',
   icon: '🕌',
-  summary: 'The Quran says Muhammad was taken by night to “al-Masjid al-Aqsa”. What stood in Jerusalem at the time, what the phrase can mean, the hadith of the forty years, which arguments are sound and which are not, and what Jesus said about the temple.',
+  summary: 'The Quran says Muhammad was taken by night to “al-Masjid al-Aqsa.” What stood in Jerusalem at the time, what the phrase can mean, the hadith of the forty years, which arguments are sound and which are not, and what Jesus said about the temple.',
   lesson: [
     {
       heading: 'The verse and why it matters',
       keyLine: 'Muslims understand the Quran’s “farthest mosque” as the site of the Jewish temple in Jerusalem, and a great deal rests on that.',
       body: [
-        'The Quran says that God took his servant by night “from al-Masjid al-Haram to al-Masjid al-Aqsa” (Quran 17:1). The first name means the Sacred Mosque, the sanctuary at Mecca. The second means “the farthest mosque”, or more exactly “the farthest place of prostration”. Muslims understand it as the site of the Jewish temple in Jerusalem, which they call Bayt al-Maqdis, the Holy House.',
+        'The Quran says that God took his servant by night “from al-Masjid al-Haram to al-Masjid al-Aqsa” (Quran 17:1). The first name means the Sacred Mosque, the sanctuary at Mecca. The second means “the farthest mosque,” or more exactly “the farthest place of prostration.” Muslims understand it as the site of the Jewish temple in Jerusalem, which they call Bayt al-Maqdis, the Holy House.',
         'A great deal rests on this. Jerusalem is for most Muslims the third holiest place on earth. A hadith allows a special journey for worship to only three mosques: the one at Mecca, the Prophet’s mosque at Medina, and al-Aqsa (Sahih al-Bukhari 1189). The mosque that stands on the Temple Mount today bears the name from this verse.',
         'Two cautions before we begin. This subject touches the most disputed piece of ground in the world, and a conversation about history can turn into a quarrel about politics in a moment. Stay with what the sources say. And be aware that the best-known Christian argument on this subject is a weak one, as we shall see.',
       ],
@@ -29,7 +29,7 @@ export const farthestMosque: Topic = {
       keyLine: 'Do not argue that the al-Aqsa Mosque was built too late, because masjid means a place of worship and need not be a building.',
       body: [
         'Many Christians put it this way: the al-Aqsa Mosque was not built until long after Muhammad died, so the Quran has made a mistake, or the verse was written later. Do not use this argument.',
-        'The Arabic word masjid means a place where people bow down in worship. It does not have to be a building. The same verse calls the sanctuary at Mecca a masjid at a time when it was an open space around the Kaaba and was still, on the Muslim account, full of idols. A Muslim will answer, rightly, that the verse refers to the holy site and not to a building put up afterwards. A few verses later the same surah speaks of the masjid of the Children of Israel, which their enemies entered and laid waste (Quran 17:7). The translation used in this app renders the word there as “the temple in Jerusalem”.',
+        'The Arabic word masjid means a place where people bow down in worship. It does not have to be a building. The same verse calls the sanctuary at Mecca a masjid at a time when it was an open space around the Kaaba and was still, on the Muslim account, full of idols. A Muslim will answer, rightly, that the verse refers to the holy site and not to a building put up afterward. A few verses later the same surah speaks of the masjid of the Children of Israel, which their enemies entered and laid waste (Quran 17:7). The translation used in this app renders the word there as “the temple in Jerusalem.”',
         'There is a narrower point that can fairly be made. The hadith have Muhammad say that he tied his mount “to the ring used by the prophets” and that “I entered the mosque” and prayed there (Sahih Muslim 162). In 621 the Mount was an abandoned ruin, so it is fair to ask what he entered. But a Muslim can reply that he means the sacred enclosure, and the point does not carry much weight.',
       ],
       references: ['Quran 17:7', 'Sahih Muslim 162'],
@@ -38,7 +38,7 @@ export const farthestMosque: Topic = {
       heading: 'Is the farthest mosque in Jerusalem?',
       keyLine: 'The Quran never names Jerusalem, so the link between the “farthest mosque” and the city depends on tradition outside the Quran.',
       body: [
-        'The Quran never names Jerusalem, here or anywhere else. That the “farthest mosque” is the Temple Mount is the teaching of the hadith and the commentators. It is a natural reading, since the verse speaks of a place “whose surroundings We have blessed”, and the Quran elsewhere calls the land of the earlier prophets blessed (Quran 21:71).',
+        'The Quran never names Jerusalem, here or anywhere else. That the “farthest mosque” is the Temple Mount is the teaching of the hadith and the commentators. It is a natural reading, since the verse speaks of a place “whose surroundings We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed (Quran 21:71).',
         'It has been questioned all the same. Since 1916 many Western scholars have argued that the verse first referred to a sanctuary in heaven, and that it was attached to Jerusalem later, perhaps under the Umayyad caliphs, who ruled from Syria and built the Dome of the Rock. They pointed out that the long inscriptions inside the Dome quote many passages that are in the Quran but do not quote this verse or mention the Night Journey. Other scholars, such as Uri Rubin and Angelika Neuwirth, have argued that Jerusalem was meant from the beginning, and the earliest Muslim commentaries that survive all read it so.',
         'This is an open question among historians, and you should not claim more than that. What can be said is that the link between the verse and Jerusalem depends on tradition outside the Quran, and that the earliest great monument on the site does not make the link.',
       ],
@@ -59,7 +59,7 @@ export const farthestMosque: Topic = {
       keyLine: 'We do not travel to a holy place to come near to God, because God has come near to us in his Son.',
       body: [
         'Why did Christians leave the Temple Mount empty for three hundred years? Part of the reason was that Jesus had foretold its ruin. When his disciples pointed out the temple buildings he said, “not one stone here will be left on another; every one will be thrown down” (Matthew 24:2). Forty years later it happened.',
-        'But the deeper reason is what Jesus said the temple was for. Standing in its courts he said, “Destroy this temple, and in three days I will raise it up again”, and John explains that he “was speaking about the temple of His body” (John 2:19-21). The temple was the place where God met his people and where sacrifice was offered for sin. Jesus claimed to be that meeting place and that sacrifice in person. He told a Samaritan woman that the time was coming “when you will worship the Father neither on this mountain nor in Jerusalem” (John 4:21). He said of himself, “something greater than the temple is here” (Matthew 12:6).',
+        'But the deeper reason is what Jesus said the temple was for. Standing in its courts he said, “Destroy this temple, and in three days I will raise it up again,” and John explains that he “was speaking about the temple of His body” (John 2:19-21). The temple was the place where God met his people and where sacrifice was offered for sin. Jesus claimed to be that meeting place and that sacrifice in person. He told a Samaritan woman that the time was coming “when you will worship the Father neither on this mountain nor in Jerusalem” (John 4:21). He said of himself, “something greater than the temple is here” (Matthew 12:6).',
         'So Christians have no farthest mosque and no nearest one. We do not travel to a holy place to come near to God, because God has come near to us in his Son. In the vision that closes the Bible, John sees the new Jerusalem and says, “I saw no temple in the city, because the Lord God Almighty and the Lamb are its temple” (Revelation 21:22).',
       ],
       references: ['Matthew 24:1-2', 'John 2:19-21', 'John 4:21', 'Matthew 12:6', 'Revelation 21:22'],
@@ -69,7 +69,7 @@ export const farthestMosque: Topic = {
       keyLine: 'Make the fair points gently, then tell your Muslim friend that you believe God meets us in a person who called himself the temple.',
       body: [
         'Use the weak argument never and the stronger ones gently. The fair points are three. The Quran does not name Jerusalem, so the identification rests on later tradition. The hadith of the forty years does not fit the history of the two sanctuaries without help. And the journey itself, as the previous lesson showed, has no witness.',
-        'Then move to what matters. A Muslim friend honours Jerusalem because he believes God met his prophet there. Tell him where you believe God meets us: not at a place, but in a person who called himself the temple, was destroyed, and was raised in three days.',
+        'Then move to what matters. A Muslim friend honors Jerusalem because he believes God met his prophet there. Tell him where you believe God meets us: not at a place, but in a person who called himself the temple, was destroyed, and was raised in three days.',
       ],
     },
   ],
@@ -78,7 +78,7 @@ export const farthestMosque: Topic = {
       id: 'fm-1',
       objection: 'I have read that the al-Aqsa Mosque was not built until about 705, long after Muhammad died. So Quran 17:1 is an obvious mistake. Why not say so?',
       response:
-        'Because the argument does not work, and a Muslim who knows Arabic will tell you why in one sentence. Masjid means a place of prostration, a place where God is worshipped. It need not be a building. The verse calls the sanctuary at Mecca a masjid too, and in Muhammad’s day that was an open space around the Kaaba. So when the Quran speaks of the farthest masjid, a Muslim takes it to mean the holy site in Jerusalem, where the temple had stood, and nothing in the wording forbids that. The building that now carries the name was put up later and named after the verse. If you lead with this argument you will be corrected, and you will have spent the trust you need for the points that are sound.',
+        'Because the argument does not work, and a Muslim who knows Arabic will tell you why in one sentence. Masjid means a place of prostration, a place where God is worshiped. It need not be a building. The verse calls the sanctuary at Mecca a masjid too, and in Muhammad’s day that was an open space around the Kaaba. So when the Quran speaks of the farthest masjid, a Muslim takes it to mean the holy site in Jerusalem, where the temple had stood, and nothing in the wording forbids that. The building that now carries the name was put up later and named after the verse. If you lead with this argument you will be corrected, and you will have spent the trust you need for the points that are sound.',
       keyPoints: [
         'Masjid means a place of prostration, not necessarily a building.',
         'The verse can refer to the temple site, whatever stood on it.',
@@ -87,8 +87,8 @@ export const farthestMosque: Topic = {
       references: ['Quran 17:1'],
       followUps: [
         {
-          reply: 'But the hadith says that he tied his animal to a ring and “entered the mosque”. There was nothing there to enter.',
-          answer: 'That is a fairer question, and it is worth asking once. In 621 the Temple Mount was a ruin that the Christians had left empty. The hadith speaks of a ring that the prophets used and of entering and praying (Sahih Muslim 162). A Muslim can answer that the great platform, with much of its walls and gateways, was still there, which is true, and that “the mosque” means that enclosure. I would not press it further. It is a detail in a report written down long afterwards, and nothing much hangs on it.',
+          reply: 'But the hadith says that he tied his animal to a ring and “entered the mosque.” There was nothing there to enter.',
+          answer: 'That is a fairer question, and it is worth asking once. In 621 the Temple Mount was a ruin that the Christians had left empty. The hadith speaks of a ring that the prophets used and of entering and praying (Sahih Muslim 162). A Muslim can answer that the great platform, with much of its walls and gateways, was still there, which is true, and that “the mosque” means that enclosure. I would not press it further. It is a detail in a report written down long afterward, and nothing much hangs on it.',
         },
       ],
     },
@@ -105,8 +105,8 @@ export const farthestMosque: Topic = {
       references: ['Quran 17:1'],
       followUps: [
         {
-          reply: 'The Prophet first prayed towards Jerusalem before the direction was changed to Mecca. That shows he knew its holiness from the start.',
-          answer: 'The Quran does speak of a change in the direction of prayer (Quran 2:142-144), and the tradition says the first direction was Jerusalem. I accept that Jerusalem mattered to the first Muslims. The Jews and Christians around them had honoured it for centuries, so that is no surprise. But notice that the Quran does not name the first direction either. Once again it is the tradition that supplies Jerusalem. My point is a modest one: on Jerusalem, a Muslim is depending on reports outside the Quran, and those reports were written down generations later.',
+          reply: 'The Prophet first prayed toward Jerusalem before the direction was changed to Mecca. That shows he knew its holiness from the start.',
+          answer: 'The Quran does speak of a change in the direction of prayer (Quran 2:142-144), and the tradition says the first direction was Jerusalem. I accept that Jerusalem mattered to the first Muslims. The Jews and Christians around them had honored it for centuries, so that is no surprise. But notice that the Quran does not name the first direction either. Once again it is the tradition that supplies Jerusalem. My point is a modest one: on Jerusalem, a Muslim is depending on reports outside the Quran, and those reports were written down generations later.',
         },
       ],
     },
@@ -136,9 +136,9 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-4',
-      objection: 'The Christians left the site of the temple in ruins. It was the Muslims who honoured it and restored the worship of God there.',
+      objection: 'The Christians left the site of the temple in ruins. It was the Muslims who honored it and restored the worship of God there.',
       response:
-        'It is true that the Christians left it empty, and true that the Arabs built there. A pilgrim named Arculf saw their first house of prayer about 680, and the Dome of the Rock followed in 691–2. The Christians had neglected it, and by some accounts used it as a rubbish tip, which was no credit to them. But they had a reason for not building there. Jesus had said of the temple, “not one stone here will be left on another” (Matthew 24:2), and he had said something greater: “Destroy this temple, and in three days I will raise it up again”, speaking of his own body (John 2:19-21). For Christians the temple had done its work. It was the place of sacrifice, and the sacrifice had been offered once for all. It was the place where God lived among his people, and God had come to live among us in his Son. To rebuild it would have been to say that Jesus had not finished what he came to do.',
+        'It is true that the Christians left it empty, and true that the Arabs built there. A pilgrim named Arculf saw their first house of prayer about 680, and the Dome of the Rock followed in 691–2. The Christians had neglected it, and by some accounts used it as a garbage dump, which was no credit to them. But they had a reason for not building there. Jesus had said of the temple, “not one stone here will be left on another” (Matthew 24:2), and he had said something greater: “Destroy this temple, and in three days I will raise it up again,” speaking of his own body (John 2:19-21). For Christians the temple had done its work. It was the place of sacrifice, and the sacrifice had been offered once for all. It was the place where God lived among his people, and God had come to live among us in his Son. To rebuild it would have been to say that Jesus had not finished what he came to do.',
       keyPoints: [
         'Christians left the Mount empty because Jesus foretold the temple’s fall.',
         'Jesus called his own body the temple (John 2:19-21).',
@@ -147,7 +147,7 @@ export const farthestMosque: Topic = {
       references: ['Matthew 24:1-2', 'John 2:19-21'],
       followUps: [
         {
-          reply: 'God still commands people to worship him at holy places. That is why we pray towards Mecca and honour Jerusalem.',
+          reply: 'God still commands people to worship him at holy places. That is why we pray toward Mecca and honor Jerusalem.',
           answer: 'He did command it for a time. Israel had to bring its sacrifices to one place. But Jesus told a woman who asked him which mountain was the right one, “a time is coming when you will worship the Father neither on this mountain nor in Jerusalem” (John 4:21), and that the Father seeks those who worship “in spirit and in truth” (John 4:23). That time came with him. I don’t need to face a city or travel to one in order to be heard, because the one who is “greater than the temple” has opened the way (Matthew 12:6). May I tell you how he did that?',
         },
       ],
@@ -156,7 +156,7 @@ export const farthestMosque: Topic = {
       id: 'fm-5',
       objection: 'When the Quraysh doubted him, the Prophet described Jerusalem to them exactly. He could only have known it if he had been there.',
       response:
-        'The hadith says, “Allah displayed Jerusalem in front of me, and I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says he could not recall the things they asked about and was greatly distressed until God raised the city before his eyes (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who travelled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, neither report says that the description changed the minds of the Quraysh. A description whose effect on its hearers is not recorded cannot be offered as proof to us.',
+        'The hadith says, “Allah displayed Jerusalem in front of me, and I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says he could not recall the things they asked about and was greatly distressed until God raised the city before his eyes (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who traveled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, neither report says that the description changed the minds of the Quraysh. A description whose effect on its hearers is not recorded cannot be offered as proof to us.',
       keyPoints: [
         'By the hadith’s own account he described a vision shown to him then, not a memory of the visit.',
         'The description itself is not recorded, so it cannot be checked.',
@@ -178,7 +178,7 @@ export const farthestMosque: Topic = {
       options: [
         'A domed building set apart for Friday prayer',
         'A shrine raised over the tomb of a prophet or saint',
-        'A place of prostration, where God is worshipped',
+        'A place of prostration, where God is worshiped',
         'A walled sanctuary with a roofed prayer hall',
       ],
       answer: 2,
@@ -261,7 +261,7 @@ export const farthestMosque: Topic = {
         'A stone pillar, at a place about ten miles north of Jerusalem',
       ],
       answer: 3,
-      explanation: 'He named the place Bethel, “house of God”. It is not Jerusalem, and a pillar is not a sanctuary.',
+      explanation: 'He named the place Bethel, “house of God.” It is not Jerusalem, and a pillar is not a sanctuary.',
     },
     {
       id: 'fm-q9',
@@ -321,7 +321,7 @@ export const farthestMosque: Topic = {
         'The Holy House, Bayt al-Maqdis',
       ],
       answer: 1,
-      explanation: 'The first name in the verse means the Sacred Mosque, the sanctuary at Mecca. The second, al-Masjid al-Aqsa, means “the farthest mosque”.',
+      explanation: 'The first name in the verse means the Sacred Mosque, the sanctuary at Mecca. The second, al-Masjid al-Aqsa, means “the farthest mosque.”',
     },
     {
       id: 'fm-q14',
@@ -489,7 +489,7 @@ export const farthestMosque: Topic = {
         'The Dome of the Rock quotes the verse in full above the rock',
       ],
       answer: 2,
-      explanation: 'The verse speaks of a place “whose surroundings We have blessed”, and the Quran elsewhere calls the land of the earlier prophets blessed.',
+      explanation: 'The verse speaks of a place “whose surroundings We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed.',
     },
     {
       id: 'fm-q28',
@@ -505,7 +505,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q29',
-      question: 'On the sceptical view, under whom may the verse have been attached to Jerusalem?',
+      question: 'On the skeptical view, under whom may the verse have been attached to Jerusalem?',
       options: [
         'The Persian kings who captured the city',
         'The Christian emperors who built churches there',
@@ -657,13 +657,13 @@ export const farthestMosque: Topic = {
         'It would be in a new temple built in Jerusalem',
       ],
       answer: 1,
-      explanation: 'He said the time was coming “when you will worship the Father neither on this mountain nor in Jerusalem”.',
+      explanation: 'He said the time was coming “when you will worship the Father neither on this mountain nor in Jerusalem.”',
     },
     {
       id: 'fm-q42',
       question: 'Why, according to the lesson, do Christians have no “farthest mosque”?',
       options: [
-        'Because they honour Jerusalem above every other place',
+        'Because they honor Jerusalem above every other place',
         'Because the Holy Sepulchre already fills that role',
         'Because God has come near to us in his Son, not at a place',
         'Because Christians face Jerusalem when they pray',
@@ -721,7 +721,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q47',
-      question: 'Why, as the lesson puts it, does a Muslim friend honour Jerusalem?',
+      question: 'Why, as the lesson puts it, does a Muslim friend honor Jerusalem?',
       options: [
         'He believes Muhammad was born there',
         'He believes God met his prophet there',
@@ -729,7 +729,7 @@ export const farthestMosque: Topic = {
         'He believes the Quran names it many times',
       ],
       answer: 1,
-      explanation: 'A Muslim friend honours Jerusalem because he believes God met his prophet there. That opens the way to say where Christians believe God meets us.',
+      explanation: 'A Muslim friend honors Jerusalem because he believes God met his prophet there. That opens the way to say where Christians believe God meets us.',
     },
     {
       id: 'fm-q48',
@@ -769,7 +769,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q51',
-      question: 'A Muslim says the Prophet first prayed towards Jerusalem, so he knew its holiness from the start. What can you readily grant?',
+      question: 'A Muslim says the Prophet first prayed toward Jerusalem, so he knew its holiness from the start. What can you readily grant?',
       options: [
         'That the Quran names Jerusalem as the first direction',
         'That Jerusalem mattered to the first Muslims',
@@ -777,7 +777,7 @@ export const farthestMosque: Topic = {
         'That Jerusalem was holier to them than Mecca',
       ],
       answer: 1,
-      explanation: 'The lesson accepts that Jerusalem mattered to the first Muslims, since Jews and Christians around them had honoured it for centuries. But the Quran does not name the first direction.',
+      explanation: 'The lesson accepts that Jerusalem mattered to the first Muslims, since Jews and Christians around them had honored it for centuries. But the Quran does not name the first direction.',
     },
     {
       id: 'fm-q52',
@@ -813,7 +813,7 @@ export const farthestMosque: Topic = {
         'That they had simply forgotten where the temple stood',
       ],
       answer: 1,
-      explanation: 'It is true that the Christians left it empty. They had neglected it, by some accounts using it as a rubbish tip, which was no credit to them. But they had a reason for not building there.',
+      explanation: 'It is true that the Christians left it empty. They had neglected it, by some accounts using it as a garbage dump, which was no credit to them. But they had a reason for not building there.',
     },
     {
       id: 'fm-q55',

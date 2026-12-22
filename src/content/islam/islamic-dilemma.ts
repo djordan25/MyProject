@@ -22,10 +22,10 @@ export const islamicDilemma: Topic = {
       keyLine: 'The Quran says again and again that it confirms the scripture the People of the Scripture had with them in Muhammad’s day.',
       body: [
         'The Quran does not merely affirm a long-lost original. Again and again it says it confirms the scripture that is “with” the People of the Scripture in Muhammad’s day (Arabic ma‘akum, “with you”; ma‘ahum, “with them”): “confirming that which is [already] with you” (Quran 2:41); “confirming that which is with them” (Quran 2:91). See also Quran 2:89, 2:101 and Quran 4:47. Most of these verses address the Jews of Medina; for Christians the Quran makes the same point in Quran 5:47 and Quran 5:68.',
-        'The Quran also calls itself musaddiq — “confirming” — what is literally “between its hands” (bayna yadayhi), an idiom for what lies in front of it. Translations usually render this “what was before it” (Quran 3:3; 35:31; 46:30). A Muslim may take that to mean “earlier in time”, so lean on the clearer “with you” and “with them” verses.',
+        'The Quran also calls itself musaddiq — “confirming” — what is literally “between its hands” (bayna yadayhi), an idiom for what lies in front of it. Translations usually render this “what was before it” (Quran 3:3; 35:31; 46:30). A Muslim may take that to mean “earlier in time,” so lean on the clearer “with you” and “with them” verses.',
         'Muhammad treated the Torah in front of him as genuine. He challenged the Jews: “So bring the Torah and recite it, if you should be truthful” (Quran 3:93). When Jews brought him a couple accused of adultery, he asked what they found in the Torah; it was brought and opened, the verse of stoning was found under the reader’s hand, and Muhammad judged by it (Sahih al-Bukhari 3635; 6841; 7543).',
         'Another report of the same event, graded hasan (good), says he took the cushion from under him, set the Torah on it and said, “I believed in you and in Him Who revealed you” (Sunan Abi Dawud 4449).',
-        'Quran 5:48 adds that the Quran is muhaymin over the earlier scripture. Sahih International translates this “a criterion over it”, and Muslims often say it means the Quran corrects the Bible. But the word primarily means a guardian, overseer or witness, and the same verse begins by calling the Quran a confirmation of that scripture. A guardian protects what it guards; it does not contradict it.',
+        'Quran 5:48 adds that the Quran is muhaymin over the earlier scripture. Sahih International translates this “a criterion over it,” and Muslims often say it means the Quran corrects the Bible. But the word primarily means a guardian, overseer or witness, and the same verse begins by calling the Quran a confirmation of that scripture. A guardian protects what it guards; it does not contradict it.',
       ],
       references: ['Quran 2:41', 'Quran 2:89', 'Quran 2:91', 'Quran 2:101', 'Quran 4:47', 'Quran 3:3', 'Quran 3:93', 'Quran 5:48', 'Sahih al-Bukhari 3635', 'Sahih al-Bukhari 6841', 'Sahih al-Bukhari 7543', 'Sunan Abi Dawud 4449'],
     },
@@ -66,7 +66,7 @@ export const islamicDilemma: Topic = {
       keyLine: 'The Quran verses about distorting words speak of some Jews twisting meaning or speech, not rewriting every copy of the text.',
       body: [
         '“The Injil was a book given to Jesus, not the four Gospels.” But the Quran addresses “the People of the Gospel” living in Muhammad’s day and tells them to judge by what is in it (Quran 5:47). Those people used the four Gospels. There is no other Injil they could have consulted.',
-        '“The Quran says they distorted the words.” Read those verses closely. Quran 2:75, 4:46 and 5:13 speak of some Jews distorting words — twisting meaning or speech (“twisting their tongues”, Quran 4:46) — not rewriting every copy of the text. Quran 2:79 condemns some who write a book with their own hands and pass it off as from God — that describes a forgery, not the corruption of the genuine Torah everyone could still consult, though some early commentators took it to mean that the Torah’s description of Muhammad was altered.',
+        '“The Quran says they distorted the words.” Read those verses closely. Quran 2:75, 4:46 and 5:13 speak of some Jews distorting words — twisting meaning or speech (“twisting their tongues,” Quran 4:46) — not rewriting every copy of the text. Quran 2:79 condemns some who write a book with their own hands and pass it off as from God — that describes a forgery, not the corruption of the genuine Torah everyone could still consult, though some early commentators took it to mean that the Torah’s description of Muhammad was altered.',
         'Expect Muslims to cite Sahih al-Bukhari 7363, where Ibn Abbas says Allah has told the Muslims that the People of the Scripture changed and distorted their scripture. He seems to have Quran 2:79 in mind, which condemns some who write a book with their own hands; it does not say the Torah itself was rewritten. His statement has to be weighed against the Quran itself (Quran 5:47; 6:115) and against Muhammad’s own practice of calling for the Torah and judging by it (Sahih al-Bukhari 7543).',
       ],
       references: ['Quran 2:75', 'Quran 2:79', 'Quran 4:46', 'Quran 5:13', 'Sahih al-Bukhari 7363'],
@@ -82,7 +82,7 @@ export const islamicDilemma: Topic = {
           followUps: [
             {
               reply: 'Their book had the true Injil mixed with the words of men. The verse tells them to judge by what Allah revealed in it, meaning the parts that are from Allah.',
-              answer: 'The verse does not say “the parts”. And ask how a Christian in the seventh century was meant to tell which parts those were. He had no second copy to compare. The same surah tells the People of the Scripture that they stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). And what that Gospel says most plainly, in all four accounts, is that Jesus died and rose.',
+              answer: 'The verse does not say “the parts.” And ask how a Christian in the seventh century was meant to tell which parts those were. He had no second copy to compare. The same surah tells the People of the Scripture that they stand on nothing until they uphold the Torah and the Gospel (Quran 5:68). And what that Gospel says most plainly, in all four accounts, is that Jesus died and rose.',
               followUps: [
                 {
                   reply: 'They could tell by the Quran. To judge by the Gospel is to accept Muhammad, whom they find foretold in it (Quran 7:157). Ibn Kathir explains the verse that way.',
@@ -90,7 +90,7 @@ export const islamicDilemma: Topic = {
                   followUps: [
                     {
                       reply: 'Allah preserved the prophecies of Muhammad in it and let the rest be changed. The Comforter whom Jesus promised in John is Muhammad.',
-                      answer: 'Jesus calls the one he promises “the Spirit of truth”, whom the world cannot see, who was already with the disciples and would be in them (John 14:16-17). He told those same disciples to wait in Jerusalem for him, and that it would be “in a few days” (Acts 1:4-5). That is not a man born more than five centuries later. And the same Gospel of John that records those sayings goes on to record the cross. The lesson Is Muhammad Foretold in the Bible? covers this.',
+                      answer: 'Jesus calls the one he promises “the Spirit of truth,” whom the world cannot see, who was already with the disciples and would be in them (John 14:16-17). He told those same disciples to wait in Jerusalem for him, and that it would be “in a few days” (Acts 1:4-5). That is not a man born more than five centuries later. And the same Gospel of John that records those sayings goes on to record the cross. The lesson Is Muhammad Foretold in the Bible? covers this.',
                     },
                   ],
                 },
@@ -104,7 +104,7 @@ export const islamicDilemma: Topic = {
           followUps: [
             {
               reply: 'Bukhari says Waraqa ibn Nawfal in Mecca used to write the Gospel in Hebrew. So the Arabs knew a different Gospel from yours.',
-              answer: 'The report is in Sahih al-Bukhari 3. It says Waraqa had become a Christian and used to write from the Gospel in Hebrew. It says he copied from the Gospel, not that his Gospel had different contents. What it does show is that Islam’s most trusted collection calls the book Christians had, before Muhammad’s first revelation, “the Gospel”.',
+              answer: 'The report is in Sahih al-Bukhari 3. It says Waraqa had become a Christian and used to write from the Gospel in Hebrew. It says he copied from the Gospel, not that his Gospel had different contents. What it does show is that Islam’s most trusted collection calls the book Christians had, before Muhammad’s first revelation, “the Gospel.”',
             },
           ],
         },
@@ -112,7 +112,7 @@ export const islamicDilemma: Topic = {
       objection: 'The Injil the Quran mentions was the original revelation given to Jesus, which is now lost.',
       response:
         'If it was lost before Muhammad, why does the Quran command Christians in Muhammad’s day to judge by what God revealed in it (Quran 5:47)? Why tell them they’re standing on nothing until they uphold it (Quran 5:68)? You can’t judge by a book that doesn’t exist. The only Gospel the Christians of Arabia had was the one we have now.',
-      keyPoints: ['Quran 5:47 assumes Christians possess the Gospel.', 'Quran 5:68 commands them to uphold it.', 'No church in the seventh century is known to have had another “Injil”.'],
+      keyPoints: ['Quran 5:47 assumes Christians possess the Gospel.', 'Quran 5:68 commands them to uphold it.', 'No church in the seventh century is known to have had another “Injil.”'],
       references: ['Quran 5:47', 'Quran 5:68'],
     },
     {
@@ -124,7 +124,7 @@ export const islamicDilemma: Topic = {
           followUps: [
             {
               reply: '“Confirming” means the Quran confirms that Allah once sent a Torah and a Gospel. It does not vouch for the copies the Jews and Christians had.',
-              answer: 'The wording is against that. The Quran says it confirms “that which is with them” (Quran 2:91). It asks why the Jews seek Muhammad’s judgement “while they have the Torah, in which is the judgement of Allah” (Quran 5:43). These verses speak of a book in people’s hands in Medina, in the present tense, not of a book their ancestors once had.',
+              answer: 'The wording is against that. The Quran says it confirms “that which is with them” (Quran 2:91). It asks why the Jews seek Muhammad’s judgment “while they have the Torah, in which is the judgement of Allah” (Quran 5:43). These verses speak of a book in people’s hands in Medina, in the present tense, not of a book their ancestors once had.',
               followUps: [
                 {
                   reply: 'What was with them was a mixture. Quran 2:79 says they wrote scripture with their own hands and called it Allah’s.',
@@ -202,11 +202,11 @@ export const islamicDilemma: Topic = {
           followUps: [
             {
               reply: 'Ibn Kathir explains muhaymin: whatever in the earlier books agrees with the Quran is true, and whatever disagrees with it is false.',
-              answer: 'Ibn Kathir does quote that rule from an earlier scholar. He also reports that Ibn Abbas explained the word as “trustworthy”, as “witness” and as “judge” over the earlier books, and the Tafsir al-Jalalayn explains it as watching over the earlier Book and testifying to it. The rule is an early commentator’s inference. It cannot be drawn from the verse, which begins by saying the Quran confirms the earlier Scripture (Quran 5:48). A witness who testifies for a document and then contradicts it is not a trustworthy witness.',
+              answer: 'Ibn Kathir does quote that rule from an earlier scholar. He also reports that Ibn Abbas explained the word as “trustworthy,” as “witness” and as “judge” over the earlier books, and the Tafsir al-Jalalayn explains it as watching over the earlier Book and testifying to it. The rule is an early commentator’s inference. It cannot be drawn from the verse, which begins by saying the Quran confirms the earlier Scripture (Quran 5:48). A witness who testifies for a document and then contradicts it is not a trustworthy witness.',
               followUps: [
                 {
-                  reply: 'A later revelation always has authority over an earlier one. You do the same when you read the Old Testament in the light of the New.',
-                  answer: 'We do read the Old in the light of the New, but we never say the text of the Old Testament is false where it is hard. Jesus said he came not to abolish the Law and the Prophets but to fulfil them (Matthew 5:17), and that “the Scripture cannot be broken” (John 10:35). If the Quran treated the Gospel that way, accepting its text and building on it, there would be no dilemma. Instead it denies the Gospel’s central event.',
+                  reply: 'A later revelation always has authority over an earlier one. You do the same when you read the Old Testament in light of the New.',
+                  answer: 'We do read the Old in light of the New, but we never say the text of the Old Testament is false where it is hard. Jesus said he came not to abolish the Law and the Prophets but to fulfill them (Matthew 5:17), and that “the Scripture cannot be broken” (John 10:35). If the Quran treated the Gospel that way, accepting its text and building on it, there would be no dilemma. Instead it denies the Gospel’s central event.',
                   followUps: [
                     {
                       reply: 'Allah abrogates earlier rulings as he wills. The Quran abrogated the Gospel, as the Gospel abrogated parts of the Torah.',
@@ -231,7 +231,7 @@ export const islamicDilemma: Topic = {
       ],
       objection: 'The Quran is the criterion over earlier books (Quran 5:48), so we judge the Bible by the Quran.',
       response:
-        'The same verse says the Quran was sent “confirming that which preceded it of the Scripture”, and the Arabic word behind “criterion” there (muhaymin) primarily means a guardian, overseer or witness. You can’t confirm and guard a book while calling it corrupt. And the Quran also tells Muhammad to check with those who read the earlier scripture when in doubt (Quran 10:94). The logic runs the other way: if the Quran confirms the Bible, then the Bible can test the Quran.',
+        'The same verse says the Quran was sent “confirming that which preceded it of the Scripture,” and the Arabic word behind “criterion” there (muhaymin) primarily means a guardian, overseer or witness. You can’t confirm and guard a book while calling it corrupt. And the Quran also tells Muhammad to check with those who read the earlier scripture when in doubt (Quran 10:94). The logic runs the other way: if the Quran confirms the Bible, then the Bible can test the Quran.',
       keyPoints: ['5:48 also says the Quran confirms the earlier scripture.', '10:94 sends Muhammad to the earlier scripture.', 'Confirmation implies the Bible was reliable.'],
       references: ['Quran 5:48', 'Quran 10:94'],
     },
@@ -248,7 +248,7 @@ export const islamicDilemma: Topic = {
               followUps: [
                 {
                   reply: 'That hadith in Abu Dawud is weak. One of its narrators is disputed.',
-                  answer: 'Al-Albani graded it hasan, which is acceptable, and I told you which collection it comes from. Leave it out if you wish. Bukhari and Muslim report the same event: Muhammad asked what the Torah said, had it brought and read, and gave judgement by it (Sahih al-Bukhari 6841; Sahih Muslim 1699). The point does not depend on Abu Dawud.',
+                  answer: 'Al-Albani graded it hasan, which is acceptable, and I told you which collection it comes from. Leave it out if you wish. Bukhari and Muslim report the same event: Muhammad asked what the Torah said, had it brought and read, and gave judgment by it (Sahih al-Bukhari 6841; Sahih Muslim 1699). The point does not depend on Abu Dawud.',
                   followUps: [
                     {
                       reply: 'He used the Torah only to expose the Jews from their own book. That does not mean he accepted it.',
@@ -274,7 +274,7 @@ export const islamicDilemma: Topic = {
       objection: 'The Quran only confirms the parts of the Bible that agree with it.',
       response:
         'Where does the Quran say “only the parts that agree”? It says it confirms what is “with you” (Quran 2:41; 4:47), tells Christians to judge by the Gospel (Quran 5:47), and says they stand on nothing unless they uphold the Torah, the Gospel and what was revealed to them (Quran 5:68). If only the agreeing parts count, the Quran is merely confirming itself, which is no confirmation at all. And Muhammad didn’t test the Torah against the Quran: he called for the Torah and judged by it (Sahih al-Bukhari 7543).',
-      keyPoints: ['The Quran confirms what is “with you”.', 'No verse limits this to agreeing parts.', 'Muhammad judged by the Torah itself (Bukhari 7543).'],
+      keyPoints: ['The Quran confirms what is “with you.”', 'No verse limits this to agreeing parts.', 'Muhammad judged by the Torah itself (Bukhari 7543).'],
       references: ['Quran 2:41', 'Quran 4:47', 'Quran 5:47', 'Quran 5:68', 'Sahih al-Bukhari 7543'],
     },
   ],
@@ -289,7 +289,7 @@ export const islamicDilemma: Topic = {
         'By sending the couple back to their own rabbis',
       ],
       answer: 2,
-      explanation: 'He said, “Bring here the Torah and recite it”, and judged by what it said (see also Sahih al-Bukhari 3635 and Quran 3:93).',
+      explanation: 'He said, “Bring here the Torah and recite it,” and judged by what it said (see also Sahih al-Bukhari 3635 and Quran 3:93).',
     },
     {
       id: 'id-q7',
@@ -449,7 +449,7 @@ export const islamicDilemma: Topic = {
         'That it had been altered beyond use',
         'That it was hidden from them',
         'That it had been lost before their time',
-        'That the judgement of Allah is in it',
+        'That the judgment of Allah is in it',
       ],
       answer: 3,
       explanation: '“They have the Torah, in which is the judgement of Allah” (Quran 5:43).',
@@ -504,10 +504,10 @@ export const islamicDilemma: Topic = {
     },
     {
       id: 'id-q20',
-      question: 'Which Arabic idiom, usually translated “what was before it”, is less clear for this argument than the “with you” verses?',
+      question: 'Which Arabic idiom, usually translated “what was before it,” is less clear for this argument than the “with you” verses?',
       options: ['Musaddiq', 'Bayna yadayhi', 'Muhaymin', 'Tahrif'],
       answer: 1,
-      explanation: 'Bayna yadayhi is literally “between its hands”. A Muslim may take it to mean “earlier in time”, so lean on “with you” and “with them” (Quran 2:41; 2:91).',
+      explanation: 'Bayna yadayhi is literally “between its hands.” A Muslim may take it to mean “earlier in time,” so lean on “with you” and “with them” (Quran 2:41; 2:91).',
     },
     {
       id: 'id-q21',
@@ -528,7 +528,7 @@ export const islamicDilemma: Topic = {
         'That they prove the Bible was never altered',
         'That they speak of God’s decrees and promises, not written scripture',
         'That they apply only to the Torah given to Moses, and not to the Gospel',
-        'That they were all cancelled by later verses',
+        'That they were all canceled by later verses',
       ],
       answer: 1,
       explanation: 'Commentators such as Ibn Kathir read most of these verses as speaking of God’s decrees and promises, not of written scripture.',
@@ -579,7 +579,7 @@ export const islamicDilemma: Topic = {
         '“A summary of it”',
       ],
       answer: 1,
-      explanation: 'Sahih International translates it “a criterion over it”, though the word primarily means a guardian, overseer or witness.',
+      explanation: 'Sahih International translates it “a criterion over it,” though the word primarily means a guardian, overseer or witness.',
     },
     {
       id: 'id-q27',
@@ -657,13 +657,13 @@ export const islamicDilemma: Topic = {
       id: 'id-q33',
       question: 'On which central points does the lesson say the Quran contradicts the earlier scriptures?',
       options: [
-        'Whether the Torah holds the judgement of Allah',
+        'Whether the Torah holds the judgment of Allah',
         'Whether God revealed the Torah and Gospel',
         'The crucifixion, Jesus’ deity, and salvation',
         'Whether the Gospel holds guidance and light',
       ],
       answer: 2,
-      explanation: 'The Quran contradicts them on the most central points: the crucifixion, Jesus’ deity and salvation. Yet it says God revealed the Torah and Gospel (Quran 3:3), that the Gospel holds guidance and light (Quran 5:46) and that the Torah holds the judgement of Allah (Quran 5:43).',
+      explanation: 'The Quran contradicts them on the most central points: the crucifixion, Jesus’ deity and salvation. Yet it says God revealed the Torah and Gospel (Quran 3:3), that the Gospel holds guidance and light (Quran 5:46) and that the Torah holds the judgment of Allah (Quran 5:43).',
     },
     {
       id: 'id-q34',
@@ -783,7 +783,7 @@ export const islamicDilemma: Topic = {
         'That Waraqa used to write the Quran in Hebrew',
       ],
       answer: 0,
-      explanation: 'It says he copied from the Gospel, not that his Gospel had different contents. It shows Bukhari calls the book Christians had before Muhammad “the Gospel”.',
+      explanation: 'It says he copied from the Gospel, not that his Gospel had different contents. It shows Bukhari calls the book Christians had before Muhammad “the Gospel.”',
     },
     {
       id: 'id-q44',
@@ -795,7 +795,7 @@ export const islamicDilemma: Topic = {
         'Jesus calls him the Spirit of truth, already with the disciples',
       ],
       answer: 3,
-      explanation: 'Jesus calls him “the Spirit of truth”, already with the disciples and to be in them (John 14:16-17), coming “in a few days” (Acts 1:4-5), not a man born centuries later.',
+      explanation: 'Jesus calls him “the Spirit of truth,” already with the disciples and to be in them (John 14:16-17), coming “in a few days” (Acts 1:4-5), not a man born centuries later.',
     },
     {
       id: 'id-q45',
@@ -907,7 +907,7 @@ export const islamicDilemma: Topic = {
     },
     {
       id: 'id-q54',
-      question: 'A Muslim says, “You read the Old Testament in the light of the New, so the Quran may judge the Gospel.” Which reply follows the lesson?',
+      question: 'A Muslim says, “You read the Old Testament in light of the New, so the Quran may judge the Gospel.” Which reply follows the lesson?',
       options: [
         'Christians also call hard parts of the Old Testament false',
         'We never call the Old Testament’s text false; Jesus fulfilled it',
@@ -915,7 +915,7 @@ export const islamicDilemma: Topic = {
         'Say the New Testament replaced the Old entirely',
       ],
       answer: 1,
-      explanation: 'Christians never say the Old Testament text is false. Jesus came to fulfil the Law and the Prophets (Matthew 5:17) and said “the Scripture cannot be broken” (John 10:35).',
+      explanation: 'Christians never say the Old Testament text is false. Jesus came to fulfill the Law and the Prophets (Matthew 5:17) and said “the Scripture cannot be broken” (John 10:35).',
     },
     {
       id: 'id-q55',

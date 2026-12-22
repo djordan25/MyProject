@@ -103,7 +103,7 @@ export default function Search() {
       )}
       {words.length > 0 && results.length === 0 && (
         <section className="card">
-          <EdEmptyState icon={<EdIcon name="SearchX" size="xl" />} title="No matches" body="Every word must appear. Try fewer words, or a reference like “John 14:6”." />
+          <EdEmptyState icon={<EdIcon name="SearchX" size="xl" />} title="No matches" body="Every word must appear. Try fewer words, or a reference like “John 14:6.”" />
         </section>
       )}
       {results.length > 0 && (

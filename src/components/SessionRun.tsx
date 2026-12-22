@@ -7,7 +7,7 @@ import VerseDrill from './VerseDrill';
 import { EdProgressSegmented, EdStat, EdStatGrid } from 'editorial-ui';
 import Seal from './Seal';
 import { useDrillFormat } from '../lib/drillFormat';
-import { daysPractised, progress, useProgress, XP } from '../lib/progress';
+import { daysPracticed, progress, useProgress, XP } from '../lib/progress';
 import type { Session } from '../lib/session';
 
 const LABEL = { review: 'Review', new: 'New objection', refresh: 'Refresher' };
@@ -56,9 +56,9 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
         <h1>{title}</h1>
         <div className="done-stats">
           <EdStatGrid columns={3}>
-            <EdStat label="Practised" value={drills.length + (verse ? 1 : 0) + recall.length + quiz.length} />
+            <EdStat label="Practiced" value={drills.length + (verse ? 1 : 0) + recall.length + quiz.length} />
             <EdStat label="Now solid" value={solid} tone={solid ? 'success' : 'neutral'} />
-            <EdStat label="Days this week" value={`${daysPractised(p)}/7`} />
+            <EdStat label="Days this week" value={`${daysPracticed(p)}/7`} />
           </EdStatGrid>
         </div>
         {recalled !== null && <p className="muted">From memory: {recalled} of {recall.length} correct.</p>}

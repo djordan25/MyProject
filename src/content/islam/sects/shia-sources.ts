@@ -10,9 +10,9 @@ export const shiaSources: Topic = {
       heading: 'How the Shia see the companions',
       keyLine: 'The Shia hold that most leading companions set aside Muhammad’s appointment of Ali, yet Twelver law treats Sunnis as Muslims.',
       body: [
-        'For Sunnis the companions of Muhammad are the best generation, and all of them are trustworthy witnesses. The Shia do not see them so. They honour those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. They hold that most of the leading companions, with Abu Bakr and Umar at their head, set aside Muhammad’s appointment of Ali and wronged his daughter Fatima over her inheritance.',
+        'For Sunnis the companions of Muhammad are the best generation, and all of them are trustworthy witnesses. The Shia do not see them so. They honor those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. They hold that most of the leading companions, with Abu Bakr and Umar at their head, set aside Muhammad’s appointment of Ali and wronged his daughter Fatima over her inheritance.',
         'Sunni books admit part of this. Sahih al-Bukhari records that Abu Bakr refused Fatima’s claim to her father’s property, that she stayed angry with him until she died, and that Ali buried her at night without telling him (Sahih al-Bukhari 4240). The same book has Muhammad say, “Fatima is a part of me, and he who makes her angry, makes me angry” (Sahih al-Bukhari 3714). Shia teachers put the two reports side by side. They also quote the Quran’s warnings that the believers might turn back on their heels when Muhammad died, and that there were hypocrites in Medina whom he did not know (Quran 3:144; 9:101).',
-        'Shia books go further. Al-Kafi contains a report from the fifth Imam that the people turned apostate after the Prophet, all but three, and names al-Miqdad, Abu Dharr and Salman. Al-Majlisi graded its chain as good or reliable. Be fair in how you use this. The report is about the pledge of allegiance. It says that those three held out until Ali himself was made to give his pledge, and that others came to see the truth soon afterwards. Twelver teaching also distinguishes Islam, the outward profession by which, as another report in al-Kafi puts it, people of all the sects live, marry and inherit, from faith in the full sense, which includes loyalty to the Imams. On that reading the report charges the companions with deserting Ali. It does not put them outside Islam. Twelver law treats Sunnis as Muslims, and many Shia would never curse a companion. Do not assume your friend holds the harshest view. Ask him.',
+        'Shia books go further. Al-Kafi contains a report from the fifth Imam that the people turned apostate after the Prophet, all but three, and names al-Miqdad, Abu Dharr and Salman. Al-Majlisi graded its chain as good or reliable. Be fair in how you use this. The report is about the pledge of allegiance. It says that those three held out until Ali himself was made to give his pledge, and that others came to see the truth soon afterward. Twelver teaching also distinguishes Islam, the outward profession by which, as another report in al-Kafi puts it, people of all the sects live, marry and inherit, from faith in the full sense, which includes loyalty to the Imams. On that reading the report charges the companions with deserting Ali. It does not put them outside Islam. Twelver law treats Sunnis as Muslims, and many Shia would never curse a companion. Do not assume your friend holds the harshest view. Ask him.',
       ],
       references: ['Sahih al-Bukhari 4240', 'Sahih al-Bukhari 3714', 'Quran 3:144', 'Quran 9:101', 'Quran 9:100'],
     },
@@ -21,12 +21,12 @@ export const shiaSources: Topic = {
       keyLine: 'If the companions were faithful, their passing over Ali counts against his appointment; if not, the Quran came through unsafe hands.',
       body: [
         'Now ask how the Quran reached us. By the Sunni reports, Abu Bakr ordered it collected at Umar’s urging after many reciters had been killed in battle, and the work was given to Zaid bin Thabit (Sahih al-Bukhari 4986). Later Uthman had an official text copied, sent it to the provinces, and ordered every other copy burned (Sahih al-Bukhari 4987). The lesson Uthman’s Burning and the Lost Verses sets this out. Abu Bakr, Umar and Uthman are the three men the Shia hold to have taken Ali’s place.',
-        'So the Shia believer faces a choice. If those men and the community that followed them were faithful enough to be trusted with the Book of God, their near-unanimous failure to recognise any appointment of Ali is weighty evidence that no such appointment was made. If they were unfaithful enough to overturn the Prophet’s public command within three months, the Book has come to us through unsafe hands.',
+        'So the Shia believer faces a choice. If those men and the community that followed them were faithful enough to be trusted with the Book of God, their near-unanimous failure to recognize any appointment of Ali is weighty evidence that no such appointment was made. If they were unfaithful enough to overturn the Prophet’s public command within three months, the Book has come to us through unsafe hands.',
         'This is not an argument for the Sunni side. It is a question about Islam’s foundations that the Shia account itself raises. Put it gently and as a real question. Your friend loves the Quran, and you are asking him how his two convictions fit together.',
       ],
       argument: [
         'On the Shia account, most of Muhammad’s leading companions disobeyed his clear appointment of Ali.',
-        'The Quran was handed down by those companions, and by the Sunni account was collected and standardised under Abu Bakr, Umar and Uthman.',
+        'The Quran was handed down by those companions, and by the Sunni account was collected and standardized under Abu Bakr, Umar and Uthman.',
         'If they were reliable, their rejection of Ali’s appointment counts strongly against it. If they were not, confidence in what they transmitted is weakened.',
         'Either way the Shia account of the companions creates a difficulty for Shia confidence in Islam’s sources.',
       ],
@@ -38,7 +38,7 @@ export const shiaSources: Topic = {
       body: [
         'Some early Shia transmitters of hadith took the second road and held that the text had been tampered with. Al-Kafi has a chapter headed to the effect that no one collected the whole Quran except the Imams, and that they know all of it. In it the fifth Imam is reported as saying that anyone else who claims to have collected the whole Quran as it was revealed is a liar. Another report, in the chapter on the merits of the Quran, says that the Quran Gabriel brought to Muhammad had seventeen thousand verses. Today’s Quran has a little over six thousand. Al-Majlisi, whose copy, like most manuscripts, read seventeen thousand, graded the chain of that report as reliable. Be exact about this one. The Twelver scholar Muhammad Hadi Ma‘rifat points out that al-Fayd al-Kashani, who copied the same report from al-Kafi in the seventeenth century, has seven thousand, and that the Twelver scholar al-Sha‘rani judged the larger figure a copyist’s slip.',
         'Al-Kafi also reports that Ali brought the people his own written copy and they refused it, and that the sixth Imam told a man who recited differently to read as the people read until the one who will rise appears. Al-Majlisi graded this report weak. The early commentary that goes under the name of al-Qummi, who lived about the year 900, contains reports of the same kind.',
-        'Mohammad Ali Amir-Moezzi, a leading academic historian of early Shia Islam, writing with Etan Kohlberg, concludes that virtually all the Twelver works that survive from before the middle of the tenth century speak, directly or indirectly, of the official text as falsified, and that the majority of Twelver scholars turned away from that view from the time of Ibn Babawayh, who died in 991. Others answer him. Hossein Modarressi has shown that early figures whom Sunnis honour also criticised Uthman’s text. Twelver scholars such as Ma‘rifat argue that reports of lost verses are more numerous in Sunni collections than in Shia ones, and that only a small party of Shia traditionists ever concluded that anything was missing. Many academic specialists side with Amir-Moezzi, and Twelver scholars reject his reading. Do not present Amir-Moezzi’s view as settled fact.',
+        'Mohammad Ali Amir-Moezzi, a leading academic historian of early Shia Islam, writing with Etan Kohlberg, concludes that virtually all the Twelver works that survive from before the middle of the tenth century speak, directly or indirectly, of the official text as falsified, and that the majority of Twelver scholars turned away from that view from the time of Ibn Babawayh, who died in 991. Others answer him. Hossein Modarressi has shown that early figures whom Sunnis honor also criticized Uthman’s text. Twelver scholars such as Ma‘rifat argue that reports of lost verses are more numerous in Sunni collections than in Shia ones, and that only a small party of Shia traditionists ever concluded that anything was missing. Many academic specialists side with Amir-Moezzi, and Twelver scholars reject his reading. Do not present Amir-Moezzi’s view as settled fact.',
         'The reports did not vanish. In 1881 a book called Fasl al-Khitab was printed in Tehran. Its author, Mirza Husayn al-Nuri al-Tabarsi, was one of the most eminent Shia hadith scholars of his time. In it he gathered more than a thousand such reports and argued that the Quran had suffered omissions. Shia scholars as well as Sunnis attacked the book. Twelver critics such as al-Balaghi and Ma‘rifat reply that most of its reports come from unreliable books, and that many of the rest concern only variant readings.',
       ],
     },
@@ -58,17 +58,17 @@ export const shiaSources: Topic = {
       keyLine: 'Shia hadith books are later than Sunni ones, and a famous Shia commentator graded about half of al-Kafi’s chains weak, unknown or incomplete.',
       body: [
         'Sunni hadith collections date from about two hundred years after Muhammad (see Can the Hadith Be Trusted?). The Shia collections are later. Al-Kulayni, compiler of al-Kafi, died about 941. Al-Tusi, who compiled two of the Four Books, died in 1067. Al-Kafi holds some sixteen thousand reports.',
-        'Twelver scholars do not treat these books as Sunnis treat Bukhari. In the seventeenth century al-Majlisi (died 1699) wrote a commentary on al-Kafi, Mir’at al-‘Uqul, in which he graded the chain of each report. The Thaqalayn digital library of Shia hadith records his gradings beside about fourteen thousand reports of al-Kafi. A count of those entries, made for this lesson, gives a little over half graded weak, of unknown narrators, or incomplete in their chains. About a seventh are graded sound in the strict sense, and about a quarter good or reliable. Some two thousand of the weak gradings read “weak by the common view”, and in a number of places he adds that he himself counts the chain reliable. Shia scholars rightly add that a weak chain does not prove a report false, that reports support one another, and that other scholars grade differently. Still, by the judgment of their most famous commentator, about half of their chief book cannot be shown by its chains to come from the Imams.',
+        'Twelver scholars do not treat these books as Sunnis treat Bukhari. In the seventeenth century al-Majlisi (died 1699) wrote a commentary on al-Kafi, Mir’at al-‘Uqul, in which he graded the chain of each report. The Thaqalayn digital library of Shia hadith records his gradings beside about fourteen thousand reports of al-Kafi. A count of those entries, made for this lesson, gives a little over half graded weak, of unknown narrators, or incomplete in their chains. About a seventh are graded sound in the strict sense, and about a quarter good or reliable. Some two thousand of the weak gradings read “weak by the common view,” and in a number of places he adds that he himself counts the chain reliable. Shia scholars rightly add that a weak chain does not prove a report false, that reports support one another, and that other scholars grade differently. Still, by the judgment of their most famous commentator, about half of their chief book cannot be shown by its chains to come from the Imams.',
         'There is a second difficulty. Reports from the Imams often conflict. Al-Kafi itself tells of an Imam giving three different answers to one question, so that his followers would not be marked out by their agreement. It gives rules for such cases. Follow the report that is widely accepted among the Imams’ followers. If both are, follow the one that agrees with the Quran and the Sunna. If doubt remains, follow the one that differs from the Sunni majority and its rulers. And if that does not settle it, wait until you meet your Imam. For more than a thousand years no one has been able to meet him.',
       ],
     },
     {
       heading: 'Taqiyya: what it is and what it is not',
-      keyLine: 'Taqiyya lets a believer conceal his faith when in danger, and it is not a licence to lie to outsiders about Islam.',
+      keyLine: 'Taqiyya lets a believer conceal his faith when in danger, and it is not a license to lie to outsiders about Islam.',
       body: [
         'Taqiyya means guarding oneself. It is the teaching that a believer may conceal his faith, or outwardly conform, when he is in danger. Its basis is the Quran, which forbids alliance with unbelievers “except when taking precaution against them in prudence” (Quran 3:28), and excuses one who denies the faith when he “is forced [to renounce his religion] while his heart is secure in faith” (Quran 16:106). Sunnis accept the same principle under compulsion.',
-        'Among the Shia it grew in importance because they lived for centuries as a minority under hostile rulers. Al-Kafi has a chapter on it, with sayings attributed to the Imams that taqiyya belongs to their religion and that one who does not practise it has no faith. The same chapter says that it was given to save life and has no place where blood would be shed by it.',
-        'Taqiyya is not a licence to lie to outsiders about Islam, and it does not mean that Shia Muslims are less truthful than anyone else. Never tell a Shia friend, or hint, that he may be lying to you because of taqiyya. It is unjust, since you cannot know it and he is under no threat from you. It is an insult that ends the conversation. And God forbids it: “You shall not bear false witness against your neighbor” (Exodus 20:16).',
+        'Among the Shia it grew in importance because they lived for centuries as a minority under hostile rulers. Al-Kafi has a chapter on it, with sayings attributed to the Imams that taqiyya belongs to their religion and that one who does not practice it has no faith. The same chapter says that it was given to save life and has no place where blood would be shed by it.',
+        'Taqiyya is not a license to lie to outsiders about Islam, and it does not mean that Shia Muslims are less truthful than anyone else. Never tell a Shia friend, or hint, that he may be lying to you because of taqiyya. It is unjust, since you cannot know it and he is under no threat from you. It is an insult that ends the conversation. And God forbids it: “You shall not bear false witness against your neighbor” (Exodus 20:16).',
         'The fair question concerns the sources and not your friend. If the Imams sometimes spoke out of caution, later scholars must decide which of their sayings gave their real view, and the Imam who could tell them is hidden. Contrast Jesus before the high priest: “I have spoken openly to the world … I said nothing in secret” (John 18:20). Christians are told to confess him openly (Matthew 10:32-33). When Peter denied him out of fear, the Gospels call it a fall, and Peter wept over it (Luke 22:61-62).',
       ],
       references: ['Quran 3:28', 'Quran 16:106', 'Exodus 20:16', 'John 18:20', 'Matthew 10:32-33', 'Luke 22:61-62'],
@@ -78,9 +78,9 @@ export const shiaSources: Topic = {
       keyLine: 'Twelver law permits marriage for a fixed period; Sunnis and Shia agree Muhammad once allowed it and differ on whether he ended it.',
       body: [
         'Twelver law permits mut‘a, a marriage contracted for a fixed period in return for a stated payment to the woman. Ayatollah Sistani’s manual of rulings gives an hour, a day, a month, a year or longer as examples of the period. According to the same rulings, the temporary wife has no right to maintenance, even if she becomes pregnant, and the couple do not inherit from each other. No divorce is needed. The contract ends when the time runs out or the man gives up the remainder. The woman must then keep a waiting period. A child of the union is the man’s lawful child and inherits as his other children do.',
-        'The Shia ground it in the Quran: “So for whatever you enjoy [of marriage] from them, give them their due compensation as an obligation” (Quran 4:24). Sunnis read that verse of ordinary marriage. But Sunni books agree that Muhammad permitted the practice. Sahih Muslim says his herald announced the permission (Sahih Muslim 1405). One companion tells how he and a friend each offered a woman a cloak, how she chose him, and how he stayed with her three nights until Muhammad told the men to let such women go (Sahih Muslim 1406). Sunni reports then say Muhammad forbade it at Khaybar, on the word of Ali himself (Sahih Muslim 1407; Sahih al-Bukhari 5115), and that Umar later threatened to stone anyone who did it (Sahih Muslim 1217). The Shia reply that the Prophet never withdrew the permission and that Umar banned it on his own authority. A Sunni report gives them some support: the companion Jabir says they practised it in the Prophet’s lifetime and that Umar then forbade it (Sahih Muslim 1249).',
+        'The Shia ground it in the Quran: “So for whatever you enjoy [of marriage] from them, give them their due compensation as an obligation” (Quran 4:24). Sunnis read that verse of ordinary marriage. But Sunni books agree that Muhammad permitted the practice. Sahih Muslim says his herald announced the permission (Sahih Muslim 1405). One companion tells how he and a friend each offered a woman a cloak, how she chose him, and how he stayed with her three nights until Muhammad told the men to let such women go (Sahih Muslim 1406). Sunni reports then say Muhammad forbade it at Khaybar, on the word of Ali himself (Sahih Muslim 1407; Sahih al-Bukhari 5115), and that Umar later threatened to stone anyone who did it (Sahih Muslim 1217). The Shia reply that the Prophet never withdrew the permission and that Umar banned it on his own authority. A Sunni report gives them some support: the companion Jabir says they practiced it in the Prophet’s lifetime and that Umar then forbade it (Sahih Muslim 1249).',
         'State the moral problem plainly. In its ordinary form this is a man paying a woman for sexual union for a set time, with the end fixed in advance and no lasting duty to her. A contract and a waiting period regulate it. They do not make it marriage. The woman carries the cost. When the term ends she has no claim on him, though a child would have. And the problem does not belong to the Shia alone, because both traditions agree that Muhammad allowed it. They differ only over whether he later stopped it.',
-        'God’s pattern is different. “For this reason a man will leave his father and mother and be united to his wife, and they will become one flesh” (Genesis 2:24). Jesus added, “Therefore what God has joined together, let man not separate” (Matthew 19:6). “Marriage should be honored by all and the marriage bed kept undefiled” (Hebrews 13:4). Many Shia have never practised mut‘a and dislike the idea. Say what is true about the teaching without suggesting anything about your friend.',
+        'God’s pattern is different. “For this reason a man will leave his father and mother and be united to his wife, and they will become one flesh” (Genesis 2:24). Jesus added, “Therefore what God has joined together, let man not separate” (Matthew 19:6). “Marriage should be honored by all and the marriage bed kept undefiled” (Hebrews 13:4). Many Shia have never practiced mut‘a and dislike the idea. Say what is true about the teaching without suggesting anything about your friend.',
       ],
       references: ['Quran 4:24', 'Sahih Muslim 1405', 'Sahih Muslim 1406', 'Sahih Muslim 1407', 'Sahih al-Bukhari 5115', 'Sahih Muslim 1217', 'Sahih Muslim 1249', 'Genesis 2:24', 'Matthew 19:4-6', 'Hebrews 13:4'],
     },
@@ -88,7 +88,7 @@ export const shiaSources: Topic = {
   objections: [
     {
       id: 'shs-1',
-      objection: 'The Quran never depended on Abu Bakr or Uthman. It was written down and arranged in the Prophet’s own lifetime and memorised by thousands. Ayatollah al-Khoei showed that the stories of a later collection contradict one another and cannot be true.',
+      objection: 'The Quran never depended on Abu Bakr or Uthman. It was written down and arranged in the Prophet’s own lifetime and memorized by thousands. Ayatollah al-Khoei showed that the stories of a later collection contradict one another and cannot be true.',
       response:
         'I have read al-Khoei’s argument, and it is a serious one. He does reject the Sunni reports of a collection under the caliphs. But notice what he puts in their place: unbroken transmission by the whole Muslim community. That community is the companions and their pupils. On your account the same people heard the Prophet appoint Ali before thousands and, almost to a man, let it go within three months. If the testimony of the many failed over Ghadir, why is it beyond question over the Book?',
       keyPoints: ['Al-Khoei rejects the collection reports and appeals to mass transmission.', 'The mass transmitters were the companions.', 'The same crowd is trusted for the Book and blamed over Ali.'],
@@ -148,7 +148,7 @@ export const shiaSources: Topic = {
         },
         {
           reply: 'Ali accepted this text, and that is enough for me. I do not need al-Kafi to tell me. All Muslims know it.',
-          answer: 'How do all Muslims know it? Through reports handed down by the companions and those who followed them. That is the Sunni stream of knowledge, and it is the stream you set aside when it tells you that Ali honoured Abu Bakr and Umar. I am only asking for one standard. If common report among Muslims is good enough to tell you what Ali thought of the Quran, on what ground is it worthless when it tells you what he thought of the caliphs?',
+          answer: 'How do all Muslims know it? Through reports handed down by the companions and those who followed them. That is the Sunni stream of knowledge, and it is the stream you set aside when it tells you that Ali honored Abu Bakr and Umar. I am only asking for one standard. If common report among Muslims is good enough to tell you what Ali thought of the Quran, on what ground is it worthless when it tells you what he thought of the caliphs?',
           followUps: [
             {
               reply: 'Because the rulers had every reason to invent praise of themselves, and no reason to invent Ali’s approval of the Quran.',
@@ -171,7 +171,7 @@ export const shiaSources: Topic = {
           answer: 'They did, and it is to their credit. But he was no outsider. He was a leading hadith scholar, and what he did was collect what the old books already contained. Amir-Moezzi, who has studied the earliest Shia writings closely, concludes that virtually all of those that survive from before the middle of the tenth century speak, directly or indirectly, of the official text as falsified. If he is right, the question is why so many early Shia transmitters thought so, and what changed.',
           followUps: [
             {
-              reply: 'Western orientalists always say such things. Modarressi has shown that the men who first criticised Uthman’s text are men the Sunnis honour, and Ayatollah Ma‘rifat has shown that most of al-Nuri’s reports come from worthless books.',
+              reply: 'Western orientalists always say such things. Modarressi has shown that the men who first criticized Uthman’s text are men the Sunnis honor, and Ayatollah Ma‘rifat has shown that most of al-Nuri’s reports come from worthless books.',
               answer: 'Both of them do argue so, and I am glad you know their work. I am not asking you to take any Western scholar’s word. Open al-Kafi. In the text al-Majlisi commented on, it reports that the Quran Gabriel brought had seventeen thousand verses, where today’s has a little over six thousand, and he graded the chain reliable. If you answer that another old copy reads seven thousand, set that report aside and take the others, for al-Khoei himself grants that so many reports cannot all be false and that some have sound chains. They are there, in your chief books, by your own rules.',
               followUps: [
                 {
@@ -198,7 +198,7 @@ export const shiaSources: Topic = {
       id: 'shs-4',
       objection: 'Taqiyya only means that a believer may hide his faith to save his life. The Quran allows it, and Sunnis accept it too. Your people use the word to call us liars. Did Christians never hide from their persecutors?',
       response:
-        'You have described it accurately, and I am sorry for the way the word has been thrown at Shia people. I will not use it so. I have no reason to think you are anything but honest with me. And yes, Christians have hidden from persecutors. My question is a different one. It is about your sources and not about you. Al-Kafi reports an Imam giving three different answers to the same question, so that his followers would not be recognised by their agreement. If the Imams sometimes spoke out of caution, how do your scholars now know which of their sayings gave their true view?',
+        'You have described it accurately, and I am sorry for the way the word has been thrown at Shia people. I will not use it so. I have no reason to think you are anything but honest with me. And yes, Christians have hidden from persecutors. My question is a different one. It is about your sources and not about you. Al-Kafi reports an Imam giving three different answers to the same question, so that his followers would not be recognized by their agreement. If the Imams sometimes spoke out of caution, how do your scholars now know which of their sayings gave their true view?',
       keyPoints: ['State taqiyya accurately, and never use it as an accusation.', 'It is concealment under threat, grounded in Quran 3:28 and 16:106.', 'The real question is what it does to the reliability of reports from the Imams.'],
       references: ['Quran 3:28', 'Quran 16:106', 'John 18:20', 'Matthew 10:32-33', 'Mark 14:66-72', 'Acts 4:19-20'],
       followUps: [
@@ -212,7 +212,7 @@ export const shiaSources: Topic = {
               followUps: [
                 {
                   reply: 'Your Peter denied Christ three times to save himself. That is taqiyya.',
-                  answer: 'He did (Mark 14:66-72). And the Gospels call it what it was. Jesus had said, “whoever denies Me before men, I will also deny him before My Father in heaven” (Matthew 10:33), and when Peter saw what he had done he went out and wept bitterly. Nobody in the New Testament calls his denial a virtue or a part of religion. He was forgiven and restored, and afterwards he confessed Christ openly before the same rulers (Acts 4:19-20). For us denial is a fall to be repented of.',
+                  answer: 'He did (Mark 14:66-72). And the Gospels call it what it was. Jesus had said, “whoever denies Me before men, I will also deny him before My Father in heaven” (Matthew 10:33), and when Peter saw what he had done he went out and wept bitterly. Nobody in the New Testament calls his denial a virtue or a part of religion. He was forgiven and restored, and afterward he confessed Christ openly before the same rulers (Acts 4:19-20). For us denial is a fall to be repented of.',
                 },
               ],
             },
@@ -232,7 +232,7 @@ export const shiaSources: Topic = {
     },
     {
       id: 'shs-5',
-      objection: 'Mut‘a is in the Quran (4:24), and the Prophet permitted it. Sunni books themselves say the companions practised it until Umar forbade it on his own authority. It is a lawful contract with a payment and a waiting period, and the child is legitimate. It keeps people from fornication. In the West men take girlfriends and lovers with no contract at all.',
+      objection: 'Mut‘a is in the Quran (4:24), and the Prophet permitted it. Sunni books themselves say the companions practiced it until Umar forbade it on his own authority. It is a lawful contract with a payment and a waiting period, and the child is legitimate. It keeps people from fornication. In the West men take girlfriends and lovers with no contract at all.',
       response:
         'You are right about several things. Sunni books do say Muhammad permitted it, and they do record Umar forbidding it and threatening to stone for it (Sahih Muslim 1405, 1249, 1217). And much that passes for normal in the West is sin, which the Bible condemns as plainly as you do. I am not defending it. But look at the thing itself. A man pays a woman an agreed sum for a fixed time. By Ayatollah Sistani’s rulings he owes her no maintenance, even if she becomes pregnant, and she does not inherit from him. When the time is up it ends without a divorce. Take away the name, and it looks very like what we call prostitution: a payment, a fixed time and a parting.',
       keyPoints: ['Concede what is true: Sunni books say Muhammad allowed it.', 'Do not defend Western immorality.', 'A paid union with its end fixed in advance is not marriage as God made it.'],
@@ -255,7 +255,7 @@ export const shiaSources: Topic = {
           ],
         },
         {
-          reply: 'Most Shia never practise it. It is a permission for cases of need, such as a traveller far from home.',
+          reply: 'Most Shia never practice it. It is a permission for cases of need, such as a traveler far from home.',
           answer: 'I believe you, and I am not suggesting that you or your family do. Many Shia find the idea distasteful, and that instinct is sound. Follow it through. If your conscience tells you this is beneath a believing man and unfair to a woman, your conscience is judging something your law permits. I think your conscience is right, and that it is hearing the God who made marriage.',
           followUps: [
             {
@@ -314,11 +314,11 @@ export const shiaSources: Topic = {
         'As the best generation, every one of them a trustworthy witness',
       ],
       answer: 0,
-      explanation: 'The Shia honour companions who stood by Ali, such as Salman, Abu Dharr and al-Miqdad, and hold that most of the leading companions wronged him.',
+      explanation: 'The Shia honor companions who stood by Ali, such as Salman, Abu Dharr and al-Miqdad, and hold that most of the leading companions wronged him.',
     },
     {
       id: 'shs-q2',
-      question: 'According to the Sunni reports, who collected and standardised the Quran?',
+      question: 'According to the Sunni reports, who collected and standardized the Quran?',
       options: [
         'Zaid bin Thabit, alone, long after Uthman',
         'Abu Bakr, at Umar’s urging, and later Uthman',
@@ -430,7 +430,7 @@ export const shiaSources: Topic = {
       id: 'shs-q12',
       question: 'Why must you never suggest that a Shia friend is lying to you because of taqiyya?',
       options: [
-        'Only Sunnis practise taqiyya, so a Shia friend has no use for it',
+        'Only Sunnis practice taqiyya, so a Shia friend has no use for it',
         'It is unjust, since you cannot know it and he is under no threat from you',
         'The Bible commends taqiyya, so a Christian has no ground to object',
         'Taqiyya is not a real teaching, so the charge could never be true',
@@ -507,7 +507,7 @@ export const shiaSources: Topic = {
     },
     {
       id: 'shs-q19',
-      question: 'Which companions do the Shia honour for standing by Ali?',
+      question: 'Which companions do the Shia honor for standing by Ali?',
       options: [
         'Abu Bakr, Umar, Uthman and Zaid bin Thabit',
         'Ibn Babawayh, al-Tusi, al-Tabrisi and al-Khoei',
@@ -515,7 +515,7 @@ export const shiaSources: Topic = {
         'Salman the Persian, Abu Dharr, al-Miqdad and Ammar',
       ],
       answer: 3,
-      explanation: 'The Shia honour those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. The other names are later Shia scholars, or the three caliphs and Zaid bin Thabit, who collected the Quran for Abu Bakr.',
+      explanation: 'The Shia honor those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. The other names are later Shia scholars, or the three caliphs and Zaid bin Thabit, who collected the Quran for Abu Bakr.',
     },
     {
       id: 'shs-q20',
@@ -527,7 +527,7 @@ export const shiaSources: Topic = {
         'She is to him as Aaron was to Moses, but not a prophet',
       ],
       answer: 1,
-      explanation: 'The same book that records Fatima’s anger at Abu Bakr has Muhammad say, “Fatima is a part of me, and he who makes her angry, makes me angry”. Shia teachers put the two side by side.',
+      explanation: 'The same book that records Fatima’s anger at Abu Bakr has Muhammad say, “Fatima is a part of me, and he who makes her angry, makes me angry.” Shia teachers put the two side by side.',
     },
     {
       id: 'shs-q21',
@@ -548,7 +548,7 @@ export const shiaSources: Topic = {
         'Assume he holds that Sunnis are not really Muslims at all',
         'Assume the harshest view, since al-Kafi contains it',
         'Ask him, since many Shia would never curse a companion',
-        'Avoid the subject, since it always gives offence',
+        'Avoid the subject, since it always gives offense',
       ],
       answer: 2,
       explanation: 'Twelver law treats Sunnis as Muslims, and many Shia would never curse a companion. Do not assume your friend holds the harshest view. Ask him.',
@@ -582,12 +582,12 @@ export const shiaSources: Topic = {
       question: 'If the companions were faithful enough to be trusted with the Quran, what follows by the lesson’s argument?',
       options: [
         'Their trustworthiness makes the Imams unnecessary',
-        'Their failure to recognise Ali’s appointment weighs against it',
+        'Their failure to recognize Ali’s appointment weighs against it',
         'Their faithfulness shows Ali was appointed at Ghadir',
         'Their rejection of Ali shows that they must also have altered the Quran',
       ],
       answer: 1,
-      explanation: 'If they were faithful enough to be trusted with the Book, their near-unanimous failure to recognise any appointment of Ali is weighty evidence that none was made.',
+      explanation: 'If they were faithful enough to be trusted with the Book, their near-unanimous failure to recognize any appointment of Ali is weighty evidence that none was made.',
     },
     {
       id: 'shs-q26',
@@ -678,12 +678,12 @@ export const shiaSources: Topic = {
       question: 'What has Hossein Modarressi shown, according to the lesson?',
       options: [
         'Fasl al-Khitab drew its reports from Sunni books alone',
-        'Early figures whom Sunnis honour also criticised Uthman’s text',
+        'Early figures whom Sunnis honor also criticized Uthman’s text',
         'The Book of Fatima was an early second copy of the Quran',
         'Almost all early Twelver works call the official text falsified',
       ],
       answer: 1,
-      explanation: 'Modarressi has shown that early figures whom Sunnis honour also criticised Uthman’s text. The claim about early Twelver works is Amir-Moezzi’s.',
+      explanation: 'Modarressi has shown that early figures whom Sunnis honor also criticized Uthman’s text. The claim about early Twelver works is Amir-Moezzi’s.',
     },
     {
       id: 'shs-q34',
@@ -871,17 +871,17 @@ export const shiaSources: Topic = {
       options: [
         'Umar allowed it, and only later caliphs went on to forbid it',
         'The Prophet forbade it at Khaybar, as Ali himself reported',
-        'They practised it in the Prophet’s lifetime, and then Umar forbade it',
-        'No companion ever practised it while the Prophet was alive',
+        'They practiced it in the Prophet’s lifetime, and then Umar forbade it',
+        'No companion ever practiced it while the Prophet was alive',
       ],
       answer: 2,
-      explanation: 'Jabir says they practised it in the Prophet’s lifetime and that Umar then forbade it, which gives the Shia some support. The Khaybar report is on Ali’s word.',
+      explanation: 'Jabir says they practiced it in the Prophet’s lifetime and that Umar then forbade it, which gives the Shia some support. The Khaybar report is on Ali’s word.',
     },
     {
       id: 'shs-q50',
       question: 'Why does the lesson say the moral problem of mut‘a is not the Shia’s alone?',
       options: [
-        'Both traditions still practise it widely today',
+        'Both traditions still practice it widely today',
         'Sunni books say that Umar commanded it',
         'Both read Quran 4:24 as about ordinary marriage',
         'Both traditions agree that Muhammad allowed it',
@@ -893,13 +893,13 @@ export const shiaSources: Topic = {
       id: 'shs-q51',
       question: 'How should you speak of mut‘a with a Shia friend?',
       options: [
-        'Ask him plainly whether he or anyone in his family has practised it',
+        'Ask him plainly whether he or anyone in his family has practiced it',
         'Defend Western dating as the better and freer way',
         'Say what is true of the teaching, suggesting nothing about him',
         'Avoid it, since the teaching is only a Sunni accusation',
       ],
       answer: 2,
-      explanation: 'Many Shia have never practised mut‘a and dislike the idea. Say what is true about the teaching without suggesting anything about your friend.',
+      explanation: 'Many Shia have never practiced mut‘a and dislike the idea. Say what is true about the teaching without suggesting anything about your friend.',
     },
     {
       id: 'shs-q52',
@@ -907,7 +907,7 @@ export const shiaSources: Topic = {
       options: [
         'The companions did in fact change the text of the Quran',
         'Memory is always less reliable than a written chain',
-        'Few Muslims of that time could memorise so long a text',
+        'Few Muslims of that time could memorize so long a text',
         'Many had heard the words at Ghadir too, yet those were set aside',
       ],
       answer: 3,
@@ -1019,7 +1019,7 @@ export const shiaSources: Topic = {
         'The Bible holds Solomon up as the pattern for us to copy',
       ],
       answer: 0,
-      explanation: 'The Bible records Solomon’s wives and that “his wives turned his heart away”. It never holds him up as the pattern; Jesus pointed back to creation.',
+      explanation: 'The Bible records Solomon’s wives and that “his wives turned his heart away.” It never holds him up as the pattern; Jesus pointed back to creation.',
     },
     {
       id: 'shs-q62',
@@ -1049,7 +1049,7 @@ export const shiaSources: Topic = {
   furtherReading: [
     'Abu al-Qasim al-Khoei, The Prolegomena to the Qur’an, translated by Abdulaziz Sachedina (Oxford University Press, 1998)',
     'Mohammad Ali Amir-Moezzi, The Silent Qur’an and the Speaking Qur’an (Columbia University Press, 2016)',
-    'Hossein Modarressi, “Early Debates on the Integrity of the Qur’an: A Brief Survey”, Studia Islamica 77 (1993)',
+    'Hossein Modarressi, “Early Debates on the Integrity of the Qur’an: A Brief Survey,” Studia Islamica 77 (1993)',
     'Moojan Momen, An Introduction to Shi‘i Islam (Yale University Press, 1985)',
   ],
 };

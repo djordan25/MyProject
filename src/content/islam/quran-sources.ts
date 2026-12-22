@@ -12,7 +12,7 @@ export const quranSources: Topic = {
       body: [
         'If the Quran came directly from God, its stories about earlier prophets should match what actually happened — and we would not expect them to echo the folklore circulating in seventh-century Arabia.',
         'Instead, a striking number of Quranic stories appear first in non-biblical writings: later Christian legends (the “infancy gospels” and others) and Jewish commentary. These works were written long after the events, and Christians never accepted them as Scripture.',
-        'Note on sources: the references below cite only the Quran, the Bible and Sahih hadith. The apocryphal works are named so you can recognise them; they are not quoted as authorities.',
+        'Note on sources: the references below cite only the Quran, the Bible and Sahih hadith. The apocryphal works are named so you can recognize them; they are not quoted as authorities.',
       ],
     },
     {
@@ -20,7 +20,7 @@ export const quranSources: Topic = {
       keyLine: 'The Quran’s story of Jesus and the clay birds comes from a second-century legend and is not in the four Gospels.',
       body: [
         'The Quran says Jesus made birds from clay and breathed into them, and they became birds (Quran 3:49; 5:110).',
-        'This story is not in the four Gospels. It comes from the Infancy Gospel of Thomas, a second-century collection of legends about Jesus as a boy. (This is a different work from the “Gospel of Thomas”, a collection of sayings.) In that legend, the five-year-old Jesus shapes twelve sparrows from clay on the Sabbath and claps his hands to make them fly.',
+        'This story is not in the four Gospels. It comes from the Infancy Gospel of Thomas, a second-century collection of legends about Jesus as a boy. (This is a different work from the “Gospel of Thomas,” a collection of sayings.) In that legend, the five-year-old Jesus shapes twelve sparrows from clay on the Sabbath and claps his hands to make them fly.',
         'John’s Gospel says Jesus’ first sign was at Cana, as an adult (John 2:11).',
       ],
       references: ['Quran 3:49', 'Quran 5:110', 'John 2:11'],
@@ -78,7 +78,7 @@ export const quranSources: Topic = {
       heading: 'What about the Gospel of Barnabas?',
       keyLine: 'The Gospel of Barnabas is a much later forgery, and it contradicts the Quran by having Jesus deny being the Messiah.',
       body: [
-        'Muslims sometimes cite the “Gospel of Barnabas”, in which Jesus denies being the Messiah and foretells Muhammad. Be clear: this is not a source the Quran borrowed from — it is a much later forgery.',
+        'Muslims sometimes cite the “Gospel of Barnabas,” in which Jesus denies being the Messiah and foretells Muhammad. Be clear: this is not a source the Quran borrowed from — it is a much later forgery.',
         'Its only manuscripts date from the late 1500s (Italian) and an 18th-century Spanish copy, it contains medieval European details, and it contradicts the Quran itself: it has Jesus deny being the Messiah, while the Quran calls Jesus the Messiah (Quran 3:45). No early Christian or Muslim writer quotes it.',
         'Ask: if a Muslim rejects the four first-century Gospels as unreliable, why trust a document that surfaced over a thousand years later?',
       ],
@@ -141,7 +141,7 @@ export const quranSources: Topic = {
               followUps: [
                 {
                   reply: 'Waraqa died a few days after the first revelation. The same hadith says so. He cannot be the source of twenty-three years of Quran.',
-                  answer: 'Agreed, and I am not saying he was. Waraqa shows that Christian teaching was present in Muhammad’s own family circle before any revelation came. The stories about Jesus and Mary did not need twenty-three years of tutoring. They needed a man who listened, in a place where Jews and Christians talked. The early biographies also have him travelling to Syria with trading caravans before his call.',
+                  answer: 'Agreed, and I am not saying he was. Waraqa shows that Christian teaching was present in Muhammad’s own family circle before any revelation came. The stories about Jesus and Mary did not need twenty-three years of tutoring. They needed a man who listened, in a place where Jews and Christians talked. The early biographies also have him traveling to Syria with trading caravans before his call.',
                   followUps: [
                     {
                       reply: 'If any man had been feeding him stories, the Quraysh would have produced that man and finished him. They never could.',
@@ -216,7 +216,7 @@ export const quranSources: Topic = {
         'The Life of Adam and Eve',
       ],
       answer: 1,
-      explanation: 'A second-century legend — different from the sayings “Gospel of Thomas”.',
+      explanation: 'A second-century legend — different from the sayings “Gospel of Thomas.”',
     },
     {
       id: 'qs-q2',
@@ -457,13 +457,13 @@ export const quranSources: Topic = {
       id: 'qs-q22',
       question: 'Why does the lesson name the apocryphal works at all?',
       options: [
-        'So you can recognise them, not as authorities',
+        'So you can recognize them, not as authorities',
         'Because they are reliable records of Jesus',
         'Because the Quran names them as its sources',
         'Because the church once counted them as Scripture',
       ],
       answer: 0,
-      explanation: 'The lesson cites only the Quran, the Bible and Sahih hadith; the apocryphal works are named so you can recognise them.',
+      explanation: 'The lesson cites only the Quran, the Bible and Sahih hadith; the apocryphal works are named so you can recognize them.',
     },
     {
       id: 'qs-q23',
@@ -751,7 +751,7 @@ export const quranSources: Topic = {
         'To test them against the Torah first',
       ],
       answer: 2,
-      explanation: 'He encouraged his followers to “tell others the stories of Bani Israel… for it is not sinful to do so”.',
+      explanation: 'He encouraged his followers to “tell others the stories of Bani Israel… for it is not sinful to do so.”',
     },
     {
       id: 'qs-q47',

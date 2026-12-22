@@ -19,9 +19,9 @@ export const shiaImamate: Topic = {
       heading: 'Ghadir Khumm',
       keyLine: 'At Ghadir Khumm Muhammad is reported to have called Ali mawla, which Sunnis read as friend and the Shia as master.',
       body: [
-        'In March 632, on the way back from his last pilgrimage and less than three months before his death, Muhammad halted the caravan at a pool called Ghadir Khumm, between Mecca and Medina. Sahih Muslim records that he preached there and said, “I am leaving among you two weighty things: the one being the Book of Allah in which there is right guidance and light”, and that the second was the members of his household (Sahih Muslim 2408). Shia Muslims call this the saying of the two weighty things. The form their teachers quote most often adds that those who hold fast to both will never go astray. Al-Khoei cites the saying from other Sunni collections as well, among them those of al-Tirmidhi and Ahmad ibn Hanbal.',
+        'In March 632, on the way back from his last pilgrimage and less than three months before his death, Muhammad halted the caravan at a pool called Ghadir Khumm, between Mecca and Medina. Sahih Muslim records that he preached there and said, “I am leaving among you two weighty things: the one being the Book of Allah in which there is right guidance and light,” and that the second was the members of his household (Sahih Muslim 2408). Shia Muslims call this the saying of the two weighty things. The form their teachers quote most often adds that those who hold fast to both will never go astray. Al-Khoei cites the saying from other Sunni collections as well, among them those of al-Tirmidhi and Ahmad ibn Hanbal.',
         'Other Sunni collections record what he said about Ali that day. In the fuller versions he first asked the people whether he was not closer to the believers than their own selves. Then he said that whoever had him as mawla had Ali as mawla, and he prayed, “O Allah, take as friends those who take him as a friend, and take as enemies those who take him as an enemy” (Musnad Ahmad 950; see 961). The editors grade these two reports sound or good because other chains support them. In another collection a report graded sound has a companion quote him as saying, “If I am a person’s close friend, ‘Ali is also his close friend” (Sunan Ibn Majah 121).',
-        'Everything turns on the word mawla. It can mean master, patron, protector, ally or friend. The English translations in the popups choose “friend”, which is the Sunni reading: Muhammad was defending Ali against men who had complained about him on an expedition to Yemen (Sahih al-Bukhari 4350 records one such complaint). The Shia read “master”. They ask why a prophet near death would stop a caravan in the heat, and remind the crowd of his own authority over them, merely to say that Ali was his friend. Shia Muslims keep the day as a festival.',
+        'Everything turns on the word mawla. It can mean master, patron, protector, ally or friend. The English translations in the popups choose “friend,” which is the Sunni reading: Muhammad was defending Ali against men who had complained about him on an expedition to Yemen (Sahih al-Bukhari 4350 records one such complaint). The Shia read “master.” They ask why a prophet near death would stop a caravan in the heat, and remind the crowd of his own authority over them, merely to say that Ali was his friend. Shia Muslims keep the day as a festival.',
         'Shia teachers add two verses of the Quran. They say that “O Messenger, announce that which has been revealed to you from your Lord, and if you do not, then you have not conveyed His message” (Quran 5:67) was the command to proclaim Ali, and that “This day I have perfected for you your religion” (Quran 5:3) came down when he had done so. Neither verse names Ali or Ghadir. A Sunni report places the second verse at Arafat, days earlier (Sahih al-Bukhari 45).',
       ],
       references: ['Sahih Muslim 2408', 'Musnad Ahmad 950', 'Musnad Ahmad 961', 'Sunan Ibn Majah 121', 'Sahih al-Bukhari 4350', 'Quran 5:67', 'Quran 5:3', 'Sahih al-Bukhari 45'],
@@ -31,9 +31,9 @@ export const shiaImamate: Topic = {
       keyLine: 'Shia teachers find further support for Ali in sayings recorded in Sunni books and in several verses of the Quran.',
       body: [
         'Aaron and Moses. When Muhammad left Ali in charge of Medina during the Tabuk campaign, he said to him, “Will you not be pleased that you will be to me like Aaron to Moses? But there will be no prophet after me” (Sahih al-Bukhari 4416; see Sahih Muslim 2404). In the Quran Aaron is Moses’ helper from his own family, who takes his place among the people when Moses is away (Quran 20:29-32; 7:142). The Shia conclude that Ali holds every rank Aaron held except prophethood.',
-        'The pen and paper. Four days before he died, on a Thursday, Muhammad asked for writing materials: “Bring for me (writing) paper and I will write for you a statement after which you will not go astray.” Umar answered that the Prophet was very ill, and said, “we have got Allah’s Book with us and that is sufficient for us” (Sahih al-Bukhari 114). The companions quarrelled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it: “Thursday! What (great thing) took place on Thursday!” (Sahih al-Bukhari 3053). In another version some of those present asked whether the Prophet was delirious (Sahih al-Bukhari 4431). The Shia believe the document would have named Ali, and that Umar knew it.',
-        'The twelve. Bukhari reports Muhammad saying, “There will be twelve Muslim rulers”, all of them from his tribe of Quraysh, and Sahih Muslim has “twelve Caliphs” (Sahih al-Bukhari 7222; Sahih Muslim 1821). Twelvers say that only their twelve Imams fit the number, and they point out that Sunni scholars have never agreed on a list of their own.',
-        'The verses. Besides those already mentioned, the Shia appeal to Quran 5:55, which they say came down when Ali gave his ring to a beggar while bowing in prayer; to Quran 33:33, on the purifying of the people of the household; to Quran 4:59, “obey Allah and obey the Messenger and those in authority among you”, arguing that God would only command unqualified obedience to men who cannot err; and to Quran 2:124, where God makes Abraham a leader (imam) and says that his covenant does not reach wrongdoers.',
+        'The pen and paper. Four days before he died, on a Thursday, Muhammad asked for writing materials: “Bring for me (writing) paper and I will write for you a statement after which you will not go astray.” Umar answered that the Prophet was very ill, and said, “we have got Allah’s Book with us and that is sufficient for us” (Sahih al-Bukhari 114). The companions quarreled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it: “Thursday! What (great thing) took place on Thursday!” (Sahih al-Bukhari 3053). In another version some of those present asked whether the Prophet was delirious (Sahih al-Bukhari 4431). The Shia believe the document would have named Ali, and that Umar knew it.',
+        'The twelve. Bukhari reports Muhammad saying, “There will be twelve Muslim rulers,” all of them from his tribe of Quraysh, and Sahih Muslim has “twelve Caliphs” (Sahih al-Bukhari 7222; Sahih Muslim 1821). Twelvers say that only their twelve Imams fit the number, and they point out that Sunni scholars have never agreed on a list of their own.',
+        'The verses. Besides those already mentioned, the Shia appeal to Quran 5:55, which they say came down when Ali gave his ring to a beggar while bowing in prayer; to Quran 33:33, on the purifying of the people of the household; to Quran 4:59, “obey Allah and obey the Messenger and those in authority among you,” arguing that God would only command unqualified obedience to men who cannot err; and to Quran 2:124, where God makes Abraham a leader (imam) and says that his covenant does not reach wrongdoers.',
       ],
       references: ['Sahih al-Bukhari 4416', 'Sahih Muslim 2404', 'Quran 20:29-32', 'Quran 7:142', 'Sahih al-Bukhari 114', 'Sahih al-Bukhari 3053', 'Sahih al-Bukhari 4431', 'Sahih al-Bukhari 4432', 'Sahih al-Bukhari 7222', 'Sahih Muslim 1821', 'Quran 5:55', 'Quran 33:33', 'Quran 4:59', 'Quran 2:124'],
     },
@@ -43,7 +43,7 @@ export const shiaImamate: Topic = {
       body: [
         'Grant that this is a serious case. Sunni books do record these sayings, and they also record that Ali withheld his allegiance from Abu Bakr for six months (Sahih al-Bukhari 4240). Something went wrong at Muhammad’s death. Now ask four questions. The first is about the Quran.',
         'The Quran describes itself as “the Book explained in detail” (Quran 6:114) and as “clarification for all things” (Quran 16:89). Twelvers hold that the Imamate is a root of religion. Yet the Quran never names Ali, never mentions twelve Imams, and never says that after Muhammad there will be a line of sinless guides. It names Muhammad’s adopted son Zayd to settle a point about marriage (Quran 33:37). It names his uncle Abu Lahab to curse him (Quran 111:1). On the matter said to decide whether the community is rightly guided, it is silent.',
-        'Each verse the Shia quote needs a report from outside the Quran to tell you that it means Ali. Quran 5:55 speaks in the plural, of believers who pray and give alms. Quran 33:33 stands in a passage addressed to the Prophet’s wives (Quran 33:28-34). The Shia answer that for that one sentence the Arabic changes from the feminine to the masculine plural, and that Muhammad recited it over Ali, Fatima and their sons (Sahih Muslim 2424). Sunni commentators reply that the masculine is normal for a household of men and women. The verse itself does not settle who is meant. Quran 4:59 goes on to say that disputes are to be referred “to Allah and the Messenger”, not to those in authority. So the case rests in the end on hadith, and the hadith are exactly what Sunni and Shia dispute.',
+        'Each verse the Shia quote needs a report from outside the Quran to tell you that it means Ali. Quran 5:55 speaks in the plural, of believers who pray and give alms. Quran 33:33 stands in a passage addressed to the Prophet’s wives (Quran 33:28-34). The Shia answer that for that one sentence the Arabic changes from the feminine to the masculine plural, and that Muhammad recited it over Ali, Fatima and their sons (Sahih Muslim 2424). Sunni commentators reply that the masculine is normal for a household of men and women. The verse itself does not settle who is meant. Quran 4:59 goes on to say that disputes are to be referred “to Allah and the Messenger,” not to those in authority. So the case rests in the end on hadith, and the hadith are exactly what Sunni and Shia dispute.',
         'This is not a new or hostile question. Al-Kafi itself reports that a disciple told Ja‘far al-Sadiq people were asking why Ali and his family are not named in the Book of Allah. The answer attributed to the Imam is that the Quran commands prayer without giving the number of its units, which the Prophet explained. The modern Twelver authority al-Khoei cites that report as sound and concludes that Ali’s name was never in the Quran. The objections below test whether the answer holds.',
       ],
       references: ['Quran 6:114', 'Quran 16:89', 'Quran 33:37', 'Quran 111:1', 'Quran 5:55', 'Quran 33:28-34', 'Quran 4:59'],
@@ -108,7 +108,7 @@ export const shiaImamate: Topic = {
           answer: 'I have read them, and not one names Ali or speaks of Imams. Each needs a report from outside the Quran to tell you whom it means. Quran 5:55 speaks in the plural of believers who pray and give alms. Quran 33:33 sits in a passage addressed to the Prophet’s wives. Quran 5:67 does not say what the message was. Your case is finally a case from hadith, and the hadith are the very thing Sunni and Shia dispute.',
           followUps: [
             {
-              reply: 'Arabic uses the plural for one person as a mark of honour, and Sunni commentators themselves report that 5:55 came down when Ali gave his ring to a beggar while bowing.',
+              reply: 'Arabic uses the plural for one person as a mark of honor, and Sunni commentators themselves report that 5:55 came down when Ali gave his ring to a beggar while bowing.',
               answer: 'Some Sunni commentators report that story, and others, such as Ibn Kathir, reject the reading that the alms were given while bowing. Suppose the story is true. The verse still says only that your ally is Allah, his Messenger and the believers who pray and give alms. The verses on either side are about whom to take as allies: Jews and Christians, or fellow believers (Quran 5:51-57). To find a line of twelve sinless rulers there, you must bring it with you.',
             },
           ],
@@ -133,7 +133,7 @@ export const shiaImamate: Topic = {
               followUps: [
                 {
                   reply: 'That is shirk. Jesus was a servant and a messenger. The Imams are servants too, and we do not worship them.',
-                  answer: 'I know you do not worship them, and I would not accuse you of it. But then my question stands. A servant who is hidden cannot teach you, judge between your scholars or correct you, and you are left with fallible men. So everything turns on who Jesus is. His disciples met him risen from the dead and worshipped him, and he promised to be with them to the end of the age (Matthew 28:17-20). I would like to show you from the Gospels why I believe it.',
+                  answer: 'I know you do not worship them, and I would not accuse you of it. But then my question stands. A servant who is hidden cannot teach you, judge between your scholars or correct you, and you are left with fallible men. So everything turns on who Jesus is. His disciples met him risen from the dead and worshiped him, and he promised to be with them to the end of the age (Matthew 28:17-20). I would like to show you from the Gospels why I believe it.',
                 },
               ],
             },
@@ -169,7 +169,7 @@ export const shiaImamate: Topic = {
               followUps: [
                 {
                   reply: 'That promise of one who would come after Jesus is about the Prophet Muhammad.',
-                  answer: 'Read the whole promise. Jesus calls the one who is coming “the Spirit of truth. The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you” (John 14:17). He was to be with those very disciples for ever. A man born more than five centuries later, whom the world saw plainly, does not fit those words. I would gladly read John 14 to 16 with you.',
+                  answer: 'Read the whole promise. Jesus calls the one who is coming “the Spirit of truth. The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you” (John 14:17). He was to be with those very disciples forever. A man born more than five centuries later, whom the world saw plainly, does not fit those words. I would gladly read John 14 to 16 with you.',
                 },
               ],
             },
@@ -196,12 +196,12 @@ export const shiaImamate: Topic = {
       references: ['Musnad Ahmad 950', 'Sunan Ibn Majah 121', 'Quran 7:148-150', 'Exodus 32:1-4', 'Sahih al-Bukhari 4240'],
       followUps: [
         {
-          reply: 'It says that men love power and that the truth is always followed by few. Most of the Israelites worshipped the calf while Moses was on the mountain, and Aaron could not stop them.',
-          answer: 'That parallel is in the Quran and in the Torah, and it is a serious one (Quran 7:148-150; Exodus 32:1-4). But follow it through. Israel’s scripture was not left to the calf-worshippers to collect and edit. By the usual account the Quran was left to these men. Abu Bakr had it gathered, and Uthman fixed its text and burned the other copies. If they were the makers of the calf, you have received your Book from their hands.',
+          reply: 'It says that men love power and that the truth is always followed by few. Most of the Israelites worshiped the calf while Moses was on the mountain, and Aaron could not stop them.',
+          answer: 'That parallel is in the Quran and in the Torah, and it is a serious one (Quran 7:148-150; Exodus 32:1-4). But follow it through. Israel’s scripture was not left to the calf-worshipers to collect and edit. By the usual account the Quran was left to these men. Abu Bakr had it gathered, and Uthman fixed its text and burned the other copies. If they were the makers of the calf, you have received your Book from their hands.',
           followUps: [
             {
-              reply: 'The Quran did not depend on them. It was written and memorised in the Prophet’s lifetime, and Ali himself approved the text.',
-              answer: 'That is the usual Shia reply, and it deserves a careful hearing. For now, one question. If thousands of faithful memorisers could keep the Book safe against the wishes of the rulers, why could those same thousands not keep the Prophet’s public appointment of Ali? The same crowd is trusted in one case and blamed in the other.',
+              reply: 'The Quran did not depend on them. It was written and memorized in the Prophet’s lifetime, and Ali himself approved the text.',
+              answer: 'That is the usual Shia reply, and it deserves a careful hearing. For now, one question. If thousands of faithful memorizers could keep the Book safe against the wishes of the rulers, why could those same thousands not keep the Prophet’s public appointment of Ali? The same crowd is trusted in one case and blamed in the other.',
               followUps: [
                 {
                   reply: 'People had no worldly reason to change the Quran. They had every reason to seize the caliphate.',
@@ -213,7 +213,7 @@ export const shiaImamate: Topic = {
         },
         {
           reply: 'Ali kept silent for the sake of Islam’s unity. His patience does not cancel his right.',
-          answer: 'Perhaps so. I honour patience under wrong, and I am not Ali’s judge. But notice what the silence did. If the appointed, sinless guide lived under the rule of others for twenty-four years and gave them his pledge, ordinary Muslims of that time had no way to know that a root of their religion was being denied. A Sunni book says he gave that pledge after six months (Sahih al-Bukhari 4240), and some Shia reports say he was brought to it by force. Either way he gave it. A guide who must conceal his office cannot do what the office was for.',
+          answer: 'Perhaps so. I honor patience under wrong, and I am not Ali’s judge. But notice what the silence did. If the appointed, sinless guide lived under the rule of others for twenty-four years and gave them his pledge, ordinary Muslims of that time had no way to know that a root of their religion was being denied. A Sunni book says he gave that pledge after six months (Sahih al-Bukhari 4240), and some Shia reports say he was brought to it by force. Either way he gave it. A guide who must conceal his office cannot do what the office was for.',
           followUps: [
             {
               reply: 'He did protest. He withheld his allegiance, and in the sermon of Shaqshaqiyya he said the caliphate was his by right.',
@@ -246,7 +246,7 @@ export const shiaImamate: Topic = {
           answer: 'Genesis tells us who they are. Eight chapters later it lists the sons of Ishmael by name, from Nebaioth and Kedar to Kedemah, and calls them “twelve princes of their tribes” (Genesis 25:13-16). The promise was kept in Ishmael’s own sons. And the verse straight after the promise says where God’s covenant would run: “But I will establish My covenant with Isaac” (Genesis 17:21).',
           followUps: [
             {
-              reply: 'Those sons were a first fulfilment. A great nation and twelve rulers point further, to the Prophet and his family.',
+              reply: 'Those sons were a first fulfillment. A great nation and twelve rulers point further, to the Prophet and his family.',
               answer: 'Nothing in the text says so. If I may read a second meaning into any verse I please, I can prove anything, and you would not accept that method from me. The Torah’s own explanation of the twelve princes is a list of twelve names. I think we should let the book interpret itself.',
             },
           ],
@@ -313,14 +313,14 @@ export const shiaImamate: Topic = {
         'The word mawla can mean master or friend',
       ],
       answer: 3,
-      explanation: 'Sunnis take mawla as “friend” or “ally”. The Shia take it as “master”. The English in the popups follows the Sunni reading.',
+      explanation: 'Sunnis take mawla as “friend” or “ally.” The Shia take it as “master.” The English in the popups follows the Sunni reading.',
     },
     {
       id: 'shi-q3',
       question: 'In Sahih Muslim 2408, what are the “two weighty things” Muhammad said he was leaving?',
       options: [
         'The Book of Allah and the members of his household',
-        'The Book of Allah and the city of Medina for ever',
+        'The Book of Allah and the city of Medina forever',
         'The Book of Allah and the example of his companions',
         'His household and the line of the twelve Imams',
       ],
@@ -344,7 +344,7 @@ export const shiaImamate: Topic = {
       question: 'According to Sahih al-Bukhari 114, who answered Muhammad’s request for writing materials by saying that Allah’s Book was sufficient?',
       options: ['Ali', 'Umar', 'Abu Bakr', 'Ibn Abbas'],
       answer: 1,
-      explanation: 'The companions quarrelled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it.',
+      explanation: 'The companions quarreled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it.',
     },
     {
       id: 'shi-q6',
@@ -468,7 +468,7 @@ export const shiaImamate: Topic = {
         'Because his priesthood passed to the apostles when he died',
         'Because his office ended when he ascended to heaven',
         'Because the church elects a new leader in each generation',
-        'Because he lives for ever and holds a permanent priesthood',
+        'Because he lives forever and holds a permanent priesthood',
       ],
       answer: 3,
       explanation: 'The old priests were many because they died. Jesus “always lives to intercede” for those who come to God through him (Hebrews 7:25).',
@@ -915,7 +915,7 @@ export const shiaImamate: Topic = {
         'The scholars of each generation, with Christ as the cornerstone',
       ],
       answer: 0,
-      explanation: 'The church is “built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone”. A foundation is laid once.',
+      explanation: 'The church is “built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone.” A foundation is laid once.',
     },
     {
       id: 'shi-q54',
@@ -927,7 +927,7 @@ export const shiaImamate: Topic = {
         'John’s Gospel was only written down after Muhammad’s time',
       ],
       answer: 0,
-      explanation: 'Jesus said the world neither sees nor knows the Spirit, who would be with those very disciples for ever (John 14:17). A man born centuries later does not fit.',
+      explanation: 'Jesus said the world neither sees nor knows the Spirit, who would be with those very disciples forever (John 14:17). A man born centuries later does not fit.',
     },
     {
       id: 'shi-q55',
@@ -943,15 +943,15 @@ export const shiaImamate: Topic = {
     },
     {
       id: 'shi-q56',
-      question: 'A friend compares the companions to Israel worshipping the calf. What does the lesson point out?',
+      question: 'A friend compares the companions to Israel worshiping the calf. What does the lesson point out?',
       options: [
         'By the usual account those same men gathered and fixed the Quran',
         'The calf story is told in the Torah but not in the Quran',
-        'Aaron was able to stop the people worshipping the calf',
-        'Israel’s scripture was also collected by the calf-worshippers',
+        'Aaron was able to stop the people worshiping the calf',
+        'Israel’s scripture was also collected by the calf-worshipers',
       ],
       answer: 0,
-      explanation: 'Israel’s scripture was not left to the calf-worshippers. By the usual account the Quran was: Abu Bakr had it gathered, and Uthman fixed its text.',
+      explanation: 'Israel’s scripture was not left to the calf-worshipers. By the usual account the Quran was: Abu Bakr had it gathered, and Uthman fixed its text.',
     },
     {
       id: 'shi-q57',

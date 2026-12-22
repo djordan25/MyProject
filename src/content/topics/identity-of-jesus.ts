@@ -10,7 +10,7 @@ export const identityOfJesus: Topic = {
       heading: 'Jesus of history',
       keyLine: 'Virtually all historians, Christian or not, agree that Jesus existed and was crucified under Pontius Pilate.',
       body: [
-        'Virtually all historians — Christian or not — agree that Jesus of Nazareth existed, was baptised by John, gathered disciples, and was crucified under Pontius Pilate.',
+        'Virtually all historians — Christian or not — agree that Jesus of Nazareth existed, was baptized by John, gathered disciples, and was crucified under Pontius Pilate.',
         'Besides the New Testament, early non-Christian sources mention him: Tacitus (Annals 15.44), Josephus (Antiquities 18.63; 20.200), and Pliny the Younger (Letters 10.96). Josephus’ first passage shows signs of later Christian editing, but most scholars accept an authentic core that mentions Jesus’ execution under Pilate.',
       ],
     },
@@ -38,7 +38,7 @@ export const identityOfJesus: Topic = {
       ],
     },
     {
-      heading: 'The first Christians worshipped him',
+      heading: 'The first Christians worshiped him',
       keyLine: 'The idea that Jesus was made divine centuries later runs into the earliest Christian writings we have.',
       body: [
         'The idea that Jesus was made divine centuries later runs into the earliest Christian writings we have. Paul’s letters were written within about twenty to thirty years of the crucifixion, and they quote hymns and confessions that are older still.',
@@ -77,7 +77,7 @@ export const identityOfJesus: Topic = {
                   followUps: [
                     {
                       reply: 'Bart Ehrman argues that the first Christians thought of Jesus as a man whom God exalted at the resurrection. The belief that he existed before his birth came later.',
-                      answer: 'Ehrman argues that in How Jesus Became God (2014). But in the same book he grants that Paul already thought of Christ as a divine being who existed before becoming human, and Paul is our earliest source. Ehrman finds the older view in creeds Paul quotes, but even on his account no Christian writing survives from a stage when Jesus was thought to be only a man. Philippians 2:6-11 has him in the form of God before he took human likeness, and many scholars think Paul is there quoting a hymn older than the letter. Other historians, such as Larry Hurtado and Richard Bauckham, conclude from the same evidence that Jewish believers were worshipping Jesus alongside God within the first few years.',
+                      answer: 'Ehrman argues that in How Jesus Became God (2014). But in the same book he grants that Paul already thought of Christ as a divine being who existed before becoming human, and Paul is our earliest source. Ehrman finds the older view in creeds Paul quotes, but even on his account no Christian writing survives from a stage when Jesus was thought to be only a man. Philippians 2:6-11 has him in the form of God before he took human likeness, and many scholars think Paul is there quoting a hymn older than the letter. Other historians, such as Larry Hurtado and Richard Bauckham, conclude from the same evidence that Jewish believers were worshiping Jesus alongside God within the first few years.',
                     },
                   ],
                 },
@@ -87,7 +87,7 @@ export const identityOfJesus: Topic = {
         },
         {
           reply: 'He never once says the words “I am God.”',
-          answer: 'Not in those words, and there is a reason. Among first-century Jews “I am God” would have been heard as “I am the Father”, or as a claim to be a second god, and he meant neither. So he said it in ways his hearers could not miss: “before Abraham was born, I am!” (John 8:58), and “I and the Father are one” (John 10:30). Both times they picked up stones, and the second time they said why: “because You, who are a man, declare Yourself to be God” (John 10:33). And when Thomas said to him, “My Lord and my God!” (John 20:28), Jesus accepted it.',
+          answer: 'Not in those words, and there is a reason. Among first-century Jews “I am God” would have been heard as “I am the Father,” or as a claim to be a second god, and he meant neither. So he said it in ways his hearers could not miss: “before Abraham was born, I am!” (John 8:58), and “I and the Father are one” (John 10:30). Both times they picked up stones, and the second time they said why: “because You, who are a man, declare Yourself to be God” (John 10:33). And when Thomas said to him, “My Lord and my God!” (John 20:28), Jesus accepted it.',
         },
       ],
       objection: 'Jesus never actually claimed to be God — that was invented later.',
@@ -95,7 +95,7 @@ export const identityOfJesus: Topic = {
         'Even if you only look at the earliest material, Jesus does things only God can do: he forgives sins committed against other people, he claims authority to judge everyone, and he describes himself with the divine Son of Man imagery from Daniel 7. His opponents understood the claim — that’s why they charged him with blasphemy. And Paul, writing in the 50s AD, already quotes what many scholars take to be an older hymn, in which every knee bows to Jesus.',
       keyPoints: [
         'Implicit claims: forgiving sins, judging the world.',
-        'Explicit claims: “I am”, Son of Man (Mark 14:62).',
+        'Explicit claims: “I am,” Son of Man (Mark 14:62).',
         'Early high Christology in Paul (Philippians 2).',
       ],
     },
@@ -126,14 +126,14 @@ export const identityOfJesus: Topic = {
         },
         {
           reply: 'No writer of his own lifetime mentions him. If he had done all those things, someone would have noticed.',
-          answer: 'Very little writing of any kind survives from Palestine in the 30s. A travelling preacher in a minor province, who held no office and wrote nothing, was not the sort of person Roman authors recorded. What is unusual is how soon we do hear of him: letters from Paul within about twenty years, and four accounts of his life within living memory of him. Compare the emperor Tiberius, who ruled the whole empire at the time. The fullest accounts of his reign that we have, by Tacitus and Suetonius, were written some eighty years after his death.',
+          answer: 'Very little writing of any kind survives from Palestine in the 30s. A traveling preacher in a minor province, who held no office and wrote nothing, was not the sort of person Roman authors recorded. What is unusual is how soon we do hear of him: letters from Paul within about twenty years, and four accounts of his life within living memory of him. Compare the emperor Tiberius, who ruled the whole empire at the time. The fullest accounts of his reign that we have, by Tacitus and Suetonius, were written some eighty years after his death.',
         },
       ],
       objection: 'Jesus probably never even existed.',
       response:
-        'That view is rejected by nearly every historian in the field, including sceptics like Bart Ehrman, who wrote a book defending Jesus’ existence. We have multiple independent sources within decades of his life, plus Roman and Jewish writers who mention him. By the standards of ancient history, Jesus is very well attested.',
+        'That view is rejected by nearly every historian in the field, including skeptics like Bart Ehrman, who wrote a book defending Jesus’ existence. We have multiple independent sources within decades of his life, plus Roman and Jewish writers who mention him. By the standards of ancient history, Jesus is very well attested.',
       keyPoints: [
-        'Scholarly consensus, including sceptics.',
+        'Scholarly consensus, including skeptics.',
         'Multiple early independent sources.',
         'Non-Christian references: Tacitus, Josephus.',
       ],
@@ -159,7 +159,7 @@ export const identityOfJesus: Topic = {
         },
         {
           reply: 'I take his ethics, such as the Sermon on the Mount, and leave the theology.',
-          answer: 'The Sermon will not allow it. It ends with Jesus saying that on the last day many will call him “Lord, Lord”, and he will decide their fate: “I never knew you; depart from Me” (Matthew 7:22-24). The wise man, he says, is the one who builds on “these words of Mine”. All through it he sets his own word beside the law given through Moses: “You have heard that it was said to the ancients… But I tell you” (Matthew 5:21-22). The crowd noticed that he taught “as one who had authority” (Matthew 7:28-29). The ethics come with the claim attached.',
+          answer: 'The Sermon will not allow it. It ends with Jesus saying that on the last day many will call him “Lord, Lord,” and he will decide their fate: “I never knew you; depart from Me” (Matthew 7:22-24). The wise man, he says, is the one who builds on “these words of Mine.” All through it he sets his own word beside the law given through Moses: “You have heard that it was said to the ancients… But I tell you” (Matthew 5:21-22). The crowd noticed that he taught “as one who had authority” (Matthew 7:28-29). The ethics come with the claim attached.',
           followUps: [
             {
               reply: 'Then perhaps Matthew added those parts. Thomas Jefferson cut out the miracles and the claims and kept the teacher.',
@@ -187,15 +187,15 @@ export const identityOfJesus: Topic = {
       followUps: [
         {
           reply: 'Dying and rising gods were everywhere in the ancient world.',
-          answer: 'What you find are seasonal figures tied to the cycle of crops, set in a timeless past. That is very different from a man executed under a named governor and seen alive afterwards by named witnesses, many of whom could still be questioned (1 Corinthians 15:3-8).',
+          answer: 'What you find are seasonal figures tied to the cycle of crops, set in a timeless past. That is very different from a man executed under a named governor and seen alive afterward by named witnesses, many of whom could still be questioned (1 Corinthians 15:3-8).',
           followUps: [
             {
               reply: 'Osiris was killed and came back to life long before Jesus. And Justin Martyr admitted that Christians say nothing different from what pagans said about the sons of Zeus.',
               answer: 'In the Egyptian story Osiris is killed, his body is put back together by Isis, and he becomes ruler of the underworld. He reigns among the dead, which is the opposite of a resurrection. Justin did write that, in his First Apology around AD 155, but he was arguing before the emperor that Christians should not be punished for beliefs no stranger than tales the Romans tolerated. In the same work he insists that the pagan tales are imitations and that what is said of Jesus happened. He shows that Christians saw a surface likeness, not that they borrowed.',
               followUps: [
                 {
-                  reply: 'Christmas on 25 December, Easter eggs and the rest were taken from paganism. So borrowing did happen.',
-                  answer: 'Some later customs may well have been, and I have no interest in defending them. The New Testament gives no date for Jesus’ birth, and the earliest record of 25 December being kept as his birthday comes from Rome in the fourth century. Historians still debate whether that date was taken from a pagan festival. But customs added three hundred years later tell us nothing about where the first-century accounts of his life, death and resurrection came from. Those accounts are what the theory has to explain.',
+                  reply: 'Christmas on December 25, Easter eggs and the rest were taken from paganism. So borrowing did happen.',
+                  answer: 'Some later customs may well have been, and I have no interest in defending them. The New Testament gives no date for Jesus’ birth, and the earliest record of December 25 being kept as his birthday comes from Rome in the fourth century. Historians still debate whether that date was taken from a pagan festival. But customs added three hundred years later tell us nothing about where the first-century accounts of his life, death and resurrection came from. Those accounts are what the theory has to explain.',
                 },
               ],
             },
@@ -267,7 +267,7 @@ export const identityOfJesus: Topic = {
         'He says the temple is older than Abraham',
       ],
       answer: 1,
-      explanation: 'The hearers picked up stones to stone him, recognising a claim to the divine name.',
+      explanation: 'The hearers picked up stones to stone him, recognizing a claim to the divine name.',
     },
     {
       id: 'joj-q3',
@@ -321,7 +321,7 @@ export const identityOfJesus: Topic = {
       id: 'joj-q7',
       question: 'What did the Roman governor Pliny report about Christians around AD 112?',
       options: [
-        'That they honoured Christ as a wise teacher, but not as a god',
+        'That they honored Christ as a wise teacher, but not as a god',
         'That they denied that Jesus had ever lived in Judea',
         'That they met before dawn to sing a hymn to Christ as to a god',
         'That they met at night to plot against the emperor',
@@ -369,7 +369,7 @@ export const identityOfJesus: Topic = {
       id: 'joj-q11',
       question: 'Why is “a good moral teacher, but not God” not an option Jesus leaves open?',
       options: [
-        'His teaching centres on himself, so if his claims are false he is no good teacher',
+        'His teaching centers on himself, so if his claims are false he is no good teacher',
         'He taught nothing about morals, only about the end of the world',
         'Good teachers are always divine, so any good teacher must be God',
         'The church ruled at Nicaea that no one may call him merely a good teacher of ethics',
@@ -446,7 +446,7 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q18',
-      question: 'Arians appealed to the phrase “the firstborn over all creation”. How should “firstborn” there be understood?',
+      question: 'Arians appealed to the phrase “the firstborn over all creation.” How should “firstborn” there be understood?',
       options: [
         'As meaning the first and highest thing that God ever created',
         'As a title of rank, as when God calls David his firstborn',
@@ -485,12 +485,12 @@ export const identityOfJesus: Topic = {
       question: 'What do virtually all historians, Christian or not, agree about Jesus?',
       options: [
         'He existed, worked many miracles, and was seen alive by many after his death',
-        'He existed, but was never baptised by John or crucified',
-        'He existed, was baptised by John, gathered disciples and was crucified',
+        'He existed, but was never baptized by John or crucified',
+        'He existed, was baptized by John, gathered disciples and was crucified',
         'He is a figure found only in later Christian stories',
       ],
       answer: 2,
-      explanation: 'Virtually all historians agree that he existed, was baptised by John, gathered disciples, and was crucified under Pontius Pilate. The miracles are not part of that consensus.',
+      explanation: 'Virtually all historians agree that he existed, was baptized by John, gathered disciples, and was crucified under Pontius Pilate. The miracles are not part of that consensus.',
     },
     {
       id: 'joj-q22',
@@ -546,7 +546,7 @@ export const identityOfJesus: Topic = {
       options: [
         'His claim to be a prophet like Moses, sent to Israel',
         'His description of himself as the Son of Man coming on the clouds',
-        'His teaching on kindness and tolerance towards sinners',
+        'His teaching on kindness and tolerance toward sinners',
         'His refusal to pay the tax for the upkeep of the temple',
       ],
       answer: 1,
@@ -554,7 +554,7 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q27',
-      question: 'Which claim about the judgement does the lesson say Jesus made?',
+      question: 'Which claim about the judgment does the lesson say Jesus made?',
       options: [
         'That he would be judged with everyone else',
         'That Moses would judge the world',
@@ -628,8 +628,8 @@ export const identityOfJesus: Topic = {
       id: 'joj-q33',
       question: 'Why does the lesson stress that the first Christians were Jews?',
       options: [
-        'They already worshipped many gods',
-        'They saw no harm in worshipping men',
+        'They already worshiped many gods',
+        'They saw no harm in worshiping men',
         'They took Jesus to be only a prophet',
         'They were raised to worship one God only',
       ],
@@ -746,7 +746,7 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q43',
-      question: 'Which sceptical scholar wrote a book defending the existence of Jesus?',
+      question: 'Which skeptical scholar wrote a book defending the existence of Jesus?',
       options: [
         'Bart Ehrman',
         'Thomas Jefferson',
@@ -754,7 +754,7 @@ export const identityOfJesus: Topic = {
         'Justin Martyr',
       ],
       answer: 0,
-      explanation: 'The view that Jesus never existed is rejected by nearly every historian, including sceptics like Bart Ehrman.',
+      explanation: 'The view that Jesus never existed is rejected by nearly every historian, including skeptics like Bart Ehrman.',
     },
     {
       id: 'joj-q44',
@@ -770,7 +770,7 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q45',
-      question: 'To answer “no writer of his own lifetime mentions him”, what comparison does the lesson make?',
+      question: 'To answer “no writer of his own lifetime mentions him,” what comparison does the lesson make?',
       options: [
         'No ancient writer ever mentions Tiberius at all',
         'Tiberius’s fullest accounts came eighty years after his death',
@@ -854,10 +854,10 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q52',
-      question: 'A friend says Christmas on 25 December was taken from paganism, so borrowing did happen. Which reply follows the lesson?',
+      question: 'A friend says Christmas on December 25 was taken from paganism, so borrowing did happen. Which reply follows the lesson?',
       options: [
         'Later customs tell us nothing about where the first accounts came from',
-        'The New Testament itself dates Jesus’ birth to 25 December',
+        'The New Testament itself dates Jesus’ birth to December 25',
         'Historians all agree that the date was taken directly from a pagan feast',
         'No Christian custom has ever been borrowed from pagans',
       ],

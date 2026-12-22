@@ -53,7 +53,7 @@ export default function SortGame() {
         {head}
         <section className="card done">
           <div className="eyebrow">Round complete</div>
-          <h1>{right === cards.length ? 'Sound judgement' : right / cards.length >= 0.7 ? 'Well judged' : 'Worth another look'}</h1>
+          <h1>{right === cards.length ? 'Sound judgment' : right / cards.length >= 0.7 ? 'Well judged' : 'Worth another look'}</h1>
           <p className="big">{right} / {cards.length}</p>
           <p className="muted">A weak argument costs you the hearing your good ones deserve. Your best: {Math.max(p.games[KEY] ?? 0, right)} of {cards.length}.</p>
           <div className="row center">

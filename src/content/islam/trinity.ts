@@ -22,8 +22,8 @@ export const trinity: Topic = {
       keyLine: 'The Bible calls the Father, the Son and the Holy Spirit each God, shows them as distinct, and names them together as one.',
       body: [
         'The Father is God (John 6:27; 1 Corinthians 8:6). The Son is God (John 1:1; 20:28; Hebrews 1:8). The Holy Spirit is God — lying to the Spirit is lying to God (Acts 5:3-4) — and is a person who teaches, speaks and can be grieved (John 14:26; Acts 13:2; Ephesians 4:30).',
-        'They are distinct: at Jesus’ baptism the Son is baptised, the Spirit descends, and the Father speaks from heaven (Matthew 3:16-17).',
-        'They are named together as one: baptise “in the name (singular) of the Father and of the Son and of the Holy Spirit” (Matthew 28:19); see also 2 Corinthians 13:14.',
+        'They are distinct: at Jesus’ baptism the Son is baptized, the Spirit descends, and the Father speaks from heaven (Matthew 3:16-17).',
+        'They are named together as one: baptize “in the name (singular) of the Father and of the Son and of the Holy Spirit” (Matthew 28:19); see also 2 Corinthians 13:14.',
       ],
       references: ['Matthew 3:16-17', 'Matthew 28:19', '2 Corinthians 13:14', 'John 1:1', 'Acts 5:3-4'],
     },
@@ -57,14 +57,14 @@ export const trinity: Topic = {
       followUps: [
         {
           reply: 'If it mattered, God would have used the word.',
-          answer: 'The word tawhid is not in the Quran either, yet it is the centre of Islam. What matters is whether the teaching is there. Jesus commands baptism “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19): one name, three persons.',
+          answer: 'The word tawhid is not in the Quran either, yet it is the center of Islam. What matters is whether the teaching is there. Jesus commands baptism “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19): one name, three persons.',
           followUps: [
             {
               reply: 'The Quran still states God’s oneness in a single plain sentence (Quran 112:1). Show me one verse where Jesus or anyone else says that God is three persons in one being.',
               answer: 'There is no single sentence, and I won’t pretend there is. The Bible teaches it the way it teaches most things, across many passages. There is one God (Deuteronomy 6:4). The Word “was with God” and “was God” (John 1:1). Lying to the Holy Spirit is lying to God (Acts 5:3-4). All three share one name (Matthew 28:19). Put those together and you have the doctrine. Islam works the same way: no verse of the Quran lists the five daily prayers, yet Muslims rightly hold them from their sources taken together.',
               followUps: [
                 {
-                  reply: 'Matthew 28:19 is a later addition. The church historian Eusebius quoted it without the three names, and in Acts the apostles baptise only in the name of Jesus (Acts 2:38).',
+                  reply: 'Matthew 28:19 is a later addition. The church historian Eusebius quoted it without the three names, and in Acts the apostles baptize only in the name of Jesus (Acts 2:38).',
                   answer: 'Every Greek manuscript that contains the end of Matthew has the three names. So does the Didache, a church manual probably from about the end of the first century, in its instructions for baptism. Eusebius often quotes the verse in a shortened form, as writers do, but he also quotes it in full, for instance in the letter he wrote to his own church after the Council of Nicaea. In Acts, “in the name of Jesus Christ” (Acts 2:38) tells us whose authority the convert is coming under. Luke is describing conversions, not recording the words spoken over the water.',
                 },
               ],
@@ -72,11 +72,11 @@ export const trinity: Topic = {
           ],
         },
         {
-          reply: 'The Quran forbids it outright. It tells the People of the Scripture not to say “Three”, because Allah is one God (Quran 4:171).',
+          reply: 'The Quran forbids it outright. It tells the People of the Scripture not to say “Three,” because Allah is one God (Quran 4:171).',
           answer: 'Ask what three the Quran has in view. It condemns those who say that Allah is the third of three (Quran 5:73), and it pictures Allah asking Jesus whether he told people to take him and his mother as gods besides Allah (Quran 5:116). Christians reject both ideas. We do not believe in three gods, we do not say God is one of three, and no church has ever put Mary in the Trinity. The Quran forbids a belief that Christians also forbid.',
           followUps: [
             {
-              reply: 'Quran 5:116 is not a definition of the Trinity. It condemns the worship of Mary, which some Christians did and do practise. And 5:73 does describe you: you make God one of three.',
+              reply: 'Quran 5:116 is not a definition of the Trinity. It condemns the worship of Mary, which some Christians did and do practice. And 5:73 does describe you: you make God one of three.',
               answer: 'I accept that 5:116 need not be defining the Trinity. But then notice what is missing. Nowhere does the Quran mention the Father, the Son and the Holy Spirit as one God, which is what Christians had confessed for centuries before Muhammad. And 5:73 misses as well: we do not say God is one of three, we say the one God is Father, Son and Spirit. Two verses later the refutation offered is that the Messiah and his mother both ate food (Quran 5:75). The mother again. A book from the all-knowing God that sets out to correct Christian belief should state that belief as Christians hold it.',
             },
           ],
@@ -84,8 +84,8 @@ export const trinity: Topic = {
       ],
       objection: 'The word “Trinity” isn’t in the Bible.',
       response:
-        'True — and the word “tawhid” isn’t in the Quran either, yet Muslims rightly use it to summarise what the Quran teaches about God’s oneness. “Trinity” is a summary word for what the Bible teaches: one God; the Father, Son and Spirit are each God; and they are distinct persons. The question is whether the teaching is there, not the word.',
-      keyPoints: ['Tawhid isn’t in the Quran either.', 'A word summarising biblical teaching.', 'Focus on the content.'],
+        'True — and the word “tawhid” isn’t in the Quran either, yet Muslims rightly use it to summarize what the Quran teaches about God’s oneness. “Trinity” is a summary word for what the Bible teaches: one God; the Father, Son and Spirit are each God; and they are distinct persons. The question is whether the teaching is there, not the word.',
+      keyPoints: ['Tawhid isn’t in the Quran either.', 'A word summarizing biblical teaching.', 'Focus on the content.'],
       references: ['Matthew 28:19', '2 Corinthians 13:14'],
     },
     {
@@ -101,7 +101,7 @@ export const trinity: Topic = {
               followUps: [
                 {
                   reply: '“Being” and “person” are terms from Greek philosophy. Abraham and Moses never spoke like that.',
-                  answer: 'The terms are tools for summarising what the text says, and Muslim theologians use tools of the same kind. They distinguish Allah’s essence from his attributes, technical terms the Quran does not use that way. Sunni orthodoxy holds that the Quran, as Allah’s speech, is uncreated and eternal, and a classical formula says that his attributes are “not He, nor other than He”. So Sunni theology also confesses something eternal that is distinct from Allah’s essence and yet is not a second god. If that is not polytheism, then distinction within the one God is not polytheism in principle.',
+                  answer: 'The terms are tools for summarizing what the text says, and Muslim theologians use tools of the same kind. They distinguish Allah’s essence from his attributes, technical terms the Quran does not use that way. Sunni orthodoxy holds that the Quran, as Allah’s speech, is uncreated and eternal, and a classical formula says that his attributes are “not He, nor other than He.” So Sunni theology also confesses something eternal that is distinct from Allah’s essence and yet is not a second god. If that is not polytheism, then distinction within the one God is not polytheism in principle.',
                   followUps: [
                     {
                       reply: 'An attribute is not a person. Allah’s speech does not pray to Allah or sit at his right hand.',
@@ -119,14 +119,14 @@ export const trinity: Topic = {
           followUps: [
             {
               reply: 'That verse proves my point. Paul says the one God is the Father. Jesus is only called Lord, which means master.',
-              answer: 'In the Greek Bible that Paul’s readers used, “Lord” is the word that stands for God’s own name, as in “the Lord our God, the Lord is One”. Paul takes the two words of that confession, God and Lord, and gives one to the Father and the other to Jesus. He then says that all things came into being through Jesus. Whoever made all things is not one of the things made. Paul has not put Jesus beneath the one God. He has placed him inside the confession of the one God.',
+              answer: 'In the Greek Bible that Paul’s readers used, “Lord” is the word that stands for God’s own name, as in “the Lord our God, the Lord is One.” Paul takes the two words of that confession, God and Lord, and gives one to the Father and the other to Jesus. He then says that all things came into being through Jesus. Whoever made all things is not one of the things made. Paul has not put Jesus beneath the one God. He has placed him inside the confession of the one God.',
             },
           ],
         },
       ],
       objection: '1 + 1 + 1 = 3. You believe in three gods.',
       response:
-        'If we said three gods are one god, or three persons are one person, that would be a contradiction. We say one Being, three Persons: one “what”, three “whos”. You only reach three gods by adding beings, and there is only one divine being. I won’t offer an analogy, because everything in creation falls short of the Creator. I’d rather show you where Scripture teaches it, starting in the Old Testament with the Angel of the LORD, who is sent by God and yet is God (Exodus 3:2-6).',
+        'If we said three gods are one god, or three persons are one person, that would be a contradiction. We say one Being, three Persons: one “what,” three “whos.” You only reach three gods by adding beings, and there is only one divine being. I won’t offer an analogy, because everything in creation falls short of the Creator. I’d rather show you where Scripture teaches it, starting in the Old Testament with the Angel of the LORD, who is sent by God and yet is God (Exodus 3:2-6).',
       keyPoints: ['One what, three whos.', 'Counting persons is not counting gods.', 'Skip analogies; go to the text.'],
       references: ['Deuteronomy 6:4', 'Exodus 3:2-6', 'Matthew 3:16-17'],
     },
@@ -135,15 +135,15 @@ export const trinity: Topic = {
       followUps: [
         {
           reply: 'Then why did it take three hundred years to define it?',
-          answer: 'Because a dispute arose that needed a precise answer. Long before, Christians were worshipping Jesus as God and baptising in the name of the Father, Son and Holy Spirit (Matthew 28:19). Defining a belief carefully is not inventing it.',
+          answer: 'Because a dispute arose that needed a precise answer. Long before, Christians were worshiping Jesus as God and baptizing in the name of the Father, Son and Holy Spirit (Matthew 28:19). Defining a belief carefully is not inventing it.',
           followUps: [
             {
               reply: 'Show me anyone before 325 who believed it. The first Christians were unitarians.',
-              answer: 'Ignatius, bishop of Antioch, writing about AD 110 on his way to martyrdom, calls Jesus “our God”. About AD 112 the Roman governor Pliny reported to the emperor Trajan that Christians met before dawn to sing a hymn “to Christ as to a god”. About 180 Theophilus of Antioch used the word Trinity of God, his Word and his Wisdom, and soon after 200 Tertullian wrote of three persons of one substance. Their wording was not yet that of the later creeds, but all of them wrote generations before Nicaea, while Rome was still executing Christians.',
+              answer: 'Ignatius, bishop of Antioch, writing about AD 110 on his way to martyrdom, calls Jesus “our God.” About AD 112 the Roman governor Pliny reported to the emperor Trajan that Christians met before dawn to sing a hymn “to Christ as to a god.” About 180 Theophilus of Antioch used the word Trinity of God, his Word and his Wisdom, and soon after 200 Tertullian wrote of three persons of one substance. Their wording was not yet that of the later creeds, but all of them wrote generations before Nicaea, while Rome was still executing Christians.',
               followUps: [
                 {
                   reply: 'Constantine forced the doctrine through at Nicaea for the sake of political unity, and those who held to one God, like Arius, were crushed.',
-                  answer: 'Constantine called the council, pressed for agreement, backed the creed’s key word and afterwards exiled Arius, but it was the bishops who condemned Arius’s teaching, and the council’s own letter records that only two of them stood with Arius to the end. Arius was no Muslim before his time. He taught that the Son was a divine being made before the world, through whom God created everything else. Nobody at Nicaea argued that Jesus was only a human prophet. And imperial power soon turned the other way. Constantine recalled Arius, exiled Athanasius, who became the creed’s chief defender, and was baptised on his deathbed by Eusebius of Nicomedia, who had supported Arius. The doctrine outlasted the emperors. It did not come from them.',
+                  answer: 'Constantine called the council, pressed for agreement, backed the creed’s key word and afterward exiled Arius, but it was the bishops who condemned Arius’s teaching, and the council’s own letter records that only two of them stood with Arius to the end. Arius was no Muslim before his time. He taught that the Son was a divine being made before the world, through whom God created everything else. Nobody at Nicaea argued that Jesus was only a human prophet. And imperial power soon turned the other way. Constantine recalled Arius, exiled Athanasius, who became the creed’s chief defender, and was baptized on his deathbed by Eusebius of Nicomedia, who had supported Arius. The doctrine outlasted the emperors. It did not come from them.',
                   followUps: [
                     {
                       reply: 'The same council chose which books went into the Bible and destroyed the rest.',
@@ -158,7 +158,7 @@ export const trinity: Topic = {
       ],
       objection: 'The Trinity was invented at the Council of Nicaea in 325.',
       response:
-        'Nicaea didn’t invent the deity of Christ; it defended the belief that Christ is truly God against Arius’s teaching that he was created (Arianism). Long before, the New Testament calls Jesus God (John 1:1; 20:28; Titus 2:13), and Christians were baptising in the name of Father, Son and Spirit (Matthew 28:19). The council put that belief into precise words, though how Son and Father are one was debated for decades more.',
+        'Nicaea didn’t invent the deity of Christ; it defended the belief that Christ is truly God against Arius’s teaching that he was created (Arianism). Long before, the New Testament calls Jesus God (John 1:1; 20:28; Titus 2:13), and Christians were baptizing in the name of Father, Son and Spirit (Matthew 28:19). The council put that belief into precise words, though how Son and Father are one was debated for decades more.',
       keyPoints: ['Nicaea defended, not invented.', 'NT already calls Jesus God.', 'Trinitarian baptism from the first century.'],
       references: ['John 1:1', 'John 20:28', 'Titus 2:13', 'Matthew 28:19'],
     },
@@ -175,7 +175,7 @@ export const trinity: Topic = {
               followUps: [
                 {
                   reply: 'Bart Ehrman has shown that scribes changed many verses to make Jesus divine. That is the argument of his book The Orthodox Corruption of Scripture.',
-                  answer: 'Ehrman argues that some scribes sharpened some verses, and every example he gives is known because the manuscripts let us see the earlier wording. Modern Bibles usually print that earlier wording. Where the King James Version reads “God was manifest in the flesh”, the Berean Standard Bible reads “He appeared in the flesh” (1 Timothy 3:16). The passages that call Jesus God most plainly, John 1:1 and John 20:28, are secure in the manuscripts. And Ehrman, who is not a Christian, writes in Misquoting Jesus that without 1 John 5:7 the doctrine of the Trinity must be inferred from a range of passages combined, which is how Christians taught it before that verse existed in Greek.',
+                  answer: 'Ehrman argues that some scribes sharpened some verses, and every example he gives is known because the manuscripts let us see the earlier wording. Modern Bibles usually print that earlier wording. Where the King James Version reads “God was manifest in the flesh,” the Berean Standard Bible reads “He appeared in the flesh” (1 Timothy 3:16). The passages that call Jesus God most plainly, John 1:1 and John 20:28, are secure in the manuscripts. And Ehrman, who is not a Christian, writes in Misquoting Jesus that without 1 John 5:7 the doctrine of the Trinity must be inferred from a range of passages combined, which is how Christians taught it before that verse existed in Greek.',
                 },
               ],
             },
@@ -197,13 +197,13 @@ export const trinity: Topic = {
           followUps: [
             {
               reply: 'Your own Bible says God is not the author of confusion (1 Corinthians 14:33). A doctrine nobody can explain is confusion.',
-              answer: 'That verse is about disorderly church meetings: “God is not a God of disorder, but of peace” (1 Corinthians 14:33). A truth that goes beyond us is not the same as a contradiction. Islam has such truths too. The Quran says that Allah is established above the Throne and that he created Adam with his hands (Quran 20:5; 38:75), and a classical Sunni answer is to affirm such verses “without asking how”. If a Muslim may confess what God has revealed about himself without fully grasping it, so may a Christian.',
+              answer: 'That verse is about disorderly church meetings: “God is not a God of disorder, but of peace” (1 Corinthians 14:33). A truth that goes beyond us is not the same as a contradiction. Islam has such truths too. The Quran says that Allah is established above the Throne and that he created Adam with his hands (Quran 20:5; 38:75), and a classical Sunni answer is to affirm such verses “without asking how.” If a Muslim may confess what God has revealed about himself without fully grasping it, so may a Christian.',
             },
           ],
         },
         {
-          reply: 'You misread Quran 4:171. Jesus is called Allah’s word because he was created by the command “Be”, as Adam was (Quran 3:59). A spirit from him means a created soul, as with Adam (Quran 15:29).',
-          answer: 'That is the standard Muslim explanation, and I am not claiming that the Quran teaches the Trinity. It plainly denies it. My point is that the Quran keeps titles for Jesus that it gives to no one else, and explains them thinly. Adam was also made by the command “Be”, yet the Quran never calls Adam Allah’s word. Those titles were not new in Arabia. Christians had used them for centuries, and the Gospel says what they mean: “the Word was God … The Word became flesh” (John 1:1, 14).',
+          reply: 'You misread Quran 4:171. Jesus is called Allah’s word because he was created by the command “Be,” as Adam was (Quran 3:59). A spirit from him means a created soul, as with Adam (Quran 15:29).',
+          answer: 'That is the standard Muslim explanation, and I am not claiming that the Quran teaches the Trinity. It plainly denies it. My point is that the Quran keeps titles for Jesus that it gives to no one else, and explains them thinly. Adam was also made by the command “Be,” yet the Quran never calls Adam Allah’s word. Those titles were not new in Arabia. Christians had used them for centuries, and the Gospel says what they mean: “the Word was God … The Word became flesh” (John 1:1, 14).',
           followUps: [
             {
               reply: 'Allah’s word is simply his command. There is nothing more to explain.',
@@ -216,7 +216,7 @@ export const trinity: Topic = {
           answer: 'The full revelation came with Jesus and the Spirit, but the Hebrew Scriptures already show more than a solitary person. Daniel sees “One like the Son of Man” coming with the clouds of heaven, who is given everlasting dominion and whom every nation serves (Daniel 7:13-14). Jews noticed such passages. The Jewish scholar Alan Segal argued in his study Two Powers in Heaven that some ancient Jews spoke of a second divine figure beside God, and that the rabbis later condemned the idea as heresy. It was a Jewish reading before it was a Christian one.',
           followUps: [
             {
-              reply: 'An angel is a messenger who speaks his master’s words. When the Angel of the LORD says “I am God”, he is delivering a message, as any ambassador would.',
+              reply: 'An angel is a messenger who speaks his master’s words. When the Angel of the LORD says “I am God,” he is delivering a message, as any ambassador would.',
               answer: 'A messenger says, “Thus says the LORD.” This one speaks as God in the first person and is treated as God. He tells Abraham, “you have not withheld your only son from me” (Genesis 22:12). Hagar calls the one who spoke to her “the God who sees me” (Genesis 16:13). Jacob prays to him in the same breath as God: “the angel who has redeemed me from all harm—may He bless these boys” (Genesis 48:16). God says of him that “My Name is in him” and warns that he will not forgive rebellion (Exodus 23:21). No ambassador is prayed to, and none has the right to forgive or withhold forgiveness.',
             },
           ],
@@ -233,19 +233,19 @@ export const trinity: Topic = {
       followUps: [
         {
           reply: 'The Trinity looks just like the Hindu and Egyptian triads.',
-          answer: 'The Egyptian triads are families of separate gods, and the Hindu Trimurti is three gods seen as aspects of one supreme reality. Neither is one personal God who has always existed as Father, Son and Spirit. A shared number proves no borrowing. The first Christians took their teaching from the Hebrew Scriptures and from Jesus’ command to baptise in the name of the Father, the Son and the Holy Spirit (Matthew 28:19).',
+          answer: 'The Egyptian triads are families of separate gods, and the Hindu Trimurti is three gods seen as aspects of one supreme reality. Neither is one personal God who has always existed as Father, Son and Spirit. A shared number proves no borrowing. The first Christians took their teaching from the Hebrew Scriptures and from Jesus’ command to baptize in the name of the Father, the Son and the Holy Spirit (Matthew 28:19).',
           followUps: [
             {
-              reply: 'Constantine was a sun-worshipper, and under him pagan ideas poured into the church. The Trinity came in with them.',
-              answer: 'The worship of Jesus is documented two centuries before Constantine, in the New Testament itself and in the report of the pagan governor Pliny, about AD 112, that Christians sang hymns “to Christ as to a god”. Baptism in the threefold name is in Matthew and in the Didache, a church manual probably from about the end of the first century. In those centuries Christians were being put to death for refusing to offer incense to the gods of Rome. People who died rather than compromise with paganism did not take their doctrine of God from it.',
+              reply: 'Constantine was a sun-worshiper, and under him pagan ideas poured into the church. The Trinity came in with them.',
+              answer: 'The worship of Jesus is documented two centuries before Constantine, in the New Testament itself and in the report of the pagan governor Pliny, about AD 112, that Christians sang hymns “to Christ as to a god.” Baptism in the threefold name is in Matthew and in the Didache, a church manual probably from about the end of the first century. In those centuries Christians were being put to death for refusing to offer incense to the gods of Rome. People who died rather than compromise with paganism did not take their doctrine of God from it.',
               followUps: [
                 {
                   reply: 'Then it came from Greek philosophy. “Logos” was a term of the Greek philosophers and of Philo. John borrowed it.',
-                  answer: 'John used a word his readers knew and filled it from the Hebrew Scriptures: “By the word of the LORD the heavens were made” (Psalm 33:6). Then he said what no Greek philosopher would say: “The Word became flesh” (John 1:14). Using a familiar word is not borrowing a religion. The Quran calls God “Allah”, a name the pagan Arabs already used (Quran 29:61), and Muhammad’s own father was named Abdullah, servant of Allah, before Islam. No Muslim thinks that makes Islam pagan.',
+                  answer: 'John used a word his readers knew and filled it from the Hebrew Scriptures: “By the word of the LORD the heavens were made” (Psalm 33:6). Then he said what no Greek philosopher would say: “The Word became flesh” (John 1:14). Using a familiar word is not borrowing a religion. The Quran calls God “Allah,” a name the pagan Arabs already used (Quran 29:61), and Muhammad’s own father was named Abdullah, servant of Allah, before Islam. No Muslim thinks that makes Islam pagan.',
                   followUps: [
                     {
                       reply: 'That is different. Islam removed the idols and restored the religion of Abraham.',
-                      answer: 'That is the Muslim claim, and I understand it. My point is about the argument. Islam kept rites that the pagan Arabs practised before Muhammad. Walking between Safa and Marwa was one of the ceremonies of the pre-Islamic period (Sahih al-Bukhari 1648), and of the Black Stone Umar said, “I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah’s Messenger kissing you I would not have kissed you” (Sahih al-Bukhari 1597). You would say that resemblance to paganism does not prove pagan origin. I agree. So the same charge against the Trinity has to be dropped, and the real question is what the Scriptures teach.',
+                      answer: 'That is the Muslim claim, and I understand it. My point is about the argument. Islam kept rites that the pagan Arabs practiced before Muhammad. Walking between Safa and Marwa was one of the ceremonies of the pre-Islamic period (Sahih al-Bukhari 1648), and of the Black Stone Umar said, “I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah’s Messenger kissing you I would not have kissed you” (Sahih al-Bukhari 1597). You would say that resemblance to paganism does not prove pagan origin. I agree. So the same charge against the Trinity has to be dropped, and the real question is what the Scriptures teach.',
                     },
                   ],
                 },
@@ -256,7 +256,7 @@ export const trinity: Topic = {
       ],
       objection: 'The Trinity was borrowed from pagan religions with their triads of gods.',
       response:
-        'Pagan triads are three separate gods, often a father, a mother and a child. The Trinity is one God. The first Christians were Jews who would die before worshipping more than one God, and they drew their teaching from the Hebrew Scriptures: the LORD who is sent by the LORD (Zechariah 2:10-11), and the Angel of the LORD who is himself God (Exodus 3:2-6). If anything resembles the pagan pattern of a divine father, mother and child, it is the worship of Jesus and his mother as gods beside Allah that the Quran attacks (Quran 5:116), which no church has ever taught.',
+        'Pagan triads are three separate gods, often a father, a mother and a child. The Trinity is one God. The first Christians were Jews who would die before worshiping more than one God, and they drew their teaching from the Hebrew Scriptures: the LORD who is sent by the LORD (Zechariah 2:10-11), and the Angel of the LORD who is himself God (Exodus 3:2-6). If anything resembles the pagan pattern of a divine father, mother and child, it is the worship of Jesus and his mother as gods beside Allah that the Quran attacks (Quran 5:116), which no church has ever taught.',
       keyPoints: ['Pagan triads are three gods; the Trinity is one.', 'The teaching comes from the Hebrew Scriptures.', 'Quran 5:116 attacks a belief no church has taught.'],
       references: ['Deuteronomy 6:4', 'Zechariah 2:10-11', 'Exodus 3:2-6', 'Quran 5:116'],
     },
@@ -271,7 +271,7 @@ export const trinity: Topic = {
     },
     {
       id: 'tr-q1',
-      question: 'Which statement best summarises the Trinity?',
+      question: 'Which statement best summarizes the Trinity?',
       options: ['Three gods working together', 'One God in three persons', 'God, Jesus and Mary', 'One person with three modes'],
       answer: 1,
       explanation: 'One in being, three in person.',
@@ -408,7 +408,7 @@ export const trinity: Topic = {
         'Point to 1 John 5:7 in the King James Version, which uses the word',
       ],
       answer: 2,
-      explanation: 'Both words summarise what a scripture teaches. Then show the teaching, starting with Matthew 28:19.',
+      explanation: 'Both words summarize what a scripture teaches. Then show the teaching, starting with Matthew 28:19.',
     },
     {
       id: 'tr-q15',
@@ -440,11 +440,11 @@ export const trinity: Topic = {
       options: [
         'Sang hymns to God alone, never to Christ',
         'Sang a hymn to Christ as to a god',
-        'Honoured Christ as a prophet, not as a god',
+        'Honored Christ as a prophet, not as a god',
         'Met only after sunrise, in secret',
       ],
       answer: 1,
-      explanation: 'This is two centuries before Nicaea. So is Ignatius of Antioch, who about AD 110 called Jesus “our God”.',
+      explanation: 'This is two centuries before Nicaea. So is Ignatius of Antioch, who about AD 110 called Jesus “our God.”',
     },
     {
       id: 'tr-q18',
@@ -544,7 +544,7 @@ export const trinity: Topic = {
     },
     {
       id: 'tr-q26',
-      question: 'Why does the lesson point out that Matthew 28:19 says “in the name”, singular?',
+      question: 'Why does the lesson point out that Matthew 28:19 says “in the name,” singular?',
       options: [
         'It shows that only Jesus is to be named at baptism',
         'It shows the three are one person in three roles',
@@ -552,7 +552,7 @@ export const trinity: Topic = {
         'It shows the apostles chose the formula much later',
       ],
       answer: 2,
-      explanation: 'They are named together as one: baptise “in the name (singular) of the Father and of the Son and of the Holy Spirit”.',
+      explanation: 'They are named together as one: baptize “in the name (singular) of the Father and of the Son and of the Holy Spirit.”',
     },
     {
       id: 'tr-q27',
@@ -678,7 +678,7 @@ export const trinity: Topic = {
       id: 'tr-q37',
       question: 'A Muslim says Matthew 28:19 is a later addition. What does the lesson say about the Didache?',
       options: [
-        'It baptises in the name of Jesus only, as in Acts',
+        'It baptizes in the name of Jesus only, as in Acts',
         'It is a creed written at Nicaea in 325',
         'Its baptism instructions have the three names',
         'It lacks the end of Matthew’s Gospel',
@@ -729,7 +729,7 @@ export const trinity: Topic = {
         'That the Messiah was made by the word “Be”',
         'That the Messiah spoke only Allah’s words',
         'That the Messiah and his mother both ate food',
-        'That Mary was never worshipped by anyone',
+        'That Mary was never worshiped by anyone',
       ],
       answer: 2,
       explanation: 'Two verses after 5:73 the refutation offered is that the Messiah and his mother both ate food (Quran 5:75). The mother again.',
@@ -804,7 +804,7 @@ export const trinity: Topic = {
         'Irenaeus',
       ],
       answer: 2,
-      explanation: 'Ignatius, bishop of Antioch, wrote about AD 110 on his way to martyrdom and called Jesus “our God”.',
+      explanation: 'Ignatius, bishop of Antioch, wrote about AD 110 on his way to martyrdom and called Jesus “our God.”',
     },
     {
       id: 'tr-q48',
@@ -844,7 +844,7 @@ export const trinity: Topic = {
     },
     {
       id: 'tr-q51',
-      question: 'Who, according to the lesson, baptised Constantine on his deathbed?',
+      question: 'Who, according to the lesson, baptized Constantine on his deathbed?',
       options: [
         'Athanasius, the creed’s chief defender',
         'Arius himself, after he had been recalled',
@@ -852,7 +852,7 @@ export const trinity: Topic = {
         'Theophilus, the bishop of Antioch',
       ],
       answer: 2,
-      explanation: 'Constantine was baptised on his deathbed by Eusebius of Nicomedia, who had supported Arius. Imperial power soon turned the other way.',
+      explanation: 'Constantine was baptized on his deathbed by Eusebius of Nicomedia, who had supported Arius. Imperial power soon turned the other way.',
     },
     {
       id: 'tr-q52',
@@ -924,7 +924,7 @@ export const trinity: Topic = {
         '“He was sent in the flesh”',
       ],
       answer: 0,
-      explanation: 'Modern Bibles usually print the earlier wording, which the manuscripts let us see: “He appeared in the flesh”.',
+      explanation: 'Modern Bibles usually print the earlier wording, which the manuscripts let us see: “He appeared in the flesh.”',
     },
     {
       id: 'tr-q58',
@@ -1003,7 +1003,7 @@ export const trinity: Topic = {
       question: 'How does the lesson describe pagan triads?',
       options: [
         'One god in three persons, much like the Trinity',
-        'A single god worshipped by three different nations',
+        'A single god worshiped by three different nations',
         'Three prophets sent together by a single god',
         'Three separate gods, often a father, mother and child',
       ],

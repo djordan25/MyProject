@@ -16,7 +16,7 @@ export default function ShareButton({ objection }: { objection: Objection }) {
           // Loaded on demand: most sessions never share.
           const { shareCard } = await import('../lib/shareCard');
           const r = await shareCard(objection, topic);
-          setState(r === 'cancelled' ? 'idle' : 'done');
+          setState(r === 'canceled' ? 'idle' : 'done');
         } catch {
           setState('idle');
         }

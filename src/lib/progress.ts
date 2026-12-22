@@ -25,9 +25,9 @@ export interface Progress {
   notes: Record<string, string>;
   /** The latest confidence rating per objection. */
   confidence: Record<string, Confidence>;
-  /** Local dates (YYYY-MM-DD) on which the learner practised, most recent last. */
+  /** Local dates (YYYY-MM-DD) on which the learner practiced, most recent last. */
   days: string[];
-  /** Bible passages the learner is memorising, by reference. Ratings live in drills/confidence/review under verse:<ref>. */
+  /** Bible passages the learner is memorizing, by reference. Ratings live in drills/confidence/review under verse:<ref>. */
   verses: string[];
   /** Real conversations the learner has logged, newest first. */
   conversations: Conversation[];
@@ -97,8 +97,8 @@ export function localDate(t: number): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-/** How many of the last seven days (today included) the learner practised on. */
-export function daysPractised(p: Progress, now = Date.now()): number {
+/** How many of the last seven days (today included) the learner practiced on. */
+export function daysPracticed(p: Progress, now = Date.now()): number {
   const week = new Set(Array.from({ length: 7 }, (_, i) => localDate(now - i * DAY)));
   return p.days.filter((d) => week.has(d)).length;
 }
@@ -123,7 +123,7 @@ export const LEVELS: { name: string; xp: number }[] = [
   { name: 'Sage', xp: 5000 },
 ];
 
-/** The level a points total has reached, and how far it is towards the next. */
+/** The level a points total has reached, and how far it is toward the next. */
 export function levelOf(xp: number): { index: number; name: string; floor: number; next: number | null; fraction: number } {
   let i = 0;
   while (i + 1 < LEVELS.length && xp >= LEVELS[i + 1].xp) i++;
@@ -136,26 +136,26 @@ export function levelOf(xp: number): { index: number; name: string; floor: numbe
 export const xpToday = (p: Progress, now = Date.now()): number => p.xpDays[localDate(now)] ?? 0;
 
 /**
- * Days practised in a row, ending today or yesterday. A missed day a freeze covered keeps the run going but is not counted.
+ * Days practiced in a row, ending today or yesterday. A missed day a freeze covered keeps the run going but is not counted.
  * If yesterday was missed and a freeze is held, the run still shows, because the freeze will cover it at the next practice.
  */
 export function currentStreak(p: Pick<Progress, 'days' | 'frozen' | 'freezes'>, now = Date.now()): number {
-  const practised = new Set(p.days);
+  const practiced = new Set(p.days);
   const covered = new Set(p.frozen);
   let t = now;
-  if (!practised.has(localDate(t))) {
+  if (!practiced.has(localDate(t))) {
     t -= DAY;
-    if (!practised.has(localDate(t)) && !covered.has(localDate(t))) {
-      if (p.freezes < 1 || !practised.has(localDate(t - DAY))) return 0;
+    if (!practiced.has(localDate(t)) && !covered.has(localDate(t))) {
+      if (p.freezes < 1 || !practiced.has(localDate(t - DAY))) return 0;
       t -= DAY;
     }
   }
   let n = 0;
-  for (; practised.has(localDate(t)) || covered.has(localDate(t)); t -= DAY) if (practised.has(localDate(t))) n++;
+  for (; practiced.has(localDate(t)) || covered.has(localDate(t)); t -= DAY) if (practiced.has(localDate(t))) n++;
   return n;
 }
 
-/** Marks today as practised and adds points. Spends a freeze on a single missed day, and awards one for every seventh day of a run. */
+/** Marks today as practiced and adds points. Spends a freeze on a single missed day, and awards one for every seventh day of a run. */
 function touch(s: Progress, gain = 0, now = Date.now()): Progress {
   const today = localDate(now);
   let { days, freezes, frozen } = s;
@@ -211,7 +211,7 @@ export function questionDue(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId
   return last === 0 || (last === 1 && (p.quizDue?.[questionId]?.due ?? 0) <= now);
 }
 
-/** Due if never practised, or its review date has arrived: at once after "again", the next day after "shaky", as the buttons say. */
+/** Due if never practiced, or its review date has arrived: at once after "again", the next day after "shaky", as the buttons say. */
 export function isDue(p: Progress, objectionId: string, now = Date.now()): boolean {
   return !p.drills[objectionId] || (p.review[objectionId]?.due ?? 0) <= now;
 }
@@ -305,7 +305,7 @@ export const progress = {
     const bonus = score >= EXAM_PASS ? (prev >= EXAM_PASS ? XP.examRepeat : XP.examPass) : 0;
     set(touch({ ...state, exams: { ...state.exams, [trackId]: Math.max(score, prev) } }, correct * XP.quizCorrect + bonus));
   },
-  /** Logs a real conversation. Tagged objections already practised become due now, so practice follows real life. */
+  /** Logs a real conversation. Tagged objections already practiced become due now, so practice follows real life. */
   addConversation: (c: Omit<Conversation, 'id'>) => {
     const now = Date.now();
     const review = { ...state.review };
@@ -364,7 +364,7 @@ export function objectionScore(p: Progress, objectionId: string): number {
   return p.drills[objectionId] === 'got' ? 1 : 0;
 }
 
-/** Practised, and last rated Again or Shaky. */
+/** Practiced, and last rated Again or Shaky. */
 export const isWeak = (p: Progress, objectionId: string): boolean => Boolean(p.drills[objectionId]) && objectionScore(p, objectionId) < 1;
 
 /** 0..1 readiness for a topic: lesson read, quiz best, and objection confidence — equally weighted. */

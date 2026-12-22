@@ -19,7 +19,7 @@ export const quranChallenge: Topic = {
       keyLine: 'The Quran’s challenge has no objective criteria, and eloquence is not truth, since a beautiful statement can still be false.',
       body: [
         'No criteria: what counts as “like it”? Rhyme? Length? Rhetoric? Without objective criteria, the challenge can never be met, because the judge — a believing Muslim — decides. A test that cannot fail is not a test.',
-        'Uniqueness is not divinity: every great author is unique. No one can produce another Shakespeare play “like it”. That shows genius, not revelation.',
+        'Uniqueness is not divinity: every great author is unique. No one can produce another Shakespeare play “like it.” That shows genius, not revelation.',
         'Eloquence is not truth: a beautifully written statement can still be false. The real test is whether the Quran’s claims are true — about Jesus, about the Bible, about history.',
         'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and some verses were lost (see Quran Preservation). Which form is the inimitable one?',
       ],
@@ -38,7 +38,7 @@ export const quranChallenge: Topic = {
       heading: 'The prophecy of the Byzantines (Quran 30:2-4)',
       keyLine: 'The Quran’s prediction of a Byzantine recovery was unclear to its first hearers and is too general to require God.',
       body: [
-        '“The Byzantines have been defeated in the nearest land. But they, after their defeat, will overcome within three to nine years” (Quran 30:2-4). Muslims point to Byzantium’s later victory over Persia as fulfilment.',
+        '“The Byzantines have been defeated in the nearest land. But they, after their defeat, will overcome within three to nine years” (Quran 30:2-4). Muslims point to Byzantium’s later victory over Persia as fulfillment.',
         'The hadith show how unclear the prediction was to those who first heard it. Abu Bakr wagered with the Meccans that the Romans would win. One report says he set the term at five years and another at six; the time passed with no Roman victory, and the Meccans collected their winnings before the Romans prevailed, in the seventh year by the second report (Jami at-Tirmidhi 3193; 3194). A prophecy whose first hearers could not tell when it would come true is hard to call precise.',
         'This is a general prediction about an ongoing war between two superpowers that had traded victories for centuries. Predicting that one side would recover is not the kind of specific, unlikely prophecy that requires God.',
         'Compare biblical prophecy: specific details given centuries in advance — the Messiah’s birthplace (Micah 5:2), his pierced hands and feet and divided garments (Psalm 22:16-18), his death for sins and burial with the rich (Isaiah 53:5-9).',
@@ -122,23 +122,23 @@ export const quranChallenge: Topic = {
           followUps: [
             {
               reply: 'It was not an even contest. Persia had taken Jerusalem and was overrunning the empire. Even Gibbon wrote that no prophecy could have been more distant from its accomplishment.',
-              answer: 'Gibbon’s sentence begins, “At the time when this prediction is said to have been delivered”. The dating rests on later tradition, and the tradition is not of one mind: one report graded sound says these verses were revealed on the day of Badr, when the Romans had already won (Jami at-Tirmidhi 3192). Grant the usual dating, and the numbers are still loose. Jerusalem fell in 614, and Heraclius did not break Persia until the battle of Nineveh at the end of 627. That is thirteen years, not three to nine.',
+              answer: 'Gibbon’s sentence begins, “At the time when this prediction is said to have been delivered.” The dating rests on later tradition, and the tradition is not of one mind: one report graded sound says these verses were revealed on the day of Badr, when the Romans had already won (Jami at-Tirmidhi 3192). Grant the usual dating, and the numbers are still loose. Jerusalem fell in 614, and Heraclius did not break Persia until the battle of Nineveh at the end of 627. That is thirteen years, not three to nine.',
               followUps: [
                 {
                   reply: 'Count from the right points. Heraclius began winning in 622, and the tide had turned by 624, the year of Badr, when the believers rejoiced as the verse says.',
-                  answer: 'That is my difficulty. To make it fit, you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterwards is not precise. The first hearers could not make it fit either. Abu Bakr set his wager at five or six years, the time ran out with no Roman victory, and Muhammad then told him the word could mean anything from three to nine (Jami at-Tirmidhi 3191; 3193; 3194).',
+                  answer: 'That is my difficulty. To make it fit, you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterward is not precise. The first hearers could not make it fit either. Abu Bakr set his wager at five or six years, the time ran out with no Roman victory, and Muhammad then told him the word could mean anything from three to nine (Jami at-Tirmidhi 3191; 3193; 3194).',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'Your examples are no better. Micah is speaking of a clan, Isaiah 53 is about Israel, and “pierced” in Psalm 22 is a Christian mistranslation of “like a lion”.',
-          answer: 'Take them one at a time. On Psalm 22:16 you have a point: most medieval Hebrew manuscripts read “like a lion”, while the Greek translation made before Christ has a verb, “they dug”, so I will not rest the case on that word. The psalm still describes a man mocked and surrounded, his bones showing, his clothes divided by lot (Psalm 22:7-8; 22:17-18). Isaiah’s servant cannot be Israel, because he is struck “for the transgression of My people” and has done no violence (Isaiah 53:8-9). And reading Micah as naming the Messiah’s town was a Jewish reading: the Gospels report it of the scribes and the crowd, and the Aramaic Targum of Micah names the Messiah in that verse (Matthew 2:4-6; John 7:42).',
+          reply: 'Your examples are no better. Micah is speaking of a clan, Isaiah 53 is about Israel, and “pierced” in Psalm 22 is a Christian mistranslation of “like a lion.”',
+          answer: 'Take them one at a time. On Psalm 22:16 you have a point: most medieval Hebrew manuscripts read “like a lion,” while the Greek translation made before Christ has a verb, “they dug,” so I will not rest the case on that word. The psalm still describes a man mocked and surrounded, his bones showing, his clothes divided by lot (Psalm 22:7-8; 22:17-18). Isaiah’s servant cannot be Israel, because he is struck “for the transgression of My people” and has done no violence (Isaiah 53:8-9). And reading Micah as naming the Messiah’s town was a Jewish reading: the Gospels report it of the scribes and the crowd, and the Aramaic Targum of Micah names the Messiah in that verse (Matthew 2:4-6; John 7:42).',
           followUps: [
             {
-              reply: 'The Gospel writers knew those texts and shaped their story of Jesus to match them. That is not fulfilment.',
-              answer: 'The texts were certainly there first: a complete scroll of Isaiah among the Dead Sea Scrolls was copied more than a century before Jesus was born. But the writers could not arrange the things that matter. Nobody chooses his birthplace, and the disciples would not have chosen a Roman cross for their Messiah, which Paul calls “a stumbling block to Jews” (1 Corinthians 1:23). People do not invent a fulfilment that wrecks their own hopes. His execution under Pilate is also reported outside the New Testament, by the Roman historian Tacitus.',
+              reply: 'The Gospel writers knew those texts and shaped their story of Jesus to match them. That is not fulfillment.',
+              answer: 'The texts were certainly there first: a complete scroll of Isaiah among the Dead Sea Scrolls was copied more than a century before Jesus was born. But the writers could not arrange the things that matter. Nobody chooses his birthplace, and the disciples would not have chosen a Roman cross for their Messiah, which Paul calls “a stumbling block to Jews” (1 Corinthians 1:23). People do not invent a fulfillment that wrecks their own hopes. His execution under Pilate is also reported outside the New Testament, by the Roman historian Tacitus.',
             },
           ],
         },
@@ -401,7 +401,7 @@ export const quranChallenge: Topic = {
         'Gibbon',
       ],
       answer: 1,
-      explanation: 'No one can produce another Shakespeare play “like it”. That shows genius, not revelation.',
+      explanation: 'No one can produce another Shakespeare play “like it.” That shows genius, not revelation.',
     },
     {
       id: 'qc-q22',
@@ -689,11 +689,11 @@ export const quranChallenge: Topic = {
         'The verse names 622 as its starting point',
       ],
       answer: 1,
-      explanation: 'To make it fit you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterwards is not precise.',
+      explanation: 'To make it fit you must choose which defeat to start from and which success to end with, in a war that had many of each. A prophecy whose endpoints are picked afterward is not precise.',
     },
     {
       id: 'qc-q46',
-      question: 'A Muslim says “pierced” in Psalm 22 is a mistranslation of “like a lion”. What does the lesson do?',
+      question: 'A Muslim says “pierced” in Psalm 22 is a mistranslation of “like a lion.” What does the lesson do?',
       options: [
         'Insist that every Hebrew manuscript reads “pierced”',
         'Grant he has a point, and not rest the case on that word',
@@ -701,7 +701,7 @@ export const quranChallenge: Topic = {
         'Say the old Greek translation reads “like a lion”',
       ],
       answer: 1,
-      explanation: 'Most medieval Hebrew manuscripts read “like a lion”, so the lesson will not rest the case on that word. The psalm still describes a man mocked and surrounded, his clothes divided by lot.',
+      explanation: 'Most medieval Hebrew manuscripts read “like a lion,” so the lesson will not rest the case on that word. The psalm still describes a man mocked and surrounded, his clothes divided by lot.',
     },
     {
       id: 'qc-q47',
@@ -725,7 +725,7 @@ export const quranChallenge: Topic = {
         'No one chooses his birthplace or invents a crucified Messiah',
       ],
       answer: 3,
-      explanation: 'The texts were there first, but the writers could not arrange the things that matter. Nobody chooses his birthplace, and people do not invent a fulfilment that wrecks their own hopes.',
+      explanation: 'The texts were there first, but the writers could not arrange the things that matter. Nobody chooses his birthplace, and people do not invent a fulfillment that wrecks their own hopes.',
     },
     {
       id: 'qc-q49',

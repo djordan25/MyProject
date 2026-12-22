@@ -10,7 +10,7 @@ export const understandingIslam: Topic = {
       heading: 'Why understand before you answer',
       keyLine: 'You cannot refute what you have not understood.',
       body: [
-        'You cannot refute what you have not understood. Muslims rightly object when Christians attack a caricature of Islam — just as Christians object when the Trinity is described as three gods. Represent Islam in a way a Muslim would recognise before you critique it.',
+        'You cannot refute what you have not understood. Muslims rightly object when Christians attack a caricature of Islam — just as Christians object when the Trinity is described as three gods. Represent Islam in a way a Muslim would recognize before you critique it.',
         'Remember who you are talking to: a person made in the image of God whom Christ loves, not an opponent to defeat. Our goal is to win people, not just arguments.',
       ],
       references: ['1 Peter 3:15', 'Colossians 4:5-6', '2 Timothy 2:24-26', 'Proverbs 18:13'],
@@ -33,7 +33,7 @@ export const understandingIslam: Topic = {
         'Beyond the Quran and the two Sahih collections, Muslims draw on other writings. Know what each one is, because a Muslim may accept one and brush aside another.',
         'Other hadith collections: Sunan Abi Dawud, Jami at-Tirmidhi, Sunan Ibn Majah, Sunan an-Nasa’i and Musnad Ahmad. Each hadith in them is graded by Muslim scholars as sahih (authentic), hasan (good) or da‘if (weak). When this course cites one, the popup shows its grade. A hadith graded sahih or hasan carries real weight; a weak one does not.',
         'Biography (sira): the earliest surviving full biography of Muhammad was written by Ibn Ishaq, about 120 years after his death, and survives in later editions and in the history of al-Tabari. Muslims value it for the story of Muhammad’s life, but hold it to a lower standard than the hadith, and may reject a report from it as weakly attested.',
-        'Commentary (tafsir): classical commentators such as al-Tabari, Ibn Kathir and the two Jalals explain the Quran verse by verse. They show how Muslims have traditionally read a verse, which answers the reply “that is only your interpretation”.',
+        'Commentary (tafsir): classical commentators such as al-Tabari, Ibn Kathir and the two Jalals explain the Quran verse by verse. They show how Muslims have traditionally read a verse, which answers the reply “that is only your interpretation.”',
         'Use these in order of strength: the Quran first, then Bukhari and Muslim, then other graded hadith, then commentary and biography. Say which one you are quoting.',
       ],
     },
@@ -49,9 +49,9 @@ export const understandingIslam: Topic = {
     },
     {
       heading: 'What Islam teaches about Jesus',
-      keyLine: 'Muslims honour Jesus as one of the greatest prophets, but the Quran denies that he is the Son of God or was crucified.',
+      keyLine: 'Muslims honor Jesus as one of the greatest prophets, but the Quran denies that he is the Son of God or was crucified.',
       body: [
-        'Muslims honour Jesus (Isa) as one of the greatest prophets. The Quran affirms his virgin birth (Quran 3:47), calls him the Messiah and “a word from Him” (Quran 3:45), and credits him with miracles including healing and raising the dead (Quran 3:49).',
+        'Muslims honor Jesus (Isa) as one of the greatest prophets. The Quran affirms his virgin birth (Quran 3:47), calls him the Messiah and “a word from Him” (Quran 3:45), and credits him with miracles including healing and raising the dead (Quran 3:49).',
         'But the Quran denies that Jesus is the Son of God (Quran 19:88-92), denies that he was crucified (Quran 4:157), and insists he was “but a messenger” (Quran 5:75).',
         'This gives you common ground: a Muslim already respects Jesus. Your task is to show that the Jesus of history — and even hints in the Quran itself — point to far more than a prophet.',
       ],
@@ -147,8 +147,8 @@ export const understandingIslam: Topic = {
       id: 'iu-3',
       followUps: [
         {
-          reply: 'We honour Jesus by refusing to call him God.',
-          answer: 'Jesus said the opposite: all are to honour the Son just as they honour the Father, and “Whoever does not honor the Son does not honor the Father who sent Him” (John 5:23). To give him less than he claimed is not honour.',
+          reply: 'We honor Jesus by refusing to call him God.',
+          answer: 'Jesus said the opposite: all are to honor the Son just as they honor the Father, and “Whoever does not honor the Son does not honor the Father who sent Him” (John 5:23). To give him less than he claimed is not honor.',
           followUps: [
             {
               reply: 'That is John, the last Gospel to be written. In Mark, the earliest, Jesus never claims to be God.',
@@ -163,8 +163,8 @@ export const understandingIslam: Topic = {
           ],
         },
         {
-          reply: 'The Quran honours Jesus more than you do. It defends his mother from slander, and it does not leave him to die in shame on a cross.',
-          answer: 'I am glad the Quran defends the virgin birth. But to honour a man is to take him at his word, and Jesus said he must be killed and rise again (Mark 8:31) and that he came “to give His life as a ransom for many” (Mark 10:45). He spoke of his death as the hour when he would be glorified (John 12:23-24). To say it never happened does not rescue his honour. It removes the thing he said he came to do.',
+          reply: 'The Quran honors Jesus more than you do. It defends his mother from slander, and it does not leave him to die in shame on a cross.',
+          answer: 'I am glad the Quran defends the virgin birth. But to honor a man is to take him at his word, and Jesus said he must be killed and rise again (Mark 8:31) and that he came “to give His life as a ransom for many” (Mark 10:45). He spoke of his death as the hour when he would be glorified (John 12:23-24). To say it never happened does not rescue his honor. It removes the thing he said he came to do.',
           followUps: [
             {
               reply: 'When Jesus returns he will break the cross and rule as a Muslim. That will show whose Jesus is the real one.',
@@ -363,7 +363,7 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q17',
-      question: 'A Muslim says, “We honour Jesus by refusing to call him God.” Which saying of Jesus answers this directly?',
+      question: 'A Muslim says, “We honor Jesus by refusing to call him God.” Which saying of Jesus answers this directly?',
       options: [
         'Mark 2:28',
         'John 5:23',
@@ -371,7 +371,7 @@ export const understandingIslam: Topic = {
         'Acts 17:31',
       ],
       answer: 1,
-      explanation: '“Whoever does not honor the Son does not honor the Father who sent Him” (John 5:23). To give him less than he claimed is not honour.',
+      explanation: '“Whoever does not honor the Son does not honor the Father who sent Him” (John 5:23). To give him less than he claimed is not honor.',
     },
     {
       id: 'iu-q18',
@@ -379,7 +379,7 @@ export const understandingIslam: Topic = {
       options: [
         'Jesus said he would sit at the right hand of Power',
         'Jesus called himself Lord of the Sabbath',
-        'Jesus forgave a paralysed man’s sins',
+        'Jesus forgave a paralyzed man’s sins',
         'Jesus told a man to sell everything and follow him',
       ],
       answer: 0,
@@ -419,7 +419,7 @@ export const understandingIslam: Topic = {
         'Muslims only listen to people who know Arabic',
       ],
       answer: 1,
-      explanation: 'You cannot refute what you have not understood, so represent Islam in a way a Muslim would recognise before you critique it.',
+      explanation: 'You cannot refute what you have not understood, so represent Islam in a way a Muslim would recognize before you critique it.',
     },
     {
       id: 'iu-q22',
@@ -659,7 +659,7 @@ export const understandingIslam: Topic = {
         'Sira',
       ],
       answer: 1,
-      explanation: 'Muslims honour Jesus (Isa) as one of the greatest prophets.',
+      explanation: 'Muslims honor Jesus (Isa) as one of the greatest prophets.',
     },
     {
       id: 'iu-q42',
@@ -800,7 +800,7 @@ export const understandingIslam: Topic = {
         'Most read the Quran only through the commentaries',
         'Most are not Arabs and meet the Quran in translation',
         'Most can read classical Arabic without help',
-        'Most have memorised the whole Quran in Arabic',
+        'Most have memorized the whole Quran in Arabic',
       ],
       answer: 1,
       explanation: 'Most Muslims are not Arabs and meet the Quran in translation too. The Quran also says it was made “easy for remembrance” (Quran 54:17).',
@@ -871,7 +871,7 @@ export const understandingIslam: Topic = {
       options: [
         'That promise appears only in translation, not in Arabic',
         'That verse speaks only of the Gospel, not of the Quran',
-        'That verse was cancelled by a later verse of the Quran',
+        'That verse was canceled by a later verse of the Quran',
         'That promise is in the book in question, so it cannot prove it',
       ],
       answer: 3,
@@ -927,12 +927,12 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q64',
-      question: 'A Muslim says the Quran honours Jesus more by not leaving him to die on a cross. Which reply follows the lesson?',
+      question: 'A Muslim says the Quran honors Jesus more by not leaving him to die on a cross. Which reply follows the lesson?',
       options: [
         'The cross was shameful, so it is right to deny it',
         'Jesus never spoke of his own coming death',
-        'To honour him is to take his word that he came to die',
-        'Honour lies in his miracles, not in his words',
+        'To honor him is to take his word that he came to die',
+        'Honor lies in his miracles, not in his words',
       ],
       answer: 2,
       explanation: 'Jesus said he must be killed and rise again (Mark 8:31) and came “to give His life as a ransom for many” (Mark 10:45). Denying it removes what he said he came to do.',

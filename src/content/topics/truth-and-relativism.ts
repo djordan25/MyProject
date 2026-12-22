@@ -69,7 +69,7 @@ export const truthAndRelativism: Topic = {
       objection: 'That’s true for you, but it’s not true for me.',
       response:
         'I think I know what you mean: I find it meaningful and you don’t. That’s fair. But I’m making a different kind of claim. Either Jesus rose from the dead or he didn’t. If he did, it’s true for both of us, and if he didn’t, I’m simply wrong. Would you be open to looking at whether it happened?',
-      keyPoints: ['Separate “meaningful to me” from “true”.', 'The resurrection is a claim about a fact.', 'Invite them to look at the evidence.'],
+      keyPoints: ['Separate “meaningful to me” from “true.”', 'The resurrection is a claim about a fact.', 'Invite them to look at the evidence.'],
       references: ['1 Corinthians 15:14'],
       followUps: [
         {
@@ -104,7 +104,7 @@ export const truthAndRelativism: Topic = {
       id: 'tr-rel-2',
       objection: 'It’s arrogant to claim that you have the truth and everyone else is wrong.',
       response:
-        'It would be arrogant if I thought I had worked it out by being cleverer or better than others. I don’t. I think I was shown something I could never have found myself. And notice that you think I’m mistaken, which means you also believe some views are right and others wrong. We both do. The question is which.',
+        'It would be arrogant if I thought I had worked it out by being smarter or better than others. I don’t. I think I was shown something I could never have found myself. And notice that you think I’m mistaken, which means you also believe some views are right and others wrong. We both do. The question is which.',
       keyPoints: ['Truth received, not achieved.', 'Everyone thinks some views are wrong.', 'Move to the real question.'],
       followUps: [
         {
@@ -165,7 +165,7 @@ export const truthAndRelativism: Topic = {
           followUps: [
             {
               reply: 'That is a bleak view of people. Most people I know are decent.',
-              answer: 'Compared with one another, yes, and I would say the same of the people I know. The measure Jesus uses is different: to love God with all your heart, soul, mind and strength, and your neighbour as yourself (Mark 12:30-31). I have not kept that for one whole day. It sounds bleak only if the story stops there. It goes on: “While we were still sinners, Christ died for us” (Romans 5:8).',
+              answer: 'Compared with one another, yes, and I would say the same of the people I know. The measure Jesus uses is different: to love God with all your heart, soul, mind and strength, and your neighbor as yourself (Mark 12:30-31). I have not kept that for one whole day. It sounds bleak only if the story stops there. It goes on: “While we were still sinners, Christ died for us” (Romans 5:8).',
             },
           ],
         },
@@ -184,7 +184,7 @@ export const truthAndRelativism: Topic = {
           followUps: [
             {
               reply: 'People in every religion say they have tested theirs and found it true. They cannot all have done it properly.',
-              answer: 'No, they cannot. That shows some of us have got it wrong, not that nobody can get it right. The claims also differ in kind. Many rest on something private: a revelation given to one man with no witness present, or an inner experience. Christianity puts its weight on an event proclaimed in public, with named witnesses, where friends and enemies could both challenge it. That is why I would start with the resurrection.',
+              answer: 'No, they cannot. That shows some of us have gotten it wrong, not that nobody can get it right. The claims also differ in kind. Many rest on something private: a revelation given to one man with no witness present, or an inner experience. Christianity puts its weight on an event proclaimed in public, with named witnesses, where friends and enemies could both challenge it. That is why I would start with the resurrection.',
               followUps: [
                 {
                   reply: 'You would say that. Raised a Muslim, you would find the evidence for Islam just as convincing.',
@@ -266,13 +266,13 @@ export const truthAndRelativism: Topic = {
         'John 18:37-38',
       ],
       answer: 1,
-      explanation: 'Ephesians 4:15 calls Christians to hold truth and kindness together: “speaking the truth in love”.',
+      explanation: 'Ephesians 4:15 calls Christians to hold truth and kindness together: “speaking the truth in love.”',
     },
     {
       id: 'tr-rel-q6',
       question: 'The lesson contrasts choosing an ice cream with choosing a medicine. What is the point?',
       options: [
-        'Religion is as personal a choice as a favourite flavour',
+        'Religion is as personal a choice as a favorite flavor',
         'Medicine is a matter of fact, but religion is really a matter of taste',
         'Facts can change depending on each person’s taste',
         'Some claims are matters of fact, and the resurrection is one of them',
@@ -422,7 +422,7 @@ export const truthAndRelativism: Topic = {
         'The official teaching of Rome',
       ],
       answer: 1,
-      explanation: 'The lesson calls Pilate’s reply tired and says it “is the mood of our own age”.',
+      explanation: 'The lesson calls Pilate’s reply tired and says it “is the mood of our own age.”',
     },
     {
       id: 'tr-rel-q19',
@@ -446,7 +446,7 @@ export const truthAndRelativism: Topic = {
         'Leave hard questions to church leaders',
       ],
       answer: 0,
-      explanation: 'Christians are told to examine claims, not merely to feel them: “test all things. Hold fast to what is good”.',
+      explanation: 'Christians are told to examine claims, not merely to feel them: “test all things. Hold fast to what is good.”',
     },
     {
       id: 'tr-rel-q21',
@@ -478,7 +478,7 @@ export const truthAndRelativism: Topic = {
       options: [
         'Which ice cream is best',
         'Which pill will cure the infection',
-        'Which flavour a child likes most',
+        'Which flavor a child likes most',
         'Which pudding tastes nicest',
       ],
       answer: 1,
@@ -494,7 +494,7 @@ export const truthAndRelativism: Topic = {
         '“It’s true for me because of what it means to me.”',
       ],
       answer: 1,
-      explanation: 'The resurrection is a claim about an event, so it is true for everyone or for no one, like the right medicine and unlike a favourite ice cream.',
+      explanation: 'The resurrection is a claim about an event, so it is true for everyone or for no one, like the right medicine and unlike a favorite ice cream.',
     },
     {
       id: 'tr-rel-q25',
@@ -698,7 +698,7 @@ export const truthAndRelativism: Topic = {
         'That faith and facts have nothing to do with each other',
       ],
       answer: 1,
-      explanation: 'The response grants the fair point (“I find it meaningful and you don’t”) and then separates “meaningful to me” from “true”.',
+      explanation: 'The response grants the fair point (“I find it meaningful and you don’t”) and then separates “meaningful to me” from “true.”',
     },
     {
       id: 'tr-rel-q42',
@@ -825,12 +825,12 @@ export const truthAndRelativism: Topic = {
       question: 'Someone says, “Most people I know are decent.” What measure does the lesson say Jesus uses?',
       options: [
         'Being kinder than most of the people around you',
-        'Loving God with all you are and your neighbour as yourself',
+        'Loving God with all you are and your neighbor as yourself',
         'Keeping the religious laws of your own tradition',
         'Doing more good deeds than bad ones over a lifetime',
       ],
       answer: 1,
-      explanation: 'Compared with one another, many people are decent. Jesus’ measure is to love God with all your heart, soul, mind and strength, and your neighbour as yourself.',
+      explanation: 'Compared with one another, many people are decent. Jesus’ measure is to love God with all your heart, soul, mind and strength, and your neighbor as yourself.',
     },
     {
       id: 'tr-rel-q53',

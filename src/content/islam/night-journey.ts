@@ -10,7 +10,7 @@ export const nightJourney: Topic = {
       heading: 'What Muslims believe',
       keyLine: 'Muslims believe Muhammad was carried one night from Mecca to Jerusalem and up through the seven heavens into God’s presence.',
       body: [
-        'Muslims believe that one night, a year or so before the move to Medina, Muhammad was carried from Mecca to Jerusalem and from there up through the seven heavens into the presence of God, and was back in Mecca before morning. The journey to Jerusalem is called the Isra and the ascent the Mi‘raj. Many Muslims mark the night every year, and most count it among the greatest honours given to their prophet.',
+        'Muslims believe that one night, a year or so before the move to Medina, Muhammad was carried from Mecca to Jerusalem and from there up through the seven heavens into the presence of God, and was back in Mecca before morning. The journey to Jerusalem is called the Isra and the ascent the Mi‘raj. Many Muslims mark the night every year, and most count it among the greatest honors given to their prophet.',
         'The story matters for practice as well as for devotion. According to the hadith, it was on this night that the five daily prayers were laid down. It also underlies Muslim reverence for Jerusalem, which the next lesson takes up.',
         'Treat the subject with care. You are discussing something a Muslim friend holds dear. The questions worth asking are simple ones: what do the sources say, how well do they agree, and how could anyone know that it happened?',
       ],
@@ -39,7 +39,7 @@ export const nightJourney: Topic = {
       heading: 'In the body or in a vision?',
       keyLine: 'Early Muslims did not agree whether the Night Journey was a bodily journey or a vision.',
       body: [
-        'Most Sunni scholars teach that Muhammad travelled in his body and awake. The sources are less sure. One account in al-Bukhari says that he was “in a state midway between sleep and wakefulness” when it began (Sahih al-Bukhari 3207). Another ends with the words that he “woke while he was in the Sacred Mosque” (Sahih al-Bukhari 7517). That account is unusual in other ways: it opens before his call and puts Moses, not Abraham, in the seventh heaven. The Quran’s word in 17:60, translated “sight”, is the ordinary Arabic word for a vision seen in a dream. Commentators do not all apply that verse to the Night Journey, and Ibn Abbas is quoted as saying that it was a sight seen with the eye (Sahih al-Bukhari 4716).',
+        'Most Sunni scholars teach that Muhammad traveled in his body and awake. The sources are less sure. One account in al-Bukhari says that he was “in a state midway between sleep and wakefulness” when it began (Sahih al-Bukhari 3207). Another ends with the words that he “woke while he was in the Sacred Mosque” (Sahih al-Bukhari 7517). That account is unusual in other ways: it opens before his call and puts Moses, not Abraham, in the seventh heaven. The Quran’s word in 17:60, translated “sight,” is the ordinary Arabic word for a vision seen in a dream. Commentators do not all apply that verse to the Night Journey, and Ibn Abbas is quoted as saying that it was a sight seen with the eye (Sahih al-Bukhari 4716).',
         'The earliest surviving biography sets the two views side by side. Ibn Ishaq quotes Muhammad’s wife Aisha as saying that his body stayed where it was and that God took his spirit by night, and he quotes the later caliph Mu‘awiya as calling it a true vision from God. Ibn Ishaq’s own comment is that, asleep or awake, it was true.',
         'This matters for what kind of claim it is. A bodily journey to Jerusalem is an event in the world. A vision is an experience of one man. Early Muslims did not agree which it was.',
       ],
@@ -50,7 +50,7 @@ export const nightJourney: Topic = {
       keyLine: 'Nobody saw Muhammad go, so the only reason to believe the Night Journey is that Muhammad said so.',
       body: [
         'Nobody went with Muhammad and nobody saw him go. By the hadith’s own account the people of Mecca did not believe him: “When the people of Quraish did not believe me” is how he begins one report (Sahih al-Bukhari 3886). Ibn Ishaq adds that many who had become Muslims gave up their faith over it. What is offered as confirmation is that God showed him Jerusalem so that he could describe it to his questioners (Sahih al-Bukhari 3886; Sahih Muslim 172). We are not told what he said about Jerusalem. Ibn Ishaq adds that he described caravans on the road and that the details were checked. All these reports are part of the tradition written down generations later.',
-        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, “or you ascend into the sky”. The answer given is: “Exalted is my Lord! Was I ever but a human messenger” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “The signs are only with Allah, and I am only a clear warner” (Quran 29:50). The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
+        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, “or you ascend into the sky.” The answer given is: “Exalted is my Lord! Was I ever but a human messenger” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “The signs are only with Allah, and I am only a clear warner” (Quran 29:50). The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
         'So the Night Journey cannot do what a miracle is supposed to do. It is not evidence that Muhammad was a prophet, because the only reason to believe it is that Muhammad said so.',
       ],
       references: ['Sahih al-Bukhari 3886', 'Quran 17:90-93', 'Quran 29:50-51'],
@@ -79,7 +79,7 @@ export const nightJourney: Topic = {
   objections: [
     {
       id: 'nj-1',
-      objection: 'The Night Journey is one of the Prophet’s greatest miracles. In a single night he travelled to Jerusalem and through the seven heavens.',
+      objection: 'The Night Journey is one of the Prophet’s greatest miracles. In a single night he traveled to Jerusalem and through the seven heavens.',
       response:
         'I understand why it is precious to you, and I don’t say that God could not do it. My question is how anyone could know that it happened. The Quran gives it one verse, which mentions a journey by night between two places of worship and says nothing of the heavens (Quran 17:1). Nobody went with him and nobody saw him go. And in that same surah, when his opponents demand that he ascend into the sky, the answer he is given is, “Exalted is my Lord! Was I ever but a human messenger” (Quran 17:93). A miracle is meant to be a sign to others. This one was seen by no one, so it cannot be a reason to believe in him. You have to believe in him first, and then you accept it on his word.',
       keyPoints: [
@@ -95,7 +95,7 @@ export const nightJourney: Topic = {
           followUps: [
             {
               reply: 'Abu Bakr believed at once. That is why he is called al-Siddiq, the one who affirms the truth.',
-              answer: 'He did, and the story does him credit as a loyal friend. But look at his reason as Ibn Ishaq gives it. He said that if Muhammad said so, then it was true, because he already believed him about messages from heaven. That is trust in a man, and it is exactly my point. The Night Journey is believed because Muhammad is believed. It cannot then be turned round and offered as a reason for believing him.',
+              answer: 'He did, and the story does him credit as a loyal friend. But look at his reason as Ibn Ishaq gives it. He said that if Muhammad said so, then it was true, because he already believed him about messages from heaven. That is trust in a man, and it is exactly my point. The Night Journey is believed because Muhammad is believed. It cannot then be turned around and offered as a reason for believing him.',
             },
           ],
         },
@@ -115,7 +115,7 @@ export const nightJourney: Topic = {
       followUps: [
         {
           reply: 'Paul said that he was caught up to the third heaven, and nobody saw that either. You accept Paul.',
-          answer: 'A fair comparison, and the difference is in how Paul treats it. He mentions it once, fourteen years afterwards, and only because he has been pushed into defending himself. He says he does not even know whether it was in the body or out of it. He says he heard “things that man is not permitted to tell” (2 Corinthians 12:4). And he refuses to rest his authority on it, “so no one will credit me with more than he sees in me or hears from me” (2 Corinthians 12:6). No Christian teaching or duty comes from that vision. The Night Journey is the opposite. A pillar of Islam, the five daily prayers, is said to have been given in it.',
+          answer: 'A fair comparison, and the difference is in how Paul treats it. He mentions it once, fourteen years afterward, and only because he has been pushed into defending himself. He says he does not even know whether it was in the body or out of it. He says he heard “things that man is not permitted to tell” (2 Corinthians 12:4). And he refuses to rest his authority on it, “so no one will credit me with more than he sees in me or hears from me” (2 Corinthians 12:6). No Christian teaching or duty comes from that vision. The Night Journey is the opposite. A pillar of Islam, the five daily prayers, is said to have been given in it.',
           followUps: [
             {
               reply: 'Your Bible is full of visions with no witnesses: Isaiah, Ezekiel, the Revelation of John. You accept those.',
@@ -257,7 +257,7 @@ export const nightJourney: Topic = {
         'With al-Buraq returning to heaven',
       ],
       answer: 0,
-      explanation: 'Another account (3207) begins “in a state midway between sleep and wakefulness”.',
+      explanation: 'Another account (3207) begins “in a state midway between sleep and wakefulness.”',
     },
     {
       id: 'nj-q6',
@@ -386,7 +386,7 @@ export const nightJourney: Topic = {
         'Whether God could do it, and why he would want to',
         'What the sources say, how well they agree, how anyone could know',
         'Whether a winged animal could really carry a man so far in one night',
-        'Whether Muslims truly believe it or only honour it',
+        'Whether Muslims truly believe it or only honor it',
       ],
       answer: 1,
       explanation: 'Treat the subject with care. The questions worth asking are simple: what the sources say, how well they agree, and how anyone could know.',
@@ -413,7 +413,7 @@ export const nightJourney: Topic = {
         'The verse asking whether the Book is not enough for them',
       ],
       answer: 0,
-      explanation: 'Muslims connect the ascent with the vision “At the Lote Tree of the Utmost Boundary”, though that passage does not say when or how he came there.',
+      explanation: 'Muslims connect the ascent with the vision “At the Lote Tree of the Utmost Boundary,” though that passage does not say when or how he came there.',
     },
     {
       id: 'nj-q19',
@@ -425,7 +425,7 @@ export const nightJourney: Topic = {
         'From the Ascension of Isaiah',
       ],
       answer: 2,
-      explanation: 'The Quran offers a night journey, a vision at a heavenly tree and a “sight”. Everything else comes from the hadith and the biography.',
+      explanation: 'The Quran offers a night journey, a vision at a heavenly tree and a “sight.” Everything else comes from the hadith and the biography.',
     },
     {
       id: 'nj-q20',
@@ -492,7 +492,7 @@ export const nightJourney: Topic = {
       question: 'What do most Sunni scholars teach about the journey?',
       options: [
         'That it was a dream seen in his bed',
-        'That he travelled in his body and awake',
+        'That he traveled in his body and awake',
         'That only his spirit made the journey',
         'That it was a parable rather than an event at all',
       ],
@@ -563,7 +563,7 @@ export const nightJourney: Topic = {
       id: 'nj-q31',
       question: 'What does the hadith offer as confirmation of the journey?',
       options: [
-        'Abu Bakr travelled with him and saw it',
+        'Abu Bakr traveled with him and saw it',
         'God showed him Jerusalem so he could describe it',
         'The Quraysh saw al-Buraq cross the night sky above Mecca',
         'He brought back the ring of the prophets',
@@ -581,7 +581,7 @@ export const nightJourney: Topic = {
         'The Quraysh had already accepted his message',
       ],
       answer: 0,
-      explanation: 'Quran 17:1 says the journey was “to show him of Our signs”, so Muslims say it was not meant to convince unbelievers.',
+      explanation: 'Quran 17:1 says the journey was “to show him of Our signs,” so Muslims say it was not meant to convince unbelievers.',
     },
     {
       id: 'nj-q33',
@@ -593,7 +593,7 @@ export const nightJourney: Topic = {
         'That signs are with Allah and he is only a clear warner',
       ],
       answer: 3,
-      explanation: 'He is told to say, “The signs are only with Allah, and I am only a clear warner”, and the next verse asks whether the Book is not enough.',
+      explanation: 'He is told to say, “The signs are only with Allah, and I am only a clear warner,” and the next verse asks whether the Book is not enough.',
     },
     {
       id: 'nj-q34',

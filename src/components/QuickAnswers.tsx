@@ -21,14 +21,14 @@ function AnswerBody({ r }: { r: SaidLine }) {
       <RefList refs={r.references} />
       <div className="row end">
         <EdButton asChild variant="secondary" size="sm">
-          <Link to={`/topic/${r.topicId}/objections`}>Practise this topic <EdIcon name="ArrowRight" size="xs" /></Link>
+          <Link to={`/topic/${r.topicId}/objections`}>Practice this topic <EdIcon name="ArrowRight" size="xs" /></Link>
         </EdButton>
       </div>
     </>
   );
 }
 
-/** In-the-moment help: type roughly what someone said and read the closest answer straight away. */
+/** In-the-moment help: type roughly what someone said and read the closest answer right away. */
 export default function QuickAnswers({ q, onPick }: { q: string; onPick: (text: string) => void }) {
   const results = useMemo(() => quickAnswers(q), [q]);
 

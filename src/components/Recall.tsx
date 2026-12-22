@@ -35,7 +35,7 @@ export default function Recall({ topics = [], fixed, count = 8, onFinish }: Prop
   if (done) {
     return (
       <section className="card quiz-result">
-        <h2>{correct === items.length ? 'All from memory!' : correct / items.length >= 0.7 ? 'Well done!' : 'Keep practising'}</h2>
+        <h2>{correct === items.length ? 'All from memory!' : correct / items.length >= 0.7 ? 'Well done!' : 'Keep practicing'}</h2>
         <p className="big">{correct} / {items.length}</p>
         <p className="muted">Misses come back first next time; the rest return for review after a day, then longer gaps.</p>
         <EdButton variant="primary" onClick={() => { setRound((r) => r + 1); setI(0); setResult(null); setCorrect(0); setDone(false); }}>
@@ -72,7 +72,7 @@ export default function Recall({ topics = [], fixed, count = 8, onFinish }: Prop
       {result !== null && (
         <div className="row end">
           <EdButton variant="primary" trailingIcon={<EdIcon name="ArrowRight" size="sm" />} onClick={next}>
-            {i + 1 < items.length ? 'Next' : fixed ? 'Carry on' : 'See results'}
+            {i + 1 < items.length ? 'Next' : fixed ? 'Continue' : 'See results'}
           </EdButton>
         </div>
       )}
@@ -80,7 +80,7 @@ export default function Recall({ topics = [], fixed, count = 8, onFinish }: Prop
   );
 }
 
-type Step<K extends RecallItem['kind']> = { item: Extract<RecallItem, { kind: K }>; result: boolean | null; onAnswer: (right: boolean, given?: string) => void; /** In an exam the answer is not shown, and a gap always gives its first letter, so that a fair synonym is not marked wrong. */ exam?: boolean };
+type Step<K extends RecallItem['kind']> = { item: Extract<RecallItem, { kind: K }>; result: boolean | null; onAnswer: (right: boolean, given?: string) => void; /** In an exam the answer is not shown, and a gap always gives its first letter, so that a fair synonym is not graded wrong. */ exam?: boolean };
 
 export function KeyGap({ item, result, onAnswer, exam }: Step<'key'>) {
   const [typed, setTyped] = useState('');
@@ -109,7 +109,7 @@ export function KeyGap({ item, result, onAnswer, exam }: Step<'key'>) {
         </form>
       ) : (
         <p className="reveal">
-          <strong>{result ? 'Right.' : typed.trim() ? `Not quite: you wrote “${typed.trim()}”.` : 'Here it is.'}</strong> The key line reads as above.
+          <strong>{result ? 'Right.' : typed.trim() ? `Not quite: you wrote “${typed.trim()}.”` : 'Here it is.'}</strong> The key line reads as above.
         </p>
       )}
     </>

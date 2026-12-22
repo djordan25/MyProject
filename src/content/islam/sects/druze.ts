@@ -32,17 +32,17 @@ export const druze: Topic = {
       keyLine: 'The Druze scriptures are not given to outsiders, and most Druze have not read them either.',
       body: [
         'Take care here. The Druze scriptures are not given to outsiders, and most Druze have not read them either. What follows comes from published scholarship, and the scholars do not all agree. Say “I have read that” and ask your friend whether it is so.',
-        'The centre is the oneness of God. God is one, and his nature is beyond human description. The sacred book is the Epistles of Wisdom (Rasa’il al-Hikma), a collection of letters and treatises from the first years of the movement, chief among them the writings of Hamza and Baha al-Din. Samy Swayd, writing in the Encyclopedia of Religion, describes it as an interpretation of the teaching of the Bible and the Quran, not a separate book of revelations.',
+        'The center is the oneness of God. God is one, and his nature is beyond human description. The sacred book is the Epistles of Wisdom (Rasa’il al-Hikma), a collection of letters and treatises from the first years of the movement, chief among them the writings of Hamza and Baha al-Din. Samy Swayd, writing in the Encyclopedia of Religion, describes it as an interpretation of the teaching of the Bible and the Quran, not a separate book of revelations.',
         'The hardest point is al-Hakim. Outside scholars, among them the historian Philip Hitti, report that the Druze writings teach a series of appearances of God in human form and treat al-Hakim as the last and most perfect of them. Swayd writes that al-Hakim apparently never claimed to be divine, that others attributed the claim to him, and that it was al-Darazi who altered Hamza’s teaching to present the caliph as divine. Do not tell a Druze what he believes about this. Ask him.',
-        'By Swayd’s account Druze teaching honours seven great messengers: Adam, Noah, Abraham, Moses, Jesus, Muhammad and Muhammad ibn Isma‘il. Daniel De Smet, who edited the first two volumes of the Epistles, finds Hamza’s letters far harsher towards the lawgiving prophets. Jethro, the father-in-law of Moses, whom the Druze know as the prophet Shu‘ayb, holds a special place. His shrine at Hittin, above the Sea of Galilee, is often called the most sacred Druze site, and Druze gather there for a festival each April. Hitti also reports that Baha al-Din, in an epistle on Christianity, identifies Hamza with the Messiah.',
+        'By Swayd’s account Druze teaching honors seven great messengers: Adam, Noah, Abraham, Moses, Jesus, Muhammad and Muhammad ibn Isma‘il. Daniel De Smet, who edited the first two volumes of the Epistles, finds Hamza’s letters far harsher toward the lawgiving prophets. Jethro, the father-in-law of Moses, whom the Druze know as the prophet Shu‘ayb, holds a special place. His shrine at Hittin, above the Sea of Galilee, is often called the most sacred Druze site, and Druze gather there for a festival each April. Hitti also reports that Baha al-Din, in an epistle on Christianity, identifies Hamza with the Messiah.',
       ],
     },
     {
       heading: 'The wise and the uninitiated',
       keyLine: 'Most Druze are uninitiated and are not taught the doctrine in detail, so questions serve better than arguments.',
       body: [
-        'The community has two classes. The ‘uqqal, “the wise”, are men and women who have been admitted, after a long testing, to the reading of the Epistles. They are known by their dark clothes and white head coverings. They meet on Thursday evenings in a plain house of prayer called a khalwa.',
-        'Everyone else belongs to the juhhal, “the ignorant”, which here means the uninitiated. They are the large majority. They are expected to live by the community’s moral code, but they are not taught its doctrine in any detail.',
+        'The community has two classes. The ‘uqqal, “the wise,” are men and women who have been admitted, after a long testing, to the reading of the Epistles. They are known by their dark clothes and white head coverings. They meet on Thursday evenings in a plain house of prayer called a khalwa.',
+        'Everyone else belongs to the juhhal, “the ignorant,” which here means the uninitiated. They are the large majority. They are expected to live by the community’s moral code, but they are not taught its doctrine in any detail.',
         'So your Druze friend may know less about Druze theology than this lesson has told you. That is no reason to feel superior, and it is no opening for a lecture. A Pew survey in Israel found that about eight in ten Druze there describe their identity as a matter of ancestry and culture, or of these together with religion, and that more than nine in ten are proud of it. Being Druze is first of all belonging.',
         'This is why questions serve better than arguments. “What does being Druze mean to you?” “What were you taught about God as a child?” “What do you expect when you die?” Then listen to the answers.',
       ],
@@ -61,7 +61,7 @@ export const druze: Topic = {
       keyLine: 'The Druze faith grew out of Islam, but many Muslims have not counted it as Islam.',
       body: [
         'The Druze faith grew out of Islam, but many Muslims have not counted it as Islam. It set aside the ritual observance of the pillars, it teaches rebirth, and it has a scripture besides the Quran. Many Druze do not call themselves Muslims. Others do, among them many of their religious leaders and scholars. Ask, and do not assume.',
-        'Lebanon shows the ambiguity. It recognises eighteen religious communities and counts the Druze among the five Muslim ones, also when seats in parliament are divided equally between Christians and Muslims. Yet the Druze have their own religious courts and elect their own head, the Sheikh al-Aql.',
+        'Lebanon shows the ambiguity. It recognizes eighteen religious communities and counts the Druze among the five Muslim ones, also when seats in parliament are divided equally between Christians and Muslims. Yet the Druze have their own religious courts and elect their own head, the Sheikh al-Aql.',
         'For you the practical point is this. The main Islam track argues from the Quran and from the hadith collections of al-Bukhari and Muslim. A Druze does not treat the hadith as an authority, does not live under Islamic law, and reads the Quran for an inner meaning. Arguments about the preservation of the Quran or the life of Muhammad will mostly miss him. Begin somewhere else.',
       ],
     },
@@ -69,9 +69,9 @@ export const druze: Topic = {
       heading: 'Where the gospel meets a Druze',
       keyLine: 'The gospel offers a Druze friend one life and then resurrection, truth told openly, and assurance of eternal life.',
       body: [
-        'Start with what you share. You both confess one God. The Druze prize truthful speech, and so did Jesus: “Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’” (Matthew 5:37). They honour Jesus, and by Swayd’s account the Druze writings count the New Testament among the sources of their teaching. And they honour Jethro, who in the Bible rejoices at what the LORD did for Israel and says, “Now I know that the LORD is greater than all other gods” (Exodus 18:11).',
+        'Start with what you share. You both confess one God. The Druze prize truthful speech, and so did Jesus: “Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’” (Matthew 5:37). They honor Jesus, and by Swayd’s account the Druze writings count the New Testament among the sources of their teaching. And they honor Jethro, who in the Bible rejoices at what the LORD did for Israel and says, “Now I know that the LORD is greater than all other gods” (Exodus 18:11).',
         'Then come to the differences, gently and plainly. First, one life. Scripture says that “man is appointed to die once, and after that to face judgment” (Hebrews 9:27). Jesus told the dying thief, “today you will be with Me in Paradise” (Luke 23:43). The Christian hope is resurrection, not return: this same person, raised and made new. And rebirth cannot deal with guilt. On the Druze account itself the judgment still waits at the end of all the lives.',
-        'Second, open truth. Jesus said, “I have spoken openly to the world… I said nothing in secret” (John 18:20). He told his disciples, “what is whispered in your ear, proclaim from the housetops” (Matthew 10:27). Paul says that the mystery once hidden “is now revealed”, and that “We proclaim Him, admonishing and teaching everyone with all wisdom” (Colossians 1:25-28). There is no inner circle. A dying thief, a child and a scholar receive the same Christ.',
+        'Second, open truth. Jesus said, “I have spoken openly to the world… I said nothing in secret” (John 18:20). He told his disciples, “what is whispered in your ear, proclaim from the housetops” (Matthew 10:27). Paul says that the mystery once hidden “is now revealed,” and that “We proclaim Him, admonishing and teaching everyone with all wisdom” (Colossians 1:25-28). There is no inner circle. A dying thief, a child and a scholar receive the same Christ.',
         'Third, God’s final word. “On many past occasions and in many different ways, God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son” (Hebrews 1:1-2). The Son is not one messenger in a series, to be followed by a later and fuller one. Fourth, assurance. John wrote “so that you may know that you have eternal life” (1 John 5:13). Ask your friend whether he knows that he is forgiven, and what that knowledge rests on.',
       ],
       references: ['Matthew 5:37', 'Exodus 18:9-12', 'Hebrews 9:27', 'Luke 23:43', 'John 18:20', 'Matthew 10:27', 'Colossians 1:25-28', 'Hebrews 1:1-2', '1 John 5:13'],
@@ -91,12 +91,12 @@ export const druze: Topic = {
   objections: [
     {
       id: 'drz-1',
-      objection: 'We already honour Jesus. He is one of our prophets, and we respect the Gospel. Why would I need to become a Christian?',
+      objection: 'We already honor Jesus. He is one of our prophets, and we respect the Gospel. Why would I need to become a Christian?',
       response:
-        'I’m glad you honour him, and it gives us a place to begin. To honour a teacher is to take his words seriously, so may I ask what you make of what he said about himself? He did not present himself as one guide among several. He said, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). He said he would give his life “as a ransom for many” (Mark 10:45). Those words are in the Gospels. I am not asking you to join my community. I am asking who Jesus is.',
+        'I’m glad you honor him, and it gives us a place to begin. To honor a teacher is to take his words seriously, so may I ask what you make of what he said about himself? He did not present himself as one guide among several. He said, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). He said he would give his life “as a ransom for many” (Mark 10:45). Those words are in the Gospels. I am not asking you to join my community. I am asking who Jesus is.',
       keyPoints: [
-        'Welcome the honour they give Jesus and start there.',
-        'Honouring a teacher means weighing what he said about himself.',
+        'Welcome the honor they give Jesus and start there.',
+        'Honoring a teacher means weighing what he said about himself.',
         'The question is who Jesus is, not which community to join.',
       ],
       references: ['John 14:6', 'Mark 10:45', 'Hebrews 1:1-2'],
@@ -114,7 +114,7 @@ export const druze: Topic = {
                 {
                   reply: 'Jesus himself taught in parables, and told his disciples that the mysteries were given to them and not to the crowd.',
                   answer:
-                    'He did say that (Mark 4:11). In the same chapter he says why: “there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light” (Mark 4:22). The hiding was for a short time before the cross, and afterwards he sent the same disciples to teach all nations everything he had commanded (Matthew 28:19-20). Paul calls the gospel a mystery that “is now revealed” (Colossians 1:26). In Christianity the mystery has been made public.',
+                    'He did say that (Mark 4:11). In the same chapter he says why: “there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light” (Mark 4:22). The hiding was for a short time before the cross, and afterward he sent the same disciples to teach all nations everything he had commanded (Matthew 28:19-20). Paul calls the gospel a mystery that “is now revealed” (Colossians 1:26). In Christianity the mystery has been made public.',
                 },
               ],
             },
@@ -123,12 +123,12 @@ export const druze: Topic = {
         {
           reply: 'Druze and Christians have lived side by side in these mountains for centuries. We respect your faith. Respect ours and leave it there.',
           answer:
-            'I do respect it, and our friendship does not depend on your agreeing with me. But your own precepts put truthful speech first. If I believe Jesus is the only Saviour and say nothing to a friend, I am not being truthful with you. He also commanded his followers to make disciples of all nations (Matthew 28:19-20). So I will tell you what I believe, and you are free to weigh it.',
+            'I do respect it, and our friendship does not depend on your agreeing with me. But your own precepts put truthful speech first. If I believe Jesus is the only Savior and say nothing to a friend, I am not being truthful with you. He also commanded his followers to make disciples of all nations (Matthew 28:19-20). So I will tell you what I believe, and you are free to weigh it.',
           followUps: [
             {
               reply: 'Then speak if you must. But do not expect me to change.',
               answer:
-                'That is fair. I cannot change anyone, and I would not want a change that was only to please me. Jesus said no one comes to him unless the Father draws him (John 6:44). All I ask is that you read one Gospel for yourself and see whether the Jesus you honour is the Jesus who is there.',
+                'That is fair. I cannot change anyone, and I would not want a change that was only to please me. Jesus said no one comes to him unless the Father draws him (John 6:44). All I ask is that you read one Gospel for yourself and see whether the Jesus you honor is the Jesus who is there.',
             },
           ],
         },
@@ -159,7 +159,7 @@ export const druze: Topic = {
                 {
                   reply: 'Then why not believe quietly in my heart and stay as I am? We have always kept our faith hidden when we had to.',
                   answer:
-                    'Many begin quietly, and God is patient with that. Nicodemus first came to Jesus at night, and Joseph of Arimathea was a disciple in secret, yet both came forward on the day of the cross (John 19:38-39). But Jesus does not allow hiding to be the settled state: “everyone who confesses Me before men, I will also confess him before My Father in heaven” (Matthew 10:32-33). When and how to speak takes wisdom, and others who have walked this road can help. The direction, though, is towards the light.',
+                    'Many begin quietly, and God is patient with that. Nicodemus first came to Jesus at night, and Joseph of Arimathea was a disciple in secret, yet both came forward on the day of the cross (John 19:38-39). But Jesus does not allow hiding to be the settled state: “everyone who confesses Me before men, I will also confess him before My Father in heaven” (Matthew 10:32-33). When and how to speak takes wisdom, and others who have walked this road can help. The direction, though, is toward the light.',
                 },
               ],
             },
@@ -185,7 +185,7 @@ export const druze: Topic = {
       response:
         'There is a great deal in that I agree with. God is one, and he requires truth and love. But the religions do not only give moral teaching. They make claims about what is real, and the claims conflict. Either we die once and face judgment or we live many lives. Either Jesus rose from the dead or he did not. The Christian faith stands on that event, not on an ethic: “Christ died for our sins according to the Scriptures… He was buried… He was raised on the third day” (1 Corinthians 15:3-7). Paul adds that “if Christ has not been raised, your faith is futile” (1 Corinthians 15:17). A wisdom that leaves that out is not the same wisdom.',
       keyPoints: [
-        'Agree on the ethics: one God, truth, love of neighbour.',
+        'Agree on the ethics: one God, truth, love of neighbor.',
         'The faiths conflict on facts: one life or many, whether Christ rose.',
         'The gospel is news of an event, not only moral wisdom.',
       ],
@@ -194,7 +194,7 @@ export const druze: Topic = {
         {
           reply: 'Those doctrines are the outer shell. The mature look past them to the oneness of God.',
           answer:
-            'Who decided that the cross is shell and the oneness of God is kernel? Not Jesus. Christians confess the oneness of God as firmly as you do (Deuteronomy 6:4), and Jesus still put his death at the centre of his message: “The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations” (Luke 24:46-47). The question is not whether God is one. It is whether the one God has acted to forgive.',
+            'Who decided that the cross is shell and the oneness of God is kernel? Not Jesus. Christians confess the oneness of God as firmly as you do (Deuteronomy 6:4), and Jesus still put his death at the center of his message: “The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations” (Luke 24:46-47). The question is not whether God is one. It is whether the one God has acted to forgive.',
           followUps: [
             {
               reply: 'God is beyond every attribute and every name. To say he has a Son, or that he became a man, is to limit him.',
@@ -318,7 +318,7 @@ export const druze: Topic = {
       id: 'drz-6',
       objection: 'We are the Unitarians. We hold the pure oneness of God. Christians say God is three, and that God became a man and died. That is not oneness.',
       response:
-        'Christians do not say there are three gods. We confess with Moses and with Jesus, “the Lord our God, the Lord is One” (Mark 12:29). What we say is that the one God has made himself known as Father, Son and Holy Spirit, and Jesus put the three under a single name when he sent his disciples to baptise (Matthew 28:19-20). We did not reach this by speculation. We reached it because of Jesus: “the Word was with God, and the Word was God”, and “The Word became flesh and made His dwelling among us” (John 1:1, 14).',
+        'Christians do not say there are three gods. We confess with Moses and with Jesus, “the Lord our God, the Lord is One” (Mark 12:29). What we say is that the one God has made himself known as Father, Son and Holy Spirit, and Jesus put the three under a single name when he sent his disciples to baptize (Matthew 28:19-20). We did not reach this by speculation. We reached it because of Jesus: “the Word was with God, and the Word was God,” and “The Word became flesh and made His dwelling among us” (John 1:1, 14).',
       keyPoints: [
         'Christians confess one God, not three.',
         'The Trinity comes from what God has shown of himself in Jesus.',
@@ -334,12 +334,12 @@ export const druze: Topic = {
             {
               reply: 'The divine does not enter flesh, suffer and die. God is not touched by what is human.',
               answer:
-                'That is the wonder of the gospel, and I do not want to soften it. The Son, “existing in the form of God”, took “the form of a servant” and “became obedient to death—even death on a cross” (Philippians 2:6-8). He did it for a reason: “He too shared in their humanity, so that by His death He might destroy him who holds the power of death” (Hebrews 2:14-15). A God who only appears among men, and is never touched by our condition, cannot bear my sin or die my death. The God of the gospel has done both.',
+                'That is the wonder of the gospel, and I do not want to soften it. The Son, “existing in the form of God,” took “the form of a servant” and “became obedient to death—even death on a cross” (Philippians 2:6-8). He did it for a reason: “He too shared in their humanity, so that by His death He might destroy him who holds the power of death” (Hebrews 2:14-15). A God who only appears among men, and is never touched by our condition, cannot bear my sin or die my death. The God of the gospel has done both.',
               followUps: [
                 {
-                  reply: 'A God who is crucified is a defeated God. We honour strength and dignity.',
+                  reply: 'A God who is crucified is a defeated God. We honor strength and dignity.',
                   answer:
-                    'Paul knew that reaction. He called the message of Christ crucified “a stumbling block to Jews and foolishness to Gentiles” (1 Corinthians 1:23-24). But Jesus was not overpowered. He said of his life, “No one takes it from Me, but I lay it down of My own accord” (John 10:18), and on the third day he rose. Your own precepts honour the man who protects his brethren, and “Greater love has no one than this, that he lay down his life for his friends” (John 15:13).',
+                    'Paul knew that reaction. He called the message of Christ crucified “a stumbling block to Jews and foolishness to Gentiles” (1 Corinthians 1:23-24). But Jesus was not overpowered. He said of his life, “No one takes it from Me, but I lay it down of My own accord” (John 10:18), and on the third day he rose. Your own precepts honor the man who protects his brethren, and “Greater love has no one than this, that he lay down his life for his friends” (John 15:13).',
                 },
               ],
             },
@@ -438,7 +438,7 @@ export const druze: Topic = {
         'Initiated men and women admitted to reading the Epistles of Wisdom',
       ],
       answer: 3,
-      explanation: 'The ‘uqqal are “the wise”. The uninitiated majority are the juhhal.',
+      explanation: 'The ‘uqqal are “the wise.” The uninitiated majority are the juhhal.',
     },
     {
       id: 'drz-q8',
@@ -492,7 +492,7 @@ export const druze: Topic = {
     },
     {
       id: 'drz-q13',
-      question: 'A Druze friend says Jesus called John the Baptist “Elijah”, so the Gospel teaches the return of souls. What is a sound reply?',
+      question: 'A Druze friend says Jesus called John the Baptist “Elijah,” so the Gospel teaches the return of souls. What is a sound reply?',
       options: [
         'That verse was added to the Gospel at a later date',
         'John denied being Elijah, and came “in the spirit and power of Elijah”',
@@ -504,7 +504,7 @@ export const druze: Topic = {
     },
     {
       id: 'drz-q14',
-      question: 'Which biblical figure do the Druze especially honour, with a shrine at Hittin above the Sea of Galilee?',
+      question: 'Which biblical figure do the Druze especially honor, with a shrine at Hittin above the Sea of Galilee?',
       options: [
         'Jethro, the father-in-law of Moses',
         'Elijah, the prophet taken up into heaven',
@@ -705,9 +705,9 @@ export const druze: Topic = {
       id: 'drz-q31',
       question: 'When you raise a point of Druze doctrine, how does the lesson suggest you put it?',
       options: [
-        '“Your scriptures teach this”, and then show him the passage itself',
-        '“I have read that”, and then ask your friend whether it is so',
-        '“Every Druze believes this”, and then answer the belief',
+        '“Your scriptures teach this,” and then show him the passage itself',
+        '“I have read that,” and then ask your friend whether it is so',
+        '“Every Druze believes this,” and then answer the belief',
         'Say nothing about it, since the doctrines are secret',
       ],
       answer: 1,
@@ -803,7 +803,7 @@ export const druze: Topic = {
       options: [
         'At once, in the next birth that follows each death',
         'At the end of each life, before the soul is reborn',
-        'Never, since every soul simply returns for ever',
+        'Never, since every soul simply returns forever',
         'Only at the Day of Judgment, after a great many lives',
       ],
       answer: 3,
@@ -863,7 +863,7 @@ export const druze: Topic = {
       options: [
         'It never arose inside Islam, but among the Christians of Egypt',
         'It arose in Persia, far from the Arab lands of the caliphs',
-        'It forbids its people to read or honour the Quran at all',
+        'It forbids its people to read or honor the Quran at all',
         'It set aside the pillars, teaches rebirth and has another scripture',
       ],
       answer: 3,
@@ -871,7 +871,7 @@ export const druze: Topic = {
     },
     {
       id: 'drz-q45',
-      question: 'How many religious communities does Lebanon recognise, and where are the Druze counted?',
+      question: 'How many religious communities does Lebanon recognize, and where are the Druze counted?',
       options: [
         'Eighteen, with the Druze counted among the Christian ones',
         'Eighteen, with the Druze among the five Muslim ones',
@@ -879,7 +879,7 @@ export const druze: Topic = {
         'Five, with the Druze counted on their own',
       ],
       answer: 1,
-      explanation: 'Lebanon recognises eighteen communities and counts the Druze among the five Muslim ones, yet they have their own courts and their own head.',
+      explanation: 'Lebanon recognizes eighteen communities and counts the Druze among the five Muslim ones, yet they have their own courts and their own head.',
     },
     {
       id: 'drz-q46',
@@ -912,7 +912,7 @@ export const druze: Topic = {
         'Truthful speech',
         'Protecting one’s brethren',
         'Contentment with God',
-        'Honour for Jethro',
+        'Honor for Jethro',
       ],
       answer: 0,
       explanation: 'The Druze prize truthful speech, and so did Jesus: let your Yes be Yes and your No be No.',
@@ -927,7 +927,7 @@ export const druze: Topic = {
         'That the LORD is greater than all other gods',
       ],
       answer: 3,
-      explanation: 'Jethro rejoices at what the LORD did for Israel and says the LORD is greater than all other gods. The Druze honour him.',
+      explanation: 'Jethro rejoices at what the LORD did for Israel and says the LORD is greater than all other gods. The Druze honor him.',
     },
     {
       id: 'drz-q50',
@@ -936,7 +936,7 @@ export const druze: Topic = {
         'Return: a new life in a better and higher body',
         'Resurrection: this same person, raised and made new',
         'Release: the soul set free from every body',
-        'Rest: the soul asleep and at peace for ever',
+        'Rest: the soul asleep and at peace forever',
       ],
       answer: 1,
       explanation: 'The Christian hope is resurrection, not return: this same person, raised and made new.',
@@ -960,14 +960,14 @@ export const druze: Topic = {
         'There is no inner circle; all receive the same Christ',
         'The deepest truths are still kept back for the mature and the wise',
         'Only the apostles received the hidden mystery',
-        'Truth is open, but only to those who are baptised',
+        'Truth is open, but only to those who are baptized',
       ],
       answer: 0,
-      explanation: 'Jesus said nothing in secret, and the mystery “is now revealed”. A dying thief, a child and a scholar receive the same Christ.',
+      explanation: 'Jesus said nothing in secret, and the mystery “is now revealed.” A dying thief, a child and a scholar receive the same Christ.',
     },
     {
       id: 'drz-q53',
-      question: 'Under “assurance”, what does the lesson suggest you ask your friend?',
+      question: 'Under “assurance,” what does the lesson suggest you ask your friend?',
       options: [
         'Whether he has read the Epistles of Wisdom for himself yet',
         'Whether he believes that al-Hakim was divine',
@@ -1131,7 +1131,7 @@ export const druze: Topic = {
         'Christians confess that Jesus became God by obedience',
       ],
       answer: 0,
-      explanation: 'Christians do not say there are three gods. With Moses and Jesus they confess “the Lord is One”, known as Father, Son and Holy Spirit.',
+      explanation: 'Christians do not say there are three gods. With Moses and Jesus they confess “the Lord is One,” known as Father, Son and Holy Spirit.',
     },
     {
       id: 'drz-q67',

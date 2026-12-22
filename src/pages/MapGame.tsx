@@ -91,7 +91,7 @@ export default function MapGame() {
   return (
     <>
       {head}
-      <p className="muted">One place is marked. Which is it? The grey dots are the other places this lesson names.</p>
+      <p className="muted">One place is marked. Which is it? The gray dots are the other places this lesson names.</p>
       <div className="step-bar" role="progressbar" aria-label="Round progress" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={i + 1} aria-valuetext={`Place ${i + 1} of ${questions.length}`}>
         {questions.map((_, n) => <i key={n} className={n < i ? 'past' : n === i ? 'now' : ''} />)}
       </div>

@@ -12,7 +12,7 @@ export const archaeologyAndTheBible: Topic = {
       body: [
         'Archaeology studies what people left behind: walls, pottery, tombs, coins and, now and then, writing. It is always partial. Only a fraction of ancient sites have been dug, only a part of each, and most of what was written in the Bible’s world was on papyrus or leather, which rots.',
         'It cannot prove that God spoke or that a miracle happened. It can show whether the people, places, customs and events in the background of the text are real, and whether the writers knew the world they describe.',
-        'So be careful with the phrase “archaeology proves the Bible”. It has confirmed a great deal, raised some hard questions, and left most things untouched. And be wary of sensational claims. Claims of chariot wheels in the Red Sea and of Noah’s ark near Mount Ararat come from amateur explorers, not from published excavations, and geologists found the best-known “ark” site to be a natural rock formation. Several famous objects bought on the antiquities market are disputed or forged. Build on finds that were dug up by professional excavators and published.',
+        'So be careful with the phrase “archaeology proves the Bible.” It has confirmed a great deal, raised some hard questions, and left most things untouched. And be wary of sensational claims. Claims of chariot wheels in the Red Sea and of Noah’s ark near Mount Ararat come from amateur explorers, not from published excavations, and geologists found the best-known “ark” site to be a natural rock formation. Several famous objects bought on the antiquities market are disputed or forged. Build on finds that were dug up by professional excavators and published.',
       ],
       argument: [
         'Writers who invent stories far from the events get the background wrong.',
@@ -21,16 +21,16 @@ export const archaeologyAndTheBible: Topic = {
       ],
     },
     {
-      heading: 'Israel and Judah in their neighbours’ records',
-      keyLine: 'Records left by Israel’s neighbours and enemies name Israel, the House of David and several kings the Bible mentions.',
+      heading: 'Israel and Judah in their neighbors’ records',
+      keyLine: 'Records left by Israel’s neighbors and enemies name Israel, the House of David and several kings the Bible mentions.',
       body: [
-        'The earliest mention of Israel outside the Bible is on a victory monument of the Egyptian pharaoh Merneptah, carved about 1208 BC and found at Thebes in 1896. Among the enemies he claims to have crushed in Canaan it says, “Israel is laid waste, his seed is not”. The boast was premature, but it shows a people called Israel living in Canaan by that date.',
-        'For a long time no inscription named King David, and some scholars doubted that he had existed. In 1993 and 1994 fragments of a monument were found at Tel Dan in northern Israel. It was set up in the ninth century BC by an Aramean king, probably Hazael of Damascus, who boasts of killing a king of Israel and a king of the “House of David”. Ancient kingdoms were often named after the founder of the ruling family, and this comes from an enemy, about a century and a half after David.',
-        'The Mesha Stele, found in 1868 east of the Dead Sea and now in the Louvre, was set up about 840 to 830 BC by Mesha king of Moab. It names “Omri king of Israel”, says that he oppressed Moab, and mentions the men of Gad and Israel’s God by name. The Bible tells of the same conflict from Israel’s side (2 Kings 3:4-5).',
-        'Assyrian kings name Israel’s rulers too. Shalmaneser III lists “Ahab the Israelite” among his opponents at the battle of Qarqar in 853 BC. His Black Obelisk, now in the British Museum, shows “Jehu son of Omri”, or his envoy, bowing to bring tribute about 841 BC.',
-        'In 701 BC the Assyrian king Sennacherib invaded Judah. The Bible says he captured the fortified cities and took tribute from Hezekiah, but did not take Jerusalem (2 Kings 18:13-16; 19:35-36). Sennacherib’s own account, preserved on clay prisms, claims forty-six walled cities and says of Hezekiah, “Himself, like a caged bird, I shut up in Jerusalem, his royal city”. He lists the tribute, with the same thirty talents of gold as the Bible and a larger sum of silver. He does not claim to have captured Jerusalem, and the reliefs he put up in his palace at Nineveh celebrate the capture of Lachish instead. Each side tells the story in its own way, and on the main facts they agree.',
-        'The Bible says that Hezekiah “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20). A tunnel about 530 metres long still runs through the rock under Jerusalem, and an inscription found in it in 1880 describes two teams of diggers cutting towards each other until they met. It names no king. Most scholars date the tunnel to Hezekiah’s time, though some put it a few decades earlier.',
-        'The Babylonian Chronicle, a clay tablet in the British Museum, records that in his seventh year Nebuchadnezzar besieged “the city of Judah”, captured its king, and appointed a king of his own choosing. That is the first capture of Jerusalem, in 597 BC, as told in 2 Kings 24:10-17. Ration tablets found in Babylon, from about 591 BC, list oil issued to “Jehoiachin, king of the land of Judah” and to the sons of the king of Judah. They show the exiled king alive in Babylon and fed by the crown (2 Kings 24:15; see 25:27-30).',
+        'The earliest mention of Israel outside the Bible is on a victory monument of the Egyptian pharaoh Merneptah, carved about 1208 BC and found at Thebes in 1896. Among the enemies he claims to have crushed in Canaan it says, “Israel is laid waste, his seed is not.” The boast was premature, but it shows a people called Israel living in Canaan by that date.',
+        'For a long time no inscription named King David, and some scholars doubted that he had existed. In 1993 and 1994 fragments of a monument were found at Tel Dan in northern Israel. It was set up in the ninth century BC by an Aramean king, probably Hazael of Damascus, who boasts of killing a king of Israel and a king of the “House of David.” Ancient kingdoms were often named after the founder of the ruling family, and this comes from an enemy, about a century and a half after David.',
+        'The Mesha Stele, found in 1868 east of the Dead Sea and now in the Louvre, was set up about 840 to 830 BC by Mesha king of Moab. It names “Omri king of Israel,” says that he oppressed Moab, and mentions the men of Gad and Israel’s God by name. The Bible tells of the same conflict from Israel’s side (2 Kings 3:4-5).',
+        'Assyrian kings name Israel’s rulers too. Shalmaneser III lists “Ahab the Israelite” among his opponents at the battle of Qarqar in 853 BC. His Black Obelisk, now in the British Museum, shows “Jehu son of Omri,” or his envoy, bowing to bring tribute about 841 BC.',
+        'In 701 BC the Assyrian king Sennacherib invaded Judah. The Bible says he captured the fortified cities and took tribute from Hezekiah, but did not take Jerusalem (2 Kings 18:13-16; 19:35-36). Sennacherib’s own account, preserved on clay prisms, claims forty-six walled cities and says of Hezekiah, “Himself, like a caged bird, I shut up in Jerusalem, his royal city.” He lists the tribute, with the same thirty talents of gold as the Bible and a larger sum of silver. He does not claim to have captured Jerusalem, and the reliefs he put up in his palace at Nineveh celebrate the capture of Lachish instead. Each side tells the story in its own way, and on the main facts they agree.',
+        'The Bible says that Hezekiah “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20). A tunnel about 530 meters long still runs through the rock under Jerusalem, and an inscription found in it in 1880 describes two teams of diggers cutting toward each other until they met. It names no king. Most scholars date the tunnel to Hezekiah’s time, though some put it a few decades earlier.',
+        'The Babylonian Chronicle, a clay tablet in the British Museum, records that in his seventh year Nebuchadnezzar besieged “the city of Judah,” captured its king, and appointed a king of his own choosing. That is the first capture of Jerusalem, in 597 BC, as told in 2 Kings 24:10-17. Ration tablets found in Babylon, from about 591 BC, list oil issued to “Jehoiachin, king of the land of Judah” and to the sons of the king of Judah. They show the exiled king alive in Babylon and fed by the crown (2 Kings 24:15; see 25:27-30).',
         'The Cyrus Cylinder, also in the British Museum, records that the Persian king sent exiled peoples and their gods back to their homes. It does not mention the Jews, and the places it names are in and around Mesopotamia, so how far it describes a general policy is debated. But it is the same kind of act that the book of Ezra describes (Ezra 1:1-4).',
       ],
       references: ['2 Kings 3:4-5', '2 Kings 18:13-16', '2 Kings 20:20', '2 Kings 24:10-17', '2 Kings 25:27-30', 'Ezra 1:1-4'],
@@ -39,7 +39,7 @@ export const archaeologyAndTheBible: Topic = {
       heading: 'Names on seals and tablets',
       keyLine: 'Clay seal impressions excavated in Jerusalem carry names known from the Bible, and Babylonian tablets name Belshazzar.',
       body: [
-        'Officials in ancient Judah sealed documents with lumps of clay stamped with their names. Several of these seal impressions, found in controlled excavations in Jerusalem, carry names known from the Bible. One reads “Belonging to Hezekiah, son of Ahaz, king of Judah”. Another, from the City of David, reads “Belonging to Gemariah son of Shaphan”, the name of a royal official in Jeremiah 36:10. Two more, found in the same area of the City of David in 2005 and 2008, name Jehucal son of Shelemiah and Gedaliah son of Pashhur, who appear together in Jeremiah 38:1 among the officials who wanted Jeremiah put to death.',
+        'Officials in ancient Judah sealed documents with lumps of clay stamped with their names. Several of these seal impressions, found in controlled excavations in Jerusalem, carry names known from the Bible. One reads “Belonging to Hezekiah, son of Ahaz, king of Judah.” Another, from the City of David, reads “Belonging to Gemariah son of Shaphan,” the name of a royal official in Jeremiah 36:10. Two more, found in the same area of the City of David in 2005 and 2008, name Jehucal son of Shelemiah and Gedaliah son of Pashhur, who appear together in Jeremiah 38:1 among the officials who wanted Jeremiah put to death.',
         'The book of Daniel says the last ruler in Babylon was Belshazzar (Daniel 5:1). The Greek historians did not know the name, and for centuries Belshazzar was known only from the Bible. Then Babylonian tablets were deciphered in the nineteenth century. They show that he was the eldest son of the last king, Nabonidus, and governed the kingdom for years while his father was away in Arabia. That may explain a detail in Daniel: the highest reward Belshazzar can offer is to be “the third highest ruler in the kingdom” (Daniel 5:16). Some scholars read the Aramaic word as a court title instead, so the point should not be pressed.',
       ],
       references: ['Jeremiah 36:10', 'Jeremiah 38:1', 'Daniel 5:1', 'Daniel 5:16'],
@@ -48,12 +48,12 @@ export const archaeologyAndTheBible: Topic = {
       heading: 'The New Testament in stone',
       keyLine: 'Inscriptions and excavations have turned up Pilate, Gallio, the pools John mentions and a title that Luke uses.',
       body: [
-        'In 1961 a limestone block was found at Caesarea, the Roman capital of Judea, where it had been reused in the theatre. It carries a dedication by “Pontius Pilatus, Prefect of Judea”. It is the only inscription on stone that names him.',
-        'In 1990 a burial cave was found by accident in Jerusalem. One ornate bone box, or ossuary, is inscribed “Joseph son of Caiaphas”. Josephus calls the high priest of Jesus’ trial “Joseph, who was also called Caiaphas” (Antiquities 18.35 and 18.95). Many scholars accept it as the tomb of that family, though some doubt the identification.',
+        'In 1961 a limestone block was found at Caesarea, the Roman capital of Judea, where it had been reused in the theater. It carries a dedication by “Pontius Pilatus, Prefect of Judea.” It is the only inscription on stone that names him.',
+        'In 1990 a burial cave was found by accident in Jerusalem. One ornate bone box, or ossuary, is inscribed “Joseph son of Caiaphas.” Josephus calls the high priest of Jesus’ trial “Joseph, who was also called Caiaphas” (Antiquities 18.35 and 18.95). Many scholars accept it as the tomb of that family, though some doubt the identification.',
         'John mentions two pools in Jerusalem. The pool of Bethesda had “five covered colonnades” (John 5:2), a detail that some once took as symbolic. Excavations north of the Temple Mount uncovered a pair of pools divided by a wall, which would give colonnades on four sides and one across the middle. The pool of Siloam, where the blind man was sent to wash (John 9:7), came to light in 2004 during work on a sewer: a large stepped pool of the time of Jesus.',
         'Luke says that Paul was brought before Gallio, “proconsul of Achaia” (Acts 18:12). An inscription from Delphi, a letter of the emperor Claudius written in AD 52, names Gallio as proconsul, which puts his term in AD 51 or 52 and gives a date for Paul’s stay in Corinth. For the city officials of Thessalonica, Luke uses an unusual title, politarchs (Acts 17:6). It is almost unknown in other ancient literature, but it has turned up on inscriptions from the city and the region, one of which, from a Roman gate, is in the British Museum.',
         'Luke dates the ministry of John the Baptist to the time when Lysanias was tetrarch of Abilene (Luke 3:1). Josephus tells the story of only one Lysanias, who was killed about 36 BC, and Luke was charged with a mistake. But Josephus also speaks of Abila, which “had been the tetrarchy of Lysanias” (Antiquities 20.138), and an inscription from Abila names “Lysanias the tetrarch” and was most likely cut in the reign of Tiberius.',
-        'In 1968 the bones of a crucified man named Yehohanan were found in a family tomb in Jerusalem, with an iron nail still through the heel bone. It was the first physical evidence of Roman crucifixion to be found, and it shows that a crucified man could be given an honourable burial, as the Gospels say Jesus was (Mark 15:43-46).',
+        'In 1968 the bones of a crucified man named Yehohanan were found in a family tomb in Jerusalem, with an iron nail still through the heel bone. It was the first physical evidence of Roman crucifixion to be found, and it shows that a crucified man could be given an honorable burial, as the Gospels say Jesus was (Mark 15:43-46).',
       ],
       references: ['John 5:2', 'John 9:7', 'Acts 17:6', 'Acts 18:12', 'Luke 3:1', 'Mark 15:43-46'],
     },
@@ -74,7 +74,7 @@ export const archaeologyAndTheBible: Topic = {
       id: 'arc-1',
       objection: 'There is not a scrap of archaeological evidence for the exodus. Two million people cannot cross a desert without leaving a trace.',
       response:
-        'There is no direct evidence, and I would rather say so plainly. No Egyptian inscription mentions it and no encampments have been found. Three things are worth weighing against that. Egyptian royal inscriptions record victories, not humiliations. People who live in tents and move on leave very little, though archaeologists have traced the camps of other nomads in Sinai. And the story has an Egyptian colour that is hard to explain if it was invented centuries later in Judah: Semitic peoples did live in the eastern Nile delta in the second millennium BC, and names in Moses’ family such as Phinehas are Egyptian, as his own name may be. By about 1208 BC a pharaoh’s monument can already name Israel as a people in Canaan.',
+        'There is no direct evidence, and I would rather say so plainly. No Egyptian inscription mentions it and no encampments have been found. Three things are worth weighing against that. Egyptian royal inscriptions record victories, not humiliations. People who live in tents and move on leave very little, though archaeologists have traced the camps of other nomads in Sinai. And the story has an Egyptian color that is hard to explain if it was invented centuries later in Judah: Semitic peoples did live in the eastern Nile delta in the second millennium BC, and names in Moses’ family such as Phinehas are Egyptian, as his own name may be. By about 1208 BC a pharaoh’s monument can already name Israel as a people in Canaan.',
       keyPoints: [
         'Concede it: there is no direct evidence for the exodus.',
         'Pharaohs did not record defeats, and tent-dwellers leave little trace.',
@@ -107,12 +107,12 @@ export const archaeologyAndTheBible: Topic = {
       references: ['Joshua 6:20', 'Joshua 6:24', 'Joshua 3:15'],
       followUps: [
         {
-          reply: 'And Ai? The site was an empty ruin from about 2400 BC until long after Joshua. The name even means “the ruin”. The story was made up to explain a heap of stones.',
+          reply: 'And Ai? The site was an empty ruin from about 2400 BC until long after Joshua. The name even means “the ruin.” The story was made up to explain a heap of stones.',
           answer: 'Yes. At et-Tell, the site most scholars identify as Ai, there was no town between about 2400 and 1200 BC, and the name does mean ruin. This is one of the hardest problems in the book of Joshua. The proposals are that the old ruin was used as an outpost by the nearby town of Bethel, or that Ai was somewhere else. Excavators at Khirbet el-Maqatir, a short distance away, have found a small fortress that they date to about 1400 BC, the right period only on the early date for Joshua, and argue for that site. That is a minority view. I mention it as a possibility, not as an answer.',
         },
         {
           reply: 'Surveys show no wave of destruction across Canaan at one time. The conquest never happened.',
-          answer: 'The picture of a lightning conquest that levelled the country does not match the evidence, and it does not match the Bible either. Joshua says that only three cities were burned: Jericho, Ai and Hazor (Joshua 6:24; 8:28; 11:13). The book of Judges opens with a long list of places the Israelites failed to take (Judges 1:27-33). Hazor is the city the Bible calls “the head of all these kingdoms” (Joshua 11:10), and excavators have found that great Canaanite city destroyed in a fierce fire in the thirteenth century BC, with statues in its palace deliberately smashed. Its excavator, Amnon Ben-Tor, has argued that the Israelites did it. Others disagree.',
+          answer: 'The picture of a lightning conquest that leveled the country does not match the evidence, and it does not match the Bible either. Joshua says that only three cities were burned: Jericho, Ai and Hazor (Joshua 6:24; 8:28; 11:13). The book of Judges opens with a long list of places the Israelites failed to take (Judges 1:27-33). Hazor is the city the Bible calls “the head of all these kingdoms” (Joshua 11:10), and excavators have found that great Canaanite city destroyed in a fierce fire in the thirteenth century BC, with statues in its palace deliberately smashed. Its excavator, Amnon Ben-Tor, has argued that the Israelites did it. Others disagree.',
         },
       ],
     },
@@ -120,7 +120,7 @@ export const archaeologyAndTheBible: Topic = {
       id: 'arc-3',
       objection: 'There is no evidence of a great kingdom of David and Solomon. Jerusalem in the tenth century BC was a hill village. They were tribal chiefs at most, if they existed.',
       response:
-        'Until 1993 some scholars doubted that David existed at all. Then the Tel Dan inscription was found, in which an enemy king about a century and a half later refers to Judah’s rulers as the “House of David”. So there was a David, and he founded a dynasty. How large his kingdom was is a fair debate. Tenth-century Jerusalem has been built over ever since and has yielded little, and archaeologists disagree about the dating of the large structures found there and of the great gates at Hazor, Megiddo and Gezer, cities the Bible says Solomon built up (1 Kings 9:15). A fortified town of about 1000 BC at Khirbet Qeiyafa, on Judah’s border with the Philistines, is taken by its excavator as evidence of an organised kingdom in David’s time. Others date it a little later, or doubt that it belonged to Judah. I would say that David’s existence is settled and the size of his kingdom is not.',
+        'Until 1993 some scholars doubted that David existed at all. Then the Tel Dan inscription was found, in which an enemy king about a century and a half later refers to Judah’s rulers as the “House of David.” So there was a David, and he founded a dynasty. How large his kingdom was is a fair debate. Tenth-century Jerusalem has been built over ever since and has yielded little, and archaeologists disagree about the dating of the large structures found there and of the great gates at Hazor, Megiddo and Gezer, cities the Bible says Solomon built up (1 Kings 9:15). A fortified town of about 1000 BC at Khirbet Qeiyafa, on Judah’s border with the Philistines, is taken by its excavator as evidence of an organized kingdom in David’s time. Others date it a little later, or doubt that it belonged to Judah. I would say that David’s existence is settled and the size of his kingdom is not.',
       keyPoints: [
         'The Tel Dan inscription shows that David founded a dynasty.',
         'The extent of his kingdom is honestly debated among archaeologists.',
@@ -130,7 +130,7 @@ export const archaeologyAndTheBible: Topic = {
       followUps: [
         {
           reply: 'The letters on the Tel Dan stone could mean something else, such as a place name. And the stone contradicts the Bible: its king claims to have killed Joram and Ahaziah, but 2 Kings says Jehu killed them.',
-          answer: 'Other readings were proposed when the fragments were first published, but most scholars read it as “House of David”, like “House of Omri” for Israel in Assyrian texts. The second point is true and worth knowing. As most scholars restore the broken names, the king of Aram claims to have killed both kings, while in the Bible it is Jehu who does it (2 Kings 9:24, 27). A king may have claimed the deed of an ally or an agent as his own, and the Bible itself has Hazael of Aram at war with both kings at that very moment (2 Kings 8:28-29). Two hostile accounts that agree that the two kings died together, and differ about who struck the blow, are what independent sources look like.',
+          answer: 'Other readings were proposed when the fragments were first published, but most scholars read it as “House of David,” like “House of Omri” for Israel in Assyrian texts. The second point is true and worth knowing. As most scholars restore the broken names, the king of Aram claims to have killed both kings, while in the Bible it is Jehu who does it (2 Kings 9:24, 27). A king may have claimed the deed of an ally or an agent as his own, and the Bible itself has Hazael of Aram at war with both kings at that very moment (2 Kings 8:28-29). Two hostile accounts that agree that the two kings died together, and differ about who struck the blow, are what independent sources look like.',
         },
       ],
     },
@@ -184,7 +184,7 @@ export const archaeologyAndTheBible: Topic = {
       followUps: [
         {
           reply: 'Most of those digs were paid for by religious groups looking for confirmation. The whole field is biased.',
-          answer: 'Biblical archaeology did begin that way in the nineteenth century, and some excavations are still funded by believers. But the field today is led largely by universities and by Israel’s antiquities authority, and some of its best-known figures are openly sceptical of the Bible’s early history. Finds are published, dated by pottery and radiocarbon, and argued over in journals by people of every view. The Tel Dan stone was found by an Israeli team, the Pilate stone by an Italian one, and the Cyrus Cylinder by an archaeologist working for the British Museum. Bias is a reason to check the evidence, and the evidence is there to be checked.',
+          answer: 'Biblical archaeology did begin that way in the nineteenth century, and some excavations are still funded by believers. But the field today is led largely by universities and by Israel’s antiquities authority, and some of its best-known figures are openly skeptical of the Bible’s early history. Finds are published, dated by pottery and radiocarbon, and argued over in journals by people of every view. The Tel Dan stone was found by an Israeli team, the Pilate stone by an Italian one, and the Cyrus Cylinder by an archaeologist working for the British Museum. Bias is a reason to check the evidence, and the evidence is there to be checked.',
         },
       ],
     },
@@ -192,7 +192,7 @@ export const archaeologyAndTheBible: Topic = {
       id: 'arc-7',
       objection: 'Daniel calls Belshazzar king of Babylon and the son of Nebuchadnezzar. He was neither. And history knows no Darius the Mede.',
       response:
-        'Take them one at a time. Belshazzar’s name was lost to the Greek historians, and it was the Babylonian tablets that restored him. He was the eldest son of the last king, Nabonidus, who left him in charge of the kingdom for about ten years, and one Babylonian text says that the king “entrusted the kingship to him”. The tablets call him the king’s son and not king, so Daniel’s title is loose, but it is closer to the facts than the Greek writers were. “Son of Nebuchadnezzar” uses the word the way Semitic languages often do, for a successor; the Assyrians called Jehu “son of Omri”, though Jehu had destroyed Omri’s family. Darius the Mede is harder. No Babylonian or Persian text names him. He has been identified with a governor appointed by Cyrus, or with Cyrus himself under another name, and neither proposal is proven. I would say that Belshazzar counts in Daniel’s favour and that Darius is an unsolved problem.',
+        'Take them one at a time. Belshazzar’s name was lost to the Greek historians, and it was the Babylonian tablets that restored him. He was the eldest son of the last king, Nabonidus, who left him in charge of the kingdom for about ten years, and one Babylonian text says that the king “entrusted the kingship to him.” The tablets call him the king’s son and not king, so Daniel’s title is loose, but it is closer to the facts than the Greek writers were. “Son of Nebuchadnezzar” uses the word the way Semitic languages often do, for a successor; the Assyrians called Jehu “son of Omri,” though Jehu had destroyed Omri’s family. Darius the Mede is harder. No Babylonian or Persian text names him. He has been identified with a governor appointed by Cyrus, or with Cyrus himself under another name, and neither proposal is proven. I would say that Belshazzar counts in Daniel’s favor and that Darius is an unsolved problem.',
       keyPoints: [
         'Babylonian tablets confirm Belshazzar, whom the Greek historians had forgotten.',
         'He governed as his father’s deputy, which may explain the offer of the third place in the kingdom.',
@@ -202,7 +202,7 @@ export const archaeologyAndTheBible: Topic = {
       followUps: [
         {
           reply: 'If the author knew Babylon so well, why does he make Belshazzar a king when the Babylonian records never give him that title?',
-          answer: 'Because that is how the man looked from below. Belshazzar commanded the army and ran the government while his father was away for years, and oaths were sworn in his name beside his father’s. To the people of Babylon, and to a Jewish official at court, he was the ruler in the palace. One small detail may point the same way. Belshazzar can offer Daniel only the third place in the kingdom (Daniel 5:29), which would make sense if he himself was the second. Some scholars take that as a trace of real knowledge. Others read the Aramaic word as a court title, or as “one of three”, so do not rest much on it.',
+          answer: 'Because that is how the man looked from below. Belshazzar commanded the army and ran the government while his father was away for years, and oaths were sworn in his name beside his father’s. To the people of Babylon, and to a Jewish official at court, he was the ruler in the palace. One small detail may point the same way. Belshazzar can offer Daniel only the third place in the kingdom (Daniel 5:29), which would make sense if he himself was the second. Some scholars take that as a trace of real knowledge. Others read the Aramaic word as a court title, or as “one of three,” so do not rest much on it.',
         },
       ],
     },
@@ -219,7 +219,7 @@ export const archaeologyAndTheBible: Topic = {
       references: ['Genesis 12:16', 'Genesis 24:10'],
       followUps: [
         {
-          reply: 'You keep saying “open question”. Is there anything in archaeology that would make you give up the Bible?',
+          reply: 'You keep saying “open question.” Is there anything in archaeology that would make you give up the Bible?',
           answer: 'That is a fair challenge. Christianity makes claims that could in principle be shown false, above all that Jesus was crucified, buried and raised (1 Corinthians 15:14). If his tomb had been produced with the body in it, the faith would have ended in Jerusalem. On the questions in this lesson, I try to hold each one in proportion. A disputed date for Jericho is not the same kind of thing as the evidence for the resurrection, and I would not stake my faith on a camel bone in either direction. What I can say is this. From the kings of Israel onward, and for the New Testament, finds have steadily filled in the Bible’s world. For the patriarchs, the exodus and the conquest, opinion among archaeologists has moved the other way since the 1970s, and I would rather you heard that from me.',
         },
       ],
@@ -440,7 +440,7 @@ export const archaeologyAndTheBible: Topic = {
         'Merneptah',
       ],
       answer: 1,
-      explanation: 'Shalmaneser III lists Ahab at Qarqar in 853 BC, and his Black Obelisk shows “Jehu son of Omri”, or his envoy, bringing tribute.',
+      explanation: 'Shalmaneser III lists Ahab at Qarqar in 853 BC, and his Black Obelisk shows “Jehu son of Omri,” or his envoy, bringing tribute.',
     },
     {
       id: 'arc-q19',
@@ -483,7 +483,7 @@ export const archaeologyAndTheBible: Topic = {
       question: 'What does the inscription found in 1880 in the tunnel under Jerusalem describe?',
       options: [
         'King Hezekiah giving the order to cut the tunnel',
-        'Two teams of diggers cutting towards each other until they met',
+        'Two teams of diggers cutting toward each other until they met',
         'The siege of Jerusalem by Sennacherib’s army',
         'The building of the pool of Siloam in Jesus’ day',
       ],
@@ -592,11 +592,11 @@ export const archaeologyAndTheBible: Topic = {
       options: [
         'In a burial cave in Jerusalem',
         'At Delphi, in a letter of Claudius',
-        'At Caesarea, reused in the theatre',
+        'At Caesarea, reused in the theater',
         'On a Roman gate at Thessalonica',
       ],
       answer: 2,
-      explanation: 'It was found at Caesarea, the Roman capital of Judea, reused in the theatre. It is the only inscription on stone that names him.',
+      explanation: 'It was found at Caesarea, the Roman capital of Judea, reused in the theater. It is the only inscription on stone that names him.',
     },
     {
       id: 'arc-q32',
@@ -608,7 +608,7 @@ export const archaeologyAndTheBible: Topic = {
         '“Joseph son of Caiaphas”',
       ],
       answer: 3,
-      explanation: 'Josephus calls the high priest of Jesus’ trial “Joseph, who was also called Caiaphas”.',
+      explanation: 'Josephus calls the high priest of Jesus’ trial “Joseph, who was also called Caiaphas.”',
     },
     {
       id: 'arc-q33',
@@ -668,7 +668,7 @@ export const archaeologyAndTheBible: Topic = {
         'Josephus says Abila was never ruled by a tetrarch',
       ],
       answer: 0,
-      explanation: 'Josephus tells of only one Lysanias. But Josephus also speaks of Abila as the tetrarchy of Lysanias, and an inscription from Abila, likely of Tiberius’s reign, names “Lysanias the tetrarch”.',
+      explanation: 'Josephus tells of only one Lysanias. But Josephus also speaks of Abila as the tetrarchy of Lysanias, and an inscription from Abila, likely of Tiberius’s reign, names “Lysanias the tetrarch.”',
     },
     {
       id: 'arc-q38',
@@ -688,11 +688,11 @@ export const archaeologyAndTheBible: Topic = {
       options: [
         'Crucified men were always left unburied',
         'The Romans never crucified anyone in Jerusalem',
-        'A crucified man could be given an honourable burial',
+        'A crucified man could be given an honorable burial',
         'Crucifixion began only after Jesus’ day',
       ],
       answer: 2,
-      explanation: 'He was found in a family tomb, which shows that a crucified man could be given an honourable burial, as the Gospels say Jesus was.',
+      explanation: 'He was found in a family tomb, which shows that a crucified man could be given an honorable burial, as the Gospels say Jesus was.',
     },
     {
       id: 'arc-q40',
@@ -816,10 +816,10 @@ export const archaeologyAndTheBible: Topic = {
     },
     {
       id: 'arc-q50',
-      question: 'A sceptic says surveys show no wave of destruction across Canaan, so the conquest never happened. What does the lesson point out?',
+      question: 'A skeptic says surveys show no wave of destruction across Canaan, so the conquest never happened. What does the lesson point out?',
       options: [
         'Surveys in fact show a single wave of destruction',
-        'Joshua says every city in Canaan was levelled',
+        'Joshua says every city in Canaan was leveled',
         'Judges says the Israelites took every place',
         'Joshua itself says only three cities were burned',
       ],
@@ -884,7 +884,7 @@ export const archaeologyAndTheBible: Topic = {
         'As the site where the Tel Dan stone was found',
       ],
       answer: 2,
-      explanation: 'Its excavator takes it as evidence of an organised kingdom in David’s time. Others date it a little later or doubt it belonged to Judah.',
+      explanation: 'Its excavator takes it as evidence of an organized kingdom in David’s time. Others date it a little later or doubt it belonged to Judah.',
     },
     {
       id: 'arc-q56',

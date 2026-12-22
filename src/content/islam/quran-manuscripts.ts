@@ -4,7 +4,7 @@ export const quranManuscripts: Topic = {
   id: 'islam-quran-manuscripts',
   title: 'What the Manuscripts Show',
   icon: '🔎',
-  summary: 'Early Quran manuscripts, an erased under-text from Yemen, and the printed editions Muslims use today. The evidence does not support “identical, letter for letter”.',
+  summary: 'Early Quran manuscripts, an erased under-text from Yemen, and the printed editions Muslims use today. The evidence does not support “identical, letter for letter.”',
   lesson: [
     {
       heading: 'Why look at manuscripts?',
@@ -19,8 +19,8 @@ export const quranManuscripts: Topic = {
       keyLine: 'The erased lower text of the Sana‘a palimpsest shows that more than one form of the Quran existed in the first decades.',
       body: [
         'In 1972, workers restoring the Great Mosque of Sana‘a in Yemen found a store of very old Quran fragments. One of them is a palimpsest: a parchment whose first writing was scraped off and written over. The upper writing is the standard Quran. The erased lower writing, which can still be read with imaging, is also Quran, and it is among the oldest Quran texts known, from the seventh century.',
-        'The lower text is not the standard text. It differs in words and phrases, sometimes has extra or missing words, and arranges some surahs in a different order. The scholars who published it, Behnam Sadeghi and Mohsen Goudarzi, concluded that it belongs to a different line of text from the one Uthman standardised. A minority of its variants match readings Muslim tradition attributes to Ibn Mas‘ud and Ubayy ibn Ka‘b, but it is the codex of neither: they call it a separate companion codex. Elisabeth Puin, who studied it independently, also judges it a non-Uthmanic Quran. Asma Hilali disagrees: she reads far fewer variants and thinks the lower text was something like a scribe’s exercise, a view Nicolai Sinai has argued does not fit the manuscript.',
-        'So the manuscript shows in ink what the hadith describe: more than one form of the Quran existed in the first decades. Why this copy was erased is not known. The parchment may have been worn or damaged, or the text may have become obsolete once the standard one was imposed (compare Sahih al-Bukhari 4987, where other copies are burnt).',
+        'The lower text is not the standard text. It differs in words and phrases, sometimes has extra or missing words, and arranges some surahs in a different order. The scholars who published it, Behnam Sadeghi and Mohsen Goudarzi, concluded that it belongs to a different line of text from the one Uthman standardized. A minority of its variants match readings Muslim tradition attributes to Ibn Mas‘ud and Ubayy ibn Ka‘b, but it is the codex of neither: they call it a separate companion codex. Elisabeth Puin, who studied it independently, also judges it a non-Uthmanic Quran. Asma Hilali disagrees: she reads far fewer variants and thinks the lower text was something like a scribe’s exercise, a view Nicolai Sinai has argued does not fit the manuscript.',
+        'So the manuscript shows in ink what the hadith describe: more than one form of the Quran existed in the first decades. Why this copy was erased is not known. The parchment may have been worn or damaged, or the text may have become obsolete once the standard one was imposed (compare Sahih al-Bukhari 4987, where other copies are burned).',
       ],
       references: ['Sahih al-Bukhari 4987'],
     },
@@ -47,7 +47,7 @@ export const quranManuscripts: Topic = {
       body: [
         'Most Qurans printed today follow one reading, called Hafs from ‘Asim. It had already spread widely under the Ottomans, and an edition printed in Cairo in 1924 gave it the standard printed form now used almost everywhere. The editors of that edition worked from the traditional literature on the readings, not from the oldest manuscripts.',
         'Other readings are still in use, above all Warsh from Nafi‘ in North and West Africa. Muslim scholars accept ten readings as valid, each handed down in two transmissions. Seven were selected in the tenth century by the scholar Ibn Mujahid, about three hundred years after Muhammad, and three more, already taught for centuries, were given the same standing through the work of Ibn al-Jazari (d. 1429).',
-        'The readings differ in vowels, in letters and sometimes in meaning. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, and Warsh reads maliki, “king”. English translations often blur the difference. In Quran 2:125, Hafs has a command to take the station of Abraham as a place of prayer, and Warsh has a statement that people took it. In Quran 3:146, Hafs says many devout men “fought” alongside a prophet, and Warsh reads “was killed”, of the prophet or of the men with him.',
+        'The readings differ in vowels, in letters and sometimes in meaning. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, and Warsh reads maliki, “king.” English translations often blur the difference. In Quran 2:125, Hafs has a command to take the station of Abraham as a place of prayer, and Warsh has a statement that people took it. In Quran 3:146, Hafs says many devout men “fought” alongside a prophet, and Warsh reads “was killed,” of the prophet or of the men with him.',
         'Muslims hold that every accepted reading was revealed. Grant that for the sake of argument: it still means there is not one Quran text but several, and that the printed form in most people’s hands was fixed in the twentieth century.',
       ],
       references: ['Quran 1:4', 'Quran 2:125', 'Quran 3:146', 'Sahih al-Bukhari 4992'],
@@ -56,7 +56,7 @@ export const quranManuscripts: Topic = {
       heading: 'How to use this',
       keyLine: 'Show that the Quran has a human history like other ancient books, without overclaiming, and then ask for one standard.',
       body: [
-        'Do not overclaim. You are not arguing that the Quran is wildly corrupt. You are showing that it has a human history of variants, editing and standardisation, like other ancient books.',
+        'Do not overclaim. You are not arguing that the Quran is wildly corrupt. You are showing that it has a human history of variants, editing and standardization, like other ancient books.',
         'Then ask for one standard. Muslims are taught that variants disqualify the Bible. If erased texts, corrected manuscripts and multiple readings do not disqualify the Quran, the Bible’s openly documented variants cannot disqualify it either (see Uthman’s Burning and the Lost Verses).',
         'Specialists such as Yasin Dutton note that the state of the text before Uthman is less well known to most Muslims. Your Muslim friend may never have heard it. Share it as information, with the sources, and give them time.',
       ],
@@ -94,7 +94,7 @@ export const quranManuscripts: Topic = {
       id: 'mq-2',
       objection: 'The lower text at Sana‘a is just a student’s practice copy full of mistakes.',
       response:
-        'One scholar, Asma Hilali, has suggested something like that. Others who studied it, including Sadeghi and Goudarzi, argue that it is a distinct form of the text, and that some of its differences match readings Muslim tradition itself attributes to companions of Muhammad. Either way, someone erased it and wrote the standard text over the top, which fits Bukhari’s report that Uthman ordered other copies burnt (Sahih al-Bukhari 4987).',
+        'One scholar, Asma Hilali, has suggested something like that. Others who studied it, including Sadeghi and Goudarzi, argue that it is a distinct form of the text, and that some of its differences match readings Muslim tradition itself attributes to companions of Muhammad. Either way, someone erased it and wrote the standard text over the top, which fits Bukhari’s report that Uthman ordered other copies burned (Sahih al-Bukhari 4987).',
       keyPoints: ['Scholars disagree; say so.', 'Sadeghi and Goudarzi: some variants match companion readings.', 'It was erased and replaced.'],
       references: ['Sahih al-Bukhari 4987'],
       followUps: [
@@ -102,11 +102,11 @@ export const quranManuscripts: Topic = {
           followUps: [
             {
               reply: 'Muslims have always known that companions had their own codices. The lower text is one of them, within the seven ahruf the Prophet allowed. And Sadeghi himself concludes that Uthman’s text is the most faithful to what the Prophet recited.',
-              answer: 'That is a fair account of Sadeghi, and I am glad to have it on the table. He and Uwe Bergmann argue that the lower text, the standard text and Ibn Mas‘ud’s all descend from one original going back to Muhammad, and that the standard text reproduces it most accurately. Notice what kind of argument that is. It is textual criticism: comparing lines of text that differ in their words and judging which is nearest the original. “The best of three” is a long way from “never differed by a letter”.',
+              answer: 'That is a fair account of Sadeghi, and I am glad to have it on the table. He and Uwe Bergmann argue that the lower text, the standard text and Ibn Mas‘ud’s all descend from one original going back to Muhammad, and that the standard text reproduces it most accurately. Notice what kind of argument that is. It is textual criticism: comparing lines of text that differ in their words and judging which is nearest the original. “The best of three” is a long way from “never differed by a letter.”',
               followUps: [
                 {
-                  reply: 'Then there is nothing new here. The Prophet authorised the variants, and the companions later united on one text. That is our own tradition.',
-                  answer: 'Then that is what should be taught. Many Muslims are told that no copy of the Quran has ever differed from another by a dot, and this parchment shows otherwise. “Authorised” is a belief about the variants; what the manuscript itself shows is that the wording differed and that the differing copy was scraped clean. When Muslims find the same thing in a Bible manuscript, they call it corruption. I am asking for one word for both.',
+                  reply: 'Then there is nothing new here. The Prophet authorized the variants, and the companions later united on one text. That is our own tradition.',
+                  answer: 'Then that is what should be taught. Many Muslims are told that no copy of the Quran has ever differed from another by a dot, and this parchment shows otherwise. “Authorized” is a belief about the variants; what the manuscript itself shows is that the wording differed and that the differing copy was scraped clean. When Muslims find the same thing in a Bible manuscript, they call it corruption. I am asking for one word for both.',
                 },
               ],
             },
@@ -130,7 +130,7 @@ export const quranManuscripts: Topic = {
           followUps: [
             {
               reply: 'Both meanings are true. Some prophets fought and some were killed. The readings complete each other, and that is part of the richness of the Quran.',
-              answer: 'Both may be true as history. But a verse with one fixed wording says one of them, and the claim I am testing is that the wording is fixed. Other pairs are harder to call two sides of one truth. In Quran 21:4 the Hafs reading has “said”, a report of the Prophet’s words, where the Warsh text printed in Medina has “Say”, a command to him. In Quran 2:184 Hafs speaks of feeding “a poor person” and Warsh of poor people, in the plural, in a verse that lays down a legal duty.',
+              answer: 'Both may be true as history. But a verse with one fixed wording says one of them, and the claim I am testing is that the wording is fixed. Other pairs are harder to call two sides of one truth. In Quran 21:4 the Hafs reading has “said,” a report of the Prophet’s words, where the Warsh text printed in Medina has “Say,” a command to him. In Quran 2:184 Hafs speaks of feeding “a poor person” and Warsh of poor people, in the plural, in a verse that lays down a legal duty.',
               followUps: [
                 {
                   reply: 'Your Bibles differ far more. The King James Version has verses that modern versions leave out.',
@@ -142,7 +142,7 @@ export const quranManuscripts: Topic = {
         },
         {
           reply: 'Nobody selected the readings. Each was handed down from the Prophet by so many people in every generation that error is impossible. Ibn Mujahid only recorded what was already known.',
-          answer: 'That is the usual teaching, but it is not the whole history. Yasin Dutton, a specialist in the readings, writes that the seven were Ibn Mujahid’s choice, and that other scholars counted eight, ten, or more. Ibn al-Jazari later admitted three that had been left out, which shows the list was a judgment. Marijn van Putten, citing Shady Nasser’s study, notes that the belief in mass transmission of the readings arose some time after the readers had been canonised. And each reading is in fact traced through named men, such as Hafs from ‘Asim.',
+          answer: 'That is the usual teaching, but it is not the whole history. Yasin Dutton, a specialist in the readings, writes that the seven were Ibn Mujahid’s choice, and that other scholars counted eight, ten, or more. Ibn al-Jazari later admitted three that had been left out, which shows the list was a judgment. Marijn van Putten, citing Shady Nasser’s study, notes that the belief in mass transmission of the readings arose some time after the readers had been canonized. And each reading is in fact traced through named men, such as Hafs from ‘Asim.',
           followUps: [
             {
               reply: 'Even so, the scholars accepted only readings that agree with Uthman’s script, have a sound chain and are good Arabic. That is rigorous preservation.',
@@ -212,7 +212,7 @@ export const quranManuscripts: Topic = {
         'Present it as proof that the Quran was composed after Uthman’s time, not before',
       ],
       answer: 0,
-      explanation: 'Be measured: challenge “identical to the letter”, not the text’s general stability.',
+      explanation: 'Be measured: challenge “identical to the letter,” not the text’s general stability.',
     },
     {
       id: 'mq-q6',
@@ -232,7 +232,7 @@ export const quranManuscripts: Topic = {
       options: [
         'It is the personal codex of Ibn Mas‘ud, hidden under a later text',
         'It was a scribe’s exercise, not a finished copy of the Quran',
-        'It belongs to a different line of text from the one Uthman standardised',
+        'It belongs to a different line of text from the one Uthman standardized',
         'It is an early draft of the standard text, made by Uthman’s own committee',
       ],
       answer: 2,
@@ -759,13 +759,13 @@ export const quranManuscripts: Topic = {
         'An argument from radiocarbon dating alone',
       ],
       answer: 0,
-      explanation: 'Comparing lines of text that differ and judging which is nearest the original is textual criticism. “The best of three” is far from “never differed by a letter”.',
+      explanation: 'Comparing lines of text that differ and judging which is nearest the original is textual criticism. “The best of three” is far from “never differed by a letter.”',
     },
     {
       id: 'mq-q52',
-      question: 'A friend says the Prophet authorised the variants, so the palimpsest shows nothing new. What does the lesson ask of him?',
+      question: 'A friend says the Prophet authorized the variants, so the palimpsest shows nothing new. What does the lesson ask of him?',
       options: [
-        'That he give up the belief that the variants were authorised',
+        'That he give up the belief that the variants were authorized',
         'That he use one word for such variants in both books',
         'That he accept that the Bible has no variants',
         'That he reject Bukhari’s report about Uthman',
@@ -826,12 +826,12 @@ export const quranManuscripts: Topic = {
       question: 'What does the lesson, citing van Putten and Nasser, say about the belief that the readings were mass-transmitted?',
       options: [
         'It was in place before Ibn Mujahid chose the seven',
-        'It arose some time after the readers were canonised',
+        'It arose some time after the readers were canonized',
         'It was what led Ibn Mujahid to choose seven',
         'It began when Uthman sent copies to the provinces',
       ],
       answer: 1,
-      explanation: 'Van Putten, citing Shady Nasser’s study, notes that the belief arose some time after the readers had been canonised.',
+      explanation: 'Van Putten, citing Shady Nasser’s study, notes that the belief arose some time after the readers had been canonized.',
     },
     {
       id: 'mq-q58',
@@ -859,18 +859,18 @@ export const quranManuscripts: Topic = {
     },
   ],
   furtherReading: [
-    'Behnam Sadeghi & Mohsen Goudarzi — “Ṣan‘ā’ 1 and the Origins of the Qur’ān”, Der Islam 87 (2012)',
+    'Behnam Sadeghi & Mohsen Goudarzi — “Ṣan‘ā’ 1 and the Origins of the Qur’ān,” Der Islam 87 (2012)',
     'Asma Hilali — The Sanaa Palimpsest (2017)',
     'Daniel A. Brubaker — Corrections in Early Qur’ān Manuscripts: Twenty Examples (2019)',
     'François Déroche — Qur’ans of the Umayyads (2014)',
     'Shady Hekmat Nasser — The Transmission of the Variant Readings of the Qur’ān (2013)',
     'Keith E. Small — Textual Criticism and Qur’ān Manuscripts (2011)',
-    'Behnam Sadeghi & Uwe Bergmann — “The Codex of a Companion of the Prophet and the Qur’ān of the Prophet”, Arabica 57 (2010)',
-    'Nicolai Sinai — “Beyond the Cairo Edition: On the Study of Early Quranic Codices”, Journal of the American Oriental Society 140 (2020)',
+    'Behnam Sadeghi & Uwe Bergmann — “The Codex of a Companion of the Prophet and the Qur’ān of the Prophet,” Arabica 57 (2010)',
+    'Nicolai Sinai — “Beyond the Cairo Edition: On the Study of Early Quranic Codices,” Journal of the American Oriental Society 140 (2020)',
     'Tayyar Altıkulaç — Al-Muṣḥaf al-Sharīf Attributed to ‘Uthmān bin ‘Affān: The Copy at the Topkapı Palace Museum (IRCICA, 2007)',
     'Marijn van Putten — Quranic Arabic: From its Hijazi Origins to its Classical Reading Traditions (Brill, 2022)',
     'Hythem Sidky — review of Brubaker’s Corrections in Early Qur’ān Manuscripts, Al-‘Uṣūr al-Wusṭā 27 (2019)',
-    'Yasin Dutton — “Orality, Literacy and the ‘Seven Aḥruf’ Ḥadīth”, Journal of Islamic Studies 23 (2012)',
+    'Yasin Dutton — “Orality, Literacy and the ‘Seven Aḥruf’ Ḥadīth,” Journal of Islamic Studies 23 (2012)',
     'University of Birmingham, Cadbury Research Library — “The Birmingham Qur’an: FAQs”',
   ],
 };

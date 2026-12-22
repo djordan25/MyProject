@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { daysPractised, daysUntilReview, emptyProgress, isDue, localDate, nextReview, progress, topicCompletion, topicSealed, warmedUpToday, type Progress } from './progress';
+import { daysPracticed, daysUntilReview, emptyProgress, isDue, localDate, nextReview, progress, topicCompletion, topicSealed, warmedUpToday, type Progress } from './progress';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -68,7 +68,7 @@ describe('confidence ratings', () => {
   it('counts practice days in the last week', () => {
     const now = new Date(2026, 10, 17, 12).getTime();
     const p = { days: ['2026-11-01', '2026-11-11', '2026-11-12', '2026-11-16', '2026-11-17'] } as Progress;
-    expect(daysPractised(p, now)).toBe(4);
+    expect(daysPracticed(p, now)).toBe(4);
   });
 });
 
@@ -108,17 +108,17 @@ describe('backup', () => {
 });
 
 describe('conversation journal', () => {
-  it('stores entries newest first and makes tagged, practised objections due again', () => {
+  it('stores entries newest first and makes tagged, practiced objections due again', () => {
     progress.reset();
     progress.rateDrill('known', 'teach');
     const before = JSON.parse(progress.exportJson()) as Progress;
     expect(isDue(before, 'known')).toBe(false);
-    progress.addConversation({ date: '2026-11-20', who: 'Sam', notes: 'Went well', next: '', objectionIds: ['known', 'never-practised'] });
+    progress.addConversation({ date: '2026-11-20', who: 'Sam', notes: 'Went well', next: '', objectionIds: ['known', 'never-practiced'] });
     const after = JSON.parse(progress.exportJson()) as Progress;
     expect(after.conversations).toHaveLength(1);
     expect(after.conversations[0].who).toBe('Sam');
     expect(isDue(after, 'known')).toBe(true);
-    expect(after.review['never-practised']).toBeUndefined();
+    expect(after.review['never-practiced']).toBeUndefined();
     progress.removeConversation(after.conversations[0].id);
     expect((JSON.parse(progress.exportJson()) as Progress).conversations).toEqual([]);
     progress.reset();

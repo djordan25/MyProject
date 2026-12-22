@@ -29,7 +29,7 @@ function DueRounds({ track }: { track?: Track }) {
         <Link to={back.to} className="back">← {back.label}</Link>
         <section className="card">
           <h1>Nothing is due</h1>
-          <p className="muted">{track ? `Everything you have practised in ${track.title}` : 'Everything you have practised'} is up to date. It comes back here when it is time to review it.</p>
+          <p className="muted">{track ? `Everything you have practiced in ${track.title}` : 'Everything you have practiced'} is up to date. It comes back here when it is time to review it.</p>
           <div className="row end"><EdButton asChild variant="primary"><Link to="/progress">Back to progress</Link></EdButton></div>
         </section>
       </>

@@ -43,7 +43,7 @@ export const bibleCorruption: Topic = {
           answer: 'Jeremiah accuses the teachers of handling the law falsely, and the next verse says they have “rejected the word of the LORD” (Jeremiah 8:9). You can only reject a word that is still there to be rejected.',
           followUps: [
             {
-              reply: 'Other translations say the lying pen of the scribes “has made it into a lie”. “It” is the Law. Jeremiah is saying that the written Torah was falsified.',
+              reply: 'Other translations say the lying pen of the scribes “has made it into a lie.” “It” is the Law. Jeremiah is saying that the written Torah was falsified.',
               answer: 'The Hebrew does not say what the pen produced, and the word “it” is supplied by translators. The Berean Standard Bible has “the lying pen of the scribes has produced a deception” (Jeremiah 8:8), which could be false rulings and teaching as easily as altered scrolls. What settles it is what follows. God still charges the people with forsaking “My law, which I set before them” (Jeremiah 9:13). Generations later Ezra reads the Book of the Law to the people (Nehemiah 8:1-3), and Jesus says that not a stroke of it will pass away (Matthew 5:18). None of them thought the Law had been lost.',
               followUps: [
                 {
@@ -70,7 +70,7 @@ export const bibleCorruption: Topic = {
           followUps: [
             {
               reply: 'Other verses say it outright: they “distort words from their [proper] usages” (Quran 4:46; 5:13). That is corruption of the text.',
-              answer: 'Look at the kind of distortion those verses describe. In Quran 4:46 it is done in speech: they say “We hear and disobey”, “twisting their tongues”. Another verse speaks of those “who alter the Scripture with their tongues” (Quran 3:78). A third says they “have forgotten a portion” of what they were given (Quran 5:13), which is neglect, not rewriting. A comment preserved in the Book of Tawhid in al-Bukhari’s Sahih explains that they distort by misinterpreting, since no one can remove the wording of a book of Allah. Whether that comment is from Ibn Abbas or from al-Bukhari himself is debated, but it stands in Islam’s most trusted collection.',
+              answer: 'Look at the kind of distortion those verses describe. In Quran 4:46 it is done in speech: they say “We hear and disobey,” “twisting their tongues.” Another verse speaks of those “who alter the Scripture with their tongues” (Quran 3:78). A third says they “have forgotten a portion” of what they were given (Quran 5:13), which is neglect, not rewriting. A comment preserved in the Book of Tawhid in al-Bukhari’s Sahih explains that they distort by misinterpreting, since no one can remove the wording of a book of Allah. Whether that comment is from Ibn Abbas or from al-Bukhari himself is debated, but it stands in Islam’s most trusted collection.',
               followUps: [
                 {
                   reply: 'The great scholars, Ibn Hazm above all, proved that the text itself was corrupted.',
@@ -104,7 +104,7 @@ export const bibleCorruption: Topic = {
                   followUps: [
                     {
                       reply: 'Paul admits he was a deceiver: “crafty as I am, I caught you by trickery” (2 Corinthians 12:16). And he asks why he should be condemned if his falsehood increases God’s glory (Romans 3:7).',
-                      answer: 'In both places Paul is repeating what his opponents said about him in order to refute it. After the line about trickery he asks, “Did I exploit you by anyone I sent you?” (2 Corinthians 12:17), and the answer he expects is no. In Romans he calls the charge slander: “as some slanderously claim that we say” (Romans 3:8). Jesus’ test for a false prophet was his fruit (Matthew 7:16). Paul’s fruit was churches across the Roman world worshipping the God of Abraham and confessing the same crucified and risen Jesus that Peter and John preached.',
+                      answer: 'In both places Paul is repeating what his opponents said about him in order to refute it. After the line about trickery he asks, “Did I exploit you by anyone I sent you?” (2 Corinthians 12:17), and the answer he expects is no. In Romans he calls the charge slander: “as some slanderously claim that we say” (Romans 3:8). Jesus’ test for a false prophet was his fruit (Matthew 7:16). Paul’s fruit was churches across the Roman world worshiping the God of Abraham and confessing the same crucified and risen Jesus that Peter and John preached.',
                     },
                   ],
                 },
@@ -113,7 +113,7 @@ export const bibleCorruption: Topic = {
           ],
         },
         {
-          reply: 'Jesus preached the kingdom of God and obedience to the law. Paul preached the death and resurrection of a divine saviour. Those are two different religions.',
+          reply: 'Jesus preached the kingdom of God and obedience to the law. Paul preached the death and resurrection of a divine savior. Those are two different religions.',
           answer: 'The death and resurrection are not Paul’s addition. Jesus foretold them again and again (Mark 8:31; 9:31; 10:33-34) and said he came “to give His life as a ransom for many” (Mark 10:45). Peter preached them in Jerusalem before Paul was converted (Acts 2:22-36). And Paul says he handed on what he had himself been given: “what I received I passed on to you as of first importance: that Christ died for our sins” (1 Corinthians 15:3). The gospel was already there when Paul arrived.',
         },
       ],
@@ -167,8 +167,8 @@ export const bibleCorruption: Topic = {
               answer: 'The number is right, and the reason for it is that we have so many manuscripts: more than 5,000 in Greek alone. Even the smallest slip in a single copy counts as a variant. Ehrman himself has written that most of the variants are completely immaterial, and has said that he does not dispute Bruce Metzger’s position that essential Christian beliefs are not affected by the variants. He is right that some variants change the sense of a particular verse, and Bibles note those in the margin. When a text is copied by hand in thousands of places with nobody controlling it, changes can be seen.',
               followUps: [
                 {
-                  reply: 'The Quran has none of this. It is one text, memorised and written, the same to the letter for fourteen hundred years.',
-                  answer: 'That is what Muslims are taught, but it is not what the sources show. The Quran is recited today in more than one accepted reading, and the readings differ in words: in Quran 1:4 the Hafs reading has “owner” of the Day of Judgment and the Warsh reading has “king” (see What the Manuscripts Show). Uthman standardised the text and ordered every other copy burned (Sahih al-Bukhari 4987). Umar said a verse about stoning had been sent down and recited (Sahih Muslim 1691), and Aisha said the same of a verse about suckling (Sahih Muslim 1452). Neither is in the Quran today; Muslim scholars say their recitation was abrogated. Christians kept their variant copies and can study them. The early Muslim variant copies were ordered burned.',
+                  reply: 'The Quran has none of this. It is one text, memorized and written, the same to the letter for fourteen hundred years.',
+                  answer: 'That is what Muslims are taught, but it is not what the sources show. The Quran is recited today in more than one accepted reading, and the readings differ in words: in Quran 1:4 the Hafs reading has “owner” of the Day of Judgment and the Warsh reading has “king” (see What the Manuscripts Show). Uthman standardized the text and ordered every other copy burned (Sahih al-Bukhari 4987). Umar said a verse about stoning had been sent down and recited (Sahih Muslim 1691), and Aisha said the same of a verse about suckling (Sahih Muslim 1452). Neither is in the Quran today; Muslim scholars say their recitation was abrogated. Christians kept their variant copies and can study them. The early Muslim variant copies were ordered burned.',
                 },
               ],
             },
@@ -176,7 +176,7 @@ export const bibleCorruption: Topic = {
         },
         {
           reply: 'Your Bibles keep changing. Modern versions have removed verses that are in the King James Bible, and its own revisers said it had grave defects.',
-          answer: 'The translations are being corrected towards the oldest manuscripts, not away from them. The New Testament of the King James Version of 1611 was translated from printed Greek texts that rested on a few medieval manuscripts. Far older ones have come to light since, such as Codex Sinaiticus from the fourth century and papyri older still. Where they lack a verse found in later copies, modern Bibles move it to a footnote and say why. Nothing is hidden, and no teaching is lost. A text that is checked against earlier and earlier evidence is becoming more certain, not less.',
+          answer: 'The translations are being corrected toward the oldest manuscripts, not away from them. The New Testament of the King James Version of 1611 was translated from printed Greek texts that rested on a few medieval manuscripts. Far older ones have come to light since, such as Codex Sinaiticus from the fourth century and papyri older still. Where they lack a verse found in later copies, modern Bibles move it to a footnote and say why. Nothing is hidden, and no teaching is lost. A text that is checked against earlier and earlier evidence is becoming more certain, not less.',
         },
       ],
       objection: 'Mark 16:9-20 and the story of the woman caught in adultery (John 8:1-11) aren’t in the earliest manuscripts. The Bible was added to!',
@@ -216,7 +216,7 @@ export const bibleCorruption: Topic = {
       followUps: [
         {
           reply: 'If you can’t agree on the list, how can it be God’s word?',
-          answer: 'We agree on every book that tells us about Jesus. The dispute concerns a few older Jewish books, and both sides have always known about it. Disagreement about the edge of a library does not put its centre in doubt.',
+          answer: 'We agree on every book that tells us about Jesus. The dispute concerns a few older Jewish books, and both sides have always known about it. Disagreement about the edge of a library does not put its center in doubt.',
           followUps: [
             {
               reply: 'Then there are the hundreds of versions: King James, NIV, RSV and the rest, all different. The Quran is one book in one language.',
@@ -249,7 +249,7 @@ export const bibleCorruption: Topic = {
         '2 Peter 3:15-16',
       ],
       answer: 3,
-      explanation: 'Peter calls Paul “our beloved brother”.',
+      explanation: 'Peter calls Paul “our beloved brother.”',
     },
     {
       id: 'bc-q2',
@@ -364,7 +364,7 @@ export const bibleCorruption: Topic = {
         'He asked the Jews to recite it, then corrected its text',
       ],
       answer: 2,
-      explanation: 'Compare Quran 5:43: the Jews “have the Torah, in which is the judgement of Allah”.',
+      explanation: 'Compare Quran 5:43: the Jews “have the Torah, in which is the judgement of Allah.”',
     },
     {
       id: 'bc-q12',
@@ -491,7 +491,7 @@ export const bibleCorruption: Topic = {
         'Isaiah 40:8',
       ],
       answer: 3,
-      explanation: 'Isaiah 40:8: “The grass withers and the flowers fall, but the word of our God stands forever”.',
+      explanation: 'Isaiah 40:8: “The grass withers and the flowers fall, but the word of our God stands forever.”',
     },
     {
       id: 'bc-q23',
@@ -575,7 +575,7 @@ export const bibleCorruption: Topic = {
         'People who write something and falsely claim it is from God',
       ],
       answer: 3,
-      explanation: 'It describes a forgery by some people, not the genuine Torah, which the Quran says contains “the judgement of Allah”.',
+      explanation: 'It describes a forgery by some people, not the genuine Torah, which the Quran says contains “the judgement of Allah.”',
     },
     {
       id: 'bc-q30',
@@ -618,7 +618,7 @@ export const bibleCorruption: Topic = {
       question: 'A Muslim says anyone can claim a vision, as Paul did. Which point does the lesson make?',
       options: [
         'Paul’s companions on the road also saw and heard the risen Jesus',
-        'Paul gained wealth and honour from his claim',
+        'Paul gained wealth and honor from his claim',
         'Paul told the story the same way every time',
         'Paul set his message before the apostles, who accepted it',
       ],
@@ -719,7 +719,7 @@ export const bibleCorruption: Topic = {
         'Warsh has “king” where Hafs has “owner”',
       ],
       answer: 3,
-      explanation: 'The Hafs reading has “owner” of the Day of Judgment and the Warsh reading has “king”.',
+      explanation: 'The Hafs reading has “owner” of the Day of Judgment and the Warsh reading has “king.”',
     },
     {
       id: 'bc-q42',

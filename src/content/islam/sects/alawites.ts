@@ -11,7 +11,7 @@ export const alawites: Topic = {
       heading: 'Who the Alawites are',
       keyLine: 'The Alawites are an Arabic-speaking community whose home is the coast of Syria and the mountains behind it, around Latakia and Tartus.',
       body: [
-        'The Alawites are an Arabic-speaking community whose home is the coast of Syria and the mountains behind it, around Latakia and Tartus. Many also live in Homs and Damascus. Across the border they are found in southern Turkey, in the provinces of Hatay, Adana and Mersin, and in northern Lebanon, above all in the Jabal Mohsen district of Tripoli. Lebanon counts them among its recognised religious communities.',
+        'The Alawites are an Arabic-speaking community whose home is the coast of Syria and the mountains behind it, around Latakia and Tartus. Many also live in Homs and Damascus. Across the border they are found in southern Turkey, in the provinces of Hatay, Adana and Mersin, and in northern Lebanon, above all in the Jabal Mohsen district of Tripoli. Lebanon counts them among its recognized religious communities.',
         'There is no reliable count. Reference works commonly put them at roughly a tenth of Syria’s people. American government estimates give 13 percent for Alawites, Ismailis and other Shia together.',
         'Their older name is Nusayris, after Ibn Nusayr, to whom they trace their teaching. The name Alawite, meaning a follower of Ali, came into general use under French rule after the First World War. Alawite writers today reject the old name as one used by their enemies, and it is still thrown at them as abuse, so do not use it yourself.',
         'Do not confuse them with the Alevis of Turkey, who have a separate lesson. The names sound alike because both come from Ali, and in Turkish the one word Alevi serves for both, so that the Alawites of southern Turkey are known there as Arab Alevis. They are different communities with different histories, languages and practices.',
@@ -22,8 +22,8 @@ export const alawites: Topic = {
       keyLine: 'Carried to northern Syria in the tenth century, the community survived in the coastal mountains, for centuries mostly poor and despised.',
       body: [
         'Ibn Nusayr lived in Iraq in the ninth century, in Shia circles. Alawite tradition holds that he was the “gate” (bab) to the eleventh Shia Imam, al-Hasan al-Askari, who died in 874. That is, he was the one through whom the Imam’s hidden teaching could be reached.',
-        'In the tenth century a teacher named al-Khasibi carried the movement to northern Syria, where it found favour at the Shia court of Aleppo. Hymns used in Alawite worship are attributed to him. As Sunni rule took hold in the towns and plains, the community survived in the coastal mountains, where its teachers had won converts.',
-        'There it lived for centuries, for the most part poor and despised. Under the Ottomans the Alawites were not recognised as a religious community at all. A study published by the United States Library of Congress says that for centuries most of them were tenant farmers, sharecroppers and bound labourers on the land of Sunni owners.',
+        'In the tenth century a teacher named al-Khasibi carried the movement to northern Syria, where it found favor at the Shia court of Aleppo. Hymns used in Alawite worship are attributed to him. As Sunni rule took hold in the towns and plains, the community survived in the coastal mountains, where its teachers had won converts.',
+        'There it lived for centuries, for the most part poor and despised. Under the Ottomans the Alawites were not recognized as a religious community at all. A study published by the United States Library of Congress says that for centuries most of them were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners.',
       ],
     },
     {
@@ -33,16 +33,16 @@ export const alawites: Topic = {
         'Be careful with everything in this section. The teaching is kept secret. It is passed on by initiation, in stages, to men only, and by published accounts only men take part in the worship. What outsiders know comes from medieval Muslim writers who were hostile, from a nineteenth-century book by Sulayman al-Adhani, a man who had been initiated, left the community for Christianity and made the teaching public, and from manuscripts studied by modern scholars. Al-Adhani wrote as an opponent, and scholars such as Yaron Friedman judge parts of his account unreliable. One reference work adds that it is uncertain how far that older doctrine is still held by most Alawites today.',
         'With that caution, the published accounts agree on these points. The reverence for Ali goes as far as treating him as a manifestation of God. There is a triad. Ali is the Meaning (ma‘na), the inner reality. Muhammad is the Name (ism), the outward form, also called the veil. Salman the Persian, a companion of Muhammad, is the Gate (bab) through whom the Meaning is approached.',
         'The accounts also report belief in the transmigration of souls. Souls were once lights in a world above. They fell, and they must pass through a series of lives before they can return.',
-        'Alongside Muslim festivals the Alawites are reported to mark Christian ones, among them Christmas, Epiphany and Easter, and to use wine in some ceremonies. The Quran is honoured, and the pillars of Islam are read as symbols with an inner meaning. Traditionally Alawite villages had no mosques.',
+        'Alongside Muslim festivals the Alawites are reported to mark Christian ones, among them Christmas, Epiphany and Easter, and to use wine in some ceremonies. The Quran is honored, and the pillars of Islam are read as symbols with an inner meaning. Traditionally Alawite villages had no mosques.',
       ],
     },
     {
       heading: 'How other Muslims have regarded them',
       keyLine: 'Many Sunni scholars never accepted the Alawites as Muslims, while Alawites today present themselves as Muslims.',
       body: [
-        'Muslim scholars classed them among the ghulat, the “exaggerators”, meaning those who go too far in their reverence for Ali. The Sunni jurist Ibn Taymiyya, who died in 1328, wrote three rulings against them. In the main one he declared their unbelief worse than that of Jews and Christians, and forbade Muslims to marry them or eat meat they had slaughtered. That ruling has been quoted by those who attack Alawites ever since, including in our own day.',
+        'Muslim scholars classed them among the ghulat, the “exaggerators,” meaning those who go too far in their reverence for Ali. The Sunni jurist Ibn Taymiyya, who died in 1328, wrote three rulings against them. In the main one he declared their unbelief worse than that of Jews and Christians, and forbade Muslims to marry them or eat meat they had slaughtered. That ruling has been quoted by those who attack Alawites ever since, including in our own day.',
         'In the twentieth century there were moves the other way. In 1936 a body of Alawite religious leaders declared that Alawites are Muslims who keep the pillars of Islam, and in the same year the Sunni Mufti of Jerusalem, Hajj Amin al-Husayni, issued a ruling that the Alawites are Muslims. In 1973 Alawite religious leaders stated that the community holds the teaching of the Twelver Shia. In the 1970s the Lebanese Shia leader Musa al-Sadr brought Alawites of Lebanon into his Shia council, a step that some Alawites in Tripoli protested against in 1973. Historians note that these moves came at politically useful moments. The mufti was probably urged on by Syrian nationalists who wanted the Alawites in the national movement. Many Sunni scholars never accepted the Alawites as Muslims.',
-        'Alawites today present themselves as Muslims. The declaration of 1973 said that anything else attributed to them was the invention of their enemies. In 2016 the BBC reported a document from unnamed Alawite leaders which called their faith a current “of and within Islam”, with the Quran as its only holy book, and said that they are not a branch of Shia Islam. Take your friend’s own account of himself as your starting point.',
+        'Alawites today present themselves as Muslims. The declaration of 1973 said that anything else attributed to them was the invention of their enemies. In 2016 the BBC reported a document from unnamed Alawite leaders which called their faith a current “of and within Islam,” with the Quran as its only holy book, and said that they are not a branch of Shia Islam. Take your friend’s own account of himself as your starting point.',
       ],
     },
     {
@@ -68,7 +68,7 @@ export const alawites: Topic = {
       keyLine: 'The gospel tells of God come in a real human life, a message spoken openly to all, and assurance of eternal life.',
       body: [
         'First, God among us. The claim reported of Alawite teaching is that God appeared in Ali, as he had appeared before. The gospel says something of a different kind: “The Word became flesh and made His dwelling among us” (John 1:14). It happened once, at a known time and place, and it was a real human life. John writes of what “we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands” (1 John 1:1-3). The risen Jesus said, “Touch Me and see—for a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
-        'The apostles were not men who made gods of their heroes. When a crowd tried to worship Paul and Barnabas, they tore their clothes and shouted, “We too are only men, human like you” (Acts 14:11-15). The same apostles worshipped Jesus, because of what they had seen.',
+        'The apostles were not men who made gods of their heroes. When a crowd tried to worship Paul and Barnabas, they tore their clothes and shouted, “We too are only men, human like you” (Acts 14:11-15). The same apostles worshiped Jesus, because of what they had seen.',
         'Second, openness. Jesus said, “I have spoken openly to the world… I said nothing in secret” (John 18:20), and told his disciples to proclaim from the housetops what they had heard in private (Matthew 10:27). Women were among his disciples and were the first witnesses of his resurrection. No part of the gospel is kept for an initiated few.',
         'Third, assurance. Against a long round of lives with no known end, Scripture sets one death and then judgment (Hebrews 9:27), and a promise for now: “I have written these things to you who believe in the name of the Son of God, so that you may know that you have eternal life” (1 John 5:13).',
       ],
@@ -105,7 +105,7 @@ export const alawites: Topic = {
             'I can respect love for a man remembered as brave and just. My question is what he can do for you before God. Scripture says, “No man can possibly redeem his brother or pay his ransom to God” (Psalm 49:7-8). What Sunni and Twelver Shia Muslims have handed down about Ali shows him praying to God as God’s servant. Jesus said to a man, “Son, your sins are forgiven” (Mark 2:5-7), and gave his own life as the ransom that the psalm says no man can pay (Mark 10:45).',
           followUps: [
             {
-              reply: 'Jesus was a prophet. We honour him and his mother, and we even keep his birthday.',
+              reply: 'Jesus was a prophet. We honor him and his mother, and we even keep his birthday.',
               answer:
                 'I am glad you do. Then consider what that birthday announces. The angel said, “Today in the city of David a Savior has been born to you. He is Christ the Lord!” (Luke 2:10-11), and Matthew says the child would be called Immanuel, which means “God with us” (Matthew 1:23). Christmas does not celebrate the birth of one more prophet. If you keep the feast, the feast itself asks you who he is.',
               followUps: [
@@ -171,7 +171,7 @@ export const alawites: Topic = {
             {
               reply: 'Your churches are led by men as well.',
               answer:
-                'Christians do differ about who should be pastors, and I won’t hide that. But no church teaches that a woman may not read the Scriptures, pray, be baptised, or know God as fully as any man. The whole gospel belongs to her. That is a different thing from a faith whose teaching she is never told.',
+                'Christians do differ about who should be pastors, and I won’t hide that. But no church teaches that a woman may not read the Scriptures, pray, be baptized, or know God as fully as any man. The whole gospel belongs to her. That is a different thing from a faith whose teaching she is never told.',
             },
           ],
         },
@@ -185,7 +185,7 @@ export const alawites: Topic = {
       keyPoints: [
         'Not a series of appearances: once for all, in the Son.',
         'Not an appearance: real flesh, seen and touched, in history.',
-        'Jesus accepted worship. The record of Ali shows a worshipper.',
+        'Jesus accepted worship. The record of Ali shows a worshiper.',
       ],
       references: ['John 1:14', '1 John 1:1-3', 'John 20:27-28', 'Hebrews 1:1-2', 'Luke 24:39', 'Philippians 2:6-8'],
       followUps: [
@@ -202,7 +202,7 @@ export const alawites: Topic = {
                 {
                   reply: 'This is too much for the mind. Our way keeps the majesty of God untouched.',
                   answer:
-                    'It also keeps him far away. If God only shows a form and withdraws, I may admire him, but I am left alone with my sin and my death. The gospel says his majesty is seen most in his coming down. The Son “emptied Himself, taking the form of a servant”, and “became obedient to death—even death on a cross” (Philippians 2:6-8). That is a God a frightened person can come to.',
+                    'It also keeps him far away. If God only shows a form and withdraws, I may admire him, but I am left alone with my sin and my death. The gospel says his majesty is seen most in his coming down. The Son “emptied Himself, taking the form of a servant,” and “became obedient to death—even death on a cross” (Philippians 2:6-8). That is a God a frightened person can come to.',
                 },
               ],
             },
@@ -287,7 +287,7 @@ export const alawites: Topic = {
             {
               reply: 'Judgment later is no use to the dead. We need protection now, and only our own people will give it.',
               answer:
-                'You are right to want protection and justice now, and I hope with you for courts that will give it. I am not asking you to leave your people or to stop defending the innocent. But however loyal they are, your people cannot forgive your sins and cannot bring you through death. Jesus came to “free those who all their lives were held in slavery by their fear of death” (Hebrews 2:14-15). A man who knows where he is going is harder to terrorise.',
+                'You are right to want protection and justice now, and I hope with you for courts that will give it. I am not asking you to leave your people or to stop defending the innocent. But however loyal they are, your people cannot forgive your sins and cannot bring you through death. Jesus came to “free those who all their lives were held in slavery by their fear of death” (Hebrews 2:14-15). A man who knows where he is going is harder to terrorize.',
               followUps: [
                 {
                   reply: 'And if I followed Jesus? My own people would call me a traitor, and the others would still kill me for being born Alawite.',
@@ -301,7 +301,7 @@ export const alawites: Topic = {
         {
           reply: 'The Assads used our name. Most of us stayed poor, our sons died in their army, and now we pay for their crimes.',
           answer:
-            'There is truth in that, and it should be said aloud. To punish a whole community for the crimes of a ruling family is wicked, and God’s word is plain: “The soul who sins is the one who will die. A son will not bear the iniquity of his father” (Ezekiel 18:20). It is also true that the regime did terrible things to many Syrians, most of them Sunni, and their grief is real too. The gospel does not take sides between the communities. It says that each of us answers for his own sins and not his neighbour’s, and that Christ died to make peace with God for anyone who comes.',
+            'There is truth in that, and it should be said aloud. To punish a whole community for the crimes of a ruling family is wicked, and God’s word is plain: “The soul who sins is the one who will die. A son will not bear the iniquity of his father” (Ezekiel 18:20). It is also true that the regime did terrible things to many Syrians, most of them Sunni, and their grief is real too. The gospel does not take sides between the communities. It says that each of us answers for his own sins and not his neighbor’s, and that Christ died to make peace with God for anyone who comes.',
           followUps: [
             {
               reply: 'Peace? With the people who slaughtered us?',
@@ -314,9 +314,9 @@ export const alawites: Topic = {
     },
     {
       id: 'alw-6',
-      objection: 'We are closer to Christians than to anyone. We honour Jesus and Mary, we drink wine at our feasts, we keep Christmas and Easter. What more do you want from us?',
+      objection: 'We are closer to Christians than to anyone. We honor Jesus and Mary, we drink wine at our feasts, we keep Christmas and Easter. What more do you want from us?',
       response:
-        'I am thankful for that closeness. Your people and mine have been neighbours, and often friends. I want nothing from you. But being near to Christian customs is not the same as knowing Christ, and that is just as true of many who are called Christians. Easter says that he died for our sins and rose from the dead. So let me ask what Jesus asked: “Who do you say I am?” (Matthew 16:15-16). Peter answered that he is the Christ, the Son of the living God. What would you answer?',
+        'I am thankful for that closeness. Your people and mine have been neighbors, and often friends. I want nothing from you. But being near to Christian customs is not the same as knowing Christ, and that is just as true of many who are called Christians. Easter says that he died for our sins and rose from the dead. So let me ask what Jesus asked: “Who do you say I am?” (Matthew 16:15-16). Peter answered that he is the Christ, the Son of the living God. What would you answer?',
       keyPoints: [
         'Be thankful for real closeness and friendship.',
         'Keeping Christian feasts is not the same as knowing Christ.',
@@ -325,14 +325,14 @@ export const alawites: Topic = {
       references: ['Matthew 16:15-16', 'John 8:58', 'John 14:9', 'John 14:6', 'Romans 10:9', 'John 17:3'],
       followUps: [
         {
-          reply: 'He was a great prophet and a light from God. Is that not honour enough?',
+          reply: 'He was a great prophet and a light from God. Is that not honor enough?',
           answer:
-            'It is more than many give him, and less than he claimed. He said, “before Abraham was born, I am!” (John 8:58), and his hearers took up stones because they understood him. He said, “Anyone who has seen Me has seen the Father” (John 14:9). A prophet who said such things falsely would not be a great prophet. So either he is who he said he is, or he does not deserve the honour.',
+            'It is more than many give him, and less than he claimed. He said, “before Abraham was born, I am!” (John 8:58), and his hearers took up stones because they understood him. He said, “Anyone who has seen Me has seen the Father” (John 14:9). A prophet who said such things falsely would not be a great prophet. So either he is who he said he is, or he does not deserve the honor.',
           followUps: [
             {
               reply: 'Many have been called lights of God. Each people sees the one light in its own lamp.',
               answer:
-                'Jesus did not speak of himself as one lamp among several. He said, “I am the light of the world” (John 8:12), and “No one comes to the Father except through Me” (John 14:6). His apostles would not let anyone treat them as divine. When a crowd tried to worship Paul and Barnabas, they tore their clothes and cried, “We too are only men, human like you” (Acts 14:11-15). Yet the same men worshipped Jesus, and they were not men who made gods of their heroes.',
+                'Jesus did not speak of himself as one lamp among several. He said, “I am the light of the world” (John 8:12), and “No one comes to the Father except through Me” (John 14:6). His apostles would not let anyone treat them as divine. When a crowd tried to worship Paul and Barnabas, they tore their clothes and cried, “We too are only men, human like you” (Acts 14:11-15). Yet the same men worshiped Jesus, and they were not men who made gods of their heroes.',
               followUps: [
                 {
                   reply: 'You make Jesus the only door and shut everyone else out. That is the pride that leads to bloodshed.',
@@ -351,7 +351,7 @@ export const alawites: Topic = {
             {
               reply: 'In my heart I believe in God, and he knows me. That is enough.',
               answer:
-                'God does know you, better than you know yourself. That is exactly why I need a Saviour: he knows all of it. Believing that God is there is a beginning, but Jesus said that eternal life is to know “the only true God, and Jesus Christ, whom You have sent” (John 17:3). God has made a way to himself, and it would be strange to thank him and decline it.',
+                'God does know you, better than you know yourself. That is exactly why I need a Savior: he knows all of it. Believing that God is there is a beginning, but Jesus said that eternal life is to know “the only true God, and Jesus Christ, whom You have sent” (John 17:3). God has made a way to himself, and it would be strange to thank him and decline it.',
             },
           ],
         },
@@ -381,7 +381,7 @@ export const alawites: Topic = {
         'Southern Iraq, where Ibn Nusayr lived in the ninth century',
       ],
       answer: 2,
-      explanation: 'In Lebanon their best-known centre is the Jabal Mohsen district of Tripoli. Estimates put them at roughly a tenth of Syria’s people.',
+      explanation: 'In Lebanon their best-known center is the Jabal Mohsen district of Tripoli. Estimates put them at roughly a tenth of Syria’s people.',
     },
     {
       id: 'alw-q3',
@@ -448,7 +448,7 @@ export const alawites: Topic = {
       question: 'Which twentieth-century ruling accepted the Alawites as Muslims?',
       options: [
         'A ruling of Ibn Taymiyya, the jurist who died in 1328',
-        'A decree of the Ottoman sultans, who recognised them',
+        'A decree of the Ottoman sultans, who recognized them',
         'A statement by Sulayman al-Adhani, made after he had been initiated',
         'A ruling of Hajj Amin al-Husayni, the Sunni Mufti of Jerusalem',
       ],
@@ -522,12 +522,12 @@ export const alawites: Topic = {
       question: 'What did Paul and Barnabas do when a crowd tried to worship them as gods (Acts 14:11-15)?',
       options: [
         'They tore their clothes and said they were only men',
-        'They accepted the honour quietly, then taught the crowd',
+        'They accepted the honor quietly, then taught the crowd',
         'They said that God can appear in many men',
         'They left the city without saying a word',
       ],
       answer: 0,
-      explanation: 'The apostles did not make gods of men. That the same apostles worshipped Jesus is the more striking.',
+      explanation: 'The apostles did not make gods of men. That the same apostles worshiped Jesus is the more striking.',
     },
     {
       id: 'alw-q16',
@@ -589,7 +589,7 @@ export const alawites: Topic = {
       question: 'When did the name “Alawite” come into general use?',
       options: [
         'Under French rule after the First World War',
-        'Under the Ottomans, who recognised the community',
+        'Under the Ottomans, who recognized the community',
         'Under Hafez al-Assad, after he took power in 1970',
         'In the ninth century, in the time of Ibn Nusayr',
       ],
@@ -666,7 +666,7 @@ export const alawites: Topic = {
         'Sulayman al-Adhani',
       ],
       answer: 2,
-      explanation: 'Al-Khasibi carried the movement to northern Syria, where it found favour at the Shia court of Aleppo. Hymns used in worship are attributed to him.',
+      explanation: 'Al-Khasibi carried the movement to northern Syria, where it found favor at the Shia court of Aleppo. Hymns used in worship are attributed to him.',
     },
     {
       id: 'alw-q28',
@@ -684,25 +684,25 @@ export const alawites: Topic = {
       id: 'alw-q29',
       question: 'What does a study published by the Library of Congress say most Alawites were for centuries?',
       options: [
-        'Tenant farmers, sharecroppers and bound labourers',
+        'Tenant farmers, sharecroppers and bound laborers',
         'Soldiers and officers in the Ottoman army',
         'Merchants in the trading towns of the Syrian coast',
         'Landowners with Sunni tenants on their estates',
       ],
       answer: 0,
-      explanation: 'For centuries most were tenant farmers, sharecroppers and bound labourers on the land of Sunni owners, for the most part poor and despised.',
+      explanation: 'For centuries most were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners, for the most part poor and despised.',
     },
     {
       id: 'alw-q30',
       question: 'How did the Ottomans treat the Alawites, according to the lesson?',
       options: [
-        'They recognised them as one of the Shia communities',
-        'They did not recognise them as a religious community at all',
+        'They recognized them as one of the Shia communities',
+        'They did not recognize them as a religious community at all',
         'They counted them as Sunni Muslims in every respect',
         'They gave them their own courts and their own head',
       ],
       answer: 1,
-      explanation: 'Under the Ottomans the Alawites were not recognised as a religious community at all.',
+      explanation: 'Under the Ottomans the Alawites were not recognized as a religious community at all.',
     },
     {
       id: 'alw-q31',
@@ -750,7 +750,7 @@ export const alawites: Topic = {
         'Each village had a mosque, but it was kept locked',
       ],
       answer: 1,
-      explanation: 'The Quran is honoured and the pillars read as symbols, and traditionally Alawite villages had no mosques.',
+      explanation: 'The Quran is honored and the pillars read as symbols, and traditionally Alawite villages had no mosques.',
     },
     {
       id: 'alw-q35',
@@ -762,7 +762,7 @@ export const alawites: Topic = {
         'As practices forbidden to all Alawites',
       ],
       answer: 2,
-      explanation: 'The Quran is honoured, and the pillars of Islam are read as symbols with an inner meaning.',
+      explanation: 'The Quran is honored, and the pillars of Islam are read as symbols with an inner meaning.',
     },
     {
       id: 'alw-q36',
@@ -780,13 +780,13 @@ export const alawites: Topic = {
       id: 'alw-q37',
       question: 'What does the word ghulat mean?',
       options: [
-        '“Hidden ones”, who keep their teaching secret from others',
-        '“Rebels”, who rose up against the caliphs of their day',
-        '“Followers”, who keep faithfully to the family of Ali',
-        '“Exaggerators”, who go too far in their reverence for Ali',
+        '“Hidden ones,” who keep their teaching secret from others',
+        '“Rebels,” who rose up against the caliphs of their day',
+        '“Followers,” who keep faithfully to the family of Ali',
+        '“Exaggerators,” who go too far in their reverence for Ali',
       ],
       answer: 3,
-      explanation: 'Muslim scholars classed the Alawites among the ghulat, the “exaggerators”, those who go too far in their reverence for Ali.',
+      explanation: 'Muslim scholars classed the Alawites among the ghulat, the “exaggerators,” those who go too far in their reverence for Ali.',
     },
     {
       id: 'alw-q38',
@@ -818,11 +818,11 @@ export const alawites: Topic = {
       options: [
         'Their faith is a branch of the Twelver Shia, as in 1973',
         'Their faith has two holy books, the Quran and the Gospel, side by side',
-        'Their faith is “of and within Islam”, and not a branch of Shia Islam',
+        'Their faith is “of and within Islam,” and not a branch of Shia Islam',
         'Their faith stands wholly apart from Islam and its Quran',
       ],
       answer: 2,
-      explanation: 'It called their faith a current “of and within Islam”, with the Quran as its only holy book, and said they are not a branch of Shia Islam.',
+      explanation: 'It called their faith a current “of and within Islam,” with the Quran as its only holy book, and said they are not a branch of Shia Islam.',
     },
     {
       id: 'alw-q41',
@@ -852,7 +852,7 @@ export const alawites: Topic = {
       id: 'alw-q43',
       question: 'What does the lesson say about Alawites under the Assads?',
       options: [
-        'They all grew rich on the regime’s favour and its posts',
+        'They all grew rich on the regime’s favor and its posts',
         'They were kept out of the army and security services',
         'They held many senior posts, yet many Alawites stayed poor',
         'They alone suffered in the regime’s prisons',
@@ -984,13 +984,13 @@ export const alawites: Topic = {
       id: 'alw-q54',
       question: 'Why does the lesson point out that the apostles refused worship for themselves?',
       options: [
-        'It shows they did not make gods of their heroes, yet they worshipped Jesus',
+        'It shows they did not make gods of their heroes, yet they worshiped Jesus',
         'It shows they thought Jesus too was only a man like them',
-        'It shows they worshipped every great teacher they met',
+        'It shows they worshiped every great teacher they met',
         'It shows that they saw Jesus as only one appearance of God among many others',
       ],
       answer: 0,
-      explanation: 'When a crowd tried to worship Paul and Barnabas they refused. The same apostles worshipped Jesus, because of what they had seen.',
+      explanation: 'When a crowd tried to worship Paul and Barnabas they refused. The same apostles worshiped Jesus, because of what they had seen.',
     },
     {
       id: 'alw-q55',
@@ -1026,7 +1026,7 @@ export const alawites: Topic = {
         'Luke 2:10-11',
       ],
       answer: 3,
-      explanation: 'Ask what they do at Christmas, then read the angel’s words: a Saviour has been born, Christ the Lord (Luke 2:10-11).',
+      explanation: 'Ask what they do at Christmas, then read the angel’s words: a Savior has been born, Christ the Lord (Luke 2:10-11).',
     },
     {
       id: 'alw-q58',
@@ -1098,7 +1098,7 @@ export const alawites: Topic = {
         'Ali also accepted worship, so the difference between them is small',
       ],
       answer: 2,
-      explanation: 'God spoke once for all in his Son, the Word became real flesh, and Jesus accepted “My Lord and my God”, while Ali speaks as God’s servant.',
+      explanation: 'God spoke once for all in his Son, the Word became real flesh, and Jesus accepted “My Lord and my God,” while Ali speaks as God’s servant.',
     },
     {
       id: 'alw-q64',
@@ -1174,10 +1174,10 @@ export const alawites: Topic = {
     },
     {
       id: 'alw-q70',
-      question: 'A friend says, “Jesus was a great prophet and a light from God. Is that not honour enough?” Which reply follows the lesson?',
+      question: 'A friend says, “Jesus was a great prophet and a light from God. Is that not honor enough?” Which reply follows the lesson?',
       options: [
-        'Yes, honouring him as a great prophet is all that he ever asked',
-        'He claimed more, so either he is who he said or he does not deserve the honour',
+        'Yes, honoring him as a great prophet is all that he ever asked',
+        'He claimed more, so either he is who he said or he does not deserve the honor',
         'No, for Jesus himself never claimed to be more than a prophet',
         'Yes, since every people sees the one light of God in its own lamp, and so do you',
       ],

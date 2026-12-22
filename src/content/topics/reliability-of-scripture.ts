@@ -44,7 +44,7 @@ export const reliabilityOfScripture: Topic = {
       keyLine: 'The Gospels keep details that make their own heroes look bad, which people inventing a story would have left out.',
       body: [
         'People who invent a story make their heroes look good. The Gospels do the opposite. The disciples are slow to understand and quick to quarrel. Peter, the leading apostle, denies Jesus three times. Jesus’ own family at one point says, “He is out of His mind” (Mark 3:21-22). The first witnesses of the empty tomb are women, whose word carried little weight in that society.',
-        'The Gospels also keep sayings that are hard to explain, such as Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment on the cross (Mark 15:34). A church making up a divine Saviour would have left these out. They are there because they happened.',
+        'The Gospels also keep sayings that are hard to explain, such as Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment on the cross (Mark 15:34). A church making up a divine Savior would have left these out. They are there because they happened.',
       ],
       references: ['Mark 3:21-22', 'Mark 14:66-72', 'Mark 13:32', 'Mark 15:34'],
     },
@@ -114,8 +114,8 @@ export const reliabilityOfScripture: Topic = {
               answer: 'You are right about all three, and it was Christian scholars who identified them. The words about “the Father, the Word, and the Holy Spirit” that older Bibles print in 1 John 5:7 are absent from the early Greek manuscripts and came in from the Latin tradition, and modern Bibles leave them out. Mark 16:9-20 and John 8:1-11 are bracketed or footnoted. That we can name these passages shows the method works: additions can be detected. And nothing rests on them. The Trinity is taught in Matthew 28:19 and John 1:1, and the resurrection is announced in Mark 16:6, which every copy has.',
               followUps: [
                 {
-                  reply: 'Scribes also changed verses on purpose, to make Jesus look more divine. That is Ehrman’s “orthodox corruption of Scripture”.',
-                  answer: 'Ehrman argued that in a book of that title in 1993, and some of his examples are probably right: scribes did now and then adjust a verse towards what they believed. But he can identify an alteration only because the earlier reading survives in other manuscripts. So the evidence of tampering is also the evidence that the original was not lost. And the alterations are few and local. The plainest statements that Jesus is God are not among the doubtful places: “the Word was God” (John 1:1) and “My Lord and my God!” (John 20:28) stand in the text without serious dispute.',
+                  reply: 'Scribes also changed verses on purpose, to make Jesus look more divine. That is Ehrman’s “orthodox corruption of Scripture.”',
+                  answer: 'Ehrman argued that in a book of that title in 1993, and some of his examples are probably right: scribes did now and then adjust a verse toward what they believed. But he can identify an alteration only because the earlier reading survives in other manuscripts. So the evidence of tampering is also the evidence that the original was not lost. And the alterations are few and local. The plainest statements that Jesus is God are not among the doubtful places: “the Word was God” (John 1:1) and “My Lord and my God!” (John 20:28) stand in the text without serious dispute.',
                   followUps: [
                     {
                       reply: 'You only know about the changes that left a trace. There could be early changes that every surviving copy shares.',
@@ -150,11 +150,11 @@ export const reliabilityOfScripture: Topic = {
               followUps: [
                 {
                   reply: 'The Gospels were written in Greek, in other countries, by educated authors. The eyewitnesses were Aramaic-speaking peasants in Galilee. That is a long way apart.',
-                  answer: 'It is a shorter way than it looks. Palestine used more than one language, and the church in Jerusalem had Greek-speaking members from its first years (Acts 6:1). The eyewitnesses travelled, and Paul spent fifteen days with Peter in Jerusalem and met James (Galatians 1:18-19). The Gospels keep some of Jesus’ words in Aramaic, such as “Talitha koum!” (Mark 5:41). And they get the local names, places and customs of Palestine right, which a writer guessing from abroad would not.',
+                  answer: 'It is a shorter way than it looks. Palestine used more than one language, and the church in Jerusalem had Greek-speaking members from its first years (Acts 6:1). The eyewitnesses traveled, and Paul spent fifteen days with Peter in Jerusalem and met James (Galatians 1:18-19). The Gospels keep some of Jesus’ words in Aramaic, such as “Talitha koum!” (Mark 5:41). And they get the local names, places and customs of Palestine right, which a writer guessing from abroad would not.',
                   followUps: [
                     {
                       reply: 'Sincere eyewitnesses still get things wrong. Psychologists have shown that memory distorts within days, let alone decades.',
-                      answer: 'It does, mostly in the details at the edge: the time of day, the number of people, the order of events. The Gospels differ in details of that kind. The same research finds that people tend to keep the gist of events that were unusual, important to them and often retold. Whether your teacher was executed, and whether you ate with him afterwards, is not a detail at the edge. Nor were these memories left alone for forty years. The summary in 1 Corinthians 15:3-7 had been fixed and handed on within a few years.',
+                      answer: 'It does, mostly in the details at the edge: the time of day, the number of people, the order of events. The Gospels differ in details of that kind. The same research finds that people tend to keep the gist of events that were unusual, important to them and often retold. Whether your teacher was executed, and whether you ate with him afterward, is not a detail at the edge. Nor were these memories left alone for forty years. The summary in 1 Corinthians 15:3-7 had been fixed and handed on within a few years.',
                     },
                   ],
                 },
@@ -188,7 +188,7 @@ export const reliabilityOfScripture: Topic = {
               answer: 'That is the one scholars argue about most, and there is no single agreed solution. All four Gospels agree that he ate a last supper with his disciples and was crucified on the Friday of Passover week. The difficulty comes mainly from two verses in John: the priests wanted to stay clean so as to “eat the Passover” (John 18:28), and the day is called “the day of Preparation for the Passover” (John 19:14). But “Preparation” was the ordinary word for Friday, as in Mark 15:42, and the name Passover was used of the whole seven-day feast and its meals (Luke 22:1). Others think two calendars were in use. On any view the question is about the dating of a meal, not about whether he died.',
               followUps: [
                 {
-                  reply: 'Harmonising like that is special pleading. You would not accept it from someone defending another holy book.',
+                  reply: 'Harmonizing like that is special pleading. You would not accept it from someone defending another holy book.',
                   answer: 'The test should be the same for every text, and I accept it for mine. Is the proposed reading one the words can naturally bear, and would we allow it for any two ancient sources? Historians do this constantly. Polybius and Livy describe Hannibal’s route over the Alps differently, and nobody concludes that he never crossed. What I must not do is claim to know more than I do, so where I cannot see how two details fit I will say so. My confidence that Jesus died and rose does not depend on solving every puzzle; it rests on independent sources agreeing about the main events.',
                   followUps: [
                     {
@@ -228,8 +228,8 @@ export const reliabilityOfScripture: Topic = {
           answer: 'Matthew was a tax collector, whose job required record-keeping; Luke was a physician; Mark is said to have written down Peter’s teaching. Using a secretary was ordinary practice, as Paul’s letters show. And thirty years of preaching in the Greek-speaking world is a long education.',
           followUps: [
             {
-              reply: 'Acts itself calls Peter and John unschooled. Literacy in Roman Palestine was only a few per cent.',
-              answer: 'Acts says the council saw that they were “unschooled, ordinary men” (Acts 4:13). Many commentators take that to mean they had no training as teachers of the law, though others read it as illiterate. Some scholars do estimate that only a few per cent could write, though the figures are disputed. In any case an ancient author often did not hold the pen. Paul dictated Romans: “I, Tertius, who wrote down this letter, greet you in the Lord” (Romans 16:22). And nobody claims that Peter wrote a Gospel; the early report is that Mark wrote down what Peter taught.',
+              reply: 'Acts itself calls Peter and John unschooled. Literacy in Roman Palestine was only a few percent.',
+              answer: 'Acts says the council saw that they were “unschooled, ordinary men” (Acts 4:13). Many commentators take that to mean they had no training as teachers of the law, though others read it as illiterate. Some scholars do estimate that only a few percent could write, though the figures are disputed. In any case an ancient author often did not hold the pen. Paul dictated Romans: “I, Tertius, who wrote down this letter, greet you in the Lord” (Romans 16:22). And nobody claims that Peter wrote a Gospel; the early report is that Mark wrote down what Peter taught.',
             },
           ],
         },
@@ -292,7 +292,7 @@ export const reliabilityOfScripture: Topic = {
         'About 53,000',
       ],
       answer: 1,
-      explanation: 'About 5,300, from a catalogue of some 5,800 entries. Most are medieval, but they include early papyri and fourth-century codices.',
+      explanation: 'About 5,300, from a catalog of some 5,800 entries. Most are medieval, but they include early papyri and fourth-century codices.',
     },
     {
       id: 'ros-q2',
@@ -332,7 +332,7 @@ export const reliabilityOfScripture: Topic = {
     },
     {
       id: 'ros-q5',
-      question: 'Why do embarrassing details count in favour of the Gospels?',
+      question: 'Why do embarrassing details count in favor of the Gospels?',
       options: [
         'They make the story longer and more vivid to read',
         'They prove that the miracles really happened',
@@ -452,7 +452,7 @@ export const reliabilityOfScripture: Topic = {
     },
     {
       id: 'ros-q15',
-      question: 'Which of these does the sceptical scholar Bart Ehrman affirm?',
+      question: 'Which of these does the skeptical scholar Bart Ehrman affirm?',
       options: [
         'That the Gospels are free of all contradictions',
         'That Jesus really rose from the dead',
@@ -480,7 +480,7 @@ export const reliabilityOfScripture: Topic = {
       options: [
         'They are in all the earliest Greek manuscripts, so modern Bibles keep them',
         'They are absent from early Greek copies, and the Trinity does not rest on them',
-        'They were removed by sceptics, though the early church accepted them',
+        'They were removed by skeptics, though the early church accepted them',
         'They are the only place where the Bible teaches the Trinity',
       ],
       answer: 1,
@@ -512,7 +512,7 @@ export const reliabilityOfScripture: Topic = {
     },
     {
       id: 'ros-q20',
-      question: 'Ehrman argues that scribes sometimes altered verses to favour orthodox belief. Why does that not show the original text is lost?',
+      question: 'Ehrman argues that scribes sometimes altered verses to favor orthodox belief. Why does that not show the original text is lost?',
       options: [
         'Scribes never altered a single verse on purpose, only ever by accident',
         'Ehrman later withdrew the claim entirely in another book',
@@ -680,7 +680,7 @@ export const reliabilityOfScripture: Topic = {
     },
     {
       id: 'ros-q34',
-      question: 'Which hard saying does the lesson say a church inventing a divine Saviour would have left out?',
+      question: 'Which hard saying does the lesson say a church inventing a divine Savior would have left out?',
       options: [
         'Jesus calling God his Father in prayer',
         'Jesus feeding a great crowd with bread',
@@ -928,7 +928,7 @@ export const reliabilityOfScripture: Topic = {
         'Nothing reliable at all beyond the first few days',
       ],
       answer: 0,
-      explanation: 'Memory distorts mostly in details at the edge. Whether your teacher was executed, and whether you ate with him afterwards, is not one of them.',
+      explanation: 'Memory distorts mostly in details at the edge. Whether your teacher was executed, and whether you ate with him afterward, is not one of them.',
     },
     {
       id: 'ros-q55',

@@ -21,8 +21,8 @@ export const sunniCompanions: Topic = {
       heading: 'The succession: the shed and the inheritance',
       keyLine: 'Bukhari records that the best generation was divided over power from the first day, and over property soon after.',
       body: [
-        'Muhammad died in 632 without an agreed successor. Days before, he asked for writing materials to set down “a statement after which you will not go astray”. Umar said he was very ill and that “we have got Allah’s Book with us and that is sufficient for us”. The companions quarrelled at the bedside, Muhammad sent them out, and Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
-        'Umar later told the story of the succession from the pulpit. As soon as Muhammad was dead, the men of Medina met in a roofed shed to choose a leader of their own. Abu Bakr and Umar hurried there. Umar says, “‘Ali and Zubair and whoever was with them, opposed us”. One of the men of Medina proposed, “There should be one ruler from us and one from you”. Voices rose, Umar feared a split, and he took Abu Bakr’s hand and pledged allegiance on the spot. He admitted afterwards that the pledge “was given suddenly and it was successful. No doubt, it was like that, but Allah saved (the people) from its evil” (Sahih al-Bukhari 6830).',
+        'Muhammad died in 632 without an agreed successor. Days before, he asked for writing materials to set down “a statement after which you will not go astray.” Umar said he was very ill and that “we have got Allah’s Book with us and that is sufficient for us.” The companions quarreled at the bedside, Muhammad sent them out, and Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
+        'Umar later told the story of the succession from the pulpit. As soon as Muhammad was dead, the men of Medina met in a roofed shed to choose a leader of their own. Abu Bakr and Umar hurried there. Umar says, “‘Ali and Zubair and whoever was with them, opposed us.” One of the men of Medina proposed, “There should be one ruler from us and one from you.” Voices rose, Umar feared a split, and he took Abu Bakr’s hand and pledged allegiance on the spot. He admitted afterward that the pledge “was given suddenly and it was successful. No doubt, it was like that, but Allah saved (the people) from its evil” (Sahih al-Bukhari 6830).',
         'Then came the inheritance. Fatima, Muhammad’s daughter, asked Abu Bakr for her share of her father’s lands. Abu Bakr refused, saying he had heard Muhammad say that prophets leave no inheritance. “Therefore Fatima left Abu Bakr and did not speak to him till she died” (Sahih al-Bukhari 6725). She lived six months more. Ali buried her at night without telling Abu Bakr, and only after her death did he give his own pledge (Sahih al-Bukhari 4240). Yet Muhammad had said, “Fatima is a part of me, and he who makes her angry, makes me angry” (Sahih al-Bukhari 3714).',
         'Sunnis answer that Abu Bakr was obeying what he had heard from Muhammad, and that the saying about Fatima’s anger was spoken when Ali proposed to take a second wife. Some read “did not speak to him” as meaning that she did not raise the inheritance again. Many cite a report in al-Bayhaqi, outside the six books, that Abu Bakr visited Fatima in her last illness and she was reconciled to him. Ibn Hajar accepts it, while noting that its chain is incomplete: it stops at a narrator of the next generation. The Shia read these events very differently (see Ali, Ghadir Khumm and the Imamate). You do not need to decide who was right. Notice only what Bukhari records: the best generation was divided over power from the first day, and over property soon after.',
       ],
@@ -32,7 +32,7 @@ export const sunniCompanions: Topic = {
       heading: 'Uthman, the Camel and Siffin',
       keyLine: 'Leading companions went to war with one another, and companions killed companions at the Camel and at Siffin.',
       body: [
-        'Abu Bakr ruled for two years and Umar for ten. Umar was stabbed at prayer in 644 by a non-Arab unbeliever (Sahih al-Bukhari 3700). The third caliph, Uthman, was not killed by an outsider. In 656 Muslims from the provinces besieged him in his house in Medina and killed him. Bukhari mentions the siege (Sahih al-Bukhari 695) and calls what followed “the first civil strife”, which “took place because of the murder of ‘Uthman” (Sahih al-Bukhari 4024).',
+        'Abu Bakr ruled for two years and Umar for ten. Umar was stabbed at prayer in 644 by a non-Arab unbeliever (Sahih al-Bukhari 3700). The third caliph, Uthman, was not killed by an outsider. In 656 Muslims from the provinces besieged him in his house in Medina and killed him. Bukhari mentions the siege (Sahih al-Bukhari 695) and calls what followed “the first civil strife,” which “took place because of the murder of ‘Uthman” (Sahih al-Bukhari 4024).',
         'Ali became caliph, and within months he faced an army led by Aisha, Muhammad’s widow, with Talha and al-Zubayr, two of the most senior companions. They met near Basra in 656. The battle is named after the camel Aisha rode. Before it, Ali’s envoy Ammar told the people of Kufa that Aisha was the Prophet’s wife in this world and the next, “But Allah has put you to test whether you obey Him … or her” (Sahih al-Bukhari 7100). Al-Zubayr said to his son on the day, “Today one will be killed either as an oppressor or as an oppressed one” (Sahih al-Bukhari 3129). Talha and al-Zubayr both died. Ali, Talha and al-Zubayr are all on the list of ten men whom Muhammad promised Paradise (Sunan Abi Dawud 4649).',
         'The next year Ali fought Mu‘awiya, the governor of Syria and a kinsman of Uthman, at Siffin on the Euphrates (Sahih al-Bukhari 4844, 7308). Ammar died there in Ali’s army. Muhammad had told him, “A group of rebels would kill you” (Sahih Muslim 2916), and had said of him, “He will be inviting them … to Paradise and they will invite him to Hell-fire” (Sahih al-Bukhari 447). Muslim historians give the dead at the Camel in thousands and at Siffin in tens of thousands. The numbers are uncertain. That companions killed companions in both battles is not.',
         'Ali was murdered in 661 by a Muslim from a group that had broken with him. His son Hasan made peace with Mu‘awiya (Sahih al-Bukhari 2704), who founded the Umayyad dynasty. Under the Umayyads a governor of Medina ordered a companion to curse Ali (Sahih Muslim 2409).',
@@ -144,7 +144,7 @@ export const sunniCompanions: Topic = {
           ],
         },
         {
-          reply: 'They were reconciled. Ali treated Aisha with honour and sent her home under escort. Hasan made peace with Mu‘awiya, just as the Prophet had foretold.',
+          reply: 'They were reconciled. Ali treated Aisha with honor and sent her home under escort. Hasan made peace with Mu‘awiya, just as the Prophet had foretold.',
           answer: 'Bukhari does record Hasan’s peace and the saying about him (Sahih al-Bukhari 2704), and I am glad of every reconciliation. But that peace came after Ali had been murdered and after the dead of two battles. It did not hold. Under the Umayyads a governor of Medina ordered a companion to curse Ali (Sahih Muslim 2409). And in 680 Hasan’s brother Husayn was killed at Karbala by the army of Mu‘awiya’s son.',
           followUps: [
             {
@@ -159,12 +159,12 @@ export const sunniCompanions: Topic = {
       id: 'snc-3',
       objection: 'The hadith of the Pond is about the tribes who left Islam after the Prophet died and whom Abu Bakr fought. It is not about the great companions. Bukhari itself says so.',
       response:
-        'You are right that this is the Sunni reading, and Bukhari gives it as a narrator’s note (Sahih al-Bukhari 3447). I take it seriously. But weigh three things. Muhammad recognises these people and calls them “My companions”. The charge in one version is that they “innovated (new things) in the religion” (Sahih al-Bukhari 6582), which fits people who stayed inside Islam and changed it better than tribes who walked away. And another version says only a few escape (Sahih al-Bukhari 6587). Even on your reading, people who had met Muhammad as believers ended in the Fire. So being his companion was no guarantee.',
+        'You are right that this is the Sunni reading, and Bukhari gives it as a narrator’s note (Sahih al-Bukhari 3447). I take it seriously. But weigh three things. Muhammad recognizes these people and calls them “My companions.” The charge in one version is that they “innovated (new things) in the religion” (Sahih al-Bukhari 6582), which fits people who stayed inside Islam and changed it better than tribes who walked away. And another version says only a few escape (Sahih al-Bukhari 6587). Even on your reading, people who had met Muhammad as believers ended in the Fire. So being his companion was no guarantee.',
       keyPoints: ['Grant that Bukhari records the Sunni reading.', 'Muhammad calls them his companions and is surprised.', 'Even on that reading, companionship guaranteed nothing.'],
       references: ['Sahih al-Bukhari 3447', 'Sahih al-Bukhari 6582', 'Sahih al-Bukhari 6585', 'Sahih al-Bukhari 6587'],
       followUps: [
         {
-          reply: 'A companion, by definition, is one who died as a Muslim. Those who apostatised were never companions in the technical sense.',
+          reply: 'A companion, by definition, is one who died as a Muslim. Those who apostatized were never companions in the technical sense.',
           answer: 'Then the definition is doing all the work: all companions are upright, because anyone who turned out badly is no longer counted as a companion. That is a circle. And in the hadith Muhammad himself is taken by surprise, just as the Quran says of the hypocrites in Medina, “You, [O Muhammad], do not know them” (Quran 9:101). If he could not tell, how could hadith scholars two centuries later?',
           followUps: [
             {
@@ -229,7 +229,7 @@ export const sunniCompanions: Topic = {
     },
     {
       id: 'snc-5',
-      objection: 'Your apostles were no better. Peter denied Jesus three times, they all ran away, Paul and Peter quarrelled, and Paul never even met Jesus. Our companions at least stood and fought beside their Prophet.',
+      objection: 'Your apostles were no better. Peter denied Jesus three times, they all ran away, Paul and Peter quarreled, and Paul never even met Jesus. Our companions at least stood and fought beside their Prophet.',
       response:
         'Peter did deny him. They did run (Mark 14:50). Paul did oppose Peter (Galatians 2:11). I know all this because the New Testament tells me, and Christians have never claimed that the apostles were upright in themselves. The difference is in what followed. Their dispute was settled with words, and they gave one another the right hand of fellowship (Galatians 2:9). None of them took up a sword against another. Then the men who had run away went out and suffered for saying that Jesus was alive. Something changed them. They said it was that they had seen him risen (1 Corinthians 15:3-8).',
       keyPoints: ['Admit the apostles’ failures; the New Testament does.', 'Their dispute ended in fellowship, not war.', 'They suffered for their testimony and gained no power.'],
@@ -267,13 +267,13 @@ export const sunniCompanions: Topic = {
       id: 'snc-6',
       objection: 'Even if some companions sinned, together they preserved the Quran and the Sunna perfectly. Their disputes have nothing to do with the reliability of what they handed on.',
       response:
-        'A sinner can pass on a true report, and I grant that. But the claim that all are upright is the reason their reports are accepted without the tests applied to everyone else. And their disputes were not private. The men who fixed the text of the Quran were parties to them. Uthman issued one text and ordered every other copy burnt (Sahih al-Bukhari 4987), and Muslims later besieged and killed him. Hadith were quoted in the wars too. At the Camel, Abu Bakra remembered a saying of Muhammad that a people ruled by a woman will never prosper, and it kept him from joining Aisha’s side (Sahih al-Bukhari 4425). Politics and transmission were tangled together.',
+        'A sinner can pass on a true report, and I grant that. But the claim that all are upright is the reason their reports are accepted without the tests applied to everyone else. And their disputes were not private. The men who fixed the text of the Quran were parties to them. Uthman issued one text and ordered every other copy burned (Sahih al-Bukhari 4987), and Muslims later besieged and killed him. Hadith were quoted in the wars too. At the Camel, Abu Bakra remembered a saying of Muhammad that a people ruled by a woman will never prosper, and it kept him from joining Aisha’s side (Sahih al-Bukhari 4425). Politics and transmission were tangled together.',
       keyPoints: ['Uprightness is why companions’ reports go untested.', 'The men who fixed the Quran’s text were parties to the disputes.', 'Hadith were quoted in the wars themselves.'],
       references: ['Sahih al-Bukhari 4987', 'Sahih al-Bukhari 4425', 'Sahih al-Bukhari 695'],
       followUps: [
         {
           reply: 'The Quran is mass-transmitted. It does not depend on the character of any one companion.',
-          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that “a large part of the Qur’an may be lost”, and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burnt (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Burning and the Lost Verses.',
+          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that “a large part of the Qur’an may be lost,” and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burned (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Burning and the Lost Verses.',
           followUps: [
             {
               reply: 'All the companions accepted Uthman’s copy. Their agreement is the guarantee.',
@@ -287,7 +287,7 @@ export const sunniCompanions: Topic = {
           followUps: [
             {
               reply: 'Your early copies differ from one another in thousands of places. Ours agree.',
-              answer: 'They do differ, mostly in spelling and word order, and because no one destroyed the evidence the differences can be seen and weighed. No teaching about who Jesus is or what he did hangs on a doubtful reading. The Quran’s copies agree as closely as they do because the rival copies were burnt (Sahih al-Bukhari 4987). Agreement that is produced by burning the alternatives does not prove preservation. See Answering: “The Bible Has Been Corrupted”.',
+              answer: 'They do differ, mostly in spelling and word order, and because no one destroyed the evidence the differences can be seen and weighed. No teaching about who Jesus is or what he did hangs on a doubtful reading. The Quran’s copies agree as closely as they do because the rival copies were burned (Sahih al-Bukhari 4987). Agreement that is produced by burning the alternatives does not prove preservation. See Answering: “The Bible Has Been Corrupted.”',
             },
           ],
         },
@@ -336,7 +336,7 @@ export const sunniCompanions: Topic = {
       question: 'According to Sahih al-Bukhari 6725, how did the dispute between Fatima and Abu Bakr over her inheritance end?',
       options: [
         'Abu Bakr gave her the land after Ali spoke for her',
-        'She took her case to Umar, who ruled in her favour',
+        'She took her case to Umar, who ruled in her favor',
         'She was reconciled to him within the month',
         'She left him and did not speak to him till she died',
       ],
@@ -473,7 +473,7 @@ export const sunniCompanions: Topic = {
         'It was over who should lead the church after Jesus',
       ],
       answer: 0,
-      explanation: 'See Galatians 2:9 and 2 Peter 3:15-16, where Peter calls Paul “our beloved brother”.',
+      explanation: 'See Galatians 2:9 and 2 Peter 3:15-16, where Peter calls Paul “our beloved brother.”',
     },
     {
       id: 'snc-q16',
@@ -548,11 +548,11 @@ export const sunniCompanions: Topic = {
       options: [
         'Abu Bakr wrote down the name of his successor',
         'Ali wrote the statement down, but the page was later lost',
-        'The companions quarrelled, and it was never written',
+        'The companions quarreled, and it was never written',
         'Umar wrote it, and Muhammad then approved it',
       ],
       answer: 2,
-      explanation: 'Umar said they had Allah’s Book, the companions quarrelled, and Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
+      explanation: 'Umar said they had Allah’s Book, the companions quarreled, and Ibn Abbas called it a great disaster that the statement was never written (Sahih al-Bukhari 114).',
     },
     {
       id: 'snc-q23',
@@ -584,7 +584,7 @@ export const sunniCompanions: Topic = {
       options: [
         'When Fatima asked for her share of the lands',
         'When Abu Bakr refused her the inheritance',
-        'When Umar quarrelled at Muhammad’s bedside',
+        'When Umar quarreled at Muhammad’s bedside',
         'When Ali proposed to take a second wife',
       ],
       answer: 3,
@@ -834,7 +834,7 @@ export const sunniCompanions: Topic = {
       id: 'snc-q46',
       question: 'How does the lesson sum up the comparison between the two founding generations?',
       options: [
-        'Both quarrelled, and both settled their quarrels with the sword',
+        'Both quarreled, and both settled their quarrels with the sword',
         'One argued and was reconciled; the other fought over rule',
         'One never argued; the other argued but made peace',
         'Both won power, but only one used it well',
@@ -904,7 +904,7 @@ export const sunniCompanions: Topic = {
     },
     {
       id: 'snc-q52',
-      question: 'A friend says that by definition a companion died a Muslim, so those who apostatised were never companions. What does the lesson reply?',
+      question: 'A friend says that by definition a companion died a Muslim, so those who apostatized were never companions. What does the lesson reply?',
       options: [
         'That the definition comes from the Shia, not Sunnis',
         'That the hadith of the Pond is weak in any case',
@@ -942,10 +942,10 @@ export const sunniCompanions: Topic = {
       id: 'snc-q55',
       question: 'A friend says the Quran is mass-transmitted and does not depend on any one companion. What does the lesson point out from Bukhari?',
       options: [
-        'Zayd collected it, and one caliph had the rest burnt',
+        'Zayd collected it, and one caliph had the rest burned',
         'Ali alone collected the Quran and fixed its text',
         'No one in Medina knew the Quran by heart',
-        'Every companion kept his own copy, and none was burnt',
+        'Every companion kept his own copy, and none was burned',
       ],
       answer: 0,
       explanation: 'Many did know the Quran by heart, but the written text came through one channel: Zayd’s collection and Uthman’s copy (Sahih al-Bukhari 4986, 4987).',

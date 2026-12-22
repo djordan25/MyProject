@@ -37,7 +37,7 @@ export const muhammadTested: Topic = {
       heading: 'The “Satanic verses”',
       keyLine: 'Present the story of the “Satanic verses” as what early Muslim sources report, not as an agreed fact.',
       body: [
-        'Early Muslim historians, among them Ibn Ishaq (as preserved by al-Tabari) and Ibn Sa‘d, report that Muhammad once recited words honouring three goddesses of Mecca as exalted beings whose intercession could be hoped for, and that the pagans of Mecca then bowed down together with the Muslims. Afterwards, they say, he was told that Satan had put the words on his tongue, and the words were withdrawn.',
+        'Early Muslim historians, among them Ibn Ishaq (as preserved by al-Tabari) and Ibn Sa‘d, report that Muhammad once recited words honoring three goddesses of Mecca as exalted beings whose intercession could be hoped for, and that the pagans of Mecca then bowed down together with the Muslims. Afterward, they say, he was told that Satan had put the words on his tongue, and the words were withdrawn.',
         'Bukhari confirms the bowing without giving the reason: when Muhammad finished reciting Surat an-Najm, “all the Muslims and pagans” prostrated with him (Sahih al-Bukhari 4862). At that point the Quran now names the three goddesses and dismisses them (Quran 53:19-23). Another verse says that whenever a messenger recited, Satan threw something into it, which Allah then abolished (Quran 22:52).',
         'Be accurate about its standing. Muslims today almost universally reject the story, and their scholars call it poorly attested; yet Shahab Ahmed has shown that in Islam’s first two centuries it was almost universally accepted. The commentators themselves divide: the Tafsir al-Jalalayn tells the story as the explanation of Quran 22:52, while Ibn Kathir says that many commentators mention it but that its reports all have incomplete chains and none of them is sound. Present it as what early Muslim sources report, not as an agreed fact, and ask what else explains Quran 22:52 and the pagans bowing.',
         'The Bible’s test is direct: a prophet who speaks in God’s name what God did not command, or who speaks in the name of other gods, is condemned (Deuteronomy 18:20).',
@@ -59,7 +59,7 @@ export const muhammadTested: Topic = {
       body: [
         'The Quran sets its own test: “If Muhammad had made up about Us some [false] sayings, We would have seized him by the right hand; then We would have cut from him the aorta” (Quran 69:44-46).',
         'In his final illness, Muhammad said: “O Aisha! I still feel the pain caused by the food I ate at Khaibar, and at this time, I feel as if my aorta is being cut from that poison” (Sahih al-Bukhari 4428).',
-        'Be exact when you use this. The Arabic words differ: the Quran has al-watin and the hadith has abhar. Both name the great vessel of the heart, and some Muslim translators render both as “aorta”, but a Muslim who knows Arabic will point out the difference. Put it as a question, not a proof: of all the ways to describe his death, why did Muhammad choose this one?',
+        'Be exact when you use this. The Arabic words differ: the Quran has al-watin and the hadith has abhar. Both name the great vessel of the heart, and some Muslim translators render both as “aorta,” but a Muslim who knows Arabic will point out the difference. Put it as a question, not a proof: of all the ways to describe his death, why did Muhammad choose this one?',
         'The question to ask: by the Quran’s own stated criterion, what does Muhammad’s description of his death suggest?',
       ],
       references: ['Quran 69:44-47', 'Sahih al-Bukhari 4428'],
@@ -76,7 +76,7 @@ export const muhammadTested: Topic = {
     },
     {
       heading: 'Revelations that served the messenger',
-      keyLine: 'The Quran grants Muhammad marriage privileges for him alone, and Aisha remarked that his Lord hastened to fulfil his wishes.',
+      keyLine: 'The Quran grants Muhammad marriage privileges for him alone, and Aisha remarked that his Lord hastened to fulfill his wishes.',
       body: [
         'Quran 33:37 records that Muhammad married Zaynab, the former wife of his adopted son Zayd (the verse gives the reason: so that believers may marry the former wives of their adopted sons), and Quran 33:50 grants Muhammad marriage privileges “only for you, excluding the [other] believers.”',
         'When Quran 33:51 came, giving Muhammad freedom regarding his wives’ turns, Aisha said: “I feel that your Lord hastens in fulfilling your wishes and desires” (Sahih al-Bukhari 4788).',
@@ -107,7 +107,7 @@ export const muhammadTested: Topic = {
           ],
         },
         {
-          reply: 'The Bible gives the test itself. A false prophet will die (Deuteronomy 18:20), and Gamaliel said that a work of men will fail (Acts 5:38-39). Muhammad died honoured, and his religion has lasted fourteen centuries.',
+          reply: 'The Bible gives the test itself. A false prophet will die (Deuteronomy 18:20), and Gamaliel said that a work of men will fail (Acts 5:38-39). Muhammad died honored, and his religion has lasted fourteen centuries.',
           answer: 'Gamaliel was a Pharisee advising the council, and Luke records his advice without making it a rule. Hinduism and Buddhism are older than Islam, and age does not make them true. Deuteronomy 18:20 says a false prophet deserves death. It does not promise that God will strike him down. The tests Scripture gives are about the message: does it agree with what God has already revealed (Deuteronomy 13:1-3; Galatians 1:8)? And if we are to speak of how a prophet dies, the Quran sets its own test, and Muhammad’s account of his last illness sits uneasily with it (Quran 69:44-46; Sahih al-Bukhari 4428).',
           followUps: [
             {
@@ -146,7 +146,7 @@ export const muhammadTested: Topic = {
               followUps: [
                 {
                   reply: 'You are judging the seventh century by the standards of the twenty-first. Until quite recently the age of consent in Christian countries was ten or twelve.',
-                  answer: 'I am not judging Arabia by modern law. I am testing one claim: that this man is the pattern for believers in every age (Quran 33:21), a man “of a great moral character” (Quran 68:4). If his marriage was only what his time allowed, then he was a man of his time, and that is my point. Christians do not have to defend the old laws of their countries, because those laws did not come from Jesus. Nothing in his life needs that kind of defence.',
+                  answer: 'I am not judging Arabia by modern law. I am testing one claim: that this man is the pattern for believers in every age (Quran 33:21), a man “of a great moral character” (Quran 68:4). If his marriage was only what his time allowed, then he was a man of his time, and that is my point. Christians do not have to defend the old laws of their countries, because those laws did not come from Jesus. Nothing in his life needs that kind of defense.',
                 },
               ],
             },
@@ -155,7 +155,7 @@ export const muhammadTested: Topic = {
       ],
       objection: 'Aisha’s age was normal in that culture.',
       response:
-        'Cultural context explains why people at the time weren’t shocked — but Islam claims Muhammad is the perfect example for all people in all times. If his conduct is timeless, culture can’t be the defence; if culture is the defence, his example isn’t timeless. Jesus’ example of self-giving love, by contrast, has never needed a cultural excuse.',
+        'Cultural context explains why people at the time weren’t shocked — but Islam claims Muhammad is the perfect example for all people in all times. If his conduct is timeless, culture can’t be the defense; if culture is the defense, his example isn’t timeless. Jesus’ example of self-giving love, by contrast, has never needed a cultural excuse.',
       keyPoints: ['Muhammad presented as the timeless example.', 'Cultural relativism undercuts that.', 'State it plainly, then point to Jesus.'],
       references: ['Sahih al-Bukhari 5133', '1 Peter 2:21-23'],
     },
@@ -171,28 +171,28 @@ export const muhammadTested: Topic = {
               answer: 'The word is dhanb, one of the Quran’s ordinary words for sin. It is the word used when Allah seized Pharaoh’s people “for their sins” (Quran 3:11). And Quran 47:19 keeps Muhammad’s sin apart from other people’s: he is to ask forgiveness for his own sin and also for the believing men and women. His prayers say the same: “O Allah! Wash away my sins with the water of snow and hail” (Sahih al-Bukhari 6368). Humility is good, but a humble man does not confess sins he does not have.',
               followUps: [
                 {
-                  reply: 'Jesus was baptised by John with a baptism of repentance, and he taught the prayer “forgive us our debts”. So he confessed sin as well.',
-                  answer: 'He taught that prayer to his disciples: “this is how you should pray” (Matthew 6:9). When he came to be baptised, John tried to stop him, and Jesus answered that it was fitting “to fulfill all righteousness” (Matthew 3:14-15). He was taking his place beside sinners, not confessing sin of his own. Those who lived with him say, “He committed no sin” (1 Peter 2:22). Islam’s sources agree. In the hadith of intercession the earlier prophets each give a reason that holds them back, as Moses names the man he killed, but “Jesus will not mention any sin” (Sahih al-Bukhari 4712).',
+                  reply: 'Jesus was baptized by John with a baptism of repentance, and he taught the prayer “forgive us our debts.” So he confessed sin as well.',
+                  answer: 'He taught that prayer to his disciples: “this is how you should pray” (Matthew 6:9). When he came to be baptized, John tried to stop him, and Jesus answered that it was fitting “to fulfill all righteousness” (Matthew 3:14-15). He was taking his place beside sinners, not confessing sin of his own. Those who lived with him say, “He committed no sin” (1 Peter 2:22). Islam’s sources agree. In the hadith of intercession the earlier prophets each give a reason that holds them back, as Moses names the man he killed, but “Jesus will not mention any sin” (Sahih al-Bukhari 4712).',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'Your Bible accuses the prophets of terrible things: Noah drunk, Lot with his daughters, David an adulterer, Solomon an idolater. The Quran honours them. That shows your Bible has been corrupted.',
-          answer: 'A people that invents its own scriptures makes its heroes look good. The Bible’s honesty about its greatest men is a mark of truth, and its point is that every one of them needed a Saviour. The Quran does not picture the prophets as sinless either. Adam “disobeyed his Lord and erred” (Quran 20:121). Moses killed a man and prayed, “I have wronged myself, so forgive me” (Quran 28:15-16). Abraham hopes that Allah will forgive his sin on the Day of Recompense (Quran 26:82). The teaching that prophets are kept from sin was worked out by later theologians.',
+          reply: 'Your Bible accuses the prophets of terrible things: Noah drunk, Lot with his daughters, David an adulterer, Solomon an idolater. The Quran honors them. That shows your Bible has been corrupted.',
+          answer: 'A people that invents its own scriptures makes its heroes look good. The Bible’s honesty about its greatest men is a mark of truth, and its point is that every one of them needed a Savior. The Quran does not picture the prophets as sinless either. Adam “disobeyed his Lord and erred” (Quran 20:121). Moses killed a man and prayed, “I have wronged myself, so forgive me” (Quran 28:15-16). Abraham hopes that Allah will forgive his sin on the Day of Recompense (Quran 26:82). The teaching that prophets are kept from sin was worked out by later theologians.',
           followUps: [
             {
               reply: 'Those were small slips, or they happened before the prophet was called. They are nothing like adultery.',
-              answer: 'The Quran does not draw that line. Later theology does. And look at David in the Quran. Two men climb into his chamber with a case about a man who had ninety-nine ewes and demanded his brother’s one. David gives judgement, realises that he is the one being tested, asks forgiveness, falls down and repents, and Allah forgives him (Quran 38:21-25). The Quran does not say what he had done. The Bible does: this is Nathan’s parable, told after David took Uriah’s wife (2 Samuel 12:1-7). The Quran alludes to the story that the Bible tells in full.',
+              answer: 'The Quran does not draw that line. Later theology does. And look at David in the Quran. Two men climb into his chamber with a case about a man who had ninety-nine ewes and demanded his brother’s one. David gives judgment, realizes that he is the one being tested, asks forgiveness, falls down and repents, and Allah forgives him (Quran 38:21-25). The Quran does not say what he had done. The Bible does: this is Nathan’s parable, told after David took Uriah’s wife (2 Samuel 12:1-7). The Quran alludes to the story that the Bible tells in full.',
             },
           ],
         },
       ],
       objection: 'The Bible’s prophets also sinned — David committed adultery!',
       response:
-        'Exactly — and that’s why the Bible never presents David as the sinless, perfect example; it records his sin and his repentance (Psalm 51). The Bible’s point is that every prophet needs a Saviour. The only one who never needed forgiveness is Jesus. Even the Quran shows Muhammad asking forgiveness for his sins (Quran 47:19), while it never records Jesus doing so.',
-      keyPoints: ['The Bible doesn’t idealise its prophets.', 'All need a Saviour — except Jesus.', 'The Quran never records Jesus sinning.'],
+        'Exactly — and that’s why the Bible never presents David as the sinless, perfect example; it records his sin and his repentance (Psalm 51). The Bible’s point is that every prophet needs a Savior. The only one who never needed forgiveness is Jesus. Even the Quran shows Muhammad asking forgiveness for his sins (Quran 47:19), while it never records Jesus doing so.',
+      keyPoints: ['The Bible doesn’t idealize its prophets.', 'All need a Savior — except Jesus.', 'The Quran never records Jesus sinning.'],
       references: ['Psalm 51:1-4', 'Quran 47:19', 'Quran 19:19', 'Hebrews 4:15'],
     },
     {
@@ -240,11 +240,11 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'Then you cannot object to the Prophet’s wars. If God could command Moses to fight, he could command Muhammad. Use one standard.',
-              answer: 'One standard, then: in each case, did God command it? Moses’ commission was confirmed by signs done before the people (Exodus 4:30-31), and his wars were limited to one land and one time. Whether Muhammad was sent by that same God is the question we are testing, so his wars cannot be assumed to be God’s. The direction matters too. God spoke through the prophets and last of all by his Son (Hebrews 1:1-2), who told his people to love their enemies (Matthew 5:44). A later message that returns to holy war is going backwards.',
+              answer: 'One standard, then: in each case, did God command it? Moses’ commission was confirmed by signs done before the people (Exodus 4:30-31), and his wars were limited to one land and one time. Whether Muhammad was sent by that same God is the question we are testing, so his wars cannot be assumed to be God’s. The direction matters too. God spoke through the prophets and last of all by his Son (Hebrews 1:1-2), who told his people to love their enemies (Matthew 5:44). A later message that returns to holy war is going backward.',
               followUps: [
                 {
                   reply: 'Jesus said, “I have not come to bring peace, but a sword,” and, “bring them here and slay them in front of me.” And in Revelation he returns to strike down the nations.',
-                  answer: 'Read each in its place. The sword saying explains itself in the next lines: a man against his father, a daughter against her mother (Matthew 10:34-36). Luke’s version has “division” where Matthew has “sword” (Luke 12:51). It is about families divided over him. The second saying is the last line of a parable, spoken by the king in the story, and it points to the final judgement (Luke 19:27). In Revelation the sword comes from Christ’s mouth (Revelation 19:15). It is his own judgement at the end, and Muslims also believe that God will judge. The difference lies in what his followers are told to do now: “Do not avenge yourselves” (Romans 12:19).',
+                  answer: 'Read each in its place. The sword saying explains itself in the next lines: a man against his father, a daughter against her mother (Matthew 10:34-36). Luke’s version has “division” where Matthew has “sword” (Luke 12:51). It is about families divided over him. The second saying is the last line of a parable, spoken by the king in the story, and it points to the final judgment (Luke 19:27). In Revelation the sword comes from Christ’s mouth (Revelation 19:15). It is his own judgment at the end, and Muslims also believe that God will judge. The difference lies in what his followers are told to do now: “Do not avenge yourselves” (Romans 12:19).',
                 },
               ],
             },
@@ -252,7 +252,7 @@ export const muhammadTested: Topic = {
         },
         {
           reply: 'Those girls were kept for the soldiers’ use. That is worse than anything in Islam.',
-          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterwards (Deuteronomy 21:10-14). It is still a hard passage, as I said. But compare the law that stands in Islam. The Quran permits men their wives and “those their right hands possess” (Quran 23:5-6), and Sahih Muslim reports that Quran 4:24 was sent down when Muhammad’s men hesitated to have intercourse with captive women who had polytheist husbands (Sahih Muslim 1456). Numbers 31 records one judgement in one war. It gives no rule for anyone now.',
+          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterward (Deuteronomy 21:10-14). It is still a hard passage, as I said. But compare the law that stands in Islam. The Quran permits men their wives and “those their right hands possess” (Quran 23:5-6), and Sahih Muslim reports that Quran 4:24 was sent down when Muhammad’s men hesitated to have intercourse with captive women who had polytheist husbands (Sahih Muslim 1456). Numbers 31 records one judgment in one war. It gives no rule for anyone now.',
         },
       ],
       objection: 'The Bible is worse. Moses told his soldiers to keep the young girls for themselves (Numbers 31:17-18).',
@@ -316,7 +316,7 @@ export const muhammadTested: Topic = {
       question: 'What did Aisha say when Quran 33:51 was revealed (Sahih al-Bukhari 4788)?',
       options: [
         'That the verse should apply to every Muslim husband as well',
-        'That she felt his Lord hastened to fulfil his wishes',
+        'That she felt his Lord hastened to fulfill his wishes',
         'That the verse proved his love for all his wives',
         'That the verse had come down before its proper time',
       ],
@@ -357,7 +357,7 @@ export const muhammadTested: Topic = {
         'All the Muslims and pagans prostrated with him',
       ],
       answer: 3,
-      explanation: 'Bukhari gives the bowing without the reason. Early historians such as Ibn Ishaq and Ibn Sa‘d supply the story of the “Satanic verses”.',
+      explanation: 'Bukhari gives the bowing without the reason. Early historians such as Ibn Ishaq and Ibn Sa‘d supply the story of the “Satanic verses.”',
     },
     {
       id: 'mt-q9',
@@ -493,7 +493,7 @@ export const muhammadTested: Topic = {
         'Numbers 31 was added to the Bible long after Moses died',
         'Moses acted there without any command from God at all',
         'Christians regard Moses as a greater example than Jesus',
-        'Numbers 31 is one judgement, not a pattern; Muhammad is the pattern',
+        'Numbers 31 is one judgment, not a pattern; Muhammad is the pattern',
       ],
       answer: 3,
       explanation: 'Admit that the passage is hard. Christians follow Jesus, who never took a life or a captive.',
@@ -553,7 +553,7 @@ export const muhammadTested: Topic = {
         'He returned to Khadija trembling and asked her to cover him',
         'He was told by Waraqa that the angel had left him',
         'He was so sad he intended to throw himself from mountains',
-        'He recited words honouring three goddesses of Mecca',
+        'He recited words honoring three goddesses of Mecca',
       ],
       answer: 2,
       explanation: 'The report says he intended several times to throw himself from the tops of high mountains, and each time Gabriel told him he was truly Allah’s Messenger. Muslim scholars point out that this part comes from al-Zuhri without a full chain.',
@@ -580,7 +580,7 @@ export const muhammadTested: Topic = {
         'As ancient prophets once sent to the people of Mecca',
       ],
       answer: 2,
-      explanation: 'Early historians report that the words honoured the three goddesses as exalted beings whose intercession could be hoped for, and were later withdrawn.',
+      explanation: 'Early historians report that the words honored the three goddesses as exalted beings whose intercession could be hoped for, and were later withdrawn.',
     },
     {
       id: 'mt-q28',
@@ -685,7 +685,7 @@ export const muhammadTested: Topic = {
         'That he was certain of his place in paradise',
         'That his sins had all been forgiven long before',
         'That he did not know what Allah would do with him',
-        'That the scales would surely weigh in his favour',
+        'That the scales would surely weigh in his favor',
       ],
       answer: 2,
       explanation: 'He said, “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger.”',
@@ -793,17 +793,17 @@ export const muhammadTested: Topic = {
         'Because later scribes added it to the text',
         'To show that sin does not matter for a prophet',
         'To present David as the example for all time',
-        'To show that every prophet needs a Saviour',
+        'To show that every prophet needs a Savior',
       ],
       answer: 3,
-      explanation: 'The Bible never presents David as the sinless, perfect example. Its point is that every prophet needs a Saviour.',
+      explanation: 'The Bible never presents David as the sinless, perfect example. Its point is that every prophet needs a Savior.',
     },
     {
       id: 'mt-q46',
       question: 'A Muslim says Jesus confessed sin by coming to John’s baptism. What does the lesson reply?',
       options: [
         'He took his place beside sinners, not confessing his own sin',
-        'Jesus was never baptised by John at any time',
+        'Jesus was never baptized by John at any time',
         'He did confess sin, but only some small faults',
         'He confessed his sin and was forgiven at once',
       ],

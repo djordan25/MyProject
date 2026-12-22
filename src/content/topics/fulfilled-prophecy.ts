@@ -19,7 +19,7 @@ export const fulfilledProphecy: Topic = {
       heading: 'His family and birthplace',
       keyLine: 'The Messiah was to come from Abraham, from the royal line of David, and from one small town, Bethlehem.',
       body: [
-        'The Messiah would come from Abraham, through whom “all the families of the earth will be blessed” (Genesis 12:3), and from the royal line of David, whose throne God promised to establish for ever (2 Samuel 7:12-13; Jeremiah 23:5).',
+        'The Messiah would come from Abraham, through whom “all the families of the earth will be blessed” (Genesis 12:3), and from the royal line of David, whose throne God promised to establish forever (2 Samuel 7:12-13; Jeremiah 23:5).',
         'He would come from one small town: “But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity” (Micah 5:2). When Herod asked where the Christ was to be born, the scribes answered from this verse (Matthew 2:5-6).',
       ],
       references: ['Genesis 12:3', '2 Samuel 7:12-13', 'Jeremiah 23:5', 'Micah 5:2', 'Matthew 2:5-6'],
@@ -37,9 +37,9 @@ export const fulfilledProphecy: Topic = {
       heading: 'His death',
       keyLine: 'Isaiah describes a servant of the LORD who is rejected, pierced and cut off for the sins of others, not his own.',
       body: [
-        'Isaiah describes a servant of the LORD who is rejected, “pierced for our transgressions”, silent before his accusers, “cut off from the land of the living”, and buried “with a rich man in His death”, though he had done no wrong (Isaiah 53:5-9). He suffers not for his own sins but for those of others.',
+        'Isaiah describes a servant of the LORD who is rejected, “pierced for our transgressions,” silent before his accusers, “cut off from the land of the living,” and buried “with a rich man in His death,” though he had done no wrong (Isaiah 53:5-9). He suffers not for his own sins but for those of others.',
         'Psalm 22 gives the sufferer’s own voice: mocked by onlookers, his hands and feet pierced, his clothes divided by lot (Psalm 22:16-18). Zechariah has the LORD say, “they will look on Me, the One they have pierced” (Zechariah 12:10), a verse John applies to the crucifixion (John 19:36-37).',
-        'One caution: in Psalm 22:16 the standard Hebrew text reads “like a lion” where most English Bibles have “pierced”, which interprets the verb “they dug” found in the ancient Greek translation and in an early Hebrew manuscript. The argument does not rest on that one word.',
+        'One caution: in Psalm 22:16 the standard Hebrew text reads “like a lion” where most English Bibles have “pierced,” which interprets the verb “they dug” found in the ancient Greek translation and in an early Hebrew manuscript. The argument does not rest on that one word.',
       ],
       references: ['Isaiah 53:5-9', 'Psalm 22:16-18', 'Zechariah 12:10', 'John 19:36-37'],
     },
@@ -54,10 +54,10 @@ export const fulfilledProphecy: Topic = {
     },
     {
       heading: 'Using prophecy well',
-      keyLine: 'A few clear passages, read aloud, are far more persuasive than statistics about the odds of fulfilment.',
+      keyLine: 'A few clear passages, read aloud, are far more persuasive than statistics about the odds of fulfillment.',
       body: [
         'Lead with the strongest passages: Isaiah 53, Micah 5:2, Daniel 9 and Psalm 22. They are specific, they are early, and they concern things no one could arrange for himself: his birthplace, the manner of his death, the timing, and what happened to his body.',
-        'Be honest that the New Testament uses “fulfil” in more than one way. Sometimes it means a direct prediction came true. Sometimes it means a pattern in Israel’s story reached its goal in Jesus. Do not claim every case is the first kind.',
+        'Be honest that the New Testament uses “fulfill” in more than one way. Sometimes it means a direct prediction came true. Sometimes it means a pattern in Israel’s story reached its goal in Jesus. Do not claim every case is the first kind.',
         'Avoid the statistics sometimes quoted about the odds of one man fulfilling hundreds of prophecies. They cannot be checked and they invite an argument about arithmetic. A few clear passages, read aloud, are far more persuasive.',
       ],
     },
@@ -73,27 +73,27 @@ export const fulfilledProphecy: Topic = {
       followUps: [
         {
           reply: 'They could still have invented the birth in Bethlehem.',
-          answer: 'Jesus was known everywhere as a Galilean, which his critics used against him (John 7:41-42). If the writers were inventing freely, the simple move was to say he grew up in Bethlehem. Instead Luke brings the family from Nazareth to Bethlehem for the birth, and Matthew has them settle in Nazareth afterwards: two independent accounts that agree on the birthplace.',
+          answer: 'Jesus was known everywhere as a Galilean, which his critics used against him (John 7:41-42). If the writers were inventing freely, the simple move was to say he grew up in Bethlehem. Instead Luke brings the family from Nazareth to Bethlehem for the birth, and Matthew has them settle in Nazareth afterward: two independent accounts that agree on the birthplace.',
           followUps: [
             {
               reply: 'Those two accounts cannot be fitted together. Matthew has a house in Bethlehem, wise men and a flight to Egypt. Luke has a census, a manger and a quiet return to Nazareth, and the census under Quirinius was in AD 6, about ten years after Herod died. That looks like two separate inventions with the same aim.',
-              answer: 'They select different events, and the date of the census is a real difficulty. Several solutions have been proposed and none is certain. But the differences show that neither writer copied the other, and they still agree on the centre: Mary and Joseph, a virgin conception, David’s line, a birth in Bethlehem in the time of Herod, and a childhood in Nazareth (Matthew 2:1; Luke 1:5; 2:4-7). Independent sources that agree on the centre and differ at the edges are what a historian hopes to find.',
+              answer: 'They select different events, and the date of the census is a real difficulty. Several solutions have been proposed and none is certain. But the differences show that neither writer copied the other, and they still agree on the center: Mary and Joseph, a virgin conception, David’s line, a birth in Bethlehem in the time of Herod, and a childhood in Nazareth (Matthew 2:1; Luke 1:5; 2:4-7). Independent sources that agree on the center and differ at the edges are what a historian hopes to find.',
               followUps: [
                 {
                   reply: 'Mark and John never say he was born in Bethlehem. In John 7 the crowd says the Christ must come from Bethlehem and Jesus comes from Galilee, and John does not correct them. The earliest Gospel and the latest seem to know nothing of it.',
-                  answer: 'Mark begins with Jesus as an adult and says nothing about his birth at all, so his silence tells us nothing either way. John often lets people speak in ignorance of what his readers know, and the crowd’s objection at least shows that Jews expected a Messiah from Bethlehem before Christians said anything (John 7:41-42). I grant that the birthplace rests on Matthew and Luke. That is why I would not build the case on it. The centre of the argument is his death, which hardly any historian doubts and which nobody would have invented for a Messiah.',
+                  answer: 'Mark begins with Jesus as an adult and says nothing about his birth at all, so his silence tells us nothing either way. John often lets people speak in ignorance of what his readers know, and the crowd’s objection at least shows that Jews expected a Messiah from Bethlehem before Christians said anything (John 7:41-42). I grant that the birthplace rests on Matthew and Luke. That is why I would not build the case on it. The center of the argument is his death, which hardly any historian doubts and which nobody would have invented for a Messiah.',
                 },
               ],
             },
           ],
         },
         {
-          reply: 'The passion story is prophecy turned into history. The divided clothes, the mocking and the cry from the cross were lifted from Psalm 22 and written up as events. John Dominic Crossan’s name for this is prophecy historicised.',
+          reply: 'The passion story is prophecy turned into history. The divided clothes, the mocking and the cry from the cross were lifted from Psalm 22 and written up as events. John Dominic Crossan’s name for this is prophecy historicized.',
           answer: 'The central event did not come from a psalm: the Roman historian Tacitus, who despised Christians, records that Christ was executed under Pontius Pilate. That a crucified man was stripped and mocked needs no psalm to explain it. And look at how the writers handle Scripture elsewhere. Matthew says Jesus’ home in Nazareth fulfilled the words “He will be called a Nazarene” (Matthew 2:22-23), a line found in no Old Testament book. Nobody invents Nazareth to match a text that does not exist, so he began with the fact and went looking for the Scripture.',
           followUps: [
             {
-              reply: 'Then you have made my point. If Matthew could find a fulfilment for Nazareth where no text exists, he could find one for anything. Matches found after the event prove nothing.',
-              answer: 'For that kind of fulfilment I agree, and I would not offer it as proof. Sometimes the New Testament means that a pattern in Israel’s story reached its goal in Jesus, and that persuades only someone who already trusts him. The argument rests on passages that describe something specific, or that Jews themselves read as promises of the Messiah. The synagogue’s own Aramaic paraphrase of Micah 5:2 names the Messiah as the ruler from Bethlehem, and Isaiah 53 describes a servant who dies for the sins of others and afterwards lives. Those were written first, and they are not vague.',
+              reply: 'Then you have made my point. If Matthew could find a fulfillment for Nazareth where no text exists, he could find one for anything. Matches found after the event prove nothing.',
+              answer: 'For that kind of fulfillment I agree, and I would not offer it as proof. Sometimes the New Testament means that a pattern in Israel’s story reached its goal in Jesus, and that persuades only someone who already trusts him. The argument rests on passages that describe something specific, or that Jews themselves read as promises of the Messiah. The synagogue’s own Aramaic paraphrase of Micah 5:2 names the Messiah as the ruler from Bethlehem, and Isaiah 53 describes a servant who dies for the sins of others and afterward lives. Those were written first, and they are not vague.',
             },
           ],
         },
@@ -157,7 +157,7 @@ export const fulfilledProphecy: Topic = {
                   followUps: [
                     {
                       reply: 'Jews never read this chapter of the Messiah. That is a Christian idea read back into it.',
-                      answer: 'The Jewish sources say otherwise. The ancient Aramaic Targum renders Isaiah 52:13 as “my servant the Messiah”, although it then shifts the suffering on to others. The Talmud, in Sanhedrin 98b, gives the Messiah a name drawn from Isaiah 53:4. To be fair, the national reading is old too: Origen heard it from Jews in the third century. But both readings existed among Jews, so the messianic one was not invented by the church.',
+                      answer: 'The Jewish sources say otherwise. The ancient Aramaic Targum renders Isaiah 52:13 as “my servant the Messiah,” although it then shifts the suffering on to others. The Talmud, in Sanhedrin 98b, gives the Messiah a name drawn from Isaiah 53:4. To be fair, the national reading is old too: Origen heard it from Jews in the third century. But both readings existed among Jews, so the messianic one was not invented by the church.',
                     },
                   ],
                 },
@@ -166,7 +166,7 @@ export const fulfilledProphecy: Topic = {
           ],
         },
         {
-          reply: 'The servant “will see His offspring” and “prolong His days”. Jesus had no children and died in his thirties.',
+          reply: 'The servant “will see His offspring” and “prolong His days.” Jesus had no children and died in his thirties.',
           answer: 'Look at where those words come. They follow the servant’s death and burial (Isaiah 53:8-9), so they cannot describe an ordinary family life before it. He is cut off, and then he sees offspring and lives long. The New Testament reads that as his risen life and the people he brings to God, whom it calls “the children God has given Me” (Hebrews 2:13). The line is a difficulty for any reading that leaves the servant in his grave.',
           followUps: [
             {
@@ -179,10 +179,10 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-4',
-      objection: 'Isaiah 7:14 says “young woman”, not “virgin”. Matthew mistranslated it.',
+      objection: 'Isaiah 7:14 says “young woman,” not “virgin.” Matthew mistranslated it.',
       response:
         'The Hebrew word means a young woman of marriageable age, who, if unmarried, would in that culture be assumed to be a virgin. The Jewish scholars who translated Isaiah into Greek, well over a century before Jesus, chose the Greek word for virgin, and Matthew quotes their translation (Matthew 1:22-23). In any case the virgin birth does not rest on this verse. Matthew and Luke both report it as something that happened, and then Matthew sees Isaiah’s words filled out by it.',
-      keyPoints: ['The word means a young woman of marriageable age.', 'Jewish translators before Jesus rendered it “virgin”.', 'The event is reported independently by Matthew and Luke.'],
+      keyPoints: ['The word means a young woman of marriageable age.', 'Jewish translators before Jesus rendered it “virgin.”', 'The event is reported independently by Matthew and Luke.'],
       references: ['Isaiah 7:14', 'Matthew 1:22-23', 'Luke 1:34-35'],
       followUps: [
         {
@@ -191,13 +191,13 @@ export const fulfilledProphecy: Topic = {
           followUps: [
             {
               reply: 'Isaiah 9:6 is about King Hezekiah. Jewish commentators read the titles as names of God, who gives the child the name Prince of Peace. They do not make the child divine.',
-              answer: 'Rashi read it that way, but it is not the natural reading of the Hebrew, which gives a single run of names to the child. A chapter later the same title, “the Mighty God”, belongs to the LORD himself (Isaiah 10:21). And the next verse says this child’s rule on David’s throne will have no end, “from that time and forevermore” (Isaiah 9:6-7). Hezekiah was a good king who died, and his son Manasseh undid his work. The words are too large for him.',
+              answer: 'Rashi read it that way, but it is not the natural reading of the Hebrew, which gives a single run of names to the child. A chapter later the same title, “the Mighty God,” belongs to the LORD himself (Isaiah 10:21). And the next verse says this child’s rule on David’s throne will have no end, “from that time and forevermore” (Isaiah 9:6-7). Hezekiah was a good king who died, and his son Manasseh undid his work. The words are too large for him.',
             },
           ],
         },
         {
           reply: 'If Isaiah had meant a virgin he would have written betulah. Almah means a young woman. Even the Greek word parthenos is loose: the Greek Old Testament uses it of Dinah after she had been raped.',
-          answer: 'Much of that is right: almah is not a technical term for a virgin, and the Greek word can be used loosely. Betulah would not have settled it either, since Joel uses it of a woman mourning her husband (Joel 1:8). Still, almah is used of unmarried girls such as Rebekah (Genesis 24:43) and never clearly of a married woman. So I do not claim that the verse proves a virgin birth, but notice what follows: no Jew we know of was expecting a virgin-born Messiah from this verse, so nobody had a reason to invent a virgin birth to fulfil it. The report came first, and Matthew then read Isaiah in its light.',
+          answer: 'Much of that is right: almah is not a technical term for a virgin, and the Greek word can be used loosely. Betulah would not have settled it either, since Joel uses it of a woman mourning her husband (Joel 1:8). Still, almah is used of unmarried girls such as Rebekah (Genesis 24:43) and never clearly of a married woman. So I do not claim that the verse proves a virgin birth, but notice what follows: no Jew we know of was expecting a virgin-born Messiah from this verse, so nobody had a reason to invent a virgin birth to fulfill it. The report came first, and Matthew then read Isaiah in its light.',
           followUps: [
             {
               reply: 'Then the report came from paganism. Gods fathering great men on mortal women was a commonplace: Perseus, Alexander, Augustus.',
@@ -278,7 +278,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q4',
-      question: 'Which kind of fulfilment could Jesus not have arranged for himself?',
+      question: 'Which kind of fulfillment could Jesus not have arranged for himself?',
       options: [
         'Riding into Jerusalem humble and on a donkey',
         'His birthplace and the manner of his death',
@@ -302,7 +302,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q6',
-      question: 'In Isaiah 53:8 the servant is stricken “for the transgression of My people”. Why does that matter when someone says the servant is the nation of Israel?',
+      question: 'In Isaiah 53:8 the servant is stricken “for the transgression of My people.” Why does that matter when someone says the servant is the nation of Israel?',
       options: [
         'It shows the servant is distinct from the people he suffers for',
         'It shows the servant is the whole nation, suffering for its own sins',
@@ -316,7 +316,7 @@ export const fulfilledProphecy: Topic = {
       id: 'fp-q7',
       question: 'What should you know about the word “pierced” in Psalm 22:16?',
       options: [
-        'Every Hebrew manuscript reads “pierced”, so the word is beyond dispute',
+        'Every Hebrew manuscript reads “pierced,” so the word is beyond dispute',
         'Christian copyists added “pierced” to the Hebrew text in the Middle Ages',
         'The whole argument from Psalm 22 depends on that one word being original',
         'Standard Hebrew reads “like a lion”; “pierced” follows the Greek and an early manuscript',
@@ -342,7 +342,7 @@ export const fulfilledProphecy: Topic = {
       options: [
         'They understate the case, which is stronger than any figure',
         'They cannot be checked, and they invite an argument about arithmetic',
-        'The New Testament never uses “fulfil” of a direct prediction come true',
+        'The New Testament never uses “fulfill” of a direct prediction come true',
         'The prophecies were written too late to be counted fairly',
       ],
       answer: 1,
@@ -386,7 +386,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q13',
-      question: 'The lesson says the New Testament uses “fulfil” in more than one way. Which two ways?',
+      question: 'The lesson says the New Testament uses “fulfill” in more than one way. Which two ways?',
       options: [
         'A prophecy meant for Jews, and a separate prophecy meant for Gentiles',
         'A literal meaning, and a hidden meaning known only to the apostles',
@@ -394,7 +394,7 @@ export const fulfilledProphecy: Topic = {
         'A prediction that came true at once, and one that will never be fulfilled',
       ],
       answer: 2,
-      explanation: 'Do not claim that every fulfilment is a direct prediction. Lead with the passages that are.',
+      explanation: 'Do not claim that every fulfillment is a direct prediction. Lead with the passages that are.',
     },
     {
       id: 'fp-q14',
@@ -434,7 +434,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q17',
-      question: 'A sceptic says Jesus simply provoked his own execution to match Isaiah 53. Which point answers this?',
+      question: 'A skeptic says Jesus simply provoked his own execution to match Isaiah 53. Which point answers this?',
       options: [
         'He could not arrange the Roman method of death, his burial or being raised',
         'He did not know beforehand that he would be killed in Jerusalem',
@@ -454,7 +454,7 @@ export const fulfilledProphecy: Topic = {
         'The Aramaic paraphrase of Micah 5:2 and Rashi’s commentary',
       ],
       answer: 2,
-      explanation: 'The Targum reads “my servant the Messiah”, and Sanhedrin 98b draws a name for the Messiah from Isaiah 53:4. Rashi made the national reading standard.',
+      explanation: 'The Targum reads “my servant the Messiah,” and Sanhedrin 98b draws a name for the Messiah from Isaiah 53:4. Rashi made the national reading standard.',
     },
     {
       id: 'fp-q19',
@@ -514,7 +514,7 @@ export const fulfilledProphecy: Topic = {
         'They are of old, from the days of eternity',
       ],
       answer: 3,
-      explanation: 'Micah says the ruler comes out of small Bethlehem, “One whose origins are of old, from the days of eternity”.',
+      explanation: 'Micah says the ruler comes out of small Bethlehem, “One whose origins are of old, from the days of eternity.”',
     },
     {
       id: 'fp-q24',
@@ -526,7 +526,7 @@ export const fulfilledProphecy: Topic = {
         'Suddenly, at the door of his temple',
       ],
       answer: 0,
-      explanation: 'Zechariah says the king comes “humble and riding on a donkey”, which Jesus did on entering Jerusalem (Matthew 21:4-5).',
+      explanation: 'Zechariah says the king comes “humble and riding on a donkey,” which Jesus did on entering Jerusalem (Matthew 21:4-5).',
     },
     {
       id: 'fp-q25',
@@ -586,7 +586,7 @@ export const fulfilledProphecy: Topic = {
         'In the land of Egypt, far from Israel',
       ],
       answer: 1,
-      explanation: 'Isaiah says the servant was buried “with a rich man in His death”, though he had done no wrong (Isaiah 53:5-9).',
+      explanation: 'Isaiah says the servant was buried “with a rich man in His death,” though he had done no wrong (Isaiah 53:5-9).',
     },
     {
       id: 'fp-q30',
@@ -679,7 +679,7 @@ export const fulfilledProphecy: Topic = {
         'Every Jewish reader has always applied them to the Messiah alone',
         'They are the only passages the New Testament quotes',
         'They are specific, early, and about things no one could arrange',
-        'They support a statistic about the odds of fulfilment',
+        'They support a statistic about the odds of fulfillment',
       ],
       answer: 2,
       explanation: 'They are specific, they are early, and they concern things no one could arrange for himself: his birthplace, the manner of his death, the timing, and what happened to his body.',
@@ -690,7 +690,7 @@ export const fulfilledProphecy: Topic = {
       options: [
         'Read a few clear passages aloud rather than quote odds',
         'Quote the best-known figure for the odds, as it settles the matter',
-        'Count every verse where the New Testament says “fulfil”',
+        'Count every verse where the New Testament says “fulfill”',
         'Say the odds are beyond calculation, so no reply is needed',
       ],
       answer: 0,
@@ -701,19 +701,19 @@ export const fulfilledProphecy: Topic = {
       question: 'Which way of putting it claims more than the lesson allows?',
       options: [
         '“Some fulfilments are patterns in Israel’s story reaching their goal.”',
-        '“Every New Testament fulfilment is a direct prediction come true.”',
+        '“Every New Testament fulfillment is a direct prediction come true.”',
         '“Isaiah was copied out among the Dead Sea Scrolls before Jesus.”',
         '“The argument does not rest on the word ‘pierced’ in Psalm 22.”',
       ],
       answer: 1,
-      explanation: 'Sometimes “fulfil” means a prediction came true, and sometimes a pattern reached its goal in Jesus. Do not claim every case is the first kind.',
+      explanation: 'Sometimes “fulfill” means a prediction came true, and sometimes a pattern reached its goal in Jesus. Do not claim every case is the first kind.',
     },
     {
       id: 'fp-q40',
       question: 'According to the lesson, how did the Gospel writers relate the events to the Scriptures?',
       options: [
         'They shaped the events to fit Scriptures they already knew',
-        'They rewrote the Scriptures afterwards to fit the events',
+        'They rewrote the Scriptures afterward to fit the events',
         'They paid no attention to the Scriptures when telling the story',
         'They went back to the Scriptures to understand events they had not expected',
       ],
@@ -722,7 +722,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q41',
-      question: 'Matthew links Jesus’ home in Nazareth to the words “He will be called a Nazarene”. What does the lesson draw from this?',
+      question: 'Matthew links Jesus’ home in Nazareth to the words “He will be called a Nazarene.” What does the lesson draw from this?',
       options: [
         'Matthew invented Nazareth to match a well-known prophecy',
         'Matthew began with the fact and went looking for a Scripture',
@@ -751,10 +751,10 @@ export const fulfilledProphecy: Topic = {
         'Mark describes the birth in Bethlehem in his opening chapter',
         'The birthplace rests on Matthew and Luke, so do not build the case on it',
         'John corrects the crowd and says plainly that Jesus was born in Bethlehem',
-        'The birthplace is the centre of the argument and must be defended first',
+        'The birthplace is the center of the argument and must be defended first',
       ],
       answer: 1,
-      explanation: 'Mark says nothing about the birth at all, and John lets the crowd speak. The birthplace rests on Matthew and Luke; the centre of the argument is his death.',
+      explanation: 'Mark says nothing about the birth at all, and John lets the crowd speak. The birthplace rests on Matthew and Luke; the center of the argument is his death.',
     },
     {
       id: 'fp-q44',
@@ -784,7 +784,7 @@ export const fulfilledProphecy: Topic = {
       id: 'fp-q46',
       question: 'On Schonfield’s own account in The Passover Plot, how did the plan end?',
       options: [
-        'It worked, and Jesus lived quietly for years afterwards',
+        'It worked, and Jesus lived quietly for years afterward',
         'Joseph of Arimathea betrayed the plan to Pilate',
         'It failed: Jesus revived only briefly and then died',
         'The disciples carried it out and later admitted it',
@@ -794,7 +794,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q47',
-      question: 'A sceptic says, “Many men were born in Bethlehem and crucified by Rome.” Which reply follows the lesson?',
+      question: 'A skeptic says, “Many men were born in Bethlehem and crucified by Rome.” Which reply follows the lesson?',
       options: [
         'No one else was ever crucified in Jerusalem under Pontius Pilate',
         'Bethlehem was too small for anyone else to be born there',
@@ -818,9 +818,9 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q49',
-      question: 'Isaiah’s servant was to be “a light for the nations”. What public fact does the lesson connect with this?',
+      question: 'Isaiah’s servant was to be “a light for the nations.” What public fact does the lesson connect with this?',
       options: [
-        'Israel ruled over all its neighbours in Isaiah’s own day',
+        'Israel ruled over all its neighbors in Isaiah’s own day',
         'Every Jew of Jesus’ day accepted him as that light',
         'Billions who are not Jews worship Israel’s God because of Jesus',
         'The nations gave up war after his first coming',
@@ -854,7 +854,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q52',
-      question: 'Someone says the servant “will see His offspring”, yet Jesus had no children. What does the lesson reply?',
+      question: 'Someone says the servant “will see His offspring,” yet Jesus had no children. What does the lesson reply?',
       options: [
         'Jesus had children whose line was later lost',
         'The words describe his family life before he died',
@@ -890,7 +890,7 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q55',
-      question: 'Why does the lesson say nobody had a reason to invent a virgin birth to fulfil Isaiah 7:14?',
+      question: 'Why does the lesson say nobody had a reason to invent a virgin birth to fulfill Isaiah 7:14?',
       options: [
         'Every Jew of the day expected a virgin-born Messiah from it',
         'No Jew we know of expected a virgin-born Messiah from that verse',
@@ -922,7 +922,7 @@ export const fulfilledProphecy: Topic = {
         'Mighty God',
       ],
       answer: 3,
-      explanation: 'The same title, “the Mighty God”, belongs to the LORD himself in Isaiah 10:21. The words are too large for Hezekiah.',
+      explanation: 'The same title, “the Mighty God,” belongs to the LORD himself in Isaiah 10:21. The words are too large for Hezekiah.',
     },
     {
       id: 'fp-q58',
@@ -931,7 +931,7 @@ export const fulfilledProphecy: Topic = {
         '“Almah is never clearly used of a married woman.”',
         '“The Greek translators chose the word for virgin.”',
         '“The verse proves that Jesus was born of a virgin.”',
-        '“Matthew read Isaiah in the light of the report.”',
+        '“Matthew read Isaiah in light of the report.”',
       ],
       answer: 2,
       explanation: 'The lesson says, “I do not claim that the verse proves a virgin birth.” The report came first, and Matthew read Isaiah in its light.',

@@ -10,7 +10,7 @@ import VerseDrill from '../components/VerseDrill';
 const DAY = 24 * 60 * 60 * 1000;
 const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90).replace(/\s+\S*$/, '')}…` : s);
 
-/** The learner's memory verses: practise them, manage the list, and add from starter sets. */
+/** The learner's memory verses: practice them, manage the list, and add from starter sets. */
 export default function Verses() {
   const p = useProgress();
   const [texts, setTexts] = useState<Record<string, Passage>>({});
@@ -74,21 +74,21 @@ export default function Verses() {
           <EdEmptyState
             icon={<EdIcon name="Bookmark" size="xl" />}
             title="No verses saved yet"
-            body="Pick a few starter verses below, or tap Memorise on any Bible passage you open in a lesson."
+            body="Pick a few starter verses below, or tap Memorize on any Bible passage you open in a lesson."
           />
         </section>
       ) : (
         <>
           <div className="row">
             <EdButton variant="primary" disabled={!due.length} onClick={() => start(due)}>
-              {due.length ? `Practise ${due.length} due` : 'Nothing due'}
+              {due.length ? `Practice ${due.length} due` : 'Nothing due'}
             </EdButton>
-            <EdButton variant="secondary" onClick={() => start(saved)}>Practise all {saved.length}</EdButton>
+            <EdButton variant="secondary" onClick={() => start(saved)}>Practice all {saved.length}</EdButton>
           </div>
           <div className="list">
             {saved.map((ref) => (
               <div key={ref} className="list-row verse-row">
-                <button type="button" className="list-row-body verse-open" onClick={() => start([ref])} aria-label={`Practise ${ref}`}>
+                <button type="button" className="list-row-body verse-open" onClick={() => start([ref])} aria-label={`Practice ${ref}`}>
                   <span className="list-row-title">{ref}</span>
                   {texts[ref] && <span className="list-row-summary">{clip(verseText(texts[ref]))}</span>}
                   <span className="list-row-meta"><span>{when(ref)}</span></span>

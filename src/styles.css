@@ -1,7 +1,7 @@
 /*
  * Reading Room — the Apologetics Trainer's design system, built on EditorialUI v0.8.0.
  * Every value resolves through EditorialUI's --ed-* tokens (editorial-ui/tokens.css) or the app layer below.
- * The one signature colour is the rubric (vermilion): the objection rule, round labels, verse numbers and the seal.
+ * The one signature color is the rubric (vermilion): the objection rule, round labels, verse numbers and the seal.
  */
 :root,
 [data-theme='light'] {

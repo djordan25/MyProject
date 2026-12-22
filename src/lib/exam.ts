@@ -7,7 +7,7 @@ import { shuffle } from './shuffle';
 
 /**
  * The end-of-track exam: questions from every lesson on the track's own path, two thirds multiple choice and one third
- * from memory. Nothing is marked until the end. Sub-tracks have their own path, so they have their own exam.
+ * from memory. Nothing is graded until the end. Sub-tracks have their own path, so they have their own exam.
  */
 
 /** Anything answered by picking one of four: quiz questions, and "name the passage" with the claim shown above. */
@@ -69,7 +69,7 @@ export interface ExamStatus {
   left: number;
 }
 
-/** The exam opens when every step of the track is cleared, and stays open once it has been sat. */
+/** The exam opens when every step of the track is cleared, and stays open once it has been taken. */
 export function examStatus(p: Progress, track: Track): ExamStatus {
   const best = p.exams?.[track.id];
   const left = trackPath(p, track).flat().filter((s) => s.state !== 'cleared').length;

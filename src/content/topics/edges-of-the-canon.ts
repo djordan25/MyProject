@@ -7,11 +7,11 @@ export const edgesOfTheCanon: Topic = {
   summary: 'The books that nearly entered the New Testament, the books that were questioned before they were received, and two that come up in conversation: 1 Enoch and the Gospel of Barnabas.',
   lesson: [
     {
-      heading: 'A firm centre and a fuzzy edge',
-      keyLine: 'The centre of the New Testament was firm early, and the edge stayed fuzzy for some centuries.',
+      heading: 'A firm center and a fuzzy edge',
+      keyLine: 'The center of the New Testament was firm early, and the edge stayed fuzzy for some centuries.',
       body: [
         'The lesson “How We Got the Bible” showed that the core of the New Testament was in use across the churches by the end of the second century: the four Gospels, Acts, the letters of Paul, 1 Peter and 1 John. This lesson looks at the edge, where things were less tidy.',
-        'Be honest about that edge. A few books now in the New Testament were questioned in one region or another, and a few books that are not in it were read with great respect, by some as Scripture. The centre was firm early, and the edge stayed fuzzy for some centuries.',
+        'Be honest about that edge. A few books now in the New Testament were questioned in one region or another, and a few books that are not in it were read with great respect, by some as Scripture. The center was firm early, and the edge stayed fuzzy for some centuries.',
         'Four kinds of book stand at the edge, and they should not be confused. Some were loved and nearly counted, such as the Shepherd of Hermas. Some were questioned and then received, such as Hebrews and Revelation. One, 1 Enoch, is an older Jewish book that a New Testament writer quotes. And one, the Gospel of Barnabas, is a much later work that matters mainly in conversations with Muslims.',
       ],
     },
@@ -19,19 +19,19 @@ export const edgesOfTheCanon: Topic = {
       heading: 'Books the early churches loved',
       keyLine: 'Books such as 1 Clement and the Shepherd of Hermas were loved in the early churches and came close to being counted as Scripture.',
       body: [
-        '1 Clement is a letter from the church in Rome to the church in Corinth, usually dated about AD 95 or 96, written after some in Corinth had removed their elders. About AD 170 Dionysius, bishop of Corinth, wrote that it was still read aloud when the church met. The Didache, or “Teaching of the Twelve Apostles”, is a short manual on the Christian way of life, baptism, fasting, prayer and the Lord’s Supper. Most scholars date it to the late first century or the first half of the second. It was known only by name until a copy made in 1056 was found in the 1870s and published in 1883.',
+        '1 Clement is a letter from the church in Rome to the church in Corinth, usually dated about AD 95 or 96, written after some in Corinth had removed their elders. About AD 170 Dionysius, bishop of Corinth, wrote that it was still read aloud when the church met. The Didache, or “Teaching of the Twelve Apostles,” is a short manual on the Christian way of life, baptism, fasting, prayer and the Lord’s Supper. Most scholars date it to the late first century or the first half of the second. It was known only by name until a copy made in 1056 was found in the 1870s and published in 1883.',
         'The Shepherd of Hermas is a long book of visions, commandments and parables from second-century Rome. It was one of the most popular books in the early church, and Irenaeus and Clement of Alexandria quoted it as Scripture. The Epistle of Barnabas is a tract on how the Old Testament points to Christ. Clement of Alexandria and Origen valued it and thought Paul’s companion Barnabas wrote it. Scholars today regard its author as unknown, and it was written some time after the fall of Jerusalem in AD 70. The Apocalypse of Peter, from the first half of the second century, describes heaven and hell.',
         'Two of the great early Bibles show how close these books came. Codex Sinaiticus, a Greek Bible of the fourth century, has the Epistle of Barnabas and part of the Shepherd after Revelation. Codex Alexandrinus, of the fifth century, has 1 and 2 Clement at the end of the New Testament. That may mean the copyists counted them as Scripture, or that they were included as valued reading. We cannot be sure which.',
       ],
     },
     {
-      heading: 'Why they were honoured but not counted',
-      keyLine: 'Books like the Shepherd were honoured but not counted as Scripture, mainly because of date and origin, and are well worth reading.',
+      heading: 'Why they were honored but not counted',
+      keyLine: 'Books like the Shepherd were honored but not counted as Scripture, mainly because of date and origin, and are well worth reading.',
       body: [
-        'The earliest comment we have is in the Muratorian fragment, a list usually dated to the late second century, though some scholars place it in the fourth. It says that Hermas wrote the Shepherd “very recently, in our times, in the city of Rome”. So the book ought to be read, but not publicly in church among the prophets or the apostles, “for it is after [their] time” (Bruce Metzger’s translation). The same list receives the Apocalypse of Peter and adds that “some of us are not willing that the latter be read in church”.',
-        'Eusebius, writing early in the fourth century, sorted the books into groups. The acknowledged books were the four Gospels, Acts, Paul’s letters, 1 John and 1 Peter, with Revelation “if it really seems right”. The disputed books, “nevertheless familiar to the majority”, were James, Jude, 2 Peter and 2 and 3 John. A third group, which he called “spurious”, included the Shepherd, the Apocalypse of Peter, the Epistle of Barnabas and the Didache. By that word he meant that they did not belong to the New Testament. He kept them apart from a last group, books such as the Gospel of Thomas, which he called the forgeries of heretics.',
+        'The earliest comment we have is in the Muratorian fragment, a list usually dated to the late second century, though some scholars place it in the fourth. It says that Hermas wrote the Shepherd “very recently, in our times, in the city of Rome.” So the book ought to be read, but not publicly in church among the prophets or the apostles, “for it is after [their] time” (Bruce Metzger’s translation). The same list receives the Apocalypse of Peter and adds that “some of us are not willing that the latter be read in church.”',
+        'Eusebius, writing early in the fourth century, sorted the books into groups. The acknowledged books were the four Gospels, Acts, Paul’s letters, 1 John and 1 Peter, with Revelation “if it really seems right.” The disputed books, “nevertheless familiar to the majority,” were James, Jude, 2 Peter and 2 and 3 John. A third group, which he called “spurious,” included the Shepherd, the Apocalypse of Peter, the Epistle of Barnabas and the Didache. By that word he meant that they did not belong to the New Testament. He kept them apart from a last group, books such as the Gospel of Thomas, which he called the forgeries of heretics.',
         'In his Easter letter of AD 367 Athanasius of Alexandria listed the twenty-seven books of the New Testament. He then named other books “not indeed included in the Canon, but appointed by the Fathers to be read” by new believers. Among them were the Didache and the Shepherd.',
-        'The main reason was date and origin. The churches asked whether a book came from the apostles or their companions, whether it agreed with the apostles’ teaching, and whether churches everywhere had long used it. The Shepherd was a good book that came too late. “Not Scripture” is a different verdict from “not worth reading”, and these books are well worth reading. They show how the first generations after the apostles prayed, worshipped and lived.',
+        'The main reason was date and origin. The churches asked whether a book came from the apostles or their companions, whether it agreed with the apostles’ teaching, and whether churches everywhere had long used it. The Shepherd was a good book that came too late. “Not Scripture” is a different verdict from “not worth reading,” and these books are well worth reading. They show how the first generations after the apostles prayed, worshiped and lived.',
       ],
     },
     {
@@ -39,8 +39,8 @@ export const edgesOfTheCanon: Topic = {
       keyLine: 'Books such as Hebrews and Revelation were questioned, then received once the churches judged they came from the apostles’ circle.',
       body: [
         'The fuzziness ran the other way too. Eusebius’s disputed list contains five books now in every New Testament: James, Jude, 2 Peter, and 2 and 3 John. Hebrews and Revelation were also questioned, each in a different half of the church. Jerome, writing in AD 414, said that the Latin churches did not receive Hebrews and the Greek churches did not receive Revelation. He accepted both, because ancient writers quoted them as Scripture.',
-        'The doubts had reasons. Hebrews does not name its author, and Eusebius reports that the church at Rome disputed it because it was not written by Paul. Origen said, “who wrote the Epistle, in truth, God knows”. In the East, Dionysius of Alexandria argued from the style of Revelation that the apostle John did not write it. Jerome reports that many rejected Jude because it quotes the Book of Enoch, and that 2 and 3 John were said to be by another John, called the elder.',
-        'They were received because, over time, the churches judged that they did come from the apostles’ circle and taught the apostles’ faith. The writer of Hebrews had the message from “those who heard Him” (Hebrews 2:3) and was a companion of Timothy. Jerome says of Jude that “by age and use it has gained authority”. The slow acceptance shows that the churches did not take a book just because it carried a great name.',
+        'The doubts had reasons. Hebrews does not name its author, and Eusebius reports that the church at Rome disputed it because it was not written by Paul. Origen said, “who wrote the Epistle, in truth, God knows.” In the East, Dionysius of Alexandria argued from the style of Revelation that the apostle John did not write it. Jerome reports that many rejected Jude because it quotes the Book of Enoch, and that 2 and 3 John were said to be by another John, called the elder.',
+        'They were received because, over time, the churches judged that they did come from the apostles’ circle and taught the apostles’ faith. The writer of Hebrews had the message from “those who heard Him” (Hebrews 2:3) and was a companion of Timothy. Jerome says of Jude that “by age and use it has gained authority.” The slow acceptance shows that the churches did not take a book just because it carried a great name.',
         'The lists took time to agree. The list of Athanasius in 367 is the first we have that matches our twenty-seven exactly. Synods at Hippo in 393 and Carthage in 397 gave the same books for North Africa. Even then not everyone followed. Gregory of Nazianzus left out Revelation, and the Syriac Bible, the Peshitta, had twenty-two books, without 2 Peter, 2 and 3 John, Jude and Revelation. The Ethiopian church counts more books still. No Christian teaching rests on the disputed books alone.',
       ],
       argument: [
@@ -55,10 +55,10 @@ export const edgesOfTheCanon: Topic = {
       heading: '1 Enoch: the book Jude quotes',
       keyLine: 'Jude quotes a saying from 1 Enoch as true, but quoting a line as true does not endorse the whole work.',
       body: [
-        'Genesis says that Enoch walked with God and was taken (Genesis 5:24). 1 Enoch is a Jewish collection of writings in his name, composed in stages between about the late fourth century BC and the turn of the era. It has five main parts: the Book of the Watchers, the Parables, the Book of the Luminaries, the Dream Visions and the Epistle of Enoch. It tells of angels who sinned, of journeys through heaven and earth, and of a coming judgement.',
+        'Genesis says that Enoch walked with God and was taken (Genesis 5:24). 1 Enoch is a Jewish collection of writings in his name, composed in stages between about the late fourth century BC and the turn of the era. It has five main parts: the Book of the Watchers, the Parables, the Book of the Luminaries, the Dream Visions and the Epistle of Enoch. It tells of angels who sinned, of journeys through heaven and earth, and of a coming judgment.',
         'Most of it, at least, was written in Aramaic. Fragments of eleven Aramaic copies were found among the Dead Sea Scrolls, covering parts of every main section except the Parables. The whole book survives only in Ge‘ez, the old language of Ethiopia, because the Ethiopian Orthodox Tewahedo Church has kept it in its Bible. Christians everywhere owe that church a debt for preserving it.',
-        'Jude quotes it: “Enoch, the seventh from Adam, also prophesied about them” (Jude 1:14-15). The words that follow are close to the ninth verse of the first chapter of 1 Enoch, “he comes with the myriads of his holy ones” in the translation of Nickelsburg and VanderKam. Some early Christians concluded that the book was Scripture. The Epistle of Barnabas cites it that way, and Tertullian defended it, pointing to Jude. But Tertullian admits that it “is not received by some, because it is not admitted into the Jewish canon either”. Most churches did not receive it.',
-        'What follows from Jude’s quotation? That Jude knew the book, and that he held this saying to be true. It does not follow that all 108 chapters are Scripture. Paul quotes the Greek poet Aratus, “We are His offspring” (Acts 17:28), and a Cretan writer whom he calls “one of their own prophets” (Titus 1:12), adding that the testimony is true. Quoting a line as true does not endorse the whole work. Be fair, though. Jude says that Enoch “prophesied”, which is stronger than anything Paul says of a poet, and Christians who honour the book have a reason for doing so.',
+        'Jude quotes it: “Enoch, the seventh from Adam, also prophesied about them” (Jude 1:14-15). The words that follow are close to the ninth verse of the first chapter of 1 Enoch, “he comes with the myriads of his holy ones” in the translation of Nickelsburg and VanderKam. Some early Christians concluded that the book was Scripture. The Epistle of Barnabas cites it that way, and Tertullian defended it, pointing to Jude. But Tertullian admits that it “is not received by some, because it is not admitted into the Jewish canon either.” Most churches did not receive it.',
+        'What follows from Jude’s quotation? That Jude knew the book, and that he held this saying to be true. It does not follow that all 108 chapters are Scripture. Paul quotes the Greek poet Aratus, “We are His offspring” (Acts 17:28), and a Cretan writer whom he calls “one of their own prophets” (Titus 1:12), adding that the testimony is true. Quoting a line as true does not endorse the whole work. Be fair, though. Jude says that Enoch “prophesied,” which is stronger than anything Paul says of a poet, and Christians who honor the book have a reason for doing so.',
       ],
       references: ['Jude 1:14-15', 'Genesis 5:24', 'Acts 17:28', 'Titus 1:12'],
     },
@@ -77,8 +77,8 @@ export const edgesOfTheCanon: Topic = {
       keyLine: 'Scholars place the Gospel of Barnabas long after the time of Jesus, pointing to evidence inside the book itself.',
       body: [
         'Scholars who have studied the text place it long after the time of Jesus, though they differ on how long. The Raggs suggested, and Jan Joosten has argued more recently, that an Italian original goes back to the fourteenth century. Luis Bernabé Pons and Gerard Wiegers connect it with the Moriscos, Spanish Muslims who had been made to accept baptism, in the sixteenth or early seventeenth century. The evidence they point to is inside the book.',
-        'In chapter 82 Jesus speaks of “the year of jubilee, which now cometh every hundred years”. In the Law of Moses the jubilee is the fiftieth year (Leviticus 25:10-11). A jubilee every hundred years fits the one proclaimed by Pope Boniface VIII in 1300. The next was held in 1350. The Raggs, who noticed this, said that it would point to the years 1300 to 1350 if it could be pressed, and they allowed that it might have another explanation.',
-        'The book’s opening calls Jesus “Christ”, and the book then has him deny that he is the Messiah. But Christ is the Greek word for Messiah. A companion of the apostles would have known that. The author also has Jesus cross the Sea of Galilee by ship “to his city of Nazareth” (chapter 20). Nazareth is in the hills, well away from the lake. And the book has nine heavens, as Dante does, where the Quran speaks of seven.',
+        'In chapter 82 Jesus speaks of “the year of jubilee, which now cometh every hundred years.” In the Law of Moses the jubilee is the fiftieth year (Leviticus 25:10-11). A jubilee every hundred years fits the one proclaimed by Pope Boniface VIII in 1300. The next was held in 1350. The Raggs, who noticed this, said that it would point to the years 1300 to 1350 if it could be pressed, and they allowed that it might have another explanation.',
+        'The book’s opening calls Jesus “Christ,” and the book then has him deny that he is the Messiah. But Christ is the Greek word for Messiah. A companion of the apostles would have known that. The author also has Jesus cross the Sea of Galilee by ship “to his city of Nazareth” (chapter 20). Nazareth is in the hills, well away from the lake. And the book has nine heavens, as Dante does, where the Quran speaks of seven.',
         'The book also disagrees with the Quran. It gives the title Messiah to Muhammad, while the Quran gives it to Jesus: “the Messiah, Jesus, the son of Mary” (Quran 3:45). It says that Mary gave birth “without pain” (chapter 3), while the Quran speaks of “the pains of childbirth” (Quran 19:23). The Oxford Arabist D. S. Margoliouth pointed out in 1907 that the great Muslim writers against Christianity, such as Ibn Hazm and Ibn Taymiyya, show no knowledge of it. Some Muslim scholars have reached a similar verdict. The Egyptian writer Abbas Mahmud al-Aqqad wrote in 1959 that the book has language from a much later age and errors that contradict the Quran. He still believed that an early Gospel of Barnabas had existed, but he did not think the book we have was that gospel as Barnabas wrote it.',
       ],
       references: ['Leviticus 25:10-11', 'Quran 3:45', 'Quran 19:23', 'Quran 2:29'],
@@ -87,9 +87,9 @@ export const edgesOfTheCanon: Topic = {
       heading: 'How to use this in conversation',
       keyLine: 'Grant that the edge of the canon was unsettled, thank the church that kept 1 Enoch, and never sneer at the Gospel of Barnabas.',
       body: [
-        'With a sceptic, grant what is true. The edge of the canon was unsettled for a long time, and faithful Christians disagreed about a handful of books. Then show what the evidence adds. No single vote created the New Testament. The lists of the fourth century describe what the churches were already reading, and they say openly which books were disputed. People who are hiding something do not publish their doubts.',
+        'With a skeptic, grant what is true. The edge of the canon was unsettled for a long time, and faithful Christians disagreed about a handful of books. Then show what the evidence adds. No single vote created the New Testament. The lists of the fourth century describe what the churches were already reading, and they say openly which books were disputed. People who are hiding something do not publish their doubts.',
         'With an Ethiopian Orthodox friend, begin with thanks. Their church preserved 1 Enoch when it was lost almost everywhere else. You do not need to attack the book. Explain that 1 Enoch was not among the Jewish Scriptures, which Jesus summed up as “the Law of Moses, the Prophets, and the Psalms” (Luke 24:44), and that most churches did not receive it. With any Christian who has just discovered Enoch, encourage them to read it as a window on the Jewish world of Jesus’ day and to weigh it by Scripture: “test all things. Hold fast to what is good” (1 Thessalonians 5:21).',
-        'With a Muslim friend, do not sneer at the Gospel of Barnabas. Many sincere people have been told that it is the lost Gospel. Present the dating as the judgement of scholars and give the evidence: the late manuscripts, the hundred-year jubilee, the silence of the old Muslim writers. Then ask the question that matters most. This book denies that Jesus is the Messiah, and the Quran says he is. Can it be the Gospel that the Quran confirms?',
+        'With a Muslim friend, do not sneer at the Gospel of Barnabas. Many sincere people have been told that it is the lost Gospel. Present the dating as the judgment of scholars and give the evidence: the late manuscripts, the hundred-year jubilee, the silence of the old Muslim writers. Then ask the question that matters most. This book denies that Jesus is the Messiah, and the Quran says he is. Can it be the Gospel that the Quran confirms?',
         'And say what the first-century Gospels say. When a Samaritan woman spoke of the coming Messiah, Jesus answered, “I who speak to you am He” (John 4:26). The Gospel of Barnabas retells that scene in chapter 82 and has him say that the Messiah will come after him.',
       ],
       references: ['Luke 24:44', '1 Thessalonians 5:21', 'John 4:26'],
@@ -100,7 +100,7 @@ export const edgesOfTheCanon: Topic = {
       id: 'eoc-1',
       objection: 'The canon was arbitrary. Books like the Shepherd of Hermas were in the Bible, and then bishops voted them out and voted others in.',
       response:
-        'There is some truth in that, and I would sooner say so. The edge of the New Testament was unsettled for a long time. The Shepherd was read as Scripture by some, and Hebrews and Revelation were doubted by others. But arbitrary is the wrong word. The reasons are on record. The oldest comment on the Shepherd says it should be read, but not in church with the prophets and apostles, because it was written recently, after their time. That is a judgement about date and origin, made in the open. And the centre was never in question: the four Gospels, Acts and Paul’s letters were received everywhere well before any synod listed them.',
+        'There is some truth in that, and I would sooner say so. The edge of the New Testament was unsettled for a long time. The Shepherd was read as Scripture by some, and Hebrews and Revelation were doubted by others. But arbitrary is the wrong word. The reasons are on record. The oldest comment on the Shepherd says it should be read, but not in church with the prophets and apostles, because it was written recently, after their time. That is a judgment about date and origin, made in the open. And the center was never in question: the four Gospels, Acts and Paul’s letters were received everywhere well before any synod listed them.',
       keyPoints: [
         'Grant that the edge was unsettled for centuries.',
         'The reasons given were date and origin, and they are on record.',
@@ -136,11 +136,11 @@ export const edgesOfTheCanon: Topic = {
       followUps: [
         {
           reply: 'Hebrews is anonymous, and most critical scholars say Peter did not write 2 Peter. If books that are not from apostles stay out, those two should go.',
-          answer: 'That is the hardest form of the question, and the early church felt it too. Hebrews names no author. Origen said that only God knows who wrote it. It was received because its writer stood close to the apostles: he had the message from “those who heard Him” (Hebrews 2:3) and knew Timothy. On 2 Peter you are right that most critical scholars doubt it, and Eusebius lists it as disputed. Conservative scholars have argued that Peter did write it, and I find the church’s final judgement reasonable. But I would never rest a doctrine on 2 Peter alone, and I don’t need to.',
+          answer: 'That is the hardest form of the question, and the early church felt it too. Hebrews names no author. Origen said that only God knows who wrote it. It was received because its writer stood close to the apostles: he had the message from “those who heard Him” (Hebrews 2:3) and knew Timothy. On 2 Peter you are right that most critical scholars doubt it, and Eusebius lists it as disputed. Conservative scholars have argued that Peter did write it, and I find the church’s final judgment reasonable. But I would never rest a doctrine on 2 Peter alone, and I don’t need to.',
           followUps: [
             {
-              reply: 'So in the end you are trusting the judgement of the church, the same church you say did not create the canon.',
-              answer: 'In part, yes. I trust that judgement the way I trust a careful witness, because I can see how it was reached. The churches were slow. They hesitated over books with famous names on them and said so in writing. That is the behaviour of people trying to get it right. Recognising a book is different from giving it authority. A jeweller who tells you a stone is a diamond has not made it one. And behind the history I do believe what Jesus said: “My sheep listen to My voice” (John 10:27). I can’t prove that part to you. The history I can show you.',
+              reply: 'So in the end you are trusting the judgment of the church, the same church you say did not create the canon.',
+              answer: 'In part, yes. I trust that judgment the way I trust a careful witness, because I can see how it was reached. The churches were slow. They hesitated over books with famous names on them and said so in writing. That is the behavior of people trying to get it right. Recognizing a book is different from giving it authority. A jeweler who tells you a stone is a diamond has not made it one. And behind the history I do believe what Jesus said: “My sheep listen to My voice” (John 10:27). I can’t prove that part to you. The history I can show you.',
             },
           ],
         },
@@ -206,7 +206,7 @@ export const edgesOfTheCanon: Topic = {
         'It agrees with Islam on those points, but it also contradicts the Quran, and on something central. In chapter 42 Jesus says, in the Raggs’ translation, that he is not the Messiah, and the book gives that title to Muhammad. The Quran calls Jesus the Messiah again and again: “the Messiah, Jesus, the son of Mary” (Quran 3:45). The book says Mary gave birth without pain, and the Quran speaks of “the pains of childbirth” (Quran 19:23). It has nine heavens where the Quran has seven (Quran 2:29). So I would ask you, as a Muslim, whether a book that takes from Jesus a title the Quran gives him can be the Gospel that God sent down.',
       keyPoints: [
         'The book has Jesus deny that he is the Messiah, and the Quran calls him the Messiah (Quran 3:45).',
-        'It also differs from the Quran on Mary’s labour and the number of heavens.',
+        'It also differs from the Quran on Mary’s labor and the number of heavens.',
         'A Muslim has reasons of his own not to rely on it.',
       ],
       references: ['Quran 3:45', 'Quran 4:171', 'Quran 19:23', 'Quran 2:29'],
@@ -274,7 +274,7 @@ export const edgesOfTheCanon: Topic = {
         'They are not in the canon, but are to be read by new believers',
       ],
       answer: 3,
-      explanation: '“Not Scripture” is a different verdict from “not worth reading”. These books are still well worth reading.',
+      explanation: '“Not Scripture” is a different verdict from “not worth reading.” These books are still well worth reading.',
     },
     {
       id: 'eoc-q4',
@@ -322,7 +322,7 @@ export const edgesOfTheCanon: Topic = {
         'That Enoch himself wrote the whole of the book that we have today',
       ],
       answer: 0,
-      explanation: 'Paul quotes a Greek poet and a Cretan writer without endorsing their works (Acts 17:28; Titus 1:12). Be fair, though: Jude says Enoch “prophesied”, which is stronger.',
+      explanation: 'Paul quotes a Greek poet and a Cretan writer without endorsing their works (Acts 17:28; Titus 1:12). Be fair, though: Jude says Enoch “prophesied,” which is stronger.',
     },
     {
       id: 'eoc-q8',
@@ -514,7 +514,7 @@ export const edgesOfTheCanon: Topic = {
         'Worth reading only for scholars',
       ],
       answer: 0,
-      explanation: '“Not Scripture” is a different verdict from “not worth reading”. These books show how the first generations after the apostles prayed, worshipped and lived.',
+      explanation: '“Not Scripture” is a different verdict from “not worth reading.” These books show how the first generations after the apostles prayed, worshiped and lived.',
     },
     {
       id: 'eoc-q24',
@@ -526,7 +526,7 @@ export const edgesOfTheCanon: Topic = {
         'It receives it, though some will not have it read in church',
       ],
       answer: 3,
-      explanation: 'The list receives the Apocalypse of Peter and adds that “some of us are not willing that the latter be read in church”. “Very recently” is said of the Shepherd.',
+      explanation: 'The list receives the Apocalypse of Peter and adds that “some of us are not willing that the latter be read in church.” “Very recently” is said of the Shepherd.',
     },
     {
       id: 'eoc-q25',
@@ -550,7 +550,7 @@ export const edgesOfTheCanon: Topic = {
         'That Timothy wrote it',
       ],
       answer: 1,
-      explanation: 'Origen said, “who wrote the Epistle, in truth, God knows”. Hebrews does not name its author, and its writer was a companion of Timothy.',
+      explanation: 'Origen said, “who wrote the Epistle, in truth, God knows.” Hebrews does not name its author, and its writer was a companion of Timothy.',
     },
     {
       id: 'eoc-q27',
@@ -574,7 +574,7 @@ export const edgesOfTheCanon: Topic = {
         'It quotes the Book of Enoch',
       ],
       answer: 3,
-      explanation: 'Jerome reports that many rejected Jude because it quotes the Book of Enoch. He also says that “by age and use it has gained authority”.',
+      explanation: 'Jerome reports that many rejected Jude because it quotes the Book of Enoch. He also says that “by age and use it has gained authority.”',
     },
     {
       id: 'eoc-q29',
@@ -658,11 +658,11 @@ export const edgesOfTheCanon: Topic = {
         'Because it was written long after Jude',
       ],
       answer: 0,
-      explanation: 'Tertullian admits that it “is not received by some, because it is not admitted into the Jewish canon either”.',
+      explanation: 'Tertullian admits that it “is not received by some, because it is not admitted into the Jewish canon either.”',
     },
     {
       id: 'eoc-q36',
-      question: 'To be fair to Christians who honour 1 Enoch, what should you grant?',
+      question: 'To be fair to Christians who honor 1 Enoch, what should you grant?',
       options: [
         'Jude treats Enoch just as Paul treats Aratus',
         'Jude makes all 108 chapters of Enoch Scripture',
@@ -670,7 +670,7 @@ export const edgesOfTheCanon: Topic = {
         'Jude says Enoch prophesied, more than Paul says of a poet',
       ],
       answer: 3,
-      explanation: 'Quoting a line as true does not endorse the whole work. But Jude says Enoch “prophesied”, which is stronger than anything Paul says of a poet.',
+      explanation: 'Quoting a line as true does not endorse the whole work. But Jude says Enoch “prophesied,” which is stronger than anything Paul says of a poet.',
     },
     {
       id: 'eoc-q37',
@@ -818,7 +818,7 @@ export const edgesOfTheCanon: Topic = {
     },
     {
       id: 'eoc-q49',
-      question: 'With a sceptic, what does the lesson say the fourth-century lists show?',
+      question: 'With a skeptic, what does the lesson say the fourth-century lists show?',
       options: [
         'They created the New Testament by a single vote binding everyone',
         'They hid the church’s doubts about the disputed books',
@@ -858,11 +858,11 @@ export const edgesOfTheCanon: Topic = {
       options: [
         'Call it an obvious fraud, so that your friend sees through it quickly',
         'Grant that it may well be the lost Gospel',
-        'Avoid the subject, since it causes offence',
-        'Present the dating as scholars’ judgement, with the evidence',
+        'Avoid the subject, since it causes offense',
+        'Present the dating as scholars’ judgment, with the evidence',
       ],
       answer: 3,
-      explanation: 'Do not sneer, since many sincere people have been told it is the lost Gospel. Present the dating as the judgement of scholars and give the evidence.',
+      explanation: 'Do not sneer, since many sincere people have been told it is the lost Gospel. Present the dating as the judgment of scholars and give the evidence.',
     },
     {
       id: 'eoc-q53',
@@ -874,7 +874,7 @@ export const edgesOfTheCanon: Topic = {
         'That he would not say who the Messiah is',
       ],
       answer: 2,
-      explanation: 'Jesus answered, “I who speak to you am He”. The Gospel of Barnabas retells the scene and has him say the Messiah will come after him.',
+      explanation: 'Jesus answered, “I who speak to you am He.” The Gospel of Barnabas retells the scene and has him say the Messiah will come after him.',
     },
     {
       id: 'eoc-q54',
@@ -926,15 +926,15 @@ export const edgesOfTheCanon: Topic = {
     },
     {
       id: 'eoc-q58',
-      question: 'What does the lesson’s example of a jeweller and a diamond illustrate?',
+      question: 'What does the lesson’s example of a jeweler and a diamond illustrate?',
       options: [
         'The church made the books into Scripture by choosing them',
-        'Recognising a book is not giving it authority',
+        'Recognizing a book is not giving it authority',
         'Only experts can judge Scripture',
         'Books grow in value over time',
       ],
       answer: 1,
-      explanation: 'A jeweller who says a stone is a diamond has not made it one. Recognising a book is different from giving it authority.',
+      explanation: 'A jeweler who says a stone is a diamond has not made it one. Recognizing a book is different from giving it authority.',
     },
     {
       id: 'eoc-q59',
@@ -1003,6 +1003,6 @@ export const edgesOfTheCanon: Topic = {
     'Edmon L. Gallagher and John D. Meade, The Biblical Canon Lists from Early Christianity: Texts and Analysis (Oxford University Press, 2017)',
     'George W. E. Nickelsburg and James C. VanderKam, 1 Enoch: The Hermeneia Translation (Fortress Press, 2012)',
     'Lonsdale and Laura Ragg, The Gospel of Barnabas (Clarendon Press, 1907)',
-    'Jan Joosten, “The Date and Provenance of the Gospel of Barnabas”, Journal of Theological Studies 61 (Oxford University Press, 2010)',
+    'Jan Joosten, “The Date and Provenance of the Gospel of Barnabas,” Journal of Theological Studies 61 (Oxford University Press, 2010)',
   ],
 };

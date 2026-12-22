@@ -23,7 +23,7 @@ export interface Question {
   answer: number;
 }
 
-/** The opening of an answer: whole sentences until it is long enough to recognise, cut short if it runs on. */
+/** The opening of an answer: whole sentences until it is long enough to recognize, cut short if it runs on. */
 export function snippet(text: string, min = 70, max = 170): string {
   const sentences = text.match(/[^.!?]+[.!?]+[”’"')\]]*(?:\s+|$)/g) ?? [text];
   let out = '';

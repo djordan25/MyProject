@@ -6,7 +6,7 @@ import Emblem from './Emblem';
 
 /**
  * Events on a vertical time axis, earliest at the top. The space between two events grows with the years between
- * them, the gap is written on the rail, and each period has its own colour.
+ * them, the gap is written on the rail, and each period has its own color.
  */
 export default function TimeAxis({ events, eras = false, links = false }: { events: TimelineEvent[]; eras?: boolean; links?: boolean }) {
   const sorted = inOrder(events);

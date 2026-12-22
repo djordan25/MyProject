@@ -4,15 +4,15 @@ export const crossAndResurrection: Topic = {
   id: 'islam-cross-resurrection',
   title: 'The Cross and Resurrection',
   icon: '☀',
-  summary: 'Foretold by the prophets, predicted by Jesus, witnessed by the apostles — the centre of the Christian message.',
+  summary: 'Foretold by the prophets, predicted by Jesus, witnessed by the apostles — the center of the Christian message.',
   lesson: [
     {
       heading: 'Foretold by the prophets',
-      keyLine: 'Psalm 22 describes a mocked sufferer, and Isaiah 53 a servant who is pierced and cut off and who afterwards prolongs his days.',
+      keyLine: 'Psalm 22 describes a mocked sufferer, and Isaiah 53 a servant who is pierced and cut off and who afterward prolongs his days.',
       body: [
         'Psalm 22, written centuries before Jesus, describes the sufferer’s cry “My God, my God, why have you forsaken me?” (Psalm 22:1), mocking crowds (22:7-8), pierced hands and feet (22:16), and garments divided by lot (22:18). Jesus quoted its first line from the cross (Mark 15:34), and the Gospels record the mocking and the dividing of his garments (Matthew 27:39-43; John 19:23-24).',
-        'Be ready for one objection: the standard Hebrew (Masoretic) text of Psalm 22:16 reads “like a lion” where most English Bibles have “pierced”. “Pierced” follows the ancient Greek translation and an early Hebrew manuscript from the Dead Sea region. Whichever reading is original, the rest of the psalm still fits the crucifixion, and Zechariah 12:10 speaks plainly of one who is pierced.',
-        'Isaiah 53 describes the servant who is “pierced for our transgressions”, “led like a lamb to the slaughter”, “cut off from the land of the living”, made “a guilt offering”, and who afterwards “will see His offspring, He will prolong His days” — death followed by life (Isaiah 53:5-11).',
+        'Be ready for one objection: the standard Hebrew (Masoretic) text of Psalm 22:16 reads “like a lion” where most English Bibles have “pierced.” “Pierced” follows the ancient Greek translation and an early Hebrew manuscript from the Dead Sea region. Whichever reading is original, the rest of the psalm still fits the crucifixion, and Zechariah 12:10 speaks plainly of one who is pierced.',
+        'Isaiah 53 describes the servant who is “pierced for our transgressions,” “led like a lamb to the slaughter,” “cut off from the land of the living,” made “a guilt offering,” and who afterward “will see His offspring, He will prolong His days” — death followed by life (Isaiah 53:5-11).',
         'Daniel 9:26 foretold that “the Messiah will be cut off” before the city and the sanctuary were destroyed — which happened in AD 70. Be ready for the reply that critical scholars, and the notes of the New American Bible, apply this verse to the high priest Onias III, murdered in 171 BC.',
       ],
       references: ['Psalm 22:1-18', 'Mark 15:34', 'Matthew 27:39-43', 'John 19:23-24', 'Isaiah 53:3-12', 'Daniel 9:26', 'Zechariah 12:10'],
@@ -22,7 +22,7 @@ export const crossAndResurrection: Topic = {
       keyLine: 'Jesus repeatedly told his disciples he would be killed and rise, so if he was not crucified he was wrong about his own mission.',
       body: [
         'Jesus repeatedly told his disciples he would be killed and rise on the third day (Mark 8:31; 9:31; 10:33-34). He said he came “to give his life as a ransom for many” (Mark 10:45), and at the Last Supper explained his death as the blood of the covenant “poured out for many for the forgiveness of sins” (Matthew 26:28).',
-        'If Jesus was not crucified, then the prophet Muslims honour got the central fact of his own mission wrong.',
+        'If Jesus was not crucified, then the prophet Muslims honor got the central fact of his own mission wrong.',
       ],
       references: ['Mark 8:31', 'Mark 9:31', 'Mark 10:33-34', 'Mark 10:45', 'Matthew 26:28', 'Luke 24:44-47'],
     },
@@ -78,13 +78,13 @@ export const crossAndResurrection: Topic = {
           followUps: [
             {
               reply: 'The Hebrew word for offspring means physical seed. It never means followers.',
-              answer: 'The word, zera, usually means physical descendants, and I grant that. But Isaiah also uses it for a moral family: it is the word behind “offspring of deceit” (Isaiah 57:4). And the difficulty for your reading remains whichever sense you take. The servant has been cut off, killed and buried, and afterwards he is alive to see anyone at all.',
+              answer: 'The word, zera, usually means physical descendants, and I grant that. But Isaiah also uses it for a moral family: it is the word behind “offspring of deceit” (Isaiah 57:4). And the difficulty for your reading remains whichever sense you take. The servant has been cut off, killed and buried, and afterward he is alive to see anyone at all.',
             },
           ],
         },
         {
-          reply: 'Psalm 22:16 does not say “pierced”. The Hebrew says “like a lion”. Christians changed it to make a prophecy.',
-          answer: 'The standard Hebrew text does read “like a lion”, and I won’t hide that. But “pierced” was not made up by Christians. It renders the verb “they dug” in the Greek translation made by Jews before Jesus was born, and an early Hebrew manuscript from the Dead Sea region has a verb there as well. Nothing depends on that one word. The mocking, the thirst, the bones out of joint and the clothes divided by lot are all in the Hebrew text as it stands (Psalm 22:7-8, 14-18).',
+          reply: 'Psalm 22:16 does not say “pierced.” The Hebrew says “like a lion.” Christians changed it to make a prophecy.',
+          answer: 'The standard Hebrew text does read “like a lion,” and I won’t hide that. But “pierced” was not made up by Christians. It renders the verb “they dug” in the Greek translation made by Jews before Jesus was born, and an early Hebrew manuscript from the Dead Sea region has a verb there as well. Nothing depends on that one word. The mocking, the thirst, the bones out of joint and the clothes divided by lot are all in the Hebrew text as it stands (Psalm 22:7-8, 14-18).',
           followUps: [
             {
               reply: 'Either way, Psalm 22 is David’s prayer about his own troubles. Nothing in it says it is a prediction.',
@@ -147,7 +147,7 @@ export const crossAndResurrection: Topic = {
               answer: 'If there were two, there was also one. Matthew and Mark report the one who spoke, and neither says he was alone. Luke calls them “two men in radiant apparel” (Luke 24:4), and a few verses later the same event is called “a vision of angels” (Luke 24:23), so men and angels are two descriptions of the same visitors. A contradiction would be one writer saying there was only one and another saying there were two. None of them says that.',
               followUps: [
                 {
-                  reply: 'The word of God should not need that kind of harmonising. The Quran tells its stories without such differences.',
+                  reply: 'The word of God should not need that kind of harmonizing. The Quran tells its stories without such differences.',
                   answer: 'It does not. The Quran tells of Moses at the fire three times, and the words spoken to him differ each time: “Indeed, I am your Lord, so remove your sandals” (Quran 20:12), “O Moses, indeed it is I - Allah, the Exalted in Might, the Wise” (Quran 27:9), and “O Moses, indeed I am Allah, Lord of the worlds” (Quran 28:30). Muslims say, reasonably, that each passage gives part of what was said. That is all I am saying about the Gospels. If selective reporting is a contradiction, it is one in the Quran too.',
                 },
               ],
@@ -193,7 +193,7 @@ export const crossAndResurrection: Topic = {
         'Daniel 9:26',
       ],
       answer: 1,
-      explanation: 'Psalm 22:16-18, though the standard Hebrew text of verse 16 reads “like a lion”. Jesus quoted the psalm’s first line (Psalm 22:1) from the cross (Mark 15:34).',
+      explanation: 'Psalm 22:16-18, though the standard Hebrew text of verse 16 reads “like a lion.” Jesus quoted the psalm’s first line (Psalm 22:1) from the cross (Mark 15:34).',
     },
     {
       id: 'cr-q2',
@@ -336,7 +336,7 @@ export const crossAndResurrection: Topic = {
       question: 'Isaiah 53:10 says that after the servant is made a guilt offering he will see his offspring and prolong his days. What does that imply?',
       options: ['He never really died', 'He had many children before his death', 'He lives again after death', 'The chapter is about two different people'],
       answer: 2,
-      explanation: 'He is first “cut off from the land of the living” (Isaiah 53:8), and afterwards he lives: death followed by life.',
+      explanation: 'He is first “cut off from the land of the living” (Isaiah 53:8), and afterward he lives: death followed by life.',
     },
     {
       id: 'cr-q16',
@@ -408,7 +408,7 @@ export const crossAndResurrection: Topic = {
         'A guilt offering',
       ],
       answer: 3,
-      explanation: 'The servant is made “a guilt offering”, and afterwards he will see his offspring and prolong his days.',
+      explanation: 'The servant is made “a guilt offering,” and afterward he will see his offspring and prolong his days.',
     },
     {
       id: 'cr-q22',
@@ -438,17 +438,17 @@ export const crossAndResurrection: Topic = {
       id: 'cr-q24',
       question: 'What does the lesson say follows if Jesus was not crucified?',
       options: [
-        'The prophet Muslims honour got his own mission wrong',
+        'The prophet Muslims honor got his own mission wrong',
         'Islam and Christianity agree after all',
         'His predictions of his death were really about another man',
         'Nothing important changes for Christians',
       ],
       answer: 0,
-      explanation: 'If Jesus was not crucified, the prophet Muslims honour got the central fact of his own mission wrong.',
+      explanation: 'If Jesus was not crucified, the prophet Muslims honor got the central fact of his own mission wrong.',
     },
     {
       id: 'cr-q25',
-      question: 'A Muslim friend honours Jesus as a prophet but denies he was crucified. Which point from Jesus’ own words does the lesson use?',
+      question: 'A Muslim friend honors Jesus as a prophet but denies he was crucified. Which point from Jesus’ own words does the lesson use?',
       options: [
         'He told his disciples that another man would die in his place',
         'He never spoke of his death before it happened',
@@ -468,7 +468,7 @@ export const crossAndResurrection: Topic = {
         'Thomas',
       ],
       answer: 2,
-      explanation: 'He “appeared to Cephas and then to the Twelve”, and after that to more than five hundred at once.',
+      explanation: 'He “appeared to Cephas and then to the Twelve,” and after that to more than five hundred at once.',
     },
     {
       id: 'cr-q27',
@@ -552,7 +552,7 @@ export const crossAndResurrection: Topic = {
         '“My servant the king”',
       ],
       answer: 2,
-      explanation: 'The Targum opens the passage with “my servant the Messiah”, though it moves the sufferings on to others.',
+      explanation: 'The Targum opens the passage with “my servant the Messiah,” though it moves the sufferings on to others.',
     },
     {
       id: 'cr-q34',
@@ -616,7 +616,7 @@ export const crossAndResurrection: Topic = {
     },
     {
       id: 'cr-q39',
-      question: 'A Muslim says Christians changed Psalm 22:16 to read “pierced”. What does the lesson do first?',
+      question: 'A Muslim says Christians changed Psalm 22:16 to read “pierced.” What does the lesson do first?',
       options: [
         'Admit the standard Hebrew reads “like a lion”',
         'Deny that any Hebrew text reads “like a lion”',
@@ -624,7 +624,7 @@ export const crossAndResurrection: Topic = {
         'Say the whole case rests on that one word',
       ],
       answer: 0,
-      explanation: 'The standard Hebrew text does read “like a lion”, and the lesson does not hide that. Nothing depends on that one word.',
+      explanation: 'The standard Hebrew text does read “like a lion,” and the lesson does not hide that. Nothing depends on that one word.',
     },
     {
       id: 'cr-q40',
@@ -664,7 +664,7 @@ export const crossAndResurrection: Topic = {
     },
     {
       id: 'cr-q43',
-      question: 'A sceptic says the Gospels were written decades later by people who were not there. What does the lesson turn to?',
+      question: 'A skeptic says the Gospels were written decades later by people who were not there. What does the lesson turn to?',
       options: [
         'Paul’s creed, about 25 years on, naming living witnesses',
         'Tacitus’ record that Jesus’ tomb was found empty',
@@ -744,11 +744,11 @@ export const crossAndResurrection: Topic = {
         'None; the disciples found the tomb empty',
       ],
       answer: 2,
-      explanation: 'Luke names three and adds “the other women with them”. Each writer names the people he is following, and none says his list is complete.',
+      explanation: 'Luke names three and adds “the other women with them.” Each writer names the people he is following, and none says his list is complete.',
     },
     {
       id: 'cr-q50',
-      question: 'Luke calls the visitors at the tomb “two men in radiant apparel” and later “a vision of angels”. What does that show?',
+      question: 'Luke calls the visitors at the tomb “two men in radiant apparel” and later “a vision of angels.” What does that show?',
       options: [
         'Luke contradicts himself within a few verses',
         'Men and angels are two descriptions of the same visitors',
@@ -828,7 +828,7 @@ export const crossAndResurrection: Topic = {
         'It shows his enemies understood him to mean the third day',
       ],
       answer: 3,
-      explanation: 'Jesus said he would be raised “on the third day”, and his enemies understood him that way.',
+      explanation: 'Jesus said he would be raised “on the third day,” and his enemies understood him that way.',
     },
   ],
 };

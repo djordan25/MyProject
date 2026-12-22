@@ -5,7 +5,7 @@ import { getTopic, topLevelTracks, topicsInTrack, type Topic, type Track } from 
 export type Audience = 'skeptic' | 'muslim' | 'doubts' | 'all';
 
 export const AUDIENCES: { id: Audience; label: string; detail: string; focus: string }[] = [
-  { id: 'skeptic', label: 'A sceptical friend', detail: 'Truth, God, the Bible and the resurrection, in that order.', focus: 'a sceptical friend' },
+  { id: 'skeptic', label: 'A skeptical friend', detail: 'Truth, God, the Bible and the resurrection, in that order.', focus: 'a skeptical friend' },
   { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'The Islam course first, then the foundations.', focus: 'a Muslim friend or coworker' },
   { id: 'doubts', label: 'My own questions and doubts', detail: 'The hardest questions first: suffering, hard passages, the evidence.', focus: 'your own questions and doubts' },
   { id: 'all', label: 'Show me everything', detail: 'All tracks in their usual order.', focus: 'every track, in order' },

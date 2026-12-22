@@ -105,7 +105,7 @@ export default function Journal() {
           <article key={c.id} className="card journal-entry">
             <div className="journal-head">
               <div>
-                <span className="eyebrow">{new Date(`${c.date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</span>
+                <span className="eyebrow">{new Date(`${c.date}T12:00:00`).toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</span>
                 <h3>{c.who || 'A conversation'}</h3>
               </div>
               <EdIconButton
@@ -134,7 +134,7 @@ export default function Journal() {
             {c.objectionIds.length > 0 && (
               <div className="row end">
                 <EdButton asChild variant="secondary" size="sm">
-                  <Link to={`/practice?ids=${c.objectionIds.join(',')}`}>Practise these <EdIcon name="ArrowRight" size="xs" /></Link>
+                  <Link to={`/practice?ids=${c.objectionIds.join(',')}`}>Practice these <EdIcon name="ArrowRight" size="xs" /></Link>
                 </EdButton>
               </div>
             )}

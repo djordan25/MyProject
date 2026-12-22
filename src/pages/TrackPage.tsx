@@ -50,7 +50,7 @@ export default function TrackPage() {
       )}
       <div className="row">
         <EdButton asChild variant="primary">
-          <Link to={`/practice?track=${track.id}`}><EdIcon name="MessagesSquare" size="sm" aria-hidden /> Practise this {parent ? 'sub-track' : 'track'}</Link>
+          <Link to={`/practice?track=${track.id}`}><EdIcon name="MessagesSquare" size="sm" aria-hidden /> Practice this {parent ? 'sub-track' : 'track'}</Link>
         </EdButton>
         <EdButton asChild variant="secondary">
           <Link to={`/quiz?track=${track.id}`}><EdIcon name="ListChecks" size="sm" aria-hidden /> Mixed quiz</Link>
@@ -93,7 +93,7 @@ export default function TrackPage() {
       <section className="track-section">
         <h2 className="section-title">Final exam</h2>
         <p className="muted">
-          Questions from every lesson {subs.length ? 'on this path (each sub-track has its own exam)' : 'above'}, with nothing marked until the end.
+          Questions from every lesson {subs.length ? 'on this path (each sub-track has its own exam)' : 'above'}, with nothing graded until the end.
           Score 80% to earn the exam seal.
         </p>
         <div className="list path"><ExamRow track={track} next={!upNext && examStatus(p, track).state === 'open'} /></div>

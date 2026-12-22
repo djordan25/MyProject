@@ -60,7 +60,7 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
   const fresh = all.find(({ objection, topic }) => !p.drills[objection.id] && !locked.has(topic.id));
   const drills: SessionDrill[] = [...due, ...(fresh ? [{ ...fresh, kind: 'new' as const }] : [])];
 
-  // Everything practised and nothing due: refresh the two that are due soonest.
+  // Everything practiced and nothing due: refresh the two that are due soonest.
   if (!drills.length) {
     drills.push(
       ...all

@@ -39,7 +39,7 @@ export default function Home() {
       <>
         <section className="hero">
           <h1>Be ready with an answer</h1>
-          <p>Learn the arguments, practise answering real objections, and test yourself, a few minutes at a time. One question first, so the app can point you to the right place.</p>
+          <p>Learn the arguments, practice answering real objections, and test yourself, a few minutes at a time. One question first, so the app can point you to the right place.</p>
         </section>
         <Onboarding current={audience} onDone={() => setChanging(false)} />
       </>
@@ -69,7 +69,7 @@ export default function Home() {
   // The warm-up leads only until it has been done today: a backlog must never stand between the learner and the path.
   const warmFirst = reviews > 0 && (!warmedUpToday(p) || !path);
   const next: Next | null = warmFirst
-    ? { eyebrow: warmedUpToday(p) ? 'Keep it fresh' : 'Warm up first', title: `${reviews} review${reviews === 1 ? '' : 's'} due`, why: `Answers and quiz questions you have practised are due again. About ${session.minutes} minutes keeps them from fading, then carry on with the path.`, to: '/today', button: 'Start the warm-up' }
+    ? { eyebrow: warmedUpToday(p) ? 'Keep it fresh' : 'Warm up first', title: `${reviews} review${reviews === 1 ? '' : 's'} due`, why: `Answers and quiz questions you have practiced are due again. About ${session.minutes} minutes keeps them from fading, then continue on the path.`, to: '/today', button: 'Start the warm-up' }
     : path;
 
   const rank = next?.track ? trackRank(p, next.track) : null;

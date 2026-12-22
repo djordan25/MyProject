@@ -3,14 +3,14 @@ import { isDue, type Progress } from './progress';
 import { dueIn } from './quizDraw';
 import { dueRecallItems, type RecallItem } from './recall';
 
-/** Everything practised before that is due again. Items never tried are not due: they wait on the path. */
+/** Everything practiced before that is due again. Items never tried are not due: they wait on the path. */
 export interface Due {
   objections: { objection: Objection; topic: Topic }[];
   recall: RecallItem[];
   quiz: QuizQuestion[];
 }
 
-/** Objections practised before that are due again, those waiting longest first. */
+/** Objections practiced before that are due again, those waiting longest first. */
 export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.now()): Due['objections'] =>
   topics
     .flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })))

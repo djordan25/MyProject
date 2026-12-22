@@ -12,7 +12,7 @@ function load(): DrillFormat {
   }
 }
 
-/** Whether objections are practised as a conversation or as cards; remembered on this device. */
+/** Whether objections are practiced as a conversation or as cards; remembered on this device. */
 export function useDrillFormat(): [DrillFormat, (f: DrillFormat) => void] {
   const [format, setFormat] = useState(load);
   return [

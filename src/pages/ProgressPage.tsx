@@ -1,7 +1,7 @@
 import { topics, topLevelTracks, subtracksOf, ownTopics } from '../content';
 import { Link } from 'react-router-dom';
 import { EdButton, EdIcon, EdStat, EdStatGrid } from 'editorial-ui';
-import { daysPractised, objectionScore, progress, topicSealed, useProgress } from '../lib/progress';
+import { daysPracticed, objectionScore, progress, topicSealed, useProgress } from '../lib/progress';
 import TopicIcon from '../components/TopicIcon';
 import TopicRow from '../components/TopicRow';
 import { trackCompletion } from '../lib/trackProgress';
@@ -30,7 +30,7 @@ export default function ProgressPage() {
           <EdStat label="Lessons read" value={`${lessons}/${topics.length}`} />
           <EdStat label="Objections solid" value={`${mastered}/${totalObjections}`} tone={mastered ? 'success' : 'neutral'} />
           <EdStat label="Topics sealed" value={`${sealed}/${topics.length}`} />
-          <EdStat label="Days this week" value={`${daysPractised(p)}/7`} />
+          <EdStat label="Days this week" value={`${daysPracticed(p)}/7`} />
         </EdStatGrid>
       </div>
       <DueCard />

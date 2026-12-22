@@ -5,7 +5,7 @@ export const alevis: Topic = {
   title: 'The Alevis',
   icon: '🎶',
   summary:
-    'The Alevis of Turkey and its diaspora are a different community from the Arab Alawites, with roots in Anatolian Sufism. Many are secular or humanist, so begin with love of God and neighbour, and go on to the grace we all need and the one truly perfect man.',
+    'The Alevis of Turkey and its diaspora are a different community from the Arab Alawites, with roots in Anatolian Sufism. Many are secular or humanist, so begin with love of God and neighbor, and go on to the grace we all need and the one truly perfect man.',
   lesson: [
     {
       heading: 'A different community from the Alawites',
@@ -22,7 +22,7 @@ export const alevis: Topic = {
       keyLine: 'Most Alevis are thought to descend from Kizilbash or Bektashi communities.',
       body: [
         'Alevis look back to Haji Bektash Veli, a mystic who settled in central Anatolia in the thirteenth century. The town that bears his name is still a place of pilgrimage, with a festival each August. The Bektashi order of dervishes grew up around his memory and was closely linked with the Janissaries, the Ottoman infantry. In 1925 the Turkish Republic closed all the Sufi orders and their lodges, the Bektashis among them. Scholars have offered many theories about older, pre-Islamic strands in Alevi belief, and Alevis themselves debate them.',
-        'The other root is the Kizilbash, the “red heads”. The name was given to those in Anatolia who in the sixteenth century sided with Shah Ismail, the founder of the Safavid state in Iran, and in Ottoman mouths it was a term of abuse. The Ottoman sultans treated them as heretics and traitors and persecuted them. Most Alevis are thought to descend from Kizilbash or Bektashi communities.',
+        'The other root is the Kizilbash, the “red heads.” The name was given to those in Anatolia who in the sixteenth century sided with Shah Ismail, the founder of the Safavid state in Iran, and in Ottoman mouths it was a term of abuse. The Ottoman sultans treated them as heretics and traitors and persecuted them. Most Alevis are thought to descend from Kizilbash or Bektashi communities.',
         'For centuries Alevi faith was carried in poetry and song more than in books. The hymns of Pir Sultan Abdal, and of Shah Ismail under the pen-name Hatayi, are still sung. There is a book of teaching called the Buyruk, but scholars note that it exists in several versions and is not used as a rulebook.',
       ],
     },
@@ -33,7 +33,7 @@ export const alevis: Topic = {
         'Alevis revere Ali and the twelve Imams of his line, and speak of God, Muhammad and Ali together (Hak-Muhammed-Ali). They mourn the killing of Ali’s son Husayn at Karbala.',
         'Their central act of worship is the cem, held in a house of gathering called a cemevi. It is led by a dede, a spiritual guide who comes from one of a number of hereditary families. There is sung poetry to the saz, a long-necked lute. There is the semah, a ritual dance in which men and women turn together, which UNESCO has placed on its list of the intangible cultural heritage of humanity. The gathering ends with a shared meal. Men and women worship side by side.',
         'Alevis generally do not pray in mosques, do not keep the fast of Ramadan and do not treat the pilgrimage to Mecca as a duty. Their own fast is twelve days in the month of Muharram, in mourning for Karbala, though not all keep it. Alevi women are not expected to veil, and the sexes are not separated in worship.',
-        'There is no single Alevi creed. One scholar told Canadian government researchers that there is no generally accepted set of beliefs, that many Alevis would deny that Alevism is a religion at all, and that those who practise its rituals are probably a minority. Some Alevis also speak of the soul returning in another body. So ask your friend what being Alevi means to him.',
+        'There is no single Alevi creed. One scholar told Canadian government researchers that there is no generally accepted set of beliefs, that many Alevis would deny that Alevism is a religion at all, and that those who practice its rituals are probably a minority. Some Alevis also speak of the soul returning in another body. So ask your friend what being Alevi means to him.',
       ],
     },
     {
@@ -42,7 +42,7 @@ export const alevis: Topic = {
       body: [
         'Alevis call their faith the Yol, the Path. It is described as four gates: şeriat (the law), tarikat (the way), marifet (knowledge) and hakikat (truth), with forty stations along them. The goal is to bring a person from a raw state to maturity, to become the insan-ı kâmil, the perfect or complete human being.',
         'The ethic is summed up in a saying every Alevi knows: “Eline, diline, beline sahip ol.” Be master of your hand, your tongue and your loins. Do not steal or do violence, do not lie or slander, do not be unfaithful.',
-        'There is a strong humanist strain. The British Alevi Federation says that every human being carries the essence of God, and Alevis address one another as can, “soul”, a word that makes no difference between man and woman. The German Alevi federation cites a verse that Alevis often quote: if you seek God, seek him in your own heart, for he is not in Jerusalem and not in Mecca.',
+        'There is a strong humanist strain. The British Alevi Federation says that every human being carries the essence of God, and Alevis address one another as can, “soul,” a word that makes no difference between man and woman. The German Alevi federation cites a verse that Alevis often quote: if you seek God, seek him in your own heart, for he is not in Jerusalem and not in Mecca.',
         'Another saying is “Yol bir, sürek binbir”: the path is one, the ways of walking it are a thousand and one. In its first sense it describes the variety of practice among Alevi communities. Alevi writers also use it as a motto for living at peace with every belief, and you may hear it stretched to mean that every sincere religion leads to the same truth.',
       ],
     },
@@ -51,9 +51,9 @@ export const alevis: Topic = {
       keyLine: 'Alevis remember their history as a chain of killings.',
       body: [
         'Alevis remember their history as a chain of killings. It begins for them at Karbala in 680 and runs through the Ottoman persecution of the Kizilbash into modern times.',
-        'In the late 1930s the Turkish army crushed what the state called a rebellion in Dersim, the heartland of the Kurdish Alevis, bombing the region from the air. Alevis remember it as a massacre. In 2011 the Turkish prime minister apologised for the killings and called Dersim one of the most tragic events in the country’s recent history, and the BBC reported the death toll as more than 13,000. In the late 1970s and in 1980 Alevis were attacked by right-wing and Sunni militants in Malatya, Kahramanmaraş and Çorum. At Kahramanmaraş in December 1978 more than a hundred people were killed, most of them Alevis. On 2 July 1993 a mob set fire to a hotel in Sivas where guests at an Alevi festival were staying. Thirty-three of the guests died, among them poets, writers and Alevi musicians, and two of the hotel staff. In March 1995, after gunmen fired on teahouses in the largely Alevi Gazi district of Istanbul, police fired into crowds of Alevi protesters and killed many.',
-        'The Turkish state counts Alevis as Muslims. It does not recognise the cemevi as a place of worship, and Alevi children are placed in compulsory religion classes which Alevis say teach Sunni Islam. In 2016 the European Court of Human Rights ruled that Turkey’s refusal to give Alevis the religious public services it gives to Sunnis violated their freedom of religion and was discriminatory.',
-        'Many Alevis therefore distrust organised religion, and Sunni Islam above all. They are wary of anyone who claims to possess the truth. Bear this in mind before you speak.',
+        'In the late 1930s the Turkish army crushed what the state called a rebellion in Dersim, the heartland of the Kurdish Alevis, bombing the region from the air. Alevis remember it as a massacre. In 2011 the Turkish prime minister apologized for the killings and called Dersim one of the most tragic events in the country’s recent history, and the BBC reported the death toll as more than 13,000. In the late 1970s and in 1980 Alevis were attacked by right-wing and Sunni militants in Malatya, Kahramanmaraş and Çorum. At Kahramanmaraş in December 1978 more than a hundred people were killed, most of them Alevis. On July 2, 1993, a mob set fire to a hotel in Sivas where guests at an Alevi festival were staying. Thirty-three of the guests died, among them poets, writers and Alevi musicians, and two of the hotel staff. In March 1995, after gunmen fired on teahouses in the largely Alevi Gazi district of Istanbul, police fired into crowds of Alevi protesters and killed many.',
+        'The Turkish state counts Alevis as Muslims. It does not recognize the cemevi as a place of worship, and Alevi children are placed in compulsory religion classes which Alevis say teach Sunni Islam. In 2016 the European Court of Human Rights ruled that Turkey’s refusal to give Alevis the religious public services it gives to Sunnis violated their freedom of religion and was discriminatory.',
+        'Many Alevis therefore distrust organized religion, and Sunni Islam above all. They are wary of anyone who claims to possess the truth. Bear this in mind before you speak.',
       ],
     },
     {
@@ -61,17 +61,17 @@ export const alevis: Topic = {
       keyLine: 'Alevis themselves disagree on whether Alevism is Islam, and arguments from the Quran and hadith mostly do not apply to them.',
       body: [
         'Alevis themselves disagree. Some say Alevism is the true, inward Islam. Some say it is a faith in its own right. Some say it is a culture and a philosophy, not a religion. An Australian government report says that most Alevis see their belief as a distinct religion. The scholar Markus Dressler judges that most understand it as a humanist form of Islam, and that those who hold it to be a religion independent of Islam are a minority, stronger in western Europe than in Turkey.',
-        'Abroad the community has won a standing it lacks in Turkey. In Germany the Alevi federation is recognised as a religious community. Alevi religious lessons have been taught in state schools in Berlin since 2002 and in North Rhine-Westphalia since 2008. Hamburg signed an agreement with the Alevi community in 2012, and in 2020 North Rhine-Westphalia gave the federation the status of a public-law corporation, which the main churches also hold. In Austria an Alevi faith community has been a legally recognised religious society since 2013. Even there the question of Islam divides Alevis: in 2022 a separate body of Alevis who do not count their faith as part of Islam was registered as a confessional community.',
-        'For you the practical point is the same as with the Druze and the Alawites. The arguments of the main Islam track, from the Quran and the hadith of al-Bukhari and Muslim, mostly do not apply. Alevis do not follow the Sunni hadith or Islamic law. Traditional Alevi teaching honours the Quran but sets aside the outward duties it lays down, and many Alevis, as you have seen, do not think of Alevism as a religion at all. Ask instead: “What does being Alevi mean to you?”',
+        'Abroad the community has won a standing it lacks in Turkey. In Germany the Alevi federation is recognized as a religious community. Alevi religious lessons have been taught in state schools in Berlin since 2002 and in North Rhine-Westphalia since 2008. Hamburg signed an agreement with the Alevi community in 2012, and in 2020 North Rhine-Westphalia gave the federation the status of a public-law corporation, which the main churches also hold. In Austria an Alevi faith community has been a legally recognized religious society since 2013. Even there the question of Islam divides Alevis: in 2022 a separate body of Alevis who do not count their faith as part of Islam was registered as a confessional community.',
+        'For you the practical point is the same as with the Druze and the Alawites. The arguments of the main Islam track, from the Quran and the hadith of al-Bukhari and Muslim, mostly do not apply. Alevis do not follow the Sunni hadith or Islamic law. Traditional Alevi teaching honors the Quran but sets aside the outward duties it lays down, and many Alevis, as you have seen, do not think of Alevism as a religion at all. Ask instead: “What does being Alevi mean to you?”',
       ],
     },
     {
       heading: 'Where to begin: love, dignity and the honest heart',
       keyLine: 'Begin where an Alevi begins, with the worth of the human being and the call to love.',
       body: [
-        'Begin where an Alevi begins, with the worth of the human being and the call to love. The Bible grounds that worth in creation: “God created man in His own image… male and female He created them” (Genesis 1:27). Jesus named the two great commandments as “Love the Lord your God with all your heart and with all your soul and with all your mind” and “Love your neighbor as yourself” (Matthew 22:37-40). He also cared, as Alevis do, about the heart more than outward show. He said that true worshippers worship the Father “in spirit and in truth” (John 4:21-24).',
+        'Begin where an Alevi begins, with the worth of the human being and the call to love. The Bible grounds that worth in creation: “God created man in His own image… male and female He created them” (Genesis 1:27). Jesus named the two great commandments as “Love the Lord your God with all your heart and with all your soul and with all your mind” and “Love your neighbor as yourself” (Matthew 22:37-40). He also cared, as Alevis do, about the heart more than outward show. He said that true worshipers worship the Father “in spirit and in truth” (John 4:21-24).',
         'Then be honest about the heart, starting with your own. Take the Alevi rule and set Jesus’ teaching beside it. On the hand: anger at a brother already falls under judgment (Matthew 5:21-22). On the loins: a lustful look is already adultery in the heart (Matthew 5:27-28). On the tongue: “no man can tame the tongue” (James 3:8-10). The verdict of Scripture covers everyone: “The heart is deceitful above all things and beyond cure” (Jeremiah 17:9), and “all have sinned and fall short of the glory of God” (Romans 3:23).',
-        'This is not said to crush anyone. It is said because there is a remedy, and the remedy is not more effort. “He saved us, not by the righteous deeds we had done, but according to His mercy” (Titus 3:4-5). “For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God” (Ephesians 2:8-10). The Alevi path describes a long climb towards God. The gospel describes God coming down to us.',
+        'This is not said to crush anyone. It is said because there is a remedy, and the remedy is not more effort. “He saved us, not by the righteous deeds we had done, but according to His mercy” (Titus 3:4-5). “For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God” (Ephesians 2:8-10). The Alevi path describes a long climb toward God. The gospel describes God coming down to us.',
       ],
       references: ['Genesis 1:27', 'Matthew 22:37-40', 'John 4:21-24', 'Matthew 5:21-22', 'Matthew 5:27-28', 'James 3:8-10', 'Jeremiah 17:9', 'Romans 3:23', 'Titus 3:4-5', 'Ephesians 2:8-10'],
     },
@@ -90,11 +90,11 @@ export const alevis: Topic = {
   objections: [
     {
       id: 'alv-1',
-      objection: 'We already honour Jesus. Ali, Jesus, Haji Bektash, Pir Sultan: they were all perfect human beings who showed the way of love. Why set one above the others?',
+      objection: 'We already honor Jesus. Ali, Jesus, Haji Bektash, Pir Sultan: they were all perfect human beings who showed the way of love. Why set one above the others?',
       response:
-        'I am glad Jesus has a place of honour with you. But look at what sets him apart, on his own words. He asked his enemies, “Which of you can prove Me guilty of sin?” (John 8:46), and no one could. Peter, who lived and travelled with him, wrote, “He committed no sin, and no deceit was found in His mouth” (1 Peter 2:22). He forgave sins, which only God can do (Mark 2:5-7). And he did not say he would show the way. He said, “I am the way and the truth and the life” (John 14:6). The others, great as they were, pointed beyond themselves. He pointed to himself.',
+        'I am glad Jesus has a place of honor with you. But look at what sets him apart, on his own words. He asked his enemies, “Which of you can prove Me guilty of sin?” (John 8:46), and no one could. Peter, who lived and traveled with him, wrote, “He committed no sin, and no deceit was found in His mouth” (1 Peter 2:22). He forgave sins, which only God can do (Mark 2:5-7). And he did not say he would show the way. He said, “I am the way and the truth and the life” (John 14:6). The others, great as they were, pointed beyond themselves. He pointed to himself.',
       keyPoints: [
-        'Welcome the honour they give Jesus.',
+        'Welcome the honor they give Jesus.',
         'Jesus alone is without sin, and he forgives sins.',
         'He does not only show the way. He says he is the way.',
       ],
@@ -106,14 +106,14 @@ export const alevis: Topic = {
             'That is not how he spoke. He said, “You are from below; I am from above” (John 8:23), and “before Abraham was born, I am!” (John 8:58). He never told his hearers that they were what he was. He told them they must be born again (John 3:3). If he was only uncovering what is already in all of us, he chose very strange words.',
           followUps: [
             {
-              reply: 'You make him God in order to set him apart. For us God is in every human being. That is why we call each other “can”.',
+              reply: 'You make him God in order to set him apart. For us God is in every human being. That is why we call each other “can.”',
               answer:
-                'I honour what that protects, which is the worth of every person. The Bible says something close to it: we are made “in the image of God” (Genesis 1:27), which is why even to curse a human being is an offence (James 3:9). But an image is not the original, and ours is damaged. If God simply is what lies within us, what was within the men who lit the fire at Sivas? We need someone who comes to us from outside ourselves, and that is what John means when he says the Word became flesh (John 1:14).',
+                'I honor what that protects, which is the worth of every person. The Bible says something close to it: we are made “in the image of God” (Genesis 1:27), which is why even to curse a human being is an offense (James 3:9). But an image is not the original, and ours is damaged. If God simply is what lies within us, what was within the men who lit the fire at Sivas? We need someone who comes to us from outside ourselves, and that is what John means when he says the Word became flesh (John 1:14).',
               followUps: [
                 {
                   reply: 'Sivas was the work of fanatics who had lost their humanity. It tells you nothing about human nature.',
                   answer:
-                    'They were human beings, with families and neighbours. I do not say that to accuse your people, who were the victims. I say it because I know my own heart well enough to fear what it could do. Jesus said that evil comes “from within the hearts of men” (Mark 7:21-23), and Jeremiah that “The heart is deceitful above all things” (Jeremiah 17:9). If all we can say is that they lost their humanity, we have no word for the murderer, and none for me.',
+                    'They were human beings, with families and neighbors. I do not say that to accuse your people, who were the victims. I say it because I know my own heart well enough to fear what it could do. Jesus said that evil comes “from within the hearts of men” (Mark 7:21-23), and Jeremiah that “The heart is deceitful above all things” (Jeremiah 17:9). If all we can say is that they lost their humanity, we have no word for the murderer, and none for me.',
                 },
               ],
             },
@@ -167,7 +167,7 @@ export const alevis: Topic = {
         {
           reply: 'Sin is the language of the mosque and the church. It is guilt, used to control people. We believe in the goodness of the human being.',
           answer:
-            'I understand the reaction, because religion has used guilt as a leash and your people have felt it. But the Bible’s view of humanity is both higher than that and more honest. It is higher because every person bears God’s image (Genesis 1:27), and more honest because it says, “The heart is deceitful above all things” (Jeremiah 17:9). I find both true when I look at the world and when I look at myself. To name the sickness is not contempt but the first step towards a cure, and Jesus said he came as a doctor for the sick (Luke 5:31-32).',
+            'I understand the reaction, because religion has used guilt as a leash and your people have felt it. But the Bible’s view of humanity is both higher than that and more honest. It is higher because every person bears God’s image (Genesis 1:27), and more honest because it says, “The heart is deceitful above all things” (Jeremiah 17:9). I find both true when I look at the world and when I look at myself. To name the sickness is not contempt but the first step toward a cure, and Jesus said he came as a doctor for the sick (Luke 5:31-32).',
           followUps: [
             {
               reply: 'Cruelty comes from ignorance and fanaticism. Education and enlightenment will cure it.',
@@ -212,10 +212,10 @@ export const alevis: Topic = {
         {
           reply: 'Love is my religion. If I love people I am already on the path, whatever name I give to God.',
           answer:
-            'Jesus put love first too. The greatest commandment, he said, is to love God with all your heart, and the second is “Love your neighbor as yourself” (Matthew 22:37-40). Then I have to be honest: I do not love God with all my heart, and I do not love my neighbour as myself, not on my best day. Love is the right standard, and it is the standard I fail. John says where love comes from: “not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:9-10).',
+            'Jesus put love first too. The greatest commandment, he said, is to love God with all your heart, and the second is “Love your neighbor as yourself” (Matthew 22:37-40). Then I have to be honest: I do not love God with all my heart, and I do not love my neighbor as myself, not on my best day. Love is the right standard, and it is the standard I fail. John says where love comes from: “not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:9-10).',
           followUps: [
             {
-              reply: 'I do not need a doctrine in order to love my neighbour.',
+              reply: 'I do not need a doctrine in order to love my neighbor.',
               answer:
                 'To make a start, perhaps not, and I know unbelievers who put Christians to shame. But two things need more than good will. One is the reason why every human being has worth at all, which the Bible gives: each is made in God’s image (Genesis 1:27). The other is the power to love an enemy, as Jesus did when he prayed for the men crucifying him, “Father, forgive them” (Luke 23:34). John says, “We love because He first loved us” (1 John 4:19).',
             },
@@ -265,7 +265,7 @@ export const alevis: Topic = {
       id: 'alv-5',
       objection: 'We need no mediator and no holy city. Haji Bektash taught us to seek within ourselves, not in Mecca or Jerusalem. God is found in the human heart.',
       response:
-        'About the holy city Jesus said nearly the same. He told a woman that the time had come to worship the Father “neither on this mountain nor in Jerusalem”, but “in spirit and in truth” (John 4:21-24). Paul said that God “does not live in temples made by human hands” (Acts 17:24-28). So we agree that no building and no journey brings a person to God. But when I look honestly within myself, I do not find God. I find his fingerprints, and a great deal else. Jesus said that “from within the hearts of men come evil thoughts” (Mark 7:21-23). The heart is where the trouble lies. That is why we need one who comes to us from God.',
+        'About the holy city Jesus said nearly the same. He told a woman that the time had come to worship the Father “neither on this mountain nor in Jerusalem,” but “in spirit and in truth” (John 4:21-24). Paul said that God “does not live in temples made by human hands” (Acts 17:24-28). So we agree that no building and no journey brings a person to God. But when I look honestly within myself, I do not find God. I find his fingerprints, and a great deal else. Jesus said that “from within the hearts of men come evil thoughts” (Mark 7:21-23). The heart is where the trouble lies. That is why we need one who comes to us from God.',
       keyPoints: [
         'Agree that God is not tied to a building or a city (John 4:21-24).',
         'Looking within shows the problem as well as God’s image.',
@@ -286,7 +286,7 @@ export const alevis: Topic = {
                 {
                   reply: 'You keep coming back to sin. I do not see myself that way.',
                   answer:
-                    'Few of us do, until we measure ourselves by something higher than our neighbours. Take your own rule: have you been master of your tongue this week? I have not. John says, “If we say we have no sin, we deceive ourselves” (1 John 1:8), and the next verse says, “If we confess our sins, He is faithful and just to forgive us” (1 John 1:9). I raise it because there is forgiveness, and nobody seeks a cure for an illness he denies.',
+                    'Few of us do, until we measure ourselves by something higher than our neighbors. Take your own rule: have you been master of your tongue this week? I have not. John says, “If we say we have no sin, we deceive ourselves” (1 John 1:8), and the next verse says, “If we confess our sins, He is faithful and just to forgive us” (1 John 1:9). I raise it because there is forgiveness, and nobody seeks a cure for an illness he denies.',
                 },
               ],
             },
@@ -312,7 +312,7 @@ export const alevis: Topic = {
       response:
         'I would not take one tear from that mourning. A people that remembers its innocent dead understands something the comfortable do not. That is why I think the cross is nearer to you than you suppose. Isaiah describes one who was “despised and rejected by men, a man of sorrows, acquainted with grief” (Isaiah 53:3). Jesus stands with the victims. But his death is also unlike any martyr’s. He chose it. He died for sins that were not his own, even for his enemies. And he rose. The death of Husayn shows how wicked the powerful can be. The death of Jesus deals with wickedness itself, mine included.',
       keyPoints: [
-        'Honour the mourning. Do not compete with it.',
+        'Honor the mourning. Do not compete with it.',
         'Jesus stands with the innocent who suffer (Isaiah 53:3).',
         'His death is more than a martyrdom: chosen, for sinners, and followed by resurrection.',
       ],
@@ -321,7 +321,7 @@ export const alevis: Topic = {
         {
           reply: 'Husayn also chose to stand against a tyrant, knowing he would die. His blood keeps justice alive.',
           answer:
-            'His courage deserves honour. A martyr’s example can move me and shame me, but it cannot take away my guilt. Jesus claimed more for his death than an example: he came “to give His life as a ransom for many” (Mark 10:45). Isaiah says, “He was pierced for our transgressions… and by His stripes we are healed” (Isaiah 53:5-6). And God set his seal on it by raising him, for without the resurrection “your faith is futile; you are still in your sins” (1 Corinthians 15:17).',
+            'His courage deserves honor. A martyr’s example can move me and shame me, but it cannot take away my guilt. Jesus claimed more for his death than an example: he came “to give His life as a ransom for many” (Mark 10:45). Isaiah says, “He was pierced for our transgressions… and by His stripes we are healed” (Isaiah 53:5-6). And God set his seal on it by raising him, for without the resurrection “your faith is futile; you are still in your sins” (1 Corinthians 15:17).',
           followUps: [
             {
               reply: 'A God who lets his own Son be killed is no better than the tyrants.',
@@ -387,7 +387,7 @@ export const alevis: Topic = {
         'Anatolians who sided with Shah Ismail of Iran and were persecuted by the Ottomans',
       ],
       answer: 3,
-      explanation: 'The name means “red heads”, and in Ottoman mouths it was a term of abuse. Most Alevis are thought to descend from Kizilbash or Bektashi communities.',
+      explanation: 'The name means “red heads,” and in Ottoman mouths it was a term of abuse. Most Alevis are thought to descend from Kizilbash or Bektashi communities.',
     },
     {
       id: 'alv-q5',
@@ -463,7 +463,7 @@ export const alevis: Topic = {
     },
     {
       id: 'alv-q11',
-      question: 'What happened at Sivas on 2 July 1993?',
+      question: 'What happened at Sivas on July 2, 1993?',
       options: [
         'A mob burned a hotel where guests at an Alevi festival were staying',
         'Police fired into crowds of Alevi protesters in the Gazi district',
@@ -483,19 +483,19 @@ export const alevis: Topic = {
         'The army crushed what the state called a rebellion, with many thousands killed',
       ],
       answer: 3,
-      explanation: 'In 2011 the Turkish prime minister apologised, and the BBC reported the death toll as more than 13,000.',
+      explanation: 'In 2011 the Turkish prime minister apologized, and the BBC reported the death toll as more than 13,000.',
     },
     {
       id: 'alv-q13',
       question: 'What legal standing do Alevis have in Austria?',
       options: [
         'None, since Austria counts all Alevis there as Sunni Muslims',
-        'An Alevi faith community has been a recognised religious society since 2013',
-        'None, since Austria recognises no religious body outside the churches',
+        'An Alevi faith community has been a recognized religious society since 2013',
+        'None, since Austria recognizes no religious body outside the churches',
         'It has no standing, just as the cemevi has none in Turkey',
       ],
       answer: 1,
-      explanation: 'In Germany too the Alevi federation is recognised as a religious community, and Alevi religious lessons are taught in some state schools. Turkey does not recognise the cemevi as a place of worship.',
+      explanation: 'In Germany too the Alevi federation is recognized as a religious community, and Alevi religious lessons are taught in some state schools. Turkey does not recognize the cemevi as a place of worship.',
     },
     {
       id: 'alv-q14',
@@ -507,7 +507,7 @@ export const alevis: Topic = {
         'Alevis are forbidden by their dede to discuss religion',
       ],
       answer: 2,
-      explanation: 'Ask what being Alevi means to your friend, and begin with love of God and neighbour and the dignity of the human being.',
+      explanation: 'Ask what being Alevi means to your friend, and begin with love of God and neighbor and the dignity of the human being.',
     },
     {
       id: 'alv-q15',
@@ -557,7 +557,7 @@ export const alevis: Topic = {
       question: 'An Alevi says God is sought in the heart, not in Mecca or Jerusalem. Where does Jesus say something similar about holy places?',
       options: ['John 4:21-24', 'Matthew 7:6', 'Mark 10:29-30', 'Acts 14:11-15'],
       answer: 0,
-      explanation: 'Jesus said true worshippers worship the Father “in spirit and in truth” (John 4:21-24). The disagreement is over what we find when we look within.',
+      explanation: 'Jesus said true worshipers worship the Father “in spirit and in truth” (John 4:21-24). The disagreement is over what we find when we look within.',
     },
     {
       id: 'alv-q20',
@@ -583,12 +583,12 @@ export const alevis: Topic = {
       question: 'What did the European Court of Human Rights rule in 2016 about the Alevis of Turkey?',
       options: [
         'Alevi children must attend the Sunni religion classes in Turkey’s schools',
-        'Turkey must recognise Alevism as a religion separate from Islam',
+        'Turkey must recognize Alevism as a religion separate from Islam',
         'Denying Alevis the religious services given to Sunnis violated their freedom of religion',
         'Turkey had done no wrong, since the state counts Alevis as Muslims anyway',
       ],
       answer: 2,
-      explanation: 'The Turkish state still counts Alevis as Muslims and does not recognise the cemevi as a place of worship.',
+      explanation: 'The Turkish state still counts Alevis as Muslims and does not recognize the cemevi as a place of worship.',
     },
     {
       id: 'alv-q23',
@@ -657,7 +657,7 @@ export const alevis: Topic = {
         'It was given the status of a public-law corporation',
         'The Turkish Republic closed it along with all the Sufi orders',
         'It was merged into the Janissaries, the Ottoman infantry, by the Republic',
-        'It moved its centre from Anatolia to Germany',
+        'It moved its center from Anatolia to Germany',
       ],
       answer: 1,
       explanation: 'In 1925 the Turkish Republic closed all the Sufi orders and their lodges, the Bektashis among them.',
@@ -777,10 +777,10 @@ export const alevis: Topic = {
         'Nearly all Alevis take part in the rituals each week',
         'All Alevis hold to one generally accepted set of beliefs',
         'Alevis everywhere see their faith as Sunni Islam',
-        'Those who practise the rituals are probably a minority',
+        'Those who practice the rituals are probably a minority',
       ],
       answer: 3,
-      explanation: 'The scholar said there is no generally accepted set of beliefs, that many Alevis would deny Alevism is a religion, and that those who practise the rituals are probably a minority.',
+      explanation: 'The scholar said there is no generally accepted set of beliefs, that many Alevis would deny Alevism is a religion, and that those who practice the rituals are probably a minority.',
     },
     {
       id: 'alv-q39',
@@ -822,13 +822,13 @@ export const alevis: Topic = {
       id: 'alv-q42',
       question: 'What does the word can, with which Alevis address one another, mean?',
       options: [
-        '“Brother”, a word used only among the men',
-        '“Friend of Ali”, a word used for the initiated',
-        '“Guide”, a word used for the dede alone',
-        '“Soul”, a word used for men and women alike',
+        '“Brother,” a word used only among the men',
+        '“Friend of Ali,” a word used for the initiated',
+        '“Guide,” a word used for the dede alone',
+        '“Soul,” a word used for men and women alike',
       ],
       answer: 3,
-      explanation: 'Alevis address one another as can, “soul”, a word that makes no difference between man and woman.',
+      explanation: 'Alevis address one another as can, “soul,” a word that makes no difference between man and woman.',
     },
     {
       id: 'alv-q43',
@@ -870,13 +870,13 @@ export const alevis: Topic = {
       id: 'alv-q46',
       question: 'What did the Turkish prime minister do in 2011?',
       options: [
-        'He apologised for the killings at Dersim',
-        'He recognised the cemevi as a place of worship',
-        'He apologised for the fire at the Sivas hotel',
+        'He apologized for the killings at Dersim',
+        'He recognized the cemevi as a place of worship',
+        'He apologized for the fire at the Sivas hotel',
         'He ended the compulsory religion classes',
       ],
       answer: 0,
-      explanation: 'In 2011 the prime minister apologised for the Dersim killings, calling them one of the most tragic events in the country’s recent history.',
+      explanation: 'In 2011 the prime minister apologized for the Dersim killings, calling them one of the most tragic events in the country’s recent history.',
     },
     {
       id: 'alv-q47',
@@ -907,12 +907,12 @@ export const alevis: Topic = {
       question: 'How does the Turkish state treat the cemevi?',
       options: [
         'It funds it in the same way as the mosques',
-        'It does not recognise it as a place of worship',
+        'It does not recognize it as a place of worship',
         'It counts it as a kind of Sunni mosque',
         'It has kept every one closed since 1925',
       ],
       answer: 1,
-      explanation: 'The Turkish state counts Alevis as Muslims but does not recognise the cemevi as a place of worship.',
+      explanation: 'The Turkish state counts Alevis as Muslims but does not recognize the cemevi as a place of worship.',
     },
     {
       id: 'alv-q50',
@@ -921,10 +921,10 @@ export const alevis: Topic = {
         'Alevis are not allowed by law to discuss religion',
         'Alevis will only listen to a speaker from their own people',
         'Alevis believe that persecution proves a faith is false',
-        'Many distrust organised religion and anyone claiming the truth',
+        'Many distrust organized religion and anyone claiming the truth',
       ],
       answer: 3,
-      explanation: 'Many Alevis therefore distrust organised religion, and Sunni Islam above all, and are wary of anyone who claims to possess the truth.',
+      explanation: 'Many Alevis therefore distrust organized religion, and Sunni Islam above all, and are wary of anyone who claims to possess the truth.',
     },
     {
       id: 'alv-q51',
@@ -966,13 +966,13 @@ export const alevis: Topic = {
       id: 'alv-q54',
       question: 'What happened among the Alevis of Austria in 2022?',
       options: [
-        'The Alevi faith community was first recognised as a religious society',
+        'The Alevi faith community was first recognized as a religious society',
         'A body of Alevis who do not count their faith as Islam was registered',
         'All Alevis there were registered as a branch of Sunni Islam',
         'The Alevi community there joined the German federation',
       ],
       answer: 1,
-      explanation: 'In 2022 a separate body of Alevis who do not count their faith as part of Islam was registered as a confessional community. The faith community was recognised in 2013.',
+      explanation: 'In 2022 a separate body of Alevis who do not count their faith as part of Islam was registered as a confessional community. The faith community was recognized in 2013.',
     },
     {
       id: 'alv-q55',
@@ -1014,13 +1014,13 @@ export const alevis: Topic = {
       id: 'alv-q58',
       question: 'Which two commandments does Jesus name as the greatest?',
       options: [
-        'Keep the Sabbath day holy, and honour your father and mother',
+        'Keep the Sabbath day holy, and honor your father and mother',
         'Do not steal from others, and do not lie about them',
         'Pray to God in secret, and give to the poor in secret',
-        'Love God with all your heart, and your neighbour as yourself',
+        'Love God with all your heart, and your neighbor as yourself',
       ],
       answer: 3,
-      explanation: 'Jesus named the two great commandments: love the Lord your God with all your heart, soul and mind, and love your neighbour as yourself (Matthew 22:37-40).',
+      explanation: 'Jesus named the two great commandments: love the Lord your God with all your heart, soul and mind, and love your neighbor as yourself (Matthew 22:37-40).',
     },
     {
       id: 'alv-q59',
@@ -1044,13 +1044,13 @@ export const alevis: Topic = {
         'Both describe God coming down, but only to the perfect few',
       ],
       answer: 2,
-      explanation: 'The Alevi path describes a long climb towards God. The gospel describes God coming down to us.',
+      explanation: 'The Alevi path describes a long climb toward God. The gospel describes God coming down to us.',
     },
     {
       id: 'alv-q61',
       question: 'When you are honest about the heart with an Alevi friend, where does the lesson say to start?',
       options: [
-        'With the saints he honours',
+        'With the saints he honors',
         'With your own heart',
         'With the poets he sings',
         'With the dede who guides him',
@@ -1112,7 +1112,7 @@ export const alevis: Topic = {
       options: [
         'Without heat, since how you say it matters as much as what',
         'Firmly and often, since Alevis respect only a strong conviction',
-        'Seldom, since the words cause offence to Alevis',
+        'Seldom, since the words cause offense to Alevis',
         'Only after he has agreed to read the Gospels',
       ],
       answer: 0,
@@ -1200,7 +1200,7 @@ export const alevis: Topic = {
         'Say that every religion is equally guilty, so the question does not matter at all',
       ],
       answer: 2,
-      explanation: 'It does, and do not excuse it. But Jesus said, “Put your sword back in its place”. Those who took up the sword for the faith were not following him at all.',
+      explanation: 'It does, and do not excuse it. But Jesus said, “Put your sword back in its place.” Those who took up the sword for the faith were not following him at all.',
     },
     {
       id: 'alv-q74',
@@ -1220,7 +1220,7 @@ export const alevis: Topic = {
       options: [
         'Insist that God is found above all in Jerusalem',
         'Agree fully, since looking within is all that any person needs to find God',
-        'Say that God cannot be worshipped in spirit at all',
+        'Say that God cannot be worshiped in spirit at all',
         'Agree about the holy city, but within we find trouble too',
       ],
       answer: 3,
@@ -1243,7 +1243,7 @@ export const alevis: Topic = {
       question: 'A friend says, “We have our own martyrs, Husayn and those who burned at Sivas.” Which reply follows the lesson?',
       options: [
         'Tell him that his martyrs do not deserve his tears',
-        'Honour the mourning, and show why Jesus’ death is more',
+        'Honor the mourning, and show why Jesus’ death is more',
         'Show that Jesus suffered more than Husayn did',
         'Say that Jesus was simply one martyr among many',
       ],

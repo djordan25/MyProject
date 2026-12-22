@@ -24,7 +24,7 @@ function citations(t: Topic): string[] {
 type PassageData = { t?: string; v?: [string, string][] };
 const passageData = passages as unknown as Record<string, PassageData>;
 
-/** Lower-cased words only; optionally drops translators' [bracketed] and (parenthesised) glosses. */
+/** Lower-cased words only; optionally drops translators' [bracketed] and (parenthesized) glosses. */
 function words(text: string, dropGlosses: boolean): string {
   let t = text.toLowerCase().replace(/[’']/g, '');
   if (dropGlosses) t = t.replace(/\[[^\]]*\]|\([^)]*\)/g, ' ');
@@ -68,7 +68,7 @@ function misquotes(text: string): string[] {
 
 function validate(ref: string): string | null {
   const p = parseRef(ref);
-  if (!p) return 'unrecognised reference';
+  if (!p) return 'unrecognized reference';
   if (p.kind === 'quran') {
     const max = quran[p.chapter! - 1];
     if (!max) return `no surah ${p.chapter}`;

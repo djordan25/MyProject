@@ -21,9 +21,9 @@ export const deityObjections: Topic = {
       keyLine: 'Jesus claimed deity in ways his Jewish audience understood immediately, and meaning, not a formula, is the test.',
       body: [
         'This demands a specific wording. But Jesus claimed deity in ways his Jewish audience understood immediately — they tried to stone him for blasphemy (John 8:58-59; 10:30-33) and condemned him to death for it (Mark 14:61-64).',
-        'He accepted worship (Matthew 14:33; John 20:28), said all should honour the Son just as they honour the Father (John 5:23), and claimed authority to forgive sins and judge the world (Mark 2:5-10; Matthew 25:31-32).',
+        'He accepted worship (Matthew 14:33; John 20:28), said all should honor the Son just as they honor the Father (John 5:23), and claimed authority to forgive sins and judge the world (Mark 2:5-10; Matthew 25:31-32).',
         'Don’t claim that God never speaks this way: Allah does say, “Indeed, I am Allah. There is no deity except Me, so worship Me” (Quran 20:14). Instead, show that Jesus speaks as God speaks. In Isaiah the LORD says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). The risen Jesus says, “I am the First and the Last” (Revelation 1:17), and all heaven worships him together with the Father (Revelation 5:13-14).',
-        'The demand for one exact sentence also proves too much. The Quran nowhere says “pray five times a day”, yet Muslims rightly hold it from their sources as a whole. Meaning, not a formula, is the test.',
+        'The demand for one exact sentence also proves too much. The Quran nowhere says “pray five times a day,” yet Muslims rightly hold it from their sources as a whole. Meaning, not a formula, is the test.',
       ],
       references: ['John 8:58-59', 'John 10:30-33', 'Mark 14:61-64', 'John 5:23', 'Matthew 25:31-32', 'Quran 20:14', 'Isaiah 44:6', 'Revelation 1:17', 'Revelation 5:13-14'],
     },
@@ -34,11 +34,11 @@ export const deityObjections: Topic = {
       followUps: [
         {
           reply: 'Greater means greater. No one is greater than God.',
-          answer: 'In the same Gospel Jesus says, “I and the Father are one” (John 10:30), and that all must honour the Son just as they honour the Father (John 5:23). So “greater” cannot mean a different kind of being. It describes the Son’s humbled position on earth, which in that very verse he says he is about to leave (John 14:28).',
+          answer: 'In the same Gospel Jesus says, “I and the Father are one” (John 10:30), and that all must honor the Son just as they honor the Father (John 5:23). So “greater” cannot mean a different kind of being. It describes the Son’s humbled position on earth, which in that very verse he says he is about to leave (John 14:28).',
           followUps: [
             {
               reply: '“I and the Father are one” only means one in purpose. Jesus prays that his disciples “may be one as We are one” (John 17:11), and you do not think the disciples are God.',
-              answer: 'Look at where he says it. He has just said that no one can snatch his sheep out of his hand, and then that no one can snatch them out of the Father’s hand (John 10:28-29). He claims the same power to give eternal life and to keep his people, and then says, “I and the Father are one” (John 10:30). His hearers understood him. They picked up stones “because You, who are a man, declare Yourself to be God” (John 10:33). The unity of the disciples in John 17 is modelled on his unity with the Father. It is not the same thing.',
+              answer: 'Look at where he says it. He has just said that no one can snatch his sheep out of his hand, and then that no one can snatch them out of the Father’s hand (John 10:28-29). He claims the same power to give eternal life and to keep his people, and then says, “I and the Father are one” (John 10:30). His hearers understood him. They picked up stones “because You, who are a man, declare Yourself to be God” (John 10:33). The unity of the disciples in John 17 is modeled on his unity with the Father. It is not the same thing.',
               followUps: [
                 {
                   reply: 'He corrected them at once. He quoted the Psalm, “I have said you are gods” (John 10:34), to show that he meant no more than Scripture means when it calls men gods.',
@@ -59,7 +59,7 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus said “The Father is greater than I” (John 14:28).',
       response:
-        'Greater in position, not in nature. While on earth the Son had humbled himself as a servant (Philippians 2:7). Jesus is going back to the Father’s glory — that’s why the disciples should rejoice. A president is greater in position than a citizen, but not more human. And the same Gospel records Jesus saying “I and the Father are one” (John 10:30) and Thomas worshipping him as God (John 20:28).',
+        'Greater in position, not in nature. While on earth the Son had humbled himself as a servant (Philippians 2:7). Jesus is going back to the Father’s glory — that’s why the disciples should rejoice. A president is greater in position than a citizen, but not more human. And the same Gospel records Jesus saying “I and the Father are one” (John 10:30) and Thomas worshiping him as God (John 20:28).',
       keyPoints: ['Position vs nature.', 'Spoken during his humbled state.', 'Same Gospel affirms his deity.'],
       references: ['John 14:28', 'Philippians 2:6-7', 'John 10:30', 'John 17:5'],
     },
@@ -76,7 +76,7 @@ export const deityObjections: Topic = {
               followUps: [
                 {
                   reply: 'Two natures in one person is the formula of the Council of Chalcedon in 451. Jesus never said, “I have two natures.”',
-                  answer: 'Chalcedon supplied the vocabulary. The facts it summarised are in the New Testament. John says that the Word was God and that “The Word became flesh” (John 1:14). Paul says that Christ, existing in the form of God, took “the form of a servant” (Philippians 2:6-7), and that he is descended from David “according to the flesh” and declared to be the Son of God with power (Romans 1:3-4). The writers who record that he did not know the hour are the same writers who record that he is to be worshipped.',
+                  answer: 'Chalcedon supplied the vocabulary. The facts it summarized are in the New Testament. John says that the Word was God and that “The Word became flesh” (John 1:14). Paul says that Christ, existing in the form of God, took “the form of a servant” (Philippians 2:6-7), and that he is descended from David “according to the flesh” and declared to be the Son of God with power (Romans 1:3-4). The writers who record that he did not know the hour are the same writers who record that he is to be worshiped.',
                 },
               ],
             },
@@ -114,7 +114,7 @@ export const deityObjections: Topic = {
         },
         {
           reply: 'If he is God, his prayers were a show. God needs nothing, so what was he asking for?',
-          answer: 'They were not a show, because his humanity was not a show. Hebrews says he prayed with loud cries and tears and “learned obedience from what He suffered” (Hebrews 5:7-8). He lived the life of trust and dependence on God that we have failed to live, and he lived it for us. A Saviour who only pretended to be human could not stand in our place.',
+          answer: 'They were not a show, because his humanity was not a show. Hebrews says he prayed with loud cries and tears and “learned obedience from what He suffered” (Hebrews 5:7-8). He lived the life of trust and dependence on God that we have failed to live, and he lived it for us. A Savior who only pretended to be human could not stand in our place.',
         },
       ],
       objection: 'Jesus prayed to God. Does God pray to himself?',
@@ -217,12 +217,12 @@ export const deityObjections: Topic = {
               answer: 'Read the rest of the sentence: “there is but one Lord, Jesus Christ, through whom all things came” (1 Corinthians 8:6). Paul is restating Israel’s confession, “The LORD our God, the LORD is One” (Deuteronomy 6:4). In the Greek Old Testament, “Lord” stands for God’s own name. Paul gives “God” to the Father and “Lord” to Jesus, and says all things were made through him. He has not placed Jesus outside the one God. He has named him inside the confession.',
               followUps: [
                 {
-                  reply: 'In 1 John 5:20 “the true God” refers to the Father, who has just been called “Him who is true”. Many of your own scholars read it that way.',
-                  answer: 'Some do, which is why I did not call it the only reading. The nearest name before those words is “His Son Jesus Christ”, and John has already called Jesus “the eternal life that was with the Father” (1 John 1:2). But nothing rests on that one verse. The same writer opens his Gospel with “the Word was God” (John 1:1) and closes it with Thomas saying to Jesus, “My Lord and my God!” (John 20:28).',
+                  reply: 'In 1 John 5:20 “the true God” refers to the Father, who has just been called “Him who is true.” Many of your own scholars read it that way.',
+                  answer: 'Some do, which is why I did not call it the only reading. The nearest name before those words is “His Son Jesus Christ,” and John has already called Jesus “the eternal life that was with the Father” (1 John 1:2). But nothing rests on that one verse. The same writer opens his Gospel with “the Word was God” (John 1:1) and closes it with Thomas saying to Jesus, “My Lord and my God!” (John 20:28).',
                   followUps: [
                     {
-                      reply: 'In the Greek of John 1:1 the word God has no article when it is used of the Word. It means “a god” or “divine”, not God himself.',
-                      answer: 'The article is absent because the noun here describes what the Word is and is not the subject of the sentence, not because the meaning is weaker. The same word without the article is used of the Father several times in that chapter: “sent from God” (John 1:6), “children of God” (John 1:12), “No one has ever seen God” (John 1:18). No one translates those as “a god”. And “a god” beside God would be a second god, which John, a Jew, would never teach, and which you do not believe either. John is saying that the Word is everything God is, and yet is distinct from the Father he is with.',
+                      reply: 'In the Greek of John 1:1 the word God has no article when it is used of the Word. It means “a god” or “divine,” not God himself.',
+                      answer: 'The article is absent because the noun here describes what the Word is and is not the subject of the sentence, not because the meaning is weaker. The same word without the article is used of the Father several times in that chapter: “sent from God” (John 1:6), “children of God” (John 1:12), “No one has ever seen God” (John 1:18). No one translates those as “a god.” And “a god” beside God would be a second god, which John, a Jew, would never teach, and which you do not believe either. John is saying that the Word is everything God is, and yet is distinct from the Father he is with.',
                     },
                   ],
                 },
@@ -245,12 +245,12 @@ export const deityObjections: Topic = {
           answer: 'Hebrews answers that directly. The one God addresses as God is also said to have a God (Hebrews 1:8-9), because the Son became man without ceasing to be what he was. The same letter says God made the universe through the Son (Hebrews 1:2). Creatures do not make the universe.',
           followUps: [
             {
-              reply: 'Hebrews 1:8 is quoting Psalm 45, a wedding song for a human king. Kings and judges were called gods as a title of honour. It proves nothing.',
-              answer: 'Psalm 45 was first sung for a king of David’s line, and I grant that. But the whole argument of Hebrews 1 is that the Son is above every creature. It asks to which of the angels God ever said such things, and says, “Let all God’s angels worship Him” (Hebrews 1:6). Then it applies to the Son a psalm addressed to the Creator: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10). No title of honour makes a man the one who laid the foundations of the earth.',
+              reply: 'Hebrews 1:8 is quoting Psalm 45, a wedding song for a human king. Kings and judges were called gods as a title of honor. It proves nothing.',
+              answer: 'Psalm 45 was first sung for a king of David’s line, and I grant that. But the whole argument of Hebrews 1 is that the Son is above every creature. It asks to which of the angels God ever said such things, and says, “Let all God’s angels worship Him” (Hebrews 1:6). Then it applies to the Son a psalm addressed to the Creator: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10). No title of honor makes a man the one who laid the foundations of the earth.',
               followUps: [
                 {
                   reply: 'Even in heaven, after his ascension, Jesus still says “My God” four times in one verse (Revelation 3:12). So it was not only during his time on earth.',
-                  answer: 'Correct, and Christians say so. He did not stop being man when he ascended: there is “one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5). As man he has a God for ever. But the same book has him say, “I am the First and the Last” (Revelation 1:17), which is the LORD’s title in Isaiah 44:6, and it shows every creature giving one and the same praise “to Him who sits on the throne and to the Lamb” (Revelation 5:13). Revelation holds both truths together, as the rest of the New Testament does.',
+                  answer: 'Correct, and Christians say so. He did not stop being man when he ascended: there is “one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5). As man he has a God forever. But the same book has him say, “I am the First and the Last” (Revelation 1:17), which is the LORD’s title in Isaiah 44:6, and it shows every creature giving one and the same praise “to Him who sits on the throne and to the Lamb” (Revelation 5:13). Revelation holds both truths together, as the rest of the New Testament does.',
                 },
               ],
             },
@@ -259,8 +259,8 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus said, “I am ascending to My Father and your Father, to My God and your God” (John 20:17). God does not have a God.',
       response:
-        'As a true man, Jesus worships and prays to the Father. That is what the incarnation means. But notice that he doesn’t say “our Father” or “our God”, which many readers take to mean that his relationship to the Father is not the same as ours. Eleven verses later Thomas says to him, “My Lord and my God!” (John 20:28), and Jesus accepts it. Hebrews holds both truths together: God says to the Son, “Your throne, O God, endures forever and ever” (Hebrews 1:8), and then speaks of “God, Your God” (Hebrews 1:9).',
-      keyPoints: ['True man: he has a God.', '“My… and your…”, never “our”.', 'John 20:28 and Hebrews 1:8-9: the Son is called God.'],
+        'As a true man, Jesus worships and prays to the Father. That is what the incarnation means. But notice that he doesn’t say “our Father” or “our God,” which many readers take to mean that his relationship to the Father is not the same as ours. Eleven verses later Thomas says to him, “My Lord and my God!” (John 20:28), and Jesus accepts it. Hebrews holds both truths together: God says to the Son, “Your throne, O God, endures forever and ever” (Hebrews 1:8), and then speaks of “God, Your God” (Hebrews 1:9).',
+      keyPoints: ['True man: he has a God.', '“My… and your…,” never “our.”', 'John 20:28 and Hebrews 1:8-9: the Son is called God.'],
       references: ['John 20:17', 'John 20:28', 'Hebrews 1:8-9'],
     },
     {
@@ -285,7 +285,7 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus said, “I can do nothing by Myself” (John 5:30). God can do anything.',
       response:
-        'Read the whole passage. It begins with his opponents wanting to kill him because he was “making Himself equal with God” (John 5:18). Jesus then says the Son does whatever the Father does (John 5:19), gives life to whom he wishes (John 5:21), has been given all judgment (John 5:22), and is to be honoured by all “just as they honor the Father” (John 5:23). “I can do nothing by Myself” means the Son never acts apart from the Father. That is perfect unity, not weakness.',
+        'Read the whole passage. It begins with his opponents wanting to kill him because he was “making Himself equal with God” (John 5:18). Jesus then says the Son does whatever the Father does (John 5:19), gives life to whom he wishes (John 5:21), has been given all judgment (John 5:22), and is to be honored by all “just as they honor the Father” (John 5:23). “I can do nothing by Myself” means the Son never acts apart from the Father. That is perfect unity, not weakness.',
       keyPoints: ['Context starts at John 5:18: equal with God.', 'The Son does all the Father does.', 'Unity of action, not inability.'],
       references: ['John 5:18-23', 'John 5:30'],
     },
@@ -303,12 +303,12 @@ export const deityObjections: Topic = {
           ],
         },
         {
-          reply: 'Those are other people’s words about him. Show me one place where Jesus himself says “I am God” or “Worship me”.',
-          answer: 'He said it as a Jew would say it, and his hearers understood. He said, “before Abraham was born, I am!” (John 8:58), and they picked up stones. Asked by the high priest whether he was the Son of the Blessed One, he answered “I am” and added that they would see him seated at God’s right hand, and the court condemned him for blasphemy (Mark 14:61-64). He accepted worship (Matthew 14:33; 28:17; John 9:38). Risen, he says, “I am the First and the Last” (Revelation 1:17), which is the LORD’s own title (Isaiah 44:6). And you do not demand one exact sentence of your own book: the Quran never says “pray five times a day”.',
+          reply: 'Those are other people’s words about him. Show me one place where Jesus himself says “I am God” or “Worship me.”',
+          answer: 'He said it as a Jew would say it, and his hearers understood. He said, “before Abraham was born, I am!” (John 8:58), and they picked up stones. Asked by the high priest whether he was the Son of the Blessed One, he answered “I am” and added that they would see him seated at God’s right hand, and the court condemned him for blasphemy (Mark 14:61-64). He accepted worship (Matthew 14:33; 28:17; John 9:38). Risen, he says, “I am the First and the Last” (Revelation 1:17), which is the LORD’s own title (Isaiah 44:6). And you do not demand one exact sentence of your own book: the Quran never says “pray five times a day.”',
           followUps: [
             {
               reply: '“Before Abraham was born, I am” only means that he existed in God’s plan before Abraham, as God knew Jeremiah before he was born (Jeremiah 1:5).',
-              answer: 'Nobody is stoned for saying that God knew him in advance. The crowd reached for stones (John 8:59) because they heard what he was claiming. He did not say “I was” but “I am”, which is how God speaks of himself: “I AM WHO I AM” (Exodus 3:14), and “so that you may consider and believe Me and understand that I am He” (Isaiah 43:10). He had just told them, “unless you believe that I am He, you will die in your sins” (John 8:24). No prophet makes salvation depend on believing that about himself.',
+              answer: 'Nobody is stoned for saying that God knew him in advance. The crowd reached for stones (John 8:59) because they heard what he was claiming. He did not say “I was” but “I am,” which is how God speaks of himself: “I AM WHO I AM” (Exodus 3:14), and “so that you may consider and believe Me and understand that I am He” (Isaiah 43:10). He had just told them, “unless you believe that I am He, you will die in your sins” (John 8:24). No prophet makes salvation depend on believing that about himself.',
               followUps: [
                 {
                   reply: 'The Greek word translated worship only means to bow. People bowed to kings and elders. That is respect, not worship.',
@@ -321,7 +321,7 @@ export const deityObjections: Topic = {
       ],
       objection: 'Peter called Jesus “a man certified by God” and God’s “servant” (Acts 2:22; 3:13). The first Christians didn’t think he was God.',
       response:
-        'Christians affirm that Jesus is truly man, and the Servant foretold by Isaiah. But read on. In those same sermons Peter calls him “the Author of life” (Acts 3:15) and says God has made him “both Lord and Christ” (Acts 2:36); later he calls him “Lord of all” (Acts 10:36). He applies to Jesus the promise that everyone who calls on the name of the Lord will be saved (Acts 2:21), then tells the crowd to be baptised in the name of Jesus (Acts 2:38). True man and true God.',
+        'Christians affirm that Jesus is truly man, and the Servant foretold by Isaiah. But read on. In those same sermons Peter calls him “the Author of life” (Acts 3:15) and says God has made him “both Lord and Christ” (Acts 2:36); later he calls him “Lord of all” (Acts 10:36). He applies to Jesus the promise that everyone who calls on the name of the Lord will be saved (Acts 2:21), then tells the crowd to be baptized in the name of Jesus (Acts 2:38). True man and true God.',
       keyPoints: ['Truly man: Christians agree.', 'Peter’s own preaching: Author of life, Lord of all.', 'Calling on the LORD’s name applied to Jesus.'],
       references: ['Acts 2:22', 'Acts 3:13-15', 'Acts 10:36', 'Acts 2:36', 'Acts 2:21', 'Acts 2:38'],
     },
@@ -330,7 +330,7 @@ export const deityObjections: Topic = {
       followUps: [
         {
           reply: 'Muslims pray the way the prophets prayed. Christians do not.',
-          answer: 'Scripture shows people praying standing, kneeling and lying face down. Asked which place was right for worship, Jesus answered that true worshippers worship the Father in spirit and in truth (John 4:23-24). The same applies to posture.',
+          answer: 'Scripture shows people praying standing, kneeling and lying face down. Asked which place was right for worship, Jesus answered that true worshipers worship the Father in spirit and in truth (John 4:23-24). The same applies to posture.',
           followUps: [
             {
               reply: 'Jesus said he sought not his own will but the will of the one who sent him (John 5:30). Submitting your will to God is what the word Muslim means. So Jesus was a Muslim.',
@@ -347,8 +347,8 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus prayed like a Muslim: he fell on his face before God (Matthew 26:39). He was a Muslim.',
       response:
-        'Falling face down before God runs through the Hebrew Scriptures, long before Islam: Abraham, Moses and Joshua all did it (Genesis 17:3; Numbers 16:22; Joshua 5:14). A posture does not make someone a Muslim. Listen instead to what Jesus prayed. He called God “My Father”, which Islam rejects, saying God “neither begets nor is born” (Quran 112:3). And he prayed about the cup he was about to drink, his death on the cross, which Islam says never happened (Quran 4:157).',
-      keyPoints: ['Falling face down before God is in the Hebrew Scriptures, centuries before Islam.', 'Jesus prayed to God as “My Father”.', 'His prayer was about the death Islam denies.'],
+        'Falling face down before God runs through the Hebrew Scriptures, long before Islam: Abraham, Moses and Joshua all did it (Genesis 17:3; Numbers 16:22; Joshua 5:14). A posture does not make someone a Muslim. Listen instead to what Jesus prayed. He called God “My Father,” which Islam rejects, saying God “neither begets nor is born” (Quran 112:3). And he prayed about the cup he was about to drink, his death on the cross, which Islam says never happened (Quran 4:157).',
+      keyPoints: ['Falling face down before God is in the Hebrew Scriptures, centuries before Islam.', 'Jesus prayed to God as “My Father.”', 'His prayer was about the death Islam denies.'],
       references: ['Matthew 26:39', 'Genesis 17:3', 'Numbers 16:22', 'Joshua 5:14', 'Quran 112:3', 'Quran 4:157'],
     },
   ],
@@ -396,7 +396,7 @@ export const deityObjections: Topic = {
         'A difference in nature between Son and Father',
         'A difference in position during his humbled state',
         'A difference in knowledge between the Son and the Father',
-        'A difference in power that lasts for ever',
+        'A difference in power that lasts forever',
       ],
       answer: 1,
       explanation: 'Equal in nature, different in role.',
@@ -447,7 +447,7 @@ export const deityObjections: Topic = {
         'They tried to take him by force to make him king',
       ],
       answer: 1,
-      explanation: 'They said it was “because You, who are a man, declare Yourself to be God” (John 10:33). They did not hear “one in purpose”.',
+      explanation: 'They said it was “because You, who are a man, declare Yourself to be God” (John 10:33). They did not hear “one in purpose.”',
     },
     {
       id: 'do-q10',
@@ -523,10 +523,10 @@ export const deityObjections: Topic = {
     },
     {
       id: 'do-q16',
-      question: 'In John 20:17 Jesus speaks of “My Father and your Father”, “My God and your God”. What is significant about that wording?',
+      question: 'In John 20:17 Jesus speaks of “My Father and your Father,” “My God and your God.” What is significant about that wording?',
       options: [
-        'He never says “our”, which many readers take as a sign of a unique relation',
-        'He says “our Father”, putting himself on a level with them',
+        'He never says “our,” which many readers take as a sign of a unique relation',
+        'He says “our Father,” putting himself on a level with them',
         'He denies that God is his Father in any special or unique sense at all',
         'He says the disciples share his own relation to the Father in every way',
       ],
@@ -619,7 +619,7 @@ export const deityObjections: Topic = {
     },
     {
       id: 'do-q24',
-      question: 'Which verse records Jesus saying that all should honour the Son just as they honour the Father?',
+      question: 'Which verse records Jesus saying that all should honor the Son just as they honor the Father?',
       options: [
         'John 5:30',
         'John 5:23',
@@ -627,7 +627,7 @@ export const deityObjections: Topic = {
         'John 17:3',
       ],
       answer: 1,
-      explanation: 'He said all should honour the Son just as they honour the Father (John 5:23).',
+      explanation: 'He said all should honor the Son just as they honor the Father (John 5:23).',
     },
     {
       id: 'do-q25',
@@ -643,7 +643,7 @@ export const deityObjections: Topic = {
     },
     {
       id: 'do-q26',
-      question: 'Which passage shows all heaven worshipping the risen Jesus together with the Father?',
+      question: 'Which passage shows all heaven worshiping the risen Jesus together with the Father?',
       options: [
         'Revelation 1:17',
         'Isaiah 44:6',
@@ -663,7 +663,7 @@ export const deityObjections: Topic = {
         'It is hostile, and so it should simply be left unanswered',
       ],
       answer: 0,
-      explanation: 'The Quran nowhere says “pray five times a day”, yet Muslims rightly hold it from their sources as a whole.',
+      explanation: 'The Quran nowhere says “pray five times a day,” yet Muslims rightly hold it from their sources as a whole.',
     },
     {
       id: 'do-q28',
@@ -759,7 +759,7 @@ export const deityObjections: Topic = {
         'Declared that Jesus was a prophet, not God',
       ],
       answer: 1,
-      explanation: 'Chalcedon supplied the vocabulary. The facts it summarised are in the New Testament (John 1:14; Philippians 2:6-7; Romans 1:3-4).',
+      explanation: 'Chalcedon supplied the vocabulary. The facts it summarized are in the New Testament (John 1:14; Philippians 2:6-7; Romans 1:3-4).',
     },
     {
       id: 'do-q36',
@@ -831,7 +831,7 @@ export const deityObjections: Topic = {
         'Because his humanity was not a show',
       ],
       answer: 3,
-      explanation: 'He prayed with loud cries and tears (Hebrews 5:7-8). A Saviour who only pretended to be human could not stand in our place.',
+      explanation: 'He prayed with loud cries and tears (Hebrews 5:7-8). A Savior who only pretended to be human could not stand in our place.',
     },
     {
       id: 'do-q42',
@@ -951,7 +951,7 @@ export const deityObjections: Topic = {
         'A teacher from God',
       ],
       answer: 1,
-      explanation: 'A prophet for Jews only would not have stayed with Samaritans who called him “the Savior of the world”.',
+      explanation: 'A prophet for Jews only would not have stayed with Samaritans who called him “the Savior of the world.”',
     },
     {
       id: 'do-q52',
@@ -987,7 +987,7 @@ export const deityObjections: Topic = {
         'Because later scribes removed the article from the original Greek',
       ],
       answer: 0,
-      explanation: 'The same word without the article is used of the Father in John 1:6, 12 and 18, and no one translates those as “a god”.',
+      explanation: 'The same word without the article is used of the Father in John 1:6, 12 and 18, and no one translates those as “a god.”',
     },
     {
       id: 'do-q55',
@@ -1011,7 +1011,7 @@ export const deityObjections: Topic = {
         '“God is not a man, that He should lie”',
       ],
       answer: 2,
-      explanation: 'Hebrews applies to the Son a psalm addressed to the Creator (Hebrews 1:10). No title of honour makes a man the one who laid the earth’s foundations.',
+      explanation: 'Hebrews applies to the Son a psalm addressed to the Creator (Hebrews 1:10). No title of honor makes a man the one who laid the earth’s foundations.',
     },
     {
       id: 'do-q57',
@@ -1020,10 +1020,10 @@ export const deityObjections: Topic = {
         'That he stopped being man when he ascended',
         'That in heaven he says only “My Father”',
         'That Revelation 3:12 was added later',
-        'Correct: as man he has a God for ever',
+        'Correct: as man he has a God forever',
       ],
       answer: 3,
-      explanation: 'He did not stop being man when he ascended (1 Timothy 2:5). Yet Revelation also calls him “the First and the Last”.',
+      explanation: 'He did not stop being man when he ascended (1 Timothy 2:5). Yet Revelation also calls him “the First and the Last.”',
     },
     {
       id: 'do-q58',
@@ -1056,7 +1056,7 @@ export const deityObjections: Topic = {
         'To know the day and hour',
         'To learn obedience by suffering',
         'To have life in himself',
-        'To be honoured above the Father',
+        'To be honored above the Father',
       ],
       answer: 2,
       explanation: 'The Father has granted the Son to have life in himself, just as the Father has. No creature has life in himself.',
@@ -1095,7 +1095,7 @@ export const deityObjections: Topic = {
         'Say Jesus meant he was Abraham come back to life',
       ],
       answer: 2,
-      explanation: 'The crowd reached for stones because they heard what he claimed. He said “I am”, which is how God speaks of himself (Exodus 3:14).',
+      explanation: 'The crowd reached for stones because they heard what he claimed. He said “I am,” which is how God speaks of himself (Exodus 3:14).',
     },
     {
       id: 'do-q64',

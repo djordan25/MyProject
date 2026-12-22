@@ -147,10 +147,10 @@ export const jesusOnlyWay: Topic = {
           followUps: [
             {
               reply: 'Nobody would choose hell. If people could see clearly what they were choosing, every one of them would choose God. So either God has not made it clear, or the choice is not really free.',
-              answer: 'People choose what ruins them all the time: a grudge over a marriage, pride over an apology. And the choice is not between pleasure and pain. It is whether I will have God as God, admit that I need forgiving, and let him rule my life, and plenty of people say frankly that they do not want that. In Jesus’ story the rich man in torment never asks to be with God; he is still trying to send Lazarus on errands (Luke 16:24). C. S. Lewis wrote that “the doors of hell are locked on the inside”.',
+              answer: 'People choose what ruins them all the time: a grudge over a marriage, pride over an apology. And the choice is not between pleasure and pain. It is whether I will have God as God, admit that I need forgiving, and let him rule my life, and plenty of people say frankly that they do not want that. In Jesus’ story the rich man in torment never asks to be with God; he is still trying to send Lazarus on errands (Luke 16:24). C. S. Lewis wrote that “the doors of hell are locked on the inside.”',
               followUps: [
                 {
-                  reply: 'Then a God who is all-loving and all-powerful would keep working until everyone came round. Some Christians believe exactly that.',
+                  reply: 'Then a God who is all-loving and all-powerful would keep working until everyone came around. Some Christians believe exactly that.',
                   answer: 'Some have taught so, from Origen in the third century to David Bentley Hart in ours, and I understand the hope. But I have to go by what Jesus said, and he spoke of a final separation, using the same word for both sides: “eternal punishment” and “eternal life” (Matthew 25:46). Love that overrides every refusal in the end is no longer asking. And I have no right to promise you a later chance that he never promised. What Scripture says is, “now is the day of salvation” (2 Corinthians 6:2).',
                 },
               ],
@@ -159,7 +159,7 @@ export const jesusOnlyWay: Topic = {
         },
         {
           reply: 'Why can God not simply forgive? I forgive people without demanding that somebody die first.',
-          answer: 'When you forgive, you bear the cost yourself: if I break your window and you forgive me, you pay for the window. The cross is God bearing that cost: “God was reconciling the world to Himself in Christ, not counting men’s trespasses against them” (2 Corinthians 5:19). He is also the judge of the world, and a judge who waves away what was done to the victims is unjust. At the cross he does both. He is “just”, and he is able “to justify the one who has faith in Jesus” (Romans 3:25-26).',
+          answer: 'When you forgive, you bear the cost yourself: if I break your window and you forgive me, you pay for the window. The cross is God bearing that cost: “God was reconciling the world to Himself in Christ, not counting men’s trespasses against them” (2 Corinthians 5:19). He is also the judge of the world, and a judge who waves away what was done to the victims is unjust. At the cross he does both. He is “just,” and he is able “to justify the one who has faith in Jesus” (Romans 3:25-26).',
           followUps: [
             {
               reply: 'Punishing an innocent man in place of the guilty is unjust in itself. No court would allow it.',
@@ -183,7 +183,7 @@ export const jesusOnlyWay: Topic = {
           followUps: [
             {
               reply: 'Then the standard is unreasonable. Nobody is perfect. A fair God would not demand perfection from creatures he made imperfect. He would set a pass mark.',
-              answer: 'Where would he set it, and how would you ever know you had reached it? A pass mark gives nobody any peace, and it favours people who had an easy start. The standard is God’s own goodness because the destination is life with him, and heaven with our selfishness still in it would not be heaven. So he does not lower the standard; he meets it for us: “God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God” (2 Corinthians 5:21). That is better than a pass mark, because it is free.',
+              answer: 'Where would he set it, and how would you ever know you had reached it? A pass mark gives nobody any peace, and it favors people who had an easy start. The standard is God’s own goodness because the destination is life with him, and heaven with our selfishness still in it would not be heaven. So he does not lower the standard; he meets it for us: “God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God” (2 Corinthians 5:21). That is better than a pass mark, because it is free.',
               followUps: [
                 {
                   reply: 'Then it is too easy. A murderer says sorry on his deathbed and is let in, while a decent unbeliever is shut out. That is not justice.',
@@ -380,7 +380,7 @@ export const jesusOnlyWay: Topic = {
       id: 'ow-q16',
       question: 'By what standard does the Bible measure the person who says, “I am a good person”?',
       options: [
-        'The average behaviour of other people',
+        'The average behavior of other people',
         'The laws of their country',
         'Their own conscience alone',
         'God’s own goodness',
@@ -513,7 +513,7 @@ export const jesusOnlyWay: Topic = {
       question: 'What does the lesson say no other religion even claims?',
       options: [
         'That God is just and will judge the world',
-        'That people should love God and do good to their neighbours',
+        'That people should love God and do good to their neighbors',
         'That there is a life of some kind after death',
         'That God became man and bore the sins of the world',
       ],
@@ -944,7 +944,7 @@ export const jesusOnlyWay: Topic = {
       id: 'ow-q63',
       question: 'Someone says, “I don’t feel guilty.” Which reply follows the lesson?',
       options: [
-        'Then you have no sin, and so you need no Saviour at all',
+        'Then you have no sin, and so you need no Savior at all',
         'Feelings are a poor guide; try your own standards',
         'Guilt feelings are the best measure of sin',
         'Compare yourself with worse people first',
@@ -956,10 +956,10 @@ export const jesusOnlyWay: Topic = {
       id: 'ow-q64',
       question: 'Which commandment does the lesson point to as where the trouble starts?',
       options: [
-        'Not to steal from your neighbour',
+        'Not to steal from your neighbor',
         'To keep the Sabbath day holy',
         'To love God with all your heart',
-        'To honour your father and mother',
+        'To honor your father and mother',
       ],
       answer: 2,
       explanation: 'The first commandment is to love God with all your heart (Matthew 22:37). Living on his gifts and giving him no thought is where the trouble starts.',

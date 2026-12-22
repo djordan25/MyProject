@@ -24,9 +24,9 @@ export const outsideWriters: Topic = {
       heading: 'The earliest witnesses',
       keyLine: 'Several outside writers of the seventh century describe Muhammad, and the first who clearly names him was writing about 640.',
       body: [
-        'The Teaching of Jacob (in Latin, Doctrina Jacobi) is a Greek Christian tract set in Carthage in the year 634 and, on the usual dating, written within a few years of it. It quotes a letter from a Jew in Palestine named Abraham, who reports that “a prophet has appeared, coming with the Saracens”. Abraham asks an old man learned in the Scriptures what he makes of this prophet, and the old man answers: “He is false, for the prophets do not come armed with a sword.” Abraham then makes his own enquiries and hears that there is no truth to be found in the so-called prophet, only the shedding of blood, and that he claims to hold “the keys of paradise”. The tract does not give the prophet’s name.',
-        'The first writer who clearly names him is a Syriac chronicler known as Thomas the Presbyter, writing about 640. He records that on Friday 4 February 634 “there was a battle between the Romans and the Arabs of Muhammad” in Palestine, twelve miles east of Gaza, and that some four thousand villagers were killed. A damaged note on the flyleaf of a Syriac Gospel book, probably written about 637, seems to name him earlier still, in connection with the fighting in Syria.',
-        'The fullest early account is in an Armenian history written in the 660s and attributed to a bishop named Sebeos. It says that a man of the sons of Ishmael “whose name was Mahmet, a merchant” appeared to the Arabs as a preacher and taught them to recognise the God of Abraham, because he was well informed in the history of Moses. He gave them laws: not to eat carrion, not to drink wine, not to speak falsely and not to commit fornication. And he told them that God had promised the land to Abraham and his descendants, so that they, as Abraham’s children, should go and take it.',
+        'The Teaching of Jacob (in Latin, Doctrina Jacobi) is a Greek Christian tract set in Carthage in the year 634 and, on the usual dating, written within a few years of it. It quotes a letter from a Jew in Palestine named Abraham, who reports that “a prophet has appeared, coming with the Saracens.” Abraham asks an old man learned in the Scriptures what he makes of this prophet, and the old man answers: “He is false, for the prophets do not come armed with a sword.” Abraham then makes his own inquiries and hears that there is no truth to be found in the so-called prophet, only the shedding of blood, and that he claims to hold “the keys of paradise.” The tract does not give the prophet’s name.',
+        'The first writer who clearly names him is a Syriac chronicler known as Thomas the Presbyter, writing about 640. He records that on Friday, February 4, 634, “there was a battle between the Romans and the Arabs of Muhammad” in Palestine, twelve miles east of Gaza, and that some four thousand villagers were killed. A damaged note on the flyleaf of a Syriac Gospel book, probably written about 637, seems to name him earlier still, in connection with the fighting in Syria.',
+        'The fullest early account is in an Armenian history written in the 660s and attributed to a bishop named Sebeos. It says that a man of the sons of Ishmael “whose name was Mahmet, a merchant” appeared to the Arabs as a preacher and taught them to recognize the God of Abraham, because he was well informed in the history of Moses. He gave them laws: not to eat carrion, not to drink wine, not to speak falsely and not to commit fornication. And he told them that God had promised the land to Abraham and his descendants, so that they, as Abraham’s children, should go and take it.',
         'Two writers from further east, in Mesopotamia and Persia, complete the early picture. A Syriac chronicle from Khuzistan, written about 660, calls Muhammad the leader of the sons of Ishmael and mentions a sanctuary in the desert that the Arabs connected with Abraham. And the monk John bar Penkaye, writing about 687, calls Muhammad the Arabs’ “guide” and says they kept to his tradition so strictly that they put to death anyone who openly broke his laws.',
       ],
     },
@@ -34,7 +34,7 @@ export const outsideWriters: Topic = {
       heading: 'What they confirm',
       keyLine: 'Outside writers confirm the outline of the Muslim account, so we cannot say that Muhammad is a legend.',
       body: [
-        'Put together, these writers give us a man named Muhammad, an Arab and a merchant, who preached the God of Abraham, gave his people laws, was held to be a prophet, and stood at the head of the movement that conquered the Near East. That is the outline of the Muslim account, and it comes from people who had no wish to do Islam a favour.',
+        'Put together, these writers give us a man named Muhammad, an Arab and a merchant, who preached the God of Abraham, gave his people laws, was held to be a prophet, and stood at the head of the movement that conquered the Near East. That is the outline of the Muslim account, and it comes from people who had no wish to do Islam a favor.',
         'This is the same reasoning we applied to Tacitus and Josephus on Jesus, and honesty requires us to apply it here. Muhammad is named by an outside writer within about ten years of his death. That is sooner than any writer outside the church names Jesus. Whatever else we say, we cannot say that Muhammad is a legend.',
       ],
     },
@@ -44,7 +44,7 @@ export const outsideWriters: Topic = {
       body: [
         'On some points the earliest witnesses do not match the story as Muslims tell it. The best known concerns the end of Muhammad’s life. Muslim tradition says that he died in Medina in 632, before the armies entered Palestine. The Teaching of Jacob speaks of the prophet as coming with the Saracens when they invaded in 634. The historian Stephen Shoemaker has collected eleven sources from the seventh and eighth centuries that seem to place Muhammad at the head of the Arabs when the conquest of Palestine began. Other historians answer that these writers were far from the events and were speaking loosely of the Arabs as Muhammad’s people, and most keep the traditional date.',
         'The message also sounds different. In Sebeos the preaching is about the land promised to Abraham, and Jewish refugees join the Arabs in claiming it. In the Teaching of Jacob the prophet is announcing the coming of the Messiah. Neither is how the later tradition sums up his message, though both have points of contact with the Quran.',
-        'Then there is what these writers do not mention. None of the writers quoted above reports a miracle. They do not call the conquerors Muslims: they call them Saracens, Ishmaelites, Hagarenes, or “emigrants”, a word taken from the Arabic muhajirun. And for decades none of them speaks of a Muslim holy book. The first clear references to the Quran by outside writers come from the early eighth century.',
+        'Then there is what these writers do not mention. None of the writers quoted above reports a miracle. They do not call the conquerors Muslims: they call them Saracens, Ishmaelites, Hagarenes, or “emigrants,” a word taken from the Arabic muhajirun. And for decades none of them speaks of a Muslim holy book. The first clear references to the Quran by outside writers come from the early eighth century.',
         'None of this overturns the Muslim account. Arguments from what a writer leaves out are weak, and these writers knew little about the religion of their new rulers. What it shows is that the traditional account was not the only one in circulation, and that the earliest witnesses do not simply repeat it.',
       ],
     },
@@ -55,7 +55,7 @@ export const outsideWriters: Topic = {
         'The Quran is early, as the lesson on its manuscripts explained. But it says very little about Muhammad’s life. It uses the name Muhammad only four times (Quran 3:144; 33:40; 47:2; 48:29), and it gives almost no names, dates or places for the events it alludes to. On its own it could not tell us where he was born, whom he married or how he died.',
         'Those things come from the biography (sira) and the hadith. The earliest biography that survives is by Ibn Ishaq, who died in 767 and wrote for the Abbasid court in Iraq. His own book is lost. We have it in the edition of Ibn Hisham, who died about 833 and who says in his preface that he left out, among other things, matters that are disgraceful to discuss and reports that would distress certain people. The great hadith collections were made later still, in the ninth century.',
         'The tradition is not empty before that. The document called the Constitution of Medina, an agreement between Muhammad and the clans of Medina, is accepted as genuine by nearly all historians. And some scholars argue that a body of reports can be traced to Urwa ibn al-Zubayr, a nephew of Muhammad’s wife Aisha, who died about 712. Others doubt that it can be traced so far. But for the great mass of detail, the books we have begin four or five generations after his death.',
-        'Patricia Crone, who was among the most sceptical historians of early Islam, summed it up in 2006. The evidence that a prophet was active among the Arabs in the early seventh century is “exceptionally good”, she wrote, and we can be “reasonably sure” that the Quran is a collection of his utterances. Everything else about him is “more uncertain”, though she added that a fair amount can still be said with reasonable assurance. Crone herself thought that we probably know more about Muhammad than about Jesus. The comparison drawn here is a narrower one, and it is not hers: how soon each life was written down. Paul’s letters were written within about thirty years of the crucifixion by a man who knew Jesus’ brother and his leading disciples (Galatians 1:18-19), and the Gospels within about forty to seventy years, when some who had seen Jesus could still have been alive.',
+        'Patricia Crone, who was among the most skeptical historians of early Islam, summed it up in 2006. The evidence that a prophet was active among the Arabs in the early seventh century is “exceptionally good,” she wrote, and we can be “reasonably sure” that the Quran is a collection of his utterances. Everything else about him is “more uncertain,” though she added that a fair amount can still be said with reasonable assurance. Crone herself thought that we probably know more about Muhammad than about Jesus. The comparison drawn here is a narrower one, and it is not hers: how soon each life was written down. Paul’s letters were written within about thirty years of the crucifixion by a man who knew Jesus’ brother and his leading disciples (Galatians 1:18-19), and the Gospels within about forty to seventy years, when some who had seen Jesus could still have been alive.',
       ],
       references: ['Quran 3:144', 'Galatians 1:18-19'],
     },
@@ -65,7 +65,7 @@ export const outsideWriters: Topic = {
       body: [
         'Since the 1970s a line of Western scholars has challenged the traditional story much more radically. John Wansbrough argued that the Quran took its final form about two centuries after Muhammad. Patricia Crone and Michael Cook, in a book called Hagarism (1977), tried to write the history of Islam’s origins from the outside sources alone. Later writers went further and proposed that Muhammad was not a historical person at all. You will meet that claim in popular books and videos.',
         'Do not use it. Outside writers name Muhammad within a decade of his death. Leaves of the Quran have been dated by radiocarbon to the seventh century, which rules out a text that only reached its final form two hundred years later. The Constitution of Medina, which nearly all historians accept as genuine, names him. And the authors of Hagarism both later gave up parts of its reconstruction. Among historians of every faith and none, the view that Muhammad never lived is held by very few.',
-        'A Christian who argues that Muhammad never existed is making the same mistake as the sceptic who argues that Jesus never existed, and he deserves the same answer.',
+        'A Christian who argues that Muhammad never existed is making the same mistake as the skeptic who argues that Jesus never existed, and he deserves the same answer.',
       ],
     },
     {
@@ -86,7 +86,7 @@ export const outsideWriters: Topic = {
       id: 'iw-1',
       objection: 'Christian and Jewish writers of his own century mention Muhammad. Even your own sources confirm him.',
       response:
-        'They do, and I’m glad to grant it. A Syriac chronicle written about 640 speaks of “the Arabs of Muhammad”, and an Armenian history from the 660s knows him as a merchant who preached the God of Abraham and gave his people laws. He lived, he led the movement that conquered the Near East, and his followers took him for a prophet. Anyone who tells you otherwise is not reading the evidence. But notice what kind of fact that is. Tacitus confirms that Jesus was executed under Pilate, and I would never say that Tacitus proves the resurrection. In the same way these writers confirm that Muhammad lived and preached. They cannot tell us whether God sent him. For that we have to look at what he taught and set it beside what God had already said.',
+        'They do, and I’m glad to grant it. A Syriac chronicle written about 640 speaks of “the Arabs of Muhammad,” and an Armenian history from the 660s knows him as a merchant who preached the God of Abraham and gave his people laws. He lived, he led the movement that conquered the Near East, and his followers took him for a prophet. Anyone who tells you otherwise is not reading the evidence. But notice what kind of fact that is. Tacitus confirms that Jesus was executed under Pilate, and I would never say that Tacitus proves the resurrection. In the same way these writers confirm that Muhammad lived and preached. They cannot tell us whether God sent him. For that we have to look at what he taught and set it beside what God had already said.',
       keyPoints: [
         'Grant it: outside writers name Muhammad within about ten years of his death.',
         'An outside witness can confirm events. It cannot confirm that a message is from God.',
@@ -98,8 +98,8 @@ export const outsideWriters: Topic = {
           answer: 'Sebeos does say that, and as far as it goes it is to Muhammad’s credit. But turning people from idols to one God is not the test the Bible gives. Paul writes, “even if we or an angel from heaven should preach a gospel contrary to the one we preached to you, let him be under a curse” (Galatians 1:8). The Quran denies that Jesus is the Son of God and denies that he died on the cross (Quran 4:157; 4:171). A message can call people to one God and still be wrong about his Son.',
           followUps: [
             {
-              reply: 'Sebeos says he appeared “as if by God’s command”. A Christian bishop saw the hand of God in it.',
-              answer: 'He did see the hand of God in it, and so did many Christian writers of that century. They thought God had raised up the Arabs to punish the Christian empire for its sins, as he once raised up Assyria against Israel. That is a judgement about who rules history. It is not a judgement that Muhammad’s teaching was true, and Sebeos never became a Muslim. Read the writers themselves and you will find them grieving over the conquests, not welcoming a new revelation.',
+              reply: 'Sebeos says he appeared “as if by God’s command.” A Christian bishop saw the hand of God in it.',
+              answer: 'He did see the hand of God in it, and so did many Christian writers of that century. They thought God had raised up the Arabs to punish the Christian empire for its sins, as he once raised up Assyria against Israel. That is a judgment about who rules history. It is not a judgment that Muhammad’s teaching was true, and Sebeos never became a Muslim. Read the writers themselves and you will find them grieving over the conquests, not welcoming a new revelation.',
             },
           ],
         },
@@ -107,7 +107,7 @@ export const outsideWriters: Topic = {
     },
     {
       id: 'iw-2',
-      objection: 'The first Christians who met the Muslims praised them. A patriarch wrote that they honoured the churches, and a monk said God had given them the victory.',
+      objection: 'The first Christians who met the Muslims praised them. A patriarch wrote that they honored the churches, and a monk said God had given them the victory.',
       response:
         'Both are true, and I am happy to say so. Isho‘yahb III, who led the Church of the East in Iraq, wrote in the 650s that the Arabs did not attack Christianity and gave help to churches and monasteries. John bar Penkaye, a monk writing about 687, said that they asked only for tribute and let each man keep whatever faith he wished. The early conquerors often treated Christians better than later legend suggests. But read on in John. He thought God had sent the Arabs to punish Christians for their sins and their heresies. He did not think their teaching was true. The Bible has the same pattern. God calls Assyria “the rod of My anger” and then judges Assyria for its pride (Isaiah 10:5, 12). Victory shows that God rules history. It does not show that the victor speaks for him.',
       keyPoints: [
@@ -136,7 +136,7 @@ export const outsideWriters: Topic = {
       followUps: [
         {
           reply: 'But his name is on no coin and no inscription until the 680s. That is fifty years of silence.',
-          answer: 'It is, and the lesson on archaeology looks at it. But silence in one kind of evidence is a weak argument when another kind speaks. The outside writers name him by about 640. What the silence may show is something smaller: that the first Arab rulers did not put their religion on public display in the way later caliphs did. That is worth knowing, and it is a long way from “he never lived”.',
+          answer: 'It is, and the lesson on archaeology looks at it. But silence in one kind of evidence is a weak argument when another kind speaks. The outside writers name him by about 640. What the silence may show is something smaller: that the first Arab rulers did not put their religion on public display in the way later caliphs did. That is worth knowing, and it is a long way from “he never lived.”',
           followUps: [
             {
               reply: 'Serious scholars at great universities have argued that Islam began as something quite different from what Muslims say.',
@@ -173,7 +173,7 @@ export const outsideWriters: Topic = {
       id: 'iw-5',
       objection: 'These outside writers were enemies of Islam, far from Arabia, and they got things wrong. Why trust them over Muslims who knew the Prophet?',
       response:
-        'You are right to weigh that. They were hostile, they were far away, and one of them is a tract written to convert Jews. I don’t trust them over Muslim sources as a rule. I treat them as a historian treats any witness: an early date counts in their favour, and distance and bias count against them. Where they agree with the Muslim account, as they do on his name, his preaching of Abraham’s God and his laws, the agreement is strong evidence, because the outsiders wrote it down generations before the Muslim biographies were composed. Where they differ, we cannot assume the later account is right just because it is fuller. And remember that no account written by a Muslim who knew him survives either. What we have are reports set down generations afterwards.',
+        'You are right to weigh that. They were hostile, they were far away, and one of them is a tract written to convert Jews. I don’t trust them over Muslim sources as a rule. I treat them as a historian treats any witness: an early date counts in their favor, and distance and bias count against them. Where they agree with the Muslim account, as they do on his name, his preaching of Abraham’s God and his laws, the agreement is strong evidence, because the outsiders wrote it down generations before the Muslim biographies were composed. Where they differ, we cannot assume the later account is right just because it is fuller. And remember that no account written by a Muslim who knew him survives either. What we have are reports set down generations afterward.',
       keyPoints: [
         'Weigh every witness the same way: early date for, distance and bias against.',
         'Where hostile outsiders and Muslim tradition agree, the point is secure.',
@@ -182,15 +182,15 @@ export const outsideWriters: Topic = {
       followUps: [
         {
           reply: 'They say he was alive at the conquest of Palestine. Everyone knows he died in Medina two years earlier. That shows how little they knew.',
-          answer: 'It may. Most historians think these writers simply spoke of the Arabs as Muhammad’s people without knowing that he had died. Others, such as Stephen Shoemaker, think the earliest memory did have him leading the armies towards the Holy Land, and that the tradition placed his death earlier when it was written up. I don’t know which is right, and I would not build anything on it. My point is modest. The oldest witnesses we have do not simply repeat the later story, so the later story has to be argued for and cannot just be assumed.',
+          answer: 'It may. Most historians think these writers simply spoke of the Arabs as Muhammad’s people without knowing that he had died. Others, such as Stephen Shoemaker, think the earliest memory did have him leading the armies toward the Holy Land, and that the tradition placed his death earlier when it was written up. I don’t know which is right, and I would not build anything on it. My point is modest. The oldest witnesses we have do not simply repeat the later story, so the later story has to be argued for and cannot just be assumed.',
         },
       ],
     },
     {
       id: 'iw-6',
-      objection: 'Christians of his own day recognised him. The monk Bahira saw the mark of prophethood on him as a boy, and the emperor Heraclius admitted that he was the prophet who had been foretold.',
+      objection: 'Christians of his own day recognized him. The monk Bahira saw the mark of prophethood on him as a boy, and the emperor Heraclius admitted that he was the prophet who had been foretold.',
       response:
-        'Both stories come from Muslim tradition, and neither is found in any Christian or Roman writer of the time. Bahira appears in Ibn Ishaq’s biography, more than a century after the event. The story of Heraclius is in the hadith (Sahih al-Bukhari 7), told on the authority of Abu Sufyan. No Roman historian mentions that the emperor received such a letter or said such things. Christian writers tell a different story about a monk. John of Damascus, writing before about 750, says that Muhammad devised his teaching after talking with an Arian monk, and later Christian legends made a heretical monk Muhammad’s teacher and the writer of his scripture. I don’t rely on those either. They are polemic, just as the Muslim versions are praise. The honest conclusion is that we have no independent evidence that any Christian of his day recognised him as a prophet.',
+        'Both stories come from Muslim tradition, and neither is found in any Christian or Roman writer of the time. Bahira appears in Ibn Ishaq’s biography, more than a century after the event. The story of Heraclius is in the hadith (Sahih al-Bukhari 7), told on the authority of Abu Sufyan. No Roman historian mentions that the emperor received such a letter or said such things. Christian writers tell a different story about a monk. John of Damascus, writing before about 750, says that Muhammad devised his teaching after talking with an Arian monk, and later Christian legends made a heretical monk Muhammad’s teacher and the writer of his scripture. I don’t rely on those either. They are polemic, just as the Muslim versions are praise. The honest conclusion is that we have no independent evidence that any Christian of his day recognized him as a prophet.',
       keyPoints: [
         'The stories of Bahira and Heraclius are known only from Muslim tradition.',
         'Christian writers told a rival story of a heretical monk, which is no better attested.',
@@ -250,7 +250,7 @@ export const outsideWriters: Topic = {
         'The chronicle of the monk John bar Penkaye, about 687',
       ],
       answer: 1,
-      explanation: 'Thomas records a battle near Gaza in 634 between the Romans and “the Arabs of Muhammad”. A damaged note of about 637 may name him earlier still.',
+      explanation: 'Thomas records a battle near Gaza in 634 between the Romans and “the Arabs of Muhammad.” A damaged note of about 637 may name him earlier still.',
     },
     {
       id: 'iw-q3',
@@ -307,7 +307,7 @@ export const outsideWriters: Topic = {
         'Outside writers name him within a decade, and very few historians doubt he lived',
         'The outside writers who name him were all friendly to Islam and cannot be trusted',
         'It would offend Muslims, even though the evidence for it is strong',
-        'Hagarism (1977) settled the matter in favour of the traditional story',
+        'Hagarism (1977) settled the matter in favor of the traditional story',
       ],
       answer: 0,
       explanation: 'It is the same mistake as denying that Jesus existed, and it is answered by the same kind of evidence.',
@@ -322,11 +322,11 @@ export const outsideWriters: Topic = {
         'As a sign that the end of the world had arrived',
       ],
       answer: 2,
-      explanation: 'He records fair treatment by the conquerors, but he reads their victory as judgement on the church, not as a new revelation.',
+      explanation: 'He records fair treatment by the conquerors, but he reads their victory as judgment on the church, not as a new revelation.',
     },
     {
       id: 'iw-q9',
-      question: 'Where do the stories of the monk Bahira and of the emperor Heraclius recognising Muhammad come from?',
+      question: 'Where do the stories of the monk Bahira and of the emperor Heraclius recognizing Muhammad come from?',
       options: [
         'From Roman historians of the time',
         'From Christian chronicles of the 630s',
@@ -425,7 +425,7 @@ export const outsideWriters: Topic = {
         'The ark of the covenant',
       ],
       answer: 0,
-      explanation: 'Abraham hears that the prophet brings only bloodshed and claims to hold “the keys of paradise”. The land promised to Abraham comes from Sebeos.',
+      explanation: 'Abraham hears that the prophet brings only bloodshed and claims to hold “the keys of paradise.” The land promised to Abraham comes from Sebeos.',
     },
     {
       id: 'iw-q18',
@@ -441,7 +441,7 @@ export const outsideWriters: Topic = {
     },
     {
       id: 'iw-q19',
-      question: 'What does Thomas the Presbyter record for Friday 4 February 634?',
+      question: 'What does Thomas the Presbyter record for Friday, February 4, 634?',
       options: [
         'Muhammad’s death in Medina and the choice of a successor',
         'The fall of Carthage to an invading army of Saracens',
@@ -453,7 +453,7 @@ export const outsideWriters: Topic = {
     },
     {
       id: 'iw-q20',
-      question: 'According to Sebeos, why could Muhammad teach the Arabs to recognise the God of Abraham?',
+      question: 'According to Sebeos, why could Muhammad teach the Arabs to recognize the God of Abraham?',
       options: [
         'He had been taught by an old man in Carthage',
         'He was well informed in the history of Moses',
@@ -461,7 +461,7 @@ export const outsideWriters: Topic = {
         'He had served as a monk before he preached',
       ],
       answer: 1,
-      explanation: 'Sebeos says he taught them to recognise the God of Abraham because he was well informed in the history of Moses.',
+      explanation: 'Sebeos says he taught them to recognize the God of Abraham because he was well informed in the history of Moses.',
     },
     {
       id: 'iw-q21',
@@ -504,12 +504,12 @@ export const outsideWriters: Topic = {
       question: 'Why does the lesson count the outside writers’ agreement with the Muslim outline as strong?',
       options: [
         'They later became Muslims themselves',
-        'They had no wish to do Islam a favour',
+        'They had no wish to do Islam a favor',
         'They had lived in Mecca as eyewitnesses',
         'They had read the Quran with care',
       ],
       answer: 1,
-      explanation: 'The outline of the Muslim account comes from people who had no wish to do Islam a favour, so it does not rest on his followers alone.',
+      explanation: 'The outline of the Muslim account comes from people who had no wish to do Islam a favor, so it does not rest on his followers alone.',
     },
     {
       id: 'iw-q25',
@@ -665,7 +665,7 @@ export const outsideWriters: Topic = {
         'Wholly legendary',
       ],
       answer: 2,
-      explanation: 'Crone, among the most sceptical historians, called that evidence “exceptionally good”, though she thought everything else about him more uncertain.',
+      explanation: 'Crone, among the most skeptical historians, called that evidence “exceptionally good,” though she thought everything else about him more uncertain.',
     },
     {
       id: 'iw-q38',
@@ -797,7 +797,7 @@ export const outsideWriters: Topic = {
         'Bishops of that age knew nothing about God’s ways',
       ],
       answer: 2,
-      explanation: 'Many Christian writers thought God raised up the Arabs to punish the empire. That is a judgement about who rules history, not that Muhammad’s teaching was true.',
+      explanation: 'Many Christian writers thought God raised up the Arabs to punish the empire. That is a judgment about who rules history, not that Muhammad’s teaching was true.',
     },
     {
       id: 'iw-q49',
@@ -817,7 +817,7 @@ export const outsideWriters: Topic = {
       options: [
         'The conquests were in fact slow and mostly failed',
         'Christians also won the Roman empire with armies',
-        'Speed shows God’s favour, but only for a short time',
+        'Speed shows God’s favor, but only for a short time',
         'If speed proved truth, we would follow Alexander the Great',
       ],
       answer: 3,
@@ -893,13 +893,13 @@ export const outsideWriters: Topic = {
         'His companions’ written memoirs survive in the hadith',
       ],
       answer: 2,
-      explanation: 'No account written by a Muslim who knew him survives. What we have are reports set down generations afterwards.',
+      explanation: 'No account written by a Muslim who knew him survives. What we have are reports set down generations afterward.',
     },
     {
       id: 'iw-q57',
       question: 'Why does the lesson mention the letters between Jesus and King Abgar?',
       options: [
-        'As proof that foreign kings honoured Jesus in his own lifetime',
+        'As proof that foreign kings honored Jesus in his own lifetime',
         'As a genuine parallel that supports the story of Heraclius',
         'As a record of Jesus’ life from a Roman historian of the time',
         'As a pious invention flattering Christians, judged by the same rule',

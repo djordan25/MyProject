@@ -29,9 +29,9 @@ export const canonsCompared: Topic = {
       heading: 'Three Eastern traditions more closely',
       keyLine: 'The Eastern Orthodox, Ethiopian and Syriac churches each have their own collection, and the edges are not tightly fixed.',
       body: [
-        'Orthodoxy has no single list of Old Testament books, fixed by a council, that binds every Orthodox church. A synod at Jerusalem in 1672 called the longer books genuine Scripture. It was a local synod, and the Orthodox scholar Ştefan Munteanu of the Saint-Serge Institute in Paris writes that its confession cannot be taken as the official answer. The question was put on the agenda of a future council of the whole Orthodox Church in 1961, and when he wrote in 2013 it had not been decided. Orthodox writers often call these books anaginoskomena, “books that are read”. Another Orthodox scholar, Eugen Pentiuc, says they are classed neither as canonical in the Catholic sense nor as apocrypha in the Protestant sense. They are printed in Orthodox Bibles and read in worship.',
+        'Orthodoxy has no single list of Old Testament books, fixed by a council, that binds every Orthodox church. A synod at Jerusalem in 1672 called the longer books genuine Scripture. It was a local synod, and the Orthodox scholar Ştefan Munteanu of the Saint-Serge Institute in Paris writes that its confession cannot be taken as the official answer. The question was put on the agenda of a future council of the whole Orthodox Church in 1961, and when he wrote in 2013 it had not been decided. Orthodox writers often call these books anaginoskomena, “books that are read.” Another Orthodox scholar, Eugen Pentiuc, says they are classed neither as canonical in the Catholic sense nor as apocrypha in the Protestant sense. They are printed in Orthodox Bibles and read in worship.',
         'The contents vary a little by language. The table printed with the New Revised Standard Version sets it out. Greek and Slavonic Bibles both have 1 Esdras, the Prayer of Manasseh, Psalm 151 and 3 Maccabees, none of which is in the Catholic canon. Slavonic Bibles also have the book that English Bibles call 2 Esdras, under the name 3 Esdras, and Greek Bibles do not. Greek Bibles print 4 Maccabees in an appendix. Take care with the names. The same book can be 1 Esdras in one Bible and 2 or 3 Esdras in another.',
-        'The Ethiopian Orthodox Tewahedo Church calls its Bible “the 81 books”. R. W. Cowley reported in 1974 that the total is reached in more than one way. In what he called the narrower canon, the books printed in the church’s large Ge‘ez and Amharic Bibles, there are 54 Old Testament books and the usual 27 of the New. In the broader canon there are 46 in the Old Testament and 35 in the New, the further eight being mostly books of church order such as the Sinodos and the Didascalia. The list on the church’s own website follows the second reckoning. The Old Testament includes 1 Enoch, Jubilees and the books of Meqabyan. Despite the name, Meqabyan is a different work from the Greek books of Maccabees. Cowley added that the idea of a canon is held more loosely there than in most churches.',
+        'The Ethiopian Orthodox Tewahedo Church calls its Bible “the 81 books.” R. W. Cowley reported in 1974 that the total is reached in more than one way. In what he called the narrower canon, the books printed in the church’s large Ge‘ez and Amharic Bibles, there are 54 Old Testament books and the usual 27 of the New. In the broader canon there are 46 in the Old Testament and 35 in the New, the further eight being mostly books of church order such as the Sinodos and the Didascalia. The list on the church’s own website follows the second reckoning. The Old Testament includes 1 Enoch, Jubilees and the books of Meqabyan. Despite the name, Meqabyan is a different work from the Greek books of Maccabees. Cowley added that the idea of a canon is held more loosely there than in most churches.',
         'The Syriac churches, among them the Syriac Orthodox Church and the Assyrian Church of the East, read the Bible in the Peshitta, a translation into Syriac, which is a form of Aramaic. Sebastian Brock dates its New Testament to about AD 400. It covered the books that the Syriac church then held as authoritative. 2 Peter, 2 and 3 John, Jude and Revelation were first put into Syriac in the sixth century. Most printed Syriac New Testaments now supply those five from the later translations, and so have all twenty-seven. George Kiraz, writing for a Syriac Orthodox reference site, notes that the five are still not read in the services of the Syriac churches. The Peshitta Old Testament was translated from Hebrew. The wider books were translated as well, and the old complete manuscripts differ in which of them they include.',
       ],
     },
@@ -57,17 +57,17 @@ export const canonsCompared: Topic = {
     },
     {
       heading: 'What turns on the disputed books',
-      keyLine: 'Something does turn on the disputed books, but the centre of the faith is taught in books every Christian tradition receives.',
+      keyLine: 'Something does turn on the disputed books, but the center of the faith is taught in books every Christian tradition receives.',
       body: [
         'It would be untrue to say that nothing turns on these books. In chapter 12 of 2 Maccabees, Judas Maccabeus prays and makes an offering for soldiers who have died. The Catechism of the Catholic Church quotes that passage when it explains prayer for the dead, and says that its teaching on the final purification of the faithful is “also based on” that practice. The Catechism appeals as well to the tradition of the church and to its councils. Still, for a Catholic this passage is Scripture and for a Protestant it is not, and that affects the discussion.',
-        'What does not turn on them is the centre of the faith. That there is one God who made all things, that Jesus is the Christ and the Son of God, that he died for our sins and rose on the third day: all of this is taught in books that every Christian tradition receives. John says of his Gospel, “these are written so that you may believe that Jesus is the Christ, the Son of God” (John 20:31). That Gospel is in every Bible named in this lesson except the Jewish and the Samaritan.',
+        'What does not turn on them is the center of the faith. That there is one God who made all things, that Jesus is the Christ and the Son of God, that he died for our sins and rose on the third day: all of this is taught in books that every Christian tradition receives. John says of his Gospel, “these are written so that you may believe that Jesus is the Christ, the Son of God” (John 20:31). That Gospel is in every Bible named in this lesson except the Jewish and the Samaritan.',
         'This course takes the Protestant view. The Old Testament is the Scriptures of the Jewish people, which Jesus called “the Law of Moses, the Prophets, and the Psalms” (Luke 24:44), and of which Paul said that the Jews “have been entrusted with the very words of God” (Romans 3:2). Hold that view modestly, because it has difficulties of its own. Much of the early church read the wider collection. The edge of the Hebrew list was still being discussed in the first century. Protestants trust the early churches’ reception of the New Testament books and decline their reception of the wider Old Testament books. And Jude quotes 1 Enoch (Jude 1:14-15), a book that the Ethiopian church has kept in its Bible and Protestants have not.',
         'None of this makes another church’s Bible a false one. Christians have drawn the edge of the Old Testament in different places, each for reasons that can be stated and weighed.',
       ],
       argument: [
         'All the main traditions share the same twenty-seven New Testament books and the whole Hebrew Bible, and the differences are additions at the edge of the Old Testament.',
         'That there is one God who made all things, that Jesus is the Christ and the Son of God, and that he died for our sins and rose on the third day, is all taught in books that every Christian tradition receives.',
-        'So the disagreement over the list is about the edge of the Old Testament, and the centre of the faith does not turn on it.',
+        'So the disagreement over the list is about the edge of the Old Testament, and the center of the faith does not turn on it.',
       ],
       references: ['John 20:31', 'Luke 24:44', 'Romans 3:2', 'Jude 1:14-15'],
     },
@@ -75,9 +75,9 @@ export const canonsCompared: Topic = {
       heading: 'How to use this in conversation',
       keyLine: 'Agree that the lists differ, describe each tradition’s Bible in its own terms, then go to the gospel all of them share.',
       body: [
-        'With a sceptic who says, “You can’t even agree what the Bible is,” agree first that the lists differ, and give the numbers without embarrassment. Then show the shape of the difference. All the main traditions share the same twenty-seven New Testament books and the whole Hebrew Bible. The disagreement is over a group of Jewish books at the edge of the Old Testament. It has been carried on in the open since the fourth century, and every one of the books is in print.',
+        'With a skeptic who says, “You can’t even agree what the Bible is,” agree first that the lists differ, and give the numbers without embarrassment. Then show the shape of the difference. All the main traditions share the same twenty-seven New Testament books and the whole Hebrew Bible. The disagreement is over a group of Jewish books at the edge of the Old Testament. It has been carried on in the open since the fourth century, and every one of the books is in print.',
         'A Muslim friend may add that every Muslim has the same Quran, and quote the verse “Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9). Do not answer by attacking. You may say, gently, that Muslim scholars themselves teach that the Quran is recited in ten accepted readings, which differ in pronunciation and in some words, as the lesson “One Quran? The Readings in Print Today” explains. That is a different kind of difference from ours, and neither should be used to score a point. The better reply is that the four Gospels your friend is asking about are the same four in every Christian Bible.',
-        'With Catholic, Orthodox, Ethiopian or Syriac Christians, speak as to fellow Christians. Describe their Bible in their own terms. A Catholic’s seven books are Scripture to him, and they were in the Latin Bible for more than a thousand years. An Orthodox friend may call them “the books that are read”. An Ethiopian friend belongs to the church that preserved 1 Enoch for everyone else. Never call their Bible wrong or their books false. Say what you hold and why, and name the weak points in your own case before they have to.',
+        'With Catholic, Orthodox, Ethiopian or Syriac Christians, speak as to fellow Christians. Describe their Bible in their own terms. A Catholic’s seven books are Scripture to him, and they were in the Latin Bible for more than a thousand years. An Orthodox friend may call them “the books that are read.” An Ethiopian friend belongs to the church that preserved 1 Enoch for everyone else. Never call their Bible wrong or their books false. Say what you hold and why, and name the weak points in your own case before they have to.',
         'Then go to what you share: “one Lord, one faith, one baptism” (Ephesians 4:4-6). The gospel is in every one of these Bibles. As Paul said of himself and the other apostles, “this is what we preach, and this is what you believed” (1 Corinthians 15:11).',
       ],
       references: ['Quran 15:9', 'Ephesians 4:4-6', '1 Corinthians 15:11'],
@@ -98,7 +98,7 @@ export const canonsCompared: Topic = {
         {
           reply: 'An edge is still part of the thing. If God wanted you to have a Bible, he would have told you clearly which books were in it. An all-powerful God doesn’t leave his book with a fuzzy border.',
           answer:
-            'I feel the force of that. I can only tell you what we find. God gave his word through many writers over many centuries, to communities who copied it and read it aloud, and no list came down from heaven with it. The fuzziness is real, and it is narrow. Nobody is unsure about Isaiah or Luke. And the claim at the centre can be tested without settling the edge. Paul wrote, “if Christ has not been raised, our preaching is worthless, and so is your faith” (1 Corinthians 15:14).',
+            'I feel the force of that. I can only tell you what we find. God gave his word through many writers over many centuries, to communities who copied it and read it aloud, and no list came down from heaven with it. The fuzziness is real, and it is narrow. Nobody is unsure about Isaiah or Luke. And the claim at the center can be tested without settling the edge. Paul wrote, “if Christ has not been raised, our preaching is worthless, and so is your faith” (1 Corinthians 15:14).',
           followUps: [
             {
               reply: 'That’s convenient. Whenever the Bible looks human, you say God works through humans. What would ever count as evidence against it?',
@@ -110,7 +110,7 @@ export const canonsCompared: Topic = {
         {
           reply: 'Then who decided? Somebody must have picked the books.',
           answer:
-            'No one person or meeting did, which surprises people. No council chose the books for the whole church before the churches divided. The early lists we have, from Athanasius in 367 or the North African councils a little later, report what churches were already reading. Churches in different regions, reading in Greek, Latin, Syriac and Ge‘ez, had handed on slightly different collections of the older Jewish books. Later councils, like Trent in 1546, defined a list for their own communion. The lists differ because the books were received locally over a long time, and nobody at the centre imposed one.',
+            'No one person or meeting did, which surprises people. No council chose the books for the whole church before the churches divided. The early lists we have, from Athanasius in 367 or the North African councils a little later, report what churches were already reading. Churches in different regions, reading in Greek, Latin, Syriac and Ge‘ez, had handed on slightly different collections of the older Jewish books. Later councils, like Trent in 1546, defined a list for their own communion. The lists differ because the books were received locally over a long time, and nobody at the center imposed one.',
         },
       ],
       references: ['1 Corinthians 15:14'],
@@ -129,7 +129,7 @@ export const canonsCompared: Topic = {
         {
           reply: 'But you have no way of being certain. Without the Church’s authority your list is one opinion among many. We have a defined canon. You have a tradition you won’t admit is a tradition.',
           answer:
-            'There is truth in that. I do rely on the judgement of earlier believers, Jewish and Christian, and I should admit it. I have no infallible list. But notice two things. Until Trent in 1546 a Catholic scholar could hold Jerome’s view, and Cardinal Ximenes did, so the church lived for fifteen centuries without the certainty you describe. And the Orthodox, who share your high view of the church, still have no single binding list. Certainty about the edge seems to be something Christians of every kind have managed without.',
+            'There is truth in that. I do rely on the judgment of earlier believers, Jewish and Christian, and I should admit it. I have no infallible list. But notice two things. Until Trent in 1546 a Catholic scholar could hold Jerome’s view, and Cardinal Ximenes did, so the church lived for fifteen centuries without the certainty you describe. And the Orthodox, who share your high view of the church, still have no single binding list. Certainty about the edge seems to be something Christians of every kind have managed without.',
           followUps: [
             {
               reply: 'Managing without is not the same as being right. Now that the Church has defined the canon, the matter is closed. Why not accept the gift?',
@@ -151,7 +151,7 @@ export const canonsCompared: Topic = {
       response:
         'I think there is something to learn from that. For most of history Christians met the Bible by hearing it read in worship, and your church has kept that. I also agree that Orthodoxy has never bound itself to one conciliar list, and it has not come to harm. Where I would still press a little is this. Your own tradition makes a distinction. Athanasius listed the books of the canon and then named others as books to be read, and Orthodox writers still use that phrase. So even within the church’s reading there are different levels. I only draw that line more firmly, at the books of the Hebrew Bible.',
       keyPoints: [
-        'Honour the place of Scripture in Orthodox worship.',
+        'Honor the place of Scripture in Orthodox worship.',
         'Orthodoxy has no single conciliar list binding on all its churches.',
         'Athanasius distinguished books of the canon from books to be read.',
       ],
@@ -168,7 +168,7 @@ export const canonsCompared: Topic = {
       id: 'cc-4',
       objection: 'Our Ethiopian church has kept eighty-one books since ancient times. Jude himself quotes Enoch as a prophet. Why does your Bible leave out a book the apostles used?',
       response:
-        'First, thank you, and I mean it. The whole of 1 Enoch survives only because your church kept it, and scholars everywhere depend on that. You are right about Jude as well. He says that Enoch “prophesied”, which is a strong word. My reason for not counting the book as Scripture is that it was not among the Scriptures of the Jewish people that Jesus named, and that most churches, east and west, did not receive it. To my mind, Jude quoting one saying as true does not settle the standing of the whole book. But I read Enoch, and I would like to hear how your church reads it.',
+        'First, thank you, and I mean it. The whole of 1 Enoch survives only because your church kept it, and scholars everywhere depend on that. You are right about Jude as well. He says that Enoch “prophesied,” which is a strong word. My reason for not counting the book as Scripture is that it was not among the Scriptures of the Jewish people that Jesus named, and that most churches, east and west, did not receive it. To my mind, Jude quoting one saying as true does not settle the standing of the whole book. But I read Enoch, and I would like to hear how your church reads it.',
       keyPoints: [
         'Begin with thanks: the Ethiopian church preserved 1 Enoch.',
         'Grant that Jude says Enoch “prophesied” (Jude 1:14-15).',
@@ -179,7 +179,7 @@ export const canonsCompared: Topic = {
         {
           reply: '“Most churches did not receive it” is only counting heads. Your churches lost the book and mine kept it. Why should the majority be right?',
           answer:
-            'It needn’t be, and I don’t want to argue by numbers. Your church’s long keeping of the book is real evidence, and Tertullian in the West defended it too. What weighs with me is an earlier step. Tertullian himself admits that some did not receive Enoch because it was not in the Jewish canon. So my question is the one I would put to any book: was it among the Scriptures that Jesus and the apostles received from Israel? I think the evidence leans against, and I hold that without contempt for your answer. And every book in my Bible is in yours.',
+            'It doesn’t have to be, and I don’t want to argue by numbers. Your church’s long keeping of the book is real evidence, and Tertullian in the West defended it too. What weighs with me is an earlier step. Tertullian himself admits that some did not receive Enoch because it was not in the Jewish canon. So my question is the one I would put to any book: was it among the Scriptures that Jesus and the apostles received from Israel? I think the evidence leans against, and I hold that without contempt for your answer. And every book in my Bible is in yours.',
         },
       ],
     },
@@ -263,7 +263,7 @@ export const canonsCompared: Topic = {
         'It has no single conciliar list binding every Orthodox church',
       ],
       answer: 3,
-      explanation: 'Orthodox Bibles contain the wider books, often called “books that are read”. A local synod at Jerusalem in 1672 spoke on the matter, but there is no list binding on all.',
+      explanation: 'Orthodox Bibles contain the wider books, often called “books that are read.” A local synod at Jerusalem in 1672 spoke on the matter, but there is no list binding on all.',
     },
     {
       id: 'cc-q4',
@@ -342,7 +342,7 @@ export const canonsCompared: Topic = {
         'The resurrection is taught only in the wider books',
       ],
       answer: 2,
-      explanation: 'The Catechism quotes 2 Maccabees when it explains prayer for the dead, and appeals as well to the church’s tradition and councils. The centre of the faith is taught in books that every Christian tradition receives.',
+      explanation: 'The Catechism quotes 2 Maccabees when it explains prayer for the dead, and appeals as well to the church’s tradition and councils. The center of the faith is taught in books that every Christian tradition receives.',
     },
     {
       id: 'cc-q11',
@@ -462,7 +462,7 @@ export const canonsCompared: Topic = {
         '“Books of the Hebrews”',
       ],
       answer: 2,
-      explanation: 'Orthodox writers often call the wider books anaginoskomena, “books that are read”. They are printed in Orthodox Bibles and read in worship.',
+      explanation: 'Orthodox writers often call the wider books anaginoskomena, “books that are read.” They are printed in Orthodox Bibles and read in worship.',
     },
     {
       id: 'cc-q21',
@@ -579,7 +579,7 @@ export const canonsCompared: Topic = {
         'They claim new revelation, not a view on ancient books',
         'They use a shorter Old Testament than Protestants do',
         'They follow the Ethiopian canon of eighty-one books',
-        'They set aside the New Testament in favour of new books',
+        'They set aside the New Testament in favor of new books',
       ],
       answer: 0,
       explanation: 'Latter-day Saints believe God still reveals new things, so the canon is not closed. That is a claim to new revelation in modern times, a separate question from which ancient Jewish books belong.',
@@ -690,11 +690,11 @@ export const canonsCompared: Topic = {
         'The Catholic and the Ethiopian',
       ],
       answer: 2,
-      explanation: 'John’s Gospel is in every Bible named in the lesson except the Jewish and the Samaritan, so the centre of the faith is taught in books every Christian tradition receives.',
+      explanation: 'John’s Gospel is in every Bible named in the lesson except the Jewish and the Samaritan, so the center of the faith is taught in books every Christian tradition receives.',
     },
     {
       id: 'cc-q40',
-      question: 'A sceptic says, “You can’t even agree what the Bible is.” What should you do first?',
+      question: 'A skeptic says, “You can’t even agree what the Bible is.” What should you do first?',
       options: [
         'Insist that every church has the very same books',
         'Agree that the lists differ, and give the numbers',
@@ -747,10 +747,10 @@ export const canonsCompared: Topic = {
         'There is no fuzziness at all, since every church has the same list',
         'A list of the books came down from heaven with them',
         'The border is fuzzy because God hid certain books',
-        'The fuzziness is real but narrow, and the centre can be tested',
+        'The fuzziness is real but narrow, and the center can be tested',
       ],
       answer: 3,
-      explanation: 'God gave his word through many writers, and no list came down from heaven with it. The fuzziness is real and narrow, and the claim at the centre, the resurrection, can be tested without settling the edge.',
+      explanation: 'God gave his word through many writers, and no list came down from heaven with it. The fuzziness is real and narrow, and the claim at the center, the resurrection, can be tested without settling the edge.',
     },
     {
       id: 'cc-q45',
@@ -902,7 +902,7 @@ export const canonsCompared: Topic = {
     'Lee Martin McDonald, The Biblical Canon: Its Origin, Transmission, and Authority (Hendrickson, 2007)',
     'Eugen J. Pentiuc, The Old Testament in Eastern Orthodox Tradition (Oxford University Press, 2014)',
     'Sebastian P. Brock, The Bible in the Syriac Tradition, second revised edition (Gorgias Press, 2006)',
-    'R. W. Cowley, “The Biblical Canon of the Ethiopian Orthodox Church Today”, Ostkirchliche Studien 23 (1974), pages 318 to 323',
+    'R. W. Cowley, “The Biblical Canon of the Ethiopian Orthodox Church Today,” Ostkirchliche Studien 23 (1974), pages 318 to 323',
     'Timothy Ware, The Orthodox Church, new edition (Penguin, 1993)',
   ],
 };

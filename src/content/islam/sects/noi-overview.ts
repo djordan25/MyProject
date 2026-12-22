@@ -11,8 +11,8 @@ export const noiOverview: Topic = {
       heading: 'Detroit, 1930',
       keyLine: 'The Nation of Islam began in Detroit in 1930, among black families who had left the segregated South for northern factory work and then met the Depression.',
       body: [
-        'The Nation of Islam began in Detroit in 1930, among black families who had left the segregated South for northern factory work and then met the Depression. A man who gave his name as Wallace D. Fard went from door to door selling silks and cloth, and began to teach in the homes of those who would listen. Malcolm X, repeating what Elijah Muhammad told him, describes a peddler who called himself “a brother from the East”, warned against pork, taught from both the Bible and the Quran, and said that the true religion of black people was Islam.',
-        'Fard’s origins are unknown. The Nation teaches that he came from Mecca, and its members keep his birthday, 26 February, as Saviours’ Day. The FBI identified him, by fingerprints, with a Wallie D. Ford who had served a sentence in San Quentin prison in California, and its own files give that man two birthplaces, Portland in Oregon and New Zealand. The Nation rejects the identification and says the records were falsified. What is agreed is short. He taught for about four years, mostly in Detroit, gathered a following among the city’s poor, and in 1934 he disappeared. No one has shown what became of him.',
+        'The Nation of Islam began in Detroit in 1930, among black families who had left the segregated South for northern factory work and then met the Depression. A man who gave his name as Wallace D. Fard went from door to door selling silks and cloth, and began to teach in the homes of those who would listen. Malcolm X, repeating what Elijah Muhammad told him, describes a peddler who called himself “a brother from the East,” warned against pork, taught from both the Bible and the Quran, and said that the true religion of black people was Islam.',
+        'Fard’s origins are unknown. The Nation teaches that he came from Mecca, and its members keep his birthday, February 26, as Saviours’ Day. The FBI identified him, by fingerprints, with a Wallie D. Ford who had served a sentence in San Quentin prison in California, and its own files give that man two birthplaces, Portland in Oregon and New Zealand. The Nation rejects the identification and says the records were falsified. What is agreed is short. He taught for about four years, mostly in Detroit, gathered a following among the city’s poor, and in 1934 he disappeared. No one has shown what became of him.',
         'One of his hearers was Elijah Poole, born in Sandersville, Georgia, in 1897, who had brought his family north to Detroit. Fard renamed him Elijah Muhammad and made him his chief assistant.',
       ],
     },
@@ -20,9 +20,9 @@ export const noiOverview: Topic = {
       heading: 'Elijah Muhammad, 1934 to 1975',
       keyLine: 'Elijah Muhammad led the Nation after Fard vanished and taught that Fard had been Allah himself, God in person.',
       body: [
-        'After Fard vanished, Elijah Muhammad led the movement from Chicago until his death on 25 February 1975. He was known as the Messenger of Allah. It was he who taught the doctrine that marks the Nation off from every other body that uses the name of Islam: that Fard had been Allah himself, God in person.',
+        'After Fard vanished, Elijah Muhammad led the movement from Chicago until his death on February 25, 1975. He was known as the Messenger of Allah. It was he who taught the doctrine that marks the Nation off from every other body that uses the name of Islam: that Fard had been Allah himself, God in person.',
         'Arrested in 1942, he was in federal prison until 1946 for resisting the wartime draft. After his release the Nation grew, most of all in the late 1950s and early 1960s. It opened temples in the large cities, ran its own schools and businesses, and sold its newspaper, Muhammad Speaks, on street corners. In 1965 he published Message to the Blackman in America, the fullest statement of his teaching. This lesson takes the Nation’s doctrines from that book and from the twelve-point statement of belief printed in it, part of what the Nation calls the Muslim Program.',
-        'He did not hide his view of the churches. He wrote that Christianity is “one of the most perfect black-slave-making religions on our planet”. Most of his first followers had been raised in church, and he himself had grown up in Georgia in the years of lynching. That background has to be understood before anything is said in reply.',
+        'He did not hide his view of the churches. He wrote that Christianity is “one of the most perfect black-slave-making religions on our planet.” Most of his first followers had been raised in church, and he himself had grown up in Georgia in the years of lynching. That background has to be understood before anything is said in reply.',
       ],
     },
     {
@@ -30,7 +30,7 @@ export const noiOverview: Topic = {
       keyLine: 'Malcolm X, the Nation’s best-known speaker, and Muhammad Ali both left its teaching and became Sunni Muslims.',
       body: [
         'Malcolm Little went to prison in Massachusetts in 1946 for burglary. His brothers and sisters had joined the Nation and wrote to him about it, and in prison he accepted Elijah Muhammad’s teaching, gave up pork and cigarettes, and educated himself from the prison library. Paroled in 1952, he became Malcolm X. He served the Nation for twelve years, from 1954 as minister of the Harlem temple, and was its best-known speaker.',
-        'In December 1963 Elijah Muhammad silenced him for ninety days after a remark about the killing of President Kennedy. By then Malcolm had heard, from former secretaries themselves, that Elijah Muhammad had fathered their children. In March 1964 he left the Nation. In April he made the pilgrimage to Mecca, where he prayed and ate with Muslims of every colour. He wrote home that what he had seen had forced him to “re-arrange” much of his thinking and to “toss aside some of my previous conclusions”. He embraced Sunni Islam and took the name El-Hajj Malik El-Shabazz. On 21 February 1965 he was shot dead at the Audubon Ballroom in New York. Three members of the Nation were convicted. One confessed at the trial and said the other two were innocent, and in 2021 those two were cleared.',
+        'In December 1963 Elijah Muhammad silenced him for ninety days after a remark about the killing of President Kennedy. By then Malcolm had heard, from former secretaries themselves, that Elijah Muhammad had fathered their children. In March 1964 he left the Nation. In April he made the pilgrimage to Mecca, where he prayed and ate with Muslims of every color. He wrote home that what he had seen had forced him to “re-arrange” much of his thinking and to “toss aside some of my previous conclusions.” He embraced Sunni Islam and took the name El-Hajj Malik El-Shabazz. On February 21, 1965, he was shot dead at the Audubon Ballroom in New York. Three members of the Nation were convicted. One confessed at the trial and said the other two were innocent, and in 2021 those two were cleared.',
         'The boxer Cassius Clay announced that he had joined the Nation in February 1964, just after winning the heavyweight title, and Elijah Muhammad gave him the name Muhammad Ali. In 1967 he refused to be drafted into the army on the ground of his religion, and lost his title for it. He left the Nation’s teaching in 1975 and became a Sunni Muslim.',
       ],
     },
@@ -39,7 +39,7 @@ export const noiOverview: Topic = {
       keyLine: 'After 1975 Elijah Muhammad’s son led most of the movement into Sunni Islam, and Louis Farrakhan re-founded the Nation.',
       body: [
         'Elijah Muhammad was succeeded by his son Wallace, later known as Warith Deen Mohammed. He rejected the teaching that Fard was God. He dropped the teaching that white people are devils, opened membership to them in June 1975, and led most of the movement into Sunni Islam. The body was renamed more than once, becoming the American Muslim Mission by 1980, and in the mid-1980s he dissolved it so that its members would simply be Muslims among other Muslims.',
-        'Louis Farrakhan, who had been one of Elijah Muhammad’s leading ministers, would not accept the change. In the late 1970s he broke away and re-founded the Nation of Islam on Elijah Muhammad’s teachings, with a new newspaper, The Final Call. This is the body that carries the name today. On 16 October 1995 he led the Million Man March in Washington, billed as a day of atonement and reconciliation for black men. Estimates of the crowd run from about 400,000 to more than a million.',
+        'Louis Farrakhan, who had been one of Elijah Muhammad’s leading ministers, would not accept the change. In the late 1970s he broke away and re-founded the Nation of Islam on Elijah Muhammad’s teachings, with a new newspaper, The Final Call. This is the body that carries the name today. On October 16, 1995, he led the Million Man March in Washington, billed as a day of atonement and reconciliation for black men. Estimates of the crowd run from about 400,000 to more than a million.',
         'The Nation today is small. In a Pew Research Center survey of 2017 only 3 percent of American-born black Muslims said they identified with it. Its influence is far wider than its membership, through its newspaper, its speakers, its work in prisons and its place in the memory of black America.',
       ],
     },
@@ -47,19 +47,19 @@ export const noiOverview: Topic = {
       heading: 'God, the Messenger and the original people',
       keyLine: 'The Nation teaches that God appeared as Fard, that Elijah Muhammad is his Messenger, and that black people are the Original Man.',
       body: [
-        'The last article of the Muslim Program states that “Allah (God) appeared in the Person of Master W. Fard Muhammad, July, 1930”, and calls him the long-awaited Messiah of the Christians and Mahdi of the Muslims. Elijah Muhammad taught that God is not a spirit. The chapter of Message to the Blackman headed “Is God a Spirit or a Man?” opens, “God is a man and we just cannot make Him other than man”, and the book mocks the idea of an unseen God as belief in a “spook”.',
-        'Elijah Muhammad is the Messenger of this God. He wrote that orthodox Muslims are mistaken to think that “Muhammad of nearly 1,400 years ago” was the prophet like Moses whom the Bible foretold, and his book calls the apostle raised among black Americans “the last Apostle”.',
+        'The last article of the Muslim Program states that “Allah (God) appeared in the Person of Master W. Fard Muhammad, July, 1930,” and calls him the long-awaited Messiah of the Christians and Mahdi of the Muslims. Elijah Muhammad taught that God is not a spirit. The chapter of Message to the Blackman headed “Is God a Spirit or a Man?” opens, “God is a man and we just cannot make Him other than man,” and the book mocks the idea of an unseen God as belief in a “spook.”',
+        'Elijah Muhammad is the Messenger of this God. He wrote that orthodox Muslims are mistaken to think that “Muhammad of nearly 1,400 years ago” was the prophet like Moses whom the Bible foretold, and his book calls the apostle raised among black Americans “the last Apostle.”',
         'Black people, in this teaching, are the Original Man, the first people of the earth, of the tribe of Shabazz, and Muslims by nature. Slavery robbed them of their names, their language and the knowledge of who they are. That is why members drop the surname that came from a slave-owner, and why Malcolm Little became Malcolm X. Salvation, in the Nation’s sense, begins with the knowledge of self.',
       ],
     },
     {
       heading: 'Yakub, the Mother Plane, the Bible and the resurrection',
-      keyLine: 'The Nation teaches that white people were bred as a race of devils in a programme Yakub began, and that resurrection is only mental.',
+      keyLine: 'The Nation teaches that white people were bred as a race of devils in a program Yakub began, and that resurrection is only mental.',
       body: [
-        'The story of Yakub explains where white people came from. As Elijah Muhammad tells it, about 6,600 years ago a brilliant and discontented black scientist named Yakub was exiled from Mecca with 59,999 followers to an island in the Aegean called Pelan, which the book identifies with Patmos. There, by rules about who might marry and by killing the darker babies, he began a breeding programme, called grafting, that his followers carried on for six hundred years until a white race had been made. This race was wicked by nature, a race of devils, and was given 6,000 years to rule the earth. Elijah Muhammad taught that its time ran out in 1914, though he added that it could be given an extension.',
-        'Judgment will come by the Mother Plane. The book describes a wheel-shaped craft, half a mile by half a mile, “a small human planet made for the purpose of destroying the present world of the enemies of Allah”, carrying fifteen hundred bombing planes, and says that this is what Ezekiel saw in his vision of the wheels. Farrakhan teaches the same. By his own account he was taken up to the Wheel in a vision in Mexico in September 1985 and heard the voice of Elijah Muhammad speaking to him there.',
-        'The Nation uses the Bible constantly, but on its own terms. Its statement of belief says, “We believe in the truth of the Bible, but we believe that it has been tampered with and must be reinterpreted”. Elijah Muhammad also called it “the Poison Book”. The Bible and the Quran alike are read as prophecy about black people in America, with Elijah Muhammad as the interpreter.',
-        'The resurrection of the dead is “not in physical resurrection but mental resurrection”: the waking of a people who are mentally dead to the knowledge of themselves. Elijah Muhammad wrote plainly that “there is not any life beyond the grave”, and that heaven and hell are conditions in this life and not places after it. Jesus, he taught, “was only a prophet”, who is dead and cannot hear prayer.',
+        'The story of Yakub explains where white people came from. As Elijah Muhammad tells it, about 6,600 years ago a brilliant and discontented black scientist named Yakub was exiled from Mecca with 59,999 followers to an island in the Aegean called Pelan, which the book identifies with Patmos. There, by rules about who might marry and by killing the darker babies, he began a breeding program, called grafting, that his followers carried on for six hundred years until a white race had been made. This race was wicked by nature, a race of devils, and was given 6,000 years to rule the earth. Elijah Muhammad taught that its time ran out in 1914, though he added that it could be given an extension.',
+        'Judgment will come by the Mother Plane. The book describes a wheel-shaped craft, half a mile by half a mile, “a small human planet made for the purpose of destroying the present world of the enemies of Allah,” carrying fifteen hundred bombing planes, and says that this is what Ezekiel saw in his vision of the wheels. Farrakhan teaches the same. By his own account he was taken up to the Wheel in a vision in Mexico in September 1985 and heard the voice of Elijah Muhammad speaking to him there.',
+        'The Nation uses the Bible constantly, but on its own terms. Its statement of belief says, “We believe in the truth of the Bible, but we believe that it has been tampered with and must be reinterpreted.” Elijah Muhammad also called it “the Poison Book.” The Bible and the Quran alike are read as prophecy about black people in America, with Elijah Muhammad as the interpreter.',
+        'The resurrection of the dead is “not in physical resurrection but mental resurrection”: the waking of a people who are mentally dead to the knowledge of themselves. Elijah Muhammad wrote plainly that “there is not any life beyond the grave,” and that heaven and hell are conditions in this life and not places after it. Jesus, he taught, “was only a prophet,” who is dead and cannot hear prayer.',
       ],
     },
     {
@@ -75,8 +75,8 @@ export const noiOverview: Topic = {
       heading: 'Outside Islam, and what that means for conversation',
       keyLine: 'Sunni and Shia Muslims regard the Nation’s teachings as outside Islam, so meet its members in the Bible, which they often know well.',
       body: [
-        'Sunni and Shia Muslims regard these teachings as outside Islam, for reasons that lie on the surface of the Quran. It says of Allah, “There is nothing like unto Him” (Quran 42:11), that “He neither begets nor is born” (Quran 112:3), and that he is “the Ever-Living who does not die” (Quran 25:58). To associate anything with Allah, which is how Muslims regard calling a man God, is the sin the Quran says he does not forgive (Quran 4:48). It calls Muhammad the “last of the prophets” (Quran 33:40), and the hadith have him say, “There will be no prophet after me” (Sahih al-Bukhari 3455). It teaches a bodily resurrection in which Allah reassembles the bones (Quran 75:3-4). And it treats the variety of human colours as one of God’s signs (Quran 30:22), with no hint of a devil race.',
-        'Elijah Muhammad knew this. He wrote that “the Orthodox Muslims will have to bow to the choice of Allah”, and that Allah would bring about “a new Islam”. Malcolm X wrote that the story of Yakub “infuriated the Muslims of the East”. Two of the men closest to Elijah Muhammad, his best-known minister and his own son, both left his doctrine for the Islam of the Quran.',
+        'Sunni and Shia Muslims regard these teachings as outside Islam, for reasons that lie on the surface of the Quran. It says of Allah, “There is nothing like unto Him” (Quran 42:11), that “He neither begets nor is born” (Quran 112:3), and that he is “the Ever-Living who does not die” (Quran 25:58). To associate anything with Allah, which is how Muslims regard calling a man God, is the sin the Quran says he does not forgive (Quran 4:48). It calls Muhammad the “last of the prophets” (Quran 33:40), and the hadith have him say, “There will be no prophet after me” (Sahih al-Bukhari 3455). It teaches a bodily resurrection in which Allah reassembles the bones (Quran 75:3-4). And it treats the variety of human colors as one of God’s signs (Quran 30:22), with no hint of a devil race.',
+        'Elijah Muhammad knew this. He wrote that “the Orthodox Muslims will have to bow to the choice of Allah,” and that Allah would bring about “a new Islam.” Malcolm X wrote that the story of Yakub “infuriated the Muslims of the East.” Two of the men closest to Elijah Muhammad, his best-known minister and his own son, both left his doctrine for the Islam of the Quran.',
         'For a Christian this changes the conversation. Most of the main Islam track argues from what Sunni Muslims hold: that the hadith in Bukhari and Muslim are reliable, that Muhammad of Arabia is the final prophet and the model for all time, that the Quran is perfectly preserved. A member of the Nation may hold none of these in the usual sense. His authority is the teaching of Elijah Muhammad, and now of Louis Farrakhan. Quoting Bukhari to him is like quoting it to a man who has never heard of it.',
         'What he does know, often very well, is the Bible. The Nation’s ministers preach from it constantly. So that is where to meet him: on who God is, on whether evil belongs to one race, on what resurrection means, and on who Jesus is. First ask what he himself believes. Some who sell The Final Call hold every word of Elijah Muhammad’s teaching. Others value the discipline and the pride and have hardly thought about Yakub. Find out before you answer. The next lesson, Answering the Nation of Islam, takes up the arguments.',
       ],
@@ -137,9 +137,9 @@ export const noiOverview: Topic = {
       objection:
         'I watched the Nation take men off drugs and out of the gangs, put them in suits and make them husbands and fathers. It reached my brother in prison when no church came near him. Jesus said you know a tree by its fruit.',
       response:
-        'I believe you, and I honour it. Men have been made sober, disciplined and self-respecting through the Nation, and it went into prisons that many churches ignored. That shames us and I won’t argue with it. But Jesus said those words as a warning about prophets (Matthew 7:15-16), and he went straight on to say that many who did mighty works in his name would hear, “I never knew you” (Matthew 7:21-23). Clean living shows that discipline works. It cannot show that a man who came to Detroit in 1930 was God. Malcolm X kept every bit of that discipline after he stopped believing the doctrine. So the fruit you admire and the teaching about Fard can be separated, and the teaching has to stand on whether it is true.',
+        'I believe you, and I honor it. Men have been made sober, disciplined and self-respecting through the Nation, and it went into prisons that many churches ignored. That shames us and I won’t argue with it. But Jesus said those words as a warning about prophets (Matthew 7:15-16), and he went straight on to say that many who did mighty works in his name would hear, “I never knew you” (Matthew 7:21-23). Clean living shows that discipline works. It cannot show that a man who came to Detroit in 1930 was God. Malcolm X kept every bit of that discipline after he stopped believing the doctrine. So the fruit you admire and the teaching about Fard can be separated, and the teaching has to stand on whether it is true.',
       keyPoints: [
-        'Honour the changed lives and admit the churches’ neglect.',
+        'Honor the changed lives and admit the churches’ neglect.',
         'Changed habits prove that discipline works, not that Fard is God.',
         'Malcolm X kept the discipline and left the doctrine.',
       ],
@@ -155,7 +155,7 @@ export const noiOverview: Topic = {
               reply:
                 'Wallace threw away what his father built, and the businesses and the discipline went with it. Minister Farrakhan had to rebuild from nothing. That tells you which teaching bears fruit.',
               answer:
-                'It tells me the organisation was stronger under the old teaching, and I grant that, as strict movements under one leader often are. But you are now measuring businesses, property and numbers, and by that measure the biggest and richest religion wins. You would not accept that from a Christian pointing at cathedrals. Warith Deen Mohammed gave up his father’s titles and his father’s teaching because he had come to think the centre of it was untrue. That was not a man choosing what was useful.',
+                'It tells me the organization was stronger under the old teaching, and I grant that, as strict movements under one leader often are. But you are now measuring businesses, property and numbers, and by that measure the biggest and richest religion wins. You would not accept that from a Christian pointing at cathedrals. Warith Deen Mohammed gave up his father’s titles and his father’s teaching because he had come to think the center of it was untrue. That was not a man choosing what was useful.',
               followUps: [
                 {
                   reply: 'Then show me a church doing on my block what the Nation does.',
@@ -169,7 +169,7 @@ export const noiOverview: Topic = {
         {
           reply: 'Christianity never did that for my people. The churches I knew took the collection and told us to wait for heaven.',
           answer:
-            'Some did exactly that, and the Bible condemns it: faith that sees a brother without clothes or food and only wishes him well “is dead” (James 2:15-17). But the same Bible is what moved Frederick Douglass and the preachers who led the civil rights movement. The Nation’s own programme of thrift, clean living and care for the family echoes the Bible that its first members were raised on. I am not asking you to give up the discipline. I am asking who Jesus is.',
+            'Some did exactly that, and the Bible condemns it: faith that sees a brother without clothes or food and only wishes him well “is dead” (James 2:15-17). But the same Bible is what moved Frederick Douglass and the preachers who led the civil rights movement. The Nation’s own program of thrift, clean living and care for the family echoes the Bible that its first members were raised on. I am not asking you to give up the discipline. I am asking who Jesus is.',
           followUps: [
             {
               reply: 'The Bible they preached from is the book that made us slaves. You cannot mend us with the slave-master’s book.',
@@ -185,7 +185,7 @@ export const noiOverview: Topic = {
       objection:
         'Malcolm turned on the man who made him. The Messenger lifted him out of prison and ignorance and gave him the world, and Malcolm repaid him with jealousy and slander. And it was the government that wanted Malcolm dead, not the Nation.',
       response:
-        'Malcolm never denied the debt. In his autobiography he says that Elijah Muhammad’s teaching rescued him in prison, and he served the Nation for twelve years. I also grant that the FBI was no friend to either man, and that two of the three men convicted of the murder were cleared in 2021. But the reasons Malcolm gave for leaving were about truth, not ambition. He had heard from former secretaries that Elijah Muhammad had fathered their children. And in Mecca he prayed beside Muslims of every colour and found that the Islam of the Quran does not teach that white people are devils. He wrote that he had to toss aside some of his previous conclusions. The question is not whether he was grateful. It is whether what he found was true.',
+        'Malcolm never denied the debt. In his autobiography he says that Elijah Muhammad’s teaching rescued him in prison, and he served the Nation for twelve years. I also grant that the FBI was no friend to either man, and that two of the three men convicted of the murder were cleared in 2021. But the reasons Malcolm gave for leaving were about truth, not ambition. He had heard from former secretaries that Elijah Muhammad had fathered their children. And in Mecca he prayed beside Muslims of every color and found that the Islam of the Quran does not teach that white people are devils. He wrote that he had to toss aside some of his previous conclusions. The question is not whether he was grateful. It is whether what he found was true.',
       keyPoints: [
         'Grant Malcolm’s debt to the Nation and the wrongful convictions.',
         'His stated reasons were Elijah Muhammad’s conduct and what he saw in Mecca.',
@@ -202,7 +202,7 @@ export const noiOverview: Topic = {
             {
               reply: 'Those sisters were his wives in the sight of Allah. There was no sin in it.',
               answer:
-                'Then two things follow. The members were not told so at the time: Malcolm calls it one of the Nation’s most closely kept scandals, to be explained in the mosques as the fulfilment of prophecy only if it came out. And the rule for everyone else stayed as it was. A teacher sent by God lives by what he teaches, and Jesus’ charge against the religious leaders of his day was that they laid heavy loads on others and would not “lift a finger to move them” (Matthew 23:4).',
+                'Then two things follow. The members were not told so at the time: Malcolm calls it one of the Nation’s most closely kept scandals, to be explained in the mosques as the fulfillment of prophecy only if it came out. And the rule for everyone else stayed as it was. A teacher sent by God lives by what he teaches, and Jesus’ charge against the religious leaders of his day was that they laid heavy loads on others and would not “lift a finger to move them” (Matthew 23:4).',
             },
           ],
         },
@@ -236,7 +236,7 @@ export const noiOverview: Topic = {
         {
           reply: 'You read the words but you do not have the understanding. You have to be taught the Lessons by one of us before those books open up.',
           answer:
-            'I am willing to be taught, and I would sooner hear it from you than from a critic. But plain statements stay plain, and Elijah Muhammad wrote, “there is not any life beyond the grave”. So tell me how you understand that, and whether you believe your dead are gone for good. Then let me show you why I believe otherwise.',
+            'I am willing to be taught, and I would sooner hear it from you than from a critic. But plain statements stay plain, and Elijah Muhammad wrote, “there is not any life beyond the grave.” So tell me how you understand that, and whether you believe your dead are gone for good. Then let me show you why I believe otherwise.',
           followUps: [
             {
               reply: 'He meant that we must stop waiting on heaven and build our heaven here. That is all.',
@@ -249,10 +249,10 @@ export const noiOverview: Topic = {
           reply:
             'Then explain why the government feared Master Fard and the Messenger so much that it jailed them and spied on them. They do not persecute liars. They persecute the truth.',
           answer:
-            'Governments persecute what threatens them, whether it is true or false. The United States jailed Elijah Muhammad from 1942 to 1946 over the draft, and it feared any movement that organised black people outside its control. That tells you the Nation was strong and independent. It cannot tell you whether Fard was God. By that test every group the FBI ever watched would be divine.',
+            'Governments persecute what threatens them, whether it is true or false. The United States jailed Elijah Muhammad from 1942 to 1946 over the draft, and it feared any movement that organized black people outside its control. That tells you the Nation was strong and independent. It cannot tell you whether Fard was God. By that test every group the FBI ever watched would be divine.',
           followUps: [
             {
-              reply: 'Jesus was persecuted too, and you count that in his favour.',
+              reply: 'Jesus was persecuted too, and you count that in his favor.',
               answer:
                 'I count it as something he said would happen, not as the proof. The proof Christians offer is that God raised him from the dead and that he was seen alive by named people, more than five hundred at one time, most of whom were still living when Paul wrote (1 Corinthians 15:3-8). That is a claim that can be examined. I am asking what answers to it in the case of Master Fard. What did he do that only God can do?',
               followUps: [
@@ -273,9 +273,9 @@ export const noiOverview: Topic = {
       objection:
         'The Nation does not teach hate. It teaches black people to love themselves after four hundred years of being taught to hate themselves. “Hate group” is what they call any black man who will not bow.',
       response:
-        'A great deal of that is true. The Nation taught people who had been told they were nothing to stand up straight, and the word “hate” has often been thrown at black people simply for refusing to submit. I do not use it of you. But I have to be honest about the teaching. Elijah Muhammad did not only teach love of self. He taught that the white race was grafted by Yakub, wrote that “the whole Caucasian race is a race of devils”, and said it was “made by nature a liar and murderer”. That is a statement about what a whole people are by birth. It is the kind of statement that was made about your ancestors to excuse enslaving them, turned round. The Bible refuses it in both directions. God “made every nation of men” from one man (Acts 17:26), and “all have sinned” (Romans 3:23).',
+        'A great deal of that is true. The Nation taught people who had been told they were nothing to stand up straight, and the word “hate” has often been thrown at black people simply for refusing to submit. I do not use it of you. But I have to be honest about the teaching. Elijah Muhammad did not only teach love of self. He taught that the white race was grafted by Yakub, wrote that “the whole Caucasian race is a race of devils,” and said it was “made by nature a liar and murderer.” That is a statement about what a whole people are by birth. It is the kind of statement that was made about your ancestors to excuse enslaving them, turned around. The Bible refuses it in both directions. God “made every nation of men” from one man (Acts 17:26), and “all have sinned” (Romans 3:23).',
       keyPoints: [
-        'Grant the good of self-respect and the misuse of the word “hate”.',
+        'Grant the good of self-respect and the misuse of the word “hate.”',
         'Elijah Muhammad taught that white people are devils by nature.',
         'The Bible teaches one human family and one universal sin.',
       ],
@@ -290,14 +290,14 @@ export const noiOverview: Topic = {
             {
               reply: 'So the slave and the slave-master are the same to you. That is the white man’s way of escaping the bill.',
               answer:
-                'No. Both are sinners before God, but they are not equally guilty of this, and the Bible says that God hears the oppressed and comes down against the oppressor (Exodus 3:7-8). It also expects repayment: when Zacchaeus met Jesus he pledged to give back four times what he had taken (Luke 19:8-9). To say that all have sinned does not cancel the debt. It means that the one who is owed also needs a Saviour, and that being paid will not by itself make him whole.',
+                'No. Both are sinners before God, but they are not equally guilty of this, and the Bible says that God hears the oppressed and comes down against the oppressor (Exodus 3:7-8). It also expects repayment: when Zacchaeus met Jesus he pledged to give back four times what he had taken (Luke 19:8-9). To say that all have sinned does not cancel the debt. It means that the one who is owed also needs a Savior, and that being paid will not by itself make him whole.',
             },
           ],
         },
         {
           reply: 'When the Messenger said “devil” he meant a way of behaving, a mentality. Anyone who does devilment is a devil.',
           answer:
-            'Some in the Nation read it that way now, and if that is your view we are nearer than I thought. But it is not what the book says. Message to the Blackman teaches a separate making of the white race by grafting over six hundred years, and says its wickedness is by nature. If “devil” means only behaviour, then Yakub’s history is not needed, and devilment can be found in any race, mine and yours included. That is what Jesus taught: evil comes “from within the hearts of men” (Mark 7:21-23).',
+            'Some in the Nation read it that way now, and if that is your view we are nearer than I thought. But it is not what the book says. Message to the Blackman teaches a separate making of the white race by grafting over six hundred years, and says its wickedness is by nature. If “devil” means only behavior, then Yakub’s history is not needed, and devilment can be found in any race, mine and yours included. That is what Jesus taught: evil comes “from within the hearts of men” (Mark 7:21-23).',
           followUps: [
             {
               reply: 'Then why did a man as intelligent as Malcolm believe it for twelve years?',
@@ -324,7 +324,7 @@ export const noiOverview: Topic = {
         {
           reply: 'Yes, they happened. The Messenger was taught by God in person. Your scientists do not know everything.',
           answer:
-            'Thank you for a straight answer. Then it is a claim about the past and can be weighed like any other. Patmos is a small and well-known island, and no trace has ever been reported there of sixty thousand people living for six centuries. And those who study human descent, people of every colour among them, find one family, with every people on earth related to every other and no separate making of one of them. The Bible said so first: God “made every nation of men” from one man (Acts 17:26).',
+            'Thank you for a straight answer. Then it is a claim about the past and can be weighed like any other. Patmos is a small and well-known island, and no trace has ever been reported there of sixty thousand people living for six centuries. And those who study human descent, people of every color among them, find one family, with every people on earth related to every other and no separate making of one of them. The Bible said so first: God “made every nation of men” from one man (Acts 17:26).',
           followUps: [
             {
               reply: 'White scientists and white historians hide whatever would expose them.',
@@ -343,7 +343,7 @@ export const noiOverview: Topic = {
         {
           reply: 'They are signs. Yakub stands for the making of a wicked system, and the Wheel stands for the power of God over this world.',
           answer:
-            'Then we can talk about what they stand for, and I agree that wicked systems are made by people and that God will judge them. But follow it through. If Yakub is a sign, white people are not devils by birth, and the wall the Nation builds between the races has no foundation. If the Wheel is a sign, the Nation has no account of how God will set things right. So I have to ask about the centre: is “Allah appeared in the Person of Master W. Fard Muhammad” a sign too?',
+            'Then we can talk about what they stand for, and I agree that wicked systems are made by people and that God will judge them. But follow it through. If Yakub is a sign, white people are not devils by birth, and the wall the Nation builds between the races has no foundation. If the Wheel is a sign, the Nation has no account of how God will set things right. So I have to ask about the center: is “Allah appeared in the Person of Master W. Fard Muhammad” a sign too?',
           followUps: [
             {
               reply: 'No. That is real. God came in person.',
@@ -438,7 +438,7 @@ export const noiOverview: Topic = {
         'As a mental resurrection, not a physical one',
       ],
       answer: 3,
-      explanation: 'It says “not in physical resurrection but mental resurrection”. Elijah Muhammad also wrote that there is no life beyond the grave. Contrast 1 Corinthians 15:16-17.',
+      explanation: 'It says “not in physical resurrection but mental resurrection.” Elijah Muhammad also wrote that there is no life beyond the grave. Contrast 1 Corinthians 15:16-17.',
     },
     {
       id: 'noi-q8',
@@ -450,7 +450,7 @@ export const noiOverview: Topic = {
         'That only the parts the Quran repeats can be trusted as true',
       ],
       answer: 0,
-      explanation: 'The Nation quotes the Bible constantly, but reads it through Elijah Muhammad’s interpretation. He also called it “the Poison Book”.',
+      explanation: 'The Nation quotes the Bible constantly, but reads it through Elijah Muhammad’s interpretation. He also called it “the Poison Book.”',
     },
     {
       id: 'noi-q9',
@@ -471,17 +471,17 @@ export const noiOverview: Topic = {
         'That what he had seen in Mecca confirmed the Nation’s teaching on race and on Yakub’s story',
         'That he had decided to leave Islam altogether and become a Christian',
         'That he had to re-arrange his thinking and toss aside some of his previous conclusions',
-        'That the Muslims of Mecca should recognise Elijah Muhammad as Messenger',
+        'That the Muslims of Mecca should recognize Elijah Muhammad as Messenger',
       ],
       answer: 2,
-      explanation: 'He had prayed and eaten with Muslims of every colour. He embraced Sunni Islam and took the name El-Hajj Malik El-Shabazz.',
+      explanation: 'He had prayed and eaten with Muslims of every color. He embraced Sunni Islam and took the name El-Hajj Malik El-Shabazz.',
     },
     {
       id: 'noi-q11',
       question: 'Who led most members of the Nation into Sunni Islam after 1975?',
       options: ['Louis Farrakhan', 'Malcolm X', 'Muhammad Ali', 'Warith Deen Mohammed'],
       answer: 3,
-      explanation: 'Elijah Muhammad’s son rejected the teaching that Fard was God, opened membership to white people, and in the mid-1980s dissolved the organisation.',
+      explanation: 'Elijah Muhammad’s son rejected the teaching that Fard was God, opened membership to white people, and in the mid-1980s dissolved the organization.',
     },
     {
       id: 'noi-q12',
@@ -495,9 +495,9 @@ export const noiOverview: Topic = {
       question: 'What was the Million Man March?',
       options: [
         'Malcolm X’s funeral procession through Harlem in February 1965',
-        'A gathering of black men in Washington on 16 October 1995, called by Louis Farrakhan',
+        'A gathering of black men in Washington on October 16, 1995, called by Louis Farrakhan',
         'A protest against the wartime draft, led by Elijah Muhammad in Chicago during the war',
-        'The yearly Saviours’ Day gathering on 26 February in honour of Fard',
+        'The yearly Saviours’ Day gathering on February 26 in honor of Fard',
       ],
       answer: 1,
       explanation: 'It was billed as a day of atonement and reconciliation. Estimates of the crowd run from about 400,000 to more than a million.',
@@ -530,7 +530,7 @@ export const noiOverview: Topic = {
       id: 'noi-q16',
       question: 'A friend says, “The Nation got my brother off drugs. You know a tree by its fruit.” What is the best reply?',
       options: [
-        'Honour the change, admit the churches’ neglect, but note that habits do not prove Fard is God',
+        'Honor the change, admit the churches’ neglect, but note that habits do not prove Fard is God',
         'Deny that the Nation has really changed anyone’s life for the better',
         'Agree that such good fruit shows the teaching about Fard must be true',
         'Say that the churches have always done exactly the same work, so the change proves nothing at all',
@@ -564,7 +564,7 @@ export const noiOverview: Topic = {
     },
     {
       id: 'noi-q19',
-      question: 'When someone says “You only know what the FBI says about us”, what should you argue from?',
+      question: 'When someone says “You only know what the FBI says about us,” what should you argue from?',
       options: [
         'The FBI’s file on Fard and its fingerprint records',
         'What Sunni and Shia scholars have written about the Nation',
@@ -580,11 +580,11 @@ export const noiOverview: Topic = {
       options: [
         'The day Fard disappeared in 1934',
         'The anniversary of the Million Man March',
-        'Fard’s birthday, 26 February',
+        'Fard’s birthday, February 26',
         'The day Elijah Muhammad died',
       ],
       answer: 2,
-      explanation: 'The Nation teaches that Fard came from Mecca, and its members keep his birthday, 26 February, as Saviours’ Day.',
+      explanation: 'The Nation teaches that Fard came from Mecca, and its members keep his birthday, February 26, as Saviours’ Day.',
     },
     {
       id: 'noi-q21',
@@ -628,11 +628,11 @@ export const noiOverview: Topic = {
       options: [
         'For burglary in Massachusetts',
         'For resisting the wartime draft',
-        'For selling cloth without a licence',
+        'For selling cloth without a license',
         'For a remark about the President',
       ],
       answer: 1,
-      explanation: 'He was arrested in 1942 and held in federal prison until 1946 for resisting the wartime draft. Burglary was Malcolm X’s offence.',
+      explanation: 'He was arrested in 1942 and held in federal prison until 1946 for resisting the wartime draft. Burglary was Malcolm X’s offense.',
     },
     {
       id: 'noi-q25',
@@ -728,7 +728,7 @@ export const noiOverview: Topic = {
         'That God is a spirit living in every black person',
       ],
       answer: 2,
-      explanation: 'His chapter “Is God a Spirit or a Man?” opens, “God is a man and we just cannot make Him other than man”.',
+      explanation: 'His chapter “Is God a Spirit or a Man?” opens, “God is a man and we just cannot make Him other than man.”',
     },
     {
       id: 'noi-q33',
@@ -788,7 +788,7 @@ export const noiOverview: Topic = {
         'There is no life beyond the grave; heaven and hell are in this life',
       ],
       answer: 3,
-      explanation: 'He wrote that “there is not any life beyond the grave”, and that heaven and hell are conditions in this life, not places after it.',
+      explanation: 'He wrote that “there is not any life beyond the grave,” and that heaven and hell are conditions in this life, not places after it.',
     },
     {
       id: 'noi-q38',
@@ -800,7 +800,7 @@ export const noiOverview: Topic = {
         'He was the founder of the tribe of Shabazz',
       ],
       answer: 0,
-      explanation: 'He taught that Jesus “was only a prophet”, who is dead and cannot hear prayer.',
+      explanation: 'He taught that Jesus “was only a prophet,” who is dead and cannot hear prayer.',
     },
     {
       id: 'noi-q39',
@@ -860,7 +860,7 @@ export const noiOverview: Topic = {
         'He said there was no real disagreement between them at all',
       ],
       answer: 0,
-      explanation: 'Elijah Muhammad knew the orthodox objected. He wrote that “the Orthodox Muslims will have to bow to the choice of Allah”, who would bring about “a new Islam”.',
+      explanation: 'Elijah Muhammad knew the orthodox objected. He wrote that “the Orthodox Muslims will have to bow to the choice of Allah,” who would bring about “a new Islam.”',
     },
     {
       id: 'noi-q44',
@@ -932,7 +932,7 @@ export const noiOverview: Topic = {
         'They warn about prophets, and go on to “I never knew you”',
       ],
       answer: 3,
-      explanation: 'Jesus said them as a warning about prophets (Matthew 7:15-16) and went on to say that many who did mighty works would hear, “I never knew you”.',
+      explanation: 'Jesus said them as a warning about prophets (Matthew 7:15-16) and went on to say that many who did mighty works would hear, “I never knew you.”',
     },
     {
       id: 'noi-q50',
@@ -992,7 +992,7 @@ export const noiOverview: Topic = {
         'Then Christians and the Nation now agree on everything',
       ],
       answer: 2,
-      explanation: 'The book teaches a separate making of the white race with wickedness by nature. If “devil” means only behaviour, Yakub is not needed, and evil comes from within every heart (Mark 7:21-23).',
+      explanation: 'The book teaches a separate making of the white race with wickedness by nature. If “devil” means only behavior, Yakub is not needed, and evil comes from within every heart (Mark 7:21-23).',
     },
     {
       id: 'noi-q55',

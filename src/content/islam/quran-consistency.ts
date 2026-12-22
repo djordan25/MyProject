@@ -21,7 +21,7 @@ export const quranConsistency: Topic = {
       body: [
         'The Quran says the heavens and earth were created in six days (Quran 7:54; 50:38).',
         'But Quran 41:9-12 gives a breakdown: the earth in two days (41:9), then mountains and sustenance in four days (41:10), then the seven heavens in two days (41:12). That totals eight.',
-        'Muslim commentators reconcile this by saying the “four days” include the first two. Expect that answer, and grant that harmonising is legitimate: Christians do the same with the Gospels. The point is the standard. Quran 4:82 stakes the Quran’s divine origin on the absence of contradiction, so every passage that needs rescuing counts against its own test.',
+        'Muslim commentators reconcile this by saying the “four days” include the first two. Expect that answer, and grant that harmonizing is legitimate: Christians do the same with the Gospels. The point is the standard. Quran 4:82 stakes the Quran’s divine origin on the absence of contradiction, so every passage that needs rescuing counts against its own test.',
       ],
       references: ['Quran 7:54', 'Quran 50:38', 'Quran 41:9-12'],
     },
@@ -39,8 +39,8 @@ export const quranConsistency: Topic = {
       heading: 'Are Jews and Christians saved?',
       keyLine: 'One Quran verse promises believing Jews and Christians their reward, while another says nothing but Islam will be accepted.',
       body: [
-        'Quran 2:62 and 5:69 say that Jews, Christians and Sabeans who believe in Allah and the Last Day and do righteousness need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord”.',
-        'But the Quran also says, “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85). And Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three”, have disbelieved.',
+        'Quran 2:62 and 5:69 say that Jews, Christians and Sabeans who believe in Allah and the Last Day and do righteousness need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord.”',
+        'But the Quran also says, “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85). And Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three,” have disbelieved.',
         'Muslims reconcile these by saying 2:62 refers only to people before Muhammad, or, in a view attributed to Ibn Abbas, was abrogated. Either way, the plain reading of the verses points in opposite directions.',
       ],
       references: ['Quran 2:62', 'Quran 5:69', 'Quran 3:85', 'Quran 5:72-73'],
@@ -103,11 +103,11 @@ export const quranConsistency: Topic = {
     {
       id: 'qcn-2',
       followUps: [
-        { reply: 'The Bible changed its laws too. Christians do not keep the Sabbath or the food laws.', answer: 'The Old Testament itself announced that a new covenant was coming (Jeremiah 31:31-34), and Jesus said he came to fulfil the law, not to abolish it (Matthew 5:17). That is one change, foretold centuries ahead. Abrogation is verses replacing verses within a single book over about twenty-three years.',
+        { reply: 'The Bible changed its laws too. Christians do not keep the Sabbath or the food laws.', answer: 'The Old Testament itself announced that a new covenant was coming (Jeremiah 31:31-34), and Jesus said he came to fulfill the law, not to abolish it (Matthew 5:17). That is one change, foretold centuries ahead. Abrogation is verses replacing verses within a single book over about twenty-three years.',
           followUps: [
             {
               reply: 'Then you accept that God may give different commands at different times. That is all abrogation is. And “None can alter His words” means that no creature can, not that Allah cannot replace His own verse.',
-              answer: 'I accept both points: God may command differently at different times, and Quran 6:115 can be read your way. Two difficulties remain. If any two verses that clash can be labelled earlier and later, the test of Quran 4:82 can never fail, and a test that cannot fail proves nothing. And Muslims have never agreed which verses are abrogated: al-Suyuti counted about twenty, and Shah Wali Allah of Delhi reduced them to five. So a believer cannot be sure which commands of God still bind him.',
+              answer: 'I accept both points: God may command differently at different times, and Quran 6:115 can be read your way. Two difficulties remain. If any two verses that clash can be labeled earlier and later, the test of Quran 4:82 can never fail, and a test that cannot fail proves nothing. And Muslims have never agreed which verses are abrogated: al-Suyuti counted about twenty, and Shah Wali Allah of Delhi reduced them to five. So a believer cannot be sure which commands of God still bind him.',
               followUps: [
                 {
                   reply: 'Many scholars today deny that any verse of the Quran is abrogated. Quran 2:106 is about earlier scriptures being replaced by the Quran.',
@@ -119,7 +119,7 @@ export const quranConsistency: Topic = {
         },
         {
           reply: 'Abrogation is like a doctor changing the prescription as the patient improves. Wine was forbidden in stages. That is wisdom, not contradiction.',
-          answer: 'For wine that picture works, and I do not press it (Quran 2:219; 4:43; 5:90). Other changes are not stages in a cure. In Quran 8:65 twenty steadfast believers will overcome two hundred, and the next verse says, “Now, Allah has lightened [the hardship] for you”, so that a hundred will overcome two hundred (Quran 8:66). A doctor changes the dose because he learns how the patient responds, and God does not learn. Muhammad’s own hearers drew their conclusion from such changes: “You, [O Muhammad], are but an inventor [of lies]” (Quran 16:101).',
+          answer: 'For wine that picture works, and I do not press it (Quran 2:219; 4:43; 5:90). Other changes are not stages in a cure. In Quran 8:65 twenty steadfast believers will overcome two hundred, and the next verse says, “Now, Allah has lightened [the hardship] for you,” so that a hundred will overcome two hundred (Quran 8:66). A doctor changes the dose because he learns how the patient responds, and God does not learn. Muhammad’s own hearers drew their conclusion from such changes: “You, [O Muhammad], are but an inventor [of lies]” (Quran 16:101).',
           followUps: [
             {
               reply: 'The first figure was the ideal and the second a concession to weakness. Allah always knew. He sent the easier rule when the time was right. Your own Bible relaxes its laws.',
@@ -144,8 +144,8 @@ export const quranConsistency: Topic = {
               answer: 'Christians do hold that Scripture is true, so those deserve an answer. Matthew says Judas hanged himself (Matthew 27:5), and Acts describes what became of the body (Acts 1:18). In Samuel the LORD’s anger stands behind the census, and Chronicles names the agent he allowed, as in Job, where Satan acts only by God’s leave (2 Samuel 24:1; 1 Chronicles 21:1; Job 1:12). You may not be persuaded, and I said as much about your explanations. So let us use one rule for both books.',
               followUps: [
                 {
-                  reply: 'That is special pleading. You harmonise your own book and then deny us the right to harmonise ours.',
-                  answer: 'I do not deny it. I said that harmonising is legitimate, and the rule should be the same for both: the plain sense first, and explanations drawn from the text, not from words added to it. On that rule I think some difficulties in the Quran remain, such as the lashes and the stoning, and you will think some remain in the Bible. Then we must ask what each book rests its claim on. The Quran rests it on having no contradiction (Quran 4:82), and the gospel rests it on Christ risen (1 Corinthians 15:17), which is what I would most like to look at with you.',
+                  reply: 'That is special pleading. You harmonize your own book and then deny us the right to harmonize ours.',
+                  answer: 'I do not deny it. I said that harmonizing is legitimate, and the rule should be the same for both: the plain sense first, and explanations drawn from the text, not from words added to it. On that rule I think some difficulties in the Quran remain, such as the lashes and the stoning, and you will think some remain in the Bible. Then we must ask what each book rests its claim on. The Quran rests it on having no contradiction (Quran 4:82), and the gospel rests it on Christ risen (1 Corinthians 15:17), which is what I would most like to look at with you.',
                 },
               ],
             },
@@ -236,7 +236,7 @@ export const quranConsistency: Topic = {
         'By saying the heavens took no time to make',
       ],
       answer: 2,
-      explanation: 'Know this answer and grant that harmonising is legitimate. The verse itself does not state the overlap.',
+      explanation: 'Know this answer and grant that harmonizing is legitimate. The verse itself does not state the overlap.',
     },
     {
       id: 'qcn-q8',
@@ -287,7 +287,7 @@ export const quranConsistency: Topic = {
       options: [
         'It was revealed verse by verse over some twenty-three years',
         'It was introduced without any earlier promise',
-        'It cancelled the law Jesus said he came to abolish',
+        'It canceled the law Jesus said he came to abolish',
         'It was announced centuries ahead and fulfilled in Christ',
       ],
       answer: 3,
@@ -405,13 +405,13 @@ export const quranConsistency: Topic = {
       id: 'qcn-q22',
       question: 'A Muslim friend says the “four days” include the first two. What should you do first?',
       options: [
-        'Insist that harmonising is never legitimate',
-        'Grant that harmonising is legitimate, as with the Gospels',
+        'Insist that harmonizing is never legitimate',
+        'Grant that harmonizing is legitimate, as with the Gospels',
         'Say the commentators invented this answer only in recent times',
         'Accept it and drop the question of Quran 4:82',
       ],
       answer: 1,
-      explanation: 'Expect that answer and grant that harmonising is legitimate. The point is the standard: Quran 4:82 stakes the Quran’s origin on having no contradiction.',
+      explanation: 'Expect that answer and grant that harmonizing is legitimate. The point is the standard: Quran 4:82 stakes the Quran’s origin on having no contradiction.',
     },
     {
       id: 'qcn-q23',
@@ -423,7 +423,7 @@ export const quranConsistency: Topic = {
         'Invite them to debate, then leave them in peace',
       ],
       answer: 0,
-      explanation: 'Quran 9:29 says to fight them “until they give the jizyah willingly while they are humbled”. Set that beside Quran 2:256.',
+      explanation: 'Quran 9:29 says to fight them “until they give the jizyah willingly while they are humbled.” Set that beside Quran 2:256.',
     },
     {
       id: 'qcn-q24',
@@ -459,7 +459,7 @@ export const quranConsistency: Topic = {
         'That they “will have their reward with their Lord”',
       ],
       answer: 3,
-      explanation: 'Both verses say they need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord”.',
+      explanation: 'Both verses say they need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord.”',
     },
     {
       id: 'qcn-q27',
@@ -471,7 +471,7 @@ export const quranConsistency: Topic = {
         'They must be left alone',
       ],
       answer: 0,
-      explanation: 'Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three”, have disbelieved.',
+      explanation: 'Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three,” have disbelieved.',
     },
     {
       id: 'qcn-q28',
@@ -675,7 +675,7 @@ export const quranConsistency: Topic = {
         'The Bible’s new covenant would then be abrogation too',
       ],
       answer: 2,
-      explanation: 'If any two clashing verses can be labelled earlier and later, the test of Quran 4:82 can never fail, and a test that cannot fail proves nothing.',
+      explanation: 'If any two clashing verses can be labeled earlier and later, the test of Quran 4:82 can never fail, and a test that cannot fail proves nothing.',
     },
     {
       id: 'qcn-q45',
@@ -787,15 +787,15 @@ export const quranConsistency: Topic = {
     },
     {
       id: 'qcn-q54',
-      question: 'What rule for harmonising does the lesson propose for both books?',
+      question: 'What rule for harmonizing does the lesson propose for both books?',
       options: [
-        'Harmonising is allowed for the Bible but not the Quran',
+        'Harmonizing is allowed for the Bible but not the Quran',
         'The plain sense first, with explanations drawn from the text',
-        'Harmonising is never legitimate in either book',
+        'Harmonizing is never legitimate in either book',
         'Any explanation at all is acceptable, so long as a scholar holds it',
       ],
       answer: 1,
-      explanation: 'Harmonising is legitimate for both, with one rule: the plain sense first, and explanations drawn from the text, not from words added to it.',
+      explanation: 'Harmonizing is legitimate for both, with one rule: the plain sense first, and explanations drawn from the text, not from words added to it.',
     },
     {
       id: 'qcn-q55',

@@ -8,10 +8,10 @@ export const hadithReliability: Topic = {
   lesson: [
     {
       heading: 'Why the hadith matter so much',
-      keyLine: 'The reliability of the hadith is no side issue, because Islam as nearly all Muslims practise it cannot function without them.',
+      keyLine: 'The reliability of the hadith is no side issue, because Islam as nearly all Muslims practice it cannot function without them.',
       body: [
         'The Quran rarely explains itself. Its context, the details of the five daily prayers, the story of how the Quran was collected, and almost everything known about Muhammad’s life come from the hadith. The Quran commands obedience to the Messenger (Quran 3:32) and calls him “an excellent pattern” (Quran 33:21) — and his example is known through the hadith.',
-        'So the reliability of the hadith is not a side issue. Without them, Islam as practised by nearly all Muslims cannot function.',
+        'So the reliability of the hadith is not a side issue. Without them, Islam as practiced by nearly all Muslims cannot function.',
       ],
       references: ['Quran 3:32', 'Quran 33:21'],
     },
@@ -82,7 +82,7 @@ export const hadithReliability: Topic = {
               answer: 'Luke says his material was handed down by “the initial eyewitnesses and servants of the word” and that he investigated everything carefully (Luke 1:1-4). The first-person passages of Acts place him with Paul, and with James in Jerusalem (Acts 21:17-18). John’s Gospel claims direct testimony (John 19:35; 21:24). A historian asks how close a source stands to the events. An account written within one lifetime, while witnesses could contradict it, stands closer than a list of six names written down two hundred years later.',
               followUps: [
                 {
-                  reply: 'But our scholars examined the character and memory of every narrator in every chain. No other civilisation has done anything like it.',
+                  reply: 'But our scholars examined the character and memory of every narrator in every chain. No other civilization has done anything like it.',
                   answer: 'It is a remarkable body of work, and I respect it. But the critics graded a narrator mainly by comparing his reports with those of his fellow students, often long after he was dead, and they frequently disagreed with one another. The method can test whether a chain hangs together. It cannot test whether the first link told the truth, and a careful forger supplies good names. Shia scholars use the same kind of method, trust different narrators, and arrive at a different body of hadith. The method depends on whom you already trust.',
                   followUps: [
                     {
@@ -96,8 +96,8 @@ export const hadithReliability: Topic = {
           ],
         },
         {
-          reply: 'Western academics no longer accept the old scepticism. Harald Motzki showed that hadith can be traced back to the first Islamic century.',
-          answer: 'Motzki did argue against the most sceptical scholars, and he should be heard. What he argued is that some reports can be traced to teachers active late in the first Islamic century. That is earlier than the sceptics allowed. It still leaves a generation between those teachers and Muhammad, though Motzki held that some reports can be shown to go back further, and it covers particular reports, not the collections as a whole. It does not turn Sahih al-Bukhari into eyewitness testimony.',
+          reply: 'Western academics no longer accept the old skepticism. Harald Motzki showed that hadith can be traced back to the first Islamic century.',
+          answer: 'Motzki did argue against the most skeptical scholars, and he should be heard. What he argued is that some reports can be traced to teachers active late in the first Islamic century. That is earlier than the skeptics allowed. It still leaves a generation between those teachers and Muhammad, though Motzki held that some reports can be shown to go back further, and it covers particular reports, not the collections as a whole. It does not turn Sahih al-Bukhari into eyewitness testimony.',
         },
       ],
       objection: 'The isnad system is the most rigorous method of verification ever devised.',
@@ -113,7 +113,7 @@ export const hadithReliability: Topic = {
           followUps: [
             {
               reply: 'No, tell me what you believe. If you think the hadith are unreliable, you have no right to quote them at all.',
-              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because nobody had a reason to invent it. No Muslim would make up a story of verses lost from the Quran (Sahih Muslim 1452) or of a prophet under a spell (Sahih al-Bukhari 5763). So the reports I quote are the ones that have the best claim to be genuine, even for a sceptic.',
+              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because nobody had a reason to invent it. No Muslim would make up a story of verses lost from the Quran (Sahih Muslim 1452) or of a prophet under a spell (Sahih al-Bukhari 5763). So the reports I quote are the ones that have the best claim to be genuine, even for a skeptic.',
               followUps: [
                 {
                   reply: 'Those reports were planted by hypocrites and enemies of Islam to discredit the Prophet.',
@@ -121,7 +121,7 @@ export const hadithReliability: Topic = {
                   followUps: [
                     {
                       reply: 'Then I will stand on the Quran alone. It is enough, and it does not depend on al-Bukhari.',
-                      answer: 'The Quran tells you to obey the Messenger and to take what he gives you (Quran 4:59; 59:7), but it does not record his rulings. It commands prayer without saying how many times a day or in what form. And the account of how the Quran itself was gathered after his death and standardised under Uthman comes from the hadith (Sahih al-Bukhari 4986, 4987). Without them you do not know how the book reached you.',
+                      answer: 'The Quran tells you to obey the Messenger and to take what he gives you (Quran 4:59; 59:7), but it does not record his rulings. It commands prayer without saying how many times a day or in what form. And the account of how the Quran itself was gathered after his death and standardized under Uthman comes from the hadith (Sahih al-Bukhari 4986, 4987). Without them you do not know how the book reached you.',
                     },
                   ],
                 },
@@ -183,7 +183,7 @@ export const hadithReliability: Topic = {
     {
       id: 'hr-4',
       followUps: [
-        { reply: 'Scholars have criticised some hadith even in Bukhari.', answer: 'A small number, on technical grounds, and other scholars answered them. The reports of how the Quran was collected are accepted across Sunni scholarship (Sahih al-Bukhari 4986, 4987). Set those aside and you lose the standard account of how the Quran became a book.',
+        { reply: 'Scholars have criticized some hadith even in Bukhari.', answer: 'A small number, on technical grounds, and other scholars answered them. The reports of how the Quran was collected are accepted across Sunni scholarship (Sahih al-Bukhari 4986, 4987). Set those aside and you lose the standard account of how the Quran became a book.',
           followUps: [
             {
               reply: 'A sound chain is not the only test. Scholars also examine the content. A report that contradicts the Quran or sound reason is rejected, however good its chain.',
@@ -246,7 +246,7 @@ export const hadithReliability: Topic = {
       question: 'What is an isnad?',
       options: ['A chapter of the Quran', 'A chain of narrators', 'A prayer position', 'A pilgrimage rite'],
       answer: 1,
-      explanation: '“Narrated A: B told me that C said…”.',
+      explanation: '“Narrated A: B told me that C said….”',
     },
     {
       id: 'hr-q5',
@@ -306,7 +306,7 @@ export const hadithReliability: Topic = {
         'Only the later legal opinions of the various schools of scholars',
       ],
       answer: 0,
-      explanation: 'The account of how the Quran was gathered after his death and standardised under Uthman comes from the hadith (Sahih al-Bukhari 4986, 4987).',
+      explanation: 'The account of how the Quran was gathered after his death and standardized under Uthman comes from the hadith (Sahih al-Bukhari 4986, 4987).',
     },
     {
       id: 'hr-q10',
@@ -421,12 +421,12 @@ export const hadithReliability: Topic = {
       question: 'Why does the lesson say the reliability of the hadith is not a side issue?',
       options: [
         'Only Shia Muslims depend on the hadith for their practice',
-        'Without them, Islam as nearly all Muslims practise it cannot function',
+        'Without them, Islam as nearly all Muslims practice it cannot function',
         'The Quran tells Muslims to set the hadith aside entirely',
         'They are older than the written Quran, and so carry more authority than it',
       ],
       answer: 1,
-      explanation: 'Without the hadith, Islam as practised by nearly all Muslims cannot function.',
+      explanation: 'Without the hadith, Islam as practiced by nearly all Muslims cannot function.',
     },
     {
       id: 'hr-q20',
@@ -474,7 +474,7 @@ export const hadithReliability: Topic = {
         'To the written text of the Quran',
       ],
       answer: 0,
-      explanation: 'Muslims rightly object to “telephone game” transmission of the Bible, but with chains of narrators across generations, “here the comparison actually applies”.',
+      explanation: 'Muslims rightly object to “telephone game” transmission of the Bible, but with chains of narrators across generations, “here the comparison actually applies.”',
     },
     {
       id: 'hr-q24',
@@ -522,7 +522,7 @@ export const hadithReliability: Topic = {
         'Nobody wrote down any of his words for a century',
       ],
       answer: 3,
-      explanation: 'Some companions did keep notes; Abu Huraira said Abdullah bin Amr “used to write them”. Most hadith were oral, not all.',
+      explanation: 'Some companions did keep notes; Abu Huraira said Abdullah bin Amr “used to write them.” Most hadith were oral, not all.',
     },
     {
       id: 'hr-q28',

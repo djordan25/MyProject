@@ -11,7 +11,7 @@ export const scientificMiracles: Topic = {
       keyLine: 'A scientific claim seen in the Quran only after science has made the discovery is not a prediction.',
       body: [
         'Popular Muslim apologetics argues that the Quran contains scientific facts unknown in the seventh century — proof that it came from God. Common examples: embryology (Quran 23:12-14), the Big Bang (Quran 21:30), and the expanding universe (Quran 51:47). Not all Muslims argue this way: scholars such as Mahmud Shaltut and Sayyid Qutb rejected the method outright.',
-        'A helpful question to ask: “Did any Muslim scholar read these verses this way before modern science discovered the facts?” If the “prediction” is only recognised after the discovery, it isn’t a prediction.',
+        'A helpful question to ask: “Did any Muslim scholar read these verses this way before modern science discovered the facts?” If the “prediction” is only recognized after the discovery, it isn’t a prediction.',
       ],
       references: ['Quran 23:12-14', 'Quran 21:30', 'Quran 51:47'],
     },
@@ -29,7 +29,7 @@ export const scientificMiracles: Topic = {
       heading: 'Where does the sun go?',
       keyLine: 'The Quran speaks of reaching the place where the sun sets, and a hadith has the sun going beneath the Throne.',
       body: [
-        'Dhul-Qarnayn travelled until “he reached the setting of the sun, he found it [as if] setting in a spring of dark mud” (Quran 18:86). Muslims respond that this is from his perspective — but the verse says he reached the setting place of the sun.',
+        'Dhul-Qarnayn traveled until “he reached the setting of the sun, he found it [as if] setting in a spring of dark mud” (Quran 18:86). Muslims respond that this is from his perspective — but the verse says he reached the setting place of the sun.',
         'The hadith settle how Muhammad understood the sun’s movement: asking Abu Dharr at sunset where the sun goes, he said, “It goes till it prostrates itself underneath the Throne and takes the permission to rise again” (Sahih al-Bukhari 3199).',
       ],
       references: ['Quran 18:86', 'Sahih al-Bukhari 3199'],
@@ -57,15 +57,15 @@ export const scientificMiracles: Topic = {
     {
       id: 'sm-1',
       followUps: [
-        { reply: 'The Quran also says the universe is expanding.', answer: 'Quran 51:47 says Allah built the heaven and is its expander. Older translations take the same word to mean that Allah made it vast, classical commentators took it that way or as a statement of his power, and they did not read it as an expanding universe. A prediction that is recognised only after the discovery is not a prediction.',
+        { reply: 'The Quran also says the universe is expanding.', answer: 'Quran 51:47 says Allah built the heaven and is its expander. Older translations take the same word to mean that Allah made it vast, classical commentators took it that way or as a statement of his power, and they did not read it as an expanding universe. A prediction that is recognized only after the discovery is not a prediction.',
           followUps: [
             {
-              reply: 'The Arabic word is an active participle: “We are expanding it”, a continuing action. Nobody in the seventh century imagined that the heavens were growing.',
-              answer: 'The same word is used in Quran 2:236 for a wealthy man, one of ample means. So the Jalalayn commentary glosses it “We are powerful”, Ibn Kathir explains it as “We made it vast”, and Maududi, a modern commentator, gives both meanings. If we take “expander” anyway, the Bible said as much long before: God “stretches out the heavens like a curtain” (Isaiah 40:22). Isaiah was picturing a tent being pitched, not modern cosmology. The same reading fits the Quran, which goes straight on to the earth being spread out (Quran 51:48).',
+              reply: 'The Arabic word is an active participle: “We are expanding it,” a continuing action. Nobody in the seventh century imagined that the heavens were growing.',
+              answer: 'The same word is used in Quran 2:236 for a wealthy man, one of ample means. So the Jalalayn commentary glosses it “We are powerful,” Ibn Kathir explains it as “We made it vast,” and Maududi, a modern commentator, gives both meanings. If we take “expander” anyway, the Bible said as much long before: God “stretches out the heavens like a curtain” (Isaiah 40:22). Isaiah was picturing a tent being pitched, not modern cosmology. The same reading fits the Quran, which goes straight on to the earth being spread out (Quran 51:48).',
               followUps: [
                 {
                   reply: 'Then explain how one book holds so many of these. The heaven was once smoke (Quran 41:11). Every living thing was made from water (Quran 21:30). No human could have known all that.',
-                  answer: 'Each was already said or easily seen. That life depends on water is plain to anyone in a desert, and Greek thinkers had called water the source of all things more than a thousand years earlier. And look at the order in the smoke passage: the earth is made and given its mountains and its food, and only then does Allah turn to the heaven while it is smoke, make seven heavens and set lamps in the nearest (Quran 41:9-12). The earth comes before the stars, when in fact the oldest stars are older than the earth by billions of years. Reading these verses as science does the Quran no favour.',
+                  answer: 'Each was already said or easily seen. That life depends on water is plain to anyone in a desert, and Greek thinkers had called water the source of all things more than a thousand years earlier. And look at the order in the smoke passage: the earth is made and given its mountains and its food, and only then does Allah turn to the heaven while it is smoke, make seven heavens and set lamps in the nearest (Quran 41:9-12). The earth comes before the stars, when in fact the oldest stars are older than the earth by billions of years. Reading these verses as science does the Quran no favor.',
                 },
               ],
             },
@@ -73,11 +73,11 @@ export const scientificMiracles: Topic = {
         },
         {
           reply: 'Cosmology is not the strongest case. Embryology is. Quran 23:12-14 describes the drop, the clinging clot and the chewed lump in order, and Professor Keith Moore, a leading embryologist, said this could not have been known in the seventh century.',
-          answer: 'It was known in the second. The Greek physician Galen, in his book On Semen, divides the growth of the unborn child into four periods: first the form of semen, then a mass filled with blood that has the form of flesh, then an outline of the parts, then the limbs fully formed. He says nature “caused flesh to grow on and around all the bones”. That is close to the Quran’s sequence, more than four centuries earlier, and it shares the mistake: bones are not formed first and clothed with flesh afterwards. As for Professor Moore, his statements appeared in a short paper in an Islamic medical journal in 1986 and in his foreword to a special edition of his textbook “with Islamic Additions” by Sheikh Abdul Majeed al-Zindani, published in Jeddah in 1983. His later standard editions give the Quran only a short paragraph in their history of embryology.',
+          answer: 'It was known in the second. The Greek physician Galen, in his book On Semen, divides the growth of the unborn child into four periods: first the form of semen, then a mass filled with blood that has the form of flesh, then an outline of the parts, then the limbs fully formed. He says nature “caused flesh to grow on and around all the bones.” That is close to the Quran’s sequence, more than four centuries earlier, and it shares the mistake: bones are not formed first and clothed with flesh afterward. As for Professor Moore, his statements appeared in a short paper in an Islamic medical journal in 1986 and in his foreword to a special edition of his textbook “with Islamic Additions” by Sheikh Abdul Majeed al-Zindani, published in Jeddah in 1983. His later standard editions give the Quran only a short paragraph in their history of embryology.',
           followUps: [
             {
               reply: 'How would an unlettered man in Mecca have read a Greek medical book? And the Quran’s terms are more exact than Galen’s. Alaqah means a thing that clings, like a leech, which is what the early embryo looks like.',
-              answer: 'He did not need to read it. Galen says his first stage is what is seen “in abortions and in dissections”, and every community that loses pregnancies and slaughters animals has seen as much. As for alaqah, the classical commentators took it as a clot of blood, as the Jalalayn commentary says, and the hadith adds that the first gathering in the womb, the clot and the lump last forty days each (Sahih al-Bukhari 3208). The embryo is never a clot of blood, and at four months it is far beyond a shapeless lump. Commentators did notice that the word can also mean a leech, but the claim that this is exact embryology comes from modern writers.',
+              answer: 'He did not need to read it. Galen says his first stage is what is seen “in abortions and in dissections,” and every community that loses pregnancies and slaughters animals has seen as much. As for alaqah, the classical commentators took it as a clot of blood, as the Jalalayn commentary says, and the hadith adds that the first gathering in the womb, the clot and the lump last forty days each (Sahih al-Bukhari 3208). The embryo is never a clot of blood, and at four months it is far beyond a shapeless lump. Commentators did notice that the word can also mean a leech, but the claim that this is exact embryology comes from modern writers.',
               followUps: [
                 {
                   reply: 'That hadith is misread. Another says the angel comes to shape the child after forty-two nights (Sahih Muslim 2645), which is close to what embryologists say.',
@@ -101,7 +101,7 @@ export const scientificMiracles: Topic = {
     {
       id: 'sm-2',
       followUps: [
-        { reply: 'It says “he found it setting”. That is how it looked to him.', answer: 'The same story says he also reached the rising of the sun and found it rising on a people with no shelter from it (Quran 18:90). It treats the places where the sun sets and rises as places a traveller can reach. And Muhammad’s own explanation was that the sun goes to prostrate beneath the Throne (Sahih al-Bukhari 3199).',
+        { reply: 'It says “he found it setting.” That is how it looked to him.', answer: 'The same story says he also reached the rising of the sun and found it rising on a people with no shelter from it (Quran 18:90). It treats the places where the sun sets and rises as places a traveler can reach. And Muhammad’s own explanation was that the sun goes to prostrate beneath the Throne (Sahih al-Bukhari 3199).',
           followUps: [
             {
               reply: 'Classical scholars said the same long before modern science. The Jalalayn commentary says the setting in a spring is as it appeared to the eye, and Ibn Kathir calls the idea of reaching the place where the sun sets impossible.',
@@ -124,7 +124,7 @@ export const scientificMiracles: Topic = {
       ],
       objection: 'Quran 18:86 is only describing what Dhul-Qarnayn saw.',
       response:
-        'That’s a possible reading of the verse, and the translation adds “[as if]”. But Muhammad’s own explanation of the sun in Sahih al-Bukhari 3199 — that it travels to prostrate beneath the Throne each night — shows how he understood the sun’s movement. The sources together reflect an ancient view of the cosmos.',
+        'That’s a possible reading of the verse, and the translation adds “[as if].” But Muhammad’s own explanation of the sun in Sahih al-Bukhari 3199 — that it travels to prostrate beneath the Throne each night — shows how he understood the sun’s movement. The sources together reflect an ancient view of the cosmos.',
       keyPoints: ['Acknowledge the perspective reading.', 'Sahih al-Bukhari 3199 reveals the worldview.', 'Consistent with ancient cosmology.'],
       references: ['Quran 18:86', 'Sahih al-Bukhari 3199'],
     },
@@ -152,7 +152,7 @@ export const scientificMiracles: Topic = {
       ],
       objection: 'The Bible also has scientific errors, like the earth having pillars.',
       response:
-        'The Bible uses poetic and everyday language — like we still say “the sun rises”. Christians don’t claim the Bible contains hidden modern science as proof of inspiration. But Muslims who make the scientific-miracle argument are making that claim for the Quran, so the same standard must apply to it and to the Sahih hadith.',
+        'The Bible uses poetic and everyday language — like we still say “the sun rises.” Christians don’t claim the Bible contains hidden modern science as proof of inspiration. But Muslims who make the scientific-miracle argument are making that claim for the Quran, so the same standard must apply to it and to the Sahih hadith.',
       keyPoints: ['Phenomenological and poetic language.', 'Christians don’t make the science-miracle claim.', 'The burden is on whoever does.'],
       references: ['Psalm 19:1-6', 'Ecclesiastes 1:5'],
     },
@@ -164,7 +164,7 @@ export const scientificMiracles: Topic = {
       options: [
         'It sets in a spring of warm water',
         'It prostrates itself beneath the Throne',
-        'It passes round the far side of the earth',
+        'It passes around the far side of the earth',
         'It rests in the western sea until dawn',
       ],
       answer: 1,
@@ -204,7 +204,7 @@ export const scientificMiracles: Topic = {
         'Is the verse found in the oldest manuscripts?',
       ],
       answer: 2,
-      explanation: 'A “prediction” only recognised after the fact is not a prediction.',
+      explanation: 'A “prediction” only recognized after the fact is not a prediction.',
     },
     {
       id: 'sm-q5',
@@ -252,7 +252,7 @@ export const scientificMiracles: Topic = {
         '“We created it from smoke”',
       ],
       answer: 2,
-      explanation: 'Ibn Kathir takes it as “We made it vast”. Neither reads it as a universe that is still expanding.',
+      explanation: 'Ibn Kathir takes it as “We made it vast.” Neither reads it as a universe that is still expanding.',
     },
     {
       id: 'sm-q9',
@@ -340,7 +340,7 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q16',
-      question: 'Isaiah 40:22 says God “stretches out the heavens like a curtain”. How is that useful when a Muslim cites Quran 51:47 as the expanding universe?',
+      question: 'Isaiah 40:22 says God “stretches out the heavens like a curtain.” How is that useful when a Muslim cites Quran 51:47 as the expanding universe?',
       options: [
         'It proves the Bible described the expanding universe long before the Quran did',
         'It shows that Muhammad must have copied this verse directly from Isaiah',
@@ -472,7 +472,7 @@ export const scientificMiracles: Topic = {
         'They settle how Muhammad understood the sun’s movement',
         'They show the verse was added after Muhammad died',
         'They prove the verse speaks only from his perspective',
-        'They show that Muhammad knew the earth goes round the sun',
+        'They show that Muhammad knew the earth goes around the sun',
       ],
       answer: 0,
       explanation: 'Whatever the verse means, the hadith settle how Muhammad understood the sun’s movement.',
@@ -631,7 +631,7 @@ export const scientificMiracles: Topic = {
         'Bones formed first and then clothed with flesh',
       ],
       answer: 3,
-      explanation: 'Galen says nature caused flesh to grow on and around the bones, and so shares the mistake that bones form first and are clothed afterwards.',
+      explanation: 'Galen says nature caused flesh to grow on and around the bones, and so shares the mistake that bones form first and are clothed afterward.',
     },
     {
       id: 'sm-q41',
@@ -703,7 +703,7 @@ export const scientificMiracles: Topic = {
         'Say that the words “[as if]” are in the Arabic text',
       ],
       answer: 1,
-      explanation: 'That is a possible reading, and the translation adds “[as if]”. The stronger point is Muhammad’s own explanation in Sahih al-Bukhari 3199.',
+      explanation: 'That is a possible reading, and the translation adds “[as if].” The stronger point is Muhammad’s own explanation in Sahih al-Bukhari 3199.',
     },
     {
       id: 'sm-q47',
@@ -715,7 +715,7 @@ export const scientificMiracles: Topic = {
         'The place where the sun and moon meet',
       ],
       answer: 0,
-      explanation: 'The story treats the places where the sun sets and rises as places a traveller can reach.',
+      explanation: 'The story treats the places where the sun sets and rises as places a traveler can reach.',
     },
     {
       id: 'sm-q48',
@@ -758,12 +758,12 @@ export const scientificMiracles: Topic = {
       question: 'Why can the Bible speak of the sun rising without making a scientific error?',
       options: [
         'It uses everyday language, as we still do',
-        'The sun really does travel round the earth',
+        'The sun really does travel around the earth',
         'It hides modern science in its wording',
         'Its poetry was added at a later date',
       ],
       answer: 0,
-      explanation: 'The Bible uses poetic and everyday language, just as we still say “the sun rises”.',
+      explanation: 'The Bible uses poetic and everyday language, just as we still say “the sun rises.”',
     },
     {
       id: 'sm-q52',
@@ -779,7 +779,7 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q53',
-      question: 'A sceptic says Jesus was wrong to call the mustard seed the smallest of seeds. What does the lesson reply?',
+      question: 'A skeptic says Jesus was wrong to call the mustard seed the smallest of seeds. What does the lesson reply?',
       options: [
         'The mustard seed really is the smallest seed of all',
         'Jesus did not know very much about the plants of Galilee',
