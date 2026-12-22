@@ -103,7 +103,7 @@ export default function Home() {
             <p className="next-alt">Or go straight to <Link to={path.to}>{path.title}</Link></p>
           )}
           {!warmFirst && reviews > 0 && (
-            <p className="next-alt">Today’s warm-up is done. More reviews are due if you want <Link to="/today">another round</Link>.</p>
+            <p className="next-alt">Today’s warm-up is done. More reviews are due if you want <Link to="/today">another round</Link>, or see <Link to="/progress">what’s due</Link>.</p>
           )}
           {rank && next.track && (
             <Link to={`/track/${next.track.id}`} className="next-progress">
