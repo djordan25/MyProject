@@ -7,6 +7,7 @@ import TopicRow from '../components/TopicRow';
 import { trackCompletion } from '../lib/trackProgress';
 import ProgressBar from '../components/ProgressBar';
 import PlayerStrip from '../components/PlayerStrip';
+import DueCard from '../components/DueCard';
 
 export default function ProgressPage() {
   const p = useProgress();
@@ -32,6 +33,7 @@ export default function ProgressPage() {
           <EdStat label="Days this week" value={`${daysPractised(p)}/7`} />
         </EdStatGrid>
       </div>
+      <DueCard />
       {topLevelTracks.flatMap((t) => [t, ...subtracksOf(t)]).map((track) => {
         const pct = Math.round(trackCompletion(p, track) * 100);
         return (

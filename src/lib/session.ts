@@ -4,6 +4,7 @@ import { isDue, type Progress } from './progress';
 import { lockedTopicIds } from './path';
 import { verseId } from './verses';
 import { drawQuestions, dueIn } from './quizDraw';
+import { dueObjections } from './due';
 import { dueRecall, type RecallItem } from './recall';
 
 export interface SessionDrill {
@@ -29,6 +30,19 @@ const QUIZ = 2;
 const QUIZ_REVIEWS = 5;
 const RECALL_REVIEWS = 3;
 
+const minutesFor = (drills: SessionDrill[], recall: RecallItem[], quiz: QuizQuestion[]): number =>
+  drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil((quiz.length + recall.length) / 2);
+
+/** One round of a review backlog: only what is due in these topics, with nothing new. */
+export const DUE_ROUND = { objections: 5, recall: 5, quiz: 10 };
+
+export function buildDueSession(topics: Topic[], p: Progress, now = Date.now()): Session {
+  const drills = dueObjections(topics, p, now).slice(0, DUE_ROUND.objections).map((d): SessionDrill => ({ ...d, kind: 'review' }));
+  const recall = dueRecall(topics, p, now).slice(0, DUE_ROUND.recall);
+  const quiz = dueIn(topics.flatMap((t) => t.quiz), p, now).slice(0, DUE_ROUND.quiz);
+  return { drills, recall, quiz, quizReviews: quiz.length, verse: null, minutes: minutesFor(drills, recall, quiz) };
+}
+
 /**
  * Today's practice: up to three due reviews (oldest first), one new objection, up to three recall items that are due, then the quiz: up to five questions
  * from any lesson that are due again, topped up to at least two with questions on the same topics as the objections.
@@ -37,9 +51,7 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
   const ordered = orderedTopics(audience);
   const all = ordered.flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })));
 
-  const due = all
-    .filter(({ objection }) => p.drills[objection.id] && isDue(p, objection.id, now))
-    .sort((a, b) => (p.review[a.objection.id]?.due ?? 0) - (p.review[b.objection.id]?.due ?? 0))
+  const due = dueObjections(ordered, p, now)
     .slice(0, MAX_REVIEWS)
     .map((d): SessionDrill => ({ ...d, kind: 'review' }));
 
@@ -66,12 +78,11 @@ export function buildSession(p: Progress, audience: Audience | null = null, now 
 
   const recall = dueRecall(ordered, p, now).slice(0, RECALL_REVIEWS);
 
-  const minutes = drills.reduce((m, d) => m + (d.kind === 'new' ? 2 : 1), 0) + Math.ceil((quiz.length + recall.length) / 2);
   // The saved verse that has waited longest, if one is due.
   const verse =
     (p.verses ?? [])
       .filter((r) => isDue(p, verseId(r), now))
       .sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0))[0] ?? null;
 
-  return { drills, quiz, quizReviews: reviews.length, recall, verse, minutes: minutes + (verse ? 1 : 0) };
+  return { drills, quiz, quizReviews: reviews.length, recall, verse, minutes: minutesFor(drills, recall, quiz) + (verse ? 1 : 0) };
 }

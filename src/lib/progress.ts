@@ -211,9 +211,9 @@ export function questionDue(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId
   return last === 0 || (last === 1 && (p.quizDue?.[questionId]?.due ?? 0) <= now);
 }
 
-/** Due if never mastered, marked for review, or its review date has arrived. */
+/** Due if never practised, or its review date has arrived: at once after "again", the next day after "shaky", as the buttons say. */
 export function isDue(p: Progress, objectionId: string, now = Date.now()): boolean {
-  return p.drills[objectionId] !== 'got' || (p.review[objectionId]?.due ?? 0) <= now;
+  return !p.drills[objectionId] || (p.review[objectionId]?.due ?? 0) <= now;
 }
 
 const KEY = 'apologetics-progress-v1';

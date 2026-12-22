@@ -14,6 +14,7 @@ import MixedQuiz from './pages/MixedQuiz';
 import RecallPage from './pages/RecallPage';
 import NotFound from './pages/NotFound';
 import Session from './pages/Session';
+import DueSession from './pages/DueSession';
 import Verses from './pages/Verses';
 import Journal from './pages/Journal';
 import Play from './pages/Play';
@@ -45,13 +46,13 @@ const isActive = (to: string, path: string) =>
       ? ['/practice', '/verses'].some((x) => path.startsWith(x))
       : to === '/play'
         ? ['/play', '/quiz', '/recall'].some((x) => path.startsWith(x))
-      : path.startsWith(to) || (to === '/progress' && path.startsWith('/journal'));
+      : path.startsWith(to) || (to === '/progress' && ['/journal', '/due'].some((x) => path.startsWith(x)));
 
 export default function App() {
   const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
-  // The daily session hides navigation so the learner can focus.
-  const focus = path === '/today';
+  // The daily session and review rounds hide navigation so the learner can focus.
+  const focus = path === '/today' || path.startsWith('/due');
   return (
     <PassageProvider>
       <div className={`app${focus ? ' focus' : ''}`}>
@@ -87,6 +88,7 @@ export default function App() {
             <Route path="/quiz" element={<MixedQuiz />} />
             <Route path="/recall" element={<RecallPage />} />
             <Route path="/today" element={<Session />} />
+            <Route path="/due/:trackId?" element={<DueSession />} />
             <Route path="/verses" element={<Verses />} />
             <Route path="/journal" element={<Journal />} />
             <Route path="/play" element={<Play />} />

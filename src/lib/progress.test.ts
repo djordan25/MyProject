@@ -31,6 +31,17 @@ describe('spaced repetition', () => {
     expect(isDue(p, 'legacy', now)).toBe(true);
     expect(isDue(p, 'fresh', now)).toBe(false);
   });
+
+  it('brings an objection rated shaky back the next day, as its button says, and one rated again at once', () => {
+    progress.reset();
+    progress.rateDrill('a', 'shaky');
+    progress.rateDrill('b', 'again');
+    const p = JSON.parse(progress.exportJson()) as Progress;
+    expect(isDue(p, 'a')).toBe(false);
+    expect(isDue(p, 'a', Date.now() + DAY)).toBe(true);
+    expect(isDue(p, 'b')).toBe(true);
+    progress.reset();
+  });
 });
 
 describe('confidence ratings', () => {

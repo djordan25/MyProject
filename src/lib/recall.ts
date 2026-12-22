@@ -107,12 +107,16 @@ export const sectionOf = (r: { id: string }): string => r.id.replace(/:[^:]*$/, 
 export const onePerSection = (items: RecallItem[]): RecallItem[] =>
   items.filter((r, i) => items.findIndex((x) => sectionOf(x) === sectionOf(r)) === i);
 
-/** Recall items from any lesson that are due again, missed ones first, then those waiting longest; one per section. */
-export function dueRecall(topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): RecallItem[] {
-  // Only lessons with a due item are built, because home asks this on every render.
+/** Every recall item from these lessons that is due again, missed ones first, then those waiting longest. */
+export function dueRecallItems(topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): RecallItem[] {
+  // Only lessons with a due item are built, because pages ask this on every render.
   const ids = new Set(Object.keys(p.quizLog ?? {}).filter((id) => id.startsWith('recall:') && questionDue(p, id, now)).map((id) => id.split(':')[1]));
-  return ids.size ? onePerSection(dueIn(topics.filter((t) => ids.has(t.id)).flatMap(recallItems), p, now)) : [];
+  return ids.size ? dueIn(topics.filter((t) => ids.has(t.id)).flatMap(recallItems), p, now) : [];
 }
+
+/** The due recall items for one round: at most one per section. */
+export const dueRecall = (topics: Topic[], p: Pick<Progress, 'quizLog' | 'quizDue'>, now = Date.now()): RecallItem[] =>
+  onePerSection(dueRecallItems(topics, p, now));
 
 /** Random order, but where a section has both, its gap comes before the passage item that prints the whole line. */
 function gapsFirst(items: RecallItem[]): RecallItem[] {
