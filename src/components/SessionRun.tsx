@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import Drill from './Drill';
 import Quiz from './Quiz';
 import Recall from './Recall';
+import ReminderCard from './ReminderCard';
 import VerseDrill from './VerseDrill';
 import { EdProgressSegmented, EdStat, EdStatGrid } from 'editorial-ui';
 import Seal from './Seal';
@@ -50,6 +51,7 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
 
   if (done) {
     return (
+      <>
       <section className="card done">
         <Seal size={72} label="Session seal" />
         <div className="eyebrow">{eyebrow}</div>
@@ -67,6 +69,8 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
         <p className="done-verse">“…with gentleness and respect.”<span className="mono">1 Pet 3:15</span></p>
         <div className="row center">{actions}</div>
       </section>
+      <ReminderCard offer />
+      </>
     );
   }
 

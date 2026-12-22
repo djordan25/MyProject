@@ -5,7 +5,7 @@ import { getTopic, trackForTopic, type Topic, type Track } from '../content';
 import { currentStreak, DAILY_GOAL, levelOf, useProgress, warmedUpToday, xpToday } from '../lib/progress';
 import { nextStep, stepLink, topicCleared, topicStarted, trackRank } from '../lib/path';
 import { examStatus } from '../lib/exam';
-import { buildSession } from '../lib/session';
+import { buildSession, reviewsIn } from '../lib/session';
 import { AUDIENCES, DOUBTS_FIRST, orderedTracks, useAudience } from '../lib/profile';
 import Onboarding from '../components/Onboarding';
 import Emblem from '../components/Emblem';
@@ -54,7 +54,7 @@ export default function Home() {
     .find((t) => t.step || t.exam);
   const step = lead?.step;
   const session = buildSession(p, audience);
-  const reviews = session.drills.filter((d) => d.kind === 'review').length + session.quizReviews + session.recall.length;
+  const reviews = reviewsIn(session);
 
   // The step on the path, kept as the second choice when reviews come first.
   const path: Next | null = doubt

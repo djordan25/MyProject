@@ -4,8 +4,9 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 const here = (p: string) => decodeURIComponent(new URL(p, import.meta.url).pathname);
 
+// `--mode native` builds the phone app (Capacitor); otherwise this is the website.
 // Relative base + HashRouter = deploys to any static host (GitHub Pages, Netlify, Cloudflare Pages) with no config.
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   base: './',
   resolve: {
     alias: [
@@ -17,6 +18,7 @@ export default defineConfig({
   },
   test: { include: ['src/**/*.test.ts'] },
   build: {
+    outDir: mode === 'native' ? 'dist-app' : 'dist',
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
       output: {
@@ -32,7 +34,13 @@ export default defineConfig({
   },
   plugins: [
     react(),
+    // The phone app starts from its own file, which loads the saved progress before anything reads it.
+    mode === 'native' && {
+      name: 'native-entry',
+      transformIndexHtml: { order: 'pre' as const, handler: (html: string) => html.replace('/src/main.tsx', '/src/native/main.tsx') },
+    },
     VitePWA({
+      disable: mode === 'native', // the phone app carries its own files, so it has nothing to cache
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       workbox: { maximumFileSizeToCacheInBytes: 4 * 1024 * 1024, globPatterns: ['**/*.{js,css,html,svg,png,woff2}'] },
@@ -53,4 +61,4 @@ export default defineConfig({
       },
     }),
   ],
-});
+}));

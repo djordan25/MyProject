@@ -1,3 +1,4 @@
+import { bridge, isNative } from './native';
 import type { Objection } from '../content';
 
 /** Fixed light-theme colors, so a shared image looks the same whatever theme the sharer uses. */
@@ -170,6 +171,7 @@ export async function renderShareCard(o: Objection, topic: string): Promise<Blob
 export async function shareCard(o: Objection, topic: string): Promise<'shared' | 'downloaded' | 'canceled'> {
   const blob = await renderShareCard(o, topic);
   const name = `${o.id}.png`;
+  if (isNative) return (await (await bridge()).shareFile(name, blob, o.objection)) ? 'shared' : 'canceled';
   const file = new File([blob], name, { type: 'image/png' });
   if (navigator.canShare?.({ files: [file] })) {
     try {

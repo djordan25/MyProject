@@ -333,6 +333,17 @@ select {
 }
 .deck-count { font: 11px/16px var(--ed-font-mono); color: var(--ed-color-text-muted); margin: 0 0 var(--ed-space-2); }
 
+.reminder { display: flex; flex-direction: column; gap: var(--ed-space-3); }
+.reminder h2, .reminder p { margin: 0; }
+.reminder h2 { display: flex; align-items: center; gap: var(--ed-space-2); font-size: var(--ed-font-size-lg); }
+.reminder .row { flex-wrap: wrap; }
+.reminder-time { display: inline-flex; align-items: center; gap: var(--ed-space-2); font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
+.reminder-time input {
+  font: inherit; font-size: 16px; height: var(--ed-control-h-md); padding: 0 var(--ed-space-3); border-radius: var(--ed-radius-sm);
+  border: 1px solid var(--ed-color-hairline-strong); background: var(--ed-color-surface-input); color: var(--ed-color-text-primary);
+}
+.reminder-blocked { font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
+
 /* ---------- Quiz ---------- */
 .quiz h2 { font-size: var(--ed-font-size-xl); line-height: 28px; font-weight: var(--ed-font-weight-semibold); }
 .options { display: flex; flex-direction: column; gap: var(--ed-space-2); margin-top: var(--ed-space-4); }

@@ -10,6 +10,7 @@ import ProgressPage from './pages/ProgressPage';
 import Search from './pages/Search';
 import About from './pages/About';
 import Glossary from './pages/Glossary';
+import Privacy from './pages/Privacy';
 import MixedQuiz from './pages/MixedQuiz';
 import RecallPage from './pages/RecallPage';
 import NotFound from './pages/NotFound';
@@ -85,6 +86,7 @@ export default function App() {
             <Route path="/search" element={<Search />} />
             <Route path="/about" element={<About />} />
             <Route path="/glossary" element={<Glossary />} />
+            <Route path="/privacy" element={<Privacy />} />
             <Route path="/quiz" element={<MixedQuiz />} />
             <Route path="/recall" element={<RecallPage />} />
             <Route path="/today" element={<Session />} />
@@ -120,6 +122,7 @@ export default function App() {
           <div className="footer-links">
             <NavLink to="/about">About and sources</NavLink>
             <NavLink to="/glossary">Glossary</NavLink>
+            <NavLink to="/privacy">Privacy</NavLink>
             <button
               className="theme-toggle"
               onClick={() => {

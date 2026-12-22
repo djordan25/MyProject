@@ -1,0 +1,94 @@
+# Builds the Android and iPhone apps and tries each on a simulated phone. Runs only when the phone side changes,
+# or from the Actions tab: Apple build machines are slow, and cost money if the repository is ever made private.
+name: Phone apps
+
+on:
+  push:
+    paths:
+      - 'android/**'
+      - 'ios/**'
+      - 'src/native/**'
+      - 'capacitor.config.ts'
+      - 'package-lock.json'
+      - '.github/workflows/apps.yml'
+      - '.github/device-checks/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apps-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - run: npm run build:app
+      # The store version is signed here with a throwaway key, only so that it can be tried. It is not kept: Google Play
+      # ties an app to the key of its first upload, which must be the owner's own.
+      - run: |
+          keytool -genkeypair -keystore "$ANDROID_KEYSTORE" -storepass throwaway -keypass throwaway -alias throwaway \
+            -keyalg RSA -validity 2 -dname 'CN=Throwaway'
+          ./gradlew assembleDebug assembleRelease bundleRelease
+        working-directory: android
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
+          ANDROID_KEYSTORE: ${{ runner.temp }}/throwaway.jks
+          ANDROID_KEYSTORE_PASSWORD: throwaway
+          ANDROID_KEY_ALIAS: throwaway
+          ANDROID_KEY_PASSWORD: throwaway
+      - uses: actions/upload-artifact@v4
+        with: { name: android-test-app, path: android/app/build/outputs/apk/debug/app-debug.apk }
+      - name: Allow the emulator to use hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: node .github/device-checks/android.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: android-screens, path: screens }
+
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci
+      - run: npm run build:app
+      - name: Build for the simulator
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Build for a real iPhone, unsigned
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Try it on a simulated iPhone
+        env:
+          MAESTRO_CLI_NO_ANALYTICS: 1
+        run: bash .github/device-checks/ios.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: ios-screens, path: screens }

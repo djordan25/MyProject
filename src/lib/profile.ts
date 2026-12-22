@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { store } from './store';
 import { getTopic, topLevelTracks, topicsInTrack, type Topic, type Track } from '../content';
 
 /** Who the learner is preparing to talk with; shapes the order of tracks, topics and daily practice. */
@@ -17,12 +18,8 @@ export const DOUBTS_FIRST = ['problem-of-evil', 'hard-passages', 'existence-of-g
 const KEY = 'apologetics-audience';
 
 function load(): Audience | null {
-  try {
-    const v = localStorage.getItem(KEY);
-    return AUDIENCES.some((a) => a.id === v) ? (v as Audience) : null;
-  } catch {
-    return null;
-  }
+  const v = store.get(KEY);
+  return AUDIENCES.some((a) => a.id === v) ? (v as Audience) : null;
 }
 
 let audience = load();
@@ -30,11 +27,7 @@ const listeners = new Set<() => void>();
 
 export function setAudience(a: Audience): void {
   audience = a;
-  try {
-    localStorage.setItem(KEY, a);
-  } catch {
-    /* storage unavailable: the choice lasts for this visit only */
-  }
+  store.set(KEY, a);
   listeners.forEach((l) => l());
 }
 

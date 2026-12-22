@@ -1,15 +1,12 @@
 import { useState } from 'react';
+import { store } from './store';
 
 export type DrillFormat = 'sparring' | 'cards' | 'listen';
 const KEY = 'apologetics-drill-format';
 
 function load(): DrillFormat {
-  try {
-    const v = localStorage.getItem(KEY);
-    return v === 'cards' || v === 'listen' ? v : 'sparring';
-  } catch {
-    return 'sparring';
-  }
+  const v = store.get(KEY);
+  return v === 'cards' || v === 'listen' ? v : 'sparring';
 }
 
 /** Whether objections are practiced as a conversation or as cards; remembered on this device. */
@@ -19,11 +16,7 @@ export function useDrillFormat(): [DrillFormat, (f: DrillFormat) => void] {
     format,
     (f) => {
       setFormat(f);
-      try {
-        localStorage.setItem(KEY, f);
-      } catch {
-        /* storage unavailable: the choice lasts for this visit only */
-      }
+      store.set(KEY, f);
     },
   ];
 }

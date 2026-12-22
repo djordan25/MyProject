@@ -1,15 +1,14 @@
+import { setBars } from './native';
+import { store } from './store';
+
 export type Theme = 'auto' | 'light' | 'dark';
 
 const KEY = 'apologetics-theme';
 const dark = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches;
 
 export function loadTheme(): Theme {
-  try {
-    const t = localStorage.getItem(KEY);
-    return t === 'light' || t === 'dark' ? t : 'auto';
-  } catch {
-    return 'auto';
-  }
+  const t = store.get(KEY);
+  return t === 'light' || t === 'dark' ? t : 'auto';
 }
 
 let current: Theme = 'auto';
@@ -19,6 +18,7 @@ function paint() {
   const resolved = current === 'auto' ? (dark() ? 'dark' : 'light') : current;
   document.documentElement.dataset.theme = resolved;
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0e1216' : '#f8fafd');
+  setBars(resolved);
 }
 
 if (typeof window !== 'undefined' && window.matchMedia) {
@@ -33,12 +33,7 @@ if (typeof window !== 'undefined' && window.matchMedia) {
 export function applyTheme(theme: Theme): void {
   current = theme;
   paint();
-  try {
-    if (theme === 'auto') localStorage.removeItem(KEY);
-    else localStorage.setItem(KEY, theme);
-  } catch {
-    /* storage unavailable: the choice lasts for this visit only */
-  }
+  store.set(KEY, theme === 'auto' ? null : theme);
 }
 
 export const nextTheme = (t: Theme): Theme => (t === 'auto' ? 'light' : t === 'light' ? 'dark' : 'auto');

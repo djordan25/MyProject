@@ -1,5 +1,7 @@
-/** Text-to-speech with the browser's built-in voices. Works offline where the device has a local voice. */
-export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+import { bridge, isNative } from './native';
+
+/** Text-to-speech with the device's built-in voices. Works offline where the device has a local voice. */
+export const canSpeak = isNative || (typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window);
 
 export interface Segment {
   text: string;
@@ -32,15 +34,31 @@ function pickVoice(): SpeechSynthesisVoice | null {
   return voice;
 }
 
+/** Reads one sentence, then calls back. */
+function utter(text: string, rate: number, done: () => void): void {
+  if (isNative) {
+    void bridge().then((b) => b.say(text, rate)).then(done, done);
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(text);
+  const v = pickVoice();
+  if (v) u.voice = v;
+  u.rate = rate;
+  u.onend = done;
+  u.onerror = done;
+  window.speechSynthesis.speak(u);
+}
+
+const hush = () => (isNative ? void bridge().then((b) => b.hush()) : window.speechSynthesis.cancel());
+
 /**
  * Reads the segments in order. Returns a function that stops reading.
  * onSegment fires as each segment starts; onEnd once all have been read (not when stopped).
  */
 export function speak(segments: Segment[], handlers: { onSegment?: (i: number) => void; onEnd?: () => void } = {}, rate = 1): () => void {
-  const synth = window.speechSynthesis;
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | undefined;
-  synth.cancel();
+  hush();
 
   const play = (i: number) => {
     if (stopped) return;
@@ -53,13 +71,7 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
         timer = setTimeout(() => play(i + 1), segments[i].pauseAfter ?? 400);
         return;
       }
-      const u = new SpeechSynthesisUtterance(parts[j]);
-      const v = pickVoice();
-      if (v) u.voice = v;
-      u.rate = rate;
-      u.onend = () => say(j + 1);
-      u.onerror = () => say(j + 1);
-      synth.speak(u);
+      utter(parts[j], rate, () => say(j + 1));
     };
     say(0);
   };
@@ -68,6 +80,6 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
   return () => {
     stopped = true;
     clearTimeout(timer);
-    synth.cancel();
+    hush();
   };
 }
