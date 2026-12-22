@@ -10,7 +10,7 @@ export const hadithReliability: Topic = {
       heading: 'Why the hadith matter so much',
       keyLine: 'The reliability of the hadith is no side issue, because Islam as nearly all Muslims practice it cannot function without them.',
       body: [
-        'The Quran rarely explains itself. Its context, the details of the five daily prayers, the story of how the Quran was collected, and almost everything known about Muhammad’s life come from the hadith. The Quran commands obedience to the Messenger (Quran 3:32) and calls him “an excellent pattern” (Quran 33:21) — and his example is known through the hadith.',
+        'The Quran rarely explains itself. Its context, the details of the five daily prayers, the story of how the Quran was collected, and almost everything known about Muhammad’s life come from the hadith. The Quran commands obedience to the Messenger (Quran 3:32) and calls him “a good example” (Quran 33:21) — and his example is known through the hadith.',
         'So the reliability of the hadith is not a side issue. Without them, Islam as practiced by nearly all Muslims cannot function.',
       ],
       references: ['Quran 3:32', 'Quran 33:21'],
@@ -26,10 +26,10 @@ export const hadithReliability: Topic = {
       references: ['1 Corinthians 15:6', 'Luke 1:1-4'],
     },
     {
-      heading: '“Do not write anything from me”',
+      heading: 'Told not to write it down',
       keyLine: 'On one report Muhammad told his followers not to write down his words, and for about a century most hadith were passed on by word of mouth.',
       body: [
-        'Muhammad said: “Do not take down anything from me, and he who took down anything from me except the Qur’an, he should efface that” (Sahih Muslim 3004).',
+        'One report has Muhammad say, “Do not take down anything from me.” Whoever had written down anything from him other than the Quran was to erase it, though passing on his words was allowed (Sahih Muslim 3004).',
         'So, on this report, the earliest Muslims were told not to write down his words, though other reports have him allow it. Some companions did keep notes — Abu Huraira said Abdullah bin Amr “used to write them” (Sahih al-Bukhari 113) — but most hadith were passed on by word of mouth, with private notes as aids, until writing on a large scale began about a century after Muhammad.',
       ],
       references: ['Sahih Muslim 3004', 'Sahih al-Bukhari 113'],
@@ -38,7 +38,7 @@ export const hadithReliability: Topic = {
       heading: 'Fabrication was a known problem',
       keyLine: 'Islamic scholars openly acknowledge that fabricated hadith were produced in large numbers for political, sectarian and personal reasons.',
       body: [
-        'Muhammad repeatedly warned: “Whoever tells a lie against me intentionally, then (surely) let him occupy his seat in Hell-fire” (Sahih al-Bukhari 108; see also 107 and 110). Az-Zubair said this warning was why he narrated so few hadith (Sahih al-Bukhari 107), and Anas said the same (Sahih al-Bukhari 108). The warning only makes sense if false reports were a real danger.',
+        'Muhammad repeatedly warned that anyone who lied about him, or in some versions did so on purpose, would take his place in the Fire (Sahih al-Bukhari 108; see also 107 and 110). Az-Zubair said this warning was why he narrated so few hadith (Sahih al-Bukhari 107), and Anas said the same (Sahih al-Bukhari 108). The warning only makes sense if false reports were a real danger.',
         'Muslim tradition itself reports that al-Bukhari chose his Sahih from a pool of some 600,000 narrations. That figure counts each chain as a separate narration, and he did not claim that everything he left out was false. Islamic scholars openly acknowledge that fabricated hadith were produced in large numbers for political, sectarian and personal reasons.',
         'Different Muslim groups accept different hadith: Shia Muslims reject much of Bukhari and Muslim and have their own collections, while the small modern “Quran-only” movement rejects hadith altogether. No single body of reports is accepted by all Muslims.',
       ],
@@ -49,12 +49,12 @@ export const hadithReliability: Topic = {
       keyLine: 'Whether the Sahih hadith are reliable or not, Islam’s claim to a perfectly preserved and verified revelation is undermined.',
       body: [
         'Either the Sahih hadith are reliable, or they are not.',
-        'If they are reliable, then Muslims must accept what they report: the Quran’s fragile collection and burned variants (Sahih al-Bukhari 4986, 4987), verses that were lost (Sahih Muslim 1452), Muhammad being under a spell (Sahih al-Bukhari 5763), and his description of his own death (Sahih al-Bukhari 4428).',
+        'If they are reliable, then Muslims must accept what they report: the Quran’s fragile collection and burned variants (Sahih al-Bukhari 4986, 4987), a verse that was being recited when Muhammad died but is not in the Quran today (Sahih Muslim 1452), Muhammad being under a spell (Sahih al-Bukhari 5763), and his description of his own death (Sahih al-Bukhari 4428).',
         'If they are not reliable, then Islam loses the source of its prayers, its law, its account of the Quran’s preservation, and nearly everything it knows about Muhammad. The claim that the Quran was perfectly preserved itself rests on reports transmitted the same way.',
       ],
       argument: [
         'Islamic practice and the history of the Quran depend on the Sahih hadith.',
-        'If the Sahih hadith are reliable, they report lost verses, burned variants, and serious problems in Muhammad’s life.',
+        'If the Sahih hadith are reliable, they report missing verses, burned variants, and serious problems in Muhammad’s life.',
         'If they are unreliable, Islam loses its knowledge of Muhammad, its law and the Quran’s history.',
         'Either way, Islam’s claim to a perfectly preserved and verified revelation is undermined.',
       ],
@@ -65,7 +65,7 @@ export const hadithReliability: Topic = {
       keyLine: 'In most conversations, take Islam’s sources at face value and hold Sunni Muslims to what their trusted books say.',
       body: [
         'Christians answer Islam in two ways. The internal critique takes Islam’s sources at face value: “Your own most authentic books say this.” The historical critique asks whether those sources are reliable at all. Both are legitimate, but they pull in opposite directions, so don’t mix them carelessly.',
-        'If you tell a Muslim the hadith are unreliable and then quote Sahih al-Bukhari to prove that verses were lost, you hand them an easy exit: “You said yourself the hadith can’t be trusted.”',
+        'If you tell a Muslim the hadith are unreliable and then quote Sahih Muslim to prove that verses went missing, you hand them an easy exit: “You said yourself the hadith can’t be trusted.”',
         'In most conversations, lead with the internal critique. Sunni Muslims accept Sahih al-Bukhari and Sahih Muslim as authentic, so hold them to what those books say.',
         'Keep the material in this lesson for two situations. First, when a Muslim claims that Islam’s sources are historically certain while the Bible’s are not: ask for one standard applied to both. Second, when a Muslim dismisses a Sahih hadith as “weak” to escape a problem: ask what is left of Islam’s history, law and prayer without Bukhari and Muslim.',
       ],
@@ -113,7 +113,7 @@ export const hadithReliability: Topic = {
           followUps: [
             {
               reply: 'No, tell me what you believe. If you think the hadith are unreliable, you have no right to quote them at all.',
-              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because nobody had a reason to invent it. No Muslim would make up a story of verses lost from the Quran (Sahih Muslim 1452) or of a prophet under a spell (Sahih al-Bukhari 5763). So the reports I quote are the ones that have the best claim to be genuine, even for a skeptic.',
+              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because nobody had a reason to invent it. No Muslim would make up a story of a recited verse that is no longer in the Quran (Sahih Muslim 1452) or of a prophet under a spell (Sahih al-Bukhari 5763). So the reports I quote are the ones that have the best claim to be genuine, even for a skeptic.',
               followUps: [
                 {
                   reply: 'Those reports were planted by hypocrites and enemies of Islam to discredit the Prophet.',
@@ -135,14 +135,14 @@ export const hadithReliability: Topic = {
           followUps: [
             {
               reply: 'Abrogation is taught by the Quran itself (Quran 2:106). An abrogated verse is not a lost verse.',
-              answer: 'Quran 2:106 says Allah replaces what he abrogates with something better or similar. But Aisha says this verse was still being recited when the Prophet died. After his death no revelation could come to abrogate anything. So either it was abrogated by someone other than Allah, or it dropped out. I am only following what Aisha says in Sahih Muslim.',
+              answer: 'Quran 2:106 says Allah replaces what he abrogates with something better or similar. And Aisha’s words do leave room for a verse withdrawn so late that some had not heard. But she does not say this one was withdrawn. She says that it was among what was recited of the Quran when the Prophet died, and after his death no revelation could come to abrogate anything. The late abrogation is the scholars’ way of explaining why a verse she knew is no longer there. I am only following what she says in Sahih Muslim.',
             },
           ],
         },
       ],
       objection: 'You use the hadith when it suits you, but say they are unreliable. That’s inconsistent.',
       response:
-        'Good question. I’m using them because you accept them as authentic — it’s an internal critique. I’m asking you to be consistent: if Bukhari is reliable, then its reports about lost verses and burned copies are reliable too. If it isn’t, then where does Islam get its knowledge of Muhammad and the Quran’s history? That’s the dilemma.',
+        'Good question. I’m using them because you accept them as authentic — it’s an internal critique. I’m asking you to be consistent: if Bukhari is reliable, then its report about burned copies is reliable too, and so is Muslim’s about a missing verse. If it isn’t, then where does Islam get its knowledge of Muhammad and the Quran’s history? That’s the dilemma.',
       keyPoints: ['Internal critique: their accepted sources.', 'Consistency is the point.', 'Either horn causes problems.'],
       references: ['Sahih al-Bukhari 4987', 'Sahih Muslim 1452'],
     },
@@ -171,7 +171,7 @@ export const hadithReliability: Topic = {
         },
         {
           reply: 'The Arabs were an oral people with extraordinary memories. They could carry a report word for word across generations.',
-          answer: 'Trained memory is real, and it counts just as much for the first-century Jewish disciples, who learned their teacher’s words by heart. But the hadith themselves show memory failing. Muhammad said a man’s recitation had reminded him of verses “which I was caused to forget” (Sahih al-Bukhari 5038). And if memory had been enough, there would have been no flood of false reports for the scholars to sift, and no need for a science of hadith at all.',
+          answer: 'Trained memory is real, and it counts just as much for the first-century Jewish disciples, who learned their teacher’s words by heart. But the hadith themselves show memory failing. Muhammad said a man’s recitation had reminded him of verses “which I was caused to forget” (Sahih al-Bukhari 5038). Muslims understand that Allah caused it, but it still took another man’s recitation to bring them back. And if memory had been enough, there would have been no flood of false reports for the scholars to sift, and no need for a science of hadith at all.',
         },
       ],
       objection: 'The New Testament also came from oral tradition before it was written down.',
@@ -222,7 +222,7 @@ export const hadithReliability: Topic = {
       question: 'What did Muhammad say about writing down his words (Sahih Muslim 3004)?',
       options: [
         'Write down everything I say, alongside the Quran itself',
-        'Do not take down anything from me except the Quran',
+        'Write nothing from me but the Quran; erase the rest',
         'Let only Abdullah bin Amr write down my words',
         'Learn my words by heart and teach them in Arabic',
       ],
@@ -274,9 +274,9 @@ export const hadithReliability: Topic = {
     },
     {
       id: 'hr-q7',
-      question: 'Why is it a mistake to say “the hadith are unreliable” and then quote Sahih al-Bukhari to prove that verses were lost?',
+      question: 'Why is it a mistake to say “the hadith are unreliable” and then quote Sahih Muslim to prove that verses went missing?',
       options: [
-        'Bukhari never mentions verses lost from the Quran',
+        'Sahih Muslim never mentions any verse of the Quran',
         'Christians have no right to quote books that Muslims hold sacred',
         'The hadith were written before the Quran was collected',
         'The Muslim can answer that you said the hadith can’t be trusted',
@@ -286,7 +286,7 @@ export const hadithReliability: Topic = {
     },
     {
       id: 'hr-q8',
-      question: 'According to Abu Huraira, which companion “used to write” hadith (Sahih al-Bukhari 113)?',
+      question: 'According to Abu Huraira, which companion wrote hadith down (Sahih al-Bukhari 113)?',
       options: [
         'Az-Zubair',
         'Abdullah bin Amr',
@@ -350,7 +350,7 @@ export const hadithReliability: Topic = {
       options: [
         'Write down every revelation as soon as it comes',
         'Judge by the Torah and the Gospel before all else',
-        'Obey the Messenger; he is an excellent pattern',
+        'Obey the Messenger, who is “a good example”',
         'Learn the Quran by heart and recite it daily',
       ],
       answer: 2,
@@ -390,7 +390,7 @@ export const hadithReliability: Topic = {
         'Because they have the longest chains of narrators',
       ],
       answer: 2,
-      explanation: 'No Muslim would make up a report that part of the Quran was lost (Sahih Muslim 1452), so such reports have a strong claim to be genuine.',
+      explanation: 'No Muslim would make up a report of a recited verse that is no longer in the Quran (Sahih Muslim 1452), so such reports have a strong claim to be genuine.',
     },
     {
       id: 'hr-q17',
@@ -435,10 +435,10 @@ export const hadithReliability: Topic = {
         'The story of how the Quran was collected',
         'The Arabic wording of the Quran itself',
         'The command to obey the Messenger',
-        'That Muhammad is called an excellent pattern',
+        'That Muhammad is called “a good example”',
       ],
       answer: 0,
-      explanation: 'The story of how the Quran was collected comes from the hadith; the command to obey the Messenger and the “excellent pattern” are in the Quran (3:32; 33:21).',
+      explanation: 'The story of how the Quran was collected comes from the hadith; the command to obey the Messenger and the “good example” are in the Quran (3:32; 33:21).',
     },
     {
       id: 'hr-q21',
@@ -522,7 +522,7 @@ export const hadithReliability: Topic = {
         'Nobody wrote down any of his words for a century',
       ],
       answer: 3,
-      explanation: 'Some companions did keep notes; Abu Huraira said Abdullah bin Amr “used to write them.” Most hadith were oral, not all.',
+      explanation: 'Some companions did keep notes; Abu Huraira said that Abdullah bin Amr did. Most hadith were oral, not all.',
     },
     {
       id: 'hr-q28',
@@ -603,10 +603,10 @@ export const hadithReliability: Topic = {
         'That Muhammad wrote down all of his own sayings',
         'That every other hadith collection is also reliable',
         'That the Quran was gathered into one book in his lifetime',
-        'Lost verses, burned variants and Muhammad under a spell',
+        'Missing verses, burned variants and Muhammad under a spell',
       ],
       answer: 3,
-      explanation: 'The Sahih hadith report the Quran’s fragile collection and burned variants, lost verses, and Muhammad being under a spell.',
+      explanation: 'The Sahih hadith report the Quran’s fragile collection and burned variants, a verse no longer in it, and Muhammad being under a spell.',
     },
     {
       id: 'hr-q35',
@@ -762,7 +762,7 @@ export const hadithReliability: Topic = {
         'It was still recited when he died, and no revelation came after',
       ],
       answer: 3,
-      explanation: 'Aisha says it was still being recited when the Prophet died, and after his death no revelation could come to abrogate anything.',
+      explanation: 'Aisha says it was still being recited when the Prophet died, and after his death no revelation could come to abrogate anything. She does not mention a late abrogation; the scholars supply it.',
     },
     {
       id: 'hr-q48',

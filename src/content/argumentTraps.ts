@@ -327,7 +327,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Christians hold that Muhammad’s example, as recorded in the sound hadith, ought to bind every Muslim.', why: 'What Christians think binds no one. The argument works only from what Sunni Islam itself holds.' },
         { text: 'Many Sunnis are troubled by parts of Muhammad’s example as recorded in the sound hadith.', why: 'The lesson grants this, but the argument needs what Sunni doctrine holds: that the example is binding.' },
-        { text: 'The Quran says there is an excellent pattern in the Messenger of Allah (Quran 33:21).', why: 'The verse alone does not mention the hadith. The step must say the recorded example is held to be binding.' },
+        { text: 'The Quran says there is a good example in the messenger of Allah (Quran 33:21).', why: 'The verse alone does not mention the hadith. The step must say the recorded example is held to be binding.' },
       ],
       [
         { text: 'The hadith Sunnis count most sound record many sayings about kindness to neighbors and guests (Sahih al-Bukhari 6018).', why: 'True, and the lesson grants it gladly, but it gives the conclusion’s “that command” nothing to refer to.' },
@@ -520,7 +520,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Many Muslims grow up hearing that the Quran is from God, and Christians do not accept that it is.', why: 'True, but the argument tests one reason given for it: that the text is the same down to the last letter.' },
         { text: 'Many Muslims grow up hearing that there is one Quran, and there is no real substance behind that confidence.', why: 'The lesson says the opposite: the written consonants have been remarkably stable, and you should say so plainly.' },
-        { text: 'Many Muslims quote the verse, “Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9).', why: 'That is the verse quoted, but the claim under test is the argument built on it: sameness as proof.' },
+        { text: 'Many Muslims quote the verse, “We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9).', why: 'That is the verse quoted, but the claim under test is the argument built on it: sameness as proof.' },
       ],
       [
         { text: 'Muslim scholars have always taught that the Quran is recited in several authorized readings, which differ only in details of pronunciation.', why: 'Too weak. Pronunciation is most of it, but the readings also differ in some words, and the argument needs that.' },

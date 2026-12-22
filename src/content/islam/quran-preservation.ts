@@ -10,7 +10,7 @@ export const quranPreservation: Topic = {
       heading: 'The claim',
       keyLine: 'Many Muslims argue the Quran has been preserved perfectly, without a single letter changed — proof of its divine origin, while the Bible was corrupted.',
       body: [
-        '“Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9). Many Muslims argue the Quran has been preserved perfectly, without a single letter changed — proof of its divine origin, while the Bible was corrupted.',
+        '“We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9). Muslims take “the Reminder” to be the Quran. Many Muslims argue the Quran has been preserved perfectly, without a single letter changed — proof of its divine origin, while the Bible was corrupted.',
         'This claim does not match what Sahih al-Bukhari and Sahih Muslim themselves report.',
       ],
       references: ['Quran 15:9'],
@@ -19,8 +19,8 @@ export const quranPreservation: Topic = {
       heading: 'Uthman standardizes — and burns the rest',
       keyLine: 'Uthman standardized the Quran and had the rival copies burned, so today’s text preserves his edition.',
       body: [
-        'Under the third caliph Uthman (about 20 years after Muhammad), Muslims in different provinces were reciting the Quran differently. Hudhaifa urged him to “save this nation before they differ about the Book as Jews and the Christians did before” (Sahih al-Bukhari 4987).',
-        'Uthman had a committee led by Zaid bin Thabit copy Hafsa’s manuscript, instructing three Quraishi members that where they differed with Zaid, they should write it in the dialect of Quraish (Sahih al-Bukhari 3506). He sent a copy to every province and “ordered that all the other Qur’anic materials, whether written in fragmentary manuscripts or whole copies, be burnt” (Sahih al-Bukhari 4987).',
+        'Under the third caliph Uthman (about 20 years after Muhammad), Muslims in different provinces were reciting the Quran differently. Hudhaifa, alarmed at this, urged him to step in before Muslims came to “differ about the Book” the way Jews and Christians had (Sahih al-Bukhari 4987).',
+        'Uthman had a committee led by Zaid bin Thabit copy Hafsa’s manuscript (Sahih al-Bukhari 4987). He told its three Quraishi members that wherever they and Zaid disagreed, they should use the dialect of Quraish (Sahih al-Bukhari 3506). He sent a copy to every province and ordered every other sheet or copy of the Quran to be burned (Sahih al-Bukhari 4987).',
         'You only need to burn other copies if they differ. The rival copies were deliberately destroyed and their readings survive mainly as later reports, so the “perfect preservation” of today’s text is the preservation of Uthman’s edition — not proof that it matches what Muhammad recited in every detail.',
         'Even after this, Muslims today recite the Quran in several canonical readings (qira’at), such as Hafs and Warsh, whose differences include actual words and letters, not just pronunciation.',
       ],
@@ -30,10 +30,10 @@ export const quranPreservation: Topic = {
       heading: 'Verses that were lost',
       keyLine: 'Sahih hadith report verses that were sent down, such as the verse of stoning, but are not in the Quran today.',
       body: [
-        'The verse of stoning: Umar said, “Allah sent Muhammad with truth and He sent down the Book upon him, and the verse of stoning was included in what was sent down to him.” He feared people would one day say, “We do not find the punishment of stoning in the Book of Allah” (Sahih Muslim 1691; see Sahih al-Bukhari 6830). It is not in the Quran today.',
-        'The verse of suckling: Aisha said a verse on ten sucklings was revealed, then replaced by five, “and Allah’s Messenger died and it was before that time (found) in the Holy Qur’an” (Sahih Muslim 1452). It is not in the Quran today.',
-        'The sheep: Aisha also reported that the verse of stoning and a verse on breastfeeding were on a sheet kept under her pillow, and that when Muhammad died and the household was busy with his death, “a tame sheep came in and ate it” (Sunan Ibn Majah 1944, graded hasan). Muslim scholars reply that these verses had already been withdrawn from recitation, and some, such as al-Sarakhsi, reject the report.',
-        'A forgotten surah: Abu Musa al-Ash’ari said they used to recite a surah similar in length to Surat Bara’at (at-Tawba), which he had forgotten except for one line (Sahih Muslim 1050).',
+        'The verse of stoning: Umar said that “the verse of stoning was included in what was sent down” to Muhammad. He feared that a day would come when people would say stoning is nowhere in the Book of Allah (Sahih Muslim 1691; see Sahih al-Bukhari 6830). It is not in the Quran today.',
+        'The verse of suckling: Aisha said a verse on ten sucklings was revealed, then replaced by five, and that when Allah’s Messenger died these words were among what was being recited of the Quran (Sahih Muslim 1452). It is not in the Quran today.',
+        'The sheet that was eaten: Aisha also reported that the verse of stoning and a verse on breastfeeding were on a sheet kept under her bed, and that while the household was taken up with Muhammad’s death, an animal kept at the house, such as a sheep or a goat, got in and ate it (Sunan Ibn Majah 1944, graded hasan). Muslim scholars reply that these verses had already been withdrawn from recitation, and some, such as al-Sarakhsi, reject the report.',
+        'A forgotten surah: Abu Musa al-Ash’ari said they used to recite a surah similar in length to Surat Bara’at (at-Tawba), which he had been made to forget, all but one line (Sahih Muslim 1050). Muslims take this to mean that Allah withdrew it.',
         'Muhammad himself said a man’s recitation reminded him of verses “which I was caused to forget” (Sahih al-Bukhari 5038), though here the reciter still knew them. The Quran allows for verses being abrogated or forgotten (Quran 2:106; 87:6-7).',
       ],
       references: ['Sahih al-Bukhari 6830', 'Sahih Muslim 1691', 'Sahih Muslim 1452', 'Sunan Ibn Majah 1944', 'Sahih Muslim 1050', 'Sahih al-Bukhari 5038', 'Quran 2:106', 'Quran 87:6-7'],
@@ -52,15 +52,15 @@ export const quranPreservation: Topic = {
     {
       id: 'qp-2',
       followUps: [
-        { reply: 'The recitation was abrogated during the Prophet’s lifetime.', answer: 'Aisha says the five-sucklings verse was still in the Quran and being recited when the Messenger died (Sahih Muslim 1452). After his death no revelation could abrogate it. So who removed it?',
+        { reply: 'The recitation was abrogated during the Prophet’s lifetime.', answer: 'Aisha says the five-sucklings verse was still being recited as part of the Quran when the Messenger died (Sahih Muslim 1452). After his death no revelation could abrogate it. So who removed it?',
           followUps: [
             {
               reply: 'Al-Nawawi explains it. The abrogation came so late in the Prophet’s life that some people had not yet heard of it and went on reciting the verse. Aisha is describing them, not the Quran.',
-              answer: 'That is al-Nawawi’s reading, written six centuries later, and it is the standard one. But look at what it grants: at the Prophet’s death, companions were reciting as Quran words that are not in the Quran, and they only learned otherwise afterward. Aisha does not say that some people had not heard. She says the verse was “(found) in the Holy Qur’an” (Sahih Muslim 1452). On either reading, what counted as Quran was still being settled after he died.',
+              answer: 'That is al-Nawawi’s reading, written six centuries later, and it is the standard one. Aisha’s words leave room for it: she says only that the verse was among what was being recited of the Quran when he died (Sahih Muslim 1452). But look at what that reading grants: at the Prophet’s death, companions were reciting as Quran words that are not in the Quran, and they only learned otherwise afterward. She herself does not mention people who had not heard. And on either reading, Muslims were still sorting out what counted as Quran after he died.',
               followUps: [
                 {
                   reply: 'Nothing was lost. The Quran itself says Allah abrogates verses and causes them to be forgotten (Quran 2:106). What remains is exactly what He willed to remain, and that is what Quran 15:9 promises.',
-                  answer: 'Then the claim has changed from “not a letter has been lost” to “whatever was lost, God meant to be lost.” No evidence could ever count against the second claim, and any community could make it for any book. A Christian could say it of the Bible, and you would not accept that. Quran 2:106 also says that a verse is only removed for something “better than it or similar to it.” Which verse replaced the five sucklings?',
+                  answer: 'Then the claim has changed from “not a letter has been lost” to “whatever was lost, God meant to be lost.” No evidence could ever count against the second claim, and any community could make it for any book. A Christian could say it of the Bible, and you would not accept that. Quran 2:106 also says that a verse is only removed for something “one better or the like thereof.” Which verse replaced the five sucklings?',
                 },
               ],
             },
@@ -72,15 +72,15 @@ export const quranPreservation: Topic = {
         },
         {
           reply: 'Scholars explain the stoning verse. Its wording was abrogated and its ruling kept. That is a recognized kind of abrogation.',
-          answer: 'It is a recognized category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. Umar did not speak like a man who thought the verse withdrawn. He feared that people would one day say, “We do not find the Verse of the Rajam in Allah’s Book,” and go astray (Sahih al-Bukhari 6830).',
+          answer: 'It is a recognized category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. Umar did not speak like a man who thought the verse withdrawn. He feared that people would one day miss the stoning verse in Allah’s Book, and go astray by dropping a duty Allah had sent down (Sahih al-Bukhari 6830).',
           followUps: [
             {
               reply: 'Umar knew it was abrogated. That is why he never wrote it in, and no companion objected. Their agreement is proof.',
-              answer: 'Another report of the same sermon gives his reason, and it is not abrogation. He swears he would have written it in, were it not that people would say, “‘Umar made an addition to Allah’s Book” (Sunan Abi Dawud 4418). A man who believed God had withdrawn the verse would not want to write it into the Book. And if the companions’ agreement decides what is in the Quran, then its contents rest on a human judgment. That is what Muslims fault in the Christian canon.',
+              answer: 'Another report of the same sermon gives his reason, and it is not abrogation. He swears he would have written it in, were it not that people would accuse him of adding to Allah’s Book (Sunan Abi Dawud 4418). A man who believed God had withdrawn the verse would not want to write it into the Book. And if the companions’ agreement decides what is in the Quran, then its contents rest on a human judgment. That is what Muslims fault in the Christian canon.',
               followUps: [
                 {
                   reply: 'That report is not in Bukhari or Muslim. You are leaning on a lesser collection.',
-                  answer: 'It is in Sunan Abi Dawud, and it is graded sound. But set it aside, and the point stands on Sahih Muslim alone. Umar says the verse was sent down, that “We recited it, retained it in our memory and understood it,” and that stoning is “a duty laid down in Allah’s Book” (Sahih Muslim 1691). Open the Book, and it is not there.',
+                  answer: 'It is in Sunan Abi Dawud, and it is graded sound. But set it aside, and the point stands on Sahih Muslim alone. Umar says the verse was sent down, that “We recited it” and learned it, and that in the Book of Allah stoning is the due penalty for married adulterers (Sahih Muslim 1691). Open the Book, and it is not there.',
                 },
               ],
             },
@@ -96,11 +96,11 @@ export const quranPreservation: Topic = {
     {
       id: 'qp-3',
       followUps: [
-        { reply: 'The burned copies only had personal notes mixed in.', answer: 'The hadith does not say that. It says Uthman ordered that “all the other Qur’anic materials, whether written in fragmentary manuscripts or whole copies, be burnt” (Sahih al-Bukhari 4987), because Muslims differed in their recitation and Hudhaifa feared they would come to differ about the Book.',
+        { reply: 'The burned copies only had personal notes mixed in.', answer: 'The hadith does not say that. It says that Uthman ordered all other Quran material burned, single sheets and whole copies alike (Sahih al-Bukhari 4987), because Muslims differed in their recitation and Hudhaifa feared they would come to differ about the Book.',
           followUps: [
             {
               reply: 'Ibn Mas’ud’s differences were explanatory notes, not Quran. And al-Nawawi and Ibn Hazm say the story about the last two surahs is false.',
-              answer: 'They did reject it. Ibn Hajar, the chief commentator on Bukhari, did not: in Fath al-Bari he holds the reports sound and says sound reports cannot be thrown out without evidence, though he allows that they may be explained in other ways. Bukhari’s own wording has Ubai asked about what “Your brother, Ibn Mas’ud” was saying of those two surahs (Sahih al-Bukhari 4977). As for notes, in Sahih al-Bukhari 4944 Abu ad-Darda testifies that he heard the Prophet recite Quran 92:3 as “By the male and the female,” without the words about “Him Who created,” and he refuses to change. That is a different wording of a verse, held by two companions.',
+              answer: 'They did reject it. Ibn Hajar, the chief commentator on Bukhari, did not: in Fath al-Bari he holds the reports sound and says sound reports cannot be thrown out without evidence, though he allows that they may be explained in other ways. Bukhari’s own report is guarded. Ubai is asked about something his brother Ibn Mas’ud says, without the words being given, and it is usually understood to be about those two surahs (Sahih al-Bukhari 4977). As for notes, in Sahih al-Bukhari 4944 Abu ad-Darda testifies that he heard the Prophet recite Quran 92:3 with only “the male and the female,” without the word for creating, and he refuses to change. That is a different wording of a verse, held by two companions.',
               followUps: [
                 {
                   reply: 'Those wordings belonged to the seven ahruf, all of them revealed. Al-Tabari explains that reciting in seven was a permission, not a duty, so Uthman and the companions were free to keep one.',
@@ -112,10 +112,10 @@ export const quranPreservation: Topic = {
         },
         {
           reply: 'All the companions agreed with what Uthman did. A consensus like that cannot be wrong.',
-          answer: 'Not all. Ibn Mas’ud “disliked Zaid bin Thabit copying the Musahif,” and told the people of Iraq to keep their own copies and hide them (Jami at-Tirmidhi 3104). Sahih Muslim 2462 records the same, with his question, “After whose mode of recitation you command me to recite?” He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list.',
+          answer: 'Not all. Ibn Mas’ud objected to Zaid being given the work, and told the people of Iraq to hide the copies they had and keep them (Jami at-Tirmidhi 3104). In Sahih Muslim 2462 he asks whose recitation he is being told to follow. He says the companions know that he understands Allah’s Book best, and the narrator adds that he never heard a companion dispute it. He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list.',
           followUps: [
             {
-              reply: 'Ibn Mas’ud came around in the end. And that same hadith says the best of the companions disliked his stand.',
+              reply: 'Ibn Mas’ud came around in the end. And that same hadith says some of the best companions disliked his stand.',
               answer: 'It does say that, and later Muslim writers such as al-Dhahabi report that he was reconciled. I accept both. His protest still tells us what he knew at the time: that his copy and Zaid’s were not the same, and that he was being told to give up what he had from the Prophet. Agreement reached after one text has been imposed and the rest burned (Sahih al-Bukhari 4987) shows that the community accepted the decision. It cannot show that the copies had agreed.',
             },
           ],
@@ -123,7 +123,7 @@ export const quranPreservation: Topic = {
       ],
       objection: 'Uthman only standardized the Quraysh dialect; the content was the same.',
       response:
-        'Then why burn the others? Hudhaifa feared Muslims would “differ about the Book (Qur’an) as Jews and the Christians did before” (Sahih al-Bukhari 4987) — that’s about the text, not accents. And companions like Ibn Mas’ud recited differently and as Sahih al-Bukhari 4977 is usually understood, did not count surahs 113-114 as Quran. I’m not saying the Quran is wildly different — I’m saying letter-perfect preservation isn’t what Bukhari and Muslim describe.',
+        'Then why burn the others? Hudhaifa feared that Muslims would come to differ about the Book as Jews and Christians had (Sahih al-Bukhari 4987). That sounds like more than accents. And Ibn Mas’ud recited differently and, as Sahih al-Bukhari 4977 is usually understood, did not count surahs 113-114 as Quran. I’m not saying the Quran is wildly different — I’m saying letter-perfect preservation isn’t what Bukhari and Muslim describe.',
       keyPoints: ['Burning implies meaningful differences.', 'Ibn Mas’ud differed on contents.', 'Be measured: challenge “perfect,” not “roughly preserved.”'],
       references: ['Sahih al-Bukhari 4987', 'Sahih al-Bukhari 4977'],
     },
@@ -134,15 +134,15 @@ export const quranPreservation: Topic = {
           followUps: [
             {
               reply: 'Hafs and Warsh are not variants. They are readings the Prophet himself taught, all of them revealed and handed down by multitudes.',
-              answer: 'Grant that every accepted reading was revealed. Then “the Quran has no variants” is not true as it stands. There are places where the copies differ in a word, and you hold both words to be revelation. In Quran 43:19 the Hafs reading calls the angels “servants of the Most Merciful,” while the Warsh reading, as printed by the King Fahd Complex in Medina, says they are “with” the Most Merciful. So the accurate claim is “several wordings, all accepted,” not “one text, letter for letter.”',
+              answer: 'Grant that every accepted reading was revealed. Then “the Quran has no variants” is not true as it stands. There are places where the copies differ in a word, and you hold both words to be revelation. In Quran 43:19 the Hafs reading calls the angels “servants to the Most Gracious,” while the Warsh reading, as printed by the King Fahd Complex in Medina, says they are “with” the Most Gracious. So the accurate claim is “several wordings, all accepted,” not “one text, letter for letter.”',
               followUps: [
                 {
                   reply: 'The Quran is kept in hearts, not on paper. Millions know it by heart, and a child can correct an imam who slips. Destroy every book on earth and only the Quran would come back.',
-                  answer: 'Memorization is impressive, and it does guard a text once the text is fixed. But a memorizer today learns the standard text, in one reading, from a teacher or a printed copy. That shows the standard has been kept, not what came before it. At the source, memory is where the trouble lay: Umar feared that a large part of the Quran would be lost as the reciters died (Sahih al-Bukhari 4986), and Abu Musa said of a whole surah, “I have, however, forgotten it” (Sahih Muslim 1050).',
+                  answer: 'Memorization is impressive, and it does guard a text once the text is fixed. But a memorizer today learns the standard text, in one reading, from a teacher or a printed copy. That shows the standard has been kept, not what came before it. At the source, memory is where the trouble lay: Umar feared that much of the Quran would go as its reciters died (Sahih al-Bukhari 4986), and Abu Musa said he had been made to forget a whole long surah, all but one line (Sahih Muslim 1050).',
                   followUps: [
                     {
-                      reply: 'A companion forgetting proves nothing. Allah promised the Prophet, “you will not forget” (Quran 87:6), and whatever he was made to forget had been abrogated.',
-                      answer: 'The next verse adds, “Except what Allah should will” (Quran 87:7), and the Prophet himself said that a man’s recitation had reminded him of verses “which I was caused to forget” (Sahih al-Bukhari 5038). Perhaps every forgotten passage was abrogated. But no one can check that, because the only record of what the Quran once held is the memory that did the forgetting. That is a weak base for the claim that nothing at all was lost.',
+                      reply: 'A companion forgetting proves nothing. Allah promised the Prophet that he would not forget (Quran 87:6), and whatever he was made to forget had been abrogated.',
+                      answer: 'The next verse adds, “Save that which Allah willeth,” that is, except what Allah wills (Quran 87:7). And the Prophet himself said that a man’s recitation had brought back verses he had been made to forget (Sahih al-Bukhari 5038). Perhaps every forgotten passage was abrogated. But no one can check that, because the only record of what the Quran once held is the memory that did the forgetting. That is a weak base for the claim that nothing at all was lost.',
                     },
                   ],
                 },
@@ -233,12 +233,12 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q7',
-      question: 'According to Sunan Ibn Majah 1944, what happened to the sheet kept under Aisha’s pillow?',
+      question: 'According to Sunan Ibn Majah 1944, what happened to the sheet kept under Aisha’s bed?',
       options: [
         'Uthman had it burned with the other copies',
         'It was buried with the Prophet',
         'Zaid copied it into Hafsa’s manuscript',
-        'A tame sheep came in and ate it',
+        'A household animal got in and ate it',
       ],
       answer: 3,
       explanation: 'The report is graded hasan. Muslim scholars reply that the verses on the sheet had already been withdrawn from recitation.',
@@ -247,13 +247,13 @@ export const quranPreservation: Topic = {
       id: 'qp-q8',
       question: 'What did Abu Musa al-Ash’ari say about a surah as long as Bara’at (Sahih Muslim 1050)?',
       options: [
-        'That he had forgotten it, except for one line',
+        'That he was made to forget it, except for one line',
         'That Uthman’s committee had removed it',
         'That it had never been revelation',
         'That it is now the ninth surah',
       ],
       answer: 0,
-      explanation: '“I have, however, forgotten it with the exception of this which I remember out of it” (Sahih Muslim 1050).',
+      explanation: 'He still knew the line about the son of Adam who, given two valleys of wealth, would want a third. Muslims take his being made to forget as Allah’s doing.',
     },
     {
       id: 'qp-q9',
@@ -265,7 +265,7 @@ export const quranPreservation: Topic = {
         'That the man’s copy differed from the rest and should be burned with them',
       ],
       answer: 2,
-      explanation: 'The Quran allows for this: “you will not forget, Except what Allah should will” (Quran 87:6-7).',
+      explanation: 'The Quran allows for this: it tells Muhammad he will not forget, “Save that which Allah willeth” (Quran 87:6-7).',
     },
     {
       id: 'qp-q10',
@@ -274,7 +274,7 @@ export const quranPreservation: Topic = {
         'The verse is still printed in today’s Quran, in the Warsh reading',
         'Umar denied that any such verse had ever been revealed to the Prophet',
         'The report is graded weak, so no scholar has ever accepted it',
-        'Aisha says it was still in the Quran when he died, and no revelation followed',
+        'Aisha says it was still recited as Quran when he died, and no revelation followed',
       ],
       answer: 3,
       explanation: 'Sahih Muslim 1452. Abrogating it after his death would need a new revelation.',
@@ -313,7 +313,7 @@ export const quranPreservation: Topic = {
         'Quran 15:9',
       ],
       answer: 3,
-      explanation: '“Indeed, it is We who sent down the Qur’an and indeed, We will be its guardian” (Quran 15:9).',
+      explanation: '“We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9).',
     },
     {
       id: 'qp-q14',
@@ -361,7 +361,7 @@ export const quranPreservation: Topic = {
         'Added the verse of the five sucklings',
       ],
       answer: 1,
-      explanation: 'That is not how a man speaks of a verse he believes God has withdrawn. He also calls stoning “a duty laid down in Allah’s Book” (Sahih Muslim 1691).',
+      explanation: 'That is not how a man speaks of a verse he believes God has withdrawn. He also says that stoning is the due penalty in the Book of Allah (Sahih Muslim 1691).',
     },
     {
       id: 'qp-q18',
@@ -409,7 +409,7 @@ export const quranPreservation: Topic = {
         'That Muslims would differ about the Book as Jews and Christians did',
       ],
       answer: 3,
-      explanation: 'He urged Uthman to “save this nation before they differ about the Book as Jews and the Christians did before.” Fear of the reciters dying was Umar’s, after Yamama.',
+      explanation: 'He had heard soldiers from Syria and Iraq recite differently, and he urged Uthman to act before it went further. Fear of the reciters dying was Umar’s, after Yamama.',
     },
     {
       id: 'qp-q22',
@@ -469,11 +469,11 @@ export const quranPreservation: Topic = {
         'Five',
       ],
       answer: 3,
-      explanation: 'Aisha said a verse on ten sucklings was revealed, then replaced by five, and the Prophet died while it was still found in the Quran.',
+      explanation: 'Aisha said a verse on ten sucklings was revealed, then replaced by five, and the Prophet died while it was still being recited as Quran.',
     },
     {
       id: 'qp-q27',
-      question: 'How is Sunan Ibn Majah 1944, the report about the sheep, graded?',
+      question: 'How is Sunan Ibn Majah 1944, the report about the sheet that was eaten, graded?',
       options: [
         'Weak',
         'Hasan',
@@ -485,7 +485,7 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q28',
-      question: 'How do Muslim scholars reply to the report of the sheep?',
+      question: 'How do Muslim scholars reply to the report that an animal ate the sheet?',
       options: [
         'That the verses were later found in Hafsa’s copy',
         'That Uthman’s committee added the verses back',
@@ -512,7 +512,7 @@ export const quranPreservation: Topic = {
       question: 'In Sahih al-Bukhari 5038, what sets the verses Muhammad was caused to forget apart from the other lost verses?',
       options: [
         'They were later written into Hafsa’s copy',
-        'They were eaten with the sheet by a sheep',
+        'They were on the sheet that was eaten',
         'The man reciting them still knew them',
         'Uthman had them burned with the copies',
       ],
@@ -589,7 +589,7 @@ export const quranPreservation: Topic = {
         'A verse from the Torah',
       ],
       answer: 2,
-      explanation: 'Quran 2:106 says a verse is only removed for something “better than it or similar to it.” So the lesson asks which verse replaced the five sucklings.',
+      explanation: 'Quran 2:106 says a verse is only removed for something “one better or the like thereof.” So the lesson asks which verse replaced the five sucklings.',
     },
     {
       id: 'qp-q37',
@@ -617,15 +617,15 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q39',
-      question: 'What does Umar call stoning in Sahih Muslim 1691?',
+      question: 'What does Umar say about stoning in Sahih Muslim 1691?',
       options: [
-        'A custom of the Arabs before Islam',
-        'A ruling that had been abrogated',
-        'A duty laid down in Allah’s Book',
-        'A practice taken from the Torah',
+        'It was a custom of the Arabs before Islam',
+        'It was a ruling later abrogated',
+        'It is the due penalty in Allah’s Book',
+        'It was a practice taken from the Torah',
       ],
       answer: 2,
-      explanation: 'He calls it “a duty laid down in Allah’s Book.” Open the Book, and it is not there.',
+      explanation: 'He says it is the due penalty in the Book of Allah for married adulterers. Open the Book, and it is not there.',
     },
     {
       id: 'qp-q40',
@@ -644,12 +644,12 @@ export const quranPreservation: Topic = {
       question: 'A friend says Umar knew the stoning verse was abrogated, which is why he never wrote it in. What reason does Sunan Abi Dawud 4418 give instead?',
       options: [
         'That Uthman had forbidden him to write it',
-        'That the verse had been eaten by a sheep',
+        'That the verse had been eaten by an animal',
         'That no companion could remember its words',
         'That people would say he had added to the Book',
       ],
       answer: 3,
-      explanation: 'He would have written it in, were it not that people would say, “Umar made an addition to Allah’s Book.” That is not abrogation.',
+      explanation: 'He would have written it in, were it not that people would accuse him of adding to the Book. That is not abrogation.',
     },
     {
       id: 'qp-q42',
@@ -709,7 +709,7 @@ export const quranPreservation: Topic = {
         'Why did Ibn Mas’ud not object?',
       ],
       answer: 1,
-      explanation: 'If only accents differed, burning makes little sense. Hudhaifa feared Muslims would differ about the Book, which is about the text.',
+      explanation: 'If only accents differed, burning makes little sense. Hudhaifa feared Muslims would differ about the Book, which sounds like more than accents.',
     },
     {
       id: 'qp-q47',
@@ -733,19 +733,19 @@ export const quranPreservation: Topic = {
         'Ibn Mas’ud agreed at once and led the committee himself',
       ],
       answer: 0,
-      explanation: 'Ibn Mas’ud “disliked Zaid bin Thabit copying the Musahif” (Jami at-Tirmidhi 3104). Agreement after the rest were burned shows acceptance, not that the copies agreed.',
+      explanation: 'Ibn Mas’ud objected to Zaid being given the work (Jami at-Tirmidhi 3104). Agreement after the rest were burned shows acceptance, not that the copies agreed.',
     },
     {
       id: 'qp-q49',
       question: 'In Quran 43:19, how does the Warsh reading printed in Medina differ from Hafs?',
       options: [
-        'It calls the angels “servants” of the Most Merciful',
-        'It says the angels are “with” the Most Merciful',
+        'It calls the angels “servants” of the Most Gracious',
+        'It says the angels are “with” the Most Gracious',
         'It leaves the angels out of the verse altogether',
         'It calls the angels “messengers” of God',
       ],
       answer: 1,
-      explanation: 'Hafs calls the angels “servants of the Most Merciful,” while Warsh says they are “with” the Most Merciful.',
+      explanation: 'Hafs calls the angels “servants to the Most Gracious,” while Warsh says they are “with” the Most Gracious.',
     },
     {
       id: 'qp-q50',
@@ -797,15 +797,15 @@ export const quranPreservation: Topic = {
     },
     {
       id: 'qp-q54',
-      question: 'A friend quotes Quran 87:6, “you will not forget.” What does the lesson point out?',
+      question: 'A friend quotes Quran 87:6, where Allah promises the Prophet that he will not forget. What does the lesson point out?',
       options: [
         'That the verse is missing from the Warsh reading',
-        'That the next verse adds “Except what Allah should will”',
+        'That the next verse adds “Save that which Allah willeth”',
         'That the verse speaks of the companions only, not of the Prophet',
         'That the verse was abrogated by Quran 2:106',
       ],
       answer: 1,
-      explanation: 'Quran 87:7 adds “Except what Allah should will,” and the Prophet spoke of verses “which I was caused to forget” (Sahih al-Bukhari 5038).',
+      explanation: 'Quran 87:7 adds “Save that which Allah willeth,” that is, except what He wills, and the Prophet spoke of verses he had been made to forget (Sahih al-Bukhari 5038).',
     },
   ],
 };

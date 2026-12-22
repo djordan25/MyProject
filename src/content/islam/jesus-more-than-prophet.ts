@@ -10,11 +10,11 @@ export const jesusMoreThanProphet: Topic = {
       heading: 'Jesus in the Quran: unlike any other prophet',
       keyLine: 'In the Quran no other prophet is called God’s Word, said to give life or expected to return; use that as an opener, not a proof.',
       body: [
-        'Born of a virgin (Quran 3:47; 19:20). Called the Messiah and “a word from Him” (Quran 3:45), “His word… and a soul from Him” (Quran 4:171).',
-        'Called “a pure boy” (Quran 19:19). The Quran never records Jesus sinning or asking forgiveness, while it tells Muhammad to ask forgiveness for his sin (Quran 47:19). Sahih al-Bukhari 3431 says every child is touched by Satan at birth, except Mary and her son.',
-        'Creates life from clay and gives life to the dead (Quran 3:49; 5:110). The Quran adds “by permission of Allah” — yet no other prophet is described as giving life this way.',
-        'Raised to Allah (Quran 4:158), alive as most Muslims hold, and a sign of the Hour (Quran 43:61) — commonly understood by Muslims as his return. Sahih al-Bukhari 3448: he will descend and judge justly.',
-        'Ask your Muslim friend: no other prophet is called God’s Word, said to give life, or expected to return. Why is Jesus so unique? Use this as a conversation opener, not a proof. Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah,” and the Quran’s titles do not mean to them what they mean in the Bible. The proof is what Jesus himself said and did, below.',
+        'Born of a virgin (Quran 3:47; 19:20). Called the Messiah and “a word from Him” (Quran 3:45), “His word… and a spirit from Him” (Quran 4:171).',
+        'Called “a faultless son” (Quran 19:19); the Arabic word means pure. The Quran never records Jesus sinning or asking forgiveness, while it tells Muhammad to ask forgiveness for his sin (Quran 47:19). Sahih al-Bukhari 3431 says every child is touched by Satan at birth, except Mary and her son.',
+        'Creates life from clay and gives life to the dead (Quran 3:49; 5:110). The Quran adds “by Allah’s leave,” that is, with his permission — yet no other prophet is described as giving life this way.',
+        'Raised to Allah (Quran 4:158), alive as most Muslims hold, and a sign of the Hour, as many read Quran 43:61 — commonly understood by Muslims as his return. ClearQuran has “He is a portent of the Hour” there, while Pickthall has only “there is knowledge of the Hour,” without saying who or what it refers to. In Sahih al-Bukhari 3448 Jesus will descend and judge justly.',
+        'Ask your Muslim friend: no other prophet is called God’s Word, said to give life, or expected to return. Why is Jesus so unique? Use this as a conversation opener, not a proof. Muslims will answer that all prophets are protected from sin and that Jesus acted “by Allah’s leave,” and the Quran’s titles do not mean to them what they mean in the Bible. The proof is what Jesus himself said and did, below.',
       ],
       references: ['Quran 3:45-49', 'Quran 4:171', 'Quran 19:19', 'Quran 4:158', 'Quran 43:61', 'Sahih al-Bukhari 3431', 'Sahih al-Bukhari 3448'],
     },
@@ -80,7 +80,7 @@ export const jesusMoreThanProphet: Topic = {
                   followUps: [
                     {
                       reply: 'The authority to forgive was delegated. Matthew says the crowds glorified God, “who had given such authority to men” (Matthew 9:8). Jesus even gave his disciples the power to forgive sins (John 20:23). That does not make them gods.',
-                      answer: 'The crowd drew one conclusion, but the scribes, who knew the law, drew another: “Who can forgive sins but God alone?” (Mark 2:7). Jesus did not correct them but healed the man, to prove that the Son of Man has this authority himself. The disciples only announce forgiveness “in His name” (Luke 24:47), and nobody is forgiven in Peter’s name. And the Quran agrees with the scribes: “who can forgive sins except Allah?” (Quran 3:135). If that is true, the man who forgave sins by his own word was either blaspheming or more than a man.',
+                      answer: 'The crowd drew one conclusion, but the scribes, who knew the law, drew another: “Who can forgive sins but God alone?” (Mark 2:7). Jesus did not correct them but healed the man, to prove that the Son of Man has this authority himself. The disciples only announce forgiveness “in His name” (Luke 24:47), and nobody is forgiven in Peter’s name. And the Quran agrees with the scribes: “who forgives sins except Allah?” (Quran 3:135). If that is true, the man who forgave sins by his own word was either blaspheming or more than a man.',
                     },
                   ],
                 },
@@ -135,7 +135,7 @@ export const jesusMoreThanProphet: Topic = {
       ],
       objection: '“Word of God” in Quran 4:171 just means Jesus was created by God’s command “Be!”',
       response:
-        'Every person is created by God’s command — yet the Quran gives only Jesus the title “His word.” (Adam, too, receives God’s breath, Quran 15:29, so rest the point on “word,” not on “a soul from Him.”) That uniqueness points somewhere. The Gospel of John explains it: “In the beginning was the Word, and the Word was with God, and the Word was God… The Word became flesh” (John 1:1, 14). God’s Word is eternal, as God himself is.',
+        'Every person is created by God’s command — yet the Quran gives only Jesus the title “His word.” (Adam, too, receives God’s breath, Quran 15:29, so rest the point on “word,” not on “a spirit from Him.”) That uniqueness points somewhere. The Gospel of John explains it: “In the beginning was the Word, and the Word was with God, and the Word was God… The Word became flesh” (John 1:1, 14). God’s Word is eternal, as God himself is.',
       keyPoints: ['Only Jesus has this title.', 'John 1:1, 14 explains it.', 'God’s Word is not a created thing.'],
       references: ['Quran 4:171', 'Quran 3:59', 'John 1:1-14'],
     },
@@ -162,7 +162,7 @@ export const jesusMoreThanProphet: Topic = {
           followUps: [
             {
               reply: 'You cannot have it both ways. Either he knows all things and is God, or he does not and is a man.',
-              answer: 'If God the Son truly became man, this double set of facts is what we should expect: asleep in the boat, then commanding the wind and sea so that the disciples ask, “Who is this?” (Mark 4:38-41). The view that he was only a prophet has to explain away half of what the Gospels record: the forgiving of sins, the worship he accepted, the claims that led to his death. And can God not do this? In the Quran Moses hears a voice from a tree in the valley saying, “O Moses, indeed I am Allah” (Quran 28:30). If Allah can speak from a tree without ceasing to rule the heavens, a Muslim cannot say it is impossible for God to come among us as a man.',
+              answer: 'If God the Son truly became man, this double set of facts is what we should expect: asleep in the boat, then commanding the wind and sea so that the disciples ask, “Who is this?” (Mark 4:38-41). The view that he was only a prophet has to explain away half of what the Gospels record: the forgiving of sins, the worship he accepted, the claims that led to his death. And can God not do this? In the Quran Moses hears a voice from a tree in the valley saying, “O Moses, it is I, Allah, the Lord of the Worlds” (Quran 28:30). If Allah can speak from a tree without ceasing to rule the heavens, a Muslim cannot say it is impossible for God to come among us as a man.',
             },
           ],
         },
@@ -177,7 +177,7 @@ export const jesusMoreThanProphet: Topic = {
   quiz: [
     {
       id: 'jp-q1',
-      question: 'Which Quran verse calls Jesus “His word” and “a soul from Him”?',
+      question: 'Which Quran verse calls Jesus “His word” and “a spirit from Him”?',
       options: [
         'Quran 3:59',
         'Quran 4:171',
@@ -406,11 +406,11 @@ export const jesusMoreThanProphet: Topic = {
       options: [
         '“By his own authority”',
         '“Through the prayers of Mary”',
-        '“By permission of Allah”',
+        '“By Allah’s leave”',
         '“In the name of the Father”',
       ],
       answer: 2,
-      explanation: 'The Quran adds “by permission of Allah,” yet no other prophet is described as giving life this way.',
+      explanation: 'The Quran adds “by Allah’s leave,” yet no other prophet is described as giving life this way.',
     },
     {
       id: 'jp-q22',
@@ -434,7 +434,7 @@ export const jesusMoreThanProphet: Topic = {
         'That Muhammad is also called God’s Word in the Quran',
       ],
       answer: 0,
-      explanation: 'Muslims will answer that all prophets are protected from sin and that Jesus acted “by permission of Allah,” and the titles do not mean to them what they mean in the Bible.',
+      explanation: 'Muslims will answer that all prophets are protected from sin and that Jesus acted “by Allah’s leave,” and the titles do not mean to them what they mean in the Bible.',
     },
     {
       id: 'jp-q24',
@@ -694,7 +694,7 @@ export const jesusMoreThanProphet: Topic = {
       options: [
         '“Allah gave authority to forgive to men”',
         '“Jesus forgave sins by Allah’s leave”',
-        '“Who can forgive sins except Allah?”',
+        '“Who forgives sins except Allah?”',
         '“The prophets forgive in Allah’s name”',
       ],
       answer: 2,
@@ -726,10 +726,10 @@ export const jesusMoreThanProphet: Topic = {
     },
     {
       id: 'jp-q48',
-      question: 'Why does the lesson rest the point on “His word” rather than on “a soul from Him”?',
+      question: 'Why does the lesson rest the point on “His word” rather than on “a spirit from Him”?',
       options: [
-        '“A soul from Him” is not in Quran 4:171',
-        'Muslims reject the word “soul” altogether',
+        '“A spirit from Him” is not in Quran 4:171',
+        'Muslims reject the word “spirit” altogether',
         '“Word” is used of every prophet in the Quran',
         'Adam too receives God’s breath (Quran 15:29)',
       ],

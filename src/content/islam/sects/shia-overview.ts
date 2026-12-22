@@ -12,7 +12,7 @@ export const shiaOverview: Topic = {
       body: [
         'Muhammad died in Medina in June 632. He left no son, and the question of who should lead the community was settled within hours. A group of his companions met in a roofed meeting place called the Saqifa and gave their allegiance to Abu Bakr, his old friend and father-in-law. By the early accounts Ali was not there. He and the Prophet’s kin were with the body, which had not yet been buried.',
         'Others believed the leadership belonged to Ali, Muhammad’s cousin, the husband of his daughter Fatima and the father of his grandsons Hasan and Husayn. They came to be called shi‘at Ali, the party of Ali, which is where the word Shia comes from. Ali did become the fourth caliph in 656 and was murdered in 661. For the Shia he had been the rightful leader all along, appointed by Muhammad himself at a place called Ghadir Khumm. The next lesson examines that claim.',
-        'Even the books Sunnis trust most record the strain. Sahih al-Bukhari has Umar say that the pledge to Abu Bakr was given suddenly, and that Ali and those with him opposed it (Sahih al-Bukhari 6830). It also reports that Fatima died six months later still angry with Abu Bakr, and that Ali did not give his oath of allegiance during those months (Sahih al-Bukhari 4240). A Shia does not accept Bukhari as an authority. Quote such reports to him only as Sunni testimony to facts both sides admit.',
+        'Even the books Sunnis trust most record the strain. Sahih al-Bukhari has Umar admit that the pledge to Abu Bakr was a sudden affair, though he says Allah kept it from doing harm, and that Ali, al-Zubayr and those with them held apart from the others (Sahih al-Bukhari 6830). It also reports that Fatima died six months later still angry with Abu Bakr, and that Ali had not pledged himself to Abu Bakr in all that time (Sahih al-Bukhari 4240). A Shia does not accept Bukhari as an authority. Quote such reports to him only as Sunni testimony to facts both sides admit.',
         'In 680 Ali’s son Husayn was killed with his companions at Karbala by the army of the caliph Yazid. That death turned a party into a people with its own memory, grief and hope. Today the Shia are an estimated 10 to 13 percent of the world’s Muslims, according to a Pew Research Center study of 2009.',
       ],
       references: ['Sahih al-Bukhari 3667', 'Sahih al-Bukhari 6830', 'Sahih al-Bukhari 4240'],
@@ -160,15 +160,15 @@ export const shiaOverview: Topic = {
       followUps: [
         {
           reply: 'That is fair. And the Quran is enough. It is the standing miracle that proves Islam.',
-          answer: 'Then let us read what it says about my book. It tells Muhammad, if he is in doubt, to “ask those who have been reading the Scripture before you” (Quran 10:94). It tells the people of the Gospel to judge by what Allah revealed in it (Quran 5:47). That Gospel says Jesus died on a cross and rose. Yet the Quran says, “they did not kill him, nor did they crucify him” (Quran 4:157). How can it send me to the Gospel and deny the heart of the Gospel?',
+          answer: 'Then let us read what it says about my book. It tells Muhammad, if he is in doubt, to ask the people who had the Scripture before him: “question those who read the Scripture (that was) before thee” (Quran 10:94). It tells the people of the Gospel to judge by what Allah revealed in it (Quran 5:47). That Gospel says Jesus died on a cross and rose. Yet the Quran says of Jesus, “they slew him not nor crucified” (Quran 4:157). How can it send me to the Gospel and deny the heart of the Gospel?',
           followUps: [
             {
               reply: 'The Gospel it means is the one revealed to Jesus, not the four books your church chose later.',
-              answer: 'The verse speaks in the present tense to Christians of Muhammad’s own day. It cannot be telling them to judge by a book they no longer had. The Quran also speaks of a prophet “whom they find written in what they have of the Torah and the Gospel” (Quran 7:157). What they had, we still have. Copies of the Gospels survive from centuries before Muhammad, and they say what my Bible says.',
+              answer: 'On its plain reading the verse gives a command to Christians of Muhammad’s own day. It cannot be telling them to judge by a book they no longer had. The Quran also speaks of a prophet “whom they will find described in the Torah and the Gospel (which are) with them” (Quran 7:157). What they had, we still have. Copies of the Gospels survive from centuries before Muhammad, and they say what my Bible says.',
               followUps: [
                 {
                   reply: 'Our Imams taught that the Christians changed their book, and I follow the Imams.',
-                  answer: 'Then you have a report on one side and the wording of the Quran on the other. The Quran says, “None can alter His words” (Quran 6:115), and it never says the text of the Gospel was rewritten. Your own tradition has a rule for this. Al-Kafi reports Ja‘far al-Sadiq as saying that any hadith that does not agree with the Book of Allah is worthless. I am only asking you to apply that rule here.',
+                  answer: 'Then you have a report on one side and the wording of the Quran on the other. The Quran says, “There is naught that can change His words” (Quran 6:115), and it never says the text of the Gospel was rewritten. Your own tradition has a rule for this. Al-Kafi reports Ja‘far al-Sadiq as saying that any hadith that does not agree with the Book of Allah is worthless. I am only asking you to apply that rule here.',
                 },
               ],
             },
@@ -225,7 +225,7 @@ export const shiaOverview: Topic = {
       references: ['John 10:17-18', 'Romans 3:25-26', 'Isaiah 53:6', '1 Peter 3:18'],
       followUps: [
         {
-          reply: 'The Quran says no bearer of burdens will bear the burden of another.',
+          reply: 'The Quran says that no one bears another person’s load.',
           answer: 'It does (Quran 6:164), and the Bible says something close: a son is not punished for his father’s sin (Ezekiel 18:20). Neither verse is about a sinless one who chooses to stand in for others. Your own tradition honors that kind of choice. You love Husayn because he gave his life when he could have saved it by bowing to Yazid. If giving yourself for others is noble in him, it cannot be unjust in Christ.',
           followUps: [
             {
@@ -484,7 +484,7 @@ export const shiaOverview: Topic = {
         'The Shia invented the dispute long after the event',
       ],
       answer: 0,
-      explanation: 'Bukhari has Umar say the pledge was given suddenly and that Ali opposed it, and reports that Fatima died still angry and that Ali did not give his oath for six months.',
+      explanation: 'Bukhari has Umar call the pledge a sudden affair and say that Ali held apart. It also reports that Fatima died still angry and that Ali gave no pledge for six months.',
     },
     {
       id: 'sho-q22',
@@ -553,7 +553,7 @@ export const shiaOverview: Topic = {
         'That Muhammad named Ali as his successor at Ghadir Khumm',
         'That Muhammad gathered Ali, Fatima, Hasan and Husayn under his cloak',
         'That Fatima died six months after Muhammad, still angry with Abu Bakr',
-        'That Umar said the pledge to Abu Bakr was given suddenly',
+        'That Umar called the pledge to Abu Bakr a sudden affair',
       ],
       answer: 1,
       explanation: 'Shia teachers connect the verse about purifying the household with a report, found even in Sahih Muslim, that Muhammad gathered Ali, Fatima, Hasan and Husayn under his cloak and recited it over them.',
@@ -908,7 +908,7 @@ export const shiaOverview: Topic = {
     },
     {
       id: 'sho-q57',
-      question: 'A friend quotes the Quran: no bearer of burdens will bear the burden of another. What does the lesson point out?',
+      question: 'A friend quotes the Quran: “no soul bears the burdens of another.” What does the lesson point out?',
       options: [
         'It shows that Husayn carried the sins of his followers',
         'It contradicts the Bible, which teaches the opposite',

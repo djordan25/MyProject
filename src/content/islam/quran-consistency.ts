@@ -10,7 +10,7 @@ export const quranConsistency: Topic = {
       heading: 'The Quran’s own test',
       keyLine: 'The aim is not to “win” with a long list, but to show that the Quran fails a test it set for itself.',
       body: [
-        '“Then do they not reflect upon the Qur’an? If it had been from [any] other than Allah, they would have found within it much contradiction” (Quran 4:82).',
+        '“Will they not then ponder on the Qur’an? If it had been from other than Allah they would have found therein much incongruity” (Quran 4:82). ClearQuran has “much discrepancy.” The Arabic word, ikhtilaf, means difference or disagreement. Here it is disagreement within the book, which this lesson calls contradiction. Muslims take the verse to mean that the Quran has none.',
         'Handle this fairly. For many apparent contradictions, Muslim scholars offer explanations, and you should know them. The aim is not to “win” with a long list, but to show that the Quran fails a test it set for itself. A few clear examples are better than many weak ones.',
       ],
       references: ['Quran 4:82'],
@@ -29,8 +29,8 @@ export const quranConsistency: Topic = {
       heading: 'No compulsion — or fight until they submit?',
       keyLine: 'The Quran says there is no compulsion in religion yet commands fighting, and classical commentators explained this in different ways.',
       body: [
-        '“There shall be no compulsion in [acceptance of] the religion” (Quran 2:256).',
-        'Yet: “Fight those who do not believe in Allah or in the Last Day… from those who were given the Scripture — [fight] until they give the jizyah willingly while they are humbled” (Quran 9:29). Muhammad said, “I have been ordered to fight against the people until they testify that none has the right to be worshipped but Allah and that Muhammad is Allah’s Messenger” (Sahih al-Bukhari 25). And: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922).',
+        '“There is no compulsion in religion” (Quran 2:256).',
+        'Yet: “Fight against such of those who have been given the Scripture as believe not in Allah nor the Last Day… until they pay the tribute readily, being brought low” (Quran 9:29). That tribute is the jizyah. Muhammad said he was ordered to fight people until they confessed Allah as the only God and himself as his messenger, prayed, and gave the alms tax; then their lives and property would be safe from him (Sahih al-Bukhari 25). He also said that anyone who changes his religion is to be killed (Sahih al-Bukhari 6922).',
         'Some classical commentators answered that 2:256 was abrogated by later verses — which concedes that the Quran’s commands changed (see below). Others, al-Tabari among them, held that it was never abrogated: it covers the People of the Scripture, whom 9:29 requires to pay, not to convert.',
       ],
       references: ['Quran 2:256', 'Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 6922'],
@@ -40,8 +40,8 @@ export const quranConsistency: Topic = {
       keyLine: 'One Quran verse promises believing Jews and Christians their reward, while another says nothing but Islam will be accepted.',
       body: [
         'Quran 2:62 and 5:69 say that Jews, Christians and Sabeans who believe in Allah and the Last Day and do righteousness need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord.”',
-        'But the Quran also says, “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85). And Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three,” have disbelieved.',
-        'Muslims reconcile these by saying 2:62 refers only to people before Muhammad, or, in a view attributed to Ibn Abbas, was abrogated. Either way, the plain reading of the verses points in opposite directions.',
+        'But the Quran also says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). And Quran 5:72-73 says that those who say Allah is the Messiah, or that Allah is “the third of three,” have disbelieved.',
+        'Muslims reconcile these by saying 2:62 refers only to people before Muhammad, or, in a view attributed to Ibn Abbas, was abrogated. Either way, the plain reading of the verses points in opposite directions. One thing should be said in fairness: the Arabic word islam also means surrender, and Pickthall translates 3:85 as “religion other than the Surrender (to Allah).” Read that way, the clash with 2:62 is softer, but 5:72-73 still condemns what Christians confess about Jesus.',
       ],
       references: ['Quran 2:62', 'Quran 5:69', 'Quran 3:85', 'Quran 5:72-73'],
     },
@@ -49,17 +49,17 @@ export const quranConsistency: Topic = {
       heading: 'One hundred lashes — or stoning?',
       keyLine: 'The Quran’s penalty for sexual immorality is a hundred lashes, yet Umar said a verse of stoning was revealed and Muhammad stoned adulterers.',
       body: [
-        'The Quran’s penalty for sexual immorality is “a hundred lashes” (Quran 24:2).',
+        'The Quran’s penalty for “the adulterer and the adulteress” is “a hundred stripes” (Quran 24:2), that is, lashes. The Arabic words cover anyone guilty of sex outside marriage, married or single.',
         'But Umar said the verse of stoning was revealed and Muhammad stoned adulterers (Sahih al-Bukhari 6830; Sahih Muslim 1691), and Islamic law stones the married offender, keeping the lashes for the unmarried. So the Quran and the most authentic hadith prescribe different punishments — or the Quran is missing a verse.',
       ],
       references: ['Quran 24:2', 'Sahih al-Bukhari 6830', 'Sahih Muslim 1691'],
     },
     {
       heading: 'Unchangeable words — that change',
-      keyLine: 'The Quran says none can alter Allah’s words, yet it also describes Allah replacing verses with others.',
+      keyLine: 'The Quran says nothing can change Allah’s words, yet it also describes Allah replacing verses with others.',
       body: [
-        'The Quran says “none can alter His words” (Quran 6:115; 10:64), and Muhammad says it is not for him to change it (Quran 10:15).',
-        'Yet the Quran describes Allah replacing verses: “We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it” (Quran 2:106). “When We substitute a verse in place of a verse… they say, ‘You are but an inventor’” (Quran 16:101). Even Muhammad’s opponents saw the changing revelation as a sign of human authorship.',
+        'The Quran says of Allah, “There is naught that can change His words” (Quran 6:115; see 10:64). “Naught” means nothing. And Muhammad says that he may not change the Quran of his own accord (Quran 10:15).',
+        'Yet the Quran describes Allah replacing verses: “Such of Our revelations as We abrogate or cause to be forgotten, We bring (in place) one better or the like thereof” (Quran 2:106). In plain words, he replaces a verse with a better one or an equal one. (For “revelations” ClearQuran has “a verse”; the Arabic, ayah, means a verse or a sign.) “When We put a revelation in place of (another) revelation… they say: Lo! thou art but inventing” (Quran 16:101), that is, you are making this up. Even Muhammad’s opponents saw the changing revelation as a sign of human authorship.',
         'Contrast the God of the Bible: “I the LORD do not change” (Malachi 3:6); “the word of our God stands forever” (Isaiah 40:8).',
       ],
       references: ['Quran 6:115', 'Quran 10:15', 'Quran 2:106', 'Quran 16:101', 'Malachi 3:6', 'Isaiah 40:8'],
@@ -85,11 +85,11 @@ export const quranConsistency: Topic = {
         },
         {
           reply: 'There is no clash over stoning. The Sunnah explains the Quran. The hundred lashes are for the unmarried and stoning is for the married. That is specification, not contradiction.',
-          answer: 'That is the position of the law schools. But the word “unmarried” is not in Quran 24:2: the Sahih International translators add it in square brackets to show that it is theirs. And Quran 4:25 gives a married slave woman who commits adultery “half the punishment” of free women. Half of a hundred lashes is fifty, but there is no half of a stoning. Read by itself, the Quran knows one penalty, and the other comes from outside it.',
+          answer: 'That is the position of the law schools. But the word “unmarried” is not in Quran 24:2. Pickthall and ClearQuran do not have it, and some other translations add it in brackets, which shows that it comes from the law and not from the verse. And Quran 4:25 gives a married slave woman who commits adultery “the half of the punishment” of free women. Half of a hundred lashes is fifty, but there is no half of a stoning. The jurists answer that “free women” there means unmarried ones, but again the verse does not say so. Read by itself, the Quran knows one penalty, and the other comes from outside it.',
           followUps: [
             {
               reply: 'The Sunnah is revelation too. The Prophet did not speak from his own desire (Quran 53:3-4). When he stoned, that was Allah’s ruling, and a sound hadith can specify a general verse.',
-              answer: 'I understand that this is how Islamic law works. But see where it leaves the Quran’s claims about itself. It calls itself “the Book explained in detail” (Quran 6:114) and a “clarification for all things” (Quran 16:89). Yet for adultery by a married person its stated penalty is not the one applied, and the one applied is not in it. Umar felt the weight of that: he feared people would say they did not find stoning in the Book of Allah (Sahih Muslim 1691).',
+              answer: 'I understand that this is how Islamic law works. But see where it leaves the Quran’s claims about itself. It calls itself a “Scripture, fully explained” (Quran 6:114) and “an exposition of all things” (Quran 16:89). Yet for adultery by a married person its stated penalty is not the one applied, and the one applied is not in it. Umar felt the weight of that. He insisted that a verse of stoning had been sent down, and he feared that in time people would look for it in the Quran, not find it, and give up the duty (Sahih Muslim 1691).',
             },
           ],
         },
@@ -106,7 +106,7 @@ export const quranConsistency: Topic = {
         { reply: 'The Bible changed its laws too. Christians do not keep the Sabbath or the food laws.', answer: 'The Old Testament itself announced that a new covenant was coming (Jeremiah 31:31-34), and Jesus said he came to fulfill the law, not to abolish it (Matthew 5:17). That is one change, foretold centuries ahead. Abrogation is verses replacing verses within a single book over about twenty-three years.',
           followUps: [
             {
-              reply: 'Then you accept that God may give different commands at different times. That is all abrogation is. And “None can alter His words” means that no creature can, not that Allah cannot replace His own verse.',
+              reply: 'Then you accept that God may give different commands at different times. That is all abrogation is. And when the Quran says that nothing can change His words, it means that no creature can, not that Allah cannot replace His own verse.',
               answer: 'I accept both points: God may command differently at different times, and Quran 6:115 can be read your way. Two difficulties remain. If any two verses that clash can be labeled earlier and later, the test of Quran 4:82 can never fail, and a test that cannot fail proves nothing. And Muslims have never agreed which verses are abrogated: al-Suyuti counted about twenty, and Shah Wali Allah of Delhi reduced them to five. So a believer cannot be sure which commands of God still bind him.',
               followUps: [
                 {
@@ -119,7 +119,7 @@ export const quranConsistency: Topic = {
         },
         {
           reply: 'Abrogation is like a doctor changing the prescription as the patient improves. Wine was forbidden in stages. That is wisdom, not contradiction.',
-          answer: 'For wine that picture works, and I do not press it (Quran 2:219; 4:43; 5:90). Other changes are not stages in a cure. In Quran 8:65 twenty steadfast believers will overcome two hundred, and the next verse says, “Now, Allah has lightened [the hardship] for you,” so that a hundred will overcome two hundred (Quran 8:66). A doctor changes the dose because he learns how the patient responds, and God does not learn. Muhammad’s own hearers drew their conclusion from such changes: “You, [O Muhammad], are but an inventor [of lies]” (Quran 16:101).',
+          answer: 'For wine that picture works, and I do not press it (Quran 2:219; 4:43; 5:90). Other changes are not stages in a cure. In Quran 8:65 twenty steadfast believers will overcome two hundred, and the next verse says, “Now hath Allah lightened your burden,” so that a hundred will overcome two hundred (Quran 8:66). A doctor changes the dose because he learns how the patient responds, and God does not learn. Muhammad’s own hearers drew their conclusion from such changes: they said he was “but inventing” (Quran 16:101).',
           followUps: [
             {
               reply: 'The first figure was the ideal and the second a concession to weakness. Allah always knew. He sent the easier rule when the time was right. Your own Bible relaxes its laws.',
@@ -130,7 +130,7 @@ export const quranConsistency: Topic = {
       ],
       objection: 'Abrogation isn’t contradiction; Allah gradually revealed His law.',
       response:
-        'If Allah’s words can’t be changed (Quran 6:115), how can verses be replaced? And Quran 4:82 says a book from God would not have much contradiction — abrogation is a mechanism used to handle verses that otherwise contradict. The Bible does describe a new covenant, but it’s announced in advance (Jeremiah 31:31-34) and fulfilled in Christ, not verses swapped within one book over 23 years.',
+        'If Allah’s words can’t be changed (Quran 6:115), how can verses be replaced? And Quran 4:82 says a book from anyone but God would have much contradiction in it — abrogation is a mechanism used to handle verses that otherwise contradict. The Bible does describe a new covenant, but it’s announced in advance (Jeremiah 31:31-34) and fulfilled in Christ, not verses swapped within one book over 23 years.',
       keyPoints: ['Unchangeable vs replaced verses.', 'Abrogation manages contradictions.', 'Biblical covenants were foretold.'],
       references: ['Quran 6:115', 'Quran 2:106', 'Quran 4:82', 'Jeremiah 31:31-34'],
     },
@@ -166,7 +166,7 @@ export const quranConsistency: Topic = {
   quiz: [
     {
       id: 'qcn-q1',
-      question: 'Which verse says a book from other than Allah would contain much contradiction?',
+      question: 'Which verse says that people would find much inconsistency in the Quran if it came from anyone but Allah?',
       options: [
         'Quran 2:256',
         'Quran 3:85',
@@ -197,7 +197,7 @@ export const quranConsistency: Topic = {
     },
     {
       id: 'qcn-q4',
-      question: 'Which verse says “there shall be no compulsion” in religion?',
+      question: 'Which verse says “There is no compulsion in religion”?',
       options: [
         'Quran 9:29',
         'Quran 2:256',
@@ -217,14 +217,14 @@ export const quranConsistency: Topic = {
         'He restores it on the Last Day',
       ],
       answer: 0,
-      explanation: '“We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it” (Quran 2:106).',
+      explanation: '“Such of Our revelations as We abrogate or cause to be forgotten, We bring (in place) one better or the like thereof” (Quran 2:106).',
     },
     {
       id: 'qcn-q6',
       question: 'According to Quran 16:101, what did Muhammad’s hearers say when one verse was put in place of another?',
-      options: ['That it was clear magic', 'That he was but an inventor', 'That they heard and obeyed', 'That an angel should be sent to them'],
+      options: ['That it was clear magic', 'That he was making it up', 'That they heard and obeyed', 'That an angel should be sent to them'],
       answer: 1,
-      explanation: '“You, [O Muhammad], are but an inventor [of lies]” (Quran 16:101). His own contemporaries read the changes as a sign of human authorship.',
+      explanation: '“Thou art but inventing” (Quran 16:101), that is, you are making this up. His own contemporaries read the changes as a sign of human authorship.',
     },
     {
       id: 'qcn-q7',
@@ -243,7 +243,7 @@ export const quranConsistency: Topic = {
       question: 'Which verse says that a religion other than Islam will never be accepted?',
       options: ['Quran 2:62', 'Quran 5:69', 'Quran 2:256', 'Quran 3:85'],
       answer: 3,
-      explanation: '“And whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85).',
+      explanation: '“Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85).',
     },
     {
       id: 'qcn-q9',
@@ -417,17 +417,17 @@ export const quranConsistency: Topic = {
       id: 'qcn-q23',
       question: 'What does Quran 9:29 command concerning those given the Scripture who do not believe?',
       options: [
-        'Fight them until they give the jizyah, humbled',
+        'Fight them until they pay tribute, brought low',
         'Leave them alone, since there is no compulsion',
         'Fight them until every one of them converts',
         'Invite them to debate, then leave them in peace',
       ],
       answer: 0,
-      explanation: 'Quran 9:29 says to fight them “until they give the jizyah willingly while they are humbled.” Set that beside Quran 2:256.',
+      explanation: 'Quran 9:29 says to fight them “until they pay the tribute readily, being brought low.” The tribute is the jizyah. Set that beside Quran 2:256.',
     },
     {
       id: 'qcn-q24',
-      question: 'Which hadith does the lesson cite for the command to kill one who changes his Islamic religion?',
+      question: 'Which hadith does the lesson cite for the command to kill anyone who changes his religion?',
       options: [
         'Sahih al-Bukhari 25',
         'Sahih al-Bukhari 6830',
@@ -463,7 +463,7 @@ export const quranConsistency: Topic = {
     },
     {
       id: 'qcn-q27',
-      question: 'What does Quran 5:72-73 say of those who call the Messiah God?',
+      question: 'What does Quran 5:72-73 say of those who say that Allah is the Messiah?',
       options: [
         'They have disbelieved',
         'They will have their reward',
@@ -471,7 +471,7 @@ export const quranConsistency: Topic = {
         'They must be left alone',
       ],
       answer: 0,
-      explanation: 'Quran 5:72-73 says those who call the Messiah God, or say Allah is “the third of three,” have disbelieved.',
+      explanation: 'Quran 5:72-73 says that those who say Allah is the Messiah, or that Allah is “the third of three,” have disbelieved.',
     },
     {
       id: 'qcn-q28',
@@ -535,7 +535,7 @@ export const quranConsistency: Topic = {
     },
     {
       id: 'qcn-q33',
-      question: 'Which verses say “none can alter His words”?',
+      question: 'Which verses say that nothing can change Allah’s words?',
       options: [
         'Quran 2:106 and 16:101',
         'Quran 7:54 and 50:38',
@@ -543,19 +543,19 @@ export const quranConsistency: Topic = {
         'Quran 2:62 and 5:69',
       ],
       answer: 2,
-      explanation: 'Quran 6:115 and 10:64 say none can alter His words. Quran 2:106 and 16:101 describe verses being replaced.',
+      explanation: '“There is naught that can change His words” (Quran 6:115); 10:64 says much the same. Quran 2:106 and 16:101 describe verses being replaced.',
     },
     {
       id: 'qcn-q34',
       question: 'What does Muhammad say in Quran 10:15, as the lesson reports?',
       options: [
         'That he may replace a verse with a better one',
-        'That he is but an inventor of verses',
+        'That he has made up some of the verses',
         'That no verse will ever be forgotten',
-        'That it is not for him to change it',
+        'That he may not change it on his own',
       ],
       answer: 3,
-      explanation: 'Muhammad says it is not for him to change it (Quran 10:15). “Inventor” is what his opponents said (Quran 16:101).',
+      explanation: 'Muhammad says that he may not change the Quran of his own accord (Quran 10:15). That he was making it up is what his opponents said (Quran 16:101).',
     },
     {
       id: 'qcn-q35',
@@ -619,15 +619,15 @@ export const quranConsistency: Topic = {
     },
     {
       id: 'qcn-q40',
-      question: 'What point does the lesson make about the word “unmarried” in translations of Quran 24:2?',
+      question: 'What point does the lesson make about the word “unmarried” in some translations of Quran 24:2?',
       options: [
         'It stands in the Arabic text of the verse itself, as all agree',
         'It was added to the verse by Umar',
         'It appears in Quran 4:25 instead',
-        'It is not in the verse; translators add it in brackets',
+        'It is not in the verse; some translators add it',
       ],
       answer: 3,
-      explanation: 'The Sahih International translators add “unmarried” in square brackets to show that it is theirs, not the verse’s.',
+      explanation: 'Some translations add “unmarried” in brackets so that the verse fits the law. Pickthall and ClearQuran do not have it.',
     },
     {
       id: 'qcn-q41',
@@ -635,11 +635,11 @@ export const quranConsistency: Topic = {
       options: [
         'The Quran’s claim that the Prophet never spoke from his own desire at all',
         'The Quran’s claim that no verse of it was ever replaced by another',
-        'The Quran’s claim to be “the Book explained in detail” (Quran 6:114)',
+        'The Quran’s claim to be a “Scripture, fully explained” (Quran 6:114)',
         'The Quran’s claim that the Sunnah has no part in its law',
       ],
       answer: 2,
-      explanation: 'It calls itself “the Book explained in detail” (Quran 6:114) and a “clarification for all things” (Quran 16:89), yet the penalty applied is not in it.',
+      explanation: 'It calls itself a “Scripture, fully explained” (Quran 6:114) and “an exposition of all things” (Quran 16:89), yet the penalty applied is not in it.',
     },
     {
       id: 'qcn-q42',
@@ -648,10 +648,10 @@ export const quranConsistency: Topic = {
         'That people would recite the stoning verse wrongly',
         'That people would forget the hundred lashes',
         'That people would add a stoning verse to the Book',
-        'That people would say they did not find stoning in the Book',
+        'That people would find no stoning verse in the Book',
       ],
       answer: 3,
-      explanation: 'Umar felt the weight of it: he feared people would say they did not find stoning in the Book of Allah.',
+      explanation: 'Umar insisted that the verse had been sent down, and he feared that people would not find it in the Quran and would give up the duty.',
     },
     {
       id: 'qcn-q43',

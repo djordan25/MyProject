@@ -48,7 +48,7 @@ export const ahmadiyyaOverview: Topic = {
       heading: 'Why other Muslims reject them',
       keyLine: 'Other Muslims reject the Ahmadis in a dispute over whether there can be a prophet after Muhammad.',
       body: [
-        'The dispute is about whether there can be a prophet after Muhammad. The Quran calls Muhammad “the Messenger of Allah and last of the prophets” (Quran 33:40). The Arabic phrase is khatam an-nabiyyin, literally “seal of the prophets.” In the hadith Muhammad says, “There will be no prophet after me” (Sahih al-Bukhari 3455), and he compares himself to the final brick in a building: “I am the last of the Prophets” (Sahih al-Bukhari 3535).',
+        'The dispute is about whether there can be a prophet after Muhammad. The Quran calls Muhammad “the messenger of Allah and the Seal of the Prophets” (Quran 33:40). The Arabic phrase is khatam an-nabiyyin, literally “seal of the prophets.” In the hadith Muhammad says, “There will be no prophet after me” (Sahih al-Bukhari 3455). He also compares himself to the one brick missing from a building, and calls himself by the same phrase, seal of the prophets (Sahih al-Bukhari 3535). Some English translations write “last of the prophets” for it. That is how most Muslims understand the phrase, but it is the very point in dispute.',
         'Ahmadis of the main community answer that “seal” means the best and the one who confirms, not the last in time, and that “no prophet after me” means no prophet with a new law or outside Muhammad’s community. They also point out that Sunni Muslims themselves expect Jesus, a prophet, to come after Muhammad (Sahih al-Bukhari 3448). Sunnis reply that Jesus was made a prophet long before Muhammad and returns as his follower.',
         'This is an argument among Muslims, and a Christian does not have to settle who counts as a Muslim. But it helps to understand it, because an Ahmadi has usually spent years defending himself against other Muslims and will be glad if you know what the argument is about. The Christian’s question is different. It is not whether Islam allows another prophet. It is whether this man spoke from God.',
       ],
@@ -307,17 +307,17 @@ export const ahmadiyyaOverview: Topic = {
       id: 'ahm-q7',
       question: 'Other Muslims quote Quran 33:40 against the Ahmadi belief in a prophet after Muhammad. What does it call Muhammad?',
       options: [
-        'The Messenger of Allah and first of the prophets',
-        'The Messenger of Allah and last of the prophets',
-        'The Messenger of Allah and heir of the prophets',
-        'The Messenger of Allah and judge of the prophets',
+        'The messenger of Allah and the First of the Prophets',
+        'The messenger of Allah and the Seal of the Prophets',
+        'The messenger of Allah and the Heir of the Prophets',
+        'The messenger of Allah and the Judge of the Prophets',
       ],
       answer: 1,
-      explanation: 'It calls Muhammad the “last of the prophets,” literally the seal of the prophets. See also Sahih al-Bukhari 3455.',
+      explanation: 'The Arabic is khatam an-nabiyyin, “seal of the prophets.” Most Muslims take it to mean the last of them. See also Sahih al-Bukhari 3455.',
     },
     {
       id: 'ahm-q8',
-      question: 'How does the main Ahmadi community explain “There will be no prophet after me”?',
+      question: 'How does the main Ahmadi community explain Muhammad’s saying that no prophet comes after him?',
       options: [
         'They say the hadith is weak and was never spoken by Muhammad',
         'They say it means no prophet at all, so Ahmad was only a reformer',

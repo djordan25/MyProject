@@ -28,7 +28,7 @@ export const sunniSalafiSufi: Topic = {
       heading: 'Salafis',
       keyLine: 'Salafis aim at Islam as the first three generations understood it, and the great majority are not jihadists.',
       body: [
-        'Salafis take their name from al-salaf al-salih, the pious predecessors: the first three generations of Muslims, of whom Muhammad said, “The best people are those of my generation, and then those who will come after them” (Sahih al-Bukhari 6429). Their aim is Islam as those generations understood it, cleared of everything added since. Their watchword is the saying “every innovation is error” (Sahih Muslim 867). They go straight to the Quran and the sound hadith, distrust speculative theology, are wary of following a school without evidence, and reject Sufi devotion at tombs as idolatry.',
+        'Salafis take their name from al-salaf al-salih, the pious predecessors: the first three generations of Muslims, whom Muhammad ranked as the best of people, his own generation first (Sahih al-Bukhari 6429). Their aim is Islam as those generations understood it, cleared of everything added since. Their watchword is the saying “every innovation is error” (Sahih Muslim 867). They go straight to the Quran and the sound hadith, distrust speculative theology, are wary of following a school without evidence, and reject Sufi devotion at tombs as idolatry.',
         'Their heroes are Ahmad ibn Hanbal (died 855), Ibn Taymiyya (1263 to 1328), who died in prison in Damascus, jailed for teaching against journeys to graves to seek the intercession of the dead, and Muhammad ibn Abd al-Wahhab (1703 to 1792) of central Arabia. In 1744 Ibn Abd al-Wahhab made a pact with the house of Saud, and that alliance in time produced Saudi Arabia. Outsiders call his followers Wahhabis, a name they dislike. Among modern Salafi scholars is the hadith specialist al-Albani, who died in 1999. Many of the hadith gradings shown in this app’s popups are his.',
         'Salafis are not all alike. A widely used classification, from the scholar Quintan Wiktorowicz, distinguishes purists, often called quietists, who avoid politics and concentrate on teaching and personal piety, politically active Salafis, who work for political change, and jihadists. They share one creed and differ over how to apply it. The great majority are not jihadists. To treat a Salafi neighbor as a terrorist is false and unjust.',
         'In the West, Salafi influence is larger than Salafi numbers. A count of British mosques in 2017 by the directory Muslims in Britain put about 9 percent in the Salafi column. But a great deal of the English-language teaching, the street stalls and the online debate that a Christian meets comes from this stream or has been shaped by it, helped by decades of Saudi funding and by scholarships to study in Medina.',
@@ -39,7 +39,7 @@ export const sunniSalafiSufi: Topic = {
       heading: 'Sufis, Barelvis and Deobandis',
       keyLine: 'Sufism (tasawwuf) is the inward side of Islam: cleansing the heart, loving God and drawing near to him.',
       body: [
-        'Sufism (tasawwuf) is the inward side of Islam: cleansing the heart, loving God and drawing near to him. Sufis point to the hadith of Gabriel, where the third and deepest part of religion, ihsan, is “That you worship Allah as if you are seeing Him, for though you don’t see Him, He, verily, sees you” (Sahih Muslim 8). The theologian al-Ghazali, who died in 1111 and is among the most influential of all Sunni scholars, took the Sufi path himself and wrote it into his teaching.',
+        'Sufism (tasawwuf) is the inward side of Islam: cleansing the heart, loving God and drawing near to him. Sufis point to the hadith of Gabriel, where the third and deepest part of religion, ihsan, is to worship Allah as though you could see him, since he sees you even if you do not see him (Sahih Muslim 8). The theologian al-Ghazali, who died in 1111 and is among the most influential of all Sunni scholars, took the Sufi path himself and wrote it into his teaching.',
         'Sufis are organized in orders, each under a master (shaykh) who traces his authority back through a chain of teachers to Muhammad. The Qadiri order is found almost everywhere, the Naqshbandi in Turkey and Central and South Asia, the Chishti in South Asia, the Shadhili in North Africa and the Tijani in West Africa. Their central practice is dhikr, the repeated remembrance of God’s names, alone or in a circle (Quran 33:41; 13:28). Many also honor dead saints, the friends of God (Quran 10:62-63), visit their tombs, ask for their intercession and celebrate Muhammad’s birthday.',
         'In South Asia, and so among South Asian Muslims in Britain, North America and Europe, two movements matter most. The Barelvi movement, which calls itself Ahl-e Sunnat wa Jama‘at, follows Ahmad Raza Khan of Bareilly (1856 to 1921). It defends shrine devotion and holds a very high view of Muhammad: that he was created from God’s light, has knowledge of the unseen, and mediates for believers now. The Deobandi movement began at a seminary founded at Deoband in north India in 1866 or 1867. It is strictly Hanafi and has Sufi roots, but it opposes what it sees as excesses at saints’ tombs. The missionary movement Tablighi Jamaat, which sends small groups from mosque to mosque calling Muslims back to prayer, grew out of it in the 1920s. In the 2017 count of British mosques about 41 percent were Deobandi and about 24 percent Barelvi.',
         'In Lebanon you will meet both tendencies among Sunnis. The group known as al-Ahbash, which follows the Ethiopian-born scholar Abdullah al-Harari, is Sufi in outlook and strongly opposed to Salafis, while Salafi teaching has its main following in Tripoli and the north.',
@@ -50,10 +50,10 @@ export const sunniSalafiSufi: Topic = {
       heading: 'They accuse one another',
       keyLine: 'Salafis, Sufis and others accuse one another of grave error, so Islam is less united than Christians are often told.',
       body: [
-        'These streams do not regard their differences as small. Salafis charge Sufis and Barelvis with innovation and with shirk, the sin the Quran says Allah will not forgive (Quran 4:48). They quote the verse about those who say of their patrons, “We only worship them that they may bring us nearer to Allah in position” (Quran 39:3), and Muhammad’s words, “May Allah curse the Jews and Christians for they built the places of worship at the graves of their Prophets” (Sahih al-Bukhari 435). When Ibn Abd al-Wahhab’s followers took Medina in the early 1800s they razed the domes over every grave except Muhammad’s own, and when Saudi forces took Mecca again in the 1920s the domes over its tombs were pulled down.',
+        'These streams do not regard their differences as small. Salafis charge Sufis and Barelvis with innovation and with shirk, the sin the Quran says Allah will not forgive (Quran 4:48). They quote the verse about those who say of their patrons, “We worship them only that they may bring us near unto Allah” (Quran 39:3), and Muhammad’s curse, spoken as he was dying, on Jews and Christians for making their prophets’ graves into places of worship (Sahih al-Bukhari 435). When Ibn Abd al-Wahhab’s followers took Medina in the early 1800s they razed the domes over every grave except Muhammad’s own, and when Saudi forces took Mecca again in the 1920s the domes over its tombs were pulled down.',
         'Sufis and traditional scholars answer in kind. They accuse Salafis of giving God a body by taking his hand and his throne literally, of dishonoring the Prophet, and of the fanaticism of the early Kharijites. Among South Asian Sunnis the quarrel reached formal rulings of unbelief. Ahmad Raza Khan’s fatwa Husam al-Haramayn, issued in Mecca in 1906, declared several leading Deobandi scholars to be unbelievers and was endorsed by scholars of Mecca and Medina. Deobandis answered it point by point, and the dispute has never been settled.',
         'Muslim leaders have tried to stop this, and they deserve credit. The three points of the Amman Message, agreed in 2005 by scholars from across the Muslim world, declared it impermissible to call an Ash‘ari, a Sufi or a Salafi an apostate. But nobody issues such a statement unless the thing is happening. In 2016 a conference of Sunni scholars at Grozny defined the people of the Sunna as those who follow the Ash‘ari or Maturidi school in creed, one of the four schools in law, and the Sufi path in spirituality. Salafi theology was left out, the statement likened “Salafi-takfirists” to the Kharijites, and Saudi scholars protested.',
-        'This matters because Christians are often told that Islam is one and Christianity is hopelessly divided. Muhammad is reported to have said, “my community will be split up into seventy-three sects” (Sunan Abi Dawud 4596), with only one saved (Sunan Ibn Majah 3992). Each stream believes it is that one, though the Quran itself warns against “those who have divided their religion and become sects” (Quran 6:159). Do not gloat over this. Christians have their own divisions to answer for. Use it only to set aside a false contrast, and then ask what true unity is built on.',
+        'This matters because Christians are often told that Islam is one and Christianity is hopelessly divided. Muhammad is reported to have said that Jews and Christians had split into seventy-one or seventy-two sects and that his own community would split into seventy-three (Sunan Abi Dawud 4596). Another report adds that only one of these, the main body, will be in Paradise (Sunan Ibn Majah 3992). Each stream believes it is that one, though the Quran itself warns against “those who divided their religion and became sects” (Quran 6:159). Do not gloat over this. Christians have their own divisions to answer for. Use it only to set aside a false contrast, and then ask what true unity is built on.',
       ],
       references: ['Quran 4:48', 'Quran 39:3', 'Sahih al-Bukhari 435', 'Sahih Muslim 969', 'Sunan Abi Dawud 4596', 'Sunan Ibn Majah 3992', 'Quran 6:159'],
     },
@@ -63,7 +63,7 @@ export const sunniSalafiSufi: Topic = {
       body: [
         'A Salafi respects evidence from the texts and prizes consistency. That makes him, in one way, the easiest Muslim to reason with. Bring the Quran and the two Sahihs, cite exactly, and expect to be asked for your proof. The arguments of the main track apply at full strength: The Islamic Dilemma, Uthman’s Burning and the Lost Verses, Testing Muhammad’s Prophethood.',
         'Commend his principle and then apply it. He refuses to follow tradition blindly, so ask whether he examined Islam itself or inherited it. He wants to go back to the earliest generation, so go there with him. For Islam, that generation is the companions, and the lesson The Companions and the First Caliphs sets out what the sound hadith say about them. For Jesus, the earliest sources are the first-century writings of the New Testament, more than five centuries nearer to him than the Quran.',
-        'Test the rule about innovation as well. When Umar gathered the people for night prayers in Ramadan behind one reciter, he himself called it an excellent innovation (Sahih al-Bukhari 2010). When Abu Bakr proposed collecting the Quran into one book, Zayd objected, “How will you do something which Allah’s Messenger did not do?” (Sahih al-Bukhari 4986). So who decides what counts as innovation? Each stream draws the line in a different place.',
+        'Test the rule about innovation as well. When Umar gathered the people for night prayers in Ramadan behind one reciter, he himself called it an excellent innovation (Sahih al-Bukhari 2010). When Abu Bakr asked Zayd to collect the Quran, Zayd objected that this was something the Messenger of Allah had not done. Abu Bakr answered that it was good (Sahih al-Bukhari 4986). So who decides what counts as innovation? Each stream draws the line in a different place.',
         'Expect a Salafi to press the oneness of God hard and to call the Trinity shirk. See Answering: “The Trinity Is Polytheism.” And do not leave the conversation at the level of texts. He too has heard Muhammad say that no one’s deeds will save him (Sahih al-Bukhari 6463).',
       ],
       references: ['Sahih al-Bukhari 2010', 'Sahih al-Bukhari 4986', 'Sahih al-Bukhari 6463'],
@@ -73,7 +73,7 @@ export const sunniSalafiSufi: Topic = {
       keyLine: 'A Sufi longs to know and love God, so honor that longing and speak of love, nearness and assurance in Christ.',
       body: [
         'A Sufi longs to know God and to love him. Honor that longing. It is nearer to the heart of the gospel than any argument about sources. Jesus said, “Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent” (John 17:3).',
-        'Then talk about love. The Quran does speak of God’s love, and of a people “He will love and who will love Him” (Quran 5:54), which Sufis read as God’s love coming before ours. But the Quran promises that love to those who follow: “If you should love Allah, then follow me, [so] Allah will love you and forgive you your sins” (Quran 3:31), and the next verse says, “Allah does not like the disbelievers” (Quran 3:32). A much-loved hadith says the servant draws near by extra acts of devotion “till I love him” (Sahih al-Bukhari 6502). In the gospel God’s love comes first. “God is love… And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:8-10). “While we were still sinners, Christ died for us” (Romans 5:8).',
+        'Then talk about love. The Quran does speak of God’s love, and of a people “whom He loveth and who love Him” (Quran 5:54), which Sufis read as God’s love coming before ours. But the Quran promises that love to those who follow: “If ye love Allah, follow me; Allah will love you and forgive you your sins” (Quran 3:31), and the next verse says, “Allah loveth not the disbelievers” (Quran 3:32). A much-loved hadith says the servant draws near by extra acts of devotion “till I love him” (Sahih al-Bukhari 6502). In the gospel God’s love comes first. “God is love… And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:8-10). “While we were still sinners, Christ died for us” (Romans 5:8).',
         'Talk about nearness. The Sufi seeks it through a shaykh, a chain of masters and the help of saints. The gospel offers one mediator, who is alive: “there is one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5), and “He always lives to intercede” for those who come to God through him (Hebrews 7:25). Through him the believer comes to God directly and calls him Father (Romans 8:15-16).',
         'And talk about assurance. The Sufi path is a long climb through stages, and no one can be sure he has arrived. Muhammad said that hearts lie between two fingers of the Merciful, who turns them as he wills (Sahih Muslim 2655). The gospel is God coming down to us (John 1:14), and it gives a settled confidence: “There is no fear in love, but perfect love drives out fear” (1 John 4:16-18). Do not assume that a Sufi is relaxed about doctrine or law. Many are strict. And do not scorn his experiences. Bring him to the words of Jesus.',
       ],
@@ -107,11 +107,11 @@ export const sunniSalafiSufi: Topic = {
         },
         {
           reply: 'At least we have removed innovation. You admit that your churches added things.',
-          answer: 'Have you removed it? By your rule “every innovation is error” (Sahih Muslim 867). Yet Umar called the night prayers he organized an excellent innovation (Sahih al-Bukhari 2010). And when the Quran was first collected into a book, Zayd asked, “How will you do something which Allah’s Messenger did not do?” (Sahih al-Bukhari 4986). The Quran between two covers is, by that measure, something Muhammad never did.',
+          answer: 'Have you removed it? By your rule “every innovation is error” (Sahih Muslim 867). Yet Umar called the night prayers he organized an excellent innovation (Sahih al-Bukhari 2010). And when Zayd was told to collect the Quran, he asked how they could do a thing the Messenger of Allah had not done (Sahih al-Bukhari 4986). A collected Quran is, by that measure, something Muhammad never made.',
           followUps: [
             {
               reply: 'Those were acts of the rightly guided caliphs, and the Prophet told us to follow their Sunna. And Umar used the word in its everyday sense. The Prophet himself had led those prayers for some nights. That is not innovation in religion.',
-              answer: 'That saying is in Abu Dawud (Sunan Abi Dawud 4607), and Bukhari does record that Muhammad led those prayers for three nights and then stopped (Sahih al-Bukhari 2012). So you have a category. But the Sufi makes the same move: he speaks of good innovation and quotes Umar’s words and the saying, “He who sets a good precedent in Islam, there is a reward for him” (Sahih Muslim 1017). So the line between Sunna and innovation is drawn in different places, and each side condemns the other. The rule does not apply itself, so someone has to judge, and you are back to trusting men.',
+              answer: 'That saying is in Abu Dawud (Sunan Abi Dawud 4607), and Bukhari does record that Muhammad led those prayers for three nights and then stopped, afraid that they would be made a duty (Sahih al-Bukhari 2012). So you have a category. But the Sufi makes the same move: he speaks of good innovation and quotes Umar’s words and the saying that whoever starts a good practice in Islam has a reward for it (Sahih Muslim 1017). So the line between Sunna and innovation is drawn in different places, and each side condemns the other. The rule does not apply itself, so someone has to judge, and you are back to trusting men.',
             },
           ],
         },
@@ -121,17 +121,17 @@ export const sunniSalafiSufi: Topic = {
       id: 'sns-2',
       objection: 'I do not need your arguments. I know Allah through the heart. In dhikr and with my shaykh I have tasted his nearness. Religion is love, not debate.',
       response:
-        'I honor that longing, and I share it. Jesus said that eternal life is to know God (John 17:3). I am not offering you debate in place of love. I have news about love. May I ask how you know that God loves you? In the Quran his love is for those who follow: “If you should love Allah, then follow me, [so] Allah will love you” (Quran 3:31). The gospel says he loved us first: “not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:8-10).',
+        'I honor that longing, and I share it. Jesus said that eternal life is to know God (John 17:3). I am not offering you debate in place of love. I have news about love. May I ask how you know that God loves you? In the Quran his love is for those who follow: “If ye love Allah, follow me; Allah will love you” (Quran 3:31). The gospel says he loved us first: “not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins” (1 John 4:8-10).',
       keyPoints: ['Honor the longing to know God.', 'The Quran promises God’s love to those who follow and obey.', 'In the gospel God loves first, and proves it at the cross.'],
       references: ['John 17:3', 'Quran 3:31', 'Quran 5:54', '1 John 4:8-10', 'Romans 5:8'],
       followUps: [
         {
           reply: 'Allah is al-Wadud, the Loving. His mercy is greater than a mother’s for her child. I do not need a cross to know that.',
-          answer: 'The Quran does call him the Affectionate (Quran 85:14) and speaks of a people “He will love and who will love Him” (Quran 5:54), and Muhammad said, “Allah is more merciful to His slaves than this lady to her son” (Sahih al-Bukhari 5999). I am glad of both. But how has that love been shown, and can a sinner be sure it is for him? The gospel points to something done: “God proves His love for us in this: While we were still sinners, Christ died for us” (Romans 5:8).',
+          answer: 'The Quran does call him “the Loving” (Quran 85:14) and speaks of a people “whom He loveth and who love Him” (Quran 5:54). And Muhammad, watching a captive mother nurse her child, said that Allah has more mercy on his servants than she had on the child (Sahih al-Bukhari 5999). I am glad of both. But how has that love been shown, and can a sinner be sure it is for him? The gospel points to something done: “God proves His love for us in this: While we were still sinners, Christ died for us” (Romans 5:8).',
           followUps: [
             {
               reply: 'The friends of Allah reach certainty by the path: repentance, discipline and the stations of the heart. Assurance is tasted, not argued.',
-              answer: 'I do not doubt that what you have felt is powerful. But feelings rise and fall, and the path depends on how far I have climbed. Even the greatest are warned that “the hearts of all the sons of Adam are between the two fingers out of the fingers of the Compassionate Lord,” who turns them as he likes (Sahih Muslim 2655). Christian assurance rests on something finished and outside me. We have “confidence to enter the Most Holy Place by the blood of Jesus” (Hebrews 10:19-22).',
+              answer: 'I do not doubt that what you have felt is powerful. But feelings rise and fall, and the path depends on how far I have climbed. And the hadith says that all human hearts lie between two fingers of the Merciful, who turns them wherever he wills (Sahih Muslim 2655). Christian assurance rests on something finished and outside me. We have “confidence to enter the Most Holy Place by the blood of Jesus” (Hebrews 10:19-22).',
               followUps: [
                 {
                   reply: 'That certainty sounds like presumption. The saints weep in fear until their last breath.',
@@ -143,7 +143,7 @@ export const sunniSalafiSufi: Topic = {
         },
         {
           reply: 'All paths lead to the One. The lamps are many but the light is the same. You have your way and I have mine.',
-          answer: 'Neither of our faiths says that. The Quran says, “whoever desires other than Islam as religion - never will it be accepted from him” (Quran 3:85), and Jesus says, “No one comes to the Father except through Me” (John 14:6). The paths also disagree about a matter of fact: did Jesus die on the cross and rise? Both answers cannot be true, and love wants to know the truth about the one it loves.',
+          answer: 'Neither of our faiths says that. The Quran says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). Pickthall has “the Surrender (to Allah)” in place of “Islam,” but either way the verse does not say that every path will do. And Jesus says, “No one comes to the Father except through Me” (John 14:6). The paths also disagree about a matter of fact: did Jesus die on the cross and rise? Both answers cannot be true, and love wants to know the truth about the one it loves.',
           followUps: [
             {
               reply: 'The outward forms differ, but the inward reality is one. The cross is a picture of dying to self, and we teach that too.',
@@ -155,15 +155,15 @@ export const sunniSalafiSufi: Topic = {
     },
     {
       id: 'sns-3',
-      objection: 'The Prophet is alive in his grave and hears our greetings. The saints are our means to Allah, as the Quran commands: “seek the means [of nearness] to Him” (Quran 5:35). On the Last Day the Prophet will intercede for us.',
+      objection: 'The Prophet is alive in his grave and hears our greetings. The saints are our means to Allah, as the Quran commands: “seek the way of approach unto Him” (Quran 5:35). On the Last Day the Prophet will intercede for us.',
       response:
-        'You want someone close to God who will speak for you. I think that instinct is right. You will know that other Sunnis quote the Quran against calling on the dead: “If you invoke them, they do not hear your supplication” (Quran 35:13-14). I will not referee that argument. I would only ask what kind of intercessor we need: one who is alive, who is with God now, and who has no sin of his own to answer for. Muslims and Christians agree that Jesus is alive with God (Quran 4:158). Scripture says, “He always lives to intercede for them” (Hebrews 7:25).',
+        'You want someone close to God who will speak for you. I think that instinct is right. You will know that other Sunnis quote the Quran against calling on the dead: “If ye pray unto them they hear not your prayer” (Quran 35:13-14). I will not referee that argument. I would only ask what kind of intercessor we need: one who is alive, who is with God now, and who has no sin of his own to answer for. Muslims and Christians agree that Jesus is alive with God (Quran 4:158). Scripture says, “He always lives to intercede for them” (Hebrews 7:25).',
       keyPoints: ['Affirm the desire for an intercessor.', 'Do not take sides in the Sunni dispute over the saints.', 'Jesus is alive, sinless and intercedes now.'],
       references: ['Quran 5:35', 'Quran 35:13-14', 'Quran 4:158', 'Hebrews 7:25', '1 Timothy 2:5'],
       followUps: [
         {
           reply: 'Muhammad has the great intercession. On that Day every prophet, Jesus included, will say “Myself, myself” and send the people on to him.',
-          answer: 'That is the hadith of the intercession, and it is worth reading closely. Adam, Noah, Abraham and Moses each give a fault of their own as the reason they cannot intercede. When the people come to Jesus the report says, “Jesus will not mention any sin” (Sahih al-Bukhari 4712). And the people say to Muhammad that Allah forgave his earlier and later sins. So in your own hadith one of the two has sins that needed forgiving, and the other has none to mention.',
+          answer: 'That is the hadith of the intercession, and it is worth reading closely. Adam, Noah, Abraham and Moses each give a fault of their own as the reason they cannot intercede. When the people come to Jesus he sends them on too, but the report adds that he mentioned no sin (Sahih al-Bukhari 4712). And the people say to Muhammad that Allah forgave his earlier and later sins. So in your own hadith one of the two has sins that needed forgiving, and the other has none to mention.',
           followUps: [
             {
               reply: 'Jesus sends them on because Muhammad’s rank is higher. Sinless or not, Allah gives intercession to whom he wills.',
@@ -285,7 +285,7 @@ export const sunniSalafiSufi: Topic = {
           followUps: [
             {
               reply: 'In our law a person who leaves Islam deserves death. You are asking me to risk that.',
-              answer: 'I know what Bukhari records: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). It is one reason to ask whether a faith that holds people by that threat is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
+              answer: 'I know. Bukhari records the command to kill whoever changes his religion (Sahih al-Bukhari 6922). It is one reason to ask whether a faith that holds people by that threat is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
             },
           ],
         },
@@ -309,13 +309,13 @@ export const sunniSalafiSufi: Topic = {
       id: 'sns-q2',
       question: 'Which saying is the Salafi watchword against practices added after the first generations?',
       options: [
-        '“every innovation is error”',
-        '“my community will be split up into seventy-three sects”',
-        '“seek the means [of nearness] to Him”',
-        '“He who sets a good precedent in Islam, there is a reward for him”',
+        'That every innovation is error',
+        'That the community will split into seventy-three sects',
+        'That believers should seek the way of approach to God',
+        'That whoever starts a good practice has a reward',
       ],
       answer: 0,
-      explanation: 'Sahih Muslim 867. Sufis reply with the saying about a good precedent (Sahih Muslim 1017).',
+      explanation: 'Sahih Muslim 867. Sufis reply with the saying about starting a good practice (Sahih Muslim 1017).',
     },
     {
       id: 'sns-q3',
@@ -375,7 +375,7 @@ export const sunniSalafiSufi: Topic = {
         'That it dishonors the Prophet and his family',
       ],
       answer: 1,
-      explanation: 'They cite Quran 39:3 and Muhammad’s curse on those who built places of worship at prophets’ graves (Sahih al-Bukhari 435).',
+      explanation: 'They cite Quran 39:3 and Muhammad’s curse on those who made prophets’ graves into places of worship (Sahih al-Bukhari 435).',
     },
     {
       id: 'sns-q8',
@@ -425,7 +425,7 @@ export const sunniSalafiSufi: Topic = {
       question: 'A Salafi says every innovation is error. Which report shows that the line is not simple?',
       options: [
         'Umar calling the night prayers he organized an excellent innovation',
-        'Muhammad cursing those who built places of worship at graves',
+        'Muhammad cursing those who made graves into places of worship',
         'The saying that his community would split into seventy-three sects',
         'The hadith of Gabriel on worshiping as if seeing Allah',
       ],
@@ -466,7 +466,7 @@ export const sunniSalafiSufi: Topic = {
         'He intercedes and is accepted',
       ],
       answer: 1,
-      explanation: 'Adam, Noah, Abraham and Moses each give a fault of their own. “Jesus will not mention any sin” (Sahih al-Bukhari 4712).',
+      explanation: 'Adam, Noah, Abraham and Moses each give a fault of their own. Of Jesus the report says only that he mentioned no sin (Sahih al-Bukhari 4712).',
     },
     {
       id: 'sns-q16',
@@ -664,7 +664,7 @@ export const sunniSalafiSufi: Topic = {
       id: 'sns-q32',
       question: 'In the hadith of Gabriel (Sahih Muslim 8), what is ihsan?',
       options: [
-        'To worship Allah as if you are seeing Him',
+        'To worship Allah as though you could see him',
         'To remember God’s names over and over',
         'To follow a shaykh back along the chain',
         'To honor the friends of God at their tombs',
@@ -762,7 +762,7 @@ export const sunniSalafiSufi: Topic = {
       options: [
         'Giving God a body by taking his hand literally',
         'Associating others with God at the tombs of saints',
-        'Building places of worship at the graves',
+        'Making the graves into places of worship',
         'Following the schools without any evidence',
       ],
       answer: 0,
@@ -797,9 +797,9 @@ export const sunniSalafiSufi: Topic = {
       question: 'What does Quran 6:159 warn against, by the lesson?',
       options: [
         'Those who say their patrons bring them nearer to Allah',
-        'Those who have divided their religion and become sects',
+        'Those who split up their religion and form sects',
         'Those who call on the dead, who do not hear them',
-        'Those who build places of worship at the graves',
+        'Those who make graves into places of worship',
       ],
       answer: 1,
       explanation: 'Each Sunni stream believes it is the one saved sect, though the Quran itself warns against dividing into sects.',
@@ -854,9 +854,9 @@ export const sunniSalafiSufi: Topic = {
     },
     {
       id: 'sns-q48',
-      question: 'When Abu Bakr proposed collecting the Quran into one book, what did Zayd object?',
+      question: 'When Abu Bakr asked him to collect the Quran, what did Zayd object?',
       options: [
-        '“How will you do something which Allah’s Messenger did not do?”',
+        'That it was something Muhammad himself had not done',
         'That it was an excellent innovation, as Umar had said',
         'That the Quran was already written in one book',
         'That only a caliph could decide what belongs in the Quran',
@@ -890,7 +890,7 @@ export const sunniSalafiSufi: Topic = {
     },
     {
       id: 'sns-q51',
-      question: 'How do Sufis read Quran 5:54, a people “He will love and who will love Him”?',
+      question: 'How do Sufis read Quran 5:54, a people “whom He loveth and who love Him”?',
       options: [
         'As God’s love for those who obey first',
         'As God’s love coming before ours',
@@ -910,7 +910,7 @@ export const sunniSalafiSufi: Topic = {
         'To sinners before they obey',
       ],
       answer: 0,
-      explanation: '“If you should love Allah, then follow me, [so] Allah will love you.” The next verse says Allah does not like the disbelievers.',
+      explanation: '“If ye love Allah, follow me; Allah will love you” (Quran 3:31). The next verse says that Allah does not love disbelievers.',
     },
     {
       id: 'sns-q53',

@@ -1,10 +1,12 @@
 export interface Passage {
-  /** Source label, e.g. "Quran · Sahih International". */
+  /** Source label, e.g. "Quran · Pickthall, 1930". */
   src: string;
   /** Verses as [chapter:verse, text] pairs (Bible and Quran). */
   v?: [string, string][];
-  /** Full text (hadith). */
-  t?: string;
+  /** The same Quran verses in ClearQuran (Talal Itani). Its license requires the credit line and forbids changing the words. */
+  c?: [string, string][];
+  /** Our own summary of a hadith. The full English text is under copyright, so the popup links to it instead. */
+  s?: string;
   /** Textual note, e.g. for passages missing from the earliest manuscripts. */
   note?: string;
 }

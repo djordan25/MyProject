@@ -19,10 +19,10 @@ export const shiaImamate: Topic = {
       heading: 'Ghadir Khumm',
       keyLine: 'At Ghadir Khumm Muhammad is reported to have called Ali mawla, which Sunnis read as friend and the Shia as master.',
       body: [
-        'In March 632, on the way back from his last pilgrimage and less than three months before his death, Muhammad halted the caravan at a pool called Ghadir Khumm, between Mecca and Medina. Sahih Muslim records that he preached there and said, “I am leaving among you two weighty things: the one being the Book of Allah in which there is right guidance and light,” and that the second was the members of his household (Sahih Muslim 2408). Shia Muslims call this the saying of the two weighty things. The form their teachers quote most often adds that those who hold fast to both will never go astray. Al-Khoei cites the saying from other Sunni collections as well, among them those of al-Tirmidhi and Ahmad ibn Hanbal.',
-        'Other Sunni collections record what he said about Ali that day. In the fuller versions he first asked the people whether he was not closer to the believers than their own selves. Then he said that whoever had him as mawla had Ali as mawla, and he prayed, “O Allah, take as friends those who take him as a friend, and take as enemies those who take him as an enemy” (Musnad Ahmad 950; see 961). The editors grade these two reports sound or good because other chains support them. In another collection a report graded sound has a companion quote him as saying, “If I am a person’s close friend, ‘Ali is also his close friend” (Sunan Ibn Majah 121).',
-        'Everything turns on the word mawla. It can mean master, patron, protector, ally or friend. The English translations in the popups choose “friend,” which is the Sunni reading: Muhammad was defending Ali against men who had complained about him on an expedition to Yemen (Sahih al-Bukhari 4350 records one such complaint). The Shia read “master.” They ask why a prophet near death would stop a caravan in the heat, and remind the crowd of his own authority over them, merely to say that Ali was his friend. Shia Muslims keep the day as a festival.',
-        'Shia teachers add two verses of the Quran. They say that “O Messenger, announce that which has been revealed to you from your Lord, and if you do not, then you have not conveyed His message” (Quran 5:67) was the command to proclaim Ali, and that “This day I have perfected for you your religion” (Quran 5:3) came down when he had done so. Neither verse names Ali or Ghadir. A Sunni report places the second verse at Arafat, days earlier (Sahih al-Bukhari 45).',
+        'In March 632, on the way back from his last pilgrimage and less than three months before his death, Muhammad halted the caravan at a pool called Ghadir Khumm, between Mecca and Medina. Sahih Muslim records that he preached there and said he was leaving two weighty things behind him. The first was the Book of Allah, which holds guidance and light. Then he named the people of his household, and three times he reminded his hearers of Allah concerning them (Sahih Muslim 2408). Shia Muslims call this the saying of the two weighty things. The form their teachers quote most often adds that those who hold fast to both will never go astray. Al-Khoei cites the saying from other Sunni collections as well, among them those of al-Tirmidhi and Ahmad ibn Hanbal.',
+        'Other Sunni collections record what he said about Ali that day. He said that whoever had him as mawla had Ali as mawla, and he prayed that Allah would befriend those who befriend Ali and oppose those who oppose him (Musnad Ahmad 950). In one version he first asked the people whether he did not have a greater claim on the believers than they have on themselves (Musnad Ahmad 961). The editors grade these two reports sound or good because other chains support them. In another collection a report graded sound has the companion Sa‘d ibn Abi Waqqas quote the same words about Ali as mawla (Sunan Ibn Majah 121).',
+        'Everything turns on the word mawla. It can mean master, patron, protector, ally or friend. English translations of these Sunni collections usually explain it as “friend,” which is the Sunni reading: Muhammad was defending Ali against men who had complained about him on an expedition to Yemen (Sahih al-Bukhari 4350 records one such complaint). The Shia read “master.” They ask why a prophet near death would stop a caravan in the heat, and remind the crowd of his own authority over them, merely to say that Ali was his friend. Shia Muslims keep the day as a festival.',
+        'Shia teachers add two verses of the Quran. One tells the Messenger, “Make known that which hath been revealed unto thee from thy Lord” (Quran 5:67), and warns that otherwise he will not have delivered the message. The Shia say that this was the command to proclaim Ali, and that “This day have I perfected your religion for you” (Quran 5:3) came down when he had done so. Neither verse names Ali or Ghadir. A Sunni report places the second verse at Arafat, days earlier (Sahih al-Bukhari 45).',
       ],
       references: ['Sahih Muslim 2408', 'Musnad Ahmad 950', 'Musnad Ahmad 961', 'Sunan Ibn Majah 121', 'Sahih al-Bukhari 4350', 'Quran 5:67', 'Quran 5:3', 'Sahih al-Bukhari 45'],
     },
@@ -30,10 +30,10 @@ export const shiaImamate: Topic = {
       heading: 'The other proofs',
       keyLine: 'Shia teachers find further support for Ali in sayings recorded in Sunni books and in several verses of the Quran.',
       body: [
-        'Aaron and Moses. When Muhammad left Ali in charge of Medina during the Tabuk campaign, he said to him, “Will you not be pleased that you will be to me like Aaron to Moses? But there will be no prophet after me” (Sahih al-Bukhari 4416; see Sahih Muslim 2404). In the Quran Aaron is Moses’ helper from his own family, who takes his place among the people when Moses is away (Quran 20:29-32; 7:142). The Shia conclude that Ali holds every rank Aaron held except prophethood.',
-        'The pen and paper. Four days before he died, on a Thursday, Muhammad asked for writing materials: “Bring for me (writing) paper and I will write for you a statement after which you will not go astray.” Umar answered that the Prophet was very ill, and said, “we have got Allah’s Book with us and that is sufficient for us” (Sahih al-Bukhari 114). The companions quarreled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it: “Thursday! What (great thing) took place on Thursday!” (Sahih al-Bukhari 3053). In another version some of those present asked whether the Prophet was delirious (Sahih al-Bukhari 4431). The Shia believe the document would have named Ali, and that Umar knew it.',
-        'The twelve. Bukhari reports Muhammad saying, “There will be twelve Muslim rulers,” all of them from his tribe of Quraysh, and Sahih Muslim has “twelve Caliphs” (Sahih al-Bukhari 7222; Sahih Muslim 1821). Twelvers say that only their twelve Imams fit the number, and they point out that Sunni scholars have never agreed on a list of their own.',
-        'The verses. Besides those already mentioned, the Shia appeal to Quran 5:55, which they say came down when Ali gave his ring to a beggar while bowing in prayer; to Quran 33:33, on the purifying of the people of the household; to Quran 4:59, “obey Allah and obey the Messenger and those in authority among you,” arguing that God would only command unqualified obedience to men who cannot err; and to Quran 2:124, where God makes Abraham a leader (imam) and says that his covenant does not reach wrongdoers.',
+        'Aaron and Moses. When Muhammad left Ali in charge of Medina during the Tabuk campaign, Ali asked if he was being left with the women and children. Muhammad asked in reply whether Ali was not content to hold the place with him that Aaron held with Moses, except that no prophet would come after him (Sahih al-Bukhari 4416; see Sahih Muslim 2404). In the Quran Aaron is Moses’ helper from his own family, who takes his place among the people when Moses is away (Quran 20:29-32; 7:142). The Shia conclude that Ali holds every rank Aaron held except prophethood.',
+        'The pen and paper. On a Thursday during his last illness Muhammad asked for something to write on, so that he could leave a document that would keep the Muslims from going astray. Umar answered that the illness had overcome the Prophet, and that the Book of Allah was enough for them (Sahih al-Bukhari 114). The companions quarreled, and Muhammad sent them out. Ibn Abbas called it a calamity that their quarrel had kept the Prophet from writing that document (Sahih al-Bukhari 4432), and he wept when he spoke of that Thursday (Sahih al-Bukhari 3053). In that report those present say that the Prophet was hajara, a word for confused speech in illness. In another version they put it as a question: was he delirious? (Sahih al-Bukhari 4431). The Shia believe the document would have named Ali, and that Umar knew it.',
+        'The twelve. Bukhari reports Muhammad foretelling twelve rulers (the Arabic word is amir, a commander or ruler), all of them from his tribe of Quraysh. In Sahih Muslim the word is caliphs (Sahih al-Bukhari 7222; Sahih Muslim 1821). Twelvers say that only their twelve Imams fit the number, and they point out that Sunni scholars have never agreed on a list of their own.',
+        'The verses. Besides those already mentioned, the Shia appeal to Quran 5:55, which they say came down when Ali gave his ring to a beggar while bowing in prayer; to Quran 33:33, on the purifying of the people of the household; to Quran 4:59, “obey Allah, and obey the messenger and those of you who are in authority,” arguing that God would only command unqualified obedience to men who cannot err; and to Quran 2:124, where God makes Abraham a leader (imam) and says that his covenant does not reach wrongdoers.',
       ],
       references: ['Sahih al-Bukhari 4416', 'Sahih Muslim 2404', 'Quran 20:29-32', 'Quran 7:142', 'Sahih al-Bukhari 114', 'Sahih al-Bukhari 3053', 'Sahih al-Bukhari 4431', 'Sahih al-Bukhari 4432', 'Sahih al-Bukhari 7222', 'Sahih Muslim 1821', 'Quran 5:55', 'Quran 33:33', 'Quran 4:59', 'Quran 2:124'],
     },
@@ -42,8 +42,8 @@ export const shiaImamate: Topic = {
       keyLine: 'Twelvers call the Imamate a root of religion, yet the Quran never names Ali or mentions twelve Imams.',
       body: [
         'Grant that this is a serious case. Sunni books do record these sayings, and they also record that Ali withheld his allegiance from Abu Bakr for six months (Sahih al-Bukhari 4240). Something went wrong at Muhammad’s death. Now ask four questions. The first is about the Quran.',
-        'The Quran describes itself as “the Book explained in detail” (Quran 6:114) and as “clarification for all things” (Quran 16:89). Twelvers hold that the Imamate is a root of religion. Yet the Quran never names Ali, never mentions twelve Imams, and never says that after Muhammad there will be a line of sinless guides. It names Muhammad’s adopted son Zayd to settle a point about marriage (Quran 33:37). It names his uncle Abu Lahab to curse him (Quran 111:1). On the matter said to decide whether the community is rightly guided, it is silent.',
-        'Each verse the Shia quote needs a report from outside the Quran to tell you that it means Ali. Quran 5:55 speaks in the plural, of believers who pray and give alms. Quran 33:33 stands in a passage addressed to the Prophet’s wives (Quran 33:28-34). The Shia answer that for that one sentence the Arabic changes from the feminine to the masculine plural, and that Muhammad recited it over Ali, Fatima and their sons (Sahih Muslim 2424). Sunni commentators reply that the masculine is normal for a household of men and women. The verse itself does not settle who is meant. Quran 4:59 goes on to say that disputes are to be referred “to Allah and the Messenger,” not to those in authority. So the case rests in the end on hadith, and the hadith are exactly what Sunni and Shia dispute.',
+        'The Quran describes itself as “fully explained” (Quran 6:114) and as “an exposition of all things” (Quran 16:89). Twelvers hold that the Imamate is a root of religion. Yet the Quran never names Ali, never mentions twelve Imams, and never says that after Muhammad there will be a line of sinless guides. It names Muhammad’s adopted son Zayd to settle a point about marriage (Quran 33:37). It names his uncle Abu Lahab to curse him (Quran 111:1). On the matter said to decide whether the community is rightly guided, it is silent.',
+        'Each verse the Shia quote needs a report from outside the Quran to tell you that it means Ali. Quran 5:55 speaks in the plural, of believers who pray and give alms. Quran 33:33 stands in a passage addressed to the Prophet’s wives (Quran 33:28-34). The Shia answer that for that one sentence the Arabic changes from the feminine to the masculine plural, and that Muhammad recited it over Ali, Fatima and their sons (Sahih Muslim 2424). Sunni commentators reply that the masculine is normal for a household of men and women. The verse itself does not settle who is meant. Quran 4:59 goes on to say that disputes are to be referred “to Allah and the messenger,” not to those in authority. So the case rests in the end on hadith, and the hadith are exactly what Sunni and Shia dispute.',
         'This is not a new or hostile question. Al-Kafi itself reports that a disciple told Ja‘far al-Sadiq people were asking why Ali and his family are not named in the Book of Allah. The answer attributed to the Imam is that the Quran commands prayer without giving the number of its units, which the Prophet explained. The modern Twelver authority al-Khoei cites that report as sound and concludes that Ali’s name was never in the Quran. The objections below test whether the answer holds.',
       ],
       references: ['Quran 6:114', 'Quran 16:89', 'Quran 33:37', 'Quran 111:1', 'Quran 5:55', 'Quran 33:28-34', 'Quran 4:59'],
@@ -83,7 +83,7 @@ export const shiaImamate: Topic = {
       id: 'shi-1',
       objection: 'The Quran does not give the number of units in the daily prayers either. Allah sent down the command and the Prophet explained it. In the same way Allah commanded us to obey those in authority, and the Prophet named them at Ghadir.',
       response:
-        'That is the answer your tradition has given from the start. Al-Kafi reports Ja‘far al-Sadiq giving it to a disciple who said people were asking why Ali is not named in the Book. So the question is old, and it was asked by people close to the Imams. But the two cases are not alike. The Quran commands prayer again and again, and the whole community has prayed ever since. The Imamate is said to be a root of the faith, and the Quran does not state it once. A book that calls itself “clarification for all things” (Quran 16:89) should not be silent about a root.',
+        'That is the answer your tradition has given from the start. Al-Kafi reports Ja‘far al-Sadiq giving it to a disciple who said people were asking why Ali is not named in the Book. So the question is old, and it was asked by people close to the Imams. But the two cases are not alike. The Quran commands prayer again and again, and the whole community has prayed ever since. The Imamate is said to be a root of the faith, and the Quran does not state it once. A book that calls itself “an exposition of all things” (Quran 16:89) should not be silent about a root.',
       keyPoints: ['The question “Why is Ali not named?” goes back to the time of the Imams.', 'A detail of practice is not the same as a root of belief.', 'The Quran claims to be clear and detailed.'],
       references: ['Quran 16:89', 'Quran 6:114', 'Quran 33:37', 'Quran 111:1', 'Quran 5:51-57'],
       followUps: [
@@ -109,7 +109,7 @@ export const shiaImamate: Topic = {
           followUps: [
             {
               reply: 'Arabic uses the plural for one person as a mark of honor, and Sunni commentators themselves report that 5:55 came down when Ali gave his ring to a beggar while bowing.',
-              answer: 'Some Sunni commentators report that story, and others, such as Ibn Kathir, reject the reading that the alms were given while bowing. Suppose the story is true. The verse still says only that your ally is Allah, his Messenger and the believers who pray and give alms. The verses on either side are about whom to take as allies: Jews and Christians, or fellow believers (Quran 5:51-57). To find a line of twelve sinless rulers there, you must bring it with you.',
+              answer: 'Some Sunni commentators report that story, and others, such as Ibn Kathir, reject the reading that the alms were given while bowing. The translations divide in the same way: ClearQuran has “while bowing down,” and Pickthall has “and bow down (in prayer).” Suppose the story is true. The verse still says only that your wali is Allah, his Messenger and the believers who pray and give alms. Wali can mean guardian, as you read it, or friend or ally, as Pickthall and ClearQuran have it. The verses on either side are about whom to take as allies: Jews and Christians, or fellow believers (Quran 5:51-57). To find a line of twelve sinless rulers there, you must bring it with you.',
             },
           ],
         },
@@ -177,7 +177,7 @@ export const shiaImamate: Topic = {
         },
         {
           reply: 'The companions did not overturn a vague hint. They overturned a public appointment. That shows their guilt. It shows no weakness in Islam.',
-          answer: 'I am not defending them. As an outsider I only ask what follows. If you are right, the generation Muhammad taught for twenty-three years failed its first test within days, and all but a handful went along. Yet the Quran says of the first emigrants and helpers, “Allah is pleased with them and they are pleased with Him” (Quran 9:100), and they are the people who handed down the Quran. If you are wrong, a root of your religion is gone. Either way the trouble lies at the foundation.',
+          answer: 'I am not defending them. As an outsider I only ask what follows. If you are right, the generation Muhammad taught for twenty-three years failed its first test within days, and all but a handful went along. Yet the Quran says of the first emigrants and helpers, “Allah is well pleased with them and they are well pleased with Him” (Quran 9:100), and they are the people who handed down the Quran. If you are wrong, a root of your religion is gone. Either way the trouble lies at the foundation.',
           followUps: [
             {
               reply: 'The Quran itself warned that they might turn back on their heels when the Prophet died (3:144), and that there were hypocrites in Medina whom even he did not know (9:101).',
@@ -233,7 +233,7 @@ export const shiaImamate: Topic = {
       followUps: [
         {
           reply: 'A rightful ruler is still the ruler when a usurper sits in his place. The Imams were the true caliphs whether men obeyed them or not.',
-          answer: 'I understand the thought. But the report says more than that twelve men would hold a title. In Sahih Muslim it says the caliphate would not end until there had been twelve (Sahih Muslim 1821). On your reading the true caliphate was pushed aside on the first day and has been out of sight since 941. And remember what kind of evidence this is: a Sunni report usually traced to one companion, who says he did not catch the end of the sentence himself and had to ask his father.',
+          answer: 'I understand the thought. But the report says more than that twelve men would hold a title. In Sahih Muslim it says that “this matter,” a word that can also mean rule or authority, would not end until twelve caliphs had passed (Sahih Muslim 1821). On your reading the true caliphate was pushed aside on the first day and has been out of sight since 941. And remember what kind of evidence this is: a Sunni report usually traced to one companion, who says he did not catch the end of the sentence himself and had to ask his father.',
           followUps: [
             {
               reply: 'Then tell me who the twelve are. Sunni scholars have guessed for a thousand years and cannot agree.',
@@ -263,7 +263,7 @@ export const shiaImamate: Topic = {
       followUps: [
         {
           reply: 'It had already been delivered. He declared Ali at Ghadir before the whole pilgrimage. The writing would only have confirmed it.',
-          answer: 'Then nothing was lost by the refusal, and the calamity of that Thursday was no calamity. You cannot have it both ways. And if Ghadir was as clear as you say, the puzzle grows. Why did a public declaration before thousands need a private document three months later, and why did even that fail? The Quran had just said, “This day I have perfected for you your religion” (Quran 5:3). A perfected religion should not have left its first question open.',
+          answer: 'Then nothing was lost by the refusal, and the calamity of that Thursday was no calamity. You cannot have it both ways. And if Ghadir was as clear as you say, the puzzle grows. Why did a public declaration before thousands need a private document three months later, and why did even that fail? The Quran had just said, “This day have I perfected your religion for you” (Quran 5:3). A perfected religion should not have left its first question open.',
           followUps: [
             {
               reply: 'The religion was perfect. The people were not. Do not blame Allah for the sins of men.',
@@ -313,15 +313,15 @@ export const shiaImamate: Topic = {
         'The word mawla can mean master or friend',
       ],
       answer: 3,
-      explanation: 'Sunnis take mawla as “friend” or “ally.” The Shia take it as “master.” The English in the popups follows the Sunni reading.',
+      explanation: 'Sunnis take mawla as “friend” or “ally.” The Shia take it as “master.” English translations of the Sunni collections usually follow the Sunni reading.',
     },
     {
       id: 'shi-q3',
       question: 'In Sahih Muslim 2408, what are the “two weighty things” Muhammad said he was leaving?',
       options: [
-        'The Book of Allah and the members of his household',
-        'The Book of Allah and the city of Medina forever',
-        'The Book of Allah and the example of his companions',
+        'The Quran and the people of his household',
+        'The Quran and the city of Medina forever',
+        'The Quran and the example of his companions',
         'His household and the line of the twelve Imams',
       ],
       answer: 0,
@@ -344,7 +344,7 @@ export const shiaImamate: Topic = {
       question: 'According to Sahih al-Bukhari 114, who answered Muhammad’s request for writing materials by saying that Allah’s Book was sufficient?',
       options: ['Ali', 'Umar', 'Abu Bakr', 'Ibn Abbas'],
       answer: 1,
-      explanation: 'The companions quarreled, Muhammad sent them out, and nothing was written. Ibn Abbas wept when he told it.',
+      explanation: 'The companions quarreled, and Muhammad sent them out. Ibn Abbas said the quarrel kept the document from being written (Sahih al-Bukhari 4432).',
     },
     {
       id: 'shi-q6',
@@ -360,7 +360,7 @@ export const shiaImamate: Topic = {
     },
     {
       id: 'shi-q7',
-      question: 'The Quran calls itself “the Book explained in detail” (Quran 6:114). Why does that matter for the Imamate?',
+      question: 'The Quran calls itself “fully explained” (Quran 6:114). Why does that matter for the Imamate?',
       options: [
         'It explains the Imamate in detail, so no outside report is needed',
         'It names Abu Bakr as the rightful successor of Muhammad',
@@ -539,7 +539,7 @@ export const shiaImamate: Topic = {
       options: [
         'During the Tabuk campaign, after leaving Ali in Medina',
         'On the way to his last pilgrimage, before reaching Mecca',
-        'Four days before his death, on a Thursday in 632',
+        'During his last illness, on a Thursday in 632',
         'In March 632, less than three months before his death',
       ],
       answer: 3,
@@ -619,7 +619,7 @@ export const shiaImamate: Topic = {
     },
     {
       id: 'shi-q29',
-      question: 'On which day did Muhammad ask for writing materials, four days before he died?',
+      question: 'On which day of the week, during his last illness, did Muhammad ask for writing materials?',
       options: [
         'A Friday',
         'A Thursday',
@@ -627,11 +627,11 @@ export const shiaImamate: Topic = {
         'A Saturday',
       ],
       answer: 1,
-      explanation: 'It was a Thursday. Ibn Abbas wept when he told it: “Thursday! What (great thing) took place on Thursday!”',
+      explanation: 'It was a Thursday. Ibn Abbas wept when he spoke of that day (Sahih al-Bukhari 3053).',
     },
     {
       id: 'shi-q30',
-      question: 'Why do the Shia appeal to Quran 4:59, “obey Allah and obey the Messenger and those in authority among you”?',
+      question: 'Why do the Shia appeal to Quran 4:59, “obey Allah, and obey the messenger and those of you who are in authority”?',
       options: [
         'The verse names Ali himself as the one in authority',
         'The verse tells believers to bring every dispute to the Imams',

@@ -8,9 +8,9 @@ export const muhammadWarfare: Topic = {
   lesson: [
     {
       heading: 'Why this matters',
-      keyLine: 'The Quran calls Muhammad “an excellent pattern” for believers, so his conduct is the standard Islam itself sets.',
+      keyLine: 'The Quran calls Muhammad “a good example” for believers, so his conduct is the standard Islam itself sets.',
       body: [
-        'The Quran calls Muhammad “an excellent pattern” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Calling him a warlord is not an insult: it is what Islam’s most trusted sources describe. This lesson is about that example, not about ordinary Muslims, many of whom are peaceful people troubled by violence done in Islam’s name.',
+        'The Quran calls Muhammad “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Calling him a warlord is not an insult: it is what Islam’s most trusted sources describe. This lesson is about that example, not about ordinary Muslims, many of whom are peaceful people troubled by violence done in Islam’s name.',
       ],
       references: ['Quran 33:21', '1 Peter 3:15'],
     },
@@ -18,8 +18,8 @@ export const muhammadWarfare: Topic = {
       heading: 'From preacher to military commander',
       keyLine: 'After moving to Medina, Muhammad became a political and military leader, and the Quran’s commands on fighting develop accordingly.',
       body: [
-        'In Mecca, Muhammad preached for about thirteen years. After moving to Medina he became a political and military leader. The Quran’s commands develop accordingly: first permission to fight those who wronged the believers (Quran 22:39-40), then fighting is “enjoined upon you” (Quran 2:216), and finally commands to fight the polytheists (Quran 9:5) and the People of the Scripture “until they give the jizyah willingly while they are humbled” (Quran 9:29).',
-        'Muhammad said: “I have been ordered to fight against the people until they testify that none has the right to be worshipped but Allah and that Muhammad is Allah’s Messenger” (Sahih al-Bukhari 25).',
+        'In Mecca, Muhammad preached for about thirteen years. After moving to Medina he became a political and military leader. The Quran’s commands develop accordingly: first permission to fight those who wronged the believers (Quran 22:39-40), then fighting is “ordained for you” (Quran 2:216), and finally commands to fight the polytheists (Quran 9:5) and the People of the Scripture “until they pay the tribute readily, being brought low” (Quran 9:29).',
+        'Muhammad said, “I have been ordered to fight against the people until they testify” (Sahih al-Bukhari 25): testify, that is, that there is no god but Allah and that Muhammad is his messenger, and also pray and give the zakat. After that, he said, their lives and property are safe from him.',
         'His companion Zaid bin Al-Arqam said Muhammad undertook nineteen military expeditions (ghazwat) (Sahih al-Bukhari 3949).',
       ],
       references: ['Quran 22:39-40', 'Quran 2:216', 'Quran 9:5', 'Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 3949'],
@@ -28,20 +28,20 @@ export const muhammadWarfare: Topic = {
       heading: 'Raids, booty and captives',
       keyLine: 'The Quran regulates the spoils of war, and a hadith records a surprise attack in which women and children were taken captive.',
       body: [
-        'The Quran regulates the spoils of war: “anything you obtain of war booty — then indeed, for Allah is one fifth of it and for the Messenger…” (Quran 8:41; see 8:1 and 48:20).',
-        'Muhammad “suddenly attacked Bani Mustaliq without warning while they were heedless and their cattle were being watered… Their fighting men were killed and their women and children were taken as captives” (Sahih al-Bukhari 2541). Ibn Ishaq says he had heard that they were gathering against him.',
-        'Captive women became lawful to their captors as those “your right hand possesses” (Quran 4:24; 23:5-6; 33:50). When soldiers at Awtas hesitated over captive women who had husbands, the verse permitting them was revealed (Sahih Muslim 1456).',
-        'Muhammad said: “I have been made victorious with awe (cast in the hearts of the enemy), and while I was sleeping, the keys of the treasures of the world were brought to me” (Sahih al-Bukhari 2977). Of battle, the Quran speaks of casting terror into the hearts of disbelievers and striking “upon the necks” (Quran 8:12; 47:4): the first verse is about Badr, and the second goes on to have captives freed or ransomed.',
+        'The Quran regulates the spoils of war: “whatever ye take as spoils of war, lo! a fifth thereof is for Allah, and for the messenger…” (Quran 8:41; see 8:1 and 48:20).',
+        'Muhammad raided Bani Mustaliq while they were off guard and their animals were drinking at the water. He killed the fighting men and took the women and children captive (Sahih al-Bukhari 2541). Ibn Ishaq says he had heard that they were gathering against him.',
+        'Captive women became lawful to their captors as those “their right hands possess” (Quran 33:50; see 4:24 and 23:5-6). When soldiers at Awtas hesitated over captive women who had husbands, a verse was revealed permitting them, once a waiting period had ended (Sahih Muslim 1456).',
+        'Muhammad said that he had been given victory through fear (Arabic ru‘b, “fear” or “terror”), and that in his sleep he was handed the keys to the treasures of the earth (Sahih al-Bukhari 2977). The Quran uses the same word of battle: “I will throw fear into the hearts of those who disbelieve. Then smite the necks” (Quran 8:12). Another verse also speaks of “smiting of the necks” (Quran 47:4). The first verse is about Badr, and the second goes on to have captives freed or ransomed.',
       ],
       references: ['Quran 8:41', 'Quran 48:20', 'Sahih al-Bukhari 2541', 'Sahih Muslim 1456', 'Quran 4:24', 'Quran 23:5-6', 'Quran 33:50', 'Sahih al-Bukhari 2977', 'Quran 8:12', 'Quran 47:4'],
     },
     {
       heading: 'Banu Qurayza and Ka’b bin al-Ashraf',
-      keyLine: 'The hadith report that Muhammad approved the judgment that Banu Qurayza’s warriors be killed and asked who would kill Ka’b bin al-Ashraf.',
+      keyLine: 'The hadith report that Muhammad approved the judgment that Banu Qurayza’s warriors be killed, and approved the killing of Ka’b bin al-Ashraf.',
       body: [
-        'After the Jewish tribe of Banu Qurayza, accused of breaking their pact during the siege of Medina, surrendered, Sa’d judged “that their warriors should be killed and their children and women should be taken as prisoners.” Muhammad replied, “You have judged… with the judgment of the King Allah” (Sahih al-Bukhari 3043). The Quran refers to it: “a party you killed, and you took captive a party. And He caused you to inherit their land and their homes and their properties” (Quran 33:26-27). One of the earliest biographies, by Ibn Ishaq, puts the number of men beheaded at six or seven hundred, and adds that some put it at eight or nine hundred; another early report says four hundred.',
-        'When the poet Ka’b bin al-Ashraf used his verses to rouse the Meccans against him after Badr, Muhammad asked, “Who is willing to kill Ka’b bin Al-Ashraf who has hurt Allah and His Messenger?” and gave permission to deceive him in order to do it (Sahih al-Bukhari 4037).',
-        'And for those who leave Islam: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922).',
+        'After the Jewish tribe of Banu Qurayza, accused of breaking their pact during the siege of Medina, surrendered, Sa’d ruled that the fighting men were to die and that the women and children were to be captives. Muhammad replied that Sa’d had judged with the judgment of the King, meaning God (Sahih al-Bukhari 3043). The Quran refers to it: “Some ye slew, and ye made captive some” (Quran 33:26), and the next verse says that God gave the believers their land, houses and wealth. One of the earliest biographies, by Ibn Ishaq, puts the number of men beheaded at six or seven hundred, and adds that some put it at eight or nine hundred; another early report says four hundred.',
+        'Muhammad asked who would deal with Ka’b bin al-Ashraf, because he had injured God and his messenger. When a companion offered to kill him, Muhammad said yes, and he gave the man leave to say what he needed to say. The man deceived Ka’b and killed him (Sahih al-Bukhari 4037). The biographies add the background: Ka’b was a poet who used his verses to rouse the Meccans against Muhammad after Badr.',
+        'And he said that whoever changes his religion is to be killed (Sahih al-Bukhari 6922), which is commonly read as meaning those who leave Islam.',
       ],
       references: ['Sahih al-Bukhari 3043', 'Quran 33:26-27', 'Sahih al-Bukhari 4037', 'Sahih al-Bukhari 6922'],
     },
@@ -61,19 +61,19 @@ export const muhammadWarfare: Topic = {
     {
       id: 'mw-1',
       followUps: [
-        { reply: 'Quran 9:29 was only about the Byzantines, who threatened Medina.', answer: 'The verse gives its own reason. It says to fight those who do not believe in Allah or the Last Day and do not adopt “the religion of truth” (Quran 9:29). The stated cause is what they believe, not an attack they made.',
+        { reply: 'Quran 9:29 was only about the Byzantines, who threatened Medina.', answer: 'The verse gives its own reason. It says to fight those of the People of the Scripture who do not believe in Allah and the Last Day, do not forbid what he has forbidden, and “follow not the Religion of Truth” (Quran 9:29). The stated cause is what they believe, not an attack they made.',
           followUps: [
             {
-              reply: 'Read the history. The Byzantines were massing against the Muslims, and that is why the Prophet marched to Tabuk. The Quran’s rule is plain: “Fight in the way of Allah those who fight you but do not transgress” (Quran 2:190).',
+              reply: 'Read the history. The Byzantines were massing against the Muslims, and that is why the Prophet marched to Tabuk. The Quran’s rule is plain: “Fight in the way of Allah against those who fight against you, but begin not hostilities” (Quran 2:190).',
               answer: 'Ibn Ishaq’s biography says Muhammad gave orders “to raid the Byzantines,” and it records no battle at Tabuk; al-Waqidi reports a rumor that the Byzantines were massing and says it was not true. He stayed some ten nights, took the poll tax from Ayla, Jarba and Adhruh, and went home, and nothing is said of those towns attacking Medina. That is Quran 9:29 carried out as it is written. Quran 2:190 is an earlier verse, and Surah 9, by one report the last surah to be revealed (Sahih al-Bukhari 4605), gives a different ground for fighting: unbelief.',
               followUps: [
                 {
                   reply: 'The jurists who made that a standing rule lived in an age of empires at war. Many scholars today, at al-Azhar and elsewhere, teach that jihad is defensive. You are choosing the extremists’ reading.',
-                  answer: 'I am glad that many Muslims read it that way, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and then, “If they refuse to pay the tax, seek Allah’s help and fight them” (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death: either they misunderstood him, or that is what he taught.',
+                  answer: 'I am glad that many Muslims read it that way, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and, if that was refused too, to fight (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death: either they misunderstood him, or that is what he taught.',
                   followUps: [
                     {
                       reply: 'Those conquests freed people from Byzantine and Persian tyranny. Many Christians in Syria and Egypt welcomed the Muslims.',
-                      answer: 'Some Christians who had suffered under Constantinople may well have preferred their new rulers, and historians debate how many. But that defends the conquests as good for the conquered. It no longer says they were self-defense, which is where we began. And the peoples who were freed were then offered the terms of Quran 9:29: the jizyah, paid “while they are humbled.”',
+                      answer: 'Some Christians who had suffered under Constantinople may well have preferred their new rulers, and historians debate how many. But that defends the conquests as good for the conquered. It no longer says they were self-defense, which is where we began. And the peoples who were freed were then offered the terms of Quran 9:29: the jizyah, paid “being brought low.”',
                     },
                   ],
                 },
@@ -83,18 +83,18 @@ export const muhammadWarfare: Topic = {
         },
         {
           reply: 'The Meccans persecuted the Muslims for thirteen years, drove them out and seized their property. Everything that followed was a response to that.',
-          answer: 'The Muslims did suffer in Mecca, and Quran 22:39-40 says so. But the fighting began with Muslim moves against Meccan caravans. Ibn Ishaq tells how a scouting party sent out by Muhammad attacked a caravan at Nakhla in a sacred month, killed a man and brought back the goods. Muhammad said he had not ordered fighting in the sacred month, and Quran 2:217 then answered the outcry. Badr began the same way: Muhammad “had gone out to meet the caravans” (Sahih al-Bukhari 3951).',
+          answer: 'The Muslims did suffer in Mecca, and Quran 22:39-40 says so. But the fighting began with Muslim moves against Meccan caravans. Ibn Ishaq tells how a scouting party sent out by Muhammad attacked a caravan at Nakhla in a sacred month, killed a man and brought back the goods. Muhammad said he had not ordered fighting in the sacred month, and Quran 2:217 then answered the outcry. Badr began the same way: Muhammad had set out after a caravan of Quraish, and the battle was not planned (Sahih al-Bukhari 3951).',
           followUps: [
             {
               reply: 'Those caravans carried wealth taken from the emigrants. Mecca and Medina were at war, and striking the enemy’s trade is part of war.',
-              answer: 'Suppose I grant that for Quraish. It does not cover the rest. The Banu Mustaliq were attacked “without warning while they were heedless,” their fighting men killed and their women and children taken (Sahih al-Bukhari 2541). Ibn Ishaq and al-Waqidi say Muhammad had heard they were gathering against him (al-Waqidi even prefers a report that they were called to Islam first), so call it a strike made in advance. Sahih Muslim 1730 cites this very raid to show that an enemy need not be invited to Islam before he is attacked, and a raid used as a precedent for that is not self-defense.',
+              answer: 'Suppose I grant that for Quraish. It does not cover the rest. The Banu Mustaliq were raided while they were off guard. The fighting men were killed, and the women and children were taken (Sahih al-Bukhari 2541). Ibn Ishaq and al-Waqidi say Muhammad had heard they were gathering against him (al-Waqidi even prefers a report that they were called to Islam first), so call it a strike made in advance. In Sahih Muslim 1730 the scholar Nafi, who had the story from a man in that army, cites this very raid to show that an enemy no longer had to be invited to Islam before he was attacked. A raid used as a precedent for that is hard to call self-defense.',
             },
           ],
         },
       ],
       objection: 'Muhammad’s wars were all defensive.',
       response:
-        'Some early battles can be described that way (Quran 22:39-40). But Quran 9:29 commands fighting the People of the Scripture because they don’t believe, “until they give the jizyah… while they are humbled” — that isn’t self-defense. Muhammad said he was ordered to fight people until they testify to Islam (Sahih al-Bukhari 25), and Bukhari records a raid on Bani Mustaliq “without warning while they were heedless” (Sahih al-Bukhari 2541).',
+        'Some early battles can be described that way (Quran 22:39-40). But Quran 9:29 commands fighting those of the People of the Scripture who don’t believe, “until they pay the tribute… being brought low.” That isn’t self-defense. Muhammad said he was ordered to fight people until they testify to Islam (Sahih al-Bukhari 25), and Bukhari records a surprise raid on Bani Mustaliq (Sahih al-Bukhari 2541).',
       keyPoints: ['Some early fighting was defensive.', 'Quran 9:29 targets belief, not aggression.', 'Bukhari 25 and 2541.'],
       references: ['Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 2541'],
     },
@@ -109,7 +109,7 @@ export const muhammadWarfare: Topic = {
               followUps: [
                 {
                   reply: 'Your Jesus is not so peaceful. In Revelation he returns to strike down the nations and tread the winepress of God’s wrath (Revelation 19:15). Muslims also believe that Jesus will come back and fight.',
-                  answer: 'He will return as judge, and I do not soften that. Judgment belongs to God, and Revelation pictures the sword coming “from His mouth” (Revelation 19:15). The question is who may carry out judgment now. Christians are told, “Do not avenge yourselves, beloved, but leave room for God’s wrath” (Romans 12:19). The Quran tells Muslims, of those who broke their oaths and attacked first, “Fight them; Allah will punish them by your hands” (Quran 9:14).',
+                  answer: 'He will return as judge, and I do not soften that. Judgment belongs to God, and Revelation pictures the sword coming “from His mouth” (Revelation 19:15). The question is who may carry out judgment now. Christians are told, “Do not avenge yourselves, beloved, but leave room for God’s wrath” (Romans 12:19). The Quran tells Muslims, of those who broke their oaths and attacked first, “Fight them! Allah will chastise them at your hands” (Quran 9:14).',
                 },
               ],
             },
@@ -151,7 +151,7 @@ export const muhammadWarfare: Topic = {
         },
         {
           reply: 'The Crusades show what Christianity does with power. Jews and Christians lived for centuries under Muslim rule, while Christian Europe expelled its Jews and ran the Inquisition.',
-          answer: 'Jews were often safer under Muslim rulers than in medieval Europe, and Christians should be ashamed of that. But the terms of that safety were those of Quran 9:29: subject peoples paying the jizyah “while they are humbled.” And look at where each wrong comes from. Christians who persecuted were acting against the words of Jesus, while a Muslim ruler who executed an apostate was following Muhammad’s: “Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922). The church is reformed by going back to its founder, so what does Islam find when it goes back to its own?',
+          answer: 'Jews were often safer under Muslim rulers than in medieval Europe, and Christians should be ashamed of that. But the terms of that safety were those of Quran 9:29: subject peoples paying the jizyah “being brought low.” And look at where each wrong comes from. Christians who persecuted were acting against the words of Jesus, while a Muslim ruler who executed an apostate was following Muhammad’s, that whoever changes his religion is to be killed (Sahih al-Bukhari 6922). The church is reformed by going back to its founder, so what does Islam find when it goes back to its own?',
           followUps: [
             {
               reply: 'The Crusades were not the work of a few bad Christians. A pope proclaimed them and promised forgiveness of sins to those who went.',
@@ -172,12 +172,12 @@ export const muhammadWarfare: Topic = {
         { reply: 'Those rules show that Islamic warfare was more humane than others.', answer: 'Perhaps it was, by the standards of the time. But the question is not whether Muhammad fought more gently than his neighbors. It is whether a prophet of God spreads his message by fighting at all. The same hadith that forbids mutilation tells his commanders to fight those who disbelieve (Sahih Muslim 1731). Jesus sent his followers out to teach (Matthew 28:19-20).',
           followUps: [
             {
-              reply: 'He did not spread the faith by fighting. “There shall be no compulsion in [acceptance of] the religion” (Quran 2:256). The jizya was a tax for protection, in place of the zakat and the military service that Muslims owed. Conquered peoples kept their religion for centuries.',
-              answer: 'Christians and Jews under Muslim rule were not usually forced to convert, and I grant that. What I said is that he fought to extend his rule. The choice his commanders were to put to an enemy was Islam, the jizya or war (Sahih Muslim 1731), and the jizyah was to be paid “while they are humbled” (Quran 9:29). A tax paid on pain of attack is not a free arrangement. And Quran 9:5 offers the polytheists of Arabia no tax at all: “kill the polytheists wherever you find them,” unless they repent, pray and give zakah.',
+              reply: 'He did not spread the faith by fighting. “There is no compulsion in religion” (Quran 2:256). The jizya was a tax for protection, in place of the zakat and the military service that Muslims owed. Conquered peoples kept their religion for centuries.',
+              answer: 'Christians and Jews under Muslim rule were not usually forced to convert, and I grant that. What I said is that he fought to extend his rule. The choice his commanders were to put to an enemy was Islam, the jizya or war (Sahih Muslim 1731), and the jizyah was to be paid “being brought low” (Quran 9:29). A tax paid on pain of attack is not a free arrangement. And Quran 9:5 offers the polytheists of Arabia no tax at all: “slay the idolaters wherever ye find them,” unless they repent, pray and give zakah.',
               followUps: [
                 {
                   reply: 'Quran 9:5 is about the polytheists who broke their treaties. The verse before it exempts those who kept faith, and the verse after it grants protection to any who ask.',
-                  answer: 'You are right about both verses, and they should be read together (Quran 9:4; 9:6). Now look at when the fighting stops. It is not when they stop attacking. It is when they “repent, establish prayer, and give zakah” (Quran 9:5; 9:11), which is to say, when they become Muslims. The treaty-keepers are spared only “until their term [has ended]” (Quran 9:4), and Muhammad gives the same end-point in his own words: he was ordered to fight “until they testify” (Sahih al-Bukhari 25).',
+                  answer: 'You are right about both verses, and they should be read together (Quran 9:4; 9:6). Now look at when the fighting stops. It is not when they stop attacking. It is when they “repent and establish worship and pay the poor-due” (Quran 9:5; 9:11), which is to say, when they become Muslims. The treaty-keepers are spared only until their treaty runs out, “till their term” (Quran 9:4), and Muhammad gives the same end-point in his own words: he was ordered to fight “until they testify” (Sahih al-Bukhari 25).',
                 },
               ],
             },
@@ -185,11 +185,11 @@ export const muhammadWarfare: Topic = {
         },
         {
           reply: 'Take Banu Qurayza. They broke their treaty and sided with the besiegers at the Trench, which is treason in wartime. They accepted Sa’d as judge, and he gave them the sentence of their own Torah (Deuteronomy 20:12-14).',
-          answer: 'Muslim sources do say that Qurayza broke their pact during the siege, and I take that seriously. But they had surrendered, and guilt was not tried man by man. Atiyyah al-Qurazi, who was there, says the captives were examined, “and those who had begun to grow hair (pubes) were killed” (Sunan Abi Dawud 4404). Neither Bukhari nor Ibn Ishaq has Sa’d appeal to the Torah. What Bukhari has is Muhammad’s verdict on the sentence: “You have judged amongst them with (or similar to) the judgment of the King Allah” (Sahih al-Bukhari 3043).',
+          answer: 'Muslim sources do say that Qurayza broke their pact during the siege, and I take that seriously. But they had surrendered, and guilt was not tried man by man. Atiyyah al-Qurazi, who was there, says the captives were examined, and those on whom hair had grown, the sign of puberty, were killed (Sunan Abi Dawud 4404). Neither Bukhari nor Ibn Ishaq has Sa’d appeal to the Torah. What Bukhari has is Muhammad’s verdict on the sentence: that it was the judgment of the King, meaning God (Sahih al-Bukhari 3043).',
           followUps: [
             {
               reply: 'By the standards of the seventh century, treason meant death. And the figure of six to nine hundred comes from Ibn Ishaq, whom Malik distrusted. Scholars such as W. N. Arafat doubt the whole account.',
-              answer: 'The number is uncertain, and one sound hadith says four hundred (Jami at-Tirmidhi 1582). Arafat did argue, in 1976, that the traditional account cannot be trusted, and M. J. Kister answered him in detail in 1986. But the event does not rest on Ibn Ishaq: the Quran says “a party you killed, and you took captive a party” (Quran 33:26), and Bukhari records the sentence and Muhammad’s approval of it (Sahih al-Bukhari 3043). As for the standards of the time, that defense gives up the claim that he is the pattern for all time (Quran 33:21).',
+              answer: 'The number is uncertain, and one sound hadith says four hundred (Jami at-Tirmidhi 1582). Arafat did argue, in 1976, that the traditional account cannot be trusted, and M. J. Kister answered him in detail in 1986. But the event does not rest on Ibn Ishaq: the Quran says “Some ye slew, and ye made captive some” (Quran 33:26), and Bukhari records the sentence and Muhammad’s approval of it (Sahih al-Bukhari 3043). As for the standards of the time, that defense gives up the claim that he is the pattern for all time (Quran 33:21).',
             },
             {
               reply: 'Deuteronomy 20 lays down that very sentence: the men put to the sword, the women and children taken. If it was just for Moses, it was just for Muhammad.',
@@ -200,7 +200,7 @@ export const muhammadWarfare: Topic = {
       ],
       objection: 'Muhammad forbade killing women and children and mutilating the dead.',
       response:
-        'That’s true, and it’s fair to acknowledge it — Sahih al-Bukhari 3015 records him forbidding the killing of women and children, and Sahih Muslim 1731 forbids mutilation and killing children. Ibn Ishaq also records that when he took Mecca he spared most of the enemies who had fought him for years. But Sahih Muslim 1731 instructs his armies to fight those who disbelieve, inviting them to Islam, then demanding the jizya, and fighting if they refuse. Rules for conducting war don’t change the fact that Muhammad led wars to spread his rule. Jesus gave his followers no rules for war, because he gave them no war to fight.',
+        'That’s true, and it’s fair to acknowledge it — Sahih al-Bukhari 3015 records that he forbade killing women and children, and Sahih Muslim 1731 forbids mutilation and killing children. Ibn Ishaq also records that when he took Mecca he spared most of the enemies who had fought him for years. But Sahih Muslim 1731 instructs his armies to fight those who disbelieve, inviting them to Islam, then demanding the jizya, and fighting if they refuse. Rules for conducting war don’t change the fact that Muhammad led wars to spread his rule. Jesus gave his followers no rules for war, because he gave them no war to fight.',
       keyPoints: ['Acknowledge the restrictions honestly.', 'Same hadith commands offensive fighting.', 'Jesus gave no war to fight.'],
       references: ['Sahih al-Bukhari 3015', 'Sahih Muslim 1731', 'John 18:36'],
     },
@@ -228,7 +228,7 @@ export const muhammadWarfare: Topic = {
         'One third',
       ],
       answer: 1,
-      explanation: '“For Allah is one fifth of it and for the Messenger…”',
+      explanation: '“A fifth thereof is for Allah, and for the messenger…”',
     },
     {
       id: 'mw-q3',
@@ -257,7 +257,7 @@ export const muhammadWarfare: Topic = {
     {
       id: 'mw-q5',
       question: 'What does Quran 33:21 say believers have in Muhammad?',
-      options: ['An excellent pattern', 'A warner and nothing more', 'A man like any other', 'A judge for the Arabs only'],
+      options: ['A good example to follow', 'A warner and nothing more', 'A man like any other', 'A judge for the Arabs only'],
       answer: 0,
       explanation: 'That is why his conduct matters. Islam itself holds it up as the standard for believers.',
     },
@@ -267,11 +267,11 @@ export const muhammadWarfare: Topic = {
       options: [
         'Until they stop attacking the believers and return to their homes',
         'Until they withdraw their armies from Arabia',
-        'Until they give the jizyah willingly while they are humbled',
+        'Until they pay the tribute readily, being brought low',
         'Until they sign a treaty and keep its terms',
       ],
       answer: 2,
-      explanation: 'The reason the verse gives is that they do not believe and do not adopt “the religion of truth” (Quran 9:29). It names no attack.',
+      explanation: 'That tribute is the jizyah. The reason the verse gives is that they do not believe and “follow not the Religion of Truth” (Quran 9:29). It names no attack.',
     },
     {
       id: 'mw-q7',
@@ -292,10 +292,10 @@ export const muhammadWarfare: Topic = {
         'As a defense against a tribe that had attacked Medina',
         'As a siege that lasted several weeks before surrender',
         'As a punishment for a truce that the tribe had broken',
-        'As a sudden attack without warning while they were heedless',
+        'As a surprise raid on a tribe that was caught off guard',
       ],
       answer: 3,
-      explanation: 'Their fighting men were killed and their women and children taken captive. Sahih Muslim 1730 cites the raid to show that an invitation to Islam need not come first.',
+      explanation: 'The fighting men were killed, and the women and children were taken captive. In Sahih Muslim 1730 Nafi cites the raid to show that an invitation to Islam no longer had to come first.',
     },
     {
       id: 'mw-q9',
@@ -315,11 +315,11 @@ export const muhammadWarfare: Topic = {
       options: [
         'Attack his fort without warning',
         'Take his family as hostages',
-        'Say false things to deceive him',
+        'Say what he needed to deceive him',
         'Bribe his guards to let him in',
       ],
       answer: 2,
-      explanation: 'Muhammad asked who would kill Ka’b, and when bin Maslama asked leave to say a false thing, he answered, “You may say it” (Sahih al-Bukhari 4037).',
+      explanation: 'Bin Maslama asked leave to say something, and Muhammad told him to say it. The rest of the story shows what that meant: he won Ka’b’s trust with a false story and killed him.',
     },
     {
       id: 'mw-q11',
@@ -375,7 +375,7 @@ export const muhammadWarfare: Topic = {
       options: [
         'He forbade the taking of booty',
         'He forbade deceiving an enemy',
-        'He forbade the killing of women and children',
+        'He forbade killing women and children',
         'He forbade the taking of captives',
       ],
       answer: 2,
@@ -400,7 +400,7 @@ export const muhammadWarfare: Topic = {
         'Each man was tried for treason one by one',
         'Those who had fought at the Trench were killed',
         'Lots were cast among the men to choose them',
-        'Those who had begun to grow pubic hair were killed',
+        'Those showing the hair of puberty were killed',
       ],
       answer: 3,
       explanation: 'The narrator, Atiyyah al-Qurazi, was spared because he had not. Guilt was not tried man by man.',
@@ -451,7 +451,7 @@ export const muhammadWarfare: Topic = {
         'His wars were larger than any others of his time',
       ],
       answer: 0,
-      explanation: 'The Quran calls him “an excellent pattern” for believers (Quran 33:21), so his conduct is the standard Islam itself sets.',
+      explanation: 'The Quran calls him “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets.',
     },
     {
       id: 'mw-q22',
@@ -482,12 +482,12 @@ export const muhammadWarfare: Topic = {
       question: 'How does the lesson trace the Quran’s commands on fighting?',
       options: [
         'Commands to fight first, then permission only, then peace',
-        'Permission first, then fighting enjoined, then commands to fight',
+        'Permission first, then fighting made a duty, then commands to fight',
         'Fighting forbidden first, then commanded, then forbidden again',
         'Permission only, never going beyond self-defense',
       ],
       answer: 1,
-      explanation: 'First permission to fight (Quran 22:39-40), then fighting “enjoined upon you” (Quran 2:216), then commands to fight (Quran 9:5; 9:29).',
+      explanation: 'First permission to fight (Quran 22:39-40), then fighting “ordained for you” (Quran 2:216), then commands to fight (Quran 9:5; 9:29).',
     },
     {
       id: 'mw-q25',
@@ -499,7 +499,7 @@ export const muhammadWarfare: Topic = {
         'Quran 33:26-27',
       ],
       answer: 0,
-      explanation: 'Quran 22:39-40 is the first stage. Quran 2:216 enjoins fighting, and 9:5 and 9:29 command it.',
+      explanation: 'Quran 22:39-40 is the first stage. Quran 2:216 makes fighting a duty, and 9:5 and 9:29 command it against named groups.',
     },
     {
       id: 'mw-q26',
@@ -507,27 +507,27 @@ export const muhammadWarfare: Topic = {
       options: [
         'Muhammad ordered the women returned to their husbands',
         'A verse forbidding them was revealed',
-        'The verse permitting them was revealed',
+        'A verse permitting them was revealed',
         'The women were ransomed back to their tribe',
       ],
       answer: 2,
-      explanation: 'The verse permitting them was revealed. Captive women became lawful as those “your right hands possess” (Quran 4:24).',
+      explanation: 'Captive women, even married ones, became lawful as those “your right hands possess” (Quran 4:24), once their waiting period had ended.',
     },
     {
       id: 'mw-q27',
       question: 'In Sahih al-Bukhari 2977, Muhammad says he was made victorious with what?',
       options: [
-        'Awe cast in the hearts of the enemy',
+        'The fear he caused in his enemies',
         'The help of angels sent from heaven',
         'The great number of his soldiers',
         'The treasures taken from Mecca',
       ],
       answer: 0,
-      explanation: 'He said, “I have been made victorious with awe (cast in the hearts of the enemy)” (Sahih al-Bukhari 2977).',
+      explanation: 'He said he had been given victory through fear. The Arabic word, ru‘b, means fear or terror, and Quran 8:12 uses it too.',
     },
     {
       id: 'mw-q28',
-      question: 'Quran 47:4 speaks of striking “upon the necks.” What does it go on to say about captives?',
+      question: 'Quran 47:4 speaks of striking the necks of enemies in battle. What does it go on to say about captives?',
       options: [
         'That all captives are to be put to death',
         'That captives may not be taken at all',
@@ -539,7 +539,7 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q29',
-      question: 'Which battle is Quran 8:12, on casting terror into the hearts of disbelievers, about?',
+      question: 'Which battle is Quran 8:12, on throwing fear into the hearts of disbelievers, about?',
       options: [
         'Tabuk',
         'The Trench',
@@ -587,15 +587,15 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q33',
-      question: 'Why did Muhammad want Ka’b bin al-Ashraf killed?',
+      question: 'According to the biographies, what had Ka’b bin al-Ashraf done after Badr?',
       options: [
         'He used his verses to rouse the Meccans against Muhammad',
         'He led the Meccan army at the siege of Medina',
-        'He had left Islam after the battle of Badr',
+        'He had left Islam and gone back to Mecca',
         'He broke his tribe’s pact during the siege',
       ],
       answer: 0,
-      explanation: 'Ka’b was a poet who used his verses to rouse the Meccans after Badr (Sahih al-Bukhari 4037).',
+      explanation: 'The biographies say Ka’b, a poet, roused the Meccans with his verses after Badr. Sahih al-Bukhari 4037 says only that he had injured God and his messenger.',
     },
     {
       id: 'mw-q34',
@@ -607,7 +607,7 @@ export const muhammadWarfare: Topic = {
         'That they are to be left to Allah',
       ],
       answer: 2,
-      explanation: '“Whoever changed his Islamic religion, then kill him” (Sahih al-Bukhari 6922).',
+      explanation: 'The hadith says that whoever changes his religion is to be killed, and this is commonly read as meaning those who leave Islam.',
     },
     {
       id: 'mw-q35',
@@ -619,7 +619,7 @@ export const muhammadWarfare: Topic = {
         'Malik trusted Ibn Ishaq above other writers',
       ],
       answer: 1,
-      explanation: 'Quran 33:26 says “a party you killed,” and Sahih al-Bukhari 3043 records the sentence and Muhammad’s approval. Arafat doubted the account, and Malik distrusted Ibn Ishaq.',
+      explanation: 'Quran 33:26 says “Some ye slew,” and Sahih al-Bukhari 3043 records the sentence and Muhammad’s approval. Arafat doubted the account, and Malik distrusted Ibn Ishaq.',
     },
     {
       id: 'mw-q36',
@@ -771,11 +771,11 @@ export const muhammadWarfare: Topic = {
       options: [
         'Because Ibn Ishaq says no one was gathering against him',
         'Because the tribe had already paid the jizyah',
-        'Because Sahih Muslim 1730 uses it as a precedent',
+        'Because Nafi uses it as a precedent in Sahih Muslim 1730',
         'Because al-Waqidi says the tribe were Muslims',
       ],
       answer: 2,
-      explanation: 'Sahih Muslim 1730 cites the raid to show an enemy need not be invited to Islam before he is attacked, and a raid used that way is not self-defense.',
+      explanation: 'In Sahih Muslim 1730 Nafi cites the raid to show that an enemy no longer had to be invited to Islam before an attack. A raid used that way is hard to call self-defense.',
     },
     {
       id: 'mw-q49',
@@ -895,7 +895,7 @@ export const muhammadWarfare: Topic = {
         'Say Muslim rulers forced every Jew under them to convert',
       ],
       answer: 0,
-      explanation: 'The lesson grants it, then notes the terms of that safety: the jizyah paid “while they are humbled” (Quran 9:29).',
+      explanation: 'The lesson grants it, then notes the terms of that safety: the jizyah paid “being brought low” (Quran 9:29).',
     },
     {
       id: 'mw-q59',
@@ -919,11 +919,11 @@ export const muhammadWarfare: Topic = {
         'When they repent, pray and give zakah',
       ],
       answer: 3,
-      explanation: 'The fighting stops when they “repent, establish prayer, and give zakah,” that is, when they become Muslims. Quran 9:5 offers them no tax at all.',
+      explanation: 'The fighting stops when they “repent and establish worship and pay the poor-due” (the zakah), that is, when they become Muslims. Quran 9:5 offers them no tax at all.',
     },
     {
       id: 'mw-q61',
-      question: 'A friend quotes “There shall be no compulsion in [acceptance of] the religion” (Quran 2:256). What does the lesson grant, and what does it add?',
+      question: 'A friend quotes “There is no compulsion in religion” (Quran 2:256). What does the lesson grant, and what does it add?',
       options: [
         'Most were not forced to convert, but the choice was Islam, the jizya or war',
         'Many were forced to convert, which shows the verse was never really followed',

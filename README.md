@@ -94,8 +94,8 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 Tapping a Bible, Quran or hadith citation shows the passage text in a popup, with a link to the source site. The texts are bundled in `src/content/data/passages.json` so they work offline:
 
 - Bible: Berean Standard Bible (public domain since 2023). Lesson quotations use the same translation.
-- Quran: Sahih International
-- Hadith: sunnah.com English text and numbering. Sahih al-Bukhari and Sahih Muslim are the main sources; Sunan Abi Dawud, Jami at-Tirmidhi, Sunan Ibn Majah and Musnad Ahmad can also be cited, and their popups show each hadith's grade.
+- Quran: Marmaduke Pickthall, *The Meaning of the Glorious Koran* (1930, in the public domain in the United States since January 1, 2026), checked against scans of the 1930 edition; `scripts/pickthall-1930.json` holds the corrections. Beneath it the popup shows ClearQuran by Talal Itani (CC BY-ND: free to use, also commercially, with the credit line and with the words unchanged). Lesson quotations use Pickthall, and ClearQuran where noted.
+- Hadith: our own summary of each report, written from the Arabic (`src/content/data/hadith-summaries.json`), with a link to the full text on sunnah.com, whose numbering we follow. The English translations are under copyright, so the app holds none of them. Lessons quote a few words where the exact wording matters. Sahih al-Bukhari and Sahih Muslim are the main sources; Sunan Abi Dawud, Jami at-Tirmidhi, Sunan Ibn Majah and Musnad Ahmad can also be cited, and their popups show each hadith's grade.
 
 Some Islam lessons also refer to classical commentaries, the early biography of Muhammad and manuscript scholarship. The app holds no text for those, so they have no popups; they are listed under Further reading.
 
@@ -106,7 +106,7 @@ scripts/fetch-sources.sh            # once: downloads the source texts into .sou
 python3 scripts/build-passages.py
 ```
 
-`npm test` fails if any citation is missing its passage text, cites a verse or hadith that doesn't exist, or if a quotation followed by a citation doesn't match the wording of the cited passage.
+`npm test` fails if any citation is missing its passage text, cites a verse or hadith that doesn't exist, or if a quotation followed by a citation doesn't match the wording of the cited passage. The full hadith texts stay in `.sources/` (not in the repository), so `build-passages.py` checks hadith quotations against them and records the checked wording in `src/content/data/hadith-quotes.json`; run it again after changing one. A new hadith needs a summary first, and `npm test` fails if one is missing.
 
 ## Deploy
 

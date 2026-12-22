@@ -19,9 +19,9 @@ export const nightJourney: Topic = {
       heading: 'What the Quran says',
       keyLine: 'The Quran gives the Night Journey one verse and does not name Jerusalem or mention an ascent; the rest comes from the hadith and the biography.',
       body: [
-        'The Quran gives the journey one verse: “Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs” (Quran 17:1). It does not name Jerusalem, describe the journey, or mention an ascent.',
-        'Muslims connect the ascent with another passage, which says that the Prophet saw a figure “At the Lote Tree of the Utmost Boundary” and “saw of the greatest signs of his Lord” (Quran 53:13-18). That passage does not say when or how he came to be there. A third verse, in the same surah as the journey, speaks of “the sight which We showed you” as a test for the people (Quran 17:60).',
-        'So the Quran itself offers a night journey between two places of worship, a vision at a heavenly tree, and a “sight” that tested people’s faith. Everything else comes from the hadith and the biography: the winged mount, the seven heavens, the prophets, and the giving of the prayers.',
+        'The Quran gives the journey one verse. It praises God, who carried his servant by night “from the Sacred Mosque, to the Farthest Mosque, whose precincts We have blessed, in order to show him of Our wonders” (Quran 17:1). It does not name Jerusalem, describe the journey, or mention an ascent.',
+        'Muslims connect the ascent with another passage, which says that the Prophet saw a figure by “the lote-tree of the utmost boundary,” and that he saw there “some of the Great Signs of his Lord” (Quran 53:13-18). That passage does not say when or how he came to be there. A third verse, in the same surah as the journey, speaks of “the vision which We showed thee” (Quran 17:60) and calls it a test for the people.',
+        'So the Quran itself offers a night journey between two places of worship, a vision at a heavenly tree, and a “vision” that tested people’s faith. Everything else comes from the hadith and the biography: the winged mount, the seven heavens, the prophets, and the giving of the prayers.',
       ],
       references: ['Quran 17:1', 'Quran 53:13-18', 'Quran 17:60'],
     },
@@ -29,9 +29,9 @@ export const nightJourney: Topic = {
       heading: 'What the hadith add',
       keyLine: 'The hadith add the ride to Jerusalem, the seven heavens and the giving of the prayers, and the accounts do not agree in their details.',
       body: [
-        'The fullest accounts are in the two most trusted collections. In one, Muhammad says that he was brought al-Buraq, a white animal larger than a donkey and smaller than a mule, rode it to Jerusalem, and “tethered it to the ring used by the prophets” (Sahih Muslim 162). He prayed there, was offered wine and milk and chose the milk, and was then taken up by Gabriel through seven heavens. At each gate Gabriel was asked who was with him. In each heaven Muhammad met earlier prophets: Adam in the first, Jesus and John in the second, then Joseph, Idris, Aaron, Moses, and Abraham in the seventh.',
-        'Beyond the seventh heaven he was commanded fifty prayers a day for his community. On the way down Moses told him, “Return to your Lord and beg for reduction” (Sahih Muslim 162), because the people would not bear it. Muhammad went back again and again until the number stood at five, and then said, “I returned to my Lord until I felt ashamed before Him” (Sahih Muslim 162).',
-        'The accounts do not agree in their details. One begins with Muhammad lying beside the Kaaba (Sahih al-Bukhari 3887). Another begins in his house, where the roof was opened, and goes straight from Mecca to heaven with no visit to Jerusalem (Sahih al-Bukhari 349). The narrator of that one says his source did not state which prophet was in which heaven, except that Adam was in the nearest and Abraham in the sixth. Muslim scholars have long discussed these differences, and the usual answer is to fit the accounts together as one journey.',
+        'The fullest accounts are in the two most trusted collections. In one, Muhammad says that he was brought al-Buraq, a white animal larger than a donkey and smaller than a mule, rode it to Jerusalem, and tied it to a ring that the prophets had used (Sahih Muslim 162). He prayed there, was offered wine and milk and chose the milk, and was then taken up by Gabriel through seven heavens. At each gate Gabriel was asked who was with him. In each heaven Muhammad met earlier prophets: Adam in the first, Jesus and John in the second, then Joseph, Idris, Aaron, Moses, and Abraham in the seventh.',
+        'Beyond the seventh heaven he was commanded fifty prayers a day for his community. On the way down Moses told him to go back and ask God for fewer, because the people would not bear it. Muhammad went back again and again until the number stood at five, each to count as ten. Moses would have had him ask once more, but he said that he had gone back so often that he was ashamed (Sahih Muslim 162).',
+        'The accounts do not agree in their details. One begins with Muhammad lying beside the Kaaba, and the mount carries him to the nearest heaven with no mention of Jerusalem (Sahih al-Bukhari 3887). Another begins in his house, where the roof was opened. In that one there is no mount and no Jerusalem: Gabriel takes him by the hand and goes up with him to heaven (Sahih al-Bukhari 349). The narrator of that one says his source did not state which prophet was in which heaven, except that Adam was in the nearest and Abraham in the sixth. Muslim scholars have long discussed these differences, and the usual answer is to fit the accounts together as one journey.',
       ],
       references: ['Sahih Muslim 162', 'Sahih al-Bukhari 3887', 'Sahih al-Bukhari 349'],
     },
@@ -39,7 +39,7 @@ export const nightJourney: Topic = {
       heading: 'In the body or in a vision?',
       keyLine: 'Early Muslims did not agree whether the Night Journey was a bodily journey or a vision.',
       body: [
-        'Most Sunni scholars teach that Muhammad traveled in his body and awake. The sources are less sure. One account in al-Bukhari says that he was “in a state midway between sleep and wakefulness” when it began (Sahih al-Bukhari 3207). Another ends with the words that he “woke while he was in the Sacred Mosque” (Sahih al-Bukhari 7517). That account is unusual in other ways: it opens before his call and puts Moses, not Abraham, in the seventh heaven. The Quran’s word in 17:60, translated “sight,” is the ordinary Arabic word for a vision seen in a dream. Commentators do not all apply that verse to the Night Journey, and Ibn Abbas is quoted as saying that it was a sight seen with the eye (Sahih al-Bukhari 4716).',
+        'Most Sunni scholars teach that Muhammad traveled in his body and awake. The sources are less sure. One account in al-Bukhari says that he was “midway between sleep and wakefulness” when it began (Sahih al-Bukhari 3207). Another ends by saying that he woke up in the Sacred Mosque (Sahih al-Bukhari 7517). That account is unusual in other ways: it opens before his call and puts Moses, not Abraham, in the seventh heaven. The Quran’s word in 17:60, ru’ya, translated “vision,” is the ordinary Arabic word for what is seen in a dream. Commentators do not all apply that verse to the Night Journey, and Ibn Abbas is quoted as saying that this one was seen with the eye, on the night of the journey (Sahih al-Bukhari 4716).',
         'The earliest surviving biography sets the two views side by side. Ibn Ishaq quotes Muhammad’s wife Aisha as saying that his body stayed where it was and that God took his spirit by night, and he quotes the later caliph Mu‘awiya as calling it a true vision from God. Ibn Ishaq’s own comment is that, asleep or awake, it was true.',
         'This matters for what kind of claim it is. A bodily journey to Jerusalem is an event in the world. A vision is an experience of one man. Early Muslims did not agree which it was.',
       ],
@@ -49,8 +49,8 @@ export const nightJourney: Topic = {
       heading: 'A sign that nobody saw',
       keyLine: 'Nobody saw Muhammad go, so the only reason to believe the Night Journey is that Muhammad said so.',
       body: [
-        'Nobody went with Muhammad and nobody saw him go. By the hadith’s own account the people of Mecca did not believe him: “When the people of Quraish did not believe me” is how he begins one report (Sahih al-Bukhari 3886). Ibn Ishaq adds that many who had become Muslims gave up their faith over it. What is offered as confirmation is that God showed him Jerusalem so that he could describe it to his questioners (Sahih al-Bukhari 3886; Sahih Muslim 172). We are not told what he said about Jerusalem. Ibn Ishaq adds that he described caravans on the road and that the details were checked. All these reports are part of the tradition written down generations later.',
-        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, “or you ascend into the sky.” The answer given is: “Exalted is my Lord! Was I ever but a human messenger” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “The signs are only with Allah, and I am only a clear warner” (Quran 29:50). The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
+        'Nobody went with Muhammad and nobody saw him go. By the hadith’s own account the people of Mecca did not believe him: he begins one report by saying that Quraish called him a liar (Sahih al-Bukhari 3886). Ibn Ishaq adds that many who had become Muslims gave up their faith over it. What is offered as confirmation is that God showed him Jerusalem so that he could describe it to his questioners (Sahih al-Bukhari 3886; Sahih Muslim 172). We are not told what he said about Jerusalem. Ibn Ishaq adds that he described caravans on the road and that the details were checked. All these reports are part of the tradition written down generations later.',
+        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, or go up into the sky. The answer given is: “Glory be to my Lord. Am I anything but a human messenger?” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “Miracles are only with Allah, and I am only a clear warner” (Quran 29:50). The Arabic word translated “miracles” is the word for signs. The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
         'So the Night Journey cannot do what a miracle is supposed to do. It is not evidence that Muhammad was a prophet, because the only reason to believe it is that Muhammad said so.',
       ],
       references: ['Sahih al-Bukhari 3886', 'Quran 17:90-93', 'Quran 29:50-51'],
@@ -81,7 +81,7 @@ export const nightJourney: Topic = {
       id: 'nj-1',
       objection: 'The Night Journey is one of the Prophet’s greatest miracles. In a single night he traveled to Jerusalem and through the seven heavens.',
       response:
-        'I understand why it is precious to you, and I don’t say that God could not do it. My question is how anyone could know that it happened. The Quran gives it one verse, which mentions a journey by night between two places of worship and says nothing of the heavens (Quran 17:1). Nobody went with him and nobody saw him go. And in that same surah, when his opponents demand that he ascend into the sky, the answer he is given is, “Exalted is my Lord! Was I ever but a human messenger” (Quran 17:93). A miracle is meant to be a sign to others. This one was seen by no one, so it cannot be a reason to believe in him. You have to believe in him first, and then you accept it on his word.',
+        'I understand why it is precious to you, and I don’t say that God could not do it. My question is how anyone could know that it happened. The Quran gives it one verse, which mentions a journey by night between two places of worship and says nothing of the heavens (Quran 17:1). Nobody went with him and nobody saw him go. And in that same surah, when his opponents demand that he ascend into the sky, the answer he is given is, “Am I anything but a human messenger?” (Quran 17:93). A miracle is meant to be a sign to others. This one was seen by no one, so it cannot be a reason to believe in him. You have to believe in him first, and then you accept it on his word.',
       keyPoints: [
         'The Quran gives the journey one verse and does not describe an ascent.',
         'There were no witnesses, and the Meccans did not believe it.',
@@ -90,7 +90,7 @@ export const nightJourney: Topic = {
       references: ['Quran 17:1', 'Quran 17:90-93'],
       followUps: [
         {
-          reply: 'There was proof. The Quraysh questioned him about Jerusalem, and Allah showed it to him so that he described it exactly. He also told them of caravans he had passed on the road.',
+          reply: 'There was proof. The Quraysh questioned him about Jerusalem, and Allah let him see it, so he described it exactly. He also told them of caravans he had passed on the road.',
           answer: 'That is what the hadith and the biography report (Sahih al-Bukhari 3886). But think about what kind of evidence it is. We are not told what he said about Jerusalem, and the caravan story comes from Ibn Ishaq. The reports come to us through the same tradition that tells the story, written down generations later. And that tradition does not claim that the proof won the Quraysh over, while Ibn Ishaq says that many Muslims left the faith over it. If those who could question him on the spot were not convinced, I don’t see how I can be asked to be.',
           followUps: [
             {
@@ -129,7 +129,7 @@ export const nightJourney: Topic = {
       id: 'nj-3',
       objection: 'It was a real journey in the body. Muslims have always believed that.',
       response:
-        'Most Muslims do believe that, but the earliest sources show that it was disputed from the start. Ibn Ishaq, whose biography is the earliest that survives, quotes Aisha as saying that Muhammad’s body stayed where it was and that God took his spirit by night, and he quotes Mu‘awiya as calling it a true vision. Al-Bukhari has one account in which it begins “in a state midway between sleep and wakefulness” (Sahih al-Bukhari 3207), and another which ends by saying that he woke in the Sacred Mosque (Sahih al-Bukhari 7517). The verse many commentators apply to it, 17:60, uses the usual word for something seen in a dream. I am not telling you which view is right. I am pointing out that early Muslims, Aisha among them as Ibn Ishaq reports her, did not agree on whether he left his bed.',
+        'Most Muslims do believe that, but the earliest sources show that it was disputed from the start. Ibn Ishaq, whose biography is the earliest that survives, quotes Aisha as saying that Muhammad’s body stayed where it was and that God took his spirit by night, and he quotes Mu‘awiya as calling it a true vision. Al-Bukhari has one account in which it begins when he is half asleep and half awake (Sahih al-Bukhari 3207), and another which ends by saying that he woke in the Sacred Mosque (Sahih al-Bukhari 7517). The verse many commentators apply to it, 17:60, uses the usual word for something seen in a dream. I am not telling you which view is right. I am pointing out that early Muslims, Aisha among them as Ibn Ishaq reports her, did not agree on whether he left his bed.',
       keyPoints: [
         'Ibn Ishaq records Aisha and Mu‘awiya as treating it as a vision.',
         'Two accounts in al-Bukhari speak of sleep and of waking (3207, 7517).',
@@ -147,7 +147,7 @@ export const nightJourney: Topic = {
       id: 'nj-4',
       objection: 'On that night Allah himself gave the Prophet the five daily prayers. No other community received its worship in such a way.',
       response:
-        'Let me tell the story as the hadith tell it, and you tell me if I have it wrong. God commands fifty prayers a day. On the way down Moses stops Muhammad and tells him, “Return to your Lord and beg for reduction” (Sahih Muslim 162), because the people will never manage it. Muhammad goes back, and the number is reduced, and Moses sends him back again, and again, until it is five. Moses says to ask for less still, and Muhammad answers that he is ashamed to go back. I find that hard to fit with what both of us believe about God. Did God not know what the people could bear until Moses pointed it out? And why does the last and greatest prophet need Moses, who says he learned it from Israel, to show him the problem?',
+        'Let me tell the story as the hadith tell it, and you tell me if I have it wrong. God commands fifty prayers a day. On the way down Moses stops Muhammad and tells him to go back and ask for fewer, because the people will never manage it. Muhammad goes back, and the number is reduced, and Moses sends him back again, and again, until it is five. Moses says to ask for less still, and Muhammad answers that he is ashamed to go back (Sahih Muslim 162). I find that hard to fit with what both of us believe about God. Did God not know what the people could bear until Moses pointed it out? And why does the last and greatest prophet need Moses, who says he learned it from Israel, to show him the problem?',
       keyPoints: [
         'The prayers go from fifty to five because Moses repeatedly sends Muhammad back.',
         'The story has God’s command changed many times in one night on a prophet’s advice.',
@@ -165,7 +165,7 @@ export const nightJourney: Topic = {
       id: 'nj-5',
       objection: 'That night all the prophets, Jesus among them, prayed behind Muhammad. He is the leader and seal of them all.',
       response:
-        'The hadith says that he saw Moses, Jesus and Abraham among the prophets, and adds: “When the time of prayer came I led them” (Sahih Muslim 172). And another hadith places Jesus in the second heaven, below Joseph, Aaron, Moses and Abraham. I can see why that matters to you. But set it beside the New Testament, written in the first century by the apostles and those who learned from them. They say that when he had made purification for sins he “sat down at the right hand of the Majesty on high” (Hebrews 1:3). Stephen, as he died, saw “the Son of Man standing at the right hand of God” (Acts 7:56). Jesus himself said, “No one has ascended into heaven except the One who descended from heaven” (John 3:13). So there are two accounts of where Jesus is. One comes from the first generations of his followers. The other comes from a report about one night, six hundred years later, with no witness. I have to go with the earlier witness.',
+        'The hadith says that he saw Moses, Jesus and Abraham among the prophets, and that he led them when it was time to pray (Sahih Muslim 172). And another hadith places Jesus in the second heaven, below Joseph, Aaron, Moses and Abraham. I can see why that matters to you. But set it beside the New Testament, written in the first century by the apostles and those who learned from them. They say that when he had made purification for sins he “sat down at the right hand of the Majesty on high” (Hebrews 1:3). Stephen, as he died, saw “the Son of Man standing at the right hand of God” (Acts 7:56). Jesus himself said, “No one has ascended into heaven except the One who descended from heaven” (John 3:13). So there are two accounts of where Jesus is. One comes from the first generations of his followers. The other comes from a report about one night, six hundred years later, with no witness. I have to go with the earlier witness.',
       keyPoints: [
         'The hadith puts Jesus in the second heaven and has him pray behind Muhammad.',
         'The New Testament puts Jesus at God’s right hand (Hebrews 1:3; Acts 7:56).',
@@ -203,10 +203,10 @@ export const nightJourney: Topic = {
       id: 'nj-q1',
       question: 'What does the Quran itself say about the Night Journey (Quran 17:1)?',
       options: [
-        'God took his servant by night from Mecca to Jerusalem and up to heaven',
-        'God took his servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa',
-        'God took his servant by night through seven heavens to the Lote Tree',
-        'God took his servant on al-Buraq to Jerusalem to pray there with the prophets',
+        'God carried his servant by night from Mecca to Jerusalem and up to heaven',
+        'God carried his servant by night from the Sacred Mosque to the Farthest Mosque',
+        'God carried his servant by night through seven heavens to the lote-tree',
+        'God carried his servant on al-Buraq to Jerusalem to pray there with the prophets',
       ],
       answer: 1,
       explanation: 'The verse does not name Jerusalem or describe an ascent. The details come from the hadith and the biography.',
@@ -221,7 +221,7 @@ export const nightJourney: Topic = {
         'Gabriel himself, who bore him up on his own wings',
       ],
       answer: 0,
-      explanation: 'He says he tethered it “to the ring used by the prophets” before he prayed.',
+      explanation: 'He says he tied it to a ring that the prophets had used, and then he prayed.',
     },
     {
       id: 'nj-q3',
@@ -257,7 +257,7 @@ export const nightJourney: Topic = {
         'With al-Buraq returning to heaven',
       ],
       answer: 0,
-      explanation: 'Another account (3207) begins “in a state midway between sleep and wakefulness.”',
+      explanation: 'Another account (3207) begins when he is half asleep and half awake.',
     },
     {
       id: 'nj-q6',
@@ -265,11 +265,11 @@ export const nightJourney: Topic = {
       options: [
         'By describing the seven heavens he had seen',
         'By pointing to his journey to al-Masjid al-Aqsa',
-        'By saying, “Was I ever but a human messenger”',
+        'By saying that he is only a human messenger',
         'By saying that the Book should be enough for them',
       ],
       answer: 2,
-      explanation: 'The demand and the answer stand in the same surah as the verse about the journey.',
+      explanation: 'He is to ask, “Am I anything but a human messenger?” (Quran 17:93). The demand and the answer stand in the same surah as the verse about the journey.',
     },
     {
       id: 'nj-q7',
@@ -281,7 +281,7 @@ export const nightJourney: Topic = {
         'The Quraysh disbelieved, but no Muslim wavered at all',
       ],
       answer: 1,
-      explanation: 'One hadith begins, “When the people of Quraish did not believe me” (Sahih al-Bukhari 3886).',
+      explanation: 'In one hadith he begins by saying that Quraish called him a liar (Sahih al-Bukhari 3886). Ibn Ishaq adds that many Muslims left the faith.',
     },
     {
       id: 'nj-q8',
@@ -396,36 +396,36 @@ export const nightJourney: Topic = {
       question: 'Which of these does the Quran’s one verse on the journey NOT do?',
       options: [
         'Speak of a journey by night',
-        'Mention al-Masjid al-Aqsa',
+        'Mention the Farthest Mosque',
         'Name the city of Jerusalem',
         'Speak of showing him signs',
       ],
       answer: 2,
-      explanation: 'Quran 17:1 speaks of a night journey to al-Masjid al-Aqsa to show him signs. It does not name Jerusalem, describe the journey or mention an ascent.',
+      explanation: 'Quran 17:1 speaks of a night journey to the Farthest Mosque to show him signs. It does not name Jerusalem, describe the journey or mention an ascent.',
     },
     {
       id: 'nj-q18',
       question: 'Which Quran passage do Muslims connect with the ascent?',
       options: [
-        'The vision at the Lote Tree of the Utmost Boundary',
+        'The vision by the lote-tree of the utmost boundary',
         'The demand that he should ascend into the sky',
-        'The verse that the signs are only with Allah',
+        'The verse that miracles belong to Allah alone',
         'The verse asking whether the Book is not enough for them',
       ],
       answer: 0,
-      explanation: 'Muslims connect the ascent with the vision “At the Lote Tree of the Utmost Boundary,” though that passage does not say when or how he came there.',
+      explanation: 'Muslims connect the ascent with this vision (Quran 53:13-18), though that passage does not say when or how he came there.',
     },
     {
       id: 'nj-q19',
       question: 'Where do the winged mount, the seven heavens and the giving of the prayers come from?',
       options: [
         'From the Quran’s verse on the journey itself',
-        'From the Quran’s passage on the Lote Tree',
+        'From the Quran’s passage on the lote-tree',
         'From the hadith and the biography',
         'From the Ascension of Isaiah',
       ],
       answer: 2,
-      explanation: 'The Quran offers a night journey, a vision at a heavenly tree and a “sight.” Everything else comes from the hadith and the biography.',
+      explanation: 'The Quran offers a night journey, a vision at a heavenly tree and a “vision” that tested the people. Everything else comes from the hadith and the biography.',
     },
     {
       id: 'nj-q20',
@@ -453,7 +453,7 @@ export const nightJourney: Topic = {
     },
     {
       id: 'nj-q22',
-      question: 'Which account goes straight from Mecca to heaven with no visit to Jerusalem?',
+      question: 'In which account does Gabriel take Muhammad by the hand up to heaven, with no mount and no visit to Jerusalem?',
       options: [
         'The one that begins beside the Kaaba',
         'The one in which he tethers al-Buraq',
@@ -461,7 +461,7 @@ export const nightJourney: Topic = {
         'The one in which he chooses the milk over the wine',
       ],
       answer: 2,
-      explanation: 'Sahih al-Bukhari 349 begins in his house, where the roof was opened, and goes straight to heaven.',
+      explanation: 'Sahih al-Bukhari 349 begins in his house, where the roof was opened, and Gabriel takes him by the hand up to heaven.',
     },
     {
       id: 'nj-q23',
@@ -513,7 +513,7 @@ export const nightJourney: Topic = {
     },
     {
       id: 'nj-q27',
-      question: 'What kind of word is the one translated “sight” in Quran 17:60?',
+      question: 'What kind of word is ru’ya, translated “vision” in Quran 17:60?',
       options: [
         'The ordinary Arabic word for a vision seen in a dream',
         'A word used only of things seen with the eye',
@@ -521,7 +521,7 @@ export const nightJourney: Topic = {
         'A rare word found nowhere else in the Quran',
       ],
       answer: 0,
-      explanation: 'It is the ordinary word for a dream vision, though commentators do not all apply that verse to the Night Journey.',
+      explanation: 'It is the ordinary word for what is seen in a dream, though commentators do not all apply that verse to the Night Journey.',
     },
     {
       id: 'nj-q28',
@@ -549,11 +549,11 @@ export const nightJourney: Topic = {
     },
     {
       id: 'nj-q30',
-      question: 'How is Ibn Abbas quoted on the “sight” of Quran 17:60?',
+      question: 'How is Ibn Abbas quoted on the “vision” of Quran 17:60?',
       options: [
         'As saying it was a dream seen in sleep',
         'As saying it had nothing at all to do with signs',
-        'As saying it was a sight seen with the eye',
+        'As saying it was something seen with the eye',
         'As saying all of Mecca had seen it',
       ],
       answer: 2,
@@ -581,7 +581,7 @@ export const nightJourney: Topic = {
         'The Quraysh had already accepted his message',
       ],
       answer: 0,
-      explanation: 'Quran 17:1 says the journey was “to show him of Our signs,” so Muslims say it was not meant to convince unbelievers.',
+      explanation: 'Quran 17:1 says the journey was “in order to show him of Our wonders,” so Muslims say it was not meant to convince unbelievers.',
     },
     {
       id: 'nj-q33',
@@ -590,10 +590,10 @@ export const nightJourney: Topic = {
         'That he has ascended into the sky, as they asked',
         'That he was taken by night to the Farthest Mosque',
         'That they should ask the people of Jerusalem about his account',
-        'That signs are with Allah and he is only a clear warner',
+        'That miracles are only with Allah, and he is just a warner',
       ],
       answer: 3,
-      explanation: 'He is told to say, “The signs are only with Allah, and I am only a clear warner,” and the next verse asks whether the Book is not enough.',
+      explanation: 'He is told to say, “Miracles are only with Allah, and I am only a clear warner” (Quran 29:50), and the next verse asks whether the Book is not enough.',
     },
     {
       id: 'nj-q34',
@@ -602,7 +602,7 @@ export const nightJourney: Topic = {
         'The names of the prophets he met',
         'The number of gates in heaven',
         'Caravans he had passed on the road',
-        'The Lote Tree at the Utmost Boundary',
+        'The lote-tree of the utmost boundary',
       ],
       answer: 2,
       explanation: 'Ibn Ishaq adds the caravans, but all these reports belong to the tradition written down generations later.',

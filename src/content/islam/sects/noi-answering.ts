@@ -46,8 +46,8 @@ export const noiAnswering: Topic = {
       body: [
         'The Nation offers Islam as the black man’s own religion, free of the stain of slavery. That cannot be said truthfully, and it should be answered plainly. This is not raised to excuse anything in the last section. It is raised because the comparison has been made.',
         'Arab and other Muslim traders carried Africans across the Sahara, the Red Sea and the Indian Ocean for more than a thousand years. Numbers are rough estimates and historians differ: totals for 650 to 1900 run from about eleven million to seventeen million or more. East Africans were set to clear the salt lands of southern Iraq until they rose in the Zanj rebellion of 869 to 883. Saudi Arabia abolished slavery only in 1962.',
-        'This goes back to the sources. The Quran permits men to own slaves and to have intercourse with the women they own, “those their right hands possess” (Quran 23:5-6; 4:24; 33:50). Muhammad himself owned slaves, bought them and gave them in payment. When a slave came to him and pledged allegiance, and the owner came to claim him, Muhammad “bought him for two black slaves” (Sahih Muslim 1602). He had a black slave who kept his door (Sahih al-Bukhari 7263) and another, Anjasha, who drove his camels (Sahih al-Bukhari 6161). When a dying man who had no other property freed his six slaves, Muhammad cast lots, “set two free and kept four in slavery” (Sahih Muslim 1668), because a man may will away only a third of his estate. After the defeat of the Banu Qurayza he “distributed their women, children and property among the Muslims” (Sahih al-Bukhari 4028).',
-        'Be fair as well. The Quran counts the freeing of a slave as a righteous act (Quran 90:12-13). Muhammad said, “Your slaves are your brothers” and told owners to feed and clothe them as themselves (Sahih al-Bukhari 30). Bilal, an African slave freed by Abu Bakr, is honored by all Muslims (Sahih al-Bukhari 3754). But kindness inside slavery is not its end, and no verse or sound hadith forbids it. The fair comparison is between the founders. Muhammad owned people. Jesus owned no one. He took “the form of a servant” and died on a cross (Philippians 2:6-8), and he announced his mission as “liberty to the captives” (Luke 4:18).',
+        'This goes back to the sources. The Quran permits men to own slaves and to have intercourse with the women they own, “those whom their right hands possess” (Quran 23:5-6; 4:24; 33:50), its usual phrase for slaves. Muhammad himself owned slaves, bought them and gave them in payment. Once a slave pledged allegiance to him, and Muhammad did not know he was a slave. When the owner came to claim him, Muhammad bought the man and paid with two black slaves (Sahih Muslim 1602). He had a black slave who watched his door (Sahih al-Bukhari 7263) and another, Anjasha, who drove the camels on a journey (Sahih al-Bukhari 6161). A dying man who owned nothing else freed his six slaves. Muhammad spoke harshly of him, drew lots, freed two of the six and kept the other four as slaves (Sahih Muslim 1668). Muslim jurists explain that a dying man may give away only a third of his estate. After the Banu Qurayza fought him, he had their men killed and shared out the women, children and goods among the Muslims, except for some who came over to him, were given safety and became Muslims (Sahih al-Bukhari 4028).',
+        'Be fair as well. The Quran counts the freeing of a slave as a righteous act (Quran 90:12-13). Muhammad told owners that their slaves were their brothers, to be given the same food and clothing as themselves and not to be overworked (Sahih al-Bukhari 30). Bilal, an African slave freed by Abu Bakr, is honored by all Muslims (Sahih al-Bukhari 3754). But kindness inside slavery is not its end, and no verse or sound hadith forbids it. The fair comparison is between the founders. Muhammad owned people. Jesus owned no one. He took “the form of a servant” and died on a cross (Philippians 2:6-8), and he announced his mission as “liberty to the captives” (Luke 4:18).',
       ],
       references: ['Quran 23:5-6', 'Quran 4:24', 'Quran 33:50', 'Sahih Muslim 1602', 'Sahih al-Bukhari 7263', 'Sahih al-Bukhari 6161', 'Sahih Muslim 1668', 'Sahih al-Bukhari 4028', 'Quran 90:12-13', 'Sahih al-Bukhari 30', 'Sahih al-Bukhari 3754', 'Philippians 2:6-8', 'Luke 4:18'],
     },
@@ -179,12 +179,12 @@ export const noiAnswering: Topic = {
         {
           reply: 'Even if Christ is different from the Christians, Islam never did this to us. In Islam there is no color line. Malcolm saw that in Mecca.',
           answer:
-            'Malcolm did find brotherhood among the pilgrims, and I don’t doubt him. But Arab and Muslim traders took Africans across the Sahara, the Red Sea and the Indian Ocean for more than a thousand years, perhaps eleven to seventeen million people between 650 and 1900 on historians’ rough estimates. East African slaves worked the salt lands of Iraq until they rose in the Zanj rebellion of 869, and Saudi Arabia abolished slavery only in 1962. It goes back to the founder: the hadith record that Muhammad bought a slave by giving “two black slaves” for him (Sahih Muslim 1602).',
+            'Malcolm did find brotherhood among the pilgrims, and I don’t doubt him. But Arab and Muslim traders took Africans across the Sahara, the Red Sea and the Indian Ocean for more than a thousand years, perhaps eleven to seventeen million people between 650 and 1900 on historians’ rough estimates. East African slaves worked the salt lands of Iraq until they rose in the Zanj rebellion of 869, and Saudi Arabia abolished slavery only in 1962. It goes back to the founder: the hadith record that Muhammad bought one slave from his owner and paid with two others, both black (Sahih Muslim 1602).',
           followUps: [
             {
               reply: 'The Prophet freed slaves. Bilal, a black man, gave the first call to prayer. Islam teaches that your slaves are your brothers.',
               answer:
-                'All of that is true and to Islam’s credit: freeing a slave is praised (Sahih al-Bukhari 2517), and Bilal was freed by Abu Bakr and honored (Sahih al-Bukhari 3754). But kindness inside slavery is not the end of slavery. The Quran goes on permitting men to own slaves and to sleep with the women they own (Quran 23:5-6; 4:24). Muhammad kept slaves himself, among them a black slave at his door (Sahih al-Bukhari 7263), and when a dying man freed his six slaves he “set two free and kept four in slavery” (Sahih Muslim 1668), since only a third of an estate may be willed away. No verse forbids the institution, and it lasted in Muslim lands into the twentieth century.',
+                'All of that is true and to Islam’s credit: the Quran praises freeing a slave (Quran 90:12-13), Muhammad promised that whoever frees a Muslim slave will be saved from Hell (Sahih al-Bukhari 2517), and Bilal was freed by Abu Bakr and honored (Sahih al-Bukhari 3754). But kindness inside slavery is not the end of slavery. The Quran goes on permitting men to own slaves and to sleep with the women they own (Quran 23:5-6; 4:24). Muhammad kept slaves himself, among them a black slave at his door (Sahih al-Bukhari 7263), and when a dying man freed all six of his slaves, Muhammad let only two of them go free (Sahih Muslim 1668). Jurists explain this by the limit of a third on deathbed gifts, but four people whom their owner had freed remained slaves. No verse forbids the institution, and it lasted in Muslim lands into the twentieth century.',
               followUps: [
                 {
                   reply: 'You are in no position to throw stones. Your Bible allowed slaves too, and your people ran the Middle Passage.',
@@ -194,7 +194,7 @@ export const noiAnswering: Topic = {
                     {
                       reply: 'The Old Testament told Israel to buy slaves from the nations and keep them for life. That is your God speaking, not a slave-master.',
                       answer:
-                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation, under a law that also punished kidnapping with death and forbade returning a runaway (Deuteronomy 23:15-16), which would have outlawed both the Atlantic trade and the fugitive slave laws. Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those your right hands possess.”',
+                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation, under a law that also punished kidnapping with death and forbade returning a runaway (Deuteronomy 23:15-16), which would have outlawed both the Atlantic trade and the fugitive slave laws. Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those whom your right hands possess” (Quran 4:24), meaning slaves and captives.',
                     },
                   ],
                 },
@@ -503,7 +503,7 @@ export const noiAnswering: Topic = {
         'That he bought a slave by giving two black slaves for him',
       ],
       answer: 3,
-      explanation: 'The owner came to claim the man, and Muhammad “bought him for two black slaves” (Sahih Muslim 1602).',
+      explanation: 'The man had pledged allegiance to Muhammad. When his owner came for him, Muhammad bought him and paid with two black slaves (Sahih Muslim 1602).',
     },
     {
       id: 'noa-q11',
@@ -515,7 +515,7 @@ export const noiAnswering: Topic = {
         'To move the subject away from what was done by Christians',
       ],
       answer: 0,
-      explanation: 'Neither community is clean. Muhammad bought and kept slaves (Sahih Muslim 1602). Jesus owned no one and took “the form of a servant” (Philippians 2:6-8).',
+      explanation: 'Neither community is clean. Muhammad bought a slave (Sahih Muslim 1602) and had slaves of his own (Sahih al-Bukhari 7263). Jesus owned no one and took “the form of a servant” (Philippians 2:6-8).',
     },
     {
       id: 'noa-q12',
@@ -896,10 +896,10 @@ export const noiAnswering: Topic = {
         'He confirmed the will and set all six of them free',
         'He set three free and gave three to the man’s heirs',
         'He refused the will, since the man had unpaid debts',
-        'He cast lots, set two free and kept four in slavery',
+        'He drew lots, freed two and left four as slaves',
       ],
       answer: 3,
-      explanation: 'Muhammad cast lots, “set two free and kept four in slavery” (Sahih Muslim 1668), because a man may will away only a third of his estate.',
+      explanation: 'He also spoke harshly of the man (Sahih Muslim 1668). The report gives no reason, but Muslim jurists explain that a dying man may give away only a third of his estate.',
     },
     {
       id: 'noa-q44',

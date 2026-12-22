@@ -19,9 +19,9 @@ export const scientificMiracles: Topic = {
       heading: 'Embryology (Quran 23:14)',
       keyLine: 'The Quran’s account of the embryo reflects ideas common in ancient medicine, with bones formed first and then clothed with flesh.',
       body: [
-        '“We made the sperm-drop into a clinging clot, and We made the clot into a lump [of flesh], and We made [from] the lump, bones, and We covered the bones with flesh” (Quran 23:14).',
+        '“Then fashioned We the drop a clot, then fashioned We the clot a little lump, then fashioned We the little lump bones, then clothed the bones with flesh” (Quran 23:14). In plain words: a drop becomes a clot, the clot a little lump, and the lump bones.',
         'The sequence says bones form first and are then clothed with flesh. In reality, muscle and skeletal tissue develop together, and the cartilage models of bones are formed alongside the surrounding tissues. The description reflects ideas common in ancient medicine rather than modern embryology.',
-        'Quran 86:6-7 says man is created from a fluid “emerging from between the backbone and the ribs” — not where reproductive fluid originates.',
+        'Quran 86:6-7 says man is created from a gushing fluid. Pickthall says it comes “from between the loins and ribs,” and ClearQuran “from between the backbone and the breastbones.” The first Arabic word, sulb, can mean the backbone or the loins. The second, tara’ib, means the breastbones or ribs. Semen is made in the testicles and in glands low in the pelvis. “Loins” is the looser reading and makes the mistake less plain, so do not press this verse hard. But on neither reading is it exact science.',
       ],
       references: ['Quran 23:12-14', 'Quran 86:6-7'],
     },
@@ -29,8 +29,8 @@ export const scientificMiracles: Topic = {
       heading: 'Where does the sun go?',
       keyLine: 'The Quran speaks of reaching the place where the sun sets, and a hadith has the sun going beneath the Throne.',
       body: [
-        'Dhul-Qarnayn traveled until “he reached the setting of the sun, he found it [as if] setting in a spring of dark mud” (Quran 18:86). Muslims respond that this is from his perspective — but the verse says he reached the setting place of the sun.',
-        'The hadith settle how Muhammad understood the sun’s movement: asking Abu Dharr at sunset where the sun goes, he said, “It goes till it prostrates itself underneath the Throne and takes the permission to rise again” (Sahih al-Bukhari 3199).',
+        'Dhul-Qarnayn traveled until, “when he reached the setting-place of the sun, he found it setting in a muddy spring” (Quran 18:86). Muslims respond that this is from his perspective — but the verse says he reached the setting place of the sun. In fairness, the Arabic word there, maghrib, is also the ordinary word for the west, so do not rest your case on this verse.',
+        'The hadith settle how Muhammad understood the sun’s movement: after asking Abu Dharr at sunset where the sun goes, he said that it travels until it prostrates beneath the Throne, asks permission and is given it. One day, he added, permission will be refused, and it will be told to go back and will rise in the west (Sahih al-Bukhari 3199).',
       ],
       references: ['Quran 18:86', 'Sahih al-Bukhari 3199'],
     },
@@ -38,8 +38,8 @@ export const scientificMiracles: Topic = {
       heading: 'Other hadith on the natural world',
       keyLine: 'A Muslim who says science proves the Quran must accept the same scrutiny of the science in Islam’s authoritative sources.',
       body: [
-        '“If a house fly falls in the drink of anyone of you, he should dip it… for one of its wings has a disease and the other has the cure” (Sahih al-Bukhari 3320).',
-        'Adam was created sixty cubits tall, and people have been decreasing in stature ever since (Sahih al-Bukhari 3326). Human remains from the ancient world show no such giant ancestors.',
+        'If a fly lands in your drink, Muhammad said, push it under and then take it out, because one wing carries disease and the other healing (Sahih al-Bukhari 3320).',
+        'Adam was created sixty cubits tall, and humankind has kept shrinking down to our own time (Sahih al-Bukhari 3326). Human remains from the ancient world show no such giant ancestors.',
         'The point is not that the Bible is a science textbook — it isn’t. The point is that a Muslim who argues that the Quran proves itself by science must accept the same scrutiny of the scientific statements in Islam’s authoritative sources.',
       ],
       references: ['Sahih al-Bukhari 3320', 'Sahih al-Bukhari 3326'],
@@ -57,11 +57,11 @@ export const scientificMiracles: Topic = {
     {
       id: 'sm-1',
       followUps: [
-        { reply: 'The Quran also says the universe is expanding.', answer: 'Quran 51:47 says Allah built the heaven and is its expander. Older translations take the same word to mean that Allah made it vast, classical commentators took it that way or as a statement of his power, and they did not read it as an expanding universe. A prediction that is recognized only after the discovery is not a prediction.',
+        { reply: 'The Quran also says the universe is expanding.', answer: 'It depends on the translation. ClearQuran has “We are expanding it” (Quran 51:47), but Pickthall, in 1930, has “We it is Who make the vast extent (thereof)” (Quran 51:47). The Arabic word can mean making something wide or having ample power. Classical commentators took it in one of those ways, and they did not read it as a universe that keeps growing. A prediction that is recognized only after the discovery is not a prediction.',
           followUps: [
             {
               reply: 'The Arabic word is an active participle: “We are expanding it,” a continuing action. Nobody in the seventh century imagined that the heavens were growing.',
-              answer: 'The same word is used in Quran 2:236 for a wealthy man, one of ample means. So the Jalalayn commentary glosses it “We are powerful,” Ibn Kathir explains it as “We made it vast,” and Maududi, a modern commentator, gives both meanings. If we take “expander” anyway, the Bible said as much long before: God “stretches out the heavens like a curtain” (Isaiah 40:22). Isaiah was picturing a tent being pitched, not modern cosmology. The same reading fits the Quran, which goes straight on to the earth being spread out (Quran 51:48).',
+              answer: 'The same word is used in Quran 2:236 for a wealthy man, one of ample means. So the Jalalayn commentary glosses it “We are powerful,” Ibn Kathir explains it as “We made it vast,” and Maududi, a modern commentator, gives both meanings. If we take “expanding” anyway, the Bible said as much long before: God “stretches out the heavens like a curtain” (Isaiah 40:22). Isaiah was picturing a tent being pitched, not modern cosmology. The same reading fits the Quran, which goes straight on to the earth being spread out (Quran 51:48).',
               followUps: [
                 {
                   reply: 'Then explain how one book holds so many of these. The heaven was once smoke (Quran 41:11). Every living thing was made from water (Quran 21:30). No human could have known all that.',
@@ -89,7 +89,7 @@ export const scientificMiracles: Topic = {
         },
         {
           reply: 'Then take geology. The Quran calls the mountains pegs (Quran 78:7), and geologists have found that mountains have deep roots, like a peg driven into the ground.',
-          answer: 'It is true that the earth’s crust is thicker under mountain ranges. But a mountain as something fixed in the ground is a natural picture for anyone who looks at one, and the Quran says what the pegs are for: “lest it shift with you” (Quran 16:15; see 21:31; 31:10). The mountains are there to hold the earth still. Geology says the opposite. Mountain ranges are pushed up where plates of the crust collide, and those are the regions with the most earthquakes. The detail that sounds modern is attached to a purpose that is mistaken.',
+          answer: 'It is true that the earth’s crust is thicker under mountain ranges. But a mountain as something fixed in the ground is a natural picture for anyone who looks at one, and the Quran says what the pegs are for (Arabic awtad; Pickthall has “bulwarks”): “that it quake not with you” (Quran 16:15; see 21:31; 31:10). The mountains are there to hold the earth still. Geology says the opposite. Mountain ranges are pushed up where plates of the crust collide, and those are the regions with the most earthquakes. The detail that sounds modern is attached to a purpose that is mistaken.',
         },
       ],
       objection: 'Quran 21:30 describes the Big Bang: the heavens and earth were joined and then separated.',
@@ -105,15 +105,15 @@ export const scientificMiracles: Topic = {
           followUps: [
             {
               reply: 'Classical scholars said the same long before modern science. The Jalalayn commentary says the setting in a spring is as it appeared to the eye, and Ibn Kathir calls the idea of reaching the place where the sun sets impossible.',
-              answer: 'They did, and I grant it. Educated Muslims of the fourteenth and fifteenth centuries knew the sun was far larger than the earth, which is why I rest the case on what Muhammad said and not on the verse. A report graded sound in its chain has him ask Abu Dharr at sunset where the sun sets, and answer, “It sets in a spring of warm water” (Sunan Abi Dawud 4002). In the two Sahih collections he says it travels until it prostrates under the Throne and asks leave to rise again (Sahih al-Bukhari 3199; Sahih Muslim 159). The later commentators had better astronomy than the hadith they were explaining.',
+              answer: 'They did, and I grant it. Educated Muslims of the fourteenth and fifteenth centuries knew the sun was far larger than the earth, which is why I rest the case on what Muhammad said and not on the verse. A report graded sound in its chain has him ask Abu Dharr at sunset where the sun sets, and answer that it goes down into a hot spring (Sunan Abi Dawud 4002). In the two Sahih collections he says it travels until it prostrates under the Throne, where it asks permission (Sahih al-Bukhari 3199) or waits to be sent back (Sahih Muslim 159). The later commentators had better astronomy than the hadith they were explaining.',
               followUps: [
                 {
                   reply: 'The prostration of the sun belongs to the unseen. Everything prostrates to Allah in its own way. The hadith does not say the sun stops or leaves the sky.',
-                  answer: 'The hadith answers a question about where the sun goes at sunset. It says the sun glides on until it reaches its resting place under the Throne, falls prostrate, and stays there until it is told, “Rise up and go to the place whence you came” (Sahih Muslim 159). One day it will be told to rise from the west. That is a journey with a halt and a fresh start, once a day. On a globe the sun is always setting somewhere, so there is no moment when this could happen. The picture only works if the sun travels over a fixed earth.',
+                  answer: 'The hadith answers a question about where the sun goes at sunset. It says the sun runs on to its stopping place beneath the Throne, falls down in prostration, and stays like that until it is ordered to get up and return the way it came, so that in the morning it rises from its usual place (Sahih Muslim 159). One day it will be told to rise from the west. That is a journey with a halt and a fresh start, once a day. On a globe the sun is always setting somewhere, so there is no moment when this could happen. The picture only works if the sun travels over a fixed earth.',
                   followUps: [
                     {
                       reply: 'The Quran itself says the sun and the moon each swim in an orbit (Quran 21:33; 36:40). That is modern astronomy.',
-                      answer: 'Read what is paired there: night and day, sun and moon, each swimming in its course, and the sun not allowed to catch up with the moon (Quran 36:40). The sun is treated like the moon, as a body that circles over us, and it has a stopping point (Quran 36:38). That is how the sky looks, and how the ancient astronomers described it. Nothing in these verses says the earth moves. And Muhammad himself explained Quran 36:38 by the sun’s prostration under the Throne (Sahih al-Bukhari 3199).',
+                      answer: 'Read what is paired there: night and day, sun and moon, each swimming in its course, and the sun not allowed to catch up with the moon (Quran 36:40). The sun is treated like the moon, as a body that circles over us, and it runs on to “a resting-place” (Quran 36:38; ClearQuran has “its destination”). That is how the sky looks, and how the ancient astronomers described it. Nothing in these verses says the earth moves. And Muhammad himself explained Quran 36:38 by the sun’s prostration under the Throne (Sahih al-Bukhari 3199).',
                     },
                   ],
                 },
@@ -124,7 +124,7 @@ export const scientificMiracles: Topic = {
       ],
       objection: 'Quran 18:86 is only describing what Dhul-Qarnayn saw.',
       response:
-        'That’s a possible reading of the verse, and the translation adds “[as if].” But Muhammad’s own explanation of the sun in Sahih al-Bukhari 3199 — that it travels to prostrate beneath the Throne each night — shows how he understood the sun’s movement. The sources together reflect an ancient view of the cosmos.',
+        'That’s a possible reading of the verse, since it tells us how he “found” the sun. But Muhammad’s own explanation in Sahih al-Bukhari 3199, given at sunset, is that the sun goes to prostrate beneath the Throne. That shows how he understood the sun’s movement. The sources together reflect an ancient view of the cosmos.',
       keyPoints: ['Acknowledge the perspective reading.', 'Sahih al-Bukhari 3199 reveals the worldview.', 'Consistent with ancient cosmology.'],
       references: ['Quran 18:86', 'Sahih al-Bukhari 3199'],
     },
@@ -162,13 +162,13 @@ export const scientificMiracles: Topic = {
       id: 'sm-q1',
       question: 'According to Sahih al-Bukhari 3199, where does the sun go at sunset?',
       options: [
-        'It sets in a spring of warm water',
+        'It goes down into a hot spring',
         'It prostrates itself beneath the Throne',
         'It passes around the far side of the earth',
         'It rests in the western sea until dawn',
       ],
       answer: 1,
-      explanation: 'It prostrates beneath the Throne and asks permission to rise.',
+      explanation: 'It prostrates beneath the Throne and asks permission, which is given until the day it is refused.',
     },
     {
       id: 'sm-q2',
@@ -192,7 +192,7 @@ export const scientificMiracles: Topic = {
         'Sixty cubits',
       ],
       answer: 3,
-      explanation: 'And people have been decreasing in stature since.',
+      explanation: 'The hadith adds that humankind has kept shrinking down to our own time.',
     },
     {
       id: 'sm-q4',
@@ -244,7 +244,7 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q8',
-      question: 'How does the classical Jalalayn commentary explain the last words of Quran 51:47, often translated “We are its expander”?',
+      question: 'How does the classical Jalalayn commentary explain the last words of Quran 51:47, which Pickthall translates “We it is Who make the vast extent (thereof)”?',
       options: [
         '“We set lamps in it”',
         '“We are still expanding it”',
@@ -259,8 +259,8 @@ export const scientificMiracles: Topic = {
       question: 'According to Sunan Abi Dawud 4002, what did Muhammad tell Abu Dharr about the setting sun?',
       options: [
         'That it never really sets, but only seems to',
-        'That it sets in a spring of warm water',
-        'That it sets in a spring of dark mud',
+        'That it goes down into a hot spring',
+        'That it halts above a muddy lake',
         'That the earth turns away from it',
       ],
       answer: 1,
@@ -307,7 +307,7 @@ export const scientificMiracles: Topic = {
       question: 'What does Sahih al-Bukhari 3320 say to do if a fly falls into your drink?',
       options: [
         'Pour the whole drink away, since the fly has made it unclean',
-        'Dip it in, as one wing has a disease and the other the cure',
+        'Dip it in, as one wing carries disease and the other healing',
         'Remove the fly at once and then drink as normal',
         'Boil the drink first, so the disease is destroyed',
       ],
@@ -333,10 +333,10 @@ export const scientificMiracles: Topic = {
         'From deep within the heart and the blood',
         'From the brain, down through the spine',
         'From the liver and the lower belly',
-        'From between the backbone and the ribs',
+        'From between the loins and the ribs',
       ],
       answer: 3,
-      explanation: 'That is not where reproductive fluid is produced.',
+      explanation: 'Pickthall has “the loins and ribs,” ClearQuran “the backbone and the breastbones.” Neither is an exact account of where semen is made.',
     },
     {
       id: 'sm-q16',
@@ -355,7 +355,7 @@ export const scientificMiracles: Topic = {
       question: 'In Sahih al-Bukhari 3199, which Quran verse does Muhammad explain by the sun’s prostration under the Throne?',
       options: ['Quran 21:30', 'Quran 51:47', 'Quran 36:38', 'Quran 23:14'],
       answer: 2,
-      explanation: 'Quran 36:38 says the sun runs toward its stopping point. Muhammad took that as a place it goes to each night.',
+      explanation: 'Quran 36:38 says the sun runs on to a resting place. Asked about at sunset, Muhammad explained it by the sun’s prostration under the Throne.',
     },
     {
       id: 'sm-q18',
@@ -395,15 +395,15 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q21',
-      question: 'In Quran 23:14, what is the clinging clot made into?',
+      question: 'In Quran 23:14, what is the clot made into?',
       options: [
         'Bones',
-        'A sperm-drop',
-        'A lump of flesh',
+        'A drop of seed',
+        'A little lump',
         'A fully formed child',
       ],
       answer: 2,
-      explanation: 'The verse runs: sperm-drop, clinging clot, lump of flesh, bones, and then the bones covered with flesh.',
+      explanation: 'The verse runs: a drop, a clot, a little lump, bones, and then the bones clothed with flesh.',
     },
     {
       id: 'sm-q22',
@@ -436,10 +436,10 @@ export const scientificMiracles: Topic = {
         'On the far side of the earth',
         'Beneath the Throne of Allah',
         'Behind a great mountain',
-        'In a spring of dark mud',
+        'In a muddy spring',
       ],
       answer: 3,
-      explanation: 'Quran 18:86 says he found it [as if] setting in a spring of dark mud. It is Sahih al-Bukhari 3199 that has the sun going to prostrate beneath the Throne.',
+      explanation: 'Quran 18:86 says he “found it setting in a muddy spring.” It is Sahih al-Bukhari 3199 that has the sun going to prostrate beneath the Throne.',
     },
     {
       id: 'sm-q25',
@@ -463,7 +463,7 @@ export const scientificMiracles: Topic = {
         'Maududi',
       ],
       answer: 1,
-      explanation: 'He asked Abu Dharr at sunset where the sun goes, and said it goes to prostrate itself underneath the Throne.',
+      explanation: 'He asked Abu Dharr at sunset where the sun goes, and said that it goes to prostrate beneath the Throne.',
     },
     {
       id: 'sm-q27',
@@ -523,7 +523,7 @@ export const scientificMiracles: Topic = {
         'It fell once, at the flood',
       ],
       answer: 0,
-      explanation: 'Adam was created sixty cubits tall, and people have been decreasing in stature ever since (Sahih al-Bukhari 3326).',
+      explanation: 'Adam was created sixty cubits tall, and humankind has kept shrinking since then (Sahih al-Bukhari 3326).',
     },
     {
       id: 'sm-q32',
@@ -587,7 +587,7 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q37',
-      question: 'Where else is the word behind “expander” in Quran 51:47 used, according to the lesson?',
+      question: 'Where else is the word behind “expanding” in Quran 51:47 used, according to the lesson?',
       options: [
         'In Quran 41:11, of the heaven as smoke',
         'In Quran 21:30, of heaven and earth once joined',
@@ -700,10 +700,10 @@ export const scientificMiracles: Topic = {
         'Insist the verse can only mean a literal muddy spring',
         'Acknowledge that the perspective reading is possible',
         'Say that no Muslim scholar ever read it that way',
-        'Say that the words “[as if]” are in the Arabic text',
+        'Say that the Arabic itself adds “as it seemed to him”',
       ],
       answer: 1,
-      explanation: 'That is a possible reading, and the translation adds “[as if].” The stronger point is Muhammad’s own explanation in Sahih al-Bukhari 3199.',
+      explanation: 'That is a possible reading, since the verse tells us how he “found” the sun. The stronger point is Muhammad’s own explanation in Sahih al-Bukhari 3199.',
     },
     {
       id: 'sm-q47',

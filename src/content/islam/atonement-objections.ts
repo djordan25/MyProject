@@ -10,7 +10,7 @@ export const atonementObjections: Topic = {
       heading: 'The Muslim objection',
       keyLine: 'Muslims argue that it would be unjust for Jesus to die for others’ sins, and that God can simply forgive the repentant.',
       body: [
-        '“No bearer of burdens will bear the burden of another” (Quran 6:164; 53:38). Muslims argue that it would be unjust for Jesus to die for others’ sins, and that God can simply forgive the repentant.',
+        '“No laden one shall bear another’s load” (Quran 53:38; see 6:164). In plain words, no one carries another person’s sins. Muslims argue that it would be unjust for Jesus to die for others’ sins, and that God can simply forgive the repentant.',
         'Muslims sometimes cite the prophet Ezekiel: “A son will not bear the iniquity of his father” (Ezekiel 18:20).',
       ],
       references: ['Quran 6:164', 'Quran 53:38', 'Ezekiel 18:20'],
@@ -30,7 +30,7 @@ export const atonementObjections: Topic = {
       heading: 'A sacrifice in the Quran',
       keyLine: 'The Quran itself contains the idea of a life ransomed by a sacrifice, though Muslims keep the yearly sacrifice as a commemoration.',
       body: [
-        'The Quran tells of Abraham preparing to sacrifice his son, and then says: “We ransomed him with a great sacrifice” (Quran 37:107). Muslims commemorate this every year at Eid al-Adha.',
+        'The Quran tells of Abraham preparing to sacrifice his son, and then says: “We redeemed him with a great sacrifice” (Quran 37:107). The Arabic verb means to ransom or redeem. Muslims commemorate this every year at Eid al-Adha.',
         'So the Quran itself contains the idea of a life ransomed by a substitute sacrifice, though Muslims keep the yearly sacrifice as a commemoration and not as atonement for sin. Ask: what made it a “great” sacrifice? Muslim commentators answer that it was a ram sent from Paradise. Genesis 22 tells the same story, and there Abraham says, “God Himself will provide the lamb” (Genesis 22:8). Christ is that Lamb.',
       ],
       references: ['Quran 37:101-107', 'Genesis 22:1-14', 'John 1:29'],
@@ -57,8 +57,8 @@ export const atonementObjections: Topic = {
           ],
         },
         {
-          reply: 'The Quran gives the same rule as Ezekiel: “no bearer of burdens will bear the burden of another” (Quran 6:164). God’s justice does not change from one prophet to the next.',
-          answer: 'Then look at what Islam’s own sources do with that rule. The Quran says that those who mislead others will bear their own burdens and “some of the burdens of those whom they misguide” (Quran 16:25), though commentators add that the misled still carry their own in full. And Muhammad said that on the Day of Resurrection Allah will deliver to every Muslim a Jew or a Christian and say, “That is your rescue from Hell-Fire” (Sahih Muslim 2767). So in Islam too, one person can be handed over where another would have stood. In that hadith the one handed over is unwilling. In the gospel the substitute is the sinless Son, who offers himself.',
+          reply: 'The Quran gives the same rule as Ezekiel: nobody carries another person’s load of sin (Quran 6:164). God’s justice does not change from one prophet to the next.',
+          answer: 'Then look at what Islam’s own sources do with that rule. The Quran says that those who mislead others will carry their own loads and “some of the loads of those they misguided” (Quran 16:25), though commentators add that the misled still carry their own in full. And Muhammad said that on the Day of Resurrection Allah will hand each Muslim a Jew or a Christian and tell him that this one is his ransom from the Fire (Sahih Muslim 2767). The Arabic word, fakak, means a release or ransom. So in Islam too, one person can be handed over where another would have stood. In that hadith the one handed over is unwilling. In the gospel the substitute is the sinless Son, who offers himself.',
           followUps: [
             {
               reply: 'Scholars have explained that hadith. Al-Nawawi says everyone has a place prepared in Paradise and a place in Hell, and the disbeliever takes the Muslim’s place in Hell because of his own disbelief. Nobody carries another’s sin.',
@@ -112,7 +112,7 @@ export const atonementObjections: Topic = {
           followUps: [
             {
               reply: 'You are reading a sacrifice into a verse about clothing. The Quran is clear: Adam received words from his Lord, and Allah accepted his repentance (Quran 2:37). Nothing more was needed.',
-              answer: 'Genesis 3:21 does not spell it out, and I will not lean on it. Look at what both books do say. In the Quran Adam was forgiven, and in both books he was still sent out of the garden, and he still died (Genesis 3:19, 23-24; Quran 2:36-38). If repentance wiped the slate clean, why was he not put back? Muslims answer that he was always meant for the earth. Yet in a hadith Moses says to Adam, “You are our father who disappointed us and turned us out of Paradise” (Sahih al-Bukhari 6614). Adam replies that it had been decreed for him, and Muhammad says Adam won the argument, but no one in the hadith denies the loss. So Islam’s sources also know that Adam’s sin left a loss which his repentance did not undo, and that the loss fell on his children. The gospel says how it is undone (Romans 5:18-19).',
+              answer: 'Genesis 3:21 does not spell it out, and I will not lean on it. Look at what both books do say. In the Quran Adam was forgiven, and in both books he was still sent out of the garden, and he still died (Genesis 3:19, 23-24; Quran 2:36-38). If repentance wiped the slate clean, why was he not put back? Muslims answer that he was always meant for the earth. Yet in a hadith Moses tells Adam that he, our father, let us down and cost us Paradise (Sahih al-Bukhari 6614). Adam replies that it had been decreed for him before he was created, and Muhammad says Adam won the argument, but no one in the hadith denies the loss. So Islam’s sources also know that Adam’s sin left a loss which his repentance did not undo, and that the loss fell on his children. The gospel says how it is undone (Romans 5:18-19).',
               followUps: [
                 {
                   reply: 'Islam has no original sin. Every child is born pure, on the natural faith (Sahih al-Bukhari 1385). Punishing babies for Adam’s sin would be unjust.',
@@ -155,7 +155,7 @@ export const atonementObjections: Topic = {
                   answer: 'Scripture says the Father raised him (Galatians 1:1), that he was made alive in the Spirit (1 Peter 3:18), and that he raised himself: “I have authority to lay it down and authority to take it up again” (John 10:18). That is one God acting, Father, Son and Spirit. His body lay dead in the tomb, but the Son did not stop existing or lose his power. He had said beforehand, “Destroy this temple, and in three days I will raise it up again” (John 2:19).',
                   followUps: [
                     {
-                      reply: 'Allah is “the Ever-Living who does not die” (Quran 25:58). A god who can be killed by his creatures is weak.',
+                      reply: 'The Quran calls Allah the Living One who never dies (Quran 25:58). A god who can be killed by his creatures is weak.',
                       answer: 'The Bible says the same of God’s own nature: “He alone is immortal” (1 Timothy 6:16). That is exactly why the Son took flesh, “so that by His death He might destroy him who holds the power of death” (Hebrews 2:14). He was not overpowered. He said no one could take his life from him (John 10:18), and he rose. A God who could not enter death and defeat it for us would be the weaker one. Paul calls the message of the cross “the power of God” (1 Corinthians 1:18).',
                     },
                   ],
@@ -225,13 +225,13 @@ export const atonementObjections: Topic = {
       id: 'ao-q5',
       question: 'Which statement from Quran 6:164 do Muslims use against the atonement?',
       options: [
-        'We ransomed him with a great sacrifice',
+        'Abraham’s son was ransomed by a great sacrifice',
         'Adam received words from his Lord, and was forgiven',
-        'No bearer of burdens will bear the burden of another',
+        'No one who carries a load of sin will carry another’s',
         'Those who mislead will bear some of the burdens of the misled',
       ],
       answer: 2,
-      explanation: 'Also Quran 53:38. Yet Quran 16:25 speaks of some bearing part of the burdens of those they misled, without the misled being relieved of their own.',
+      explanation: 'Also Quran 53:38. Yet Quran 16:25 speaks of some bearing part of the load of those they misled, though commentators add that the misled still carry their own in full.',
     },
     {
       id: 'ao-q6',
@@ -334,12 +334,12 @@ export const atonementObjections: Topic = {
       question: 'What does Sahih Muslim 2767 say will happen for every Muslim on the Day of Resurrection?',
       options: [
         'He will be given a ram from Paradise as his ransom from the Fire',
-        'He will bear some of the burdens of those whom he misguided',
-        'Allah will deliver to him a Jew or a Christian as his rescue from Hell-Fire',
+        'He will carry part of the load of everyone he led astray',
+        'Allah will hand him a Jew or a Christian as his ransom from the Fire',
         'His repentance will be weighed and his place in Hell taken away',
       ],
       answer: 2,
-      explanation: 'Al-Nawawi explains that the disbeliever takes that place in Hell because of his own disbelief. Still, the hadith itself uses the language of release or ransom.',
+      explanation: 'Al-Nawawi explains that the disbeliever takes that place in Hell because of his own disbelief. Still, the hadith itself uses the language of release or ransom (Arabic fakak).',
     },
     {
       id: 'ao-q15',
@@ -370,7 +370,7 @@ export const atonementObjections: Topic = {
       question: 'In Sahih al-Bukhari 6614, what does Moses say to Adam?',
       options: [
         'That Adam’s repentance had restored his children to Paradise',
-        'That Adam had disappointed them and turned them out of Paradise',
+        'That Adam had let his children down and cost them Paradise',
         'That Adam’s sin had brought guilt on every one of his children at birth',
         'That Adam was right, since his sin had been decreed for him',
       ],
@@ -379,7 +379,7 @@ export const atonementObjections: Topic = {
     },
     {
       id: 'ao-q18',
-      question: 'Besides Quran 6:164, which verse do Muslims cite for “No bearer of burdens will bear the burden of another”?',
+      question: 'Besides Quran 6:164, which verse do Muslims cite for the rule that no one carries another’s load of sin?',
       options: [
         'Quran 53:38',
         'Quran 37:107',
@@ -387,7 +387,7 @@ export const atonementObjections: Topic = {
         'Quran 25:58',
       ],
       answer: 0,
-      explanation: 'The lesson gives both references for those words: Quran 6:164 and 53:38.',
+      explanation: 'The lesson gives both references for that rule: Quran 6:164 and 53:38.',
     },
     {
       id: 'ao-q19',
@@ -599,11 +599,11 @@ export const atonementObjections: Topic = {
       options: [
         'They will bear only their own burdens',
         'They carry all the burdens of the misled',
-        'They bear some burdens of those they misguide',
+        'They bear part of the load of those they mislead',
         'They will be forgiven if those they misled repent',
       ],
       answer: 2,
-      explanation: 'They bear their own burdens and “some of the burdens of those whom they misguide,” though commentators add that the misled still carry their own in full.',
+      explanation: 'They carry their own loads and “some of the loads of those they misguided,” though commentators add that the misled still carry their own in full.',
     },
     {
       id: 'ao-q37',
@@ -783,7 +783,7 @@ export const atonementObjections: Topic = {
         'Sahih al-Bukhari 3431',
       ],
       answer: 3,
-      explanation: 'Sahih al-Bukhari 3431. The lesson also cites “Adam sinned, so his offspring sinned” (Jami at-Tirmidhi 3076).',
+      explanation: 'Sahih al-Bukhari 3431. The lesson also cites a hadith that ties the sin of Adam’s children to his own (Jami at-Tirmidhi 3076).',
     },
     {
       id: 'ao-q52',
@@ -847,7 +847,7 @@ export const atonementObjections: Topic = {
     },
     {
       id: 'ao-q57',
-      question: 'A Muslim says Allah is “the Ever-Living who does not die,” and a God who can be killed is weak. How does the lesson answer?',
+      question: 'A Muslim says Allah is the Living One who never dies, and a God who can be killed is weak. How does the lesson answer?',
       options: [
         'God’s nature is mortal, unlike the God of the Quran',
         'God alone is immortal, so the Son took flesh to defeat death',

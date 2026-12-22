@@ -47,7 +47,7 @@ export const quranManuscripts: Topic = {
       body: [
         'Most Qurans printed today follow one reading, called Hafs from ‘Asim. It had already spread widely under the Ottomans, and an edition printed in Cairo in 1924 gave it the standard printed form now used almost everywhere. The editors of that edition worked from the traditional literature on the readings, not from the oldest manuscripts.',
         'Other readings are still in use, above all Warsh from Nafi‘ in North and West Africa. Muslim scholars accept ten readings as valid, each handed down in two transmissions. Seven were selected in the tenth century by the scholar Ibn Mujahid, about three hundred years after Muhammad, and three more, already taught for centuries, were given the same standing through the work of Ibn al-Jazari (d. 1429).',
-        'The readings differ in vowels, in letters and sometimes in meaning. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, and Warsh reads maliki, “king.” English translations often blur the difference. In Quran 2:125, Hafs has a command to take the station of Abraham as a place of prayer, and Warsh has a statement that people took it. In Quran 3:146, Hafs says many devout men “fought” alongside a prophet, and Warsh reads “was killed,” of the prophet or of the men with him.',
+        'The readings differ in vowels, in letters and sometimes in meaning. In Quran 1:4, Hafs reads maaliki, “owner” or “master” of the Day of Judgment, and Warsh reads maliki, “king.” English translations usually give only one: Pickthall has “Owner” and ClearQuran “Master,” both following Hafs. In Quran 2:125, Hafs has a command to pray where Abraham stood, and Warsh has a statement that people did so. In Quran 3:146, Hafs says many devout men “fought” alongside a prophet, and Warsh reads “was killed,” of the prophet or of the men with him.',
         'Muslims hold that every accepted reading was revealed. Grant that for the sake of argument: it still means there is not one Quran text but several, and that the printed form in most people’s hands was fixed in the twentieth century.',
       ],
       references: ['Quran 1:4', 'Quran 2:125', 'Quran 3:146', 'Sahih al-Bukhari 4992'],
@@ -130,7 +130,7 @@ export const quranManuscripts: Topic = {
           followUps: [
             {
               reply: 'Both meanings are true. Some prophets fought and some were killed. The readings complete each other, and that is part of the richness of the Quran.',
-              answer: 'Both may be true as history. But a verse with one fixed wording says one of them, and the claim I am testing is that the wording is fixed. Other pairs are harder to call two sides of one truth. In Quran 21:4 the Hafs reading has “said,” a report of the Prophet’s words, where the Warsh text printed in Medina has “Say,” a command to him. In Quran 2:184 Hafs speaks of feeding “a poor person” and Warsh of poor people, in the plural, in a verse that lays down a legal duty.',
+              answer: 'Both may be true as history. But a verse with one fixed wording says one of them, and the claim I am testing is that the wording is fixed. Other pairs are harder to call two sides of one truth. In Quran 21:4 the Hafs reading has “He said,” a report of the Prophet’s words, where the Warsh text printed in Medina has “Say,” a command to him. In Quran 2:184 Hafs speaks of feeding “a man in need” and Warsh of poor people, in the plural, in a verse that lays down a legal duty.',
               followUps: [
                 {
                   reply: 'Your Bibles differ far more. The King James Version has verses that modern versions leave out.',
@@ -303,7 +303,7 @@ export const quranManuscripts: Topic = {
         '“King” against “judge”',
       ],
       answer: 0,
-      explanation: 'Hafs reads maaliki and Warsh reads maliki. English translations often blur the difference.',
+      explanation: 'Hafs reads maaliki and Warsh reads maliki. English translations usually give only one of the two.',
     },
     {
       id: 'mq-q14',
@@ -331,15 +331,15 @@ export const quranManuscripts: Topic = {
     },
     {
       id: 'mq-q16',
-      question: 'How do the Hafs and Warsh readings differ in Quran 2:125, about the station of Abraham?',
+      question: 'How do the Hafs and Warsh readings differ in Quran 2:125, about the place where Abraham stood?',
       options: [
         'A command to take it as a place of prayer, against a command to leave it',
-        'A singular “poor person” in one, against plural poor people in the other',
+        'A singular “man in need” in one, against plural poor people in the other',
         'A command to take it as a place of prayer, against a statement that people took it',
         'A statement that the House is in Mecca, against a statement that it is in Jerusalem',
       ],
       answer: 2,
-      explanation: 'Hafs has a command to take the station of Abraham as a place of prayer, and Warsh has a statement that people took it.',
+      explanation: 'Hafs has a command to pray where Abraham stood, and Warsh has a statement that people did so.',
     },
     {
       id: 'mq-q17',
@@ -801,13 +801,13 @@ export const quranManuscripts: Topic = {
       id: 'mq-q55',
       question: 'How do Hafs and Warsh differ in Quran 2:184?',
       options: [
-        'Hafs has poor people, plural; Warsh has “a poor person”',
-        'Hafs has “a poor person”; Warsh has poor people, plural',
-        'Hafs has “said”; Warsh has the command “Say”',
+        'Hafs has poor people, plural; Warsh has “a man in need”',
+        'Hafs has “a man in need”; Warsh has poor people, plural',
+        'Hafs has “He said”; Warsh has the command “Say”',
         'Hafs has “fasting”; Warsh has “prayer”',
       ],
       answer: 1,
-      explanation: 'Hafs speaks of feeding “a poor person” and Warsh of poor people, in a verse that lays down a legal duty. The “said” and “Say” difference is in Quran 21:4.',
+      explanation: 'Hafs speaks of feeding “a man in need” and Warsh of poor people, in a verse that lays down a legal duty. The “He said” and “Say” difference is in Quran 21:4.',
     },
     {
       id: 'mq-q56',

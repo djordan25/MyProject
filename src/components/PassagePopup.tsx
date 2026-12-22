@@ -17,6 +17,19 @@ export const useOpenPassage = () => useContext(PopupContext);
 
 const SOURCE_SITE = { quran: 'quran.com', bukhari: 'sunnah.com', muslim: 'sunnah.com', hadith: 'sunnah.com', bible: 'BibleGateway' } as const;
 
+function Verses({ verses }: { verses: [string, string][] }) {
+  return (
+    <p>
+      {verses.map(([n, text]) => (
+        <span key={n}>
+          {verses.length > 1 && <sup className="vnum">{n.split(':')[1]}</sup>}
+          {text}{' '}
+        </span>
+      ))}
+    </p>
+  );
+}
+
 export function PassageProvider({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState<OpenState | null>(null);
   const current = useRef<OpenState | null>(null);
@@ -113,23 +126,24 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
         <div className="passage-body">
           {passage === undefined && <p className="muted">Loading…</p>}
           {passage === null && <p className="muted">Passage text isn’t available offline for this reference.</p>}
-          {passage?.t && <p>{passage.t}</p>}
-          {passage?.v && (
-            <p>
-              {passage.v.map(([n, text]) => (
-                <span key={n}>
-                  {passage.v!.length > 1 && <sup className="vnum">{n.split(':')[1]}</sup>}
-                  {text}{' '}
-                </span>
-              ))}
-            </p>
+          {passage?.s && <p>{passage.s}</p>}
+          {passage?.v && <Verses verses={passage.v} />}
+          {passage?.c && (
+            <div className="passage-alt">
+              <h3>In modern English</h3>
+              <Verses verses={passage.c} />
+              <p className="passage-credit">
+                Translation by Talal Itani,{' '}
+                <a href="https://www.clearquran.com" target="_blank" rel="noopener noreferrer">ClearQuran.com</a>
+              </p>
+            </div>
           )}
           {passage?.note && <p className="passage-note">{passage.note}</p>}
         </div>
         {parsed && (
           <div className="passage-foot">
             <a className="passage-link" href={parsed.url} target="_blank" rel="noopener noreferrer">
-              Read in context on {SOURCE_SITE[parsed.kind]} ↗
+              {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} ↗
             </a>
             {parsed.kind === 'bible' && passage?.v && (
               <button type="button" className="listen-btn" aria-pressed={saved} onClick={() => progress.toggleVerse(ref)}>

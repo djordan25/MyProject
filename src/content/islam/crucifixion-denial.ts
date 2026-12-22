@@ -10,7 +10,8 @@ export const crucifixionDenial: Topic = {
       heading: 'What the Quran claims',
       keyLine: 'The Quran’s only explicit denial of the crucifixion is a single verse recited roughly 600 years after the event.',
       body: [
-        '“They did not kill him, nor did they crucify him; but [another] was made to resemble him to them… Rather, Allah raised him to Himself” (Quran 4:157-158).',
+        '“They slew him not nor crucified, but it appeared so unto them… But Allah took him up unto Himself” (Quran 4:157-158). In plain words: they did not kill or crucify Jesus; it only seemed so to them.',
+        'The Arabic for “it appeared so unto them” (shubbiha lahum) does not say what appeared, or how. Many Muslims understand that another man was made to look like Jesus and was crucified in his place, and some translations write that into the verse. The verse itself mentions no other man.',
         'This single verse is the Quran’s only explicit statement on the matter. It was recited in Medina in the 620s — roughly 600 years after the event and hundreds of miles from Jerusalem.',
       ],
       references: ['Quran 4:157-158'],
@@ -30,10 +31,10 @@ export const crucifixionDenial: Topic = {
       heading: 'The Quran’s own problems',
       keyLine: 'If someone else was made to look like Jesus, God deceived the disciples whom the Quran itself praises as true believers.',
       body: [
-        'Divine deception: if God made someone else look like Jesus, then God deceived Jesus’ mother, his disciples and the watching crowd. That deception produced the entire Christian faith. Quran 3:54 says “Allah is the best of planners.” (The Arabic word, makr, means plotting or scheming; where God is its subject, the Quran uses it of his counter-plot against plotters.) Would a God of truth found a worldwide false religion by trickery?',
-        'The disciples: the Quran praises Jesus’ disciples as true believers whom Allah supported until “they became dominant” (Quran 61:14; 3:52-55). Yet those very disciples proclaimed the death and resurrection of Jesus (Acts 2:23-24, 32). If God supported them, he supported their message.',
-        'Quran 19:33: Jesus says “peace is on me the day I was born and the day I will die and the day I am raised alive.” Nothing in the verse hints that his death is still to come, though “raised alive” is usually taken to mean the general resurrection.',
-        'Quran 3:55 uses the word mutawaffika (“I will take you”), the verb the Quran most often uses for God taking people in death, though it also uses it of sleep (Quran 39:42).',
+        'Divine deception: if God made someone else look like Jesus, then God deceived Jesus’ mother, his disciples and the watching crowd. That deception produced the entire Christian faith. Quran 3:54 calls Allah “the best of schemers.” (ClearQuran has “the Best of planners.” The Arabic word, makr, means plotting or scheming; where God is its subject, the Quran uses it of his counter-plot against plotters.) Would a God of truth found a worldwide false religion by trickery?',
+        'The disciples: the Quran calls Jesus’ disciples Allah’s helpers and says that Allah strengthened those who believed until “they became the uppermost” (Quran 61:14; see also 3:52-55). Yet those very disciples proclaimed the death and resurrection of Jesus (Acts 2:23-24, 32). If God supported them, he supported their message.',
+        'Quran 19:33: Jesus says “Peace on me the day I was born, and the day I die, and the day I shall be raised alive.” Nothing in the verse hints that his death is still to come, though “raised alive” is usually taken to mean the general resurrection.',
+        'In Quran 3:55 Allah tells Jesus, “I am gathering thee and causing thee to ascend unto Me.” ClearQuran translates the first part “I am terminating your life.” The Arabic word is mutawaffika, from the verb the Quran most often uses for God taking people in death, though it also uses it of sleep (Quran 39:42).',
       ],
       references: ['Quran 3:54-55', 'Quran 61:14', 'Quran 19:33', 'Quran 39:42', 'Acts 2:23-24'],
     },
@@ -42,7 +43,7 @@ export const crucifixionDenial: Topic = {
       keyLine: 'The classical Muslim commentators did not agree on who was crucified in place of Jesus, and their accounts contradict one another.',
       body: [
         'The classical commentators did not agree on what happened. Al-Tabari records several accounts: that a disciple volunteered to take on Jesus’ appearance and die in his place, that a man named Sergius was made to look like him, and that, as one report says some Christians claimed, it was Judas who was made to look like Jesus and was crucified protesting that he was not the man; that report ends: God knows best which it was. Al-Tabari himself prefers two reports from Wahb ibn Munabbih, in one of which all the disciples present were made to look like Jesus. Ibn Kathir gives the account of the volunteer disciple. The short commentary of the two Jalals says the man killed was an associate of the Jews on whom God cast Jesus’ likeness.',
-        'None of these accounts names a source from the time of Jesus, and they contradict one another. The verse itself says that those who differ about it “have no knowledge of it except the following of assumption” (Quran 4:157). That describes the commentators’ position exactly.',
+        'None of these accounts names a source from the time of Jesus, and they contradict one another. The verse itself says that those who differ about it “have no knowledge thereof save pursuit of a conjecture” (Quran 4:157): they are only guessing. That is a fair description of the commentators’ own position.',
         'Use this when a Muslim says the substitution is clear. Ask: who was crucified, and how do you know?',
       ],
       references: ['Quran 4:157'],
@@ -57,8 +58,8 @@ export const crucifixionDenial: Topic = {
           answer: 'The Bible agrees that God honored Jesus by raising him, but after his death, not in place of it (Philippians 2:8-9). And the Quran itself says messengers were killed (Quran 2:87), so death is no dishonor to a messenger of God.',
           followUps: [
             {
-              reply: 'Those were lesser prophets. Jesus was one of the greatest messengers, and Allah has promised, “I will surely overcome, I and My messengers.”',
-              answer: 'Quran 2:87 uses the word “messenger” of those who were killed. And the Quran allows that even Muhammad might be killed: “if he was to die or be killed, would you turn back on your heels” (Quran 3:144). So the promise that Allah and his messengers will overcome cannot mean that a messenger never dies at the hands of his enemies. The Gospel account fits that promise better than an escape does. Jesus was killed, and God overturned the verdict by raising him (Acts 2:23-24).',
+              reply: 'Those were lesser prophets. Jesus was one of the greatest messengers, and Allah has promised that he and his messengers will win.',
+              answer: 'Quran 2:87 uses the word “messenger” of those who were killed. And the Quran allows that even Muhammad might be killed: “If he dies or gets killed, will you turn on your heels?” (Quran 3:144, ClearQuran). So the promise that Allah and his messengers will win cannot mean that a messenger never dies at the hands of his enemies. The Gospel account fits that promise better than an escape does. Jesus was killed, and God overturned the verdict by raising him (Acts 2:23-24).',
               followUps: [
                 {
                   reply: 'To die on a cross is to die under God’s curse. Your own Bible says so (Deuteronomy 21:23). How can the Messiah be cursed by God?',
@@ -66,7 +67,7 @@ export const crucifixionDenial: Topic = {
                   followUps: [
                     {
                       reply: 'No soul bears the burden of another (Quran 6:164). To punish an innocent man for the guilty is injustice, not mercy.',
-                      answer: 'It would be unjust to seize an unwilling bystander. That is not what happened. The one who bears the penalty is the Judge himself, God the Son, who says, “I lay it down of My own accord” (John 10:18). And Islam’s own sources know the idea of one taking another’s place: on the Day of Resurrection Allah will hand every Muslim a Jew or a Christian and say, “That is your rescue from Hell-Fire” (Sahih Muslim 2767). The lesson Answering: “No One Can Bear Another’s Sins” takes this further.',
+                      answer: 'It would be unjust to seize an unwilling bystander. That is not what happened. The one who bears the penalty is the Judge himself, God the Son, who says, “I lay it down of My own accord” (John 10:18). And Islam’s own sources know the idea of one taking another’s place: one hadith says that at the resurrection each Muslim will be given a Jew or a Christian and told that this person is his ransom from the Fire (Sahih Muslim 2767). The lesson Answering: “No One Can Bear Another’s Sins” takes this further.',
                     },
                   ],
                 },
@@ -76,11 +77,11 @@ export const crucifixionDenial: Topic = {
         },
         {
           reply: 'The Quran says plainly that Allah raised him to himself (Quran 4:158). He has not yet died. He will die after he returns.',
-          answer: 'The Quran has Jesus say, “peace is on me the day I was born and the day I will die and the day I am raised alive” (Quran 19:33). The same words are used of John the Baptist a few verses earlier (Quran 19:15), and nobody puts John’s death thousands of years after his birth. Allah also says to Jesus, “I will take you and raise you to Myself” (Quran 3:55), and the verb for “take” is the one used for taking souls at death (Quran 39:42). Read plainly, the Quran’s own order is death and then raising, which is what the Gospels report.',
+          answer: 'The Quran has Jesus say, “Peace on me the day I was born, and the day I die, and the day I shall be raised alive” (Quran 19:33). The same words are used of John the Baptist a few verses earlier (Quran 19:15), and nobody puts John’s death thousands of years after his birth. Allah also says to Jesus, “I am gathering thee and causing thee to ascend unto Me” (Quran 3:55), and the verb behind “gathering” is the one used for taking souls at death (Quran 39:42). ClearQuran translates it “I am terminating your life.” Read plainly, the Quran’s own order is death and then raising, which is what the Gospels report.',
           followUps: [
             {
               reply: 'That verb can also mean taking someone in sleep, or taking him whole, body and soul. Ibn Kathir explains Quran 3:55 as sleep.',
-              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death.” But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death, and the commentators move away from it because Quran 4:157 seems to require it. And if the word does mean death, your reading has to reverse the verse. It says “take” and then “raise.” You need “raise” now and “take” thousands of years later.',
+              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death.” But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death, and the commentators move away from it because Quran 4:157 seems to require it. And if the word does mean death, your reading has to reverse the verse. It puts the taking first and the raising second. You need the raising first and the taking thousands of years later.',
             },
           ],
         },
@@ -104,7 +105,7 @@ export const crucifixionDenial: Topic = {
               followUps: [
                 {
                   reply: 'That is how Quran 61:14 came true. The real believers in Jesus became dominant when Islam came.',
-                  answer: 'The verse says Allah supported those of the Children of Israel who believed in Jesus “against their enemy, and they became dominant” (Quran 61:14). On your reading those believers were wiped out, and a different people in another land prevailed six centuries later. That is not those believers being supported. Quran 3:55 also promises that those who follow Jesus will be set above the disbelievers until the Day of Resurrection, and the Tafsir al-Jalalayn counts the Christians among those followers. The followers of Jesus who can be traced in every century from the first are the ones who preach the cross.',
+                  answer: 'The verse says Allah supported those of the Children of Israel who believed in Jesus “against their foe, and they became the uppermost” (Quran 61:14). On your reading those believers were wiped out, and a different people in another land prevailed six centuries later. That is not those believers being supported. Quran 3:55 also promises that those who follow Jesus will be set above the disbelievers until the Day of Resurrection, and the Tafsir al-Jalalayn counts the Christians among those followers. The followers of Jesus who can be traced in every century from the first are the ones who preach the cross.',
                   followUps: [
                     {
                       reply: 'Those are followers of Paul, not of Jesus. Paul changed the religion.',
@@ -130,7 +131,7 @@ export const crucifixionDenial: Topic = {
       objection: 'Someone else — maybe Judas — was made to look like Jesus and crucified instead.',
       response:
         'Think about what that means. God would have deceived Mary, the apostles and everyone present, and then let the deception spread into the world’s largest religion for 600 years before correcting it. And the substitute presumably let himself be crucified without ever saying, “I’m not Jesus!” Every eyewitness source says it was Jesus. One verse written six centuries later can’t overturn that.',
-      keyPoints: ['Makes God the author of Christianity’s “error.”', 'No first-century source supports it.', 'Substitute theory appears nowhere in the Quran by name.'],
+      keyPoints: ['Makes God the author of Christianity’s “error.”', 'No first-century source supports it.', 'Quran 4:157 itself mentions no substitute.'],
       references: ['Quran 4:157', 'Quran 3:54', 'John 19:25-27', 'John 19:35'],
     },
     {
@@ -211,18 +212,18 @@ export const crucifixionDenial: Topic = {
         'Quran 61:14',
       ],
       answer: 1,
-      explanation: '“They did not kill him, nor did they crucify him; but [another] was made to resemble him to them.”',
+      explanation: '“They slew him not nor crucified, but it appeared so unto them” (Quran 4:157).',
     },
     {
       id: 'cd-q2',
       question: 'Quran 19:33 lists which sequence for Jesus?',
       options: ['Born, raised alive, then dies', 'Born, dies, raised alive', 'Born and taken up without dying', 'Born, crucified, buried'],
       answer: 1,
-      explanation: '“The day I was born and the day I will die and the day I am raised alive.”',
+      explanation: '“The day I was born, and the day I die, and the day I shall be raised alive.”',
     },
     {
       id: 'cd-q3',
-      question: 'According to Quran 61:14, what happened to Jesus’ disciples?',
+      question: 'According to Quran 61:14, what happened to those who believed in Jesus?',
       options: [
         'They turned against Jesus and joined his enemies',
         'They corrupted the Gospel that he had given them',
@@ -230,7 +231,7 @@ export const crucifixionDenial: Topic = {
         'They were scattered and never heard of again',
       ],
       answer: 2,
-      explanation: 'Yet those same disciples preached Christ crucified and risen.',
+      explanation: 'The first of them were his disciples, and they preached Christ crucified and risen.',
     },
     {
       id: 'cd-q4',
@@ -246,7 +247,7 @@ export const crucifixionDenial: Topic = {
     },
     {
       id: 'cd-q5',
-      question: 'Quran 3:55 uses the word mutawaffika (“I will take you”). How does the Quran most often use this verb?',
+      question: 'Quran 3:55 uses the word mutawaffika (“I am gathering thee”). How does the Quran most often use this verb?',
       options: [
         'For God taking people in death',
         'Only ever for taking someone in sleep',
@@ -254,7 +255,7 @@ export const crucifixionDenial: Topic = {
         'For the raising of the dead at the end',
       ],
       answer: 0,
-      explanation: 'Death is the verb’s usual sense in the Quran, though Quran 39:42 also uses it of sleep. In that usual sense, Quran 3:55 has Allah take Jesus in death and then raise him, which is the order the Gospels give.',
+      explanation: 'Death is the verb’s usual sense in the Quran, and ClearQuran translates it “I am terminating your life,” though Quran 39:42 also uses it of sleep. In that usual sense, Quran 3:55 has Allah take Jesus in death and then raise him, which is the order the Gospels give.',
     },
     {
       id: 'cd-q6',
@@ -278,7 +279,7 @@ export const crucifixionDenial: Topic = {
         '“Who was crucified, and how do you know?”',
       ],
       answer: 3,
-      explanation: 'The commentators disagree, and the verse itself says those who differ follow assumption (Quran 4:157).',
+      explanation: 'The commentators disagree, and the verse itself says that those who differ about it are only guessing (Quran 4:157).',
     },
     {
       id: 'cd-q8',
@@ -394,11 +395,11 @@ export const crucifixionDenial: Topic = {
       options: [
         'They have clear proof from the eyewitnesses who were there',
         'They have sure knowledge from the earlier Scriptures',
-        'They have no knowledge of it except the following of assumption',
+        'They have no real knowledge of it and are only guessing',
         'They are the followers set above the disbelievers',
       ],
       answer: 2,
-      explanation: 'That describes the commentators’ own position, with their contradictory accounts of who was crucified.',
+      explanation: 'They “have no knowledge thereof save pursuit of a conjecture” (Quran 4:157). That fits the commentators’ own contradictory accounts of who was crucified.',
     },
     {
       id: 'cd-q18',
@@ -446,7 +447,7 @@ export const crucifixionDenial: Topic = {
         'He went down to Egypt and lived there',
       ],
       answer: 0,
-      explanation: 'The verse says, “Rather, Allah raised him to Himself.”',
+      explanation: 'The verse says, “But Allah took him up unto Himself.”',
     },
     {
       id: 'cd-q22',

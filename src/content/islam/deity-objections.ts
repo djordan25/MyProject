@@ -22,7 +22,7 @@ export const deityObjections: Topic = {
       body: [
         'This demands a specific wording. But Jesus claimed deity in ways his Jewish audience understood immediately — they tried to stone him for blasphemy (John 8:58-59; 10:30-33) and condemned him to death for it (Mark 14:61-64).',
         'He accepted worship (Matthew 14:33; John 20:28), said all should honor the Son just as they honor the Father (John 5:23), and claimed authority to forgive sins and judge the world (Mark 2:5-10; Matthew 25:31-32).',
-        'Don’t claim that God never speaks this way: Allah does say, “Indeed, I am Allah. There is no deity except Me, so worship Me” (Quran 20:14). Instead, show that Jesus speaks as God speaks. In Isaiah the LORD says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). The risen Jesus says, “I am the First and the Last” (Revelation 1:17), and all heaven worships him together with the Father (Revelation 5:13-14).',
+        'Don’t claim that God never speaks this way: Allah does say, “I am Allah. There is no god but I. So serve Me” (Quran 20:14), and the Arabic verb there also means worship. Instead, show that Jesus speaks as God speaks. In Isaiah the LORD says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). The risen Jesus says, “I am the First and the Last” (Revelation 1:17), and all heaven worships him together with the Father (Revelation 5:13-14).',
         'The demand for one exact sentence also proves too much. The Quran nowhere says “pray five times a day,” yet Muslims rightly hold it from their sources as a whole. Meaning, not a formula, is the test.',
       ],
       references: ['John 8:58-59', 'John 10:30-33', 'Mark 14:61-64', 'John 5:23', 'Matthew 25:31-32', 'Quran 20:14', 'Isaiah 44:6', 'Revelation 1:17', 'Revelation 5:13-14'],
@@ -149,7 +149,7 @@ export const deityObjections: Topic = {
       ],
       objection: '“God is not a man” (Numbers 23:19).',
       response:
-        'Read the whole verse: “God is not a man, that He should lie, or a son of man, that He should change His mind” (Numbers 23:19). It says God isn’t like sinful humans who lie. It doesn’t say God cannot take on a human nature. The incarnation is God the Son adding humanity to himself without ceasing to be God (John 1:14; Colossians 2:9). Even in Islam’s sources God draws near to creation: Allah calls to Moses at the fire and from the tree (Quran 27:8-9; 28:30), and “comes every night down on the nearest Heaven to us” (Sahih al-Bukhari 1145). If God can do that without ceasing to be God, the incarnation is not impossible.',
+        'Read the whole verse: “God is not a man, that He should lie, or a son of man, that He should change His mind” (Numbers 23:19). It says God isn’t like sinful humans who lie. It doesn’t say God cannot take on a human nature. The incarnation is God the Son adding humanity to himself without ceasing to be God (John 1:14; Colossians 2:9). Even in Islam’s sources God draws near to creation: Allah calls to Moses at the fire and from the tree (Quran 27:8-9; 28:30), and a hadith says that he comes down every night to the lowest heaven (Sahih al-Bukhari 1145). If God can do that without ceasing to be God, the incarnation is not impossible.',
       keyPoints: ['Context: God doesn’t lie like humans.', 'Not a statement about the incarnation.', 'Colossians 2:9 — fullness of deity bodily.'],
       references: ['Numbers 23:19', 'John 1:14', 'Colossians 2:9', 'Quran 27:8-9', 'Quran 28:30', 'Sahih al-Bukhari 1145'],
     },
@@ -187,12 +187,12 @@ export const deityObjections: Topic = {
           answer: 'During his ministry Jesus praised a Gentile centurion’s faith and said many would come from east and west into the kingdom (Matthew 8:10-11). He said he had other sheep, not of this fold, whom he must bring in (John 10:16). The mission to the nations was his plan from the start.',
           followUps: [
             {
-              reply: 'Jesus told the Twelve, “Do not go onto the road of the Gentiles” (Matthew 10:5), and the Quran calls him a messenger to the Children of Israel (Quran 3:49). Matthew 28:19 contradicts that, so it was added.',
+              reply: 'Jesus told the Twelve, “Do not go onto the road of the Gentiles” (Matthew 10:5), and the Quran says he was sent to the Children of Israel (Quran 3:49). Matthew 28:19 contradicts that, so it was added.',
               answer: 'Both commands are in the same Gospel, and the difference is the time. The first was a short training mission before the cross. Even in that speech he says they will stand before governors and kings “as witnesses to them and to the Gentiles” (Matthew 10:18). The wider mission had always been promised. God told Abraham that all the families of the earth would be blessed through him (Genesis 12:3), and said to his Servant, “I will also make You a light for the nations, to bring My salvation to the ends of the earth” (Isaiah 49:6). After the resurrection the time had come.',
               followUps: [
                 {
                   reply: 'He called the Gentile woman a dog (Matthew 15:26). That is not a man with a mission to the nations. Muhammad is the one who was sent to all mankind (Quran 34:28).',
-                  answer: 'He tested her with a saying about children and the dogs under the family table, and she answered it with faith. He then told her, “your faith is great!”, and healed her daughter (Matthew 15:28). A prophet for Jews only would not have praised a Gentile centurion above everyone in Israel (Matthew 8:10), or stayed with Samaritans who went on to call him “the Savior of the world” (John 4:42). And the Quran itself says that Mary and her son were made “a sign for the worlds” (Quran 21:91), not a sign for Israel alone.',
+                  answer: 'He tested her with a saying about children and the dogs under the family table, and she answered it with faith. He then told her, “your faith is great!”, and healed her daughter (Matthew 15:28). A prophet for Jews only would not have praised a Gentile centurion above everyone in Israel (Matthew 8:10), or stayed with Samaritans who went on to call him “the Savior of the world” (John 4:42). And the Quran itself says that Mary and her son were made “a sign to the world” (Quran 21:91), not to Israel alone.',
                 },
               ],
             },
@@ -337,8 +337,8 @@ export const deityObjections: Topic = {
               answer: 'If Muslim meant no more than someone who submits to God, every believer in the Bible would be one, and the word would tell us nothing. But Islam asks for more: to confess Muhammad as God’s messenger, to deny that God has a Son, and to deny the cross. The one Jesus submitted to he called Father, and what the Father willed for him was his death: “Shall I not drink the cup the Father has given Me?” (John 18:11). The content of his submission is what Islam rejects.',
               followUps: [
                 {
-                  reply: 'The Quran says his disciples declared, “we are Muslims” (Quran 3:52). They knew what they were.',
-                  answer: 'That is the Quran’s report, six hundred years later. We have what the disciples and their companions wrote themselves, and they confess Jesus as Lord and God, crucified and risen (John 20:28; Acts 2:36). The Quran also says God supported the disciples until they became dominant (Quran 61:14). The only followers of Jesus who ever prevailed are the ones who preached the cross. If the first disciples were Muslims in your sense, they vanished without trace, and commentators such as Ibn Kathir have to place the promised victory six centuries later, with Muhammad.',
+                  reply: 'The Quran says his disciples declared themselves muslimun, people who submit to God (Quran 3:52). That is our word, Muslims. They knew what they were.',
+                  answer: 'If the word means people who submit to God, I would say it of them too. But that is the Quran’s report, six hundred years later. We have what the disciples and their companions wrote themselves, and they confess Jesus as Lord and God, crucified and risen (John 20:28; Acts 2:36). The Quran also says God supported the disciples until they became dominant (Quran 61:14). The only followers of Jesus who ever prevailed are the ones who preached the cross. If the first disciples were Muslims in your sense, they vanished without trace, and commentators such as Ibn Kathir have to place the promised victory six centuries later, with Muhammad.',
                 },
               ],
             },
@@ -347,7 +347,7 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus prayed like a Muslim: he fell on his face before God (Matthew 26:39). He was a Muslim.',
       response:
-        'Falling face down before God runs through the Hebrew Scriptures, long before Islam: Abraham, Moses and Joshua all did it (Genesis 17:3; Numbers 16:22; Joshua 5:14). A posture does not make someone a Muslim. Listen instead to what Jesus prayed. He called God “My Father,” which Islam rejects, saying God “neither begets nor is born” (Quran 112:3). And he prayed about the cup he was about to drink, his death on the cross, which Islam says never happened (Quran 4:157).',
+        'Falling face down before God runs through the Hebrew Scriptures, long before Islam: Abraham, Moses and Joshua all did it (Genesis 17:3; Numbers 16:22; Joshua 5:14). A posture does not make someone a Muslim. Listen instead to what Jesus prayed. He called God “My Father,” which Islam rejects, saying, “He begetteth not nor was begotten” (Quran 112:3). In plain words, God has no child and no parent. And he prayed about the cup he was about to drink, his death on the cross, which Islam says never happened (Quran 4:157).',
       keyPoints: ['Falling face down before God is in the Hebrew Scriptures, centuries before Islam.', 'Jesus prayed to God as “My Father.”', 'His prayer was about the death Islam denies.'],
       references: ['Matthew 26:39', 'Genesis 17:3', 'Numbers 16:22', 'Joshua 5:14', 'Quran 112:3', 'Quran 4:157'],
     },
@@ -838,9 +838,9 @@ export const deityObjections: Topic = {
       question: 'To show that the incarnation is not impossible, which example does the lesson draw from Islam’s own sources?',
       options: [
         'Allah calling to Moses at the fire and from the tree',
-        'The Quran calling Mary and her son a sign for the worlds',
-        'Allah saying, “I am Allah … so worship Me”',
-        'The disciples saying, “we are Muslims”',
+        'The Quran calling Mary and her son a sign to the world',
+        'Allah saying, “I am Allah … So serve Me”',
+        'The disciples saying that they submit to God',
       ],
       answer: 0,
       explanation: 'Allah calls to Moses at the fire and from the tree (Quran 27:8-9; 28:30). If God can draw near without ceasing to be God, the incarnation is not impossible.',
@@ -959,11 +959,11 @@ export const deityObjections: Topic = {
       options: [
         'A sign for Israel alone',
         'A warning to the Jews',
-        'A sign for the worlds',
+        'A sign to the world',
         'A sign for the prophets',
       ],
       answer: 2,
-      explanation: 'The Quran itself says Mary and her son were made “a sign for the worlds” (Quran 21:91), not for Israel alone.',
+      explanation: 'The Quran itself says Mary and her son were made “a sign to the world” (Quran 21:91), not to Israel alone.',
     },
     {
       id: 'do-q53',
@@ -1135,7 +1135,7 @@ export const deityObjections: Topic = {
     },
     {
       id: 'do-q67',
-      question: 'What does the lesson point out about the Quran’s report that Jesus’ disciples said, “we are Muslims” (Quran 3:52)?',
+      question: 'What does the lesson point out about the Quran’s report that Jesus’ disciples declared themselves muslimun, people who submit (Quran 3:52)?',
       options: [
         'It also appears in the Gospel of John',
         'It was written by the disciples themselves',

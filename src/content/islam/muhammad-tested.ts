@@ -27,9 +27,9 @@ export const muhammadTested: Topic = {
       heading: 'Muhammad’s own doubts about the source',
       keyLine: 'In Bukhari’s account of the first revelation, Muhammad’s assurance came from his wife and her cousin.',
       body: [
-        'After the first revelation in the cave of Hira, Muhammad returned home trembling, saying “Cover me!” and telling Khadija, “I fear that something may happen to me.” It was Khadija who reassured him, and her Christian cousin Waraqa who told him it was the angel sent to Moses (Sahih al-Bukhari 3).',
+        'After the first revelation in the cave of Hira, Muhammad returned home trembling, saying “Cover me!” and telling Khadija that he was afraid for himself. It was Khadija who reassured him, and her Christian cousin Waraqa who told him that this was the Namus sent to Moses, a word Muslims understand as the angel Gabriel (Sahih al-Bukhari 3).',
         'Fear at a divine encounter is not itself the problem: Isaiah and Daniel trembled too (Isaiah 6:5; Daniel 10:8-9). The difference is where the assurance came from. In Scripture the messenger himself gives the reassurance: “Do not be afraid” (Luke 1:11-13; Luke 1:28-30). In Bukhari’s account of that first night, Muhammad’s assurance came from his wife and her cousin.',
-        'Bukhari also records that when the revelations paused, Muhammad became so sad that “he intended several times to throw himself from the tops of high mountains” (Sahih al-Bukhari 6982); each time, the report says, Gabriel appeared and told him he was truly Allah’s Messenger. Muslim scholars point out that this part of the report comes from the narrator al-Zuhri without a full chain. The earliest surviving biography, by Ibn Ishaq as preserved by al-Tabari, reports a similar impulse straight after the first revelation, stopped by a voice from heaven telling him he was God’s messenger and that the speaker was Gabriel.',
+        'Bukhari also records that when the revelations paused, Muhammad became so sad that “he intended several times to throw himself” from a mountain top (Sahih al-Bukhari 6982); each time, the report says, Gabriel appeared and told him he was truly Allah’s Messenger. Muslim scholars point out that this part of the report comes from the narrator al-Zuhri without a full chain. The earliest surviving biography, by Ibn Ishaq as preserved by al-Tabari, reports a similar impulse straight after the first revelation, stopped by a voice from heaven telling him he was God’s messenger and that the speaker was Gabriel.',
       ],
       references: ['Sahih al-Bukhari 3', 'Sahih al-Bukhari 6982', 'Isaiah 6:5', 'Daniel 10:8-9', 'Luke 1:11-13', 'Luke 1:28-30'],
     },
@@ -38,8 +38,8 @@ export const muhammadTested: Topic = {
       keyLine: 'Present the story of the “Satanic verses” as what early Muslim sources report, not as an agreed fact.',
       body: [
         'Early Muslim historians, among them Ibn Ishaq (as preserved by al-Tabari) and Ibn Sa‘d, report that Muhammad once recited words honoring three goddesses of Mecca as exalted beings whose intercession could be hoped for, and that the pagans of Mecca then bowed down together with the Muslims. Afterward, they say, he was told that Satan had put the words on his tongue, and the words were withdrawn.',
-        'Bukhari confirms the bowing without giving the reason: when Muhammad finished reciting Surat an-Najm, “all the Muslims and pagans” prostrated with him (Sahih al-Bukhari 4862). At that point the Quran now names the three goddesses and dismisses them (Quran 53:19-23). Another verse says that whenever a messenger recited, Satan threw something into it, which Allah then abolished (Quran 22:52).',
-        'Be accurate about its standing. Muslims today almost universally reject the story, and their scholars call it poorly attested; yet Shahab Ahmed has shown that in Islam’s first two centuries it was almost universally accepted. The commentators themselves divide: the Tafsir al-Jalalayn tells the story as the explanation of Quran 22:52, while Ibn Kathir says that many commentators mention it but that its reports all have incomplete chains and none of them is sound. Present it as what early Muslim sources report, not as an agreed fact, and ask what else explains Quran 22:52 and the pagans bowing.',
+        'Bukhari confirms the bowing without giving the reason: when Muhammad bowed down at Surat an-Najm, the Muslims and the idolaters bowed down with him, and so, the report says, did jinn and humankind (Sahih al-Bukhari 4862). At that point the Quran now names the three goddesses and dismisses them (Quran 53:19-23). Another verse says that Satan interfered with every messenger and prophet before Muhammad when he “recited,” as Pickthall translates it, or “had a desire,” as ClearQuran does, and that Allah then abolished what Satan had put in (Quran 22:52). The Arabic verb, tamanna, is read both ways.',
+        'Be accurate about its standing. Muslims today almost universally reject the story, and their scholars call it poorly attested; yet Shahab Ahmed has shown that in Islam’s first two centuries it was almost universally accepted. The commentators themselves divide: the Tafsir al-Jalalayn tells the story as the explanation of Quran 22:52, while Ibn Kathir says that many commentators mention it but that its reports all have incomplete chains and none of them is sound. Present it as what early Muslim sources report, not as an agreed fact, and ask what else explains Quran 22:52 and the pagans bowing. A Muslim may fairly answer that, on the second reading, the verse is about a prophet’s hopes and not about his recitation.',
         'The Bible’s test is direct: a prophet who speaks in God’s name what God did not command, or who speaks in the name of other gods, is condemned (Deuteronomy 18:20).',
       ],
       references: ['Sahih al-Bukhari 4862', 'Quran 53:19-23', 'Quran 22:52', 'Deuteronomy 18:20'],
@@ -48,7 +48,7 @@ export const muhammadTested: Topic = {
       heading: 'Under a spell',
       keyLine: 'A hadith in Sahih al-Bukhari reports that magic was worked on Muhammad so that he imagined doing a thing he had not done.',
       body: [
-        'Sahih al-Bukhari 5763 reports that a man named Labid bin al-A’sam worked magic on Muhammad, so that he “started imagining that he had done a thing that he had not really done.”',
+        'Sahih al-Bukhari 5763 reports that a man named Labid bin al-A’sam worked magic on Muhammad, so that it seemed to him that he had done a thing when he had not done it.',
         'If a prophet could be under a spell that affected his perception, how can his followers be sure which of his words came from God? Jesus, by contrast, had complete authority over evil spirits (Mark 1:27; Luke 11:20).',
       ],
       references: ['Sahih al-Bukhari 5763', 'Mark 1:27', 'Luke 11:20'],
@@ -57,8 +57,8 @@ export const muhammadTested: Topic = {
       heading: 'The aorta test',
       keyLine: 'The Quran’s aorta test and Muhammad’s words in his final illness use different Arabic words, so put the link as a question, not a proof.',
       body: [
-        'The Quran sets its own test: “If Muhammad had made up about Us some [false] sayings, We would have seized him by the right hand; then We would have cut from him the aorta” (Quran 69:44-46).',
-        'In his final illness, Muhammad said: “O Aisha! I still feel the pain caused by the food I ate at Khaibar, and at this time, I feel as if my aorta is being cut from that poison” (Sahih al-Bukhari 4428).',
+        'The Quran sets its own test. If Muhammad had invented sayings and put them in God’s mouth, God would have “taken him by the right hand and then severed his life-artery” (Quran 69:44-46). The Arabic word is al-watin, and many translations have “aorta.”',
+        'In his final illness, Muhammad told Aisha that the food he had eaten at Khaibar still hurt him, and he said, “I feel as if my aorta is being cut from that poison” (Sahih al-Bukhari 4428).',
         'Be exact when you use this. The Arabic words differ: the Quran has al-watin and the hadith has abhar. Both name the great vessel of the heart, and some Muslim translators render both as “aorta,” but a Muslim who knows Arabic will point out the difference. Put it as a question, not a proof: of all the ways to describe his death, why did Muhammad choose this one?',
         'The question to ask: by the Quran’s own stated criterion, what does Muhammad’s description of his death suggest?',
       ],
@@ -66,10 +66,10 @@ export const muhammadTested: Topic = {
     },
     {
       heading: 'A prophet who needed forgiveness — and lacked assurance',
-      keyLine: 'The Quran tells Muhammad to ask forgiveness for his sin, and he said he did not know what Allah would do with him.',
+      keyLine: 'The Quran tells Muhammad to ask forgiveness for his sin, and it has him say that he does not know what will be done with him.',
       body: [
-        'The Quran tells Muhammad to “ask forgiveness for your sin” (Quran 47:19; 40:55; see 48:2). He said he sought Allah’s forgiveness more than seventy times a day (Sahih al-Bukhari 6307).',
-        'He also said, “nor do I know what will be done with me or with you” (Quran 46:9), and at the death of a companion: “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger” (Sahih al-Bukhari 1243). Muslims reply that Quran 48:2 later promised Muhammad forgiveness. Even so, that promise was to him alone; the ordinary Muslim is left with the scales (see Salvation: Scales or Grace?).',
+        'The Quran tells Muhammad to “ask forgiveness for your sin” (Quran 47:19; 40:55; see 48:2). He said he sought Allah’s forgiveness over seventy times in a day (Sahih al-Bukhari 6307).',
+        'He also said, “nor know I what will be done with me or with you” (Quran 46:9). At the death of a companion he said that even he, Allah’s Messenger, did not know what would be done with him (Sahih al-Bukhari 1243). Bukhari notes that other narrators have “with him,” meaning the dead man, but the Quran verse is about Muhammad himself. Muslims reply that Quran 48:2 later promised Muhammad forgiveness. That promise was made to him. A few verses later the believers are promised Gardens and the removal of their evil deeds (Quran 48:5), but as a group. No ordinary Muslim is told that he himself is among them, and he is left with the scales (see Salvation: Scales or Grace?).',
         'Jesus, by contrast, challenged his enemies, “Which of you can prove Me guilty of sin?” (John 8:46), and spoke with certainty about where he was going (John 14:2-3). Even the hadith say only Mary and her son were untouched by Satan at birth (Sahih al-Bukhari 3431).',
       ],
       references: ['Quran 47:19', 'Quran 48:2', 'Quran 46:9', 'Sahih al-Bukhari 6307', 'Sahih al-Bukhari 1243', 'Sahih al-Bukhari 3431', 'John 8:46', 'Hebrews 4:15'],
@@ -78,8 +78,8 @@ export const muhammadTested: Topic = {
       heading: 'Revelations that served the messenger',
       keyLine: 'The Quran grants Muhammad marriage privileges for him alone, and Aisha remarked that his Lord hastened to fulfill his wishes.',
       body: [
-        'Quran 33:37 records that Muhammad married Zaynab, the former wife of his adopted son Zayd (the verse gives the reason: so that believers may marry the former wives of their adopted sons), and Quran 33:50 grants Muhammad marriage privileges “only for you, excluding the [other] believers.”',
-        'When Quran 33:51 came, giving Muhammad freedom regarding his wives’ turns, Aisha said: “I feel that your Lord hastens in fulfilling your wishes and desires” (Sahih al-Bukhari 4788).',
+        'Quran 33:37 records that Muhammad married Zaynab, the former wife of his adopted son Zayd (the verse gives the reason: so that believers may marry the former wives of their adopted sons), and Quran 33:50 grants Muhammad marriage privileges “for thee only, not for the (rest of) believers.”',
+        'When Quran 33:51 came, giving Muhammad freedom regarding his wives’ turns, Aisha, who had been jealous of the women who offered themselves to him, said, “I feel that your Lord hastens in fulfilling your wishes” (Sahih al-Bukhari 4788).',
         'Sahih al-Bukhari 5133 states that Muhammad married Aisha when she was six and consummated the marriage when she was nine. This is not an insult; it is what Islam’s most trusted hadith collection records. It matters because Muslims hold Muhammad as the perfect moral example for all time. Is this an example for all time?',
         'Contrast Jesus, who “did not come to be served, but to serve, and to give His life as a ransom for many” (Mark 10:45).',
       ],
@@ -96,11 +96,11 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'After Constantine it did. Then came the Crusades, the Inquisition and the colonial empires. Christians have shed far more blood than Muslims.',
-              answer: 'Christians have done great evil in Christ’s name, and I will not excuse it. But test each faith by its founder. The Crusaders had to disobey Jesus, who said, “love your enemies” (Matthew 5:44) and told Peter to put his sword away (Matthew 26:52). The armies that left Arabia after Muhammad’s death were following his example and his words: “I have been ordered (by Allah) to fight against the people until they testify that none has the right to be worshipped but Allah” (Sahih al-Bukhari 25).',
+              answer: 'Christians have done great evil in Christ’s name, and I will not excuse it. But test each faith by its founder. The Crusaders had to disobey Jesus, who said, “love your enemies” (Matthew 5:44) and told Peter to put his sword away (Matthew 26:52). The armies that left Arabia after Muhammad’s death were following his example and his words: he said he had been ordered to fight people until they confessed Islam, prayed and gave the zakat (Sahih al-Bukhari 25).',
               followUps: [
                 {
                   reply: 'Those wars were defensive. The Quran says there is no compulsion in religion, and Quran 9:29 was revealed about the Byzantines, who were preparing to attack.',
-                  answer: 'Read the reason the verse itself gives. It commands fighting those “who do not believe in Allah or in the Last Day” and do not adopt the religion of truth, until they pay the jizya (Quran 9:29). The ground is their unbelief. No attack is mentioned. Muhammad’s standing orders to his commanders were the same: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad: Prophet or Warlord? covers this.',
+                  answer: 'Read the reason the verse itself gives. It commands fighting those People of the Scripture who “believe not in Allah nor the Last Day” and “follow not the Religion of Truth,” until they pay the tribute, the jizya (Quran 9:29). The ground is their unbelief. No attack is mentioned. Muhammad’s standing orders to his commanders were the same: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad: Prophet or Warlord? covers this.',
                 },
               ],
             },
@@ -112,7 +112,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'That argument is false. The Quran’s word is al-watin and the hadith’s word is abhar. They are different words. And he died years after Khaybar, as a martyr.',
-              answer: 'The words are different, and I will not hide that. But both name the great vessel of the heart. The Tafsir al-Jalalayn explains the Quran’s word as the aorta of the heart, which brings death if it is severed, and some Muslim translators put “aorta” in both places. The gap of about four years is real too. Yet it is Muhammad who makes the link, saying in his final illness that he feels his aorta being cut “from that poison” (Sahih al-Bukhari 4428). I put it as a question, not a proof. Of all the ways to describe dying, why this one?',
+              answer: 'The words are different, and I will not hide that. But both name the great vessel of the heart. The Tafsir al-Jalalayn explains the Quran’s word as the great vessel of the heart, which brings death if it is severed, and some Muslim translators put “aorta” in both places. The gap of about four years is real too. Yet it is Muhammad who makes the link, saying in his final illness that he feels his aorta being cut “from that poison” (Sahih al-Bukhari 4428). I put it as a question, not a proof. Of all the ways to describe dying, why this one?',
             },
           ],
         },
@@ -142,7 +142,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'She had reached puberty, and that was the mark of adulthood everywhere at that time. Nobody objected, not even his enemies.',
-              answer: 'I grant that it did not shock seventh-century Arabia. But the hadith do not say she had reached puberty. The note printed with the dolls report says the opposite: dolls were allowed her because she was “a little girl, not yet reached the age of puberty” (Sahih al-Bukhari 6130). And the Quran makes this a matter of law, not only of history. It sets a waiting period after divorce for wives “who have not menstruated” (Quran 65:4), which the Tafsir al-Jalalayn explains as those who are too young.',
+              answer: 'I grant that it did not shock seventh-century Arabia. But the hadith do not say she had reached puberty. A note in the printed English translation of the dolls report (Sahih al-Bukhari 6130), citing the commentary Fath al-Bari, says the opposite: dolls were allowed her because she was a young girl who had not reached puberty. And the Quran makes this a matter of law, not only of history. It sets a waiting period after divorce for wives “who have not menstruated” (Quran 65:4), which the Tafsir al-Jalalayn explains as those who are too young.',
               followUps: [
                 {
                   reply: 'You are judging the seventh century by the standards of the twenty-first. Until quite recently the age of consent in Christian countries was ten or twelve.',
@@ -168,7 +168,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'The Arabic word there does not mean sin as you understand it. It means a shortcoming, or it refers to the sins of his people. The Prophet asked forgiveness out of humility.',
-              answer: 'The word is dhanb, one of the Quran’s ordinary words for sin. It is the word used when Allah seized Pharaoh’s people “for their sins” (Quran 3:11). And Quran 47:19 keeps Muhammad’s sin apart from other people’s: he is to ask forgiveness for his own sin and also for the believing men and women. His prayers say the same: “O Allah! Wash away my sins with the water of snow and hail” (Sahih al-Bukhari 6368). Humility is good, but a humble man does not confess sins he does not have.',
+              answer: 'The word is dhanb, one of the Quran’s ordinary words for sin. It is the word used when Allah seized Pharaoh’s people “for their sins” (Quran 3:11). And Quran 47:19 keeps Muhammad’s sin apart from other people’s: he is to ask forgiveness for his own sin and also for the believing men and women. His prayers say the same with another Arabic word for sins: he used to ask Allah to wash his sins from him with snow water and hail (Sahih al-Bukhari 6368). Humility is good, but a humble man does not confess sins he does not have.',
               followUps: [
                 {
                   reply: 'Jesus was baptized by John with a baptism of repentance, and he taught the prayer “forgive us our debts.” So he confessed sin as well.',
@@ -180,7 +180,7 @@ export const muhammadTested: Topic = {
         },
         {
           reply: 'Your Bible accuses the prophets of terrible things: Noah drunk, Lot with his daughters, David an adulterer, Solomon an idolater. The Quran honors them. That shows your Bible has been corrupted.',
-          answer: 'A people that invents its own scriptures makes its heroes look good. The Bible’s honesty about its greatest men is a mark of truth, and its point is that every one of them needed a Savior. The Quran does not picture the prophets as sinless either. Adam “disobeyed his Lord and erred” (Quran 20:121). Moses killed a man and prayed, “I have wronged myself, so forgive me” (Quran 28:15-16). Abraham hopes that Allah will forgive his sin on the Day of Recompense (Quran 26:82). The teaching that prophets are kept from sin was worked out by later theologians.',
+          answer: 'A people that invents its own scriptures makes its heroes look good. The Bible’s honesty about its greatest men is a mark of truth, and its point is that every one of them needed a Savior. The Quran does not picture the prophets as sinless either. Adam “disobeyed his Lord, so went astray” (Quran 20:121). Moses killed a man and prayed, “I have wronged my soul, so forgive me” (Quran 28:15-16). Abraham hopes that Allah will forgive his sin on the Day of Judgment (Quran 26:82). The teaching that prophets are kept from sin was worked out by later theologians.',
           followUps: [
             {
               reply: 'Those were small slips, or they happened before the prophet was called. They are nothing like adultery.',
@@ -204,7 +204,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'It was like an illness. It touched his body and his dealings with his wives, and nothing more. Prophets fall ill. The revelation itself was guarded.',
-              answer: 'One report does speak of his wives: he “used to think that he had sexual relations with his wives while he actually had not” (Sahih al-Bukhari 5765). But that is a false belief about his own actions, and no fever gives a man that. The Quran treats this very charge as a slander. The wrongdoers say, “You follow not but a man affected by magic” (Quran 17:47; 25:8). On Bukhari’s account they were, for a time, describing him correctly.',
+              answer: 'One report does speak of his wives: it seemed to him that he had been with them when he had not (Sahih al-Bukhari 5765). But that is a false belief about his own actions, and no fever gives a man that. The Quran treats this very charge as a slander. The wrongdoers say, “You only follow a man bewitched” (Quran 17:47; see 25:8). On Bukhari’s account they were, for a time, describing him correctly.',
               followUps: [
                 {
                   reply: 'Then that hadith cannot be authentic. It contradicts the Quran, so I reject it.',
@@ -252,12 +252,12 @@ export const muhammadTested: Topic = {
         },
         {
           reply: 'Those girls were kept for the soldiers’ use. That is worse than anything in Islam.',
-          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterward (Deuteronomy 21:10-14). It is still a hard passage, as I said. But compare the law that stands in Islam. The Quran permits men their wives and “those their right hands possess” (Quran 23:5-6), and Sahih Muslim reports that Quran 4:24 was sent down when Muhammad’s men hesitated to have intercourse with captive women who had polytheist husbands (Sahih Muslim 1456). Numbers 31 records one judgment in one war. It gives no rule for anyone now.',
+          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterward (Deuteronomy 21:10-14). It is still a hard passage, as I said. But compare the law that stands in Islam. The Quran permits men their wives and also the slaves “that their right hands possess” (Quran 23:5-6). Sahih Muslim reports that when Muhammad’s men held back from captive women who had polytheist husbands, Quran 4:24 was sent down and made the women lawful to them once their waiting period had ended (Sahih Muslim 1456). Numbers 31 records one judgment in one war. It gives no rule for anyone now.',
         },
       ],
       objection: 'The Bible is worse. Moses told his soldiers to keep the young girls for themselves (Numbers 31:17-18).',
       response:
-        'That is a hard passage, and I won’t pretend otherwise. It records a judgment in one war under the old covenant. It is not given as a pattern for believers, and Moses is never held up as the sinless example for all time. Christians follow Jesus, who fulfilled the law and never took a life or a captive. Islam presents Muhammad as the “excellent pattern” for every believer in every age (Quran 33:21), so his conduct is a standing example, not a past event.',
+        'That is a hard passage, and I won’t pretend otherwise. It records a judgment in one war under the old covenant. It is not given as a pattern for believers, and Moses is never held up as the sinless example for all time. Christians follow Jesus, who fulfilled the law and never took a life or a captive. Islam presents Muhammad as the “good example” for every believer in every age (Quran 33:21), so his conduct is a standing example, not a past event.',
       keyPoints: ['Admit the passage is hard.', 'A recorded judgment, not a timeless example.', 'Quran 33:21 makes Muhammad the pattern.'],
       references: ['Numbers 31:17-18', 'Quran 33:21', '1 Peter 2:21-23'],
     },
@@ -265,15 +265,15 @@ export const muhammadTested: Topic = {
   quiz: [
     {
       id: 'mt-q1',
-      question: 'Quran 69:44-46 says if Muhammad invented sayings, Allah would cut his…',
+      question: 'Quran 69:44-46 says if Muhammad had invented sayings, Allah would have severed his…',
       options: [
         'Hair',
-        'Aorta',
+        'Life-artery',
         'Tongue',
         'Eyesight',
       ],
       answer: 1,
-      explanation: 'Compare Sahih al-Bukhari 4428, where Muhammad says he feels his aorta being cut by poison.',
+      explanation: 'The Arabic is al-watin, and many translations have “aorta.” Compare Sahih al-Bukhari 4428, where Muhammad says he feels his aorta being cut by poison.',
     },
     {
       id: 'mt-q2',
@@ -289,7 +289,7 @@ export const muhammadTested: Topic = {
     },
     {
       id: 'mt-q3',
-      question: 'Which verse has Muhammad say “nor do I know what will be done with me or with you”?',
+      question: 'Which verse has Muhammad say “nor know I what will be done with me or with you”?',
       options: [
         'Quran 46:9',
         'Quran 47:19',
@@ -297,7 +297,7 @@ export const muhammadTested: Topic = {
         'Quran 69:44-46',
       ],
       answer: 0,
-      explanation: 'Also Sahih al-Bukhari 1243.',
+      explanation: 'Sahih al-Bukhari 1243 reports a similar saying.',
     },
     {
       id: 'mt-q4',
@@ -321,11 +321,11 @@ export const muhammadTested: Topic = {
         'That the verse had come down before its proper time',
       ],
       answer: 1,
-      explanation: '“I feel that your Lord hastens in fulfilling your wishes and desires.” Revelations that serve the messenger raise a question about their source.',
+      explanation: 'She said it to Muhammad himself, after the verse gave him freedom over his wives’ turns. Revelations that serve the messenger raise a question about their source.',
     },
     {
       id: 'mt-q6',
-      question: 'After the first revelation, who reassured Muhammad and told him that what he had met was the angel (Sahih al-Bukhari 3)?',
+      question: 'After the first revelation, who reassured Muhammad about what had come to him in the cave (Sahih al-Bukhari 3)?',
       options: [
         'The pagans of Mecca, who later bowed with him',
         'His wife Khadija and her Christian cousin Waraqa',
@@ -349,12 +349,12 @@ export const muhammadTested: Topic = {
     },
     {
       id: 'mt-q8',
-      question: 'What does Sahih al-Bukhari 4862 report happened when Muhammad finished reciting Surat an-Najm?',
+      question: 'What does Sahih al-Bukhari 4862 report happened when Muhammad bowed down at Surat an-Najm?',
       options: [
         'The pagans of Mecca walked out in anger',
         'Only the Muslims bowed, while the pagans mocked him',
         'He withdrew the words before anyone bowed',
-        'All the Muslims and pagans prostrated with him',
+        'Muslims and pagans alike bowed down with him',
       ],
       answer: 3,
       explanation: 'Bukhari gives the bowing without the reason. Early historians such as Ibn Ishaq and Ibn Sa‘d supply the story of the “Satanic verses.”',
@@ -398,7 +398,7 @@ export const muhammadTested: Topic = {
     {
       id: 'mt-q12',
       question: 'According to Sahih al-Bukhari 6307, how often did Muhammad say he asked Allah’s forgiveness?',
-      options: ['Once a year, in Ramadan', 'Once in his life', 'Never, because prophets do not sin', 'More than seventy times a day'],
+      options: ['Once a year, in Ramadan', 'Once in his life', 'Never, because prophets do not sin', 'Over seventy times in a single day'],
       answer: 3,
       explanation: 'The Quran also tells him to “ask forgiveness for your sin” (Quran 47:19). Jesus asked, “Which of you can prove Me guilty of sin?” (John 8:46).',
     },
@@ -432,7 +432,7 @@ export const muhammadTested: Topic = {
       options: [
         'A warner only',
         'A man of his time',
-        'An excellent pattern',
+        'A good example',
         'A guardian over the believers',
       ],
       answer: 2,
@@ -448,7 +448,7 @@ export const muhammadTested: Topic = {
         'They are only for him, not for the other believers',
       ],
       answer: 3,
-      explanation: 'The verse says “only for you, excluding the [other] believers” (Quran 33:50). Revelations that serve the messenger raise a question about their source.',
+      explanation: 'The verse says “for thee only, not for the (rest of) believers” (Quran 33:50). Revelations that serve the messenger raise a question about their source.',
     },
     {
       id: 'mt-q17',
@@ -484,7 +484,7 @@ export const muhammadTested: Topic = {
         'That the spell had no effect on him at all',
       ],
       answer: 2,
-      explanation: 'The hadith draws no line between worldly matters and revelation. The Quran treats “a man affected by magic” as a slander of the wrongdoers (Quran 17:47).',
+      explanation: 'The hadith draws no line between worldly matters and revelation. The Quran treats the charge that he was “a man bewitched” as a slander (Quran 17:47).',
     },
     {
       id: 'mt-q20',
@@ -541,10 +541,10 @@ export const muhammadTested: Topic = {
         'That he was certain he had met Gabriel',
         'That he had seen the angel sent to Moses',
         'That he would tell no one what he had seen',
-        'That he feared something might happen to him',
+        'That he was afraid for himself',
       ],
       answer: 3,
-      explanation: 'He returned home trembling, saying “Cover me!”, and told Khadija he feared something might happen to him. It was Waraqa who spoke of the angel sent to Moses.',
+      explanation: 'He returned home trembling, saying “Cover me!”, and told Khadija he was afraid for himself. It was Waraqa who spoke of what had been sent to Moses.',
     },
     {
       id: 'mt-q25',
@@ -556,7 +556,7 @@ export const muhammadTested: Topic = {
         'He recited words honoring three goddesses of Mecca',
       ],
       answer: 2,
-      explanation: 'The report says he intended several times to throw himself from the tops of high mountains, and each time Gabriel told him he was truly Allah’s Messenger. Muslim scholars point out that this part comes from al-Zuhri without a full chain.',
+      explanation: 'The report says that more than once he climbed a mountain to throw himself down, and each time Gabriel told him he was truly Allah’s Messenger. Muslim scholars point out that this part comes from al-Zuhri without a full chain.',
     },
     {
       id: 'mt-q26',
@@ -584,7 +584,7 @@ export const muhammadTested: Topic = {
     },
     {
       id: 'mt-q28',
-      question: 'Which verse says that whenever a messenger recited, Satan threw something into it, which Allah then abolished?',
+      question: 'Which verse says that Satan interfered with every earlier messenger, and that Allah abolishes what Satan puts in?',
       options: [
         'Quran 53:19-23',
         'Quran 69:44-46',
@@ -592,7 +592,7 @@ export const muhammadTested: Topic = {
         'Quran 22:52',
       ],
       answer: 3,
-      explanation: 'Quran 22:52 says this. Quran 53:19-23 is where the Quran now names the three goddesses and dismisses them.',
+      explanation: 'Quran 22:52 says this. Translations differ on whether it speaks of what a messenger recited or of what he desired. Quran 53:19-23 is where the Quran now names the three goddesses and dismisses them.',
     },
     {
       id: 'mt-q29',
@@ -664,7 +664,7 @@ export const muhammadTested: Topic = {
         'The pain of the food he ate at Khaibar',
       ],
       answer: 3,
-      explanation: 'He said he still felt the pain caused by the food he ate at Khaibar and felt as if his aorta was being cut from that poison.',
+      explanation: 'He said that food still hurt him, and he linked its poison to the pain he felt as he was dying.',
     },
     {
       id: 'mt-q35',
@@ -684,11 +684,11 @@ export const muhammadTested: Topic = {
       options: [
         'That he was certain of his place in paradise',
         'That his sins had all been forgiven long before',
-        'That he did not know what Allah would do with him',
+        'That he did not know what would be done with him',
         'That the scales would surely weigh in his favor',
       ],
       answer: 2,
-      explanation: 'He said, “By Allah, I do not know what Allah will do with me though I am Allah’s Messenger.”',
+      explanation: 'He said this although he was Allah’s Messenger. Bukhari notes that other narrators have it about the dead man, but Quran 46:9 says the same of Muhammad himself.',
     },
     {
       id: 'mt-q37',
@@ -697,10 +697,10 @@ export const muhammadTested: Topic = {
         'It promised that same assurance to every single Muslim believer',
         'It was later withdrawn by a further revelation',
         'It applied only to the sins he committed before his call',
-        'It was to him alone; ordinary Muslims are left with the scales',
+        'It was made to him; no ordinary Muslim is told that he himself is safe',
       ],
       answer: 3,
-      explanation: 'Even so, that promise was to him alone; the ordinary Muslim is left with the scales.',
+      explanation: 'The verses after it promise Gardens to believers as a group (Quran 48:5). But no ordinary Muslim is told that he himself is among them.',
     },
     {
       id: 'mt-q38',
@@ -719,7 +719,7 @@ export const muhammadTested: Topic = {
       question: 'According to the lesson, whom does Quran 33:37 record Muhammad marrying?',
       options: [
         'Khadija, whose cousin Waraqa was a Christian',
-        'Aisha, when she was six years old',
+        'Aisha, who was then a girl of six',
         'Zaynab, the sister of his adopted son Zayd',
         'Zaynab, former wife of his adopted son Zayd',
       ],
@@ -817,10 +817,10 @@ export const muhammadTested: Topic = {
         'He names the man he killed',
         'He asks first for his mother',
         'He refuses to speak at all',
-        'He does not mention any sin',
+        'He names no sin of his own',
       ],
       answer: 3,
-      explanation: 'The earlier prophets each give a reason that holds them back, as Moses names the man he killed, but “Jesus will not mention any sin” (Sahih al-Bukhari 4712).',
+      explanation: 'The earlier prophets each give a reason that holds them back, as Moses names the man he killed, but the hadith says that Jesus names no sin (Sahih al-Bukhari 4712).',
     },
     {
       id: 'mt-q48',

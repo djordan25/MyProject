@@ -6,7 +6,7 @@ export type RecallMode = 'read' | 'letters' | 'recall';
 /** Memory verses share the objections' rating and review maps, under this id. */
 export const verseId = (ref: string) => `verse:${ref}`;
 
-export const verseText = (p: Passage): string => (p.v ? p.v.map(([, t]) => t).join(' ') : (p.t ?? ''));
+export const verseText = (p: Passage): string => (p.v ?? []).map(([, t]) => t).join(' ');
 
 /** Well-known verses for giving an answer, grouped by theme. Every one is bundled in passages.json (checked by a test). */
 export const STARTER_SETS: { title: string; refs: string[] }[] = [

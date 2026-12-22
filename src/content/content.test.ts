@@ -4,6 +4,7 @@ import { parseRef, segmentCitations } from '../lib/references';
 import bibleCounts from './data/bible-verse-counts.json';
 import quranCounts from './data/quran-verse-counts.json';
 import passages from './data/passages.json';
+import hadithQuotes from './data/hadith-quotes.json';
 import { glossary } from './glossary';
 
 const bible = bibleCounts as Record<string, number[]>;
@@ -21,7 +22,7 @@ function citations(t: Topic): string[] {
   return [...new Set([...inline, ...listed])];
 }
 
-type PassageData = { t?: string; v?: [string, string][] };
+type PassageData = { s?: string; v?: [string, string][]; c?: [string, string][] };
 const passageData = passages as unknown as Record<string, PassageData>;
 
 /** Lower-cased words only; optionally drops translators' [bracketed] and (parenthesized) glosses. */
@@ -34,8 +35,13 @@ function words(text: string, dropGlosses: boolean): string {
 function passageVariants(ref: string): string[] {
   const p = passageData[ref];
   if (!p) return [];
-  const raw = p.t ?? (p.v ?? []).map(([, text]) => text).join(' ');
-  return [words(raw, false), words(raw, true)];
+  // The full text of a hadith is not in the repository. scripts/build-passages.py checks quotations against it and lists them.
+  if (p.s) return (hadithQuotes as Record<string, string[]>)[ref] ?? [];
+  // The Quran may be quoted from either translation the popup shows: Pickthall (v) or ClearQuran (c).
+  return [p.v, p.c].filter((x) => x !== undefined).flatMap((x) => {
+    const raw = x.map(([, text]) => text).join(' ');
+    return [words(raw, false), words(raw, true)];
+  });
 }
 
 /**
@@ -117,9 +123,37 @@ describe('other hadith collections', () => {
   });
 });
 
+describe('passage texts', () => {
+  const all = Object.entries(passageData as Record<string, PassageData & { src: string; t?: string }>);
+
+  it('shows every Quran verse in both Pickthall and ClearQuran', () => {
+    const quranPassages = all.filter(([ref]) => parseRef(ref)?.kind === 'quran');
+    expect(quranPassages.length).toBeGreaterThan(300);
+    for (const [ref, p] of quranPassages) {
+      expect(p.src, ref).toBe('Quran · Pickthall, 1930');
+      expect(p.c?.map(([n]) => n), ref).toEqual(p.v?.map(([n]) => n));
+    }
+  });
+
+  it('holds a summary of each hadith and never the copyrighted translation', () => {
+    const hadith = all.filter(([ref]) => ['bukhari', 'muslim', 'hadith'].includes(parseRef(ref)!.kind));
+    expect(hadith.length).toBeGreaterThan(200);
+    for (const [ref, p] of hadith) {
+      expect(p.src, ref).toContain('our summary');
+      expect(p.s?.length ?? 0, ref).toBeGreaterThan(60);
+      expect([p.t, p.v], ref).toEqual([undefined, undefined]);
+    }
+  });
+
+  it('keeps quotations from hadith translations short', () => {
+    for (const [ref, quotes] of Object.entries(hadithQuotes as Record<string, string[]>))
+      for (const q of quotes) expect(q.split(' ').length, `${ref}: ${q}`).toBeLessThanOrEqual(25);
+  });
+});
+
 describe('misquotes', () => {
   it('accepts exact quotations and flags altered ones', () => {
-    expect(misquotes('He said “And let the People of the Gospel judge by what Allah has revealed therein” (Quran 5:47).')).toEqual([]);
+    expect(misquotes('He said “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47).')).toEqual([]);
     expect(misquotes('He said “Let the People of the Gospel ignore what Allah has revealed” (Quran 5:47).')).toHaveLength(1);
     expect(misquotes('“the Word was God… The Word became flesh” (John 1:1, 14)')).toEqual([]);
     expect(misquotes('A “scare quote of some length” in a sentence (John 1:1).')).toEqual([]);
