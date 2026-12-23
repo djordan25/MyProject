@@ -22,7 +22,8 @@ xcrun simctl install "$UDID" "$APP"
 # Says yes to notifications ahead of time, since nothing here can tap the question.
 export HOMEBREW_NO_AUTO_UPDATE=1
 brew tap wix/brew
-brew install applesimutils
+brew trust --formula wix/brew/applesimutils # only this one tool, on a throwaway machine that holds no secrets
+brew install wix/brew/applesimutils
 applesimutils --byId "$UDID" --bundle $ID --setPermissions notifications=YES
 
 xcrun simctl launch --console-pty "$UDID" $ID > $LOG 2>&1 &
