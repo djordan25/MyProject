@@ -143,7 +143,7 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
         {parsed && (
           <div className="passage-foot">
             <a className="passage-link" href={parsed.url} target="_blank" rel="noopener noreferrer">
-              {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} ↗
+              {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} <span aria-hidden>{'↗\uFE0E'}</span>
             </a>
             {parsed.kind === 'bible' && passage?.v && (
               <button type="button" className="listen-btn" aria-pressed={saved} onClick={() => progress.toggleVerse(ref)}>
