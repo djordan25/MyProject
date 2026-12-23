@@ -5,6 +5,7 @@ import { progress, useProgress, XP } from '../lib/progress';
 import { ask, chainOf, exchangesOf } from '../lib/games';
 import { openTopics, playableTopics } from '../lib/gamePool';
 import { shuffle } from '../lib/shuffle';
+import { store } from '../lib/store';
 import GameQuestion from '../components/GameQuestion';
 
 const SECONDS = 30;
@@ -13,13 +14,7 @@ const BASE = 10;
 const TIME_BONUS = 5;
 const TIMER_KEY = 'apologetics-volley-timer';
 
-const loadTimer = (): boolean => {
-  try {
-    return localStorage.getItem(TIMER_KEY) !== 'off';
-  } catch {
-    return true;
-  }
-};
+const loadTimer = (): boolean => store.get(TIMER_KEY) !== 'off';
 
 /** Combo multiplier: each answer in a row adds a quarter, up to double. */
 const multiplier = (combo: number): number => Math.min(2, 1 + combo * 0.25);
@@ -89,11 +84,7 @@ export default function Volley() {
             checked={timed}
             onChange={(e) => {
               setTimed(e.target.checked);
-              try {
-                localStorage.setItem(TIMER_KEY, e.target.checked ? 'on' : 'off');
-              } catch {
-                /* the choice lasts for this visit only */
-              }
+              store.set(TIMER_KEY, e.target.checked ? 'on' : 'off');
             }}
           />{' '}
           Clock ({SECONDS}s a turn)

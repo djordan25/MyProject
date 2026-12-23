@@ -4,6 +4,7 @@ import { EXAM_PASS, type Progress } from './progress';
 import { shuffleOptions } from './quizDraw';
 import { onePerSection, recallItems, type RecallItem } from './recall';
 import { shuffle } from './shuffle';
+import { store } from './store';
 
 /**
  * The end-of-track exam: questions from every lesson on the track's own path, two thirds multiple choice and one third
@@ -88,7 +89,7 @@ const key = (trackId: string) => `apologetics-exam-${trackId}`;
 
 export function loadAttempt(trackId: string): Attempt | null {
   try {
-    const a = JSON.parse(localStorage.getItem(key(trackId)) ?? 'null') as Attempt | null;
+    const a = JSON.parse(store.get(key(trackId)) ?? 'null') as Attempt | null;
     return a && Array.isArray(a.items) && Array.isArray(a.answers) && a.answers.length < a.items.length ? a : null;
   } catch {
     return null;
@@ -97,10 +98,5 @@ export function loadAttempt(trackId: string): Attempt | null {
 
 /** Saves the attempt, or clears it when given null. */
 export function saveAttempt(trackId: string, attempt: Attempt | null) {
-  try {
-    if (attempt) localStorage.setItem(key(trackId), JSON.stringify(attempt));
-    else localStorage.removeItem(key(trackId));
-  } catch {
-    /* storage unavailable: the exam still runs, it just cannot be resumed */
-  }
+  store.set(key(trackId), attempt && JSON.stringify(attempt));
 }

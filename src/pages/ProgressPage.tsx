@@ -8,6 +8,8 @@ import { trackCompletion } from '../lib/trackProgress';
 import ProgressBar from '../components/ProgressBar';
 import PlayerStrip from '../components/PlayerStrip';
 import DueCard from '../components/DueCard';
+import ReminderCard from '../components/ReminderCard';
+import { bridge, isNative } from '../lib/native';
 
 export default function ProgressPage() {
   const p = useProgress();
@@ -34,6 +36,7 @@ export default function ProgressPage() {
         </EdStatGrid>
       </div>
       <DueCard />
+      <ReminderCard />
       {topLevelTracks.flatMap((t) => [t, ...subtracksOf(t)]).map((track) => {
         const pct = Math.round(trackCompletion(p, track) * 100);
         return (
@@ -50,13 +53,22 @@ export default function ProgressPage() {
           </section>
         );
       })}
-      <p className="muted">Progress is saved on this device only. Download a backup to keep it safe or move it to another device.</p>
+      <p className="muted">
+        {isNative
+          ? 'Progress is saved on this phone, and in the phone’s own backup if you have that turned on. Save a backup file to keep it safe or move it to another device.'
+          : 'Progress is saved on this device only. Download a backup to keep it safe or move it to another device.'}
+      </p>
       <div className="row">
         <EdButton
           variant="secondary"
           leadingIcon={<EdIcon name="Download" size="sm" />}
           onClick={() => {
-            const url = URL.createObjectURL(new Blob([progress.exportJson()], { type: 'application/json' }));
+            const file = new Blob([progress.exportJson()], { type: 'application/json' });
+            if (isNative) {
+              void bridge().then((b) => b.shareFile('apologetics-progress.json', file, 'Progress backup'));
+              return;
+            }
+            const url = URL.createObjectURL(file);
             const a = document.createElement('a');
             a.href = url;
             a.download = 'apologetics-progress.json';
@@ -64,7 +76,7 @@ export default function ProgressPage() {
             URL.revokeObjectURL(url);
           }}
         >
-          Download backup
+          {isNative ? 'Save backup' : 'Download backup'}
         </EdButton>
         <label className="btn">
           Restore from backup

@@ -1,0 +1,147 @@
+// Tries the Android app on an emulator: saved progress, the back button, reading aloud, and a reminder that really arrives.
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, writeFileSync } from 'node:fs';
+
+const ID = 'com.apologeticstrainer.app';
+const APK = 'android/app/build/outputs/apk/debug/app-debug.apk';
+const adb = (...args) => execFileSync('adb', args, { maxBuffer: 1 << 28 });
+const shell = (cmd) => adb('shell', cmd).toString();
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+mkdirSync('screens', { recursive: true });
+const shot = (name) => writeFileSync(`screens/${name}.png`, adb('exec-out', 'screencap', '-p'));
+
+let failed = 0;
+const check = (name, ok, detail = '') => {
+  console.log(`${ok ? 'ok  ' : 'FAIL'} ${name}${detail ? ` — ${detail}` : ''}`);
+  if (!ok) failed++;
+};
+async function until(fn, seconds) {
+  for (let i = 0; i < seconds; i++) {
+    try {
+      const v = await fn();
+      if (v) return v;
+    } catch { /* not ready yet */ }
+    await sleep(1000);
+  }
+  return null;
+}
+
+/** Runs code inside the app's web view, through the debugging port that debug builds open. */
+async function run(code) {
+  const pid = shell(`pidof ${ID}`).trim();
+  adb('forward', 'tcp:9222', `localabstract:webview_devtools_remote_${pid}`);
+  const [page] = await (await fetch('http://127.0.0.1:9222/json')).json();
+  const ws = new WebSocket(page.webSocketDebuggerUrl);
+  await new Promise((resolve, reject) => { ws.onopen = resolve; ws.onerror = reject; });
+  const reply = await new Promise((resolve) => {
+    ws.onmessage = (m) => resolve(JSON.parse(m.data));
+    ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: `(async()=>{${code}})()`, awaitPromise: true, returnByValue: true } }));
+  });
+  ws.close();
+  if (reply.result?.exceptionDetails) throw new Error(JSON.stringify(reply.result.exceptionDetails));
+  return reply.result?.result?.value;
+}
+const open = async () => {
+  shell(`am start -W -n ${ID}/.MainActivity`);
+  return until(() => run('return document.querySelector("main")?.innerText'), 40);
+};
+
+adb('install', '-r', APK);
+const first = await open();
+check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
+await sleep(2500);
+shot('1-first-run');
+check('no website cache in the app', (await run('return (await navigator.serviceWorker?.getRegistrations?.() ?? []).length')) === 0);
+console.log('     web view:', await run('return navigator.userAgent'), '| top inset:', await run('return getComputedStyle(document.querySelector(".appbar")).paddingTop'));
+
+await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
+await sleep(1500);
+shot('2-home');
+
+// Progress survives the web view losing its storage.
+const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
+await run(`await Capacitor.Plugins.Preferences.set({key:'apologetics-progress-v1', value: ${JSON.stringify(JSON.stringify(saved))}}); localStorage.clear()`);
+await sleep(1500);
+shell(`am force-stop ${ID}`);
+await open();
+await sleep(1000);
+check('brings back lost progress', /"xp":45/.test(await run('return localStorage["apologetics-progress-v1"] ?? ""')) && (await run('return localStorage["apologetics-audience"]')) === 'skeptic');
+
+// Back button.
+await run('location.hash = "#/progress"');
+await sleep(800);
+shell('input keyevent 4');
+await sleep(800);
+check('back returns to the last page', ['', '#/'].includes(await run('return location.hash')));
+shell('input keyevent 4');
+await sleep(1500);
+check('back from home leaves the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));
+await open();
+
+// Reading aloud: the call resolves once the sentence has been spoken.
+const spoke = await run(`
+  const say = Capacitor.Plugins.TextToSpeech;
+  for (let i = 0; i < 10; i++) { try { const t = Date.now(); await say.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US' }); return Date.now() - t; } catch (e) { var err = String(e.message); await new Promise(r => setTimeout(r, 1000)); } }
+  return err;`);
+check('reads aloud', typeof spoke === 'number' && spoke > 500, String(spoke));
+
+// A reminder, from the switch to the tap.
+shell(`pm grant ${ID} android.permission.POST_NOTIFICATIONS`);
+await run('location.hash = "#/progress"');
+await sleep(1000);
+await run(`document.querySelector('[role=switch]').scrollIntoView({block:'center'}); document.querySelector('[role=switch]').click()`);
+await sleep(2500);
+shot('3-reminder-on');
+const waiting = await run('return (await Capacitor.Plugins.LocalNotifications.getPending()).notifications.length');
+check('leaves reminders waiting', waiting >= 19 && waiting <= 20, String(waiting));
+const now = shell('date +%H:%M:%S').trim().split(':').map(Number);
+const at = new Date(2026, 0, 1, now[0], now[1] + (now[2] > 40 ? 2 : 1));
+const time = `${String(at.getHours()).padStart(2, '0')}:${String(at.getMinutes()).padStart(2, '0')}`;
+await run(`localStorage['apologetics-reminders'] = JSON.stringify({on:true,asked:true,time:'${time}'})`);
+shell('input keyevent 3'); // going home makes the app set its reminders again
+console.log('     waiting for the', time, 'reminder');
+const note = await until(() => /Time for today|review/.test(shell('dumpsys notification --noredact')), 240);
+check('the reminder arrives', Boolean(note));
+shell('cmd statusbar expand-notifications');
+await sleep(2000);
+shot('4-reminder');
+shell('uiautomator dump /sdcard/ui.xml');
+const box = shell('cat /sdcard/ui.xml').match(/text="Time for today[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/);
+if (box) {
+  const [x1, y1, x2, y2] = box.slice(1).map(Number);
+  shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
+  await sleep(3000);
+}
+check('tapping it opens the app at home', Boolean(box) && ['', '#/'].includes(await run('return location.hash')));
+
+// Dark theme, and links that leave the app.
+shell('cmd uimode night yes');
+await sleep(1500);
+await run('location.hash = "#/about"');
+await sleep(1000);
+shot('5-dark');
+check('follows the phone’s dark setting', (await run('return document.documentElement.dataset.theme')) === 'dark');
+// The app's own light theme on a phone set to dark: the bars must follow the app.
+await run(`[...document.querySelectorAll('.theme-toggle')][0].click()`);
+await sleep(1500);
+shot('5-light-on-dark-phone');
+await run(`document.querySelector('a[href^="https://www.clearquran"]').click()`);
+await sleep(3000);
+check('outside links leave the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));
+
+// The store version is shrunk, which can strip out something the app needs, so make sure it opens too.
+adb('uninstall', ID);
+adb('install', 'android/app/build/outputs/apk/release/app-release.apk');
+shell(`am start -W -n ${ID}/.MainActivity`);
+const store = await until(() => {
+  shell('uiautomator dump /sdcard/ui.xml');
+  return /Be ready with an answer/.test(shell('cat /sdcard/ui.xml'));
+}, 30);
+shot('6-store-version');
+check('the store version opens', Boolean(store));
+
+writeFileSync('screens/log.txt', adb('logcat', '-d', '-s', 'Capacitor', 'Capacitor/Console', 'AndroidRuntime'));
+if (failed) {
+  console.log(`${failed} check(s) failed`);
+  process.exit(1);
+}

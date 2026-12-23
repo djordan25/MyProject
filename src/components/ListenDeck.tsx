@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Objection } from '../content';
 import { progress } from '../lib/progress';
 import { speak } from '../lib/speech';
+import { bridge, isNative } from '../lib/native';
 import RefText from './RefText';
 
 interface Card {
@@ -49,6 +50,12 @@ export default function ListenDeck({ deck }: { deck: Card[] }) {
     return () => stop.current?.();
   }, [playing, i, card, think, rate, deck.length]);
 
+  useEffect(() => {
+    if (!isNative || !playing) return;
+    void bridge().then((b) => b.keepAwake(true));
+    return () => void bridge().then((b) => b.keepAwake(false));
+  }, [playing]);
+
   if (!card) return null;
   const showAnswer = phase === 'answer' || phase === 'points';
   const go = (n: number) => {
@@ -64,7 +71,7 @@ export default function ListenDeck({ deck }: { deck: Card[] }) {
         {phase === 'think' ? 'Your turn — answer it in your head…'
           : phase === 'objection' ? 'Reading the objection…'
           : showAnswer ? 'A strong answer:'
-          : playing ? '' : 'Press play. Works with the screen on; some phones pause speech when locked.'}
+          : playing ? '' : isNative ? 'Press play. The screen stays on while it reads.' : 'Press play. Works with the screen on; some phones pause speech when locked.'}
       </p>
       {showAnswer && <p className="listen-answer"><RefText text={card.o.response} /></p>}
       <EdProgressMeter percent={((i + 1) / deck.length) * 100} tone="brand" ariaLabel="Deck position" valueText={`Card ${i + 1} of ${deck.length}`} />

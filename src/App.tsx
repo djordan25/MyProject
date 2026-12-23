@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
+import { useScrollPlace } from './lib/scroll';
 import { applyTheme, loadTheme, nextTheme } from './lib/theme';
 import Home from './pages/Home';
 import TopicPage from './pages/TopicPage';
@@ -10,6 +11,7 @@ import ProgressPage from './pages/ProgressPage';
 import Search from './pages/Search';
 import About from './pages/About';
 import Glossary from './pages/Glossary';
+import Privacy from './pages/Privacy';
 import MixedQuiz from './pages/MixedQuiz';
 import RecallPage from './pages/RecallPage';
 import NotFound from './pages/NotFound';
@@ -51,6 +53,7 @@ const isActive = (to: string, path: string) =>
 export default function App() {
   const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
+  useScrollPlace();
   // The daily session and review rounds hide navigation so the learner can focus.
   const focus = path === '/today' || path.startsWith('/due');
   return (
@@ -85,6 +88,7 @@ export default function App() {
             <Route path="/search" element={<Search />} />
             <Route path="/about" element={<About />} />
             <Route path="/glossary" element={<Glossary />} />
+            <Route path="/privacy" element={<Privacy />} />
             <Route path="/quiz" element={<MixedQuiz />} />
             <Route path="/recall" element={<RecallPage />} />
             <Route path="/today" element={<Session />} />
@@ -120,6 +124,7 @@ export default function App() {
           <div className="footer-links">
             <NavLink to="/about">About and sources</NavLink>
             <NavLink to="/glossary">Glossary</NavLink>
+            <NavLink to="/privacy">Privacy</NavLink>
             <button
               className="theme-toggle"
               onClick={() => {

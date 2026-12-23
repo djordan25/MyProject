@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon, on the brand color. Same drawing as public/icon.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <path android:pathData="M256 92 L380 140 V250 C380 330 326 392 256 420 C186 392 132 330 132 250 V140 Z" android:strokeColor="#FFFFFF" android:strokeWidth="24" android:strokeLineJoin="round" />
+        <path android:pathData="M248,170 h16 a4,4 0 0 1 4,4 v182 a4,4 0 0 1 -4,4 h-16 a4,4 0 0 1 -4,-4 v-182 a4,4 0 0 1 4,-4 z M200,218 h112 a4,4 0 0 1 4,4 v16 a4,4 0 0 1 -4,4 h-112 a4,4 0 0 1 -4,-4 v-16 a4,4 0 0 1 4,-4 z" android:fillColor="#FFFFFF" />
+    </group>
+</vector>

@@ -4,6 +4,8 @@ import { getTopic, trackForTopic, type Topic } from '../content';
 import { objectionScore, overdueReviews, progress, SEAL_QUIZ, topicSealed, useProgress, XP } from '../lib/progress';
 import { stepLink, stepTitle, TEST_OUT, topicAccess, topicCleared } from '../lib/path';
 import { buzz } from '../lib/haptics';
+import { isNative } from '../lib/native';
+import { store } from '../lib/store';
 import Seal from '../components/Seal';
 import Emblem from '../components/Emblem';
 import LessonBody from '../components/LessonBody';
@@ -157,12 +159,10 @@ function Learn({ topic }: { topic: Topic }) {
   const p = useProgress();
   const read = !!p.lessonsRead[topic.id];
   const visuals = useMemo(() => placeVisuals(topic), [topic]);
-  const [paged, setPaged] = useState(() => {
-    try { return localStorage.getItem(VIEW_KEY) !== 'page'; } catch { return true; }
-  });
+  const [paged, setPaged] = useState(() => store.get(VIEW_KEY) !== 'page');
   const switchView = () => {
     setPaged((v) => {
-      try { localStorage.setItem(VIEW_KEY, v ? 'page' : 'steps'); } catch { /* the choice just will not be remembered */ }
+      store.set(VIEW_KEY, v ? 'page' : 'steps');
       return !v;
     });
   };
@@ -232,7 +232,7 @@ function Summary({ topic }: { topic: Topic }) {
     <>
       <div className="row no-print">
         <p className="muted">A one-page review of this topic. Tap a reference to read it.</p>
-        <EdButton variant="secondary" leadingIcon={<EdIcon name="Printer" size="sm" />} onClick={() => window.print()}>Print</EdButton>
+        {!isNative && <EdButton variant="secondary" leadingIcon={<EdIcon name="Printer" size="sm" />} onClick={() => window.print()}>Print</EdButton>}
       </div>
       <section className="card summary">
         <h2>Main points</h2>

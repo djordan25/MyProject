@@ -333,6 +333,18 @@ select {
 }
 .deck-count { font: 11px/16px var(--ed-font-mono); color: var(--ed-color-text-muted); margin: 0 0 var(--ed-space-2); }
 
+.reminder-section { margin-top: var(--ed-space-6); }
+.reminder { display: flex; flex-direction: column; gap: var(--ed-space-3); }
+.reminder h2, .reminder p { margin: 0; }
+.reminder h2 { display: flex; align-items: center; gap: var(--ed-space-2); font-size: var(--ed-font-size-lg); }
+.reminder .row { flex-wrap: wrap; }
+.reminder-time { display: inline-flex; align-items: center; gap: var(--ed-space-2); font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
+.reminder-time input {
+  font: inherit; font-size: 16px; height: var(--ed-control-h-md); padding: 0 var(--ed-space-3); border-radius: var(--ed-radius-sm);
+  border: 1px solid var(--ed-color-hairline-strong); background: var(--ed-color-surface-input); color: var(--ed-color-text-primary);
+}
+.reminder-blocked { font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
+
 /* ---------- Quiz ---------- */
 .quiz h2 { font-size: var(--ed-font-size-xl); line-height: 28px; font-weight: var(--ed-font-weight-semibold); }
 .options { display: flex; flex-direction: column; gap: var(--ed-space-2); margin-top: var(--ed-space-4); }
@@ -740,6 +752,14 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .next-alt { margin: var(--ed-space-3) 0 0; font-size: var(--ed-font-size-sm); color: var(--ed-color-text-muted); }
 .next-progress { align-self: stretch; display: grid; gap: var(--ed-space-2); margin-top: var(--ed-space-6); padding-top: var(--ed-space-4); border-top: 1px solid var(--ed-color-hairline); text-align: left; text-decoration: none; color: var(--ed-color-text-secondary); font-size: var(--ed-font-size-sm); }
 .next-progress .go { color: var(--ed-color-text-link); font-weight: var(--ed-font-weight-medium); }
+/* Our own triangle: iPhones draw the browser's as a blue emoji button. */
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before {
+  content: ''; display: inline-block; margin-right: var(--ed-space-2); vertical-align: 1px;
+  border: solid transparent; border-width: 4px 0 4px 6px; border-left-color: currentColor; transition: transform var(--ed-transition-base);
+}
+details[open] > summary::before { transform: rotate(90deg); }
 .home-more { margin-top: var(--ed-space-6); }
 .home-more summary { cursor: pointer; padding: var(--ed-space-2) 0; color: var(--ed-color-text-secondary); font-weight: var(--ed-font-weight-medium); }
 .home-more .list { margin-top: var(--ed-space-2); }

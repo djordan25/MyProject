@@ -1,6 +1,6 @@
 # Apologetics Trainer
 
-A web app for learning Christian apologetics: lessons stepped through a screen at a time, objection drills, quizzes and games, on a guided path, with progress saved on the device. Installable as a PWA and works offline.
+A web, iPhone and Android app for learning Christian apologetics: lessons stepped through a screen at a time, objection drills, quizzes and games, on a guided path, with progress saved on the device. Installable as a PWA and works offline.
 
 > “Always be prepared to give a defense… But respond with gentleness and respect.” — 1 Peter 3:15
 
@@ -11,6 +11,7 @@ A web app for learning Christian apologetics: lessons stepped through a screen a
 - **vite-plugin-pwa** — manifest + service worker (installable, offline).
 - **HashRouter + relative base** — deploys to any static host with zero config.
 - **localStorage** for progress.
+- **Capacitor 9** wraps the same app for the App Store and Google Play (see Phone apps).
 - Hosting: free on GitHub Pages, Cloudflare Pages, or Netlify.
 
 ## Develop
@@ -69,7 +70,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 - **Conversations:** a private journal of real conversations (Progress → Conversations, `/journal`): who, when, what came up, notes and a next step. Tag the objections that came up by typing roughly what was said; tagged objections you have practiced become due for review, and Practice these opens just those. Entries are saved on the device and included in the progress backup.
 - **Weak spots:** a Practice filter for objections last rated Again or Shaky.
 - **Readiness and seals:** each topic shows a readiness ring (lesson, best quiz score, and objection confidence, equally weighted). A topic earns its shield seal when the lesson is read, the quiz is 80% or better and every objection is Solid; a track's seal turns gold when all its topics are sealed.
-- **Phone-first:** a bottom tab bar on small screens, larger tap targets, and a distraction-free Today's practice with navigation hidden. Ratings and quiz answers give a short vibration on phones that support it (not iOS), skipped under reduced motion.
+- **Phone-first:** a bottom tab bar on small screens, larger tap targets, and a distraction-free Today's practice with navigation hidden. Ratings and quiz answers give a short vibration in the phone app and on Android browsers, skipped under reduced motion.
 - **Follow-up replies:** many objections include "If they reply…" with the likely next response and how to answer it (`followUps` in the content files).
 - **Key-point self-check:** if you wrote an answer, you check which key points it covered and get a score, which suggests a confidence rating.
 - **Confidence ratings and spaced repetition:** rate each objection Again (today), Shaky (tomorrow), Solid (1, 3, 7, 14, then 30 days as the run grows) or Could teach it (jumps to 14+ days). Each button shows when the objection will come back.
@@ -113,6 +114,29 @@ python3 scripts/build-passages.py
 **GitHub Pages:** the workflow in `.github/workflows/deploy.yml` builds and deploys on push to `master` (or `main`). Enable it under *Settings → Pages → Source: GitHub Actions*. (Pages on a private repo needs a paid GitHub plan.)
 
 **Cloudflare Pages / Netlify:** build command `npm run build`, output directory `dist`.
+
+## Phone apps
+
+The iPhone and Android apps are this same app, built with `--mode native` and wrapped by [Capacitor](https://capacitorjs.com). Everything runs on the phone: no server, no account, nothing collected. `isNative` in `src/lib/native.ts` is fixed at build time, so the website contains none of the phone code. What the phone app adds is in `src/native/`:
+
+- **Practice reminders** (`src/lib/reminders.ts`, off until turned on): one notification a day at a chosen time, skipped on days already practiced, then once a week after two weeks away. They are worked out again after each practice and handed to the phone, so no server or connection is needed. The wording never names a lesson or a religion, because others may see a lock screen.
+- **Safer progress:** a second copy in the phone's own settings store, brought back if the phone clears the web view's storage.
+- The phone's voice for Listen, the share sheet for cards and backups, vibration, the Android back button, and status bar colors that follow the theme. Print is hidden.
+
+```sh
+npm run build:app             # needs Node 24; builds dist-app/ and copies it into android/ and ios/
+npx cap open android          # Android Studio (JDK 21, Android SDK 37)
+npx cap open ios              # Xcode, on a Mac
+```
+
+Run `npm run build:app` after any change to the app, before building in Android Studio or Xcode. `.github/workflows/apps.yml` builds both apps and tries them on a simulated phone (`.github/device-checks/`) whenever the phone side changes; screenshots are attached to each run.
+
+**Releasing.** Raise `version` in `package.json` and `MARKETING_VERSION` in the Xcode project together. Every upload also needs a higher build number (`BUILD_NUMBER` for Android, `CURRENT_PROJECT_VERSION` for iPhone).
+
+- *Google Play:* make an upload key once with `keytool -genkeypair -keystore upload.jks -alias upload -keyalg RSA -validity 10000` and keep it, with its password, somewhere safe and outside the repository. Set `ANDROID_KEYSTORE`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`, then run `./gradlew bundleRelease` in `android/` and upload the `.aab`.
+- *App Store:* open the project in Xcode, choose the developer team, then Product → Archive → Distribute.
+- The app's identity, `com.apologeticstrainer.app` (in `capacitor.config.ts` and both projects), cannot change after the first upload.
+- Both stores ask for a privacy policy address: use the site's `#/privacy` page.
 
 ## Design: Reading Room
 

@@ -25,6 +25,9 @@ export interface Session {
   verse: string | null;
 }
 
+/** How many things in a session were practiced before and are due again. */
+export const reviewsIn = (s: Session): number => s.drills.filter((d) => d.kind === 'review').length + s.quizReviews + s.recall.length;
+
 const MAX_REVIEWS = 3;
 const QUIZ = 2;
 const QUIZ_REVIEWS = 5;

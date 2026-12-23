@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import { store } from './store';
 
 export type DrillRating = 'got' | 'review';
 /** How ready the learner feels to answer an objection in a real conversation. */
@@ -224,7 +225,7 @@ const empty: Progress = {
 
 function load(): Progress {
   try {
-    const raw = localStorage.getItem(KEY);
+    const raw = store.get(KEY);
     return raw ? { ...empty, ...JSON.parse(raw) } : empty;
   } catch {
     return empty;
@@ -242,11 +243,7 @@ const listeners = new Set<() => void>();
 
 function set(next: Progress) {
   state = next;
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state));
-  } catch {
-    /* storage unavailable (private mode) — keep in memory */
-  }
+  store.set(KEY, JSON.stringify(state));
   listeners.forEach((l) => l());
 }
 
@@ -339,6 +336,9 @@ const subscribe = (l: () => void) => {
   listeners.add(l);
   return () => listeners.delete(l);
 };
+
+/** Calls back after every change, for code outside React. Returns a function that stops it. */
+export const onProgress = subscribe;
 
 /** The latest award of points, or null if none has been made since the page loaded. */
 export function useGainEvent(): GainEvent | null {
