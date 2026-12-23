@@ -105,7 +105,7 @@ export function syncReminders(): Promise<unknown> {
     const { on, time } = loadReminders();
     await LocalNotifications.cancel({ notifications: Array.from({ length: MAX_REMINDERS }, (_, i) => ({ id: i + 1 })) });
     if (!on || !(await remindersAllowed())) return;
-    await LocalNotifications.createChannel({ id: CHANNEL, name: 'Practice reminders', importance: 3 }).catch(quiet); // Android only
+    if (Capacitor.getPlatform() === 'android') await LocalNotifications.createChannel({ id: CHANNEL, name: 'Practice reminders', importance: 3 });
     await LocalNotifications.schedule({
       notifications: planReminders(currentProgress(), getAudience(), time).map((r, i) => ({
         id: i + 1,

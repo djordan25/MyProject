@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
+import { useScrollPlace } from './lib/scroll';
 import { applyTheme, loadTheme, nextTheme } from './lib/theme';
 import Home from './pages/Home';
 import TopicPage from './pages/TopicPage';
@@ -52,6 +53,7 @@ const isActive = (to: string, path: string) =>
 export default function App() {
   const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
+  useScrollPlace();
   // The daily session and review rounds hide navigation so the learner can focus.
   const focus = path === '/today' || path.startsWith('/due');
   return (

@@ -59,10 +59,12 @@
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);
 
-    document.querySelector('.theme-toggle').click();
-    document.querySelector('.theme-toggle').click();
+    document.querySelector('.theme-toggle').click(); // auto to light
+    await sleep(500);
+    document.querySelector('.theme-toggle').click(); // light to dark
     location.hash = '#/about';
     await until(() => /What this is/.test(text()), 10);
+    await sleep(500);
     check('switches to the dark theme', document.documentElement.dataset.theme === 'dark');
     await shot('5-dark');
 
