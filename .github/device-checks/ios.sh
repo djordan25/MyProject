@@ -26,7 +26,13 @@ brew trust --formula wix/brew/applesimutils # only this one tool, on a throwaway
 brew install wix/brew/applesimutils
 applesimutils --byId "$UDID" --bundle $ID --setPermissions notifications=YES
 
-xcrun simctl launch --console-pty "$UDID" $ID > $LOG 2>&1 &
+# That restarts the simulator's home screen, and nothing can be opened until it is back.
+for _ in 1 2 3 4 5 6; do
+  sleep 20
+  xcrun simctl launch --console-pty "$UDID" $ID > $LOG 2>&1 &
+  sleep 20
+  grep -aq 'An error was encountered' $LOG || break
+done
 taken=''
 for _ in $(seq 1 300); do
   for name in $(grep -ao 'CHECK shot [a-z0-9-]*' $LOG | awk '{print $3}'); do
