@@ -16,9 +16,13 @@ xcrun simctl install "$UDID" build-ios/Build/Products/Debug-iphonesimulator/App.
 
 # Opened once by hand first: a slow machine needs the head start, and the picture and log show what went wrong if it fails.
 xcrun simctl launch --console-pty "$UDID" com.apologeticstrainer.app > screens/console.txt 2>&1 &
-sleep 45
-xcrun simctl io "$UDID" screenshot screens/0-opened.png
+for i in 1 2 3 4; do
+  sleep 30
+  xcrun simctl io "$UDID" screenshot "screens/0-opened-$i.png"
+  xcrun simctl spawn "$UDID" launchctl list | grep apologetics || echo 'The app is not running'
+done
 tail -40 screens/console.txt
+export MAESTRO_DRIVER_STARTUP_TIMEOUT=420000
 status=0
 maestro --device "$UDID" test .github/device-checks/ios.yaml --debug-output screens/maestro || status=$?
 mv ./*.png screens/ 2>/dev/null || true

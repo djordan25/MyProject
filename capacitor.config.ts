@@ -8,7 +8,7 @@ const config: CapacitorConfig = {
   appName: 'Apologetics Trainer',
   webDir: 'dist-app',
   plugins: {
-    SplashScreen: { launchAutoHide: true, launchShowDuration: 3000 }, // hidden sooner, as soon as the first screen is drawn
+    SplashScreen: { launchAutoHide: true, launchShowDuration: 10000 }, // hidden sooner, as soon as the first screen is drawn
     SystemBars: { insetsHandling: 'native', initialViewportFitValueHint: 'cover' },
     LocalNotifications: { smallIcon: 'ic_stat_reminder', iconColor: '#c74c3d', presentationOptions: ['banner', 'list', 'sound'] },
   },
