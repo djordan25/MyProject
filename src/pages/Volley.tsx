@@ -59,7 +59,7 @@ export default function Volley() {
 
   return (
     <>
-      <Link to="/play" className="back">← Games</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <div className="game-head">
         <h1>Volley</h1>
         <span className="game-score mono" aria-label={`Score ${score}`}>{score}</span>

@@ -1,6 +1,6 @@
 import type { Audience } from './profile';
 import { currentStreak, localDate, type Progress } from './progress';
-import { buildSession, reviewsIn } from './session';
+import { feedReviews } from './feed';
 import { store } from './store';
 
 /** Daily practice reminders in the phone app. The phone shows them itself, so they need no server and no connection. */
@@ -53,13 +53,12 @@ export function planReminders(p: Progress, audience: Audience | null, time: stri
     const at = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d, h, m);
     if (at.getTime() <= now || p.days.includes(localDate(at.getTime()))) return [];
     if (d >= DAILY) return [{ at, title: 'Pick up where you left off', body: 'Your place is saved. A few minutes is enough.', path: '/' }];
-    const session = buildSession(p, audience, at.getTime());
-    const reviews = reviewsIn(session);
+    const reviews = feedReviews(p, audience, at.getTime()).length;
     const streak = currentStreak(p, at.getTime());
     const keep = streak >= 2 ? ` It keeps your ${streak}-day streak going.` : '';
     return [
       reviews
-        ? { at, title: `${reviews} review${reviews === 1 ? '' : 's'} ready`, body: `About ${session.minutes} minute${session.minutes === 1 ? '' : 's'} keeps your answers fresh.${keep}`, path: '/today' }
+        ? { at, title: `${reviews} review${reviews === 1 ? '' : 's'} ready`, body: `A few minutes keeps your answers fresh.${keep}`, path: '/' }
         : { at, title: 'Time for today’s practice', body: `A few minutes keeps you moving.${keep}`, path: '/' },
     ];
   });

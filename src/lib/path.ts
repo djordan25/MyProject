@@ -17,9 +17,15 @@ export function topicCleared(p: Progress, topic: Topic): boolean {
   return Boolean(p.lessonsRead[topic.id]) && best >= SEAL_QUIZ && topic.objections.every((o) => p.drills[o.id]);
 }
 
+/** Key under which one idea of a lesson is marked as met in the feed. */
+export const ideaKey = (topicId: string, section: number): string => `${topicId}:${section}`;
+
+/** Every idea of the lesson met in the feed, one card at a time. */
+export const ideasSeen = (p: Pick<Progress, 'ideas'>, topic: Topic): boolean => topic.lesson.every((_, i) => p.ideas[ideaKey(topic.id, i)]);
+
 /** Any work already done on the topic. Work begun before the path existed is never locked away. */
 export function topicStarted(p: Progress, topic: Topic): boolean {
-  return Boolean(p.lessonsRead[topic.id]) || p.quizBest[topic.id] !== undefined || topic.objections.some((o) => p.drills[o.id]);
+  return Boolean(p.lessonsRead[topic.id]) || p.quizBest[topic.id] !== undefined || topic.objections.some((o) => p.drills[o.id]) || topic.lesson.some((_, i) => p.ideas[ideaKey(topic.id, i)]);
 }
 
 export type StepState = 'cleared' | 'open' | 'locked';

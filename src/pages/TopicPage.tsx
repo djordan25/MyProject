@@ -33,7 +33,7 @@ export default function TopicPage() {
     const blocker = access.blocker;
     return (
       <>
-        <Link to={track ? `/track/${track.id}` : '/'} className="back">← {track ? track.title : 'Home'}</Link>
+        <Link to={track ? `/track/${track.id}` : '/path'} className="back">← {track ? track.title : 'Path'}</Link>
         <h1 className="track-title"><Emblem topic={topic} size={64} /> {topic.title}</h1>
         <section className="card locked-card">
           <span className="lock-tile lg"><EdIcon name="Lock" size="md" aria-hidden /></span>
@@ -61,7 +61,7 @@ export default function TopicPage() {
 
   return (
     <>
-      <Link to={track ? `/track/${track.id}` : '/'} className="back">← {track ? track.title : 'Home'}</Link>
+      <Link to={track ? `/track/${track.id}` : '/path'} className="back">← {track ? track.title : 'Path'}</Link>
       <h1 className="track-title"><Emblem topic={topic} size={64} /> {topic.title}</h1>
       <SealStatus key={topic.id} topic={topic} />
       {topicCleared(p, topic) && access.next && access.next.state !== 'locked' && (

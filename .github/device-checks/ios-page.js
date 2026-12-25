@@ -31,8 +31,18 @@
     check('opens to the first question', await until(() => /Be ready with an answer/.test(text()), 60));
     await shot('1-first-run');
     button(/skeptical/i).click();
-    check('answering it opens home', await until(() => /Start the lesson/.test(text()), 10));
+    check('answering it opens the feed', await until(() => /What would you say/.test(text()), 10));
     await shot('2-home');
+    button(/Show a strong answer/).click();
+    (await until(() => button(/^Solid$/), 10)).click();
+    const award = await until(() => document.querySelector('.award-close'), 10);
+    check('the first answer earns its award', award);
+    await shot('2-award');
+    award?.click();
+    document.querySelectorAll('.fcard')[0].querySelector('[data-next]').click();
+    const feed = document.querySelector('.feed-cards');
+    check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
+    await shot('2-second-card');
 
     location.hash = '#/progress';
     const toggle = await until(() => document.querySelector('[role=switch]'), 10);

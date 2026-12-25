@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
 import { useScrollPlace } from './lib/scroll';
 import { applyTheme, loadTheme, nextTheme } from './lib/theme';
 import Home from './pages/Home';
+import PathPage from './pages/PathPage';
 import TopicPage from './pages/TopicPage';
 import TrackPage from './pages/TrackPage';
 import Practice from './pages/Practice';
@@ -15,7 +16,6 @@ import Privacy from './pages/Privacy';
 import MixedQuiz from './pages/MixedQuiz';
 import RecallPage from './pages/RecallPage';
 import NotFound from './pages/NotFound';
-import Session from './pages/Session';
 import DueSession from './pages/DueSession';
 import Verses from './pages/Verses';
 import Journal from './pages/Journal';
@@ -31,34 +31,37 @@ import Exam from './pages/Exam';
 import Seal from './components/Seal';
 import { PassageProvider } from './components/PassagePopup';
 import XpToast from './components/XpToast';
+import AwardMoment from './components/AwardMoment';
+import { useAudience } from './lib/profile';
 
 const NAV: { to: string; label: string; icon: EdIconName }[] = [
-  { to: '/', label: 'Home', icon: 'House' },
-  { to: '/practice', label: 'Practice', icon: 'MessagesSquare' },
-  { to: '/play', label: 'Play', icon: 'Gamepad2' },
+  { to: '/', label: 'Today', icon: 'Flame' },
+  { to: '/path', label: 'Path', icon: 'Map' },
+  { to: '/play', label: 'Practice', icon: 'MessagesSquare' },
   { to: '/progress', label: 'Progress', icon: 'ChartNoAxesColumn' },
   { to: '/search', label: 'Search', icon: 'Search' },
 ];
 
-/** Home stays active while browsing a track or topic. */
-const isActive = (to: string, path: string) =>
-  to === '/'
-    ? path === '/' || path.startsWith('/track') || path.startsWith('/topic') || path.startsWith('/boss') || path.startsWith('/exam')
-    : to === '/practice'
-      ? ['/practice', '/verses'].some((x) => path.startsWith(x))
-      : to === '/play'
-        ? ['/play', '/quiz', '/recall'].some((x) => path.startsWith(x))
-      : path.startsWith(to) || (to === '/progress' && ['/journal', '/due'].some((x) => path.startsWith(x)));
+/** The pages that belong to each tab, besides its own. */
+const UNDER: Record<string, string[]> = {
+  '/path': ['/path', '/track', '/topic', '/boss', '/exam'],
+  '/play': ['/play', '/practice', '/verses', '/quiz', '/recall', '/timeline'],
+  '/progress': ['/progress', '/journal', '/due'],
+  '/search': ['/search'],
+};
+const isActive = (to: string, path: string) => (to === '/' ? path === '/' : UNDER[to].some((x) => path.startsWith(x)));
 
 export default function App() {
   const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
   useScrollPlace();
-  // The daily session and review rounds hide navigation so the learner can focus.
-  const focus = path === '/today' || path.startsWith('/due');
+  // Review rounds hide navigation so the learner can focus.
+  const focus = path.startsWith('/due');
+  // The feed fills the screen between the bars, and scrolls by itself.
+  const feeding = useAudience() !== null && path === '/';
   return (
     <PassageProvider>
-      <div className={`app${focus ? ' focus' : ''}`}>
+      <div className={`app${focus ? ' focus' : ''}${feeding ? ' feeding' : ''}`}>
         <div className="appbar">
           <EdAppBar
             brand={
@@ -81,6 +84,7 @@ export default function App() {
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/path" element={<PathPage />} />
             <Route path="/track/:trackId" element={<TrackPage />} />
             <Route path="/topic/:topicId/*" element={<TopicPage />} />
             <Route path="/practice" element={<Practice />} />
@@ -91,7 +95,7 @@ export default function App() {
             <Route path="/privacy" element={<Privacy />} />
             <Route path="/quiz" element={<MixedQuiz />} />
             <Route path="/recall" element={<RecallPage />} />
-            <Route path="/today" element={<Session />} />
+            <Route path="/today" element={<Navigate to="/" replace />} />
             <Route path="/due/:trackId?" element={<DueSession />} />
             <Route path="/verses" element={<Verses />} />
             <Route path="/journal" element={<Journal />} />
@@ -108,6 +112,7 @@ export default function App() {
           </Routes>
         </main>
         <XpToast />
+        <AwardMoment />
         <nav className="tabbar" aria-label="Main">
           {NAV.map((n) => (
             <Link key={n.to} to={n.to} className={isActive(n.to, path) ? 'active' : undefined} aria-current={isActive(n.to, path) ? 'page' : undefined}>

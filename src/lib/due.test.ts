@@ -52,7 +52,7 @@ describe('what is due', () => {
     const sunni = ownTopics(getTrack('islam-sunni')!);
     const s = buildDueSession(sunni, p, now);
     expect([s.drills.length, s.recall.length, s.quiz.length]).toEqual([DUE_ROUND.objections, DUE_ROUND.recall, DUE_ROUND.quiz]);
-    expect(s.drills.every((d) => d.kind === 'review' && sunni.includes(d.topic))).toBe(true);
+    expect(s.drills.every((d) => sunni.includes(d.topic))).toBe(true);
     const bank = new Set(sunni.flatMap((t) => [...t.quiz, ...recallItems(t)]).map((x) => x.id));
     expect([...s.quiz, ...s.recall].every((x) => bank.has(x.id))).toBe(true);
     expect(new Set(s.recall.map(sectionOf)).size).toBe(s.recall.length);

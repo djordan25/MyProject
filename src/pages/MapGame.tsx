@@ -41,7 +41,7 @@ export default function MapGame() {
 
   const head = (
     <>
-      <Link to="/play" className="back">← Games</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <div className="game-head">
         <h1>Where was it?</h1>
         <span className="game-score mono" aria-label={`${right} right`}>{right}/{questions.length}</span>

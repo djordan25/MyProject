@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import passages from '../content/data/passages.json';
 import { compareRecall, firstLetters, STARTER_SETS, suggestFromRecall, verseId } from './verses';
-import { buildSession } from './session';
+import { feedReviews } from './feed';
 import { emptyProgress, type Progress } from './progress';
 
 describe('memory verses', () => {
@@ -30,11 +30,11 @@ describe('memory verses', () => {
     expect(suggestFromRecall(3, 10)).toBe('again');
   });
 
-  it('adds a due saved verse to the daily session, and leaves it out once it is not due', () => {
+  it('brings a due saved verse into the feed, and leaves it out once it is not due', () => {
     const p: Progress = { ...emptyProgress(), verses: ['John 14:6'] };
-    expect(buildSession(p).verse).toBe('John 14:6');
+    expect(feedReviews(p, null)).toMatchObject([{ kind: 'recite', ref: 'John 14:6' }]);
     const id = verseId('John 14:6');
     const later: Progress = { ...p, drills: { [id]: 'got' }, review: { [id]: { due: Date.now() + 5 * 864e5, streak: 2 } } };
-    expect(buildSession(later).verse).toBeNull();
+    expect(feedReviews(later, null)).toEqual([]);
   });
 });

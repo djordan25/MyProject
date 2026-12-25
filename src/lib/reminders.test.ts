@@ -37,12 +37,12 @@ describe('practice reminders', () => {
     expect(r[1].body).not.toContain('streak');
   });
 
-  it('say how many reviews will be ready by then, and open today’s practice', () => {
+  it('say how many reviews will be ready by then, and open the feed', () => {
     const o = topics[0].objections[0].id;
     const p = { drills: { [o]: 'got' as const }, review: { [o]: { due: at(2026, 3, 4, 9), streak: 1 } } };
     const r = plan(p);
     expect(r[0]).toMatchObject({ title: 'Time for today’s practice', path: '/' });
-    expect(r[2]).toMatchObject({ title: '1 review ready', path: '/today' });
+    expect(r[2]).toMatchObject({ title: '1 review ready', path: '/' });
   });
 
   it('never name a lesson or a religion, since others may see a lock screen', () => {

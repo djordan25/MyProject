@@ -1,0 +1,98 @@
+import { getTopic } from '../content';
+import { asks, buildFeed, feedScore, isReturn, wasRight, withReturn, type FeedAnswer, type FeedCard } from './feed';
+import { nextUp } from './nextUp';
+import { ideaKey, ideasSeen, topicCleared } from './path';
+import type { Audience } from './profile';
+import { currentProgress, localDate, progress, XP, type Confidence, type Progress } from './progress';
+import { store } from './store';
+
+/** A round of the feed under way, kept on the device so that leaving it loses nothing. */
+export interface Round {
+  /** The local date it was made on. A new day starts a new round. */
+  day: string;
+  audience: Audience | null;
+  /** The step of the path it leads up to, if it ends on one. */
+  step: string;
+  cards: FeedCard[];
+  answers: Record<string, FeedAnswer>;
+  /** The card the learner is on. */
+  at: number;
+  /** Lessons cleared during the round. */
+  cleared: string[];
+}
+
+const KEY = 'apologetics-feed';
+
+/** Identifies the challenge or exam that comes next, so that a round asking for one already passed is not shown again. */
+function stepKey(p: Progress, audience: Audience | null): string {
+  const n = nextUp(p, audience);
+  return n?.kind === 'boss' ? n.step.key : n?.kind === 'exam' ? `exam:${n.track.id}` : '';
+}
+
+export function newRound(audience: Audience | null, p: Progress = currentProgress(), now = Date.now()): Round {
+  return { day: localDate(now), audience, step: stepKey(p, audience), cards: buildFeed(p, audience, now), answers: {}, at: 0, cleared: [] };
+}
+
+/** The round to show on opening the feed: the one under way, or a new one if it is from another day or has been overtaken. */
+export function openRound(audience: Audience | null, now = Date.now()): Round {
+  const p = currentProgress();
+  try {
+    const r = JSON.parse(store.get(KEY) ?? 'null') as Round | null;
+    const passed = r?.step && r.step !== stepKey(p, audience);
+    if (r && Array.isArray(r.cards) && r.answers && r.day === localDate(now) && r.audience === audience && !passed) return r;
+  } catch {
+    /* a damaged record: start again */
+  }
+  return newRound(audience, p, now);
+}
+
+export const saveRound = (r: Round): void => store.set(KEY, JSON.stringify(r));
+export const clearFeed = (): void => store.set(KEY, null);
+
+export const left = (r: Round): number => r.cards.filter((c) => asks(c) && r.answers[c.key] === undefined).length;
+export const firstLeft = (r: Round): number => r.cards.findIndex((c) => asks(c) && r.answers[c.key] === undefined);
+/** Cards answered right or called Solid, each counted once however often it came back. */
+export const rightIn = (r: Round): number => {
+  const right = r.cards.filter((c) => wasRight(c, r.answers[c.key]));
+  return new Set(right.map((c) => (isReturn(c) ? c.key.slice(0, -1) : c.key))).size;
+};
+
+/** Marks a lesson read once every idea in it has been met, and records its quiz once the feed has asked enough of it. */
+function settle(topicId: string): boolean {
+  const topic = getTopic(topicId);
+  if (!topic || topicCleared(currentProgress(), topic)) return false;
+  if (ideasSeen(currentProgress(), topic)) progress.markLessonRead(topicId);
+  const score = feedScore(currentProgress(), topic);
+  if (score !== null) progress.recordQuiz(topicId, score);
+  return topicCleared(currentProgress(), topic);
+}
+
+const settled = (r: Round, topicId: string): Round => (settle(topicId) ? { ...r, cleared: [...r.cleared, topicId] } : r);
+
+/** Records one answer in the learner's progress and in the round, where a miss puts the card back a few places on. */
+export function answerCard(r: Round, card: FeedCard, a: FeedAnswer): Round {
+  if (!asks(card) || r.answers[card.key] !== undefined) return r;
+  if (card.kind === 'objection' || card.kind === 'recite') {
+    progress.rateDrill(card.id, a as Confidence);
+  } else if (card.kind !== 'idea' && card.kind !== 'step') {
+    const right = wasRight(card, a);
+    progress.recordAnswer(card.id, right);
+    if (right) progress.award(XP.quizCorrect);
+    else progress.recordPractice();
+  }
+  let next: Round = { ...r, answers: { ...r.answers, [card.key]: a }, cards: withReturn(r.cards, card.key, a) };
+  if ('topicId' in card) next = settled(next, card.topicId);
+  if (left(r) > 0 && left(next) === 0) progress.finishRound();
+  return next;
+}
+
+/** Moves to a card. Ideas already passed on the way count as met. */
+export function moveTo(r: Round, at: number): Round {
+  let next = { ...r, at };
+  for (const c of r.cards.slice(0, at)) {
+    if (c.kind !== 'idea' || currentProgress().ideas[ideaKey(c.topicId, c.section)]) continue;
+    progress.meetIdea(ideaKey(c.topicId, c.section));
+    next = settled(next, c.topicId);
+  }
+  return next;
+}

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 export default function Privacy() {
   return (
     <>
-      <Link to="/" className="back">← Home</Link>
+      <Link to="/path" className="back">← Path</Link>
       <h1>Privacy</h1>
       <section className="card lesson">
         <h2>The short version</h2>

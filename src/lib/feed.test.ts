@@ -1,0 +1,240 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { getTopic, topics } from '../content';
+import passages from '../content/data/passages.json';
+import { ARGUMENTS } from '../content/games';
+import { VERSE_GAPS } from '../content/verseGaps';
+import { AWARDS, newAwards } from './awards';
+import { asks, buildFeed, ENOUGH_ASKED, feedReviews, isReturn, ROUND, standsAlone, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
+import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from './feedState';
+import { nextUp } from './nextUp';
+import { topicCleared } from './path';
+import { orderedTracks } from './profile';
+import { currentProgress, emptyProgress, progress, type Progress } from './progress';
+
+const DAY = 864e5;
+const NOW = new Date(2026, 2, 2, 12).getTime();
+const good = (c: FeedCard): FeedAnswer => (c.kind === 'judge' ? c.verdict : c.kind === 'choice' || c.kind === 'verse' ? c.answer : 'solid');
+const bad = (c: FeedCard): FeedAnswer => (c.kind === 'judge' ? 'nothing' : c.kind === 'choice' || c.kind === 'verse' ? (c.answer + 1) % c.options.length : 'again');
+
+/** Goes through a round from top to bottom, as a learner swiping would. */
+function play(r: Round, answer = good): Round {
+  let now = r;
+  for (let i = 0; i < now.cards.length; i++) {
+    now = moveTo(now, i);
+    if (asks(now.cards[i])) now = answerCard(now, now.cards[i], answer(now.cards[i]));
+  }
+  return moveTo(now, now.cards.length);
+}
+/** A record in which everything in these lessons was practiced long ago. */
+const allDue = (ts = topics): Progress => ({
+  ...emptyProgress(),
+  drills: Object.fromEntries(ts.flatMap((t) => t.objections.map((o) => [o.id, 'got' as const]))),
+  quizLog: Object.fromEntries(ts.flatMap((t) => t.quiz.map((q) => [q.id, 1]))),
+});
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  vi.setSystemTime(NOW);
+  const saved = new Map<string, string>();
+  vi.stubGlobal('localStorage', { getItem: (k: string) => saved.get(k) ?? null, setItem: (k: string, v: string) => saved.set(k, v), removeItem: (k: string) => saved.delete(k) });
+  progress.reset();
+});
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
+
+describe('a round of the feed', () => {
+  it('starts a new learner on the first lesson of their path, with nothing twice', () => {
+    for (const [audience, first] of [['skeptic', orderedTracks('skeptic')[0].sections[0].topicIds[0]], ['muslim', 'islam-understanding'], ['doubts', 'problem-of-evil']] as const) {
+      const cards = buildFeed(emptyProgress(), audience, NOW);
+      expect(cards.length).toBeGreaterThanOrEqual(ROUND - 1);
+      expect(cards.length).toBeLessThanOrEqual(ROUND);
+      expect(cards[0]).toMatchObject({ kind: 'objection', topicId: first });
+      expect(new Set(cards.map((c) => c.key)).size).toBe(cards.length);
+      expect(cards.every((c) => !('topicId' in c) || c.topicId === first)).toBe(true);
+      expect(new Set(cards.map((c) => c.kind))).toEqual(new Set(['objection', 'idea', 'choice', 'judge', 'verse']));
+    }
+  });
+
+  it('keeps an objection with its comeback, and an idea with its question', () => {
+    for (let n = 0; n < 40; n++) {
+      const cards = buildFeed(emptyProgress(), 'skeptic', NOW);
+      cards.forEach((c, i) => {
+        if (c.kind === 'objection' && c.after) expect(cards[i - 1]).toMatchObject({ kind: 'objection', says: c.after });
+      });
+    }
+  });
+
+  it('weaves in up to four cards that are due, and still makes room for the lesson', () => {
+    const p = allDue(topics.slice(20, 24));
+    const due = feedReviews(p, 'skeptic', NOW);
+    expect(due).toHaveLength(4);
+    const cards = buildFeed(p, 'skeptic', NOW);
+    const keys = new Set(cards.map((c) => c.key));
+    expect(due.filter((c) => c.kind === 'objection').every((c) => keys.has(c.key))).toBe(true);
+    expect(cards.length).toBeLessThanOrEqual(ROUND);
+    expect(cards.filter((c) => c.kind === 'idea').length).toBeGreaterThan(0);
+    expect(feedReviews(emptyProgress(), 'skeptic', NOW)).toEqual([]);
+  });
+
+  it('still has cards for someone who has finished everything', () => {
+    const p = { ...allDue(), lessonsRead: Object.fromEntries(topics.map((t) => [t.id, true])), quizBest: Object.fromEntries(topics.map((t) => [t.id, 1])) };
+    p.bosses = Object.fromEntries(orderedTracks('all').flatMap((t) => t.sections.map((_, i) => [`${t.id}:${i}`, 1])));
+    p.exams = Object.fromEntries(orderedTracks('all').map((t) => [t.id, 1]));
+    expect(nextUp(p, 'all')).toBeNull();
+    expect(buildFeed(p, 'all', NOW).length).toBeGreaterThan(6);
+  });
+});
+
+describe('answering cards', () => {
+  it('brings a missed card back once, a few places on, with its options in a new order', () => {
+    const cards = buildFeed(emptyProgress(), 'skeptic', NOW);
+    for (const c of cards.filter(asks)) {
+      const next = withReturn(cards, c.key, bad(c));
+      expect(next).toHaveLength(cards.length + 1);
+      const back = next.findIndex(isReturn);
+      expect(back).toBeGreaterThan(cards.indexOf(c));
+      const after = next[back + 1];
+      if (after?.kind === 'objection') expect(after.after).toBeUndefined();
+      if (c.kind === 'choice' || c.kind === 'verse') {
+        const b = next[back] as CardOf<'choice'>;
+        expect(b.options[b.answer]).toBe(c.options[c.answer]);
+        expect(b.options).not.toEqual(c.options);
+      }
+      expect(withReturn(next, next[back].key, bad(c))).toHaveLength(next.length);
+      expect(withReturn(cards, c.key, good(c))).toBe(cards);
+    }
+  });
+
+  it('records answers where lessons and quizzes do, and an answer cannot be changed', () => {
+    const r = newRound('skeptic');
+    const quiz = r.cards.find((c): c is CardOf<'choice'> => c.kind === 'choice')!;
+    const missed = answerCard(r, quiz, bad(quiz));
+    expect(currentProgress().quizLog[quiz.id]).toBe(0);
+    expect(answerCard(missed, quiz, quiz.answer)).toBe(missed);
+    const said = r.cards[0] as CardOf<'objection'>;
+    answerCard(missed, said, 'solid');
+    expect(currentProgress().confidence[said.id]).toBe('solid');
+    expect(currentProgress().days).toHaveLength(1);
+  });
+
+  it('clears a lesson after everything in it has been met and enough questions answered, then moves on', () => {
+    const first = nextUp(currentProgress(), 'skeptic');
+    const topic = first?.kind === 'topic' ? first.topic : undefined;
+    let rounds = 0;
+    while (!topicCleared(currentProgress(), topic!) && rounds < 6) {
+      const r = play(newRound('skeptic'));
+      expect(left(r)).toBe(0);
+      rounds++;
+      if (topicCleared(currentProgress(), topic!)) expect(r.cleared).toEqual([topic!.id]);
+    }
+    const p = currentProgress();
+    expect(rounds).toBeGreaterThan(1);
+    expect(rounds).toBeLessThanOrEqual(4);
+    expect(topic!.quiz.filter((q) => p.quizLog[q.id] !== undefined).length).toBeGreaterThanOrEqual(ENOUGH_ASKED);
+    expect(p.rounds).toBe(rounds);
+    expect(nextUp(p, 'skeptic')).not.toMatchObject({ kind: 'topic', topic });
+  });
+
+  it('does not clear a lesson for someone who keeps getting its questions wrong', () => {
+    for (let i = 0; i < 5; i++) play(newRound('skeptic'), bad);
+    const first = getTopic(orderedTracks('skeptic')[0].sections[0].topicIds[0])!;
+    expect(currentProgress().lessonsRead[first.id]).toBe(true);
+    expect(topicCleared(currentProgress(), first)).toBe(false);
+  });
+
+  it('ends on the section challenge once it is open, and drops that round when it has been passed', () => {
+    for (let i = 0; i < 40 && nextUp(currentProgress(), 'skeptic')?.kind === 'topic'; i++) play(newRound('skeptic'));
+    const next = nextUp(currentProgress(), 'skeptic');
+    expect(next?.kind).toBe('boss');
+    const r = openRound('skeptic');
+    expect(r.cards[r.cards.length - 1]).toMatchObject({ kind: 'step', to: expect.stringMatching(/^\/boss\//) });
+    saveRound(r);
+    if (next?.kind === 'boss') progress.recordBoss(next.step.key, 1);
+    expect(openRound('skeptic').cards.some((c) => c.kind === 'step')).toBe(false);
+  });
+});
+
+describe('the saved round', () => {
+  it('is picked up again the same day, and replaced on another day, for another focus or after a reset', () => {
+    const r = moveTo(newRound('skeptic'), 2);
+    saveRound(r);
+    expect(openRound('skeptic')).toEqual(r);
+    expect(openRound('muslim').cards[0]).toMatchObject({ topicId: 'islam-understanding' });
+    expect(openRound('skeptic', NOW + DAY)).toMatchObject({ at: 0, answers: {} });
+    clearFeed();
+    expect(openRound('skeptic').at).toBe(0);
+    localStorage.setItem('apologetics-feed', '{"cards":');
+    expect(openRound('skeptic').cards.length).toBeGreaterThan(5);
+  });
+
+  it('counts what is left and what was right, a returned card once', () => {
+    let r = newRound('skeptic');
+    const quiz = r.cards.find((c) => c.kind === 'choice')!;
+    const total = left(r);
+    r = answerCard(r, quiz, bad(quiz));
+    expect(left(r)).toBe(total);
+    expect(rightIn(r)).toBe(0);
+    const back = r.cards.find(isReturn)!;
+    r = answerCard(r, back, good(back));
+    expect(rightIn(r)).toBe(1);
+    expect(firstLeft(r)).toBe(0);
+  });
+});
+
+describe('the material', () => {
+  it('has enough questions that stand alone to clear any lesson', () => {
+    for (const t of topics) expect(t.quiz.filter(standsAlone).length, t.id).toBeGreaterThanOrEqual(ENOUGH_ASKED);
+  });
+
+  it('has a key line for every part of every lesson, since that is the idea card', () => {
+    for (const t of topics) for (const s of t.lesson) expect(s.keyLine, `${t.id}: ${s.heading}`).toBeTruthy();
+  });
+
+  it('gives arguments ids of their own, because answers to them share the quiz record', () => {
+    const ids = [...ARGUMENTS.map((a) => a.id), ...topics.flatMap((t) => t.quiz.map((q) => q.id))];
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('quotes each verse exactly as the bundled Berean text has it, with four different words to choose from', () => {
+    const all = passages as unknown as Record<string, { v?: [string, string][] }>;
+    for (const g of VERSE_GAPS) {
+      const text = all[g.ref]?.v?.map(([, t]) => t).join(' ') ?? '';
+      expect(text, g.ref).toContain(g.text.replace(/[{}]/g, ''));
+      const words = [...g.text.matchAll(/\{(.+?)\}/g)].map((m) => m[1]);
+      expect(new Set(words).size, g.ref).toBe(1);
+      expect(new Set([words[0], ...g.wrong].map((w) => w.toLowerCase())).size, g.ref).toBe(4);
+    }
+    expect(new Set(VERSE_GAPS.map((g) => g.ref)).size).toBe(VERSE_GAPS.length);
+  });
+});
+
+describe('awards', () => {
+  it('are none for a new learner, and each can be reached only once', () => {
+    expect(newAwards(emptyProgress())).toEqual([]);
+    expect(new Set(AWARDS.map((a) => a.id)).size).toBe(AWARDS.length);
+    progress.rateDrill(topics[0].objections[0].id, 'shaky');
+    expect(newAwards(currentProgress()).map((a) => a.id)).toEqual(['first-answer']);
+    progress.giveAwards(['first-answer']);
+    expect(newAwards(currentProgress())).toEqual([]);
+    expect(currentProgress().awards).toEqual({ 'first-answer': '2026-03-02' });
+  });
+
+  it('notice something missed and then answered right', () => {
+    const q = topics[0].quiz[0].id;
+    progress.recordAnswer(q, true);
+    expect(currentProgress().recovered).toBe(0);
+    progress.recordAnswer(q, false);
+    progress.recordAnswer(q, true);
+    expect(currentProgress().recovered).toBe(1);
+    progress.rateDrill('x', 'again');
+    progress.rateDrill('x', 'solid');
+    expect(currentProgress().recovered).toBe(2);
+  });
+
+  it('count solid replies to comebacks', () => {
+    for (const o of topics[0].objections.slice(0, 3)) progress.rateDrill(`${o.id}.0`, 'solid');
+    expect(newAwards(currentProgress()).map((a) => a.id)).toEqual(['held-ground']);
+  });
+});

@@ -57,6 +57,16 @@ console.log('     web view:', await run('return navigator.userAgent'), '| top in
 await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
 await sleep(1500);
 shot('2-home');
+const press = (words) => run(`const b = [...document.querySelectorAll('button')].find(b => ${words}.test(b.textContent)); b?.click(); return Boolean(b)`);
+check('answering it opens the feed', await until(() => press('/Show a strong answer/'), 10));
+await until(() => press('/^Solid$/'), 10);
+check('the first answer earns its award', await until(() => run('return Boolean(document.querySelector(".award-close"))'), 10));
+shot('2-award');
+await press('/^Continue$/');
+await sleep(500);
+await run('document.querySelector(".fcard [data-next]").click()');
+check('Next moves to the second card', await until(() => run('const f = document.querySelector(".feed-cards"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
+shot('2-second-card');
 
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };

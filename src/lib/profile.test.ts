@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { orderedTopics, orderedTracks } from './profile';
 import { forSpeech } from './speech';
-import { buildSession } from './session';
+import { buildFeed } from './feed';
 import { emptyProgress, type Progress } from './progress';
 
 const empty: Progress = emptyProgress();
@@ -19,9 +19,9 @@ describe('audience ordering', () => {
     expect(new Set(doubts.map((t) => t.id)).size).toBe(orderedTopics('all').length);
   });
 
-  it('picks the new objection in the daily session from the chosen track', () => {
-    expect(buildSession(empty, 'muslim').drills[0].topic.id).toBe('islam-understanding');
-    expect(buildSession(empty, 'doubts').drills[0].topic.id).toBe('problem-of-evil');
+  it('draws the feed’s first new cards from the chosen track', () => {
+    expect(buildFeed(empty, 'muslim')[0]).toHaveProperty('topicId', 'islam-understanding');
+    expect(buildFeed(empty, 'doubts')[0]).toHaveProperty('topicId', 'problem-of-evil');
   });
 });
 

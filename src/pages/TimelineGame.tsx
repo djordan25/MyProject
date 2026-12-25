@@ -44,7 +44,7 @@ export default function TimelineGame() {
 
   return (
     <>
-      <Link to="/play" className="back">← Games</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <div className="game-head">
         <h1>Timeline</h1>
         <span className="game-score mono" aria-label={`${total} placed correctly in ${rounds} rounds`}>{rounds ? `${total}/${rounds * HAND}` : ''}</span>

@@ -10,6 +10,8 @@ import PlayerStrip from '../components/PlayerStrip';
 import DueCard from '../components/DueCard';
 import ReminderCard from '../components/ReminderCard';
 import { bridge, isNative } from '../lib/native';
+import Awards from '../components/Awards';
+import { clearFeed } from '../lib/feedState';
 
 export default function ProgressPage() {
   const p = useProgress();
@@ -37,6 +39,7 @@ export default function ProgressPage() {
       </div>
       <DueCard />
       <ReminderCard />
+      <Awards />
       {topLevelTracks.flatMap((t) => [t, ...subtracksOf(t)]).map((track) => {
         const pct = Math.round(trackCompletion(p, track) * 100);
         return (
@@ -89,11 +92,16 @@ export default function ProgressPage() {
               e.target.value = '';
               if (!file) return;
               if (!confirm('Replace the progress on this device with the backup?')) return;
-              if (!progress.importJson(await file.text())) alert('That file is not a valid progress backup.');
+              if (progress.importJson(await file.text())) clearFeed();
+              else alert('That file is not a valid progress backup.');
             }}
           />
         </label>
-        <EdButton variant="ghost" onClick={() => confirm('Reset all progress?') && progress.reset()}>Reset progress</EdButton>
+        <EdButton variant="ghost" onClick={() => {
+            if (!confirm('Reset all progress?')) return;
+            progress.reset();
+            clearFeed();
+          }}>Reset progress</EdButton>
       </div>
     </>
   );
