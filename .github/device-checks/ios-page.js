@@ -4,7 +4,8 @@
   const log = (s) => console.log(`CHECK ${s}`);
   const check = (name, ok, detail = '') => log(`${ok ? 'ok' : 'FAIL'} ${name}${detail === '' ? '' : ` (${detail})`}`);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const shot = async (name) => { await sleep(1500); log(`shot ${name}`); await sleep(9000); };
+  // Pictures are asked for through the log and can take a while, so the screen is held still for each one.
+  const shot = async (name, hold = 9000) => { await sleep(1500); log(`shot ${name}`); await sleep(hold); };
   const until = async (fn, seconds) => {
     for (let i = 0; i < seconds * 4; i++) {
       const v = await fn();
@@ -32,17 +33,8 @@
     await shot('1-first-run');
     button(/skeptical/i).click();
     check('answering it opens the feed', await until(() => /What would you say/.test(text()), 10));
-    await shot('2-home');
-    button(/Show a strong answer/).click();
-    (await until(() => button(/^Solid$/), 10)).click();
-    const award = await until(() => document.querySelector('.award-close'), 10);
-    check('the first answer earns its award', award);
-    await shot('2-award');
-    award?.click();
-    document.querySelectorAll('.fcard')[0].querySelector('[data-next]').click();
-    const feed = document.querySelector('.feed-cards');
-    check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
-    await shot('2-second-card');
+    await shot('2-home', 15000);
+    await shot('2-home-later', 15000);
 
     location.hash = '#/progress';
     const toggle = await until(() => document.querySelector('[role=switch]'), 10);
@@ -65,10 +57,26 @@
     check('the reminder arrives', /practice|review/i.test(title), title);
     await sleep(8000);
 
+    // Only now, because the app does not remind anyone who has already practiced that day.
+    location.hash = '#/';
+    await until(() => button(/Show a strong answer/), 10);
+    button(/Show a strong answer/).click();
+    (await until(() => button(/^Solid$/), 10)).click();
+    const award = await until(() => document.querySelector('.award-close'), 10);
+    check('the first answer earns its award', award);
+    await shot('4-award');
+    award?.click();
+    document.querySelectorAll('.fcard')[0].querySelector('[data-next]').click();
+    const feed = document.querySelector('.feed-cards');
+    check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
+    await shot('4-second-card', 15000);
+
     const from = Date.now();
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);
 
+    location.hash = '#/progress'; // the feed has no footer, where the theme button is
+    await until(() => document.querySelector('.theme-toggle')?.offsetParent, 10);
     document.querySelector('.theme-toggle').click(); // auto to light
     await sleep(500);
     document.querySelector('.theme-toggle').click(); // light to dark
