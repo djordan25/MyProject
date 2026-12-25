@@ -71,11 +71,14 @@ check('brings back lost progress', /"xp":45/.test(await run('return localStorage
 await run('location.hash = "#/progress"');
 await sleep(800);
 shell('input keyevent 4');
-await sleep(800);
-check('back returns to the last page', ['', '#/'].includes(await run('return location.hash')));
+// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
+const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
+const onTop = () => shell('dumpsys activity activities').split('\n').filter((l) => /topResumedActivity/.test(l)).join(' ').trim();
+const wentBack = await soon(async () => ['', '#/'].includes(await run('return location.hash')));
+if (!wentBack) shot('back-stuck');
+check('back returns to the last page', wentBack, `${await run('return location.hash')} ${shell('dumpsys window').split('\n').filter((l) => /mCurrentFocus/.test(l)).join(' ').trim()}`);
 shell('input keyevent 4');
-await sleep(1500);
-check('back from home leaves the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));
+check('back from home leaves the app', await soon(() => !onTop().includes(ID)), onTop());
 await open();
 
 // Reading aloud: the call resolves once the sentence has been spoken.
