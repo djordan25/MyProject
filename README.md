@@ -7,7 +7,7 @@ A web, iPhone and Android app for learning Christian apologetics: lessons steppe
 ## Stack
 
 - **Vite + React + TypeScript** — static site, no server, no database.
-- **EditorialUI v0.8.0** (`github:djordan25/EditorialUi#v0.8.0`) — components (`Ed*`) and design tokens (`--ed-*`). Inter Tight and JetBrains Mono are bundled with `@fontsource` so the app works offline.
+- **EditorialUI v0.8.0** (`github:djordan25/EditorialUi#v0.8.0`) — components (`Ed*`) and design tokens (`--ed-*`). Inter Tight and JetBrains Mono are bundled with `@fontsource` so the app works offline. The kit is a private repository: installing needs access to it, and GitHub's builds use a read-only token saved as the `EDITORIAL_UI_TOKEN` Actions secret (when the token expires, make a new one and replace the secret).
 - **vite-plugin-pwa** — manifest + service worker (installable, offline).
 - **HashRouter + relative base** — deploys to any static host with zero config.
 - **localStorage** for progress.
