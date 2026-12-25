@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false } # the saved login would be sent in place of the design kit's key
       - uses: actions/setup-node@v4
         with:
           node-version: 22
