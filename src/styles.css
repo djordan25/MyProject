@@ -678,6 +678,9 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fgap { display: inline-block; min-width: 3.6em; text-align: center; border-bottom: 3px solid var(--at-rubric); color: var(--at-rubric-ink); font-weight: 700; line-height: 1.1; }
 .fgap.ok { min-width: 0; color: var(--at-right); border-color: var(--at-right); }
 .fcard.on-finish h2 { font-size: clamp(36px, 10.5vw, 46px); }
+/* Pressed in once its card is the one on the screen, which is when the round's header takes the card's color. */
+.on-finish .seal { opacity: 0; }
+.on-finish ~ * .seal { opacity: 1; animation: stamp var(--ed-transition-spring) 0.15s backwards; }
 .ftally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 0; border-block: 1px solid rgb(255 255 255 / 0.22); }
 .ftally b { display: block; font-size: 34px; line-height: 1.1; font-weight: 600; }
 .ftally span { display: block; font-size: 14px; line-height: 1.3; opacity: 0.8; }
