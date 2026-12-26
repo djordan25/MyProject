@@ -1,13 +1,13 @@
 import { topics, trackForTopic, type QuizQuestion, type Topic } from '../content';
 import { ARGUMENTS, TIMELINE, type TimelineEvent } from '../content/games';
 import { buildCard, conversationCards, datesCard, judgeCard, objectionCard, placeCard, quizCard, recallCard, replyCard, type Card } from './cards';
-import type { Drill } from './due';
+import { dueObjections, objectionsIn, type Drill } from './due';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, HAND } from './games';
 import { mapQuestion, placesIn } from './mapGame';
 import { topicStarted } from './path';
 import { isDue, type Progress } from './progress';
-import { drawQuestions } from './quizDraw';
-import { recallRound } from './recall';
+import { drawQuestions, dueIn } from './quizDraw';
+import { onePerSection, recallRound } from './recall';
 import type { Session } from './session';
 import { shuffle } from './shuffle';
 
@@ -120,5 +120,36 @@ export function drawObjections(pool: Drill[], count: number, p: Progress, now = 
 
 /** Their cards, either as conversations with the comebacks that follow or each on its own. */
 export const drillCards = (drills: Drill[], comebacks: boolean): Card[] => drills.flatMap(({ objection, topic }) => (comebacks ? conversationCards(objection, topic) : [objectionCard(objection, topic)]));
+
+/** The first `count` of these, no two the same. */
+function firstOf<T>(count: number, idOf: (x: T) => string, xs: T[]): T[] {
+  const ids = xs.map(idOf);
+  return xs.filter((_, i) => ids.indexOf(ids[i]) === i).slice(0, count);
+}
+
+/** What a mixed round holds. Where the lessons begun have too little of the rest, more quiz questions make up the number. */
+const MIXED = { all: 10, objections: 3, recall: 2, judge: 1 };
+
+/**
+ * Ten cards of every kind from the lessons begun: what is due for review, then what has never been answered, then the
+ * rest. An objection opens the round, `opening` if one is named, and the others are spaced through it.
+ */
+export function mixedRound(scope: Topic[], p: Progress, opening?: string, now = Date.now()): Card[] {
+  const lessons = begunIn(scope, p);
+  const pool = objectionsIn(lessons);
+  const drills = firstOf(MIXED.objections, (d) => d.objection.id, [
+    ...pool.filter((d) => d.objection.id === opening), ...dueObjections(lessons, p, now), ...drawObjections(pool, MIXED.objections, p, now),
+  ]);
+  const judged = ARGUMENTS.filter((a) => lessons.some((t) => t.id === a.topicId));
+  const quick = [
+    ...onePerSection(recallRound(lessons, p, Infinity, now)).slice(0, MIXED.recall).map(recallCard),
+    ...firstOf(MIXED.judge, (a) => a.id, [...dueIn(judged, p, now), ...shuffle(judged.filter((a) => p.quizLog[a.id] === undefined))]).map(judgeCard),
+  ];
+  const bank = lessons.flatMap((t) => t.quiz);
+  const room = MIXED.all - drills.length - quick.length;
+  const rest = shuffle([...quick, ...firstOf(room, (q) => q.id, [...dueIn(bank, p, now), ...drawQuestions(bank, room, p, now)]).map(quizCard)]);
+  const apart = Math.ceil(rest.length / drills.length);
+  return drills.flatMap((d) => [objectionCard(d.objection, d.topic), ...rest.splice(0, apart)]);
+}
 
 export const dueCards = ({ drills, recall, quiz }: Session): Card[] => [...drillCards(drills, false), ...recall.map(recallCard), ...quiz.map(quizCard)];

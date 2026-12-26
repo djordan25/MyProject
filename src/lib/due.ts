@@ -9,6 +9,9 @@ export interface Drill {
   topic: Topic;
 }
 
+/** Every objection in these lessons. */
+export const objectionsIn = (topics: readonly Topic[]): Drill[] => topics.flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })));
+
 /** Everything practiced before that is due again. Items never tried are not due: they wait on the path. */
 export interface Due {
   objections: Drill[];
@@ -18,8 +21,7 @@ export interface Due {
 
 /** Objections practiced before that are due again, those waiting longest first. */
 export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.now()): Drill[] =>
-  topics
-    .flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })))
+  objectionsIn(topics)
     .filter(({ objection }) => p.drills[objection.id] && isDue(p, objection.id, now))
     .sort((a, b) => (p.review[a.objection.id]?.due ?? 0) - (p.review[b.objection.id]?.due ?? 0));
 

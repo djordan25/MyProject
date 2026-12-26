@@ -71,8 +71,31 @@
     check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
     await shot('4-second-card', 15000);
 
-    // A round has the whole screen, and what it asks for stays clear of the phone's own bars.
+    // The big card on the Practice page grows into a round, which opens with the objection on that card.
     location.hash = '#/play';
+    const start = await until(() => document.querySelector('.start a'), 10);
+    await shot('4-practice');
+    const onCard = document.querySelector('.start .fbubble').textContent;
+    const spot = start.getBoundingClientRect();
+    let grew = false;
+    const { animate } = Element.prototype;
+    Element.prototype.animate = function (...how) {
+      grew ||= this.matches('.round');
+      return animate.apply(this, how);
+    };
+    // As a finger's tap arrives. A plain click() counts as the keyboard's, and nothing grows for that.
+    start.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, detail: 1, clientX: spot.left + spot.width / 2, clientY: spot.top + spot.height / 2 }));
+    const round = await until(() => document.querySelector('.round'), 10);
+    const covers = () => [40, innerHeight - 40].every((y) => document.elementFromPoint(innerWidth / 2, y)?.closest('.round'));
+    const grown = await until(() => grew && !round.getAnimations().length && covers(), 12);
+    Element.prototype.animate = animate;
+    check('the big card grows into its round', grown, `grew ${grew}, ${round.getAnimations().length} still moving, covers the screen ${covers()}`);
+    check('which opens with its objection', round.querySelector('.fbubble').textContent === onCard, onCard);
+    await shot('4-practice-round');
+    document.querySelector('[aria-label=Close]').click();
+    await until(() => location.hash === '#/play', 10);
+
+    // A round has the whole screen, and what it asks for stays clear of the phone's own bars.
     (await until(() => document.querySelector('a[href="#/quiz"]'), 10)).click();
     check('a round has the whole screen', await until(() => document.querySelector('.round .fcard') && getComputedStyle(document.querySelector('.tabbar')).display === 'none', 10));
     document.querySelector('.fcard [role=group] button').click();

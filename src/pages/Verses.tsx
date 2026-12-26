@@ -51,7 +51,7 @@ export default function Verses() {
           <div className="list">
             {saved.map((ref) => (
               <div key={ref} className="list-row verse-row">
-                <Link to={`/verses/practice?ref=${encodeURIComponent(ref)}`} className="list-row-body verse-open" aria-label={`Practice ${ref}`}>
+                <Link to={`/verses/practice?ref=${encodeURIComponent(ref)}`} className="list-row-body verse-open">
                   <span className="list-row-title">{ref}</span>
                   {texts[ref] && <span className="list-row-summary">{clip(verseText(texts[ref]))}</span>}
                   <span className="list-row-meta"><span>{when(ref)}</span></span>

@@ -6,7 +6,7 @@ import RadioChips from '../components/RadioChips';
 import Round, { EndActions, useDraw } from '../components/Round';
 import { Option, TrackOption, useOptions } from '../components/RoundOptions';
 import { useDrillFormat, type DrillFormat } from '../lib/drillFormat';
-import type { Drill } from '../lib/due';
+import { objectionsIn } from '../lib/due';
 import { openTopic } from '../lib/path';
 import { orderedTopics, useAudience } from '../lib/profile';
 import { isDue, isWeak, SEAL_QUIZ, useProgress, type Progress } from '../lib/progress';
@@ -41,7 +41,7 @@ export default function PracticeRound() {
   const track = getTrack(params.get('track') ?? undefined);
   const ids = params.get('ids')?.split(',');
   const scope = topic ? [topic] : ids ? topics : begunIn(track ? topicsInTrack(track) : orderedTopics(audience), p);
-  const pool = scope.flatMap((t): Drill[] => t.objections.map((objection) => ({ objection, topic: t }))).filter((d) => !ids || ids.includes(d.objection.id));
+  const pool = objectionsIn(scope).filter((d) => !ids || ids.includes(d.objection.id));
   const show = SHOW.find((s) => s.id === params.get('show')) ?? SHOW[0];
   const of = (s: (typeof SHOW)[number]) => pool.filter((d) => s.has(p, d.objection.id));
   const [{ deck, cards }, again] = useDraw(() => {

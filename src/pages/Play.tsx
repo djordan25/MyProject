@@ -1,39 +1,45 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdIcon, type EdIconName } from 'editorial-ui';
-import { tracks } from '../content';
-import { useProgress } from '../lib/progress';
-import { nextStep } from '../lib/path';
-import { HAND } from '../lib/games';
-import PlayerStrip from '../components/PlayerStrip';
+import { EdIcon, EdSwipeCard, type EdIconName } from 'editorial-ui';
 import BossRow from '../components/BossRow';
+import { CardButton, toneOf } from '../components/Cards';
 import ExamRow from '../components/ExamRow';
+import { tracks } from '../content';
+import type { Card } from '../lib/cards';
+import { dueItems, dueTotal, objectionsIn } from '../lib/due';
 import { examStatus } from '../lib/exam';
+import { nextStep, topicStarted } from '../lib/path';
+import { orderedTopics, useAudience } from '../lib/profile';
+import { useProgress } from '../lib/progress';
+import { begunIn, drawObjections } from '../lib/rounds';
 
-interface Game {
-  to: string;
-  icon: EdIconName;
-  title: string;
-  summary: string;
-  best?: string;
-}
+/** What can be practiced by itself, each in the color of the cards it is played on. */
+const GAMES: { to: string; icon: EdIconName; title: string; on: Card['kind'] }[] = [
+  { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', on: 'objection' },
+  { to: '/play/volley', icon: 'Swords', title: 'Volley', on: 'reply' },
+  { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', on: 'choice' },
+  { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', on: 'judge' },
+  { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', on: 'build' },
+  { to: '/recall', icon: 'Brain', title: 'From memory', on: 'gap' },
+  { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', on: 'order' },
+  { to: '/play/where', icon: 'MapPin', title: 'Where was it?', on: 'place' },
+  { to: '/verses', icon: 'Bookmark', title: 'Memory verses', on: 'recite' },
+];
 
-/** Everything to practice beyond the feed: objections, games, quizzes and memory verses. */
+/** The most letters in the objection on the card, where there is one so short: the button under it has to be in view on a small phone. */
+const SHORT = 140;
+
+/** More practice, for when today’s cards are done: a round of everything on one big card, then each kind by itself. */
 export default function Play() {
   const p = useProgress();
-  const volleyBest = Math.max(0, ...Object.entries(p.games).filter(([k]) => k.startsWith('volley:')).map(([, v]) => v));
-  const best = (game: string) => (p.games[game] === undefined ? undefined : `Best ${p.games[game]} right`);
-  const games: Game[] = [
-    { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', summary: 'As a conversation, one at a time or hands-free. Choose what is new, due or weak.' },
-    { to: '/play/volley', icon: 'Swords', title: 'Volley', summary: 'A conversation at speed. They object, you pick the reply, they come back. Each right answer builds your combo.', best: volleyBest ? `Best ${volleyBest}` : undefined },
-    { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', summary: 'Judge the argument: use it, overstated, or leave alone. Learn which claims will not stand up.', best: best('sort') },
-    { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', summary: 'Put the sources and events in order, from Merneptah’s monument to the Dome of the Rock.', best: p.games.timeline !== undefined ? `Best hand ${p.games.timeline} of ${HAND}` : undefined },
-    { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', summary: 'One step of an argument is missing. Pick the premise or conclusion that makes it hold together.', best: best('build') },
-    { to: '/recall', icon: 'Brain', title: 'From memory', summary: 'No options to pick from: fill the gap in a key line, order an argument’s steps, name the passage.' },
-    { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', summary: 'Random questions from every lesson you have started.' },
-    { to: '/play/where', icon: 'MapPin', title: 'Where was it?', summary: 'One place is marked on a lesson’s map. Name it from four.', best: best('map') },
-    { to: '/timeline', icon: 'ListOrdered', title: 'The whole timeline', summary: 'Every dated event in the lessons on one axis, from Merneptah to today. Not a game: a map of when things happened.' },
-    { to: '/verses', icon: 'Bookmark', title: 'Memory verses', summary: 'Recall the passages you are learning by heart.' },
-  ];
+  const lessons = begunIn(orderedTopics(useAudience()), p);
+  const due = dueTotal(dueItems(lessons, p));
+  const what = due ? `${due} due for review` : !topicStarted(p, lessons[0]) ? 'From your first lesson' : lessons.length === 1 ? 'From the lesson you’ve started' : `From the ${lessons.length} lessons you’ve started`;
+  const [{ objection }] = useState(() => {
+    const all = objectionsIn(lessons);
+    const short = all.filter((d) => d.objection.objection.length <= SHORT);
+    return drawObjections(short.length ? short : all, 1, p)[0];
+  });
   // Section challenges that are open now, one per track at most.
   const bosses = tracks.flatMap((t) => {
     const step = nextStep(p, t);
@@ -44,31 +50,33 @@ export default function Play() {
   return (
     <>
       <h1>Practice</h1>
-      <p className="muted">More of one thing at a time, for when today’s cards are done. Points are for right answers, never for tapping through.</p>
-      <PlayerStrip />
+      <div className="start">
+        <EdSwipeCard
+          tone={toneOf('objection')} className="on-objection" animateChanges={false} label="A round of everything" eyebrow={<>Ten mixed cards<span className="flesson">{what}</span></>}
+          actions={<CardButton asChild><Link to="/round" state={{ opening: objection.id }}>Start a round</Link></CardButton>}
+        >
+          <p className={`fbubble${objection.objection.length > 90 ? ' long' : ''}`}><span>{objection.objection}</span></p>
+        </EdSwipeCard>
+      </div>
+      <div className="section-head"><h2>One thing at a time</h2></div>
+      <div className="tiles">
+        {GAMES.map((g) => (
+          <Link key={g.to} to={g.to} className="tile">
+            <span className={`tile-icon on-${g.on}`} aria-hidden><EdIcon name={g.icon} size="md" /></span>
+            {g.title}
+          </Link>
+        ))}
+      </div>
+      <p className="focus-line">Every dated event in the lessons is on <Link to="/timeline">the whole timeline</Link>.</p>
       {bosses.length + exams.length > 0 && (
         <>
           <div className="section-head"><h2>Open challenges</h2></div>
           <div className="list">
-            {bosses.map((b) => <BossRow key={b.key} step={b} />)}
+            {bosses.map((b) => <BossRow key={b.key} step={b} named />)}
             {exams.map((t) => <ExamRow key={t.id} track={t} named />)}
           </div>
         </>
       )}
-      <div className="section-head"><h2>Rounds and games</h2></div>
-      <div className="list">
-        {games.map((g) => (
-          <Link key={g.to} to={g.to} className="list-row">
-            <span className="topic-icon" aria-hidden><EdIcon name={g.icon} size="md" /></span>
-            <span className="list-row-body">
-              <span className="list-row-title">{g.title}</span>
-              <span className="list-row-summary">{g.summary}</span>
-              {g.best && <span className="list-row-meta"><span>{g.best}</span></span>}
-            </span>
-            <span aria-hidden className="muted">›</span>
-          </Link>
-        ))}
-      </div>
     </>
   );
 }

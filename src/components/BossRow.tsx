@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import { EdIcon } from 'editorial-ui';
-import type { BossStep } from '../lib/path';
+import { stepTitle, type BossStep } from '../lib/path';
 
-/** The section challenge as a row at the end of its section on the path. */
-export default function BossRow({ step, next = false }: { step: BossStep; next?: boolean }) {
+/** The section challenge as a row at the end of its section on the path, or elsewhere `named` after its section. */
+export default function BossRow({ step, next = false, named = false }: { step: BossStep; next?: boolean; named?: boolean }) {
   const body = (
     <>
       <span className={`boss-tile ${step.state}`}>
@@ -11,7 +11,7 @@ export default function BossRow({ step, next = false }: { step: BossStep; next?:
       </span>
       <span className="list-row-body">
         {next && <span className="eyebrow next-up">Next up</span>}
-        <span className="list-row-title">Section challenge</span>
+        <span className="list-row-title">{named ? stepTitle(step) : 'Section challenge'}</span>
         <span className="list-row-meta">
           <span>
             {step.state === 'locked'

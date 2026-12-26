@@ -646,7 +646,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fcard [tabindex='-1']:focus { outline: none; }
 .fcard button.cite { color: inherit; text-decoration-color: currentColor; }
 .fask { font-weight: 600; text-align: center; }
-.fcard .fbtn { border-radius: var(--ed-radius-xl); }
+:is(.fcard, .start) .fbtn { border-radius: var(--ed-radius-xl); }
 .frate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .frate > * { padding-inline: 4px; }
 .fbubble { background: #fff; color: #14181d; border-radius: 24px 24px 24px 5px; padding: 22px 22px 24px; font-size: clamp(25px, 7.2vw, 32px); line-height: 1.16; font-weight: 600; letter-spacing: -0.018em; text-wrap: balance; }
@@ -732,6 +732,31 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .frevisit p { font-weight: 600; }
 .frevisit ul { list-style: none; margin: 4px 0 0; padding: 0; }
 .frevisit li { padding: 5px 0; }
+/* The Practice page: one of these cards, with the edges of more behind it, then a small tile for each kind of round. */
+.start { position: relative; isolation: isolate; padding-top: 14px; }
+.start::before, .start::after { content: ''; position: absolute; height: 60px; border-radius: 22px; }
+.start::before { inset: 7px 12px auto; z-index: -1; background: var(--at-feed-idea); }
+.start::after { inset: 0 24px auto; z-index: -2; background: var(--at-feed-blush); }
+.start > * { position: relative; min-height: 0; border-radius: 24px; }
+.start .fbubble { font-size: clamp(21px, 6vw, 26px); padding: 17px 19px 19px; }
+.start .fbubble.long { font-size: 19px; }
+.start .fbubble.long > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; }
+/* A tap anywhere on the card starts the round. */
+.start .fbtn { position: static; -webkit-tap-highlight-color: transparent; }
+.start .fbtn::after { content: ''; position: absolute; inset: 0; border-radius: 24px; }
+.start + .section-head { margin-top: var(--ed-space-6); }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: var(--ed-space-4); }
+.tile {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 100px; padding: 12px 6px 10px;
+  border: 1px solid var(--ed-color-hairline); border-radius: 16px; background: var(--ed-color-surface-1); color: inherit;
+  font-weight: var(--ed-font-weight-semibold); line-height: 1.2; text-align: center; text-decoration: none; overflow-wrap: anywhere; -webkit-tap-highlight-color: transparent; transition: background var(--ed-transition-base);
+}
+.tile:is(:hover, :active) { background: var(--ed-color-row-hover); }
+.tile-icon { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--ed-swipe-ground); color: #fff; }
+[data-theme='dark'] .tile-icon { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14); }
+.tile-icon:is(.on-gap, .on-recite) { color: var(--at-rubric-ink); }
+.tile-icon:is(.on-choice, .on-place) { color: var(--ed-color-brand); box-shadow: inset 0 0 0 1px var(--ed-color-hairline-strong); }
+@media (min-width: 641px) { .tile { flex-direction: row; gap: 14px; min-height: 72px; padding: 12px 16px; text-align: left; } }
 /* An exam question: the choice made, not yet confirmed. Each card comes in from below, as if swiped to. */
 .on-choice [aria-pressed='true'] { border-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; background: var(--ed-color-brand-bg-strong); }
 .exam .fcard > * { animation: reveal-in var(--at-enter); }
