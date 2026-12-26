@@ -101,8 +101,8 @@ function Rate({ card, answer, shown, ask = 'How did yours compare?', full, sugge
         {CONFIDENCE.filter((r) => full || r.id !== 'teach').map(({ id, label }) => {
           const when = full && inDays(daysUntilReview(review, id));
           return (
-            <CardButton key={id} className={`fbtn${id === suggested ? ' suggested' : ''}`} aria-label={when ? `${label}, back ${when}` : undefined} onClick={() => onAnswer(id)}>
-              {when ? <span>{SHORT[id]}<small>{when}</small></span> : label}
+            <CardButton key={id} className={`fbtn${id === suggested ? ' suggested' : ''}`} onClick={() => onAnswer(id)}>
+              {when ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{when}</small></span> : label}
             </CardButton>
           );
         })}
