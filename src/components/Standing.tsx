@@ -24,7 +24,7 @@ export default function Standing() {
         {streak
           ? <div><b>{streak}</b><span>day{streak === 1 ? '' : 's'} in a row{p.freezes > 0 && <><br />1 freeze held</>}</span></div>
           : <div><b>{daysPracticed(p)}</b><span>of the last 7 days</span></div>}
-        <div><b>{solid}</b><span>objections solid</span></div>
+        <div><b>{solid}</b><span>objection{solid === 1 ? '' : 's'} solid</span></div>
       </div>
       {!due && <p className="fnote">Nothing is due for review. What you practice comes back here when it is time.</p>}
     </StartCard>

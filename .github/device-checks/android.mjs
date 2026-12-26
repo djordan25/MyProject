@@ -8,7 +8,17 @@ const adb = (...args) => execFileSync('adb', args, { maxBuffer: 1 << 28 });
 const shell = (cmd) => adb('shell', cmd).toString();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync('screens', { recursive: true });
-const shot = (name) => writeFileSync(`screens/${name}.png`, adb('exec-out', 'screencap', '-p'));
+/** A picture of the phone's screen. A slow machine can draw late, so one that is no different from the last is taken again. */
+let last;
+const shot = (name) => {
+  let now = adb('exec-out', 'screencap', '-p');
+  for (let i = 0; i < 10 && last?.equals(now); i++) {
+    shell('sleep 1');
+    now = adb('exec-out', 'screencap', '-p');
+  }
+  last = now;
+  writeFileSync(`screens/${name}.png`, now);
+};
 
 let failed = 0;
 const check = (name, ok, detail = '') => {
