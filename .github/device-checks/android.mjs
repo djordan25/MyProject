@@ -79,9 +79,25 @@ check('opens to the first question', /Be ready with an answer/.test(first ?? '')
 await sleep(2500);
 shot('1-first-run');
 check('no website cache in the app', (await run('return (await navigator.serviceWorker?.getRegistrations?.() ?? []).length')) === 0);
-console.log('     web view:', await run('return navigator.userAgent'), '| top inset:', await run('return getComputedStyle(document.querySelector(".appbar")).paddingTop'));
+// The room the phone's own bars take at the top and bottom of the screen.
+const INSETS = `(() => {
+  const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
+  const { paddingTop, paddingBottom } = getComputedStyle(probe);
+  probe.remove();
+  return [parseFloat(paddingTop), parseFloat(paddingBottom)];
+})()`;
+const TABS = `getComputedStyle(document.querySelector('.tabbar')).display !== 'none'`;
+console.log('     web view:', await run('return navigator.userAgent'), '| insets:', JSON.stringify(await run(`return ${INSETS}`)));
+// It has the whole screen, and keeps clear of the phone's own bars.
+const whole = await run(`
+  const [top, bottom] = ${INSETS};
+  const card = document.querySelector('.welcome article').getBoundingClientRect();
+  const first = document.querySelector('.welcome-brand').getBoundingClientRect(), last = document.querySelector('.welcome .fnote').getBoundingClientRect();
+  return { tabs: ${TABS}, top: card.top, short: innerHeight - card.bottom, above: first.top - top, below: card.bottom - last.bottom - bottom };`);
+check('the first screen has the whole screen', !whole.tabs && whole.top === 0 && whole.short <= 0 && whole.above >= 0 && whole.below >= 0, JSON.stringify(whole));
 
 await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
+check('the first screen lifts away', await until(() => run(`return !document.querySelector('.welcome') && ${TABS}`), 10));
 await sleep(1500);
 shot('2-home');
 const press = (words) => run(`const b = [...document.querySelectorAll('button')].find(b => ${words}.test(b.textContent)); b?.click(); return Boolean(b)`);
@@ -98,6 +114,9 @@ shot('2-second-card');
 // A section of a track opens under its heading.
 await run('location.hash = "#/track/foundations"');
 await until(() => run('return Boolean(document.querySelector(".leg [aria-expanded=false]"))'), 10);
+// A phone's pages have no top bar of the app's own: they start under the phone's.
+const starts = await run(`return { bar: document.querySelector('.appbar').offsetHeight, at: document.querySelector('main').firstElementChild.getBoundingClientRect().top, inset: ${INSETS}[0] }`);
+check('a page starts just under the status bar', !starts.bar && starts.at >= starts.inset && starts.at < starts.inset + 40, JSON.stringify(starts));
 await sleep(1500);
 shot('2-track');
 await run('window.leg = document.querySelectorAll(".leg [aria-expanded=false]")[1].closest(".leg"); window.leg.querySelector("button").click()');
@@ -118,11 +137,9 @@ await run('document.querySelector(".fcard [role=group] button").click()');
 await until(() => run('return Boolean(document.querySelector(".fcard [data-next]"))'), 10);
 await sleep(1500);
 const room = await run(`
-  const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
-  const { paddingTop, paddingBottom } = getComputedStyle(probe);
-  probe.remove();
+  const [top, bottom] = ${INSETS};
   const close = document.querySelector('[aria-label=Close]').getBoundingClientRect(), next = document.querySelector('.fcard [data-next]').getBoundingClientRect();
-  return { above: close.top - parseFloat(paddingTop), below: innerHeight - parseFloat(paddingBottom) - next.bottom };`);
+  return { above: close.top - top, below: innerHeight - bottom - next.bottom };`);
 check('its buttons are clear of the phone’s bars', room.above >= 0 && room.below >= 0, JSON.stringify(room));
 shot('2-round');
 await run('document.querySelector("[aria-label=Options]").click()');

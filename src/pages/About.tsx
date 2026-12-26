@@ -1,10 +1,12 @@
 import Back from '../components/Back';
+import Motto from '../components/Motto';
 
 export default function About() {
   return (
     <>
       <Back to="/settings" />
       <h1>About and sources</h1>
+      <Motto className="motto" />
       <section className="card lesson">
         <h2>What this is</h2>
         <p>

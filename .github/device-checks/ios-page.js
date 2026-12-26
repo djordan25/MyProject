@@ -17,6 +17,13 @@
     return null;
   };
   const text = () => document.querySelector('main')?.innerText ?? '';
+  /** The room the phone's own bars take at the top and bottom of the screen. */
+  const insets = () => {
+    const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
+    const { paddingTop, paddingBottom } = getComputedStyle(probe);
+    probe.remove();
+    return [parseFloat(paddingTop), parseFloat(paddingBottom)];
+  };
   const button = (re) => [...document.querySelectorAll('button')].find((b) => re.test(b.textContent));
   const within = (p, seconds) => Promise.race([p, sleep(seconds * 1000).then(() => 'no answer')]);
 
@@ -32,9 +39,16 @@
     }
 
     check('opens to the first question', await until(() => /Be ready with an answer/.test(text()), 60));
-    await shot('1-first-run');
+    // It has the whole screen, and keeps clear of the phone's own bars.
+    const tabs = () => getComputedStyle(document.querySelector('.tabbar')).display !== 'none';
+    const [top, bottom] = insets();
+    const card = document.querySelector('.welcome article').getBoundingClientRect();
+    const sign = document.querySelector('.welcome-brand').getBoundingClientRect(), foot = document.querySelector('.welcome .fnote').getBoundingClientRect();
+    check('the first screen has the whole screen', !tabs() && card.top === 0 && card.bottom >= innerHeight && sign.top >= top && card.bottom - foot.bottom >= bottom, `${sign.top - top} above, ${card.bottom - foot.bottom - bottom} below, insets ${top} ${bottom}`);
+    await shot('1-first-run', 20000); // the first picture is the slowest to be taken
     button(/skeptical/i).click();
     check('answering it opens the feed', await until(() => /What would you say/.test(text()), 10));
+    check('the first screen lifts away', await until(() => !document.querySelector('.welcome') && tabs(), 10));
     await shot('2-home', 15000);
     await shot('2-home-later', 15000);
 
@@ -76,6 +90,9 @@
     // A section of a track opens under its heading, smoothly.
     location.hash = '#/track/foundations';
     const heading = await until(() => document.querySelectorAll('.leg [aria-expanded=false]')[1], 10);
+    // A phone's pages have no top bar of the app's own: they start under the phone's.
+    const starts = document.querySelector('main').firstElementChild.getBoundingClientRect().top;
+    check('a page starts just under the status bar', !document.querySelector('.appbar').offsetHeight && starts >= top && starts < top + 40, `${starts} with an inset of ${top}`);
     await shot('4-track');
     const fold = heading.closest('.leg').querySelector('.fold');
     let moved = false;
@@ -116,12 +133,9 @@
     document.querySelector('.fcard [role=group] button').click();
     const next = await until(() => document.querySelector('.fcard [data-next]'), 10);
     await sleep(1500);
-    const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
-    const { paddingTop, paddingBottom } = getComputedStyle(probe);
-    const above = document.querySelector('[aria-label=Close]').getBoundingClientRect().top - parseFloat(paddingTop);
-    const below = innerHeight - parseFloat(paddingBottom) - next.getBoundingClientRect().bottom;
-    check('its buttons are clear of the phone’s bars', above >= 0 && below >= 0, `${above} above, ${below} below, insets ${paddingTop} ${paddingBottom}`);
-    probe.remove();
+    const above = document.querySelector('[aria-label=Close]').getBoundingClientRect().top - top;
+    const below = innerHeight - bottom - next.getBoundingClientRect().bottom;
+    check('its buttons are clear of the phone’s bars', above >= 0 && below >= 0, `${above} above, ${below} below, insets ${top} ${bottom}`);
     await shot('4-round', 12000);
     document.querySelector('[aria-label=Options]').click();
     await shot('4-round-options', 12000);

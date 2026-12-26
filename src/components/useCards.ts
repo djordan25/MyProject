@@ -1,8 +1,18 @@
 import { useEffect, useRef } from 'react';
 import type { EdSwipeFeedHandle } from 'editorial-ui';
 import { isNative } from '../lib/native';
-import { setTone } from '../lib/theme';
+import { colorTop, type Tone } from '../lib/theme';
 import { isStrong, type Ground } from './Cards';
+
+/**
+ * What a card that reaches the top of the screen gives the status bar. Nothing on older phones, whose app is drawn below
+ * that bar, nor once the cards have gone: a page on its way out can still be asked.
+ */
+export function topTone(box: HTMLElement | null, card: HTMLElement | null | undefined, strong: boolean): Tone | null {
+  if (!box || !card) return null;
+  if (isNative && !(parseFloat(getComputedStyle(box).getPropertyValue('--ed-swipe-inset-top')) >= 8)) return null;
+  return { color: getComputedStyle(card).backgroundColor, dark: strong || document.documentElement.dataset.theme === 'dark' };
+}
 
 /**
  * What the feed and a round share: a way to the cards on the page, the top of the screen painted like the card in view,
@@ -15,16 +25,8 @@ export function useCards(at: number, ground: Ground, answered: number) {
   here.current = at;
   const cardAt = (i = here.current) => box.current?.querySelectorAll<HTMLElement>('.fcard')[i];
 
-  // The card's color runs up behind the status bar, except on older phones whose app is drawn below it.
-  useEffect(() => {
-    setTone(() => {
-      const card = cardAt();
-      const below = isNative && !(parseFloat(getComputedStyle(box.current!).getPropertyValue('--ed-swipe-inset-top')) >= 8);
-      if (!card || below) return null;
-      return { color: getComputedStyle(card).backgroundColor, dark: isStrong(ground) || document.documentElement.dataset.theme === 'dark' };
-    });
-    return () => setTone(null);
-  }, [ground]);
+  // The card's color runs up behind the status bar.
+  useEffect(() => colorTop(() => topTone(box.current, cardAt(), isStrong(ground))), [ground]);
 
   const before = useRef(answered);
   useEffect(() => {

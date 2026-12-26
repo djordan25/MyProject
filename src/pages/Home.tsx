@@ -1,18 +1,24 @@
+import { useLayoutEffect, useRef, useState } from 'react';
 import Feed from '../components/Feed';
-import Onboarding from '../components/Onboarding';
+import Welcome from '../components/Welcome';
 import { useAudience } from '../lib/profile';
 
-/** Home is the feed. A first visit is asked one question before it. */
+/** Today's cards. On a first visit the welcome lies over them, and lifts away once its question is answered. */
 export default function Home() {
   const audience = useAudience();
-  if (audience) return <Feed key={audience} audience={audience} />;
+  const [greeting, setGreeting] = useState(audience === null);
+  const box = useRef<HTMLDivElement>(null);
+  const welcoming = greeting || audience === null;
+  const opening = welcoming && audience !== null;
+  // The keyboard and screen readers go on to the first card at once.
+  useLayoutEffect(() => {
+    if (opening) box.current?.querySelector<HTMLElement>('.feed [aria-posinset]')?.focus({ preventScroll: true });
+  }, [opening]);
   return (
-    <>
-      <section className="hero">
-        <h1>Be ready with an answer</h1>
-        <p>Learn the arguments, practice answering real objections, and test yourself, a few minutes at a time. One question first, so the app can point you to the right place.</p>
-      </section>
-      <Onboarding />
-    </>
+    <div ref={box} className={`home${opening ? ' opening' : ''}`}>
+      {!welcoming && <h1 className="sr-only">Today’s cards</h1>}
+      {audience && <Feed key={audience} audience={audience} />}
+      {welcoming && <Welcome chosen={audience} onGone={() => setGreeting(false)} />}
+    </div>
   );
 }
