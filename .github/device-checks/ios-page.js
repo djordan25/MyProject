@@ -91,20 +91,23 @@
     document.querySelector('[aria-label=Close]').click();
     check('closing it goes back', await until(() => location.hash === '#/play', 10), location.hash);
 
-    // Typing an answer: the phone's keyboard must leave the box in view.
+    // Typing an answer: the phone's keyboard must leave the box, and the button under it, in view.
     const tall = visualViewport.height;
     location.hash = '#/practice';
     (await until(() => button(/^Type it$/), 10)).click();
     const box = await until(() => document.querySelector('.fcard textarea'), 10);
     const keys = await until(() => visualViewport.height < tall - 100, 10);
     await sleep(1500);
-    const { top, bottom } = box.getBoundingClientRect();
-    const [seenFrom, seenTo] = [visualViewport.offsetTop, visualViewport.offsetTop + visualViewport.height].map(Math.round);
-    const where = `${Math.round(top)} to ${Math.round(bottom)}, seen ${seenFrom} to ${seenTo}, was ${Math.round(tall)}`;
-    if (keys) check('the keyboard leaves the box in view', top >= seenFrom && bottom <= seenTo, where);
+    const [boxAt, buttonAt] = [box, button(/strong answer$/)].map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.top), Math.round(r.bottom)]);
+    const { offsetTop, height, scale } = visualViewport;
+    const [seenFrom, seenTo] = [offsetTop, offsetTop + height].map(Math.round);
+    const where = `box ${boxAt.join(' to ')}, button ${buttonAt.join(' to ')}, seen ${seenFrom} to ${seenTo}, was ${Math.round(tall)}, zoom ${scale}`;
+    if (keys) check('the keyboard leaves the box and its button in view', boxAt[0] >= seenFrom && boxAt[1] <= buttonAt[0] && buttonAt[1] <= seenTo && scale === 1, where);
     else log(`no keyboard came up, so typing was not checked (${where})`);
     await shot('4-typing', 12000);
     box.blur();
+    const whole = () => Math.abs(document.querySelector('.app').getBoundingClientRect().bottom - innerHeight) < 1 && visualViewport.offsetTop === 0;
+    check('the card has the whole screen again', await until(whole, 10), `${Math.round(document.querySelector('.app').getBoundingClientRect().bottom)} of ${innerHeight}`);
     document.querySelector('[aria-label=Close]').click();
     await until(() => location.hash === '#/play', 10);
 

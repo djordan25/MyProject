@@ -49,6 +49,8 @@ a { color: var(--ed-color-text-link); text-underline-offset: 3px; }
 /* A tap goes to the button itself, not to what is in it. Otherwise Safari on many iPhones rings whatever the app then
    focuses, such as Next after every answer (WebKit bug 278019). */
 button > * { pointer-events: none; }
+/* iPhones zoom the page in on a field whose text is smaller than this. */
+@media (pointer: coarse) { input:not([type='checkbox'], [type='radio']), textarea, select { font-size: 16px !important; } }
 /* Text fields show focus on their own border (EditorialUI fields and textarea below), so no second ring. */
 input:focus-visible, textarea:focus-visible { outline: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -774,6 +776,13 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
   .app.playing main { margin-bottom: 0; }
   .round { --ed-swipe-inset-bottom: env(safe-area-inset-bottom); }
 }
+/* While the phone's keyboard lies over the page, the cards end where it begins (src/lib/keyboard.ts). */
+.app[data-keyboard] { position: relative; }
+.app[data-keyboard] main { margin-bottom: 0; }
+.app[data-keyboard] .round { --ed-swipe-inset-bottom: 0px; }
+/* Where it leaves hardly any room, as on a phone held sideways, the field has that to itself and the buttons wait below. */
+.app[data-tight] .appbar { display: none; }
+.app[data-tight] .fcard [data-ed-glide='actions'] { position: static; }
 @media (min-width: 641px) { .feed { border-inline: 1px solid var(--ed-color-hairline); } }
 /* Shorter phones: everything tightens so that an answered card still fits. */
 /* A phone held sideways: the last card's buttons share rows, so they don't cover what it says. */

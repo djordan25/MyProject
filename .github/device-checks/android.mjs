@@ -110,7 +110,7 @@ check('back closes its options first', (await soon(() => run('return !document.q
 shell('input keyevent 4');
 check('back then leaves the round', await soon(async () => (await run('return location.hash')) === '#/play'), await run('return location.hash'));
 
-// Typing an answer: the phone's keyboard must leave the box in view.
+// Typing an answer: the phone's keyboard must leave the box, and the button under it, in view.
 await run('location.hash = "#/practice"');
 const typeIt = await until(() => bounds('text="Type it"'), 20);
 if (typeIt) tap(typeIt);
@@ -118,7 +118,8 @@ const keyboard = () => shell('dumpsys window').match(/type=ime m?frame=\[\d+, ?(
 const keys = await until(keyboard, 30);
 await sleep(1500);
 const typed = await until(() => bounds('class="android.widget.EditText"'), 10);
-check('the keyboard leaves the box in view', Boolean(keys && typed) && typed[3] <= Number(keys), JSON.stringify({ box: typed, keyboardFrom: keys, page: await run('return [innerHeight, Math.round(visualViewport.height), screen.height, devicePixelRatio]') }));
+const under = await until(() => bounds('text="Show a strong answer"'), 10);
+check('the keyboard leaves the box and its button in view', Boolean(keys && typed && under) && typed[3] <= under[1] && under[3] <= Number(keys), JSON.stringify({ box: typed, button: under, keyboardFrom: keys, page: await run('return [innerHeight, Math.round(visualViewport.height), screen.height, devicePixelRatio]') }));
 shot('2-typing');
 if (!keys) console.log(shell('dumpsys window').split('\n').filter((l) => /type=ime/i.test(l)).slice(0, 4).join('\n'));
 shell('input keyevent 4'); // puts the keyboard away

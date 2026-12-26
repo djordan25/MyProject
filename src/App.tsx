@@ -1,6 +1,7 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
+import { useAboveKeyboard } from './lib/keyboard';
 import { useScrollPlace } from './lib/scroll';
 import { applyTheme, loadTheme, nextTheme } from './lib/theme';
 import Home from './pages/Home';
@@ -57,9 +58,11 @@ export default function App() {
   // The feed fills the screen between the bars, and scrolls by itself. A round has the whole screen on a phone.
   const playing = usePlaying();
   const feeding = (useAudience() !== null && path === '/') || playing;
+  const app = useRef<HTMLDivElement>(null);
+  useAboveKeyboard(app, feeding);
   return (
     <PassageProvider>
-      <div className={`app${feeding ? ' feeding' : ''}${playing ? ' playing' : ''}`}>
+      <div ref={app} className={`app${feeding ? ' feeding' : ''}${playing ? ' playing' : ''}`}>
         <div className="appbar">
           <EdAppBar
             brand={
