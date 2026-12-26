@@ -34,7 +34,7 @@ export default function DueCard() {
               </Link>
             ))}
             {verses > 0 && (
-              <Link to="/verses" className="list-row">
+              <Link to="/verses/practice?due=1" className="list-row">
                 <EdIcon name="Bookmark" size="md" aria-hidden />
                 <span className="list-row-body">
                   <span className="list-row-title">Memory verses</span>

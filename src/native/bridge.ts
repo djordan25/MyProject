@@ -9,6 +9,7 @@ import { SplashScreen } from '@capacitor/splash-screen';
 import { KeepAwake } from '@capacitor-community/keep-awake';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 import type { Buzz } from '../lib/haptics';
+import { hasPageBefore } from '../lib/history';
 import { loadReminders, MAX_REMINDERS, planReminders } from '../lib/reminders';
 import { currentProgress, onProgress } from '../lib/progress';
 import { getAudience } from '../lib/profile';
@@ -130,12 +131,12 @@ export const askToRemind = async (): Promise<boolean> => (await LocalNotificatio
 
 /* ---------- Start-up ---------- */
 
-function onBack({ canGoBack }: { canGoBack: boolean }): void {
+function onBack(): void {
   // Whatever lies on top closes first.
   const popup = ['.award-close', '.passage-close', '.sheet-close'].map((c) => document.querySelector<HTMLButtonElement>(c)).find(Boolean);
   if (popup) popup.click();
   else if (['', '#/', '#'].includes(location.hash)) void Phone.minimizeApp();
-  else if (canGoBack) history.back();
+  else if (hasPageBefore()) history.back();
   else location.hash = '#/'; // opened from a reminder, so there is nothing to go back to
 }
 

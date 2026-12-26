@@ -46,6 +46,7 @@ const open = async () => {
   return until(() => run('return document.querySelector("main")?.innerText'), 40);
 };
 
+shell('settings put global hide_error_dialogs 1'); // on a slow machine the phone's own home screen can stall, and its message would take the presses meant for the app
 adb('install', '-r', APK);
 const first = await open();
 check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));

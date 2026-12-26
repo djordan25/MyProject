@@ -4,6 +4,7 @@ import { edGlide, EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, Ed
 import { getTopic } from '../content';
 import { asks, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { buzz } from '../lib/haptics';
+import { hasPageBefore } from '../lib/history';
 import { useWholeScreen } from '../lib/playing';
 import CardView, { CardButton, EndCard, toneOf, type EndCardProps, type Ground } from './Cards';
 import ObjectionSheet from './ObjectionSheet';
@@ -13,7 +14,7 @@ import { useCards } from './useCards';
 /** Goes back to the page a round was opened from, or to `parent` when it was opened directly. */
 export function useLeave(parent: string): () => void {
   const navigate = useNavigate();
-  return () => void (window.history.state?.idx > 0 ? navigate(-1) : navigate(parent, { replace: true }));
+  return () => void (hasPageBefore() ? navigate(-1) : navigate(parent, { replace: true }));
 }
 
 /** Cards drawn when a round starts, and again when the learner asks for another or changes what it draws `on`. */
