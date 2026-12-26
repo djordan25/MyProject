@@ -9,7 +9,7 @@ import { quickAnswers } from '../lib/quickAnswer';
 const BY_ID = new Map(topics.flatMap((topic) => topic.objections.map((objection) => [objection.id, { objection, topic }] as const)));
 const clip = (s: string) => (s.length > 48 ? `${s.slice(0, 48).replace(/\s+\S*$/, '')}…` : s);
 
-const blank = () => ({ who: '', date: localDate(Date.now()), notes: '', next: '', said: '', tagged: [] as string[] });
+const blank = () => ({ open: false, who: '', date: localDate(Date.now()), notes: '', next: '', said: '', tagged: [] as string[] });
 type Draft = ReturnType<typeof blank>;
 const isEmpty = (d: Draft) => !d.who.trim() && !d.notes.trim() && !d.next.trim() && !d.tagged.length;
 /** What has been typed but not saved, so that a tap on another page does not lose it. */
@@ -22,9 +22,8 @@ export default function Journal() {
   const [draft, setDraft] = useState(() => (isEmpty(unsaved) ? blank() : unsaved));
   useEffect(() => { unsaved = draft; }, [draft]);
   const edit = (part: Partial<Draft>) => setDraft((d) => ({ ...d, ...part }));
-  const { who, date, notes, next, said, tagged } = draft;
+  const { open, who, date, notes, next, said, tagged } = draft;
   const empty = isEmpty(draft);
-  const [open, setOpen] = useState(!empty);
   const [reading, setReading] = useState<{ objection: Objection; topic: Topic } | null>(null);
   // Several lines of one objection may match: it is offered once.
   const matches = useMemo(
@@ -36,7 +35,6 @@ export default function Journal() {
   const save = () => {
     progress.addConversation({ date: date || localDate(Date.now()), who: who.trim(), notes: notes.trim(), next: next.trim(), objectionIds: tagged });
     setDraft(blank());
-    setOpen(false);
   };
 
   return (
@@ -45,7 +43,7 @@ export default function Journal() {
       <div className="page-head">
         <h1>Conversations</h1>
         {!showForm && (
-          <EdButton variant="primary" leadingIcon={<EdIcon name="Plus" size="sm" />} onClick={() => setOpen(true)}>Log a conversation</EdButton>
+          <EdButton variant="primary" leadingIcon={<EdIcon name="Plus" size="sm" />} onClick={() => edit({ open: true })}>Log a conversation</EdButton>
         )}
       </div>
       <p className="muted">
@@ -95,7 +93,7 @@ export default function Journal() {
           <EdTextField label="Notes" hint="How it went, and what you would say differently." multiline minRows={3} fullWidth value={notes} onChange={(e) => edit({ notes: e.target.value })} />
           <EdTextField label="Next step" fullWidth value={next} onChange={(e) => edit({ next: e.target.value })} placeholder="Something to send, ask, or pray for" />
           <div className="row end">
-            {entries.length > 0 && <EdButton variant="ghost" onClick={() => setOpen(false)}>Cancel</EdButton>}
+            {entries.length > 0 && <EdButton variant="ghost" onClick={() => edit({ open: false })}>Cancel</EdButton>}
             <EdButton variant="primary" disabled={empty} onClick={save}>Save conversation</EdButton>
           </div>
         </section>
