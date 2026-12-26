@@ -53,10 +53,18 @@ const open = async () => {
   return until(() => run('return document.querySelector("main")?.innerText'), 40);
 };
 
-shell('settings put global hide_error_dialogs 1'); // on a slow machine the phone's own home screen can stall, and its message would take the presses meant for the app
+// On a slow machine the phone's own home screen can stall, and the message about it would take the presses meant for the app.
+shell('settings put global hide_error_dialogs 1');
 shell('settings put secure show_ime_with_hard_keyboard 1'); // the emulator counts this computer's keyboard as its own, and would not show one
 adb('install', '-r', APK);
 const first = await open();
+// That setting stops new messages. One that came up while the phone was starting has to be answered.
+const inFront = await until(() => {
+  if (new RegExp(`mCurrentFocus=.*${ID}`).test(shell('dumpsys window'))) return true;
+  const wait = bounds('text="Wait"');
+  if (wait) tap(wait);
+}, 30);
+check('nothing covers the app', Boolean(inFront));
 check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
 await sleep(2500);
 shot('1-first-run');
