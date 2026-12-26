@@ -4,6 +4,7 @@ import { EdIcon } from 'editorial-ui';
 import { getTopic, topics, type Topic } from '../content';
 import { asks, coverOf, wasRight, type FeedAnswer, type FeedCard } from '../lib/feed';
 import { answerCard, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from '../lib/feedState';
+import { glide } from '../lib/glide';
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
 import { nextUp } from '../lib/nextUp';
@@ -126,7 +127,7 @@ export default function Feed({ audience }: { audience: Audience }) {
       </header>
       <div ref={box} className="feed-cards" onScroll={settle} inert={reading !== null}>
         {round.cards.map((card, i) => (
-          <section key={card.key} className={`fcard on-${card.kind}`} aria-label={`${kindOf(card)}, card ${i + 1} of ${round.cards.length}`} tabIndex={-1}>
+          <section key={card.key} className={`fcard on-${card.kind}`} aria-label={`${kindOf(card)}, card ${i + 1} of ${round.cards.length}`} tabIndex={-1} onClickCapture={(e) => glide(e.currentTarget)}>
             <p className="fkind">{kindOf(card)}</p>
             <CardBody card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
           </section>

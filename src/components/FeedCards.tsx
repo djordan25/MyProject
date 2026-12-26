@@ -70,7 +70,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
     <>
       <div className="fmid">
         {card.after && !shown && <p className="freply">You answered “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
-        <p className={`fbubble${shown ? ' small' : card.says.length > 90 ? ' long' : ''}`}>{card.says}</p>
+        <p className={`fbubble${shown ? ' small' : card.says.length > 90 ? ' long' : ''}`}><span>{card.says}</span></p>
         {shown && (
           <>
             <div className="freply">
