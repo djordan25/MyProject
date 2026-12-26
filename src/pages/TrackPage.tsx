@@ -56,7 +56,6 @@ function OneTrack({ track }: { track: Track }) {
           <p className="flead">Final exam passed, best {Math.round(p.exams[track.id] * 100)}%. A little practice keeps it fresh.</p>
         </StartCard>
       )}
-      {track.sections.length === 1 && <p className="muted road-line">{track.sections[0].description}</p>}
       <Road track={track} here={next ? nextLink(next) : undefined} />
       <div className="section-head"><h2>Practice this {parent ? 'sub-track' : 'track'}</h2></div>
       <div className="tiles">

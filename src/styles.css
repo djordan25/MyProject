@@ -125,7 +125,9 @@ main { width: 100%; max-width: var(--at-content-max); margin: 0 auto; padding: v
 }
 .list-row:last-child { border-bottom: 0; }
 button.list-row { width: 100%; grid-template-columns: 1fr auto auto; font: inherit; text-align: left; background: none; border-width: 0 0 1px; border-radius: 0; color: inherit; cursor: pointer; }
-.list-row:hover { background: var(--ed-color-row-hover); }
+:is(.list-row, .leg > h2 > button, a.stop-row):active { background: var(--ed-color-row-hover); }
+/* Not on a phone, where a row that stays on the page would stay gray after the tap. */
+@media (hover: hover) { :is(.list-row, .leg > h2 > button, a.stop-row):hover { background: var(--ed-color-row-hover); } }
 .list-row-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .list-row-title { font-size: var(--ed-font-size-lg); line-height: 22px; font-weight: var(--ed-font-weight-semibold); color: var(--ed-color-text-primary); }
 .list-row-summary { font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
@@ -383,9 +385,7 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 /* ---------- The guided path ---------- */
 /* A track as one road: its sections fold, and the lessons and gates in them are its stops. Solid as far as the learner has come, dotted beyond. */
 .track-line { display: flex; align-items: center; gap: var(--ed-space-2); margin: calc(-1 * var(--ed-space-2)) 0 var(--ed-space-4); font-size: var(--ed-font-size-sm); }
-.road-line { margin: var(--ed-space-6) 0 0; }
 .road { --rail: 66px; margin-top: var(--ed-space-6); border: 1px solid var(--ed-color-hairline); border-radius: 20px; background: var(--ed-color-surface-1); overflow: hidden; }
-.road-line + .road { margin-top: var(--ed-space-3); }
 .road ol { list-style: none; margin: 0; padding: 0; }
 .leg > h2 { margin: 0; font-size: inherit; line-height: inherit; letter-spacing: normal; }
 .leg > h2 > button, .stop-row {
@@ -393,7 +393,6 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
   font: inherit; text-align: left; text-decoration: none; color: inherit; background: none; border: 0; -webkit-tap-highlight-color: transparent; transition: background var(--ed-transition-base);
 }
 .leg > h2 > button { min-height: 54px; cursor: pointer; }
-.leg > h2 > button:hover, a.stop-row:hover { background: var(--ed-color-row-hover); }
 :is(.leg > h2 > button, .stop-row):focus-visible { outline-offset: -3px; border-radius: 18px; }
 .leg > h2 > button > svg { color: var(--ed-color-text-muted); transition: transform 0.36s var(--at-ease); }
 .leg.open > h2 > button > svg { transform: rotate(180deg); }
@@ -408,7 +407,7 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .rail::before { top: 0; bottom: 50%; }
 .rail::after { top: 50%; bottom: 0; }
 .rail.up::before, .rail.down::after { background: var(--ed-color-brand); }
-.road > .leg:first-child > h2 .rail::before, .road > ol:first-child > li:first-child .rail::before, .road > :last-child .rail::after { content: none; }
+.road > .leg:first-child > h2 .rail::before, .road > :last-child .rail::after { content: none; }
 .sign, .stop { position: relative; z-index: 1; display: grid; place-items: center; border: 2px solid var(--ed-color-hairline-bold); border-radius: 50%; background: var(--ed-color-surface-1); color: var(--ed-color-text-muted); }
 .sign { width: 28px; height: 28px; font: var(--ed-font-weight-semibold) 12px/1 var(--ed-font-mono); }
 .stop { width: 46px; height: 46px; }

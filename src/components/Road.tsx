@@ -132,43 +132,41 @@ export default function Road({ track, here }: { track: Track; here?: string }) {
   );
 
   const exam = `/exam/${track.id}`;
+  const single = track.sections.length === 1;
+  const about = single ? [track.sections[0].description] : [track.summary, ...(track.intro ?? [])];
   return (
     <div className="road">
-      {track.sections.length === 1 ? stops(path[0]) : (
-        <>
-          <Leg up down sign={<span className="sign"><EdIcon name="Flag" size="xs" aria-hidden /></span>} title="About this track" open={byHand.about ?? false} onOpen={turn('about')}>
+      <Leg up down sign={<span className="sign"><EdIcon name="Flag" size="xs" aria-hidden /></span>} title={`About this ${track.parent ? 'sub-track' : 'track'}`} open={byHand.about ?? false} onOpen={turn('about')}>
+        <div className="leg-note">
+          <Rail up down />
+          <div>
+            {about.map((para) => <p key={para}><RefText text={para} /></p>)}
+            <p>Steps open in order. To clear a lesson, read it, try every objection and score 80% on its quiz, or score 90% on the quiz alone. It earns its seal once every objection is Solid too.</p>
+          </div>
+        </div>
+      </Leg>
+      {single ? stops(path[0]) : track.sections.map((section, i) => {
+        const first = steps.indexOf(path[i][0]);
+        const cleared = path[i].filter((s) => s.state === 'cleared').length;
+        const done = cleared === path[i].length;
+        const locked = path[i].every((s) => s.state === 'locked');
+        const current = path[i].some((s) => stepLink(s) === here);
+        const open = byHand[i] ?? current;
+        const begun = reached >= first;
+        return (
+          <Leg
+            key={section.title} up={begun} down={open ? begun : reached >= first + path[i].length} title={section.title} locked={locked} open={open} onOpen={turn(String(i))}
+            sign={<span className={`sign${done ? ' cleared' : current ? ' here' : ''}`}>{done ? <EdIcon name="Check" size="xs" aria-hidden /> : i + 1}</span>}
+            end={done ? <span className="sr-only">Cleared</span> : locked ? <><EdIcon name="Lock" size="xs" aria-hidden /><span className="sr-only">Locked</span></> : <>{cleared} of {path[i].length}<span className="sr-only"> cleared</span></>}
+          >
             <div className="leg-note">
-              <Rail up down />
-              <div>
-                {[track.summary, ...(track.intro ?? [])].map((para) => <p key={para}><RefText text={para} /></p>)}
-                <p>Steps open in order. To clear a lesson, read it, try every objection and score 80% on its quiz, or score 90% on the quiz alone. It earns its seal once every objection is Solid too.</p>
-              </div>
+              <Rail up={begun} down={begun} />
+              <p>{section.description}{locked && ` Opens after the section ${i} challenge.`}</p>
             </div>
+            {stops(path[i])}
           </Leg>
-          {track.sections.map((section, i) => {
-            const first = steps.indexOf(path[i][0]);
-            const cleared = path[i].filter((s) => s.state === 'cleared').length;
-            const done = cleared === path[i].length;
-            const locked = path[i].every((s) => s.state === 'locked');
-            const current = path[i].some((s) => stepLink(s) === here);
-            const open = byHand[i] ?? current;
-            const begun = reached >= first;
-            return (
-              <Leg
-                key={section.title} up={begun} down={open ? begun : reached >= first + path[i].length} title={section.title} locked={locked} open={open} onOpen={turn(String(i))}
-                sign={<span className={`sign${done ? ' cleared' : current ? ' here' : ''}`}>{done ? <EdIcon name="Check" size="xs" aria-hidden /> : i + 1}</span>}
-                end={done ? <span className="sr-only">Cleared</span> : locked ? <><EdIcon name="Lock" size="xs" aria-hidden /><span className="sr-only">Locked</span></> : <>{cleared} of {path[i].length}<span className="sr-only"> cleared</span></>}
-              >
-                <div className="leg-note">
-                  <Rail up={begun} down={begun} />
-                  <p>{section.description}{locked && ` Opens after the section ${i} challenge.`}</p>
-                </div>
-                {stops(path[i])}
-              </Leg>
-            );
-          })}
-        </>
-      )}
+        );
+      })}
       <Stop up={ahead < 0} down={false} state={examStatus(p, track).state} to={exam} here={here === exam} gate="GraduationCap" title="Final exam" note={examNote(p, track)} />
     </div>
   );
