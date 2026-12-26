@@ -259,7 +259,7 @@ function Clock({ seconds, running, left, onOut }: { seconds: number; running: bo
     };
   }, [running, seconds, left]);
   return (
-    <div className={`rclock${now <= 5 ? ' low' : ''}`} role="timer" aria-label={`${now} seconds left`}>
+    <div className={`rclock${!running ? ' off' : now <= 5 ? ' low' : ''}`} role="timer" aria-label={`${now} seconds left`}>
       <i style={{ width: `${(100 * now) / seconds}%` }} />
       <span aria-hidden>{now}</span>
     </div>

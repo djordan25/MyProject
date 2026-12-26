@@ -68,6 +68,31 @@ await run('document.querySelector(".fcard [data-next]").click()');
 check('Next moves to the second card', await until(() => run('const f = document.querySelector("[role=feed]"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
 shot('2-second-card');
 
+// A round has the whole screen, and what it asks for stays clear of the phone's own bars.
+await run('location.hash = "#/play"');
+await until(() => run(`const a = document.querySelector('a[href="#/quiz"]'); a?.click(); return Boolean(a)`), 10);
+check('a round has the whole screen', await until(() => run(`return Boolean(document.querySelector('.round .fcard')) && getComputedStyle(document.querySelector('.tabbar')).display === 'none'`), 10));
+await run('document.querySelector(".fcard [role=group] button").click()');
+await until(() => run('return Boolean(document.querySelector(".fcard [data-next]"))'), 10);
+await sleep(1500);
+const room = await run(`
+  const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
+  const { paddingTop, paddingBottom } = getComputedStyle(probe);
+  probe.remove();
+  const close = document.querySelector('[aria-label=Close]').getBoundingClientRect(), next = document.querySelector('.fcard [data-next]').getBoundingClientRect();
+  return { above: close.top - parseFloat(paddingTop), below: innerHeight - parseFloat(paddingBottom) - next.bottom };`);
+check('its buttons are clear of the phone’s bars', room.above >= 0 && room.below >= 0, JSON.stringify(room));
+shot('2-round');
+await run('document.querySelector("[aria-label=Options]").click()');
+await sleep(1500);
+shot('2-round-options');
+// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
+const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
+shell('input keyevent 4');
+check('back closes its options first', (await soon(() => run('return !document.querySelector(".sheet-close")'))) && (await run('return location.hash')) === '#/quiz');
+shell('input keyevent 4');
+check('back then leaves the round', await soon(async () => (await run('return location.hash')) === '#/play'), await run('return location.hash'));
+
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
 await run(`await Capacitor.Plugins.Preferences.set({key:'apologetics-progress-v1', value: ${JSON.stringify(JSON.stringify(saved))}}); localStorage.clear()`);
@@ -81,8 +106,6 @@ check('brings back lost progress', /"xp":45/.test(await run('return localStorage
 await run('location.hash = "#/progress"');
 await sleep(800);
 shell('input keyevent 4');
-// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
-const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
 const onTop = () => shell('dumpsys activity activities').split('\n').filter((l) => /topResumedActivity/.test(l)).join(' ').trim();
 const wentBack = await soon(async () => ['', '#/'].includes(await run('return location.hash')));
 if (!wentBack) shot('back-stuck');
