@@ -27,7 +27,7 @@ export default function Challenge() {
       <Link to={`/track/${track.id}`} className="back">← {track.title}</Link>
       <h1>Section challenge</h1>
       <section className="card locked-card">
-        <span className="lock-tile lg"><EdIcon name="Lock" size="md" aria-hidden /></span>
+        <span className="lock-tile"><EdIcon name="Lock" size="md" aria-hidden /></span>
         <h2>Clear every topic in “{step.section.title}” first</h2>
         <p className="muted">The challenge mixes objections from the whole section, so it opens once each topic is cleared.</p>
         <div className="row center"><EdButton asChild variant="primary"><Link to={`/track/${track.id}`}>Back to the path</Link></EdButton></div>

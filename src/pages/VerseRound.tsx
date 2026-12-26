@@ -2,8 +2,8 @@ import { EndCard } from '../components/Cards';
 import Round, { EndActions, useDraw } from '../components/Round';
 import { useOptions } from '../components/RoundOptions';
 import { reciteCard } from '../lib/cards';
-import { isDue, useProgress } from '../lib/progress';
-import { verseId } from '../lib/verses';
+import { dueVerses } from '../lib/due';
+import { useProgress } from '../lib/progress';
 
 /** The learner's memory verses, said with less and less help: one of them, those that are due, or all. */
 export default function VerseRound() {
@@ -11,7 +11,7 @@ export default function VerseRound() {
   const [params] = useOptions();
   const one = params.get('ref');
   const [cards] = useDraw(() => {
-    const refs = one ? [one] : params.has('due') ? p.verses.filter((r) => isDue(p, verseId(r))) : p.verses;
+    const refs = one ? [one] : params.has('due') ? dueVerses(p) : p.verses;
     return refs.map(reciteCard);
   }, params.toString());
   return (

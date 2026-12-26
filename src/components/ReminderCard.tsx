@@ -1,5 +1,6 @@
 import { EdButton, EdIcon, EdSwitch } from 'editorial-ui';
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { bridge, isNative } from '../lib/native';
 import { loadReminders, saveReminders, type ReminderSettings } from '../lib/reminders';
 
@@ -52,7 +53,7 @@ export default function ReminderCard({ offer = false }: { offer?: boolean }) {
     return (
       <section className="card reminder">
         <h2><EdIcon name="Bell" size="sm" aria-hidden /> {s.on ? 'Reminder set' : 'Want a daily reminder?'}</h2>
-        <p className="muted">{s.on ? 'You can change the time or turn it off on the Progress page.' : 'A short nudge to practice, at a time you choose. Days you have already practiced are skipped.'}</p>
+        <p className="muted">{s.on ? <>You can change the time or turn it off in <Link to="/settings">Settings</Link>.</> : 'A short nudge to practice, at a time you choose. Days you have already practiced are skipped.'}</p>
         {help}
         <div className="row">
           {time}
@@ -67,13 +68,13 @@ export default function ReminderCard({ offer = false }: { offer?: boolean }) {
     );
   }
 
+  const more = s.on || blocked;
   return (
-    <section className="reminder-section">
+    <section className="setting">
       <h2>Daily reminder</h2>
-      <div className="card reminder">
+      <div className={`card reminder${more ? ' open' : ''}`}>
         <EdSwitch layout="row" label="Remind me to practice" description="Once a day, skipped on days you have already practiced." checked={s.on && !blocked} onCheckedChange={(on) => void turn(on)} />
-        {s.on && !blocked && time}
-        {help}
+        <div className="fold"><div inert={!more}>{help || time}</div></div>
       </div>
     </section>
   );

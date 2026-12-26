@@ -34,7 +34,7 @@ export default function TopicPage() {
         <Link to={track ? `/track/${track.id}` : '/path'} className="back">← {track ? track.title : 'Path'}</Link>
         <h1 className="track-title"><Emblem topic={topic} size={64} /> {topic.title}</h1>
         <section className="card locked-card">
-          <span className="lock-tile lg"><EdIcon name="Lock" size="md" aria-hidden /></span>
+          <span className="lock-tile"><EdIcon name="Lock" size="md" aria-hidden /></span>
           <h2>This topic is further along the path</h2>
           <p>
             Topics open in order, so that each one builds on the last.

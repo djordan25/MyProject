@@ -2,6 +2,7 @@ import { ownTopics, subtracksOf, topLevelTracks, type Objection, type QuizQuesti
 import { isDue, type Progress } from './progress';
 import { dueIn } from './quizDraw';
 import { dueRecallItems, type RecallItem } from './recall';
+import { verseId } from './verses';
 
 /** An objection to practice, with the lesson it comes from. */
 export interface Drill {
@@ -25,6 +26,10 @@ export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.
     .filter(({ objection }) => p.drills[objection.id] && isDue(p, objection.id, now))
     .sort((a, b) => (p.review[a.objection.id]?.due ?? 0) - (p.review[b.objection.id]?.due ?? 0));
 
+/** Memory verses that are due, those waiting longest first. They belong to no track. */
+export const dueVerses = (p: Progress, now = Date.now()): string[] =>
+  p.verses.filter((r) => isDue(p, verseId(r), now)).sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0));
+
 export const dueItems = (topics: Topic[], p: Progress, now = Date.now()): Due => ({
   objections: dueObjections(topics, p, now),
   recall: dueRecallItems(topics, p, now),
@@ -42,10 +47,11 @@ export const dueByTrack = (p: Progress, now = Date.now()): { track: Track; due: 
 
 const plural = (n: number, one: string, many: string) => (n ? [`${n} ${n === 1 ? one : many}`] : []);
 
-/** "3 objections · 2 from memory · 5 quiz questions", leaving out what is not due. */
-export const dueLabel = (d: Due): string =>
+/** "3 objections · 2 from memory · 5 quiz questions · 1 verse", leaving out what is not due. */
+export const dueLabel = (d: Due, verses = 0): string =>
   [
     ...plural(d.objections.length, 'objection', 'objections'),
     ...plural(d.recall.length, 'from memory', 'from memory'),
     ...plural(d.quiz.length, 'quiz question', 'quiz questions'),
+    ...plural(verses, 'verse', 'verses'),
   ].join(' · ');

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdChip, EdEmptyState, EdIcon, EdIconButton } from 'editorial-ui';
+import { dueVerses } from '../lib/due';
 import { loadPassages, type Passage } from '../lib/passages';
 import { daysTo, inDays, isDue, progress, useProgress } from '../lib/progress';
 import { STARTER_SETS, verseId, verseText } from '../lib/verses';
@@ -17,7 +18,7 @@ export default function Verses() {
   }, []);
 
   const saved = p.verses;
-  const due = saved.filter((r) => isDue(p, verseId(r)));
+  const due = dueVerses(p);
   const when = (ref: string) => {
     const id = verseId(ref);
     if (!p.drills[id]) return 'new';

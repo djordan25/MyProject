@@ -2,17 +2,16 @@ import { getTopic, type QuizQuestion, type Topic } from '../content';
 import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { asks, comebackCard, gapId, isRated, isReturn, judgeCard, objectionCard, quizCard, recallCard, reciteCard, returned, verseCard, wasRight, type Answer, type Card } from './cards';
-import { dueObjections } from './due';
+import { dueObjections, dueVerses } from './due';
 import { essentialsOf } from './essentials';
 import { sectionChecks } from './lessonSteps';
 import { nextUp, type NextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicStarted } from './path';
 import { orderedTopics, type Audience } from './profile';
-import { isDue, SEAL_QUIZ, type Progress } from './progress';
+import { SEAL_QUIZ, type Progress } from './progress';
 import { drawQuestions, dueIn } from './quizDraw';
 import { dueRecallItems, recallItems, type RecallItem } from './recall';
 import { shuffle } from './shuffle';
-import { verseId } from './verses';
 
 /**
  * Today's feed: one round of full-screen cards. It follows the guided path, so new cards come only from the lesson the
@@ -69,7 +68,7 @@ export function feedReviews(p: Progress, audience: Audience | null, now = Date.n
   const topics = orderedTopics(audience);
   const objections = dueObjections(topics, p, now).slice(0, 2).map((d) => objectionCard(d.objection, d.topic));
   const questions = dueIn(topics.flatMap((t) => t.quiz), p, now).slice(0, 2).map((q) => quizCard(q));
-  const verse = p.verses.filter((r) => isDue(p, verseId(r), now)).sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0))[0];
+  const [verse] = dueVerses(p, now);
   const lighter: Card[] = [
     ...(verse ? [reciteCard(verse)] : []),
     ...dueIn(ARGUMENTS, p, now).slice(0, 1).map(judgeCard),
@@ -107,7 +106,7 @@ function lessonBlocks(topic: Topic, p: Progress, now: number): Card[][] {
 
 const stepCard = (n: Exclude<NextUp, { kind: 'topic' }>): Card =>
   n.kind === 'boss'
-    ? { key: `s:${n.step.key}`, kind: 'step', title: n.step.section.title, line: 'You have finished every lesson in this section. Pass the challenge to open the next one.', to: `/boss/${n.track.id}/${n.step.sectionIndex}`, button: 'Take the challenge' }
+    ? { key: `s:${n.step.key}`, kind: 'step', title: n.step.section.title, line: 'You have finished every lesson in this section. Pass the challenge to move on.', to: `/boss/${n.track.id}/${n.step.sectionIndex}`, button: 'Take the challenge' }
     : { key: `s:exam:${n.track.id}`, kind: 'step', title: `${n.track.title}: final exam`, line: 'You have finished the whole track. The exam draws on every lesson in it.', to: `/exam/${n.track.id}`, button: 'Go to the exam' };
 
 /** One round: what is due, woven through what is new. A challenge that has opened comes last. */

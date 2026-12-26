@@ -50,7 +50,7 @@ function TrackExam({ track }: { track: Track }) {
         {back}
         <h1>Final exam</h1>
         <section className="card locked-card">
-          <span className="lock-tile lg"><EdIcon name="Lock" size="md" aria-hidden /></span>
+          <span className="lock-tile"><EdIcon name="Lock" size="md" aria-hidden /></span>
           <h2>{status.left} step{status.left === 1 ? '' : 's'} of the path still to clear</h2>
           <p className="muted">The exam covers every lesson in {track.title}, so it opens once each topic and section challenge is cleared.</p>
           <div className="row center"><EdButton asChild variant="primary"><Link to={`/track/${track.id}`}>Back to the path</Link></EdButton></div>

@@ -12,7 +12,7 @@ export default function Home() {
         <h1>Be ready with an answer</h1>
         <p>Learn the arguments, practice answering real objections, and test yourself, a few minutes at a time. One question first, so the app can point you to the right place.</p>
       </section>
-      <Onboarding current={null} />
+      <Onboarding />
     </>
   );
 }

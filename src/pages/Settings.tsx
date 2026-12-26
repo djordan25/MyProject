@@ -1,0 +1,104 @@
+import { useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { EdRadio, EdRadioGroup } from 'editorial-ui';
+import Back from '../components/Back';
+import ReminderCard from '../components/ReminderCard';
+import { clearFeed } from '../lib/feedState';
+import { bridge, isNative } from '../lib/native';
+import { AUDIENCES, setAudience, useAudience, type Audience } from '../lib/profile';
+import { progress } from '../lib/progress';
+import { applyTheme, loadTheme, type Theme } from '../lib/theme';
+
+const THEMES: [Theme, string][] = [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']];
+
+/** Everything that can be set, and what there is to read about the app itself. */
+export default function Settings() {
+  const audience = useAudience();
+  const [theme, setTheme] = useState(loadTheme);
+  return (
+    <>
+      <Back to="/progress" />
+      <h1>Settings</h1>
+      <section className="setting">
+        <h2>I’m preparing to talk with</h2>
+        <p className="muted">This sets the order of your path and of today’s cards.</p>
+        <EdRadioGroup aria-label="I’m preparing to talk with" className="list choices" value={audience ?? ''} onValueChange={(a) => setAudience(a as Audience)}>
+          {AUDIENCES.map((a) => <EdRadio key={a.id} value={a.id} label={a.label} description={a.detail} />)}
+        </EdRadioGroup>
+      </section>
+      <ReminderCard />
+      <section className="setting">
+        <h2>Colors</h2>
+        <EdRadioGroup
+          aria-label="Colors" orientation="horizontal" className="list choices" value={theme}
+          onValueChange={(t) => {
+            applyTheme(t as Theme);
+            setTheme(t as Theme);
+          }}
+        >
+          {THEMES.map(([id, label]) => <EdRadio key={id} value={id} label={label} />)}
+        </EdRadioGroup>
+      </section>
+      <Backup />
+      <section className="setting">
+        <h2>About the app</h2>
+        <div className="list">
+          {[['/about', 'About and sources'], ['/glossary', 'Glossary'], ['/privacy', 'Privacy']].map(([to, title]) => (
+            <Link key={to} to={to} className="list-row plain"><span className="list-row-title">{title}</span><span aria-hidden className="muted">›</span></Link>
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}
+
+/** Saves the learner's progress to a file, brings it back from one, or starts again from nothing. */
+function Backup() {
+  const picker = useRef<HTMLInputElement>(null);
+  const save = () => {
+    const file = new Blob([progress.exportJson()], { type: 'application/json' });
+    if (isNative) {
+      void bridge().then((b) => b.shareFile('apologetics-progress.json', file, 'Progress backup'));
+      return;
+    }
+    const url = URL.createObjectURL(file);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'apologetics-progress.json';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 60_000); // a phone may still be asking where to save it
+  };
+  const restore = async (file: File) => {
+    if (!confirm('Replace the progress on this device with the backup?')) return;
+    if (progress.importJson(await file.text())) clearFeed();
+    else alert('That file is not a valid progress backup.');
+  };
+  const reset = () => {
+    if (!confirm('Reset all progress?')) return;
+    progress.reset();
+    clearFeed();
+  };
+  return (
+    <section className="setting">
+      <h2>Your progress</h2>
+      <p className="muted">
+        {isNative
+          ? 'It is saved on this phone, and in the phone’s own backup if you have that turned on. Save a backup file to keep it safe or move it to another device.'
+          : 'It is saved on this device only. Download a backup to keep it safe or move it to another device.'}
+      </p>
+      <div className="list">
+        <button type="button" className="list-row plain" onClick={save}><span className="list-row-title">{isNative ? 'Save backup' : 'Download backup'}</span></button>
+        <button type="button" className="list-row plain" onClick={() => picker.current?.click()}><span className="list-row-title">Restore from backup</span></button>
+        <button type="button" className="list-row plain danger" onClick={reset}><span className="list-row-title">Reset progress</span></button>
+      </div>
+      <input
+        ref={picker} type="file" accept="application/json,.json" hidden
+        onChange={(e) => {
+          const file = e.target.files?.[0];
+          e.target.value = '';
+          if (file) void restore(file);
+        }}
+      />
+    </section>
+  );
+}
