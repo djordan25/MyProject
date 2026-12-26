@@ -91,18 +91,32 @@
     document.querySelector('[aria-label=Close]').click();
     check('closing it goes back', await until(() => location.hash === '#/play', 10), location.hash);
 
-    // Typing an answer: the phone's keyboard must leave the box, and the button under it, in view.
+    // Typing an answer: the phone's keyboard must leave the box, and the button under it, in view. The card moves into the
+    // space that is left, which takes a phone a moment and a slow simulator seconds. So it is followed until it has stood
+    // still for one, and each step is written down.
     const tall = visualViewport.height;
     location.hash = '#/practice';
     (await until(() => button(/^Type it$/), 10)).click();
+    const pressed = Date.now();
+    const steps = [];
+    const note = (what) => steps.at(-1)?.endsWith(what) || steps.push(`${Date.now() - pressed} ms: ${what}`);
+    for (const event of ['resize', 'scroll']) visualViewport.addEventListener(event, () => note(event));
     const box = await until(() => document.querySelector('.fcard textarea'), 10);
     const keys = await until(() => visualViewport.height < tall - 100, 10);
-    await sleep(1500);
-    const [boxAt, buttonAt] = [box, button(/strong answer$/)].map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.top), Math.round(r.bottom)]);
-    const { offsetTop, height, scale } = visualViewport;
-    const [seenFrom, seenTo] = [offsetTop, offsetTop + height].map(Math.round);
-    const where = `box ${boxAt.join(' to ')}, button ${buttonAt.join(' to ')}, seen ${seenFrom} to ${seenTo}, was ${Math.round(tall)}, zoom ${scale}`;
-    if (keys) check('the keyboard leaves the box and its button in view', boxAt[0] >= seenFrom && boxAt[1] <= buttonAt[0] && buttonAt[1] <= seenTo && scale === 1, where);
+    let last = '';
+    let still = 0;
+    const fits = await until(() => {
+      const [boxAt, buttonAt] = [box, button(/strong answer$/)].map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.top), Math.round(r.bottom)]);
+      const { offsetTop, height, scale } = visualViewport;
+      const [seenFrom, seenTo] = [offsetTop, offsetTop + height].map(Math.round);
+      const now = `box ${boxAt.join('–')}, button ${buttonAt.join('–')}, seen ${seenFrom}–${seenTo}, scrolled ${Math.round(document.querySelector('[role=feed]').scrollTop)}, zoom ${scale}`;
+      still = now === last ? still + 1 : 0;
+      if (!still) note(now);
+      last = now;
+      return still >= 4 && boxAt[0] >= seenFrom && boxAt[1] <= buttonAt[0] && buttonAt[1] <= seenTo && scale === 1;
+    }, keys ? 12 : 2);
+    const where = `was ${Math.round(tall)}; ${steps.join('; ')}`;
+    if (keys) check('the keyboard leaves the box and its button in view', fits, where);
     else log(`no keyboard came up, so typing was not checked (${where})`);
     await shot('4-typing', 12000);
     box.blur();
