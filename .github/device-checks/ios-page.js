@@ -4,8 +4,10 @@
   const log = (s) => console.log(`CHECK ${s}`);
   const check = (name, ok, detail = '') => log(`${ok ? 'ok' : 'FAIL'} ${name}${detail === '' ? '' : ` (${detail})`}`);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  // Pictures are asked for through the log and can take a while, so the screen is held still for each one.
-  const shot = async (name, hold = 9000) => { await sleep(1500); log(`shot ${name}`); await sleep(hold); };
+  // Pictures are asked for through the log and can take a while, so the screen is held still for each one. A slow machine
+  // can also be late to draw the screen in the first place.
+  const drawn = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const shot = async (name, hold = 9000) => { await within(drawn(), 60); await sleep(1500); log(`shot ${name}`); await sleep(hold); };
   const until = async (fn, seconds) => {
     for (let i = 0; i < seconds * 4; i++) {
       const v = await fn();
@@ -36,7 +38,7 @@
     await shot('2-home', 15000);
     await shot('2-home-later', 15000);
 
-    location.hash = '#/progress';
+    location.hash = '#/settings';
     const toggle = await until(() => document.querySelector('[role=switch]'), 10);
     toggle.click();
     check('the reminder turns on', await until(() => toggle.getAttribute('aria-checked') === 'true', 30));
@@ -71,9 +73,22 @@
     check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
     await shot('4-second-card', 15000);
 
+    // A section of a track opens under its heading, smoothly.
+    location.hash = '#/track/foundations';
+    const heading = await until(() => document.querySelectorAll('.leg [aria-expanded=false]')[1], 10);
+    await shot('4-track');
+    const fold = heading.closest('.leg').querySelector('.fold');
+    let moved = false;
+    fold.addEventListener('transitionrun', (e) => { moved ||= e.propertyName === 'grid-template-rows'; });
+    heading.click();
+    check('a section of the track opens', await until(() => moved && !fold.getAnimations().length && fold.offsetHeight > 100, 10), `${fold.offsetHeight} high, moved ${moved}`);
+    location.hash = '#/progress';
+    await until(() => document.querySelector('.awards'), 10);
+    await shot('4-progress');
+
     // The big card on the Practice page grows into a round, which opens with the objection on that card.
     location.hash = '#/play';
-    const start = await until(() => document.querySelector('.start a'), 10);
+    const start = await until(() => document.querySelector('.start:has(.fbubble) a'), 10);
     await shot('4-practice');
     const onCard = document.querySelector('.start .fbubble').textContent;
     const spot = start.getBoundingClientRect();
@@ -152,11 +167,8 @@
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);
 
-    location.hash = '#/progress'; // the feed has no footer, where the theme button is
-    await until(() => document.querySelector('.theme-toggle')?.offsetParent, 10);
-    document.querySelector('.theme-toggle').click(); // auto to light
-    await sleep(500);
-    document.querySelector('.theme-toggle').click(); // light to dark
+    location.hash = '#/settings';
+    (await until(() => document.querySelector('[aria-label=Colors] [value=dark]'), 10)).click();
     location.hash = '#/about';
     await until(() => /What this is/.test(text()), 10);
     await sleep(500);

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { glossary } from '../content/glossary';
+import Back from '../components/Back';
 import RefText from '../components/RefText';
 import { EdEmptyState, EdIcon, EdTextField } from 'editorial-ui';
 
@@ -12,7 +12,7 @@ export default function Glossary() {
     .sort((a, b) => a.term.localeCompare(b.term));
   return (
     <>
-      <Link to="/track/islam" className="back">← Islam Specialization</Link>
+      <Back to="/track/islam" />
       <h1>Glossary</h1>
       <p className="muted">Islamic terms in plain English. {glossary.length} entries.</p>
       <div className="search-field">

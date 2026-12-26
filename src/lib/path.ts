@@ -85,6 +85,12 @@ export function nextStep(p: Progress, track: Track): PathStep | undefined {
 export const stepTitle = (s: PathStep): string => (s.kind === 'topic' ? s.topic.title : `${s.section.title}: section challenge`);
 export const stepLink = (s: PathStep): string => (s.kind === 'topic' ? `/topic/${s.topic.id}` : `/boss/${s.track.id}/${s.sectionIndex}`);
 
+/** What a section challenge holds, or how it went. */
+export const bossNote = ({ state, best }: BossStep): string => {
+  const score = `best ${Math.round(best * 100)}%`;
+  return state === 'cleared' ? `Passed · ${score}` : `Mixed objections from this section${best ? ` · ${score}` : ''}`;
+};
+
 /** Where a topic stands on its track's path, the step that is holding it back if it is locked, and the step after it. */
 export function topicAccess(p: Progress, topicId: string): { state: StepState; blocker?: PathStep; next?: PathStep; track?: Track } {
   const track = trackForTopic(topicId);

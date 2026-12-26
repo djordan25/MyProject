@@ -47,5 +47,3 @@ export function applyTheme(theme: Theme): void {
   paint();
   store.set(KEY, theme === 'auto' ? null : theme);
 }
-
-export const nextTheme = (t: Theme): Theme => (t === 'auto' ? 'light' : t === 'light' ? 'dark' : 'auto');

@@ -1,9 +1,9 @@
-import { Link } from 'react-router-dom';
+import Back from '../components/Back';
 
 export default function About() {
   return (
     <>
-      <Link to="/path" className="back">← Path</Link>
+      <Back to="/settings" />
       <h1>About and sources</h1>
       <section className="card lesson">
         <h2>What this is</h2>

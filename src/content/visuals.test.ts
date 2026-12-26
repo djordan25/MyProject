@@ -1,9 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { getTopic, topics, type Topic } from '.';
+import { getTopic, type Topic } from '.';
 import { CHARTS } from './charts';
 import { MAPS, PLACES, ROUTES, placeNamed } from './maps';
 import { layoutMap } from '../lib/mapLayout';
-import { trailPoint } from '../lib/trail';
 import { mapQuestion, placesIn } from '../lib/mapGame';
 
 const textOf = (t: Topic): string => JSON.stringify(t);
@@ -67,15 +66,6 @@ describe('comparison charts', () => {
       }
       if (chart.kind === 'gap') for (const r of chart.rows) expect(r.from <= r.to && r.to <= chart.max, r.label).toBe(true);
     }
-  });
-});
-
-describe('journey trail', () => {
-  it('gives every stop its own place, winding back and forth', () => {
-    const pts = topics.map((_, n) => trailPoint(n));
-    expect(new Set(pts.map((p) => `${p.x},${p.y}`)).size).toBe(pts.length);
-    expect(trailPoint(3).x).toBe(trailPoint(4).x);
-    expect(trailPoint(4).y).toBeGreaterThan(trailPoint(3).y);
   });
 });
 

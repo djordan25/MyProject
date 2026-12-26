@@ -1,10 +1,10 @@
-import { Link } from 'react-router-dom';
+import Back from '../components/Back';
 
 /** The privacy policy. Both app stores link to this page, so keep it true of the website and the phone app alike. */
 export default function Privacy() {
   return (
     <>
-      <Link to="/path" className="back">← Path</Link>
+      <Back to="/settings" />
       <h1>Privacy</h1>
       <section className="card lesson">
         <h2>The short version</h2>
@@ -16,7 +16,7 @@ export default function Privacy() {
         <p>
           Your progress, notes, conversation log, and settings are saved only on the device you use. If your phone makes
           its own backups (to iCloud or your Google account), they may include this app’s data, under your control. You can
-          erase your progress with Reset progress on the Progress page, and everything else by deleting the app or clearing this
+          erase your progress with Reset progress in Settings, and everything else by deleting the app or clearing this
           site’s data in your browser.
         </p>
         <h2>Reminders</h2>

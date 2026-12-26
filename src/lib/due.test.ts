@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { getTrack, ownTopics, topics } from '../content';
-import { dueByTrack, dueItems, dueLabel, dueTotal } from './due';
+import { dueByTrack, dueItems, dueLabel, dueTotal, dueVerses } from './due';
 import { emptyProgress, type Progress } from './progress';
 import { recallItems, sectionOf } from './recall';
 import { buildDueSession, DUE_ROUND } from './session';
+import { verseId } from './verses';
 
 const DAY = 864e5;
 const now = 1_000 * DAY;
@@ -45,6 +46,19 @@ describe('what is due', () => {
     const due = dueItems(topics, p, now);
     expect(due.quiz.map((q) => q.id)).toEqual([b.id, c.id]);
     expect(dueLabel(due)).toBe('2 quiz questions');
+  });
+
+  it('puts the memory verses that have waited longest first, and those never said before them', () => {
+    const said = { 'John 1:1': now - DAY, 'John 1:14': now + DAY, 'John 8:58': now - 9 * DAY };
+    const p: Progress = {
+      ...emptyProgress(),
+      verses: [...Object.keys(said), 'Romans 5:8'],
+      drills: Object.fromEntries(Object.keys(said).map((r) => [verseId(r), 'got'])),
+      review: Object.fromEntries(Object.entries(said).map(([r, due]) => [verseId(r), { due, streak: 1 }])),
+    };
+    expect(dueVerses(p, now)).toEqual(['Romans 5:8', 'John 8:58', 'John 1:1']);
+    expect(dueLabel(dueItems(topics, p, now), 3)).toBe('3 verses');
+    expect(dueLabel(dueItems(topics, p, now), 1)).toBe('1 verse');
   });
 
   it('builds a round only from the chosen topics and what is due, within the limits', () => {

@@ -1,20 +1,19 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdIcon, EdSwipeCard, type EdIconName } from 'editorial-ui';
-import BossRow from '../components/BossRow';
-import { CardButton, toneOf } from '../components/Cards';
-import ExamRow from '../components/ExamRow';
+import { EdIcon, type EdIconName } from 'editorial-ui';
+import type { Ground } from '../components/Cards';
+import StartCard from '../components/StartCard';
+import Tile from '../components/Tile';
 import { tracks } from '../content';
-import type { Card } from '../lib/cards';
 import { dueItems, dueTotal, objectionsIn } from '../lib/due';
-import { examStatus } from '../lib/exam';
-import { nextStep, topicStarted } from '../lib/path';
+import { examNote, examStatus } from '../lib/exam';
+import { bossNote, nextStep, stepLink, stepTitle, topicStarted } from '../lib/path';
 import { orderedTopics, useAudience } from '../lib/profile';
 import { useProgress } from '../lib/progress';
 import { begunIn, drawObjections } from '../lib/rounds';
 
 /** What can be practiced by itself, each in the color of the cards it is played on. */
-const GAMES: { to: string; icon: EdIconName; title: string; on: Card['kind'] }[] = [
+const GAMES: { to: string; icon: EdIconName; title: string; on: Ground }[] = [
   { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', on: 'objection' },
   { to: '/play/volley', icon: 'Swords', title: 'Volley', on: 'reply' },
   { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', on: 'choice' },
@@ -50,33 +49,37 @@ export default function Play() {
   return (
     <>
       <h1>Practice</h1>
-      <div className="start">
-        <EdSwipeCard
-          tone={toneOf('objection')} className="on-objection" animateChanges={false} label="A round of everything" eyebrow={<>Ten mixed cards<span className="flesson">{what}</span></>}
-          actions={<CardButton asChild><Link to="/round" state={{ opening: objection.id }}>Start a round</Link></CardButton>}
-        >
-          <p className={`fbubble${objection.objection.length > 90 ? ' long' : ''}`}><span>{objection.objection}</span></p>
-        </EdSwipeCard>
-      </div>
+      <StartCard deck on="objection" label="A round of everything" eyebrow={<>Ten mixed cards<span className="flesson">{what}</span></>} to="/round" state={{ opening: objection.id }} button="Start a round">
+        <p className={`fbubble${objection.objection.length > 90 ? ' long' : ''}`}><span>{objection.objection}</span></p>
+      </StartCard>
       <div className="section-head"><h2>One thing at a time</h2></div>
       <div className="tiles">
-        {GAMES.map((g) => (
-          <Link key={g.to} to={g.to} className="tile">
-            <span className={`tile-icon on-${g.on}`} aria-hidden><EdIcon name={g.icon} size="md" /></span>
-            {g.title}
-          </Link>
-        ))}
+        {GAMES.map((g) => <Tile key={g.to} to={g.to} icon={g.icon} on={g.on}>{g.title}</Tile>)}
       </div>
       <p className="focus-line">Every dated event in the lessons is on <Link to="/timeline">the whole timeline</Link>.</p>
       {bosses.length + exams.length > 0 && (
         <>
           <div className="section-head"><h2>Open challenges</h2></div>
           <div className="list">
-            {bosses.map((b) => <BossRow key={b.key} step={b} named />)}
-            {exams.map((t) => <ExamRow key={t.id} track={t} named />)}
+            {bosses.map((b) => <Challenge key={b.key} to={stepLink(b)} icon="Swords" title={stepTitle(b)} note={bossNote(b)} />)}
+            {exams.map((t) => <Challenge key={t.id} to={`/exam/${t.id}`} icon="GraduationCap" title={`${t.title}: final exam`} note={examNote(p, t)} />)}
           </div>
         </>
       )}
     </>
+  );
+}
+
+/** A section challenge or a final exam that is open now. */
+function Challenge({ to, icon, title, note }: { to: string; icon: EdIconName; title: string; note: string }) {
+  return (
+    <Link to={to} className="list-row">
+      <span className="boss-tile" aria-hidden><EdIcon name={icon} size="sm" /></span>
+      <span className="list-row-body">
+        <span className="list-row-title">{title}</span>
+        <span className="list-row-meta"><span>{note}</span></span>
+      </span>
+      <span aria-hidden className="muted">›</span>
+    </Link>
   );
 }

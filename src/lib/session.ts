@@ -12,7 +12,7 @@ export interface Session {
 }
 
 /** The most of each kind in one round. */
-export const DUE_ROUND = { objections: 5, recall: 5, quiz: 10 };
+export const DUE_ROUND = { objections: 5, recall: 5, quiz: 10, verses: 3 };
 
 /** One round of a review backlog: only what is due in these topics, with nothing new. */
 export const buildDueSession = (topics: Topic[], p: Progress, now = Date.now()): Session => ({

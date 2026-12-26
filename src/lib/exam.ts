@@ -106,6 +106,16 @@ export function loadAttempt(trackId: string): Attempt | null {
   }
 }
 
+/** What stands before the exam, what it holds, or how it went. */
+export function examNote(p: Progress, track: Track): string {
+  const { state, best, left } = examStatus(p, track);
+  if (state === 'locked') return `${left} step${left === 1 ? '' : 's'} to go`;
+  const begun = loadAttempt(track.id);
+  if (begun) return `In progress · ${begun.answers.length} of ${begun.items.length} answered`;
+  const score = `best ${Math.round(best * 100)}%`;
+  return state === 'cleared' ? `Passed · ${score}` : `${examLength(examLessons(track).length)} questions, drawn from every lesson${best ? ` · ${score}` : ''}`;
+}
+
 /** Saves the attempt, or clears it when given null. */
 export function saveAttempt(trackId: string, attempt: Attempt | null) {
   store.set(key(trackId), attempt && JSON.stringify(attempt));

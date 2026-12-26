@@ -8,7 +8,17 @@ const adb = (...args) => execFileSync('adb', args, { maxBuffer: 1 << 28 });
 const shell = (cmd) => adb('shell', cmd).toString();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync('screens', { recursive: true });
-const shot = (name) => writeFileSync(`screens/${name}.png`, adb('exec-out', 'screencap', '-p'));
+/** A picture of the phone's screen. A slow machine can draw late, so one that is no different from the last is taken again. */
+let last;
+const shot = (name) => {
+  let now = adb('exec-out', 'screencap', '-p');
+  for (let i = 0; i < 10 && last?.equals(now); i++) {
+    shell('sleep 1');
+    now = adb('exec-out', 'screencap', '-p');
+  }
+  last = now;
+  writeFileSync(`screens/${name}.png`, now);
+};
 
 let failed = 0;
 const check = (name, ok, detail = '') => {
@@ -85,9 +95,22 @@ await run('document.querySelector(".fcard [data-next]").click()');
 check('Next moves to the second card', await until(() => run('const f = document.querySelector("[role=feed]"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
 shot('2-second-card');
 
+// A section of a track opens under its heading.
+await run('location.hash = "#/track/foundations"');
+await until(() => run('return Boolean(document.querySelector(".leg [aria-expanded=false]"))'), 10);
+await sleep(1500);
+shot('2-track');
+await run('window.leg = document.querySelectorAll(".leg [aria-expanded=false]")[1].closest(".leg"); window.leg.querySelector("button").click()');
+check('a section of the track opens', await until(() => run('return window.leg.querySelector(".fold").offsetHeight > 100'), 10));
+await run('location.hash = "#/progress"');
+await until(() => run('return Boolean(document.querySelector(".awards"))'), 10);
+await sleep(1500);
+shot('2-progress');
+
 // A round has the whole screen, and what it asks for stays clear of the phone's own bars.
 await run('location.hash = "#/play"');
-check('the Practice page has its big card', await until(() => run('return Boolean(document.querySelector(".start a"))'), 10));
+check('the Practice page has its big card', await until(() => run('return Boolean(document.querySelector(".start .fbubble"))'), 10));
+await sleep(1500);
 shot('2-practice');
 await until(() => run(`const a = document.querySelector('a[href="#/quiz"]'); a?.click(); return Boolean(a)`), 10);
 check('a round has the whole screen', await until(() => run(`return Boolean(document.querySelector('.round .fcard')) && getComputedStyle(document.querySelector('.tabbar')).display === 'none'`), 10));
@@ -169,7 +192,7 @@ check('reads aloud', typeof spoke === 'number' && spoke > 500, String(spoke));
 
 // A reminder, from the switch to the tap.
 shell(`pm grant ${ID} android.permission.POST_NOTIFICATIONS`);
-await run('location.hash = "#/progress"');
+await run('location.hash = "#/settings"');
 await sleep(1000);
 await run(`document.querySelector('[role=switch]').scrollIntoView({block:'center'}); document.querySelector('[role=switch]').click()`);
 await sleep(2500);
@@ -202,9 +225,13 @@ await sleep(1000);
 shot('5-dark');
 check('follows the phone’s dark setting', (await run('return document.documentElement.dataset.theme')) === 'dark');
 // The app's own light theme on a phone set to dark: the bars must follow the app.
-await run(`[...document.querySelectorAll('.theme-toggle')][0].click()`);
+await run('location.hash = "#/settings"');
+await until(() => run(`const light = document.querySelector('[aria-label=Colors] [value=light]'); light?.click(); return Boolean(light)`), 10);
 await sleep(1500);
 shot('5-light-on-dark-phone');
+check('the app’s own colors can be chosen', (await run('return document.documentElement.dataset.theme')) === 'light');
+await run('location.hash = "#/about"');
+await sleep(1000);
 await run(`document.querySelector('a[href^="https://www.clearquran"]').click()`);
 await sleep(3000);
 check('outside links leave the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));

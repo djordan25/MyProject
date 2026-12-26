@@ -44,3 +44,10 @@ export const AWARDS: Award[] = [
 
 /** Awards the learner has reached but not been given. */
 export const newAwards = (p: Progress): Award[] => AWARDS.filter((a) => !p.awards?.[a.id] && a.at(p) >= a.of);
+
+/** The award the learner is closest to earning, or the last one when they have them all. */
+export function nearestAward(p: Progress): Award {
+  const left = AWARDS.filter((a) => !p.awards?.[a.id]);
+  const share = (a: Award) => Math.min(1, a.at(p) / a.of);
+  return left.length ? left.reduce((best, a) => (share(a) > share(best) ? a : best)) : AWARDS[AWARDS.length - 1];
+}

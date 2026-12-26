@@ -1,9 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
 import { useAboveKeyboard } from './lib/keyboard';
 import { useScrollPlace } from './lib/scroll';
-import { applyTheme, loadTheme, nextTheme } from './lib/theme';
 import { takeUpdate } from './lib/update';
 import Home from './pages/Home';
 import PathPage from './pages/PathPage';
@@ -12,6 +11,7 @@ import TrackPage from './pages/TrackPage';
 import PracticeRound from './pages/PracticeRound';
 import ProgressPage from './pages/ProgressPage';
 import Search from './pages/Search';
+import Settings from './pages/Settings';
 import About from './pages/About';
 import Glossary from './pages/Glossary';
 import Privacy from './pages/Privacy';
@@ -49,13 +49,12 @@ const NAV: { to: string; label: string; icon: EdIconName }[] = [
 const UNDER: Record<string, string[]> = {
   '/path': ['/path', '/track', '/topic', '/boss', '/exam'],
   '/play': ['/play', '/round', '/practice', '/verses', '/quiz', '/recall', '/timeline'],
-  '/progress': ['/progress', '/journal', '/due'],
+  '/progress': ['/progress', '/journal', '/due', '/settings'],
   '/search': ['/search'],
 };
 const isActive = (to: string, path: string) => (to === '/' ? path === '/' : UNDER[to].some((x) => path.startsWith(x)));
 
 export default function App() {
-  const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
   // The feed fills the screen between the bars, and scrolls by itself. A round has the whole screen on a phone.
   const playing = usePlaying();
@@ -96,6 +95,7 @@ export default function App() {
               <Route path="/round" element={<MixedRound />} />
               <Route path="/practice" element={<PracticeRound />} />
               <Route path="/progress" element={<ProgressPage />} />
+              <Route path="/settings" element={<Settings />} />
               <Route path="/search" element={<Search />} />
               <Route path="/about" element={<About />} />
               <Route path="/glossary" element={<Glossary />} />
@@ -136,16 +136,7 @@ export default function App() {
             <NavLink to="/about">About and sources</NavLink>
             <NavLink to="/glossary">Glossary</NavLink>
             <NavLink to="/privacy">Privacy</NavLink>
-            <button
-              className="theme-toggle"
-              onClick={() => {
-                const t = nextTheme(theme);
-                applyTheme(t);
-                setTheme(t);
-              }}
-            >
-              Theme: {theme}
-            </button>
+            <NavLink to="/settings">Settings</NavLink>
           </div>
         </footer>
       </div>

@@ -107,7 +107,7 @@ export default function Journal() {
             <div className="journal-head">
               <div>
                 <span className="eyebrow">{new Date(`${c.date}T12:00:00`).toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</span>
-                <h3>{c.who || 'A conversation'}</h3>
+                <h2>{c.who || 'A conversation'}</h2>
               </div>
               <EdIconButton
                 aria-label="Delete this entry"
