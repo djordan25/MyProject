@@ -66,7 +66,7 @@ export default function PracticeRound() {
   if (format === 'listen' && deck.length) return <ListenRound label={label} parent={parent} deck={deck} options={options} />;
 
   const toDo = pool.filter((d) => !p.drills[d.objection.id]).length;
-  const quiz = topic && !toDo && (p.quizBest[topic.id] ?? 0) < SEAL_QUIZ && <CardButton asChild><Link to={`/quiz?topic=${topic.id}`}>Take the quiz</Link></CardButton>;
+  const quiz = topic && !toDo && (p.quizBest[topic.id] ?? 0) < SEAL_QUIZ && <CardButton asChild><Link replace to={`/quiz?topic=${topic.id}`}>Take the quiz</Link></CardButton>;
   return (
     <Round
       label={label} parent={parent} cards={cards} named={!topic} practice skippable options={options}

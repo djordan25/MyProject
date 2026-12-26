@@ -61,7 +61,7 @@ function GameRound({ game }: { game: GameRules }) {
             title={praise(got / of, game.praise)} line={game.line} actions={<EndActions again={again} leave={leave} />}
             tally={game.key === 'timeline' ? [[`${got}/${of}`, 'in place'], [`${p.games.timeline ?? 0}/${HAND}`, 'your best hand']] : [[`${got}/${of}`, 'right'], [p.games[game.key] ?? 0, 'your best']]}
           >
-            {game.key === 'timeline' ? <p><Link to="/timeline">See the whole timeline</Link></p> : <Revisit turns={turns} />}
+            {game.key === 'timeline' ? <p><Link replace to="/timeline">See the whole timeline</Link></p> : <Revisit turns={turns} />}
           </EndCard>
         );
       }}

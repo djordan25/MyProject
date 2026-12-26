@@ -1,4 +1,4 @@
-import { useEffect, useId, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { EdAnswerGroup, EdAnswerOption, EdButton, edGlide, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
@@ -118,16 +118,27 @@ function Draft({ label, value, onChange }: { label: string; value: string; onCha
 
 /* ---------- Cards the learner answers aloud and rates ---------- */
 
+/** Takes the keyboard to what a button has just shown, because the button itself is gone. */
+function useRevealed<E extends HTMLElement>(...pressed: boolean[]) {
+  const box = useRef<E>(null);
+  useEffect(() => {
+    if (pressed.some(Boolean)) box.current?.focus({ preventScroll: true });
+  }, pressed);
+  return box;
+}
+
 /** Long answers open with their first sentences, so that the reply and its key points fit on a screen. */
 const LONG = 430;
 
-function Reply({ text, children }: { text: string; children?: ReactNode }) {
-  const [all, setAll] = useState(text.length <= LONG);
+function Reply({ text, revealed = false, children }: { text: string; revealed?: boolean; children?: ReactNode }) {
+  const [opened, setOpened] = useState(false);
+  const box = useRevealed<HTMLDivElement>(revealed, opened);
+  const all = opened || text.length <= LONG;
   return (
-    <div className={`freply${children ? ' judged' : ''}`}>
+    <div ref={box} tabIndex={-1} className={`freply${children ? ' judged' : ''}`}>
       {children}
       <RefText text={all ? text : snippet(text, 220, LONG)} />
-      {!all && <> <button type="button" className="fmore" onClick={() => setAll(true)}>Read all of it</button></>}
+      {!all && <> <button type="button" className="fmore" onClick={() => setOpened(true)}>Read all of it</button></>}
     </div>
   );
 }
@@ -161,7 +172,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
       {shown && (
         <>
           {mine && <p className="fmine"><strong>You:</strong> {mine}</p>}
-          <Reply text={card.answer} />
+          <Reply text={card.answer} revealed={peeked} />
           {card.points.length > 0 && (
             <ul className="fkeys" data-ed-glide="items">
               {card.points.map((k, i) => {
@@ -213,6 +224,7 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
   const [draft, setDraft] = useState('');
   const shown = peeked || answer !== undefined;
   const check = shown && draft.trim() ? compareRecall(draft, text) : null;
+  const verse = useRevealed<HTMLParagraphElement>(peeked);
   const foot = (
     <Rate {...props} shown={shown} full={practice} suggested={check ? suggestFromRecall(check.correct, check.total) : undefined} ask={check ? `${check.correct} of ${check.total} words. How was it?` : undefined}>
       {help === 'read' ? (
@@ -239,7 +251,7 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
     <Shell {...props} actions={foot}>
       <h2>{card.ref}</h2>
       {shown || help === 'read'
-        ? <p key="verse" className={`fverse${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
+        ? <p key="verse" ref={verse} tabIndex={-1} className={`fverse${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
         : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
       {typing && !shown && help !== 'read' && <Draft label="Type the verse" value={draft} onChange={setDraft} />}
       {practice && passage && (shown || help === 'read') && <div><ListenButton segments={[{ text: `${card.ref}. ${text}` }]} /></div>}

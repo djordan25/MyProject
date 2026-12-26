@@ -47,11 +47,12 @@ interface ScreenProps {
   onAt?: (i: number) => void;
   /** Laid over the cards. */
   sheet?: ReactNode;
+  className?: string;
   children: ReactNode;
 }
 
 /** The whole-screen frame around a round's cards: the way out, how far along it is, and its options. */
-export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, onAt, sheet, children }: ScreenProps) {
+export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, onAt, sheet, className = '', children }: ScreenProps) {
   useWholeScreen();
   const place = { ariaLabel: label, valueText: `${done} of ${total}` };
   const header = (
@@ -68,7 +69,7 @@ export function RoundScreen({ label, stage, ground, total, done, leave, status, 
     </>
   );
   return (
-    <div ref={stage.box} className="feed round">
+    <div ref={stage.box} className={`feed round ${className}`}>
       <EdSwipeFeed ref={stage.feed} label={label} onIndexChange={onAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys inert={Boolean(sheet)}>
         {children}
       </EdSwipeFeed>
@@ -171,17 +172,37 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     answer(c, -1);
   };
 
-  const more = practice ? (c: CardOf<'objection'>) => setSheet(c) : undefined;
-  const topic = sheet && sheet !== 'options' ? getTopic(sheet.topicId) : undefined;
-  const objection = sheet && sheet !== 'options' ? topic?.objections.find((o) => o.id === rootOf(sheet.id)) : undefined;
-  const close = () => setSheet(null);
-  const over_ = sheet === 'options' ? <Sheet low label="Options" title={label} onClose={close}>{options}</Sheet> : topic && objection && <ObjectionSheet objection={objection} topic={topic} onClose={close} />;
-
-  const skipped = cards.length - turns.length;
+  const overlay = () => {
+    if (!sheet) return null;
+    const close = () => setSheet(null);
+    if (sheet === 'options') return <Sheet low label="Options" title={label} onClose={close}>{options}</Sheet>;
+    const topic = getTopic(sheet.topicId);
+    const objection = topic?.objections.find((o) => o.id === rootOf(sheet.id));
+    return topic && objection && <ObjectionSheet objection={objection} topic={topic} onClose={close} />;
+  };
+  const ending = () => {
+    if (finished && cards.length) return end(result(turns));
+    if (!cards.length) {
+      const actions = (
+        <>
+          {options && <CardButton onClick={() => setSheet('options')}>Change the options</CardButton>}
+          <CardButton variant={options ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton>
+        </>
+      );
+      return <EndCard title={empty?.title ?? 'Nothing here yet'} line={empty?.line} actions={actions} />;
+    }
+    const skipped = cards.length - turns.length;
+    return (
+      <EndCard
+        title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
+        actions={<><CardButton onClick={() => go(lead + cards.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
+      />
+    );
+  };
   return (
     <RoundScreen
       label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} onAt={setAt}
-      status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={over_}
+      status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={overlay()}
       under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => timeOut(open)} />}
     >
       {lead > 0 && (
@@ -193,21 +214,11 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       )}
       {shown.map((c, i) => (
         <CardView
-          key={c.key} card={c} answer={answers.get(c.key)} named={named} onMore={more}
+          key={c.key} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
           onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + i + 1)} onSkip={skippable ? () => go(lead + i + 1) : undefined}
         />
       ))}
-      {(finished || skippable) && (
-        <Last key="end">
-          {!cards.length ? <EndCard line="" {...empty} title={empty?.title ?? 'Nothing here yet'} actions={<>{options && <CardButton onClick={() => setSheet('options')}>Change the options</CardButton>}<CardButton variant={options ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton></>} />
-            : !finished ? (
-              <EndCard
-                title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
-                actions={<><CardButton onClick={() => go(lead + cards.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
-              />
-            ) : end(result(turns))}
-        </Last>
-      )}
+      {(finished || skippable) && <Last key="end">{ending()}</Last>}
     </RoundScreen>
   );
 }

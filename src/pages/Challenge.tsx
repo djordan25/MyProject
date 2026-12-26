@@ -50,7 +50,7 @@ function ChallengeRound({ step, next }: { step: BossStep; next?: PathStep }) {
       onDone={({ right, total }) => progress.recordBoss(step.key, right / total)}
       end={({ turns, right, total, leave }) => {
         const passed = !out(turns);
-        const onward = passed && next && next.state !== 'locked' && <CardButton asChild><Link to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>;
+        const onward = passed && next && next.state !== 'locked' && <CardButton asChild><Link replace to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>;
         return (
           <EndCard
             title={passed ? 'Challenge passed' : 'Not this time'}

@@ -14,7 +14,7 @@ export default function Revisit({ turns }: { turns: Turn[] }) {
   return (
     <div className="frevisit">
       <p>{lessons.length === 1 ? 'Lesson' : 'Lessons'} to go back to</p>
-      <ul>{lessons.map(([t]) => <li key={t.id}><Link to={`/topic/${t.id}`}>{t.title}</Link></li>)}</ul>
+      <ul>{lessons.map(([t]) => <li key={t.id}><Link replace to={`/topic/${t.id}`}>{t.title}</Link></li>)}</ul>
     </div>
   );
 }

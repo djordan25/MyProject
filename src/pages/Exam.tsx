@@ -111,7 +111,7 @@ function Paper({ track, attempt, onChange, onAgain, onReview }: { track: Track; 
   const right = rightIn(answers);
   const passed = right / items.length >= EXAM_PASS;
   return (
-    <RoundScreen label={`${track.title}: final exam`} stage={stage} ground={ground} total={items.length} done={at} leave={leave} status={card && `${at + 1} of ${items.length}`}>
+    <RoundScreen label={`${track.title}: final exam`} stage={stage} ground={ground} className="exam" total={items.length} done={at} leave={leave} status={card && `${at + 1} of ${items.length}`}>
       {card ? <CardView key={card.key} card={card} answer={undefined} blind onAnswer={answer} onNext={leave} /> : (
         <EndCard
           key="end" title={passed ? 'Exam passed' : 'Not this time'}

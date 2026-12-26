@@ -18,7 +18,8 @@ export default function About() {
         </p>
         <p>
           Each quiz draws ten questions at random from the topic’s bank and shuffles the answers, so a second attempt
-          is a different test. The mixed quiz draws from a whole track or sub-track.
+          is a different test. The mixed quiz and the games draw from the lessons you have started, and from the next ones
+          only when those are too few.
         </p>
         <p>
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,

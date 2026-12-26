@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 interface Props {
   /** Names it for screen readers. */
@@ -13,10 +13,11 @@ interface Props {
 /** A sheet laid over the cards, so that looking something up or changing a setting does not lose the learner's place. */
 export default function Sheet({ label, title, onClose, low = false, children }: Props) {
   const close = useRef<HTMLButtonElement>(null);
+  // Noted before the cards behind the sheet go inert, which takes the focus off them.
+  const [from] = useState(() => document.activeElement as HTMLElement | null);
   const done = useRef(onClose);
   done.current = onClose;
   useEffect(() => {
-    const from = document.activeElement as HTMLElement | null;
     close.current?.focus({ preventScroll: true });
     // A passage opened from here closes first, by its own handler.
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && !document.querySelector('.passage') && done.current();

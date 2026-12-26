@@ -32,8 +32,8 @@ function LessonQuiz({ topic }: { topic: Topic }) {
   const { next } = topicAccess(p, topic.id);
   const toDo = topic.objections.filter((o) => !p.drills[o.id]).length;
   const onward =
-    topicCleared(p, topic) ? next && next.state !== 'locked' && <CardButton asChild><Link to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>
-      : toDo > 0 && (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ && <CardButton asChild><Link to={`/practice?topic=${topic.id}`}>Practice the objections</Link></CardButton>;
+    topicCleared(p, topic) ? next && next.state !== 'locked' && <CardButton asChild><Link replace to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>
+      : toDo > 0 && (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ && <CardButton asChild><Link replace to={`/practice?topic=${topic.id}`}>Practice the objections</Link></CardButton>;
   return (
     <Round
       label={`Quiz: ${topic.title}`} parent={`/topic/${topic.id}/quiz`} cards={cards}
