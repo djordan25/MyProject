@@ -87,6 +87,8 @@ shot('2-second-card');
 
 // A round has the whole screen, and what it asks for stays clear of the phone's own bars.
 await run('location.hash = "#/play"');
+check('the Practice page has its big card', await until(() => run('return Boolean(document.querySelector(".start a"))'), 10));
+shot('2-practice');
 await until(() => run(`const a = document.querySelector('a[href="#/quiz"]'); a?.click(); return Boolean(a)`), 10);
 check('a round has the whole screen', await until(() => run(`return Boolean(document.querySelector('.round .fcard')) && getComputedStyle(document.querySelector('.tabbar')).display === 'none'`), 10));
 await run('document.querySelector(".fcard [role=group] button").click()');

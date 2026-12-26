@@ -1,14 +1,15 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useNavigationType } from 'react-router-dom';
 import { edGlide, EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import { asks, nextOpen, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { buzz } from '../lib/haptics';
 import { hasPageBefore } from '../lib/history';
 import { useKept } from '../lib/kept';
-import { useWholeScreen } from '../lib/playing';
+import { usePlaying, useWholeScreen } from '../lib/playing';
 import { currentProgress } from '../lib/progress';
 import { quiet } from '../lib/speech';
+import { growFromTap } from '../lib/taps';
 import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf, type EndCardProps, type Ground } from './Cards';
 import ObjectionSheet from './ObjectionSheet';
@@ -60,7 +61,10 @@ interface ScreenProps {
 
 /** The whole-screen frame around a round's cards: the way out, how far along it is, and its options. */
 export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, from, onAt, sheet, className = '', children }: ScreenProps) {
+  const returned = useNavigationType() === 'POP';
+  const switched = usePlaying(); // from a round that already has the screen
   useWholeScreen();
+  useLayoutEffect(() => (returned || switched ? undefined : growFromTap(stage.box.current!)), []);
   const place = { ariaLabel: label, valueText: `${done} of ${total}` };
   const header = (
     <>

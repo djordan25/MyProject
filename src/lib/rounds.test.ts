@@ -7,7 +7,7 @@ import { drawExam, examLessons } from './exam';
 import { orderedTopics } from './profile';
 import { currentProgress, emptyProgress, progress, type Progress } from './progress';
 import { recallItems, wordMatches } from './recall';
-import { begunIn, buildRound, challengeRound, draw, drawObjections, drillCards, dueCards, mapRound, memoryRound, quizRound, sortRound, timelineRound, volleyRound, volleyScore } from './rounds';
+import { begunIn, buildRound, challengeRound, draw, drawObjections, drillCards, dueCards, mapRound, memoryRound, mixedRound, quizRound, sortRound, timelineRound, volleyRound, volleyScore } from './rounds';
 import { buildDueSession } from './session';
 
 const DAY = 864e5;
@@ -235,6 +235,67 @@ describe('practice and reviews', () => {
 
   it('suggest a rating from the key points made', () => {
     expect([0, 1, 2, 3].map((n) => suggestFromPoints(n, 3))).toEqual([undefined, 'shaky', 'shaky', 'solid']);
+  });
+});
+
+describe('a round of everything', () => {
+  const NOW = 100 * DAY;
+  const idOf = (c: Card) => ('id' in c && c.id) || c.key;
+  const kinds = (cards: Card[]) => cards.map((c) => (c.kind === 'objection' ? 'O' : 'x')).join('');
+  const lessons = path.slice(0, 5);
+
+  it('deals ten cards of every kind from the lessons begun, an objection first and the others spaced out', () => {
+    const begun = new Set(lessons.map((t) => t.id));
+    const judged = new Set<boolean>();
+    times(40, () => {
+      const cards = mixedRound(path, after(5), undefined, NOW);
+      expect(kinds(cards)).toBe('OxxxOxxxOx');
+      expect(new Set(cards.map(idOf)).size).toBe(10);
+      expect(new Set(cards.map((c) => c.key)).size).toBe(10);
+      for (const id of lessonsOf(cards)) expect(begun).toContain(id);
+      expect(cards.every(asks)).toBe(true);
+      judged.add(cards.filter((c) => c.kind === 'judge').length === 1);
+    });
+    expect([...judged]).toEqual([true]);
+  });
+
+  it('fills up from any lesson by itself, and from the first one for someone new, whichever path they are on', () => {
+    for (const t of topics) {
+      const cards = mixedRound([t], emptyProgress(), undefined, NOW);
+      expect(cards, t.id).toHaveLength(10);
+      expect(cards[0].kind, t.id).toBe('objection');
+      expect(new Set(cards.map(idOf)).size, t.id).toBe(10);
+    }
+    for (const who of ['skeptic', 'muslim', 'doubts', 'all'] as const) expect([...lessonsOf(mixedRound(orderedTopics(who), emptyProgress()))], who).toEqual([orderedTopics(who)[0].id]);
+  });
+
+  it('opens with the objection the learner has just been shown, and asks it once', () => {
+    for (const o of lessons.flatMap((t) => t.objections)) {
+      const cards = mixedRound(path, after(5), o.id, NOW);
+      expect(idOf(cards[0])).toBe(o.id);
+      expect(kinds(cards)).toBe('OxxxOxxxOx');
+      expect(cards.filter((c) => idOf(c) === o.id)).toHaveLength(1);
+    }
+    expect(kinds(mixedRound(path, after(5), 'gone', NOW))).toBe('OxxxOxxxOx');
+  });
+
+  it('asks what is due before anything new', () => {
+    const past = { due: NOW - DAY, streak: 1 };
+    const [a, b, c] = lessons;
+    const drilled = [a.objections[0], b.objections[1], c.objections[0]].map((o) => o.id);
+    const asked = [...a.quiz.slice(0, 2), ...c.quiz.slice(3, 5), recallItems(a)[0], recallItems(b)[0]].map((x) => x.id);
+    const p: Progress = {
+      ...after(5), drills: Object.fromEntries(drilled.map((id) => [id, 'got'])), review: Object.fromEntries(drilled.map((id) => [id, past])),
+      quizLog: Object.fromEntries(asked.map((id) => [id, 1])), quizDue: Object.fromEntries(asked.map((id) => [id, past])),
+    };
+    times(20, () => expect(mixedRound(path, p, undefined, NOW).map(idOf)).toEqual(expect.arrayContaining([...drilled, ...asked])));
+  });
+
+  it('never has one card from memory give another away', () => {
+    times(200, () => {
+      const ids = mixedRound([path[1]], emptyProgress()).flatMap((c) => (c.kind === 'gap' || c.kind === 'verse' || (c.kind === 'choice' && /-(key|verse)$/.test(idOf(c))) ? [idOf(c).replace(/-?(key|verse)$/, '')] : []));
+      expect(new Set(ids).size).toBe(ids.length);
+    });
   });
 });
 
