@@ -1,4 +1,5 @@
 import { topics } from '../content';
+import { rootOf } from './cards';
 import { topicCleared } from './path';
 import { BOSS_PASS, currentStreak, EXAM_PASS, objectionScore, topicSealed, type Progress } from './progress';
 
@@ -20,8 +21,9 @@ export interface Award {
 
 const objectionIds = topics.flatMap((t) => t.objections.map((o) => o.id));
 const solid = (p: Progress) => objectionIds.filter((id) => objectionScore(p, id) === 1).length;
-/** Comebacks are rated in the feed under the objection's id with ".0" added. */
-const comebacks = (p: Progress) => objectionIds.filter((id) => objectionScore(p, `${id}.0`) === 1).length;
+const known = new Set(objectionIds);
+/** Comebacks are rated under the objection's id with their place added: ".0", ".1.0". */
+const comebacks = (p: Progress) => Object.keys(p.confidence).filter((id) => id.includes('.') && known.has(rootOf(id)) && objectionScore(p, id) === 1).length;
 
 export const AWARDS: Award[] = [
   { id: 'first-answer', title: 'First answer', earned: 'You answered your first objection.', task: 'Answer one objection', of: 1, at: (p) => objectionIds.filter((id) => p.drills[id]).length },

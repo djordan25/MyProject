@@ -1,4 +1,5 @@
 import { ownTopics, type Topic, type Track } from '../content';
+import { recallCard, wasRight, type Answer, type Card } from './cards';
 import { trackPath, type StepState } from './path';
 import { EXAM_PASS, type Progress } from './progress';
 import { shuffleOptions } from './quizDraw';
@@ -61,6 +62,15 @@ export function drawExam(topics: Topic[]): ExamItem[] {
   }
   return shuffle(items);
 }
+
+/** An exam question as a card. */
+export const examCard = (item: ExamItem): Card =>
+  item.kind === 'choice'
+    ? { key: `q:${item.id}`, kind: 'choice', id: item.id, topicId: item.topicId, question: item.question, claim: item.claim, options: item.options, answer: item.answer, why: item.explanation }
+    : recallCard(item);
+
+/** An answer as the exam keeps it. */
+export const examAnswer = (card: Card, a: Answer): ExamAnswer => ({ right: wasRight(card, a), given: card.kind === 'choice' ? card.options[a as number] : card.kind === 'gap' ? String(a) : '' });
 
 export interface ExamStatus {
   state: StepState;

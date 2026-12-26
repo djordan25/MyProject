@@ -1,17 +1,19 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { EdButton, EdIcon } from 'editorial-ui';
 import { getTopic, getTrack, type Track } from '../content';
-import { drawExam, examLength, examLessons, examStatus, loadAttempt, saveAttempt, type Attempt, type ChoiceItem, type ExamAnswer, type ExamItem } from '../lib/exam';
-import { EXAM_PASS, progress, useProgress } from '../lib/progress';
+import type { Answer } from '../lib/cards';
+import { drawExam, examAnswer, examCard, examLength, examLessons, examStatus, loadAttempt, saveAttempt, type Attempt, type ExamAnswer, type ExamItem } from '../lib/exam';
 import { buzz } from '../lib/haptics';
-import { KeyGap, OrderSteps } from '../components/Recall';
-import ProgressBar from '../components/ProgressBar';
+import { EXAM_PASS, progress, useProgress } from '../lib/progress';
+import CardView, { CardButton, EndCard } from '../components/Cards';
 import RefText from '../components/RefText';
-import Seal from '../components/Seal';
+import { EndActions, RoundScreen, useLeave } from '../components/Round';
+import { useCards } from '../components/useCards';
 import NotFound from './NotFound';
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
+const rightIn = (answers: ExamAnswer[]) => answers.filter((a) => a.right).length;
 
 /** The end-of-track exam. Nothing is graded until the end; then every miss is shown with its answer and its lesson. */
 export default function Exam() {
@@ -25,17 +27,21 @@ function TrackExam({ track }: { track: Track }) {
   const status = examStatus(p, track);
   const [saved, setSaved] = useState(() => loadAttempt(track.id));
   const [attempt, setAttempt] = useState<Attempt | null>(null);
+  const [reviewing, setReviewing] = useState(false);
   const back = <Link to={`/track/${track.id}`} className="back">← {track.title}</Link>;
 
   const start = () => {
     const fresh = { items: drawExam(examLessons(track)), answers: [] };
     saveAttempt(track.id, fresh);
     setSaved(null);
+    setReviewing(false);
     setAttempt(fresh);
-    window.scrollTo(0, 0);
   };
 
-  if (!attempt && status.state === 'locked') {
+  if (attempt && reviewing) return <>{back}<Review attempt={attempt} onAgain={start} /></>;
+  if (attempt) return <Paper track={track} attempt={attempt} onChange={setAttempt} onAgain={start} onReview={() => { setReviewing(true); window.scrollTo(0, 0); }} />;
+
+  if (status.state === 'locked') {
     return (
       <>
         {back}
@@ -50,93 +56,76 @@ function TrackExam({ track }: { track: Track }) {
     );
   }
 
-  if (!attempt) {
-    const lessons = examLessons(track).length;
-    const count = examLength(lessons);
-    return (
-      <>
-        {back}
-        <h1>Final exam</h1>
-        <section className="card">
-          <div className="eyebrow">{track.title}</div>
-          <h2>{count} questions from {lessons === 1 ? 'the whole lesson' : `all ${lessons} lessons`}</h2>
-          <ul>
-            <li>About two thirds are multiple choice. The rest are from memory: a missing word with its first letter given, or an argument to put in order.</li>
-            <li>Nothing is graded until the end, and you cannot go back to a question.</li>
-            <li>Score {pct(EXAM_PASS)} to pass and earn the track’s exam seal. You can take it as often as you like, with new questions each time.</li>
-            <li>No time limit. If you leave, your place is kept on this device.</li>
-          </ul>
-          {status.best > 0 && <p className="muted">Your best so far: {pct(status.best)}.</p>}
-          <div className="row end">
-            {saved && <EdButton variant="secondary" onClick={start}>Start again</EdButton>}
-            <EdButton variant="primary" onClick={saved ? () => setAttempt(saved) : start}>
-              {saved ? `Continue from question ${saved.answers.length + 1}` : 'Start the exam'}
-            </EdButton>
-          </div>
-        </section>
-      </>
-    );
-  }
-
-  const { items, answers } = attempt;
-  const i = answers.length;
-  if (i >= items.length) return <>{back}<Result track={track} attempt={attempt} onAgain={start} /></>;
-
-  const answer = (right: boolean, given = '') => {
-    const next = { items, answers: [...answers, { right, given }] };
-    progress.recordAnswer(items[i].id, right);
-    if (next.answers.length === items.length) {
-      const correct = next.answers.filter((a) => a.right).length;
-      saveAttempt(track.id, null);
-      progress.recordExam(track.id, correct / items.length, correct);
-      buzz(correct / items.length >= EXAM_PASS ? 'success' : 'miss');
-    } else saveAttempt(track.id, next);
-    setAttempt(next);
-    window.scrollTo(0, 0);
-  };
-
-  const item = items[i];
+  const lessons = examLessons(track).length;
+  const count = examLength(lessons);
   return (
     <>
-      <div className="session-head">
-        {back}
-        <span className="muted">Question {i + 1} of {items.length}</span>
-      </div>
-      <ProgressBar value={i / items.length} label={`${i} of ${items.length} answered`} />
-      <div className="spacer" />
-      <section className="card quiz recall">
-        {item.kind === 'choice' && <Choice key={i} item={item} onAnswer={answer} />}
-        {item.kind === 'key' && <><div className="eyebrow">Fill the gap</div><KeyGap key={i} item={item} result={null} onAnswer={answer} exam /></>}
-        {item.kind === 'order' && <><div className="eyebrow">Put the steps in order</div><OrderSteps key={i} item={item} result={null} onAnswer={answer} exam /></>}
+      {back}
+      <h1>Final exam</h1>
+      <section className="card">
+        <div className="eyebrow">{track.title}</div>
+        <h2>{count} questions from {lessons === 1 ? 'the whole lesson' : `all ${lessons} lessons`}</h2>
+        <ul>
+          <li>About two thirds are multiple choice. The rest are from memory: a missing word with its first letter given, or an argument to put in order.</li>
+          <li>Nothing is graded until the end, and you cannot go back to a question.</li>
+          <li>Score {pct(EXAM_PASS)} to pass and earn the track’s exam seal. You can take it as often as you like, with new questions each time.</li>
+          <li>No time limit. If you leave, your place is kept on this device.</li>
+        </ul>
+        {status.best > 0 && <p className="muted">Your best so far: {pct(status.best)}.</p>}
+        <div className="row end">
+          {saved && <EdButton variant="secondary" onClick={start}>Start again</EdButton>}
+          <EdButton variant="primary" onClick={saved ? () => setAttempt(saved) : start}>
+            {saved ? `Continue from question ${saved.answers.length + 1}` : 'Start the exam'}
+          </EdButton>
+        </div>
       </section>
     </>
   );
 }
 
-/** One of four, chosen and then confirmed, because there is no going back. */
-function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (right: boolean, given: string) => void }) {
-  const [picked, setPicked] = useState<number | null>(null);
+/** The questions, one card at a time and with no way back, then how it went. */
+function Paper({ track, attempt, onChange, onAgain, onReview }: { track: Track; attempt: Attempt; onChange: (a: Attempt) => void; onAgain: () => void; onReview: () => void }) {
+  const leave = useLeave(`/track/${track.id}`);
+  const { items, answers } = attempt;
+  const at = answers.length;
+  const card = useMemo(() => (items[at] ? examCard(items[at]) : undefined), [items, at]);
+  const ground = card?.kind ?? 'finish';
+  const stage = useCards(0, ground, at);
+
+  const answer = (a: Answer) => {
+    if (!card) return;
+    const given = examAnswer(card, a);
+    const next = { items, answers: [...answers, given] };
+    progress.recordAnswer(items[at].id, given.right);
+    if (next.answers.length < items.length) saveAttempt(track.id, next);
+    else {
+      const correct = rightIn(next.answers);
+      saveAttempt(track.id, null);
+      progress.recordExam(track.id, correct / items.length, correct);
+      buzz(correct / items.length >= EXAM_PASS ? 'success' : 'miss');
+    }
+    onChange(next);
+    stage.feed.current?.goTo(0, { instant: true, focus: false });
+  };
+
+  const right = rightIn(answers);
+  const passed = right / items.length >= EXAM_PASS;
   return (
-    <>
-      <h2>{item.question}</h2>
-      {item.claim && <blockquote className="recall-claim">{item.claim}</blockquote>}
-      <div className="options" role="radiogroup" aria-label="Answers">
-        {item.options.map((o, k) => (
-          <button key={o} type="button" role="radio" aria-checked={picked === k} className={`option${picked === k ? ' picked' : ''}`} data-key={'ABCDEF'[k]} onClick={() => setPicked(k)}>
-            {o}
-          </button>
-        ))}
-      </div>
-      <div className="row end">
-        <EdButton variant="primary" disabled={picked === null} onClick={() => picked !== null && onAnswer(picked === item.answer, item.options[picked])}>Answer</EdButton>
-      </div>
-    </>
+    <RoundScreen label={`${track.title}: final exam`} stage={stage} ground={ground} total={items.length} done={at} leave={leave} status={card && `${at + 1} of ${items.length}`}>
+      {card ? <CardView key={card.key} card={card} answer={undefined} blind onAnswer={answer} onNext={leave} /> : (
+        <EndCard
+          key="end" title={passed ? 'Exam passed' : 'Not this time'}
+          line={`${passed ? 'You answered from the whole track.' : `You need ${Math.ceil(items.length * EXAM_PASS)} of ${items.length} to pass.`}${right < items.length ? ' The questions you missed will come back in your reviews.' : ''}`}
+          tally={[[`${right}/${items.length}`, 'right'], [pct(EXAM_PASS), 'to pass']]}
+          actions={<EndActions next={right < items.length && <CardButton onClick={onReview}>See what to go back to</CardButton>} again={onAgain} more="Take a new exam" leave={leave} />}
+        />
+      )}
+    </RoundScreen>
   );
 }
 
-function Result({ track, attempt: { items, answers }, onAgain }: { track: Track; attempt: Attempt; onAgain: () => void }) {
-  const correct = answers.filter((a) => a.right).length;
-  const passed = correct / items.length >= EXAM_PASS;
+/** Every miss with its answer, under the lesson it comes from. */
+function Review({ attempt: { items, answers }, onAgain }: { attempt: Attempt; onAgain: () => void }) {
   const missed = items.map((item, k) => ({ item, answer: answers[k] })).filter((m) => !m.answer.right);
   // Lessons with the most misses first: that is where to go back to.
   const lessons = [...new Set(missed.map((m) => m.item.topicId))]
@@ -144,21 +133,8 @@ function Result({ track, attempt: { items, answers }, onAgain }: { track: Track;
     .sort((a, b) => b.missed.length - a.missed.length);
   return (
     <>
-      <section className="card done">
-        {passed ? <Seal tone="track" size={72} label="Exam seal" /> : <span className="lock-tile lg"><EdIcon name="RotateCcw" size="md" aria-hidden /></span>}
-        <div className="eyebrow">{track.title}: final exam</div>
-        <h1>{passed ? 'Exam passed' : 'Not this time'}</h1>
-        <p className="big">{correct} / {items.length}</p>
-        <p className="muted">
-          {passed ? 'You answered from the whole track. ' : `You need ${Math.ceil(items.length * EXAM_PASS)} of ${items.length} to pass. `}
-          {missed.length > 0 && 'The questions you missed are below, and will come back in your reviews.'}
-        </p>
-        <div className="row center">
-          <EdButton variant={passed ? 'secondary' : 'primary'} onClick={onAgain}>Take a new exam</EdButton>
-          <EdButton asChild variant={passed ? 'primary' : 'secondary'}><Link to={`/track/${track.id}`}>Back to the track</Link></EdButton>
-        </div>
-      </section>
-      {lessons.length > 0 && <h2 className="section-title">What to go back to</h2>}
+      <h1>What to go back to</h1>
+      <p className="muted">You answered {rightIn(answers)} of {items.length}. The lessons with the most misses come first.</p>
       {lessons.map((l) => (
         <section key={l.id} className="card exam-review">
           <h3><Link to={`/topic/${l.id}`}>{getTopic(l.id)?.title}</Link></h3>
@@ -166,6 +142,7 @@ function Result({ track, attempt: { items, answers }, onAgain }: { track: Track;
           <ul>{l.missed.map((m) => <li key={m.item.id}><Miss {...m} /></li>)}</ul>
         </section>
       ))}
+      <div className="row end"><EdButton variant="primary" onClick={onAgain}>Take a new exam</EdButton></div>
     </>
   );
 }

@@ -4,7 +4,7 @@ import { CHARTS } from './charts';
 import { MAPS, PLACES, ROUTES, placeNamed } from './maps';
 import { layoutMap } from '../lib/mapLayout';
 import { trailPoint } from '../lib/trail';
-import { mapQuestion, mapTopics } from '../lib/mapGame';
+import { mapQuestion, placesIn } from '../lib/mapGame';
 
 const textOf = (t: Topic): string => JSON.stringify(t);
 
@@ -80,25 +80,26 @@ describe('journey trail', () => {
 });
 
 describe('where was it?', () => {
-  it('marks a place on the lesson map and offers four distinct names, one of them right', () => {
-    for (const id of mapTopics()) {
-      for (let n = 0; n < 25; n++) {
-        const q = mapQuestion(id);
+  const every = Object.keys(MAPS).flatMap((id) => placesIn(id).map((target) => ({ id, target })));
+
+  it('can ask for every place on a lesson map, among four distinct names', () => {
+    for (const { id, target } of every) {
+      for (let n = 0; n < 8; n++) {
+        const q = mapQuestion(id, target);
         expect(MAPS[id]).toContain(q.target.name);
         expect(q.options).toHaveLength(4);
         expect(new Set(q.options).size).toBe(4);
-        expect(q.options[q.answer]).toBe(q.target.name);
+        expect(q.options[q.answer]).toBe(target.name);
       }
     }
   });
 
   it('never offers a place that sits on top of the marked one', () => {
-    for (const id of mapTopics()) {
-      for (let n = 0; n < 25; n++) {
-        const q = mapQuestion(id);
-        for (const name of q.options.filter((o) => o !== q.target.name)) {
+    for (const { id, target } of every) {
+      for (let n = 0; n < 8; n++) {
+        for (const name of mapQuestion(id, target).options.filter((o) => o !== target.name)) {
           const other = placeNamed(name)!;
-          expect(other.lat === q.target.lat && other.lon === q.target.lon, `${id}: ${name}/${q.target.name}`).toBe(false);
+          expect(other.lat === target.lat && other.lon === target.lon, `${id}: ${name}/${target.name}`).toBe(false);
         }
       }
     }

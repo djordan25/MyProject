@@ -5,7 +5,6 @@ import { loadPassages, type Passage } from '../lib/passages';
 import { isDue, progress, useProgress } from '../lib/progress';
 import { STARTER_SETS, verseId, verseText } from '../lib/verses';
 import ConfidenceBadge from '../components/ConfidenceBadge';
-import VerseDrill from '../components/VerseDrill';
 
 const DAY = 24 * 60 * 60 * 1000;
 const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90).replace(/\s+\S*$/, '')}…` : s);
@@ -14,51 +13,18 @@ const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90).replace(/\s+\S*$/
 export default function Verses() {
   const p = useProgress();
   const [texts, setTexts] = useState<Record<string, Passage>>({});
-  // A practice round: the verses to go through, fixed when the round starts.
-  const [deck, setDeck] = useState<string[] | null>(null);
-  const [i, setI] = useState(0);
-
   useEffect(() => {
     loadPassages().then(setTexts).catch(() => undefined);
   }, []);
 
   const saved = p.verses;
   const due = saved.filter((r) => isDue(p, verseId(r)));
-  const start = (refs: string[]) => {
-    setDeck(refs);
-    setI(0);
-  };
   const when = (ref: string) => {
     const id = verseId(ref);
     if (!p.drills[id]) return 'new';
     if (isDue(p, id)) return 'due now';
     return `review in ${Math.max(1, Math.ceil(((p.review[id]?.due ?? 0) - Date.now()) / DAY))}d`;
   };
-
-  if (deck) {
-    const ref = deck[i];
-    return (
-      <>
-        <div className="session-head">
-          <button type="button" className="back" onClick={() => setDeck(null)}>← Memory verses</button>
-          {ref && <span className="muted">Verse {i + 1} of {deck.length}</span>}
-        </div>
-        {ref ? (
-          <VerseDrill key={`${i}-${ref}`} refName={ref} onRated={() => setI(i + 1)} />
-        ) : (
-          <section className="card">
-            <EdEmptyState
-              icon={<EdIcon name="CircleCheck" size="xl" />}
-              tone="success"
-              title="Round complete"
-              body="Each verse comes back for review based on how confident you said you were."
-              actions={<EdButton variant="primary" onClick={() => setDeck(null)}>Back to your verses</EdButton>}
-            />
-          </section>
-        )}
-      </>
-    );
-  }
 
   return (
     <>
@@ -80,19 +46,17 @@ export default function Verses() {
       ) : (
         <>
           <div className="row">
-            <EdButton variant="primary" disabled={!due.length} onClick={() => start(due)}>
-              {due.length ? `Practice ${due.length} due` : 'Nothing due'}
-            </EdButton>
-            <EdButton variant="secondary" onClick={() => start(saved)}>Practice all {saved.length}</EdButton>
+            {due.length > 0 && <EdButton asChild variant="primary"><Link to="/verses/practice?due=1">Practice {due.length} due</Link></EdButton>}
+            {due.length < saved.length && <EdButton asChild variant={due.length ? 'secondary' : 'primary'}><Link to="/verses/practice">Practice all {saved.length}</Link></EdButton>}
           </div>
           <div className="list">
             {saved.map((ref) => (
               <div key={ref} className="list-row verse-row">
-                <button type="button" className="list-row-body verse-open" onClick={() => start([ref])} aria-label={`Practice ${ref}`}>
+                <Link to={`/verses/practice?ref=${encodeURIComponent(ref)}`} className="list-row-body verse-open" aria-label={`Practice ${ref}`}>
                   <span className="list-row-title">{ref}</span>
                   {texts[ref] && <span className="list-row-summary">{clip(verseText(texts[ref]))}</span>}
                   <span className="list-row-meta"><span>{when(ref)}</span></span>
-                </button>
+                </Link>
                 <ConfidenceBadge level={p.confidence[verseId(ref)]} />
                 <EdIconButton aria-label={`Remove ${ref}`} icon={<EdIcon name="X" size="sm" />} onClick={() => progress.toggleVerse(ref)} />
               </div>

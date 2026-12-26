@@ -96,6 +96,12 @@ export function topicAccess(p: Progress, topicId: string): { state: StepState; b
   return { state, track, blocker: state === 'locked' ? steps.slice(0, i).find((s) => s.state !== 'cleared') : undefined, next: steps[i + 1] };
 }
 
+/** The lesson a link names, unless it is still locked. */
+export function openTopic(p: Progress, id: string | null): Topic | undefined {
+  const topic = getTopic(id ?? undefined);
+  return topic && topicAccess(p, topic.id).state !== 'locked' ? topic : undefined;
+}
+
 /** Topics the learner cannot open yet, across every track. */
 export function lockedTopicIds(p: Progress, audience: Audience | null = getAudience()): Set<string> {
   const ids = new Set<string>();

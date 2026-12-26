@@ -7,31 +7,30 @@ import Home from './pages/Home';
 import PathPage from './pages/PathPage';
 import TopicPage from './pages/TopicPage';
 import TrackPage from './pages/TrackPage';
-import Practice from './pages/Practice';
+import PracticeRound from './pages/PracticeRound';
 import ProgressPage from './pages/ProgressPage';
 import Search from './pages/Search';
 import About from './pages/About';
 import Glossary from './pages/Glossary';
 import Privacy from './pages/Privacy';
-import MixedQuiz from './pages/MixedQuiz';
-import RecallPage from './pages/RecallPage';
+import QuizRound from './pages/QuizRound';
+import MemoryRound from './pages/MemoryRound';
 import NotFound from './pages/NotFound';
-import DueSession from './pages/DueSession';
+import DueRound from './pages/DueRound';
 import Verses from './pages/Verses';
+import VerseRound from './pages/VerseRound';
 import Journal from './pages/Journal';
 import Play from './pages/Play';
 import Volley from './pages/Volley';
-import SortGame from './pages/SortGame';
-import TimelineGame from './pages/TimelineGame';
-import BuildGame from './pages/BuildGame';
+import Game from './pages/Game';
 import TimelinePage from './pages/TimelinePage';
-import MapGame from './pages/MapGame';
-import Boss from './pages/Boss';
+import Challenge from './pages/Challenge';
 import Exam from './pages/Exam';
 import Seal from './components/Seal';
 import { PassageProvider } from './components/PassagePopup';
 import XpToast from './components/XpToast';
 import AwardMoment from './components/AwardMoment';
+import { usePlaying } from './lib/playing';
 import { useAudience } from './lib/profile';
 
 const NAV: { to: string; label: string; icon: EdIconName }[] = [
@@ -55,13 +54,12 @@ export default function App() {
   const [theme, setTheme] = useState(loadTheme);
   const path = useLocation().pathname;
   useScrollPlace();
-  // Review rounds hide navigation so the learner can focus.
-  const focus = path.startsWith('/due');
-  // The feed fills the screen between the bars, and scrolls by itself.
-  const feeding = useAudience() !== null && path === '/';
+  // The feed fills the screen between the bars, and scrolls by itself. A round has the whole screen on a phone.
+  const playing = usePlaying();
+  const feeding = (useAudience() !== null && path === '/') || playing;
   return (
     <PassageProvider>
-      <div className={`app${focus ? ' focus' : ''}${feeding ? ' feeding' : ''}`}>
+      <div className={`app${feeding ? ' feeding' : ''}${playing ? ' playing' : ''}`}>
         <div className="appbar">
           <EdAppBar
             brand={
@@ -87,26 +85,24 @@ export default function App() {
             <Route path="/path" element={<PathPage />} />
             <Route path="/track/:trackId" element={<TrackPage />} />
             <Route path="/topic/:topicId/*" element={<TopicPage />} />
-            <Route path="/practice" element={<Practice />} />
+            <Route path="/practice" element={<PracticeRound />} />
             <Route path="/progress" element={<ProgressPage />} />
             <Route path="/search" element={<Search />} />
             <Route path="/about" element={<About />} />
             <Route path="/glossary" element={<Glossary />} />
             <Route path="/privacy" element={<Privacy />} />
-            <Route path="/quiz" element={<MixedQuiz />} />
-            <Route path="/recall" element={<RecallPage />} />
+            <Route path="/quiz" element={<QuizRound />} />
+            <Route path="/recall" element={<MemoryRound />} />
             <Route path="/today" element={<Navigate to="/" replace />} />
-            <Route path="/due/:trackId?" element={<DueSession />} />
+            <Route path="/due/:trackId?" element={<DueRound />} />
             <Route path="/verses" element={<Verses />} />
+            <Route path="/verses/practice" element={<VerseRound />} />
             <Route path="/journal" element={<Journal />} />
             <Route path="/play" element={<Play />} />
             <Route path="/play/volley" element={<Volley />} />
-            <Route path="/play/sound-or-weak" element={<SortGame />} />
-            <Route path="/play/timeline" element={<TimelineGame />} />
-            <Route path="/play/build" element={<BuildGame />} />
+            <Route path="/play/:game" element={<Game />} />
             <Route path="/timeline" element={<TimelinePage />} />
-            <Route path="/play/where" element={<MapGame />} />
-            <Route path="/boss/:trackId/:section" element={<Boss />} />
+            <Route path="/boss/:trackId/:section" element={<Challenge />} />
             <Route path="/exam/:trackId" element={<Exam />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

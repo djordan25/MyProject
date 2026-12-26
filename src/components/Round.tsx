@@ -1,0 +1,265 @@
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { edGlide, EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
+import { getTopic } from '../content';
+import { asks, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
+import { buzz } from '../lib/haptics';
+import { useWholeScreen } from '../lib/playing';
+import CardView, { CardButton, EndCard, toneOf, type EndCardProps, type Ground } from './Cards';
+import ObjectionSheet from './ObjectionSheet';
+import Sheet from './Sheet';
+import { useCards } from './useCards';
+
+/** Goes back to the page a round was opened from, or to `parent` when it was opened directly. */
+export function useLeave(parent: string): () => void {
+  const navigate = useNavigate();
+  return () => void (window.history.state?.idx > 0 ? navigate(-1) : navigate(parent, { replace: true }));
+}
+
+/** Cards drawn when a round starts, and again when the learner asks for another or changes what it draws `on`. */
+export function useDraw<T>(make: () => T, on = ''): [T, () => void] {
+  const [last, setLast] = useState(() => ({ on, drawn: make() }));
+  let now = last;
+  if (last.on !== on) {
+    now = { on, drawn: make() };
+    setLast(now);
+  }
+  return [now.drawn, () => setLast({ on, drawn: make() })];
+}
+
+/** Past this many cards, a bar shows the way through a round better than a segment for each. */
+const SEGMENTS = 30;
+
+interface ScreenProps {
+  /** Names the round. */
+  label: string;
+  stage: ReturnType<typeof useCards>;
+  ground: Ground;
+  /** Cards in the round, and how many are behind the learner. */
+  total: number;
+  done: number;
+  leave: () => void;
+  /** What the game keeps count of, at the right of the bar. */
+  status?: ReactNode;
+  /** A line of its own under the bar. */
+  under?: ReactNode;
+  onOptions?: () => void;
+  onAt?: (i: number) => void;
+  /** Laid over the cards. */
+  sheet?: ReactNode;
+  children: ReactNode;
+}
+
+/** The whole-screen frame around a round's cards: the way out, how far along it is, and its options. */
+export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, onAt, sheet, children }: ScreenProps) {
+  useWholeScreen();
+  const place = { ariaLabel: label, valueText: `${done} of ${total}` };
+  const header = (
+    <>
+      <div className="rhead">
+        <EdIconButton aria-label="Close" size="lg" icon={<EdIcon name="X" size="lg" />} onClick={leave} />
+        <div className="rbar">
+          {total > SEGMENTS ? <EdProgressMeter percent={(100 * done) / total} {...place} /> : total > 0 && <EdProgressSegmented segments={total} filled={done} {...place} />}
+        </div>
+        {status && <span className="rstatus">{status}</span>}
+        {onOptions && <EdIconButton aria-label="Options" size="lg" icon={<EdIcon name="SlidersHorizontal" size="lg" />} onClick={onOptions} />}
+      </div>
+      {under}
+    </>
+  );
+  return (
+    <div ref={stage.box} className="feed round">
+      <EdSwipeFeed ref={stage.feed} label={label} onIndexChange={onAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys inert={Boolean(sheet)}>
+        {children}
+      </EdSwipeFeed>
+      {sheet}
+    </div>
+  );
+}
+
+/** One answer in a round. */
+export interface Turn {
+  card: Card;
+  answer: Answer;
+  right: boolean;
+  /** The share of the clock that was left, or 0 when there is none. */
+  left: number;
+}
+
+export interface Result {
+  turns: Turn[];
+  right: number;
+  total: number;
+  leave: () => void;
+}
+
+interface RoundProps {
+  label: string;
+  /** Where closing leads when the round was opened directly. */
+  parent: string;
+  /** Fixed while a round runs. A new list starts a new round. */
+  cards: Card[];
+  /** Said on a card of its own before the first question. */
+  intro?: { icon: EdIconName; title: string; line: ReactNode };
+  /** Lets cards be passed by. Otherwise each has to be answered before the next one comes. */
+  skippable?: boolean;
+  /** Says which lesson each card comes from. */
+  named?: boolean;
+  /** Offers typing, ticking off key points and a fourth rating on the cards the learner rates. */
+  practice?: boolean;
+  /** Seconds to answer each card in. */
+  seconds?: number;
+  /** Ends the round before its last card. */
+  over?: (turns: Turn[]) => boolean;
+  status?: (turns: Turn[]) => ReactNode;
+  options?: ReactNode;
+  /** Said instead when there are no cards. */
+  empty?: Pick<EndCardProps, 'title' | 'line'>;
+  /** Called once, as the last card is answered, so that a round left before its end card still counts. */
+  onDone?: (r: Result) => void;
+  end: (r: Result) => ReactNode;
+}
+
+/** Any quiz, game, review or challenge: cards one to a screen, then a card that says how it went. */
+export default function Round({ label, parent, cards, intro, skippable = false, named, practice = false, seconds = 0, over = () => false, status, options, empty, onDone, end }: RoundProps) {
+  const leave = useLeave(parent);
+  const [drawn, setDrawn] = useState(cards);
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const [at, setAt] = useState(0);
+  const [sheet, setSheet] = useState<'options' | CardOf<'objection'> | null>(null);
+  if (drawn !== cards) {
+    setDrawn(cards);
+    setTurns([]);
+    setAt(0);
+  }
+  const live = useRef(turns);
+  live.current = turns;
+  const clock = useRef(0);
+
+  const answers = new Map(turns.map((t) => [t.card.key, t.answer]));
+  const isOver = (ts: Turn[]) => ts.length === cards.length || over(ts);
+  const finished = isOver(turns);
+  const open = cards.find((c) => !answers.has(c.key));
+  const shown = finished ? cards.filter((c) => answers.has(c.key)) : skippable ? cards : cards.slice(0, cards.indexOf(open!) + 1);
+  const lead = intro && cards.length ? 1 : 0;
+  const card: Card | undefined = shown[at - lead];
+  const ground: Ground = card?.kind ?? (at < lead ? 'step' : 'finish');
+  const stage = useCards(at, ground, turns.length);
+  const go = (i: number) => stage.feed.current?.goTo(i);
+
+  // A new round opens at its first card. Behind the options sheet the keyboard stays where it is.
+  const last = useRef(cards);
+  useLayoutEffect(() => {
+    if (last.current !== cards) stage.feed.current?.goTo(0, { instant: true, focus: sheet === null });
+    last.current = cards;
+  }, [cards]);
+
+  const result = (ts: Turn[]): Result => ({ turns: ts, right: ts.filter((t) => t.right).length, total: cards.length, leave });
+  const answer = (c: Card, a: Answer) => {
+    if (live.current.some((t) => t.card.key === c.key)) return;
+    const right = wasRight(c, a);
+    buzz(right ? 'success' : a === 'shaky' ? 'tap' : 'miss');
+    record(c, a);
+    const next = [...live.current, { card: c, answer: a, right, left: seconds ? clock.current : 0 }];
+    live.current = next;
+    setTurns(next);
+    if (isOver(next)) onDone?.(result(next));
+  };
+  const timeOut = (c: Card) => {
+    const el = stage.cardAt();
+    if (el) edGlide(el); // nobody tapped, so the card does not know that it is about to change
+    answer(c, -1);
+  };
+
+  const more = practice ? (c: CardOf<'objection'>) => setSheet(c) : undefined;
+  const topic = sheet && sheet !== 'options' ? getTopic(sheet.topicId) : undefined;
+  const objection = sheet && sheet !== 'options' ? topic?.objections.find((o) => o.id === rootOf(sheet.id)) : undefined;
+  const close = () => setSheet(null);
+  const over_ = sheet === 'options' ? <Sheet low label="Options" title={label} onClose={close}>{options}</Sheet> : topic && objection && <ObjectionSheet objection={objection} topic={topic} onClose={close} />;
+
+  const skipped = cards.length - turns.length;
+  return (
+    <RoundScreen
+      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} onAt={setAt}
+      status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={over_}
+      under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => timeOut(open)} />}
+    >
+      {lead > 0 && (
+        <EdSwipeCard key="intro" tone="brand" className="fcard on-step" label={intro!.title} actions={<CardButton onClick={() => go(1)}>Start</CardButton>}>
+          <EdIcon name={intro!.icon} size="xl" aria-hidden />
+          <h2>{intro!.title}</h2>
+          <p className="flead">{intro!.line}</p>
+        </EdSwipeCard>
+      )}
+      {shown.map((c, i) => (
+        <CardView
+          key={c.key} card={c} answer={answers.get(c.key)} named={named} onMore={more}
+          onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + i + 1)} onSkip={skippable ? () => go(lead + i + 1) : undefined}
+        />
+      ))}
+      {(finished || skippable) && (
+        <Last key="end">
+          {!cards.length ? <EndCard line="" {...empty} title={empty?.title ?? 'Nothing here yet'} actions={<>{options && <CardButton onClick={() => setSheet('options')}>Change the options</CardButton>}<CardButton variant={options ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton></>} />
+            : !finished ? (
+              <EndCard
+                title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
+                actions={<><CardButton onClick={() => go(lead + cards.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
+              />
+            ) : end(result(turns))}
+        </Last>
+      )}
+    </RoundScreen>
+  );
+}
+
+/** Gives the feed one keyed child, whichever card a round ends on. */
+const Last = ({ children }: { children: ReactNode }) => children;
+
+/** Counts a turn down while its card is in view. It waits while the app is out of sight, so a phone call costs nothing. */
+function Clock({ seconds, running, left, onOut }: { seconds: number; running: boolean; left: RefObject<number>; onOut: () => void }) {
+  const [now, setNow] = useState(seconds);
+  const spent = useRef(0);
+  const out = useRef(onOut);
+  out.current = onOut;
+  useEffect(() => {
+    left.current = 1;
+  }, [left]);
+  useEffect(() => {
+    if (!running) return;
+    let last = performance.now();
+    const tick = () => {
+      const t = performance.now();
+      if (document.visibilityState === 'visible') spent.current += t - last;
+      last = t;
+      left.current = Math.max(0, 1 - spent.current / 1000 / seconds);
+      setNow(Math.ceil(left.current * seconds));
+      if (left.current > 0) return;
+      clearInterval(timer);
+      out.current();
+    };
+    const timer = setInterval(tick, 200);
+    const back = () => {
+      last = performance.now();
+    };
+    document.addEventListener('visibilitychange', back);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', back);
+    };
+  }, [running, seconds, left]);
+  return (
+    <div className={`rclock${now <= 5 ? ' low' : ''}`} role="timer" aria-label={`${now} seconds left`}>
+      <i style={{ width: `${(100 * now) / seconds}%` }} />
+      <span aria-hidden>{now}</span>
+    </div>
+  );
+}
+
+/** What a round's last card offers: whatever comes `next`, another round, and the way out. */
+export const EndActions = ({ next, again, more = 'Another round', leave }: { next?: ReactNode; again?: () => void; more?: string; leave: () => void }) => (
+  <>
+    {next}
+    {again && <CardButton variant={next ? 'secondary' : 'ink'} onClick={again}>{more}</CardButton>}
+    <CardButton variant={next || again ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton>
+  </>
+);

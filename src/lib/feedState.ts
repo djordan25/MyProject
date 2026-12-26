@@ -1,9 +1,10 @@
 import { getTopic } from '../content';
-import { asks, buildFeed, feedScore, isReturn, wasRight, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
+import { asks, isReturn, record, wasRight, type Answer, type Card, type CardOf } from './cards';
+import { buildFeed, feedScore, withReturn } from './feed';
 import { nextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicCleared } from './path';
 import type { Audience } from './profile';
-import { currentProgress, localDate, progress, XP, type Confidence, type Progress } from './progress';
+import { currentProgress, localDate, progress, type Progress } from './progress';
 import { store } from './store';
 
 /** A round of the feed under way, kept on the device so that leaving it loses nothing. */
@@ -13,8 +14,8 @@ export interface Round {
   audience: Audience | null;
   /** The step of the path it leads up to, if it ends on one. */
   step: string;
-  cards: FeedCard[];
-  answers: Record<string, FeedAnswer>;
+  cards: Card[];
+  answers: Record<string, Answer>;
   /** The card the learner is on. */
   at: number;
   /** Lessons cleared during the round. */
@@ -70,18 +71,11 @@ function settle(topicId: string): boolean {
 const settled = (r: Round, topicId: string): Round => (settle(topicId) ? { ...r, cleared: [...r.cleared, topicId] } : r);
 
 /** Records one answer in the learner's progress and in the round, where a miss puts the card back a few places on. */
-export function answerCard(r: Round, card: FeedCard, a: FeedAnswer): Round {
+export function answerCard(r: Round, card: Card, a: Answer): Round {
   if (!asks(card) || r.answers[card.key] !== undefined) return r;
-  if (card.kind === 'objection' || card.kind === 'recite') {
-    progress.rateDrill(card.id, a as Confidence);
-  } else {
-    const right = wasRight(card, a);
-    progress.recordAnswer(card.id, right);
-    if (right) progress.award(XP.quizCorrect);
-    else progress.recordPractice();
-  }
+  record(card, a);
   let next: Round = { ...r, answers: { ...r.answers, [card.key]: a }, cards: withReturn(r.cards, card.key, a) };
-  if ('topicId' in card) next = settled(next, card.topicId);
+  if ('topicId' in card && card.topicId) next = settled(next, card.topicId);
   if (left(r) > 0 && left(next) === 0) progress.finishRound();
   return next;
 }

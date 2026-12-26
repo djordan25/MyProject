@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdButton, EdIcon } from 'editorial-ui';
+import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon } from 'editorial-ui';
 import { topics, type QuizQuestion, type Topic } from '../content';
 import { XP, currentProgress, progress, useProgress } from '../lib/progress';
 import { argumentsOf, gapQuestion, type GapQuestion } from '../lib/games';
@@ -43,6 +43,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
   const [picked, setPicked] = useState<number | null>(null);
   const [right, setRight] = useState(0);
   const top = useRef<HTMLDivElement>(null);
+  const asks = useId();
   const screen = screens[at];
   const asked = screens.filter((s) => s.kind === 'quiz' || s.kind === 'gap').length;
 
@@ -70,12 +71,11 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
     </div>
   );
   const options = (opts: string[], answer: number, whys: (string | undefined)[] = []) => (
-    <div className="options">
-      {opts.map((opt, n) => {
-        const state = picked === null ? '' : n === answer ? 'correct' : n === picked ? 'wrong' : 'dim';
-        return <button key={n} className={`option ${state}`} data-key={'ABCD'[n]} onClick={() => choose(n, answer)} disabled={picked !== null}><span>{opt}{picked !== null && whys[n] && <small className="option-why">{whys[n]}</small>}</span></button>;
-      })}
-    </div>
+    <EdAnswerGroup aria-labelledby={asks}>
+      {opts.map((opt, n) => (
+        <EdAnswerOption key={opt} label={opt} detail={picked !== null ? whys[n] : undefined} state={picked === null ? 'open' : n === answer ? 'right' : n === picked ? 'wrong' : 'dimmed'} onClick={() => choose(n, answer)} />
+      ))}
+    </EdAnswerGroup>
   );
 
   return (
@@ -94,7 +94,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
       {screen.kind === 'quiz' && (
         <section className="card quiz step">
           <div className="eyebrow">Quick check · {topic.lesson[screen.index].heading}</div>
-          <p className="claim">{screen.q.question}</p>
+          <p id={asks} className="claim">{screen.q.question}</p>
           {options(screen.q.options, screen.q.answer)}
           {picked !== null && (
             <div className="reveal"><p><strong>{picked === screen.q.answer ? 'Correct.' : 'Not quite.'}</strong> <RefText text={screen.q.explanation} /></p></div>
@@ -105,7 +105,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
       {screen.kind === 'gap' && (
         <section className="card quiz step">
           <div className="eyebrow">Quick check · rebuild the argument</div>
-          <p className="muted">One step is missing. Choose the {screen.q.gap === screen.q.argument.steps.length - 1 ? 'conclusion' : 'premise'} that completes it.</p>
+          <p id={asks} className="muted">One step is missing. Choose the {screen.q.gap === screen.q.argument.steps.length - 1 ? 'conclusion' : 'premise'} that completes it.</p>
           <ArgumentDiagram
             steps={screen.q.argument.steps}
             stepClass={(n) => (n === screen.q.gap ? (picked !== null ? 'filled' : 'gap') : undefined)}
@@ -134,8 +134,8 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
             </>
           )}
           <div className="row center">
-            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practice the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
-            <EdButton asChild variant="secondary"><Link to={`/topic/${topic.id}/quiz`}>Take the quiz</Link></EdButton>
+            <EdButton asChild variant="primary"><Link to={`/practice?topic=${topic.id}`}>Practice the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
+            <EdButton asChild variant="secondary"><Link to={`/quiz?topic=${topic.id}`}>Take the quiz</Link></EdButton>
           </div>
           {topic.furtherReading && (
             <details className="recap-reading">
