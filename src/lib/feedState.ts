@@ -1,5 +1,5 @@
 import { getTopic } from '../content';
-import { asks, buildFeed, feedScore, isReturn, wasRight, withReturn, type FeedAnswer, type FeedCard } from './feed';
+import { asks, buildFeed, feedScore, isReturn, wasRight, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
 import { nextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicCleared } from './path';
 import type { Audience } from './profile';
@@ -57,7 +57,7 @@ export const rightIn = (r: Round): number => {
   return new Set(right.map((c) => (isReturn(c) ? c.key.slice(0, -1) : c.key))).size;
 };
 
-/** Marks a lesson read once every idea in it has been met, and records its quiz once the feed has asked enough of it. */
+/** Marks a lesson read once every part of it has been swiped through, and records its quiz once the feed has asked enough of it. */
 function settle(topicId: string): boolean {
   const topic = getTopic(topicId);
   if (!topic || topicCleared(currentProgress(), topic)) return false;
@@ -74,7 +74,7 @@ export function answerCard(r: Round, card: FeedCard, a: FeedAnswer): Round {
   if (!asks(card) || r.answers[card.key] !== undefined) return r;
   if (card.kind === 'objection' || card.kind === 'recite') {
     progress.rateDrill(card.id, a as Confidence);
-  } else if (card.kind !== 'idea' && card.kind !== 'step') {
+  } else {
     const right = wasRight(card, a);
     progress.recordAnswer(card.id, right);
     if (right) progress.award(XP.quizCorrect);
@@ -86,11 +86,13 @@ export function answerCard(r: Round, card: FeedCard, a: FeedAnswer): Round {
   return next;
 }
 
-/** Moves to a card. Ideas already passed on the way count as met. */
+const partOf = (r: Round, idea: CardOf<'idea'>) => r.cards.filter((x) => (x.kind === 'read' || x.kind === 'scripture') && x.topicId === idea.topicId && x.section === idea.section);
+
+/** Moves to a card. A part of a lesson counts as read once all of its cards have been passed. */
 export function moveTo(r: Round, at: number): Round {
   let next = { ...r, at };
   for (const c of r.cards.slice(0, at)) {
-    if (c.kind !== 'idea' || currentProgress().ideas[ideaKey(c.topicId, c.section)]) continue;
+    if (c.kind !== 'idea' || partOf(r, c).some((x) => r.cards.indexOf(x) >= at) || currentProgress().ideas[ideaKey(c.topicId, c.section)]) continue;
     progress.meetIdea(ideaKey(c.topicId, c.section));
     next = settled(next, c.topicId);
   }

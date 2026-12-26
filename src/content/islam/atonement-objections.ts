@@ -17,9 +17,9 @@ export const atonementObjections: Topic = {
     },
     {
       heading: 'Sacrifice runs through the whole Bible',
-      keyLine: 'From the beginning, God taught that sin brings death and that rescue and forgiveness come through a substitute',
+      keyLine: 'From the beginning, God taught that sin brings death and that rescue and forgiveness come through a substitute.',
       body: [
-        'From the beginning, God taught that sin brings death and that rescue and forgiveness come through a substitute: the Passover lamb (Exodus 12:13), the sacrifices of the law — “it is the blood that makes atonement for the soul” (Leviticus 17:11), and the Day of Atonement (Leviticus 16).',
+        'From the beginning, God taught that sin brings death and that rescue and forgiveness come through a substitute. Think of the Passover lamb (Exodus 12:13), the sacrifices of the law — “it is the blood that makes atonement for the soul” (Leviticus 17:11), and the Day of Atonement (Leviticus 16).',
         '“Without the shedding of blood there is no forgiveness” (Hebrews 9:22). Those animal sacrifices pointed forward to the one perfect sacrifice (Hebrews 10:1-14).',
         'Isaiah 53 explicitly describes a substitute: “He was pierced for our transgressions… the LORD has laid upon Him the iniquity of us all… He bore the sin of many” (Isaiah 53:5-6, 12).',
         'John the Baptist introduced Jesus as “the Lamb of God, who takes away the sin of the world” (John 1:29).',

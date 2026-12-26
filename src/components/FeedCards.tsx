@@ -5,8 +5,9 @@ import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
 import { isReturn, wasRight, type CardOf, type FeedAnswer, type FeedCard } from '../lib/feed';
 import { snippet } from '../lib/games';
-import { loadPassages } from '../lib/passages';
+import { loadPassages, type Passage } from '../lib/passages';
 import type { Confidence } from '../lib/progress';
+import { KIND_LABEL, parseRef } from '../lib/references';
 import { verseText } from '../lib/verses';
 import Emblem from './Emblem';
 import RefText from './RefText';
@@ -22,10 +23,10 @@ export interface CardProps<C extends FeedCard = FeedCard> {
 
 /** What each card asks, said at its top. */
 const KIND: Record<FeedCard['kind'], string> = {
-  objection: 'Someone says', recite: 'From memory', idea: '', choice: 'Quick question', judge: 'Would you use this argument?', verse: 'Finish the verse', step: 'Next on your path',
+  objection: 'Someone says', recite: 'From memory', idea: '', read: '', scripture: '', choice: 'Quick question', judge: 'Would you use this argument?', verse: 'Finish the verse', step: 'Next on your path',
 };
 export const kindOf = (c: FeedCard): string =>
-  isReturn(c) ? 'Back again' : c.kind === 'objection' && c.after ? 'They push back' : c.kind === 'idea' ? getTopic(c.topicId)?.title ?? '' : KIND[c.kind];
+  isReturn(c) ? 'Back again' : c.kind === 'objection' && c.after ? 'They push back' : c.kind === 'idea' ? getTopic(c.topicId)?.title ?? '' : c.kind === 'read' || c.kind === 'scripture' ? c.title : KIND[c.kind];
 
 const Next = ({ onNext }: { onNext: () => void }) => <button type="button" className="fbtn" data-next onClick={onNext}>Next</button>;
 const Skip = ({ onNext }: { onNext: () => void }) => (
@@ -91,25 +92,20 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
 function ReciteCard(props: CardProps<CardOf<'recite'>>) {
   const { card, answer } = props;
   const [peeked, setPeeked] = useState(false);
-  const [text, setText] = useState('');
-  useEffect(() => {
-    let live = true;
-    void loadPassages().then((all) => live && all[card.ref] && setText(verseText(all[card.ref]))).catch(() => undefined);
-    return () => { live = false; };
-  }, [card.ref]);
+  const passage = usePassage(card.ref);
   const shown = peeked || answer !== undefined;
   return (
     <>
       <div className="fmid">
         <h2>{card.ref}</h2>
-        {shown && <p className="fverse">{text}</p>}
+        {shown && <p className="fverse">{passage && verseText(passage)}</p>}
       </div>
       <div className="ffoot"><Rate {...props} shown={shown} ask="Say it from memory, out loud if you can." show="Show the verse" onShow={() => setPeeked(true)} /></div>
     </>
   );
 }
 
-function IdeaCard({ card, onNext, onRead }: CardProps<CardOf<'idea'>>) {
+function IdeaCard({ card, onNext }: CardProps<CardOf<'idea'>>) {
   const topic = getTopic(card.topicId);
   return (
     <>
@@ -119,9 +115,71 @@ function IdeaCard({ card, onNext, onRead }: CardProps<CardOf<'idea'>>) {
         <p className="flead"><RefText text={card.line} /></p>
       </div>
       <div className="ffoot">
-        <Next onNext={onNext} />
-        {topic && <button type="button" className="fbtn line" onClick={() => onRead(topic, card.section)}>Read this part</button>}
+        <KeepReading onNext={onNext} />
       </div>
+    </>
+  );
+}
+
+const KeepReading = ({ onNext }: { onNext: () => void }) => (
+  <button type="button" className="fhint" onClick={onNext}><EdIcon name="ChevronUp" size="sm" aria-hidden /> Swipe up to read on</button>
+);
+
+/** The foot of a reading card. The last one in a part opens the rest of what the lesson says there. */
+function ReadFoot({ card, onNext, onRead }: CardProps<CardOf<'read'> | CardOf<'scripture'>>) {
+  const topic = getTopic(card.topicId);
+  if (card.n < card.of || !topic) return <div className="ffoot"><KeepReading onNext={onNext} /></div>;
+  return (
+    <div className="ffoot">
+      <Next onNext={onNext} />
+      <button type="button" className="fbtn line" onClick={() => onRead(topic, card.section)}>Go deeper</button>
+    </div>
+  );
+}
+
+const Place = ({ card }: { card: { n: number; of: number } }) => <p className="fplace">{card.n} of {card.of}</p>;
+
+function ReadCard(props: CardProps<CardOf<'read'>>) {
+  const { card } = props;
+  return (
+    <>
+      <div className="fmid">
+        <p className={`fread${card.text.length > 250 ? ' long' : ''}`}><RefText text={card.text} /></p>
+      </div>
+      <Place card={card} />
+      <ReadFoot {...props} card={card} />
+    </>
+  );
+}
+
+/** The bundled passage under this reference, or undefined until it has loaded. */
+function usePassage(ref: string | undefined): Passage | undefined {
+  const [passage, setPassage] = useState<Passage>();
+  useEffect(() => {
+    if (!ref) return;
+    let live = true;
+    void loadPassages().then((all) => live && setPassage(all[ref])).catch(() => undefined);
+    return () => { live = false; };
+  }, [ref]);
+  return passage;
+}
+
+/** Scripture on a card of its own: one verse, or words the lesson quotes. Its source is always named. */
+function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
+  const { card } = props;
+  const passage = usePassage('ref' in card ? card.ref : undefined);
+  const cite = 'ref' in card ? card.ref.replace(/\d+:.*$/, card.verse) : card.cite;
+  const text = 'ref' in card ? passage?.v?.find(([n]) => n === card.verse)?.[1] ?? '' : `“${card.quote}”`;
+  const kind = parseRef(cite.split(/[;,]/)[0])?.kind;
+  return (
+    <>
+      <div className="fmid">
+        {kind && <p className="ffrom">{kind === 'bible' || kind === 'quran' ? `The ${KIND_LABEL[kind]}` : KIND_LABEL[kind]}</p>}
+        <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>
+        <p className="fcite"><RefText text={cite} />{passage && <span>{passage.src.replace(/^Quran · /, '')}</span>}</p>
+      </div>
+      <Place card={card} />
+      <ReadFoot {...props} card={card} />
     </>
   );
 }
@@ -226,6 +284,8 @@ export default function CardBody(props: CardProps) {
     case 'objection': return <ObjectionCard {...props} card={card} />;
     case 'recite': return <ReciteCard {...props} card={card} />;
     case 'idea': return <IdeaCard {...props} card={card} />;
+    case 'read': return <ReadCard {...props} card={card} />;
+    case 'scripture': return <ScriptureCard {...props} card={card} />;
     case 'choice': return <ChoiceCard {...props} card={card} />;
     case 'judge': return <JudgeCard {...props} card={card} />;
     case 'verse': return <VerseCard {...props} card={card} />;

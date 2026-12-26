@@ -4,10 +4,10 @@ import passages from '../content/data/passages.json';
 import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, newAwards } from './awards';
-import { asks, buildFeed, ENOUGH_ASKED, feedReviews, isReturn, ROUND, standsAlone, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
+import { answered, asks, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, isReturn, PARTS, ROUND, standsAlone, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
 import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from './feedState';
 import { nextUp } from './nextUp';
-import { topicCleared } from './path';
+import { ideaKey, topicCleared } from './path';
 import { orderedTracks } from './profile';
 import { currentProgress, emptyProgress, progress, type Progress } from './progress';
 
@@ -48,22 +48,39 @@ describe('a round of the feed', () => {
   it('starts a new learner on the first lesson of their path, with nothing twice', () => {
     for (const [audience, first] of [['skeptic', orderedTracks('skeptic')[0].sections[0].topicIds[0]], ['muslim', 'islam-understanding'], ['doubts', 'problem-of-evil']] as const) {
       const cards = buildFeed(emptyProgress(), audience, NOW);
-      expect(cards.length).toBeGreaterThanOrEqual(ROUND - 1);
+      expect(cards.length).toBeGreaterThanOrEqual(ROUND - 4);
+      expect(cards.filter((c) => c.kind === 'idea')).toHaveLength(PARTS);
       expect(cards.length).toBeLessThanOrEqual(ROUND);
       expect(cards[0]).toMatchObject({ kind: 'objection', topicId: first });
       expect(new Set(cards.map((c) => c.key)).size).toBe(cards.length);
       expect(cards.every((c) => !('topicId' in c) || c.topicId === first)).toBe(true);
-      expect(new Set(cards.map((c) => c.kind))).toEqual(new Set(['objection', 'idea', 'choice', 'judge', 'verse']));
+      expect(new Set(cards.map((c) => c.kind))).toEqual(new Set([...['objection', 'idea', 'read', 'choice', 'judge'], ...cards.map((c) => c.kind)]));
     }
   });
 
-  it('keeps an objection with its comeback, and an idea with its question', () => {
+  it('keeps an objection with its comeback, and a part of a lesson whole and in order', () => {
     for (let n = 0; n < 40; n++) {
       const cards = buildFeed(emptyProgress(), 'skeptic', NOW);
       cards.forEach((c, i) => {
         if (c.kind === 'objection' && c.after) expect(cards[i - 1]).toMatchObject({ kind: 'objection', says: c.after });
+        if (c.kind === 'read' || c.kind === 'scripture') expect(cards[i - 1]).toMatchObject(c.n === 1 ? { kind: 'idea', section: c.section } : { n: c.n - 1, section: c.section });
       });
     }
+  });
+
+  it('follows a part of a lesson only with a question its cards have answered', () => {
+    let found = 0;
+    for (const t of topics.slice(0, 12)) {
+      const cards = buildFeed({ ...emptyProgress(), quizBest: Object.fromEntries(topics.filter((x) => x !== t).map((x) => [x.id, 1])), lessonsRead: Object.fromEntries(topics.filter((x) => x !== t).map((x) => [x.id, true])) }, 'skeptic', NOW);
+      cards.forEach((c, i) => {
+        const before = cards[i - 1];
+        if (c.kind !== 'choice' || c.claim || (before?.kind !== 'read' && before?.kind !== 'scripture')) return;
+        const topic = getTopic(c.topicId)!;
+        found++;
+        expect(answered(topic.quiz.find((q) => q.id === c.id)!, topic, before.section), c.id).toBe(true);
+      });
+    }
+    expect(found).toBeGreaterThan(0);
   });
 
   it('weaves in up to four cards that are due, and still makes room for the lesson', () => {
@@ -76,6 +93,14 @@ describe('a round of the feed', () => {
     expect(cards.length).toBeLessThanOrEqual(ROUND);
     expect(cards.filter((c) => c.kind === 'idea').length).toBeGreaterThan(0);
     expect(feedReviews(emptyProgress(), 'skeptic', NOW)).toEqual([]);
+  });
+
+  it('never asks more than a dozen questions, even with nothing left to read', () => {
+    const first = nextUp(emptyProgress(), 'skeptic');
+    const id = first?.kind === 'topic' ? first.topic.id : '';
+    const cards = buildFeed({ ...emptyProgress(), lessonsRead: { [id]: true } }, 'skeptic', NOW);
+    expect(cards.some((c) => c.kind === 'idea')).toBe(false);
+    expect(cards.filter(asks)).toHaveLength(ASKING);
   });
 
   it('still has cards for someone who has finished everything', () => {
@@ -117,6 +142,19 @@ describe('answering cards', () => {
     answerCard(missed, said, 'solid');
     expect(currentProgress().confidence[said.id]).toBe('solid');
     expect(currentProgress().days).toHaveLength(1);
+  });
+
+  it('counts a part of a lesson as read only once its last card has been passed', () => {
+    const r = newRound('skeptic');
+    const at = r.cards.findIndex((c) => c.kind === 'idea');
+    const idea = r.cards[at] as CardOf<'idea'>;
+    const last = r.cards.findLastIndex((c) => (c.kind === 'read' || c.kind === 'scripture') && c.section === idea.section);
+    const seen = () => currentProgress().ideas[ideaKey(idea.topicId, idea.section)];
+    expect(last).toBeGreaterThan(at);
+    moveTo(r, last);
+    expect(seen()).toBeUndefined();
+    moveTo(r, last + 1);
+    expect(seen()).toBe(true);
   });
 
   it('clears a lesson after everything in it has been met and enough questions answered, then moves on', () => {

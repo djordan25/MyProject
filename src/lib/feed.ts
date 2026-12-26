@@ -2,6 +2,7 @@ import { getTopic, type Objection, type QuizQuestion, type Topic } from '../cont
 import { ARGUMENTS, type Verdict } from '../content/games';
 import { VERSE_GAPS, type VerseGap } from '../content/verseGaps';
 import { dueObjections } from './due';
+import { essentialsOf, type Essential } from './essentials';
 import { sectionChecks } from './lessonSteps';
 import { nextUp, type NextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicStarted } from './path';
@@ -22,8 +23,11 @@ export type FeedCard = { key: string } & (
   | { kind: 'objection'; id: string; topicId: string; says: string; answer: string; points: string[]; after?: string }
   /** A memory verse, said from memory and then checked. Rated by the learner. */
   | { kind: 'recite'; id: string; ref: string }
-  /** One part of a lesson, as its key line. */
+  /** The opening of one part of a lesson: its key line. */
   | { kind: 'idea'; topicId: string; section: number; title: string; line: string }
+  /** The rest of that part's essentials, in the lesson's own words: `n` of `of` cards. */
+  | ({ kind: 'read'; topicId: string; section: number; title: string; n: number; of: number } & Extract<Essential, { text: string }>)
+  | ({ kind: 'scripture'; topicId: string; section: number; title: string; n: number; of: number } & Exclude<Essential, { text: string }>)
   /** A quiz question, or a claim and four passages. */
   | { kind: 'choice'; id: string; topicId: string; question: string; claim?: string; options: string[]; answer: number; why: string }
   /** An argument to judge: use it, overstated, or leave it alone. */
@@ -35,8 +39,12 @@ export type FeedCard = { key: string } & (
 
 export type CardOf<K extends FeedCard['kind']> = Extract<FeedCard, { kind: K }>;
 
-/** Cards in a round, before any that come back after a miss. */
-export const ROUND = 12;
+/** The most cards in a round, before any that come back after a miss. */
+export const ROUND = 18;
+/** The most of them that ask something, which is what limits a round with nothing to read in it. */
+export const ASKING = 12;
+/** Parts of lessons read in a round. */
+export const PARTS = 2;
 const REVIEWS = 4;
 /** How many cards later a missed one returns. */
 const RETURN_AFTER = 4;
@@ -69,12 +77,29 @@ const verseCard = (g: VerseGap): FeedCard => {
   return { key: `v:${g.ref}`, kind: 'verse', id: gapId(g), ref: g.ref, text: g.text, options, answer: options.indexOf(word) };
 };
 
+/** The essentials of one part of a lesson, to be read straight after its idea. */
+const readingCards = (topic: Topic, section: number): FeedCard[] =>
+  essentialsOf(topic, section).map((e, i, all) => {
+    const at = { key: `r:${topic.id}:${section}:${i}`, topicId: topic.id, section, title: topic.lesson[section].heading, n: i + 1, of: all.length };
+    return 'text' in e ? { ...at, kind: 'read', ...e } : { ...at, kind: 'scripture', ...e };
+  });
+
 /** Questions that lean on having the lesson in front of you, which a card on its own cannot assume. */
 const LEANS_ON_LESSON = /\b(lesson|example|illustration|story|analogy|above|map|chart|timeline)\b/i;
 
 /** Whether a quiz question makes sense by itself and fits on a phone's screen. */
 export const standsAlone = (q: QuizQuestion): boolean =>
   !LEANS_ON_LESSON.test(`${q.question} ${q.options.join(' ')}`) && q.question.length <= 160 && q.options.join('').length <= 300;
+
+const answerWords = (text: string): Set<string> => new Set(text.toLowerCase().match(/[a-z’]{4,}|\d{2,}/g) ?? []);
+
+/** Whether the cards of a part say what a question about it asks for: at least half the words of the right answer are on them. */
+export function answered(q: QuizQuestion, topic: Topic, section: number): boolean {
+  const s = topic.lesson[section];
+  const said = answerWords([s.heading, s.keyLine, ...essentialsOf(topic, section).map((e) => ('text' in e ? e.text : 'quote' in e ? `${e.quote} ${e.cite}` : e.ref))].join(' '));
+  const wanted = [...answerWords(q.options[q.answer])];
+  return wanted.filter((w) => said.has(w)).length * 2 >= wanted.length && wanted.length > 0;
+}
 
 /* ---------- Choosing them ---------- */
 
@@ -98,7 +123,7 @@ export function feedReviews(p: Progress, audience: Audience | null, now = Date.n
   return [...mixed.slice(0, verse ? REVIEWS - 1 : REVIEWS), ...lighter].slice(0, REVIEWS);
 }
 
-/** New cards from one lesson, in blocks that must stay together: an idea with its question, an objection with its comeback. */
+/** New cards from one lesson, in blocks that must stay together: a part of the lesson with its question, an objection with its comeback. */
 function lessonBlocks(topic: Topic, p: Progress, now: number): FeedCard[][] {
   const fresh = <T extends { id: string }>(xs: readonly T[]) => shuffle(xs.filter((x) => p.quizLog[x.id] === undefined));
   const checks = sectionChecks(topic);
@@ -110,16 +135,16 @@ function lessonBlocks(topic: Topic, p: Progress, now: number): FeedCard[][] {
       return quizCard(q, topic.id);
     });
   };
-  const ideas = topic.lesson.flatMap((s, section) => {
+  const parts = p.lessonsRead[topic.id] ? [] : topic.lesson.flatMap((s, section) => {
     if (!s.keyLine || p.ideas[ideaKey(topic.id, section)]) return [];
-    return [[{ key: `i:${topic.id}:${section}`, kind: 'idea' as const, topicId: topic.id, section, title: s.heading, line: s.keyLine }, ...question(fresh(checks[section]))]];
+    return [[{ key: `i:${topic.id}:${section}`, kind: 'idea' as const, topicId: topic.id, section, title: s.heading, line: s.keyLine }, ...readingCards(topic, section), ...question(fresh(checks[section].filter((q) => answered(q, topic, section))))]];
   });
   const objections = topic.objections.filter((o) => !p.drills[o.id]).map((o) => [objectionCard(o, topic), ...comebackCard(o, topic)]);
   const judge = fresh(ARGUMENTS.filter((a) => a.topicId === topic.id)).slice(0, 1).map((a) => [judgeCard(a)]);
   const passage = fresh(recallItems(topic).filter(isPassage)).slice(0, 1).map((r) => [passageCard(r)]);
   const gap = GAPS.filter((g) => p.quizLog[g.id] === undefined).slice(0, 1).map((g) => [verseCard(g)]);
   const more = Array.from({ length: ROUND }, () => question(topic.quiz));
-  return [objections[0], ideas[0], judge[0], ideas[1], gap[0], objections[1], ideas[2], passage[0], ...more].filter((b): b is FeedCard[] => Boolean(b?.length));
+  return [objections[0], parts[0], judge[0], parts[1], objections[1], gap[0], passage[0], ...more].filter((b): b is FeedCard[] => Boolean(b?.length));
 }
 
 const stepCard = (n: Exclude<NextUp, { kind: 'topic' }>): FeedCard =>
@@ -144,9 +169,14 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
   const room = ROUND - end.length;
   const cards: FeedCard[] = [];
   const has = new Set<string>();
+  const asking = (cs: FeedCard[]) => cs.filter(asks).length;
+  const full = () => cards.length >= room || asking(cards) >= ASKING;
+  let parts = 0;
   const add = (block: FeedCard[]) => {
     const b = block.filter((c) => !has.has(c.key));
-    if (b.length !== block.length || cards.length + b.length > room) return;
+    const part = b[0]?.kind === 'idea';
+    if (b.length !== block.length || cards.length + b.length > room || asking(cards) + asking(b) > ASKING || (part && parts === PARTS)) return;
+    if (part) parts++;
     b.forEach((c) => has.add(c.key));
     cards.push(...b);
   };
@@ -157,7 +187,7 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
   for (const block of blocks) {
     if (cards.length + block.length + kept() <= room) add(block);
     if (waiting.length) add([waiting.shift()!]);
-    if (cards.length >= room) break;
+    if (full()) break;
   }
   for (const c of waiting) add([c]);
   return [...cards, ...end];
@@ -168,7 +198,8 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
 /** Ratings for objections and memory verses; the index picked for choices and verses; the verdict for arguments. */
 export type FeedAnswer = string | number;
 
-export const asks = (c: FeedCard): boolean => c.kind !== 'idea' && c.kind !== 'step';
+export type AskingCard = Exclude<FeedCard, { kind: 'idea' | 'read' | 'scripture' | 'step' }>;
+export const asks = (c: FeedCard): c is AskingCard => !['idea', 'read', 'scripture', 'step'].includes(c.kind);
 
 /** Whether an answer was right, or for the cards the learner rates, whether they called it Solid. */
 export function wasRight(c: FeedCard, a: FeedAnswer | undefined): boolean {
@@ -194,13 +225,14 @@ export function withReturn(cards: FeedCard[], key: string, a: FeedAnswer): FeedC
     back = { ...back, options, answer: options.indexOf(right) };
   }
   let to = Math.min(at + RETURN_AFTER, cards.length);
-  // Never between an objection and its comeback, nor between an idea and its question, nor after the closing challenge.
+  // Never between an objection and its comeback, nor within a part of a lesson or before its question, nor after the closing challenge.
   while (to < cards.length && follows(cards[to], cards[to - 1])) to++;
   if (cards[to - 1]?.kind === 'step') to--;
   return [...cards.slice(0, to), back, ...cards.slice(to)];
 }
 
-const follows = (c: FeedCard, before: FeedCard | undefined): boolean => before?.kind === 'idea' || (c.kind === 'objection' && Boolean(c.after) && !isReturn(c));
+const READING = new Set<FeedCard['kind'] | undefined>(['idea', 'read', 'scripture']);
+const follows = (c: FeedCard, before: FeedCard | undefined): boolean => READING.has(before?.kind) || (c.kind === 'objection' && Boolean(c.after) && !isReturn(c));
 
 /* ---------- Clearing a lesson ---------- */
 

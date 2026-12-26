@@ -44,7 +44,7 @@ export const identityOfJesus: Topic = {
         'The idea that Jesus was made divine centuries later runs into the earliest Christian writings we have. Paul’s letters were written within about twenty to thirty years of the crucifixion, and they quote hymns and confessions that are older still.',
         'One passage takes Israel’s daily confession that there is one God and places Jesus inside it: “for us there is but one God, the Father, from whom all things came… And there is but one Lord, Jesus Christ, through whom all things came” (1 Corinthians 8:6). Another says that Jesus existed in the form of God and that every knee will bow to him (Philippians 2:6-11), which is how Isaiah speaks of the LORD alone.',
         'Paul even preserves a prayer to Jesus in Aramaic, the language of the first believers in Jerusalem: Maranatha, most likely “Come, O Lord!” (1 Corinthians 16:22). And a Roman governor, Pliny, reported to the emperor around AD 112 that Christians met before dawn to sing a hymn to Christ as to a god.',
-        'These were Jews, raised to worship one God only. Something drove them to worship Jesus within a few years of his death.',
+        'The first Christians were Jews, raised to worship one God only. Something drove them to worship Jesus within a few years of his death.',
       ],
       references: ['1 Corinthians 8:6', 'Philippians 2:6-11', '1 Corinthians 16:22'],
     },
