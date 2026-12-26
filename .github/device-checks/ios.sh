@@ -51,28 +51,37 @@ opens() {
   kill $LAUNCH 2>/dev/null || true
   return 1
 }
+# Takes the pictures the app asks for, until it is done. The simulator now and then ends the app's web page, and the app
+# then loads it again from the start. Once is bad luck and another phone is tried; a page that crashes ends every time.
+watch() {
+  local taken=''
+  for _ in $(seq 1 300); do
+    for name in $(grep -ao 'CHECK shot [a-z0-9-]*' $LOG | awk '{print $3}'); do
+      case "$taken" in *" $name "*) ;; *) within 60 xcrun simctl io "$UDID" screenshot "screens/$name.png" 2>/dev/null || echo "no picture of $name"; taken="$taken $name " ;; esac
+    done
+    grep -aq 'WebView process terminated' $LOG && return 1
+    grep -aq 'CHECK done' $LOG && return 0
+    sleep 2
+  done
+  within 60 xcrun simctl io "$UDID" screenshot screens/stuck.png || true
+}
 for try in 1 2 3; do
-  opens && break
-  echo "The app gave no sign of opening on try $try"
+  if ! opens; then why='The app gave no sign of opening'
+  elif ! watch; then why='The simulator ended the app’s page'
+  else break; fi
+  echo "$why on try $try"
   cp $LOG "screens/console-try-$try.txt" 2>/dev/null || true
+  cp ~/Library/Logs/DiagnosticReports/*WebContent* screens/ 2>/dev/null || true
   [ "$try" = 3 ] && exit 1
+  kill ${LAUNCH:-} 2>/dev/null || true
   within 60 xcrun simctl shutdown "$UDID" || true
   killall -9 com.apple.CoreSimulator.CoreSimulatorService 2>/dev/null || true # starts again by itself, without whatever hung
   sleep 10
   start "${PHONES[$try]:-$UDID}" || echo 'The next phone did not start'
 done
 
-taken=''
-for _ in $(seq 1 300); do
-  for name in $(grep -ao 'CHECK shot [a-z0-9-]*' $LOG | awk '{print $3}'); do
-    case "$taken" in *" $name "*) ;; *) within 60 xcrun simctl io "$UDID" screenshot "screens/$name.png" 2>/dev/null || echo "no picture of $name"; taken="$taken $name " ;; esac
-  done
-  grep -aq 'CHECK done' $LOG && break
-  sleep 2
-done
 grep -a 'CHECK' $LOG | grep -av 'CHECK shot' || true
 if ! grep -aq 'CHECK done' $LOG; then
-  within 60 xcrun simctl io "$UDID" screenshot screens/stuck.png || true
   tail -60 $LOG
   echo 'The checks did not finish'
   exit 1
