@@ -19,7 +19,7 @@ export default function MemoryRound() {
       label={topic ? `From memory: ${topic.title}` : 'From memory'} parent={topic ? `/topic/${topic.id}/quiz` : '/play'} cards={cards} named={!topic}
       end={({ right, total, turns, leave }) => (
         <EndCard
-          title={praise(right / total, ['All from memory!', 'Well done!', 'Keep practicing'])} line="Misses come back first next time. The rest return for review after a day, then after longer gaps."
+          title={praise(right / total, ['All from memory!', 'Well done!', 'Keep practicing'])} line={`${right === total ? 'These' : 'Misses come back first next time. The rest'} return for review after a day, then after longer gaps.`}
           tally={[[`${right}/${total}`, 'from memory']]} actions={<EndActions again={again} leave={leave} />}
         >
           {!topic && <Revisit turns={turns} />}

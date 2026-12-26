@@ -26,6 +26,13 @@ async function until(fn, seconds) {
   return null;
 }
 
+/** Where something is on the phone's own screen, as [left, top, right, bottom]. */
+function bounds(what) {
+  shell('uiautomator dump /sdcard/ui.xml');
+  return shell('cat /sdcard/ui.xml').match(new RegExp(`${what}[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`))?.slice(1).map(Number);
+}
+const tap = ([x1, y1, x2, y2]) => shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
+
 /** Runs code inside the app's web view, through the debugging port that debug builds open. */
 async function run(code) {
   const pid = shell(`pidof ${ID}`).trim();
@@ -47,6 +54,7 @@ const open = async () => {
 };
 
 shell('settings put global hide_error_dialogs 1'); // on a slow machine the phone's own home screen can stall, and its message would take the presses meant for the app
+shell('settings put secure show_ime_with_hard_keyboard 1'); // the emulator counts this computer's keyboard as its own, and would not show one
 adb('install', '-r', APK);
 const first = await open();
 check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
@@ -93,6 +101,19 @@ shell('input keyevent 4');
 check('back closes its options first', (await soon(() => run('return !document.querySelector(".sheet-close")'))) && (await run('return location.hash')) === '#/quiz');
 shell('input keyevent 4');
 check('back then leaves the round', await soon(async () => (await run('return location.hash')) === '#/play'), await run('return location.hash'));
+
+// Typing an answer: the phone's keyboard must leave the box in view.
+await run('location.hash = "#/practice"');
+const typeIt = await until(() => bounds('text="Type it"'), 20);
+if (typeIt) tap(typeIt);
+const keyboard = () => shell('dumpsys window').match(/type=ime m?frame=\[\d+, ?(\d+)\]\[\d+, ?\d+\][^\n]*visible=true/i)?.[1];
+const keys = await until(keyboard, 30);
+await sleep(1500);
+const typed = await until(() => bounds('class="android.widget.EditText"'), 10);
+check('the keyboard leaves the box in view', Boolean(keys && typed) && typed[3] <= Number(keys), JSON.stringify({ box: typed, keyboardFrom: keys, page: await run('return [innerHeight, Math.round(visualViewport.height), screen.height, devicePixelRatio]') }));
+shot('2-typing');
+if (!keys) console.log(shell('dumpsys window').split('\n').filter((l) => /type=ime/i.test(l)).slice(0, 4).join('\n'));
+shell('input keyevent 4'); // puts the keyboard away
 
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
@@ -142,11 +163,9 @@ check('the reminder arrives', Boolean(note));
 shell('cmd statusbar expand-notifications');
 await sleep(2000);
 shot('4-reminder');
-shell('uiautomator dump /sdcard/ui.xml');
-const box = shell('cat /sdcard/ui.xml').match(/text="Time for today[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/);
+const box = bounds('text="Time for today');
 if (box) {
-  const [x1, y1, x2, y2] = box.slice(1).map(Number);
-  shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
+  tap(box);
   await sleep(3000);
 }
 check('tapping it opens the app at home', Boolean(box) && ['', '#/'].includes(await run('return location.hash')));

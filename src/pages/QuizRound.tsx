@@ -32,7 +32,7 @@ function LessonQuiz({ topic }: { topic: Topic }) {
   const { next } = topicAccess(p, topic.id);
   const toDo = topic.objections.filter((o) => !p.drills[o.id]).length;
   const onward =
-    topicCleared(p, topic) ? next && next.state !== 'locked' && <CardButton asChild><Link replace to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>
+    topicCleared(p, topic) ? next && next.state !== 'locked' && <CardButton asChild><Link replace to={stepLink(next)}>Next: {next.kind === 'boss' ? 'the section challenge' : stepTitle(next)}</Link></CardButton>
       : toDo > 0 && (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ && <CardButton asChild><Link replace to={`/practice?topic=${topic.id}`}>Practice the objections</Link></CardButton>;
   return (
     <Round
@@ -82,7 +82,7 @@ function MixedQuiz() {
       empty={{ title: 'Nothing is due', line: 'Every question you have answered here is up to date. Well done.' }}
       end={({ right, total, turns, leave }) => (
         <EndCard
-          title={praise(right / total, PRAISE)} line="The ones you missed come back first next time. The rest return after a day, then after longer and longer gaps."
+          title={praise(right / total, PRAISE)} line={`${right === total ? 'These questions' : 'The ones you missed come back first next time. The rest'} return after a day, then after longer and longer gaps.`}
           tally={[[`${right}/${total}`, 'right'], [due, 'due for review']]} actions={<EndActions again={again} leave={leave} />}
         >
           <Revisit turns={turns} />

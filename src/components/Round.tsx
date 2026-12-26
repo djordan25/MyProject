@@ -267,11 +267,10 @@ function Clock({ seconds, running, left, onOut }: { seconds: number; running: bo
   );
 }
 
-/** What a round's last card offers: whatever comes `next`, another round, and the way out. */
-export const EndActions = ({ next, again, more = 'Another round', leave }: { next?: ReactNode; again?: () => void; more?: string; leave: () => void }) => (
-  <>
-    {next}
-    {again && <CardButton variant={next ? 'secondary' : 'ink'} onClick={again}>{more}</CardButton>}
-    <CardButton variant={next || again ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton>
-  </>
-);
+/** What a round's last card offers: whatever comes `next`, another round, and the way out, which leads once there is nothing left to win. */
+export function EndActions({ next, again, won = false, leave }: { next?: ReactNode; again?: () => void; won?: boolean; leave: () => void }) {
+  const doneFirst = !next && (won || !again);
+  const more = again && <CardButton variant={next || doneFirst ? 'secondary' : 'ink'} onClick={again}>Another round</CardButton>;
+  const done = <CardButton variant={doneFirst ? 'ink' : 'secondary'} onClick={leave}>Done</CardButton>;
+  return <>{next}{doneFirst ? <>{done}{more}</> : <>{more}{done}</>}</>;
+}

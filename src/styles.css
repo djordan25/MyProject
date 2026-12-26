@@ -106,7 +106,6 @@ main { width: 100%; max-width: var(--at-content-max); margin: 0 auto; padding: v
 .row.end { justify-content: flex-end; }
 .row.center { justify-content: center; }
 .row.between { justify-content: space-between; flex-wrap: nowrap; align-items: flex-start; gap: var(--ed-space-4); }
-.row.between p { margin: 0; }
 @media (max-width: 520px) { .row.between { flex-wrap: wrap; } }
 .back { display: inline-flex; align-items: center; gap: var(--ed-space-1); text-decoration: none; color: var(--ed-color-text-muted); font-size: var(--ed-font-size-sm); }
 .back:hover { color: var(--ed-color-text-primary); }
@@ -138,7 +137,6 @@ button.list-row { width: 100%; grid-template-columns: 1fr auto auto; font: inher
 .hero { padding: var(--ed-space-4) 0 var(--ed-space-2); }
 .hero h1 { font-size: var(--ed-font-size-display); line-height: 44px; letter-spacing: var(--ed-tracking-tight); margin: 0 0 var(--ed-space-2); }
 .hero p { color: var(--ed-color-text-secondary); font-size: var(--ed-font-size-lg); line-height: 24px; margin: 0 0 var(--ed-space-5); max-width: 52ch; }
-.hero p.focus-line { font-size: var(--ed-font-size-sm); margin: calc(-1 * var(--ed-space-3)) 0 var(--ed-space-5); color: var(--ed-color-text-muted); }
 .focus-line strong { color: var(--ed-color-text-primary); font-weight: var(--ed-font-weight-medium); }
 @media (max-width: 520px) { .hero h1 { font-size: var(--ed-font-size-3xl); line-height: 34px; } }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; margin: var(--ed-space-8) 0 var(--ed-space-3); }
@@ -223,16 +221,9 @@ textarea:not([class]) {
 }
 textarea:not([class]):focus { outline: none; border-color: var(--ed-color-border-focus); box-shadow: 0 0 0 1px var(--ed-color-border-focus); }
 .reveal { margin-top: var(--ed-space-5); padding-top: var(--ed-space-5); border-top: 1px solid var(--ed-color-hairline); animation: fade-in 0.3s ease-out; }
-p.reveal { animation: reveal-in var(--at-enter) backwards; }
 /* Its parts follow one another in. */
 .reveal > * { animation: reveal-in var(--at-enter) backwards; }
-.reveal > :nth-child(2) { animation-delay: 60ms; }
-.reveal > :nth-child(3) { animation-delay: 120ms; }
-.reveal > :nth-child(4) { animation-delay: 180ms; }
-.reveal > :nth-child(n + 5) { animation-delay: 240ms; }
-.reveal h3 { margin: 0 0 var(--ed-space-2); }
 .reveal > p { font-size: 17px; line-height: var(--at-line-height-reading); max-width: var(--at-measure); }
-.reveal ul { padding-left: var(--ed-space-5); margin: 0; }
 @keyframes fade-in { from { opacity: 0; } }
 @keyframes reveal-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .rounds { display: flex; flex-direction: column; margin-top: var(--ed-space-3); }
@@ -275,7 +266,6 @@ select {
 .reminder-blocked { font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
 
 /* ---------- Quick checks and exam review ---------- */
-.quiz h2 { font-size: var(--ed-font-size-xl); line-height: 28px; font-weight: var(--ed-font-weight-semibold); }
 .quiz .reveal p { font-size: var(--ed-font-size-lg); line-height: 1.6; }
 .exam-review { margin-bottom: var(--ed-space-4); }
 .exam-review h3 { margin: 0; }
@@ -365,10 +355,6 @@ button.chip:hover { border-color: var(--ed-color-brand); background: var(--ed-co
 .journal-entry p { max-width: var(--at-measure); white-space: pre-wrap; }
 
 /* ---------- Session ---------- */
-.done { text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--ed-space-2); padding: var(--ed-space-8) var(--ed-space-5); }
-.done .seal { animation: stamp var(--ed-transition-spring); }
-.done .eyebrow { margin: var(--ed-space-3) 0 0; }
-.done h1 { margin: 0; font-size: var(--ed-font-size-2xl); line-height: 30px; }
 
 /* ---------- Progress ---------- */
 .stats { margin-bottom: var(--ed-space-6); }
@@ -573,7 +559,6 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .next-glyph { display: grid; place-items: center; width: 96px; height: 96px; border-radius: var(--ed-radius-xl); background: var(--at-rubric-bg); color: var(--at-rubric-ink); }
 .next-card h2 { margin: var(--ed-space-1) 0 var(--ed-space-2); }
 .next-why { margin: 0 0 var(--ed-space-5); max-width: 44ch; color: var(--ed-color-text-secondary); font-size: var(--ed-font-size-lg); line-height: 24px; }
-.next-card > a[class*="ed-"], .next-card > .ed-button { min-width: min(100%, 280px); }
 .next-progress { align-self: stretch; display: grid; gap: var(--ed-space-2); margin-top: var(--ed-space-6); padding-top: var(--ed-space-4); border-top: 1px solid var(--ed-color-hairline); text-align: left; text-decoration: none; color: var(--ed-color-text-secondary); font-size: var(--ed-font-size-sm); }
 .next-progress .go { color: var(--ed-color-text-link); font-weight: var(--ed-font-weight-medium); }
 /* Our own triangle: iPhones draw the browser's as a blue emoji button. */
@@ -700,8 +685,11 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fcard .card { color: var(--ed-color-text-primary); margin: 0; }
 /* The foot of a card stays on the screen, however long the card is. */
 .fcard { --at-foot: calc(var(--ed-space-5) + var(--ed-swipe-inset-bottom, 0px)); --ed-radius-sm: 12px; }
+@media (max-height: 640px) { .fcard { --at-foot: calc(var(--ed-space-3) + var(--ed-swipe-inset-bottom, 0px)); } } /* as the card's own padding does */
 .fcard [data-ed-glide='actions'] { position: sticky; bottom: 0; z-index: 1; margin: calc(-1 * var(--ed-space-2)) 0 calc(-1 * var(--at-foot)); padding: var(--ed-space-2) 0 var(--at-foot); background: var(--ed-swipe-on-ground); }
 .fcard [data-ed-glide='actions']:empty { display: none; }
+/* What the keyboard reaches, or a field being typed in, scrolls clear of that foot. */
+.fcard :is(a, button, input, textarea, [tabindex]):not([data-ed-glide='actions'] *) { scroll-margin-bottom: 150px; }
 
 /* Practice, the games and the exam */
 .flesson { display: block; font-weight: 400; opacity: 0.85; }
@@ -785,6 +773,12 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 }
 @media (min-width: 641px) { .feed { border-inline: 1px solid var(--ed-color-hairline); } }
 /* Shorter phones: everything tightens so that an answered card still fits. */
+/* A phone held sideways: the last card's buttons share rows, so they don't cover what it says. */
+@media (max-height: 480px) {
+  .on-finish .seal { display: none; }
+  .on-finish [data-ed-glide='actions'] { grid-template-columns: 1fr 1fr; }
+  .on-finish [data-ed-glide='actions'] > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+}
 @media (max-height: 760px) {
   .fcard { --ed-space-5: 14px; --ed-space-4: 11px; --ed-space-3: 10px; --ed-space-2: 7px; --ed-space-12: 46px; --ed-control-h-xl: 46px; --ed-control-h-lg: 38px; --ed-font-size-lg: 15.5px; --ed-line-height-snug: 1.25; }
   .fart { width: min(38vw, 150px); }

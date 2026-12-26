@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type ComponentProps, type FormEvent, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { EdAnswerGroup, EdAnswerOption, EdButton, edGlide, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
@@ -111,9 +111,23 @@ function Rate({ card, answer, shown, ask = 'How did yours compare?', full, sugge
   );
 }
 
+/** A text field that stays in view while it is typed in: once its card has made room for it, and when the phone's keyboard opens. */
+function Field(props: ComponentProps<typeof EdTextField>) {
+  const field = useRef<HTMLInputElement & HTMLTextAreaElement>(null);
+  useEffect(() => {
+    const show = () => {
+      if (field.current && field.current === document.activeElement) field.current.scrollIntoView({ block: 'nearest' });
+    };
+    show();
+    window.addEventListener('resize', show);
+    return () => window.removeEventListener('resize', show);
+  }, []);
+  return <EdTextField ref={field} visuallyHidden fullWidth {...props} />;
+}
+
 /** A box to write an answer in, ready for typing as soon as it appears. */
 function Draft({ label, value, onChange }: { label: string; value: string; onChange: (text: string) => void }) {
-  return <EdTextField label={label} visuallyHidden multiline minRows={3} maxRows={6} fullWidth autoFocus value={value} onChange={(e) => onChange(e.target.value)} placeholder={label} />;
+  return <Field label={label} multiline minRows={3} maxRows={6} autoFocus value={value} onChange={(e) => onChange(e.target.value)} placeholder={label} />;
 }
 
 /* ---------- Cards the learner answers aloud and rates ---------- */
@@ -440,7 +454,7 @@ function GapCard(props: CardProps<CardOf<'gap'>>) {
       <p className="fverse">{card.before}<Gap word={answer === undefined ? undefined : card.word} first={hint ? card.word[0] : undefined} />{card.after}</p>
       {answer === undefined && (
         <form id={form} onSubmit={submit}>
-          <EdTextField label="The missing word" visuallyHidden fullWidth size="lg" autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="done" value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="The missing word" />
+          <Field label="The missing word" size="lg" autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="done" value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="The missing word" />
         </form>
       )}
     </Shell>
@@ -613,6 +627,8 @@ export default function CardView(props: CardProps) {
 }
 
 export interface EndCardProps {
+  /** Shown over the title. */
+  art?: ReactNode;
   title: string;
   line?: ReactNode;
   tally?: [value: ReactNode, what: string][];
@@ -621,9 +637,10 @@ export interface EndCardProps {
 }
 
 /** The card a round ends on: how it went, then what to do next. */
-export function EndCard({ title, line, tally, actions, children }: EndCardProps) {
+export function EndCard({ art, title, line, tally, actions, children }: EndCardProps) {
   return (
     <EdSwipeCard tone={toneOf('finish')} className="fcard on-finish" label="End of the round" actions={actions}>
+      {art}
       <h2>{title}</h2>
       {line && <p className="flead">{line}</p>}
       {tally && <div className="ftally">{tally.map(([value, what]) => <div key={what}><b>{value}</b><span>{what}</span></div>)}</div>}

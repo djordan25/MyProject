@@ -91,6 +91,23 @@
     document.querySelector('[aria-label=Close]').click();
     check('closing it goes back', await until(() => location.hash === '#/play', 10), location.hash);
 
+    // Typing an answer: the phone's keyboard must leave the box in view.
+    const tall = visualViewport.height;
+    location.hash = '#/practice';
+    (await until(() => button(/^Type it$/), 10)).click();
+    const box = await until(() => document.querySelector('.fcard textarea'), 10);
+    const keys = await until(() => visualViewport.height < tall - 100, 10);
+    await sleep(1500);
+    const { top, bottom } = box.getBoundingClientRect();
+    const [seenFrom, seenTo] = [visualViewport.offsetTop, visualViewport.offsetTop + visualViewport.height].map(Math.round);
+    const where = `${Math.round(top)} to ${Math.round(bottom)}, seen ${seenFrom} to ${seenTo}, was ${Math.round(tall)}`;
+    if (keys) check('the keyboard leaves the box in view', top >= seenFrom && bottom <= seenTo, where);
+    else log(`no keyboard came up, so typing was not checked (${where})`);
+    await shot('4-typing', 12000);
+    box.blur();
+    document.querySelector('[aria-label=Close]').click();
+    await until(() => location.hash === '#/play', 10);
+
     const from = Date.now();
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);

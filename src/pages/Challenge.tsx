@@ -4,6 +4,8 @@ import { getTopic, getTrack, type Topic } from '../content';
 import { CardButton, EndCard } from '../components/Cards';
 import Revisit from '../components/Revisit';
 import Round, { EndActions, useDraw } from '../components/Round';
+import Seal from '../components/Seal';
+import { examStatus } from '../lib/exam';
 import { missesAllowed } from '../lib/games';
 import { stepLink, stepTitle, trackPath, type BossStep, type PathStep } from '../lib/path';
 import { BOSS_PASS, progress, useProgress } from '../lib/progress';
@@ -35,6 +37,7 @@ export default function Challenge() {
 }
 
 function ChallengeRound({ step, next }: { step: BossStep; next?: PathStep }) {
+  const p = useProgress();
   const [cards, again] = useDraw(() => challengeRound(step.section.topicIds.map((id) => getTopic(id)).filter((t): t is Topic => Boolean(t))));
   const allowed = missesAllowed(cards.length, BOSS_PASS);
   const missesIn = (turns: readonly { right: boolean }[]) => turns.filter((t) => !t.right).length;
@@ -50,12 +53,16 @@ function ChallengeRound({ step, next }: { step: BossStep; next?: PathStep }) {
       onDone={({ right, total }) => progress.recordBoss(step.key, right / total)}
       end={({ turns, right, total, leave }) => {
         const passed = !out(turns);
-        const onward = passed && next && next.state !== 'locked' && <CardButton asChild><Link replace to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>;
+        const section = passed && next && next.state !== 'locked';
+        const exam = passed && !next && examStatus(p, step.track).state === 'open';
+        const onward =
+          section ? <CardButton asChild><Link replace to={stepLink(next)}>Next: {stepTitle(next)}</Link></CardButton>
+            : exam && <CardButton asChild><Link replace to={`/exam/${step.track.id}`}>Next: the final exam</Link></CardButton>;
         return (
           <EndCard
-            title={passed ? 'Challenge passed' : 'Not this time'}
-            line={passed ? `You answered a mixed run from the whole section.${onward ? ' The next section is open.' : ''}` : `You may miss ${allowed} of ${total}. Look again at the answers you missed, then try a fresh draw.`}
-            tally={[[`${right}/${total}`, 'right'], [`${Math.round(BOSS_PASS * 100)}%`, 'to pass']]} actions={<EndActions next={onward} again={again} leave={leave} />}
+            art={passed && <Seal tone="track" size={88} label="Section seal" />} title={passed ? 'Challenge passed' : 'Not this time'}
+            line={passed ? `You answered a mixed run from the whole section.${section ? ' The next section is open.' : exam ? ' The final exam is open.' : ''}` : `You may miss ${allowed} of ${total}. Look again at the answers you missed, then try a fresh draw.`}
+            tally={[[`${right}/${total}`, 'right'], [`${Math.round(BOSS_PASS * 100)}%`, 'to pass']]} actions={<EndActions next={onward} again={again} won={passed} leave={leave} />}
           >
             {!passed && <Revisit turns={turns} />}
           </EndCard>

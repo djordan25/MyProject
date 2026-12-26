@@ -23,7 +23,12 @@ xcrun simctl install "$UDID" "$APP"
 export HOMEBREW_NO_AUTO_UPDATE=1
 brew tap wix/brew
 brew trust --formula wix/brew/applesimutils # only this one tool, on a throwaway machine that holds no secrets
-brew install wix/brew/applesimutils
+# Homebrew sometimes fails its own checks on these machines, and then works when it is asked again.
+for try in 1 2 3 4; do
+  brew install wix/brew/applesimutils && break
+  [ "$try" = 4 ] && exit 1
+  sleep 20
+done
 applesimutils --byId "$UDID" --bundle $ID --setPermissions notifications=YES
 
 # That restarts the simulator's home screen, and nothing can be opened until it is back. Sometimes the simulator never
