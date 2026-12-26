@@ -21,15 +21,16 @@ interface Game {
 export default function Play() {
   const p = useProgress();
   const volleyBest = Math.max(0, ...Object.entries(p.games).filter(([k]) => k.startsWith('volley:')).map(([, v]) => v));
+  const best = (game: string) => (p.games[game] === undefined ? undefined : `Best ${p.games[game]} right`);
   const games: Game[] = [
-    { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', summary: 'Any track, as a conversation, as cards or hands-free. Filter to what is new, due or weak.' },
+    { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', summary: 'As a conversation, one at a time or hands-free. Choose what is new, due or weak.' },
     { to: '/play/volley', icon: 'Swords', title: 'Volley', summary: 'A conversation at speed. They object, you pick the reply, they come back. Each right answer builds your combo.', best: volleyBest ? `Best ${volleyBest}` : undefined },
-    { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', summary: 'Judge the argument: use it, overstated, or leave alone. Learn which claims will not stand up.', best: p.games.sort !== undefined ? `Best ${p.games.sort}/8` : undefined },
-    { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', summary: 'Put the sources and events in order, from Merneptah’s monument to the Dome of the Rock.', best: p.games.timeline !== undefined ? `Best ${p.games.timeline}/${HAND}` : undefined },
-    { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', summary: 'One step of an argument is missing. Pick the premise or conclusion that makes it hold together.', best: p.games.build !== undefined ? `Best ${p.games.build}/6` : undefined },
+    { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', summary: 'Judge the argument: use it, overstated, or leave alone. Learn which claims will not stand up.', best: best('sort') },
+    { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', summary: 'Put the sources and events in order, from Merneptah’s monument to the Dome of the Rock.', best: p.games.timeline !== undefined ? `Best hand ${p.games.timeline} of ${HAND}` : undefined },
+    { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', summary: 'One step of an argument is missing. Pick the premise or conclusion that makes it hold together.', best: best('build') },
     { to: '/recall', icon: 'Brain', title: 'From memory', summary: 'No options to pick from: fill the gap in a key line, order an argument’s steps, name the passage.' },
-    { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', summary: 'Random questions from every topic you have opened.' },
-    { to: '/play/where', icon: 'MapPin', title: 'Where was it?', summary: 'One place is marked on a lesson’s map. Name it from four.', best: p.games.map !== undefined ? `Best ${p.games.map}/8` : undefined },
+    { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', summary: 'Random questions from every lesson you have started.' },
+    { to: '/play/where', icon: 'MapPin', title: 'Where was it?', summary: 'One place is marked on a lesson’s map. Name it from four.', best: best('map') },
     { to: '/timeline', icon: 'ListOrdered', title: 'The whole timeline', summary: 'Every dated event in the lessons on one axis, from Merneptah to today. Not a game: a map of when things happened.' },
     { to: '/verses', icon: 'Bookmark', title: 'Memory verses', summary: 'Recall the passages you are learning by heart.' },
   ];

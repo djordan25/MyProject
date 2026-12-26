@@ -1,12 +1,12 @@
-import type { Objection, QuizQuestion, Topic } from '../content';
+import type { QuizQuestion, Topic } from '../content';
 import type { Progress } from './progress';
-import { dueObjections } from './due';
+import { dueObjections, type Drill } from './due';
 import { dueIn } from './quizDraw';
 import { dueRecall, type RecallItem } from './recall';
 
 /** One round of a review backlog. */
 export interface Session {
-  drills: { objection: Objection; topic: Topic }[];
+  drills: Drill[];
   recall: RecallItem[];
   quiz: QuizQuestion[];
 }

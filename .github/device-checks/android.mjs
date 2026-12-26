@@ -26,6 +26,13 @@ async function until(fn, seconds) {
   return null;
 }
 
+/** Where something is on the phone's own screen, as [left, top, right, bottom]. */
+function bounds(what) {
+  shell('uiautomator dump /sdcard/ui.xml');
+  return shell('cat /sdcard/ui.xml').match(new RegExp(`${what}[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`))?.slice(1).map(Number);
+}
+const tap = ([x1, y1, x2, y2]) => shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
+
 /** Runs code inside the app's web view, through the debugging port that debug builds open. */
 async function run(code) {
   const pid = shell(`pidof ${ID}`).trim();
@@ -46,8 +53,18 @@ const open = async () => {
   return until(() => run('return document.querySelector("main")?.innerText'), 40);
 };
 
+// On a slow machine the phone's own home screen can stall, and the message about it would take the presses meant for the app.
+shell('settings put global hide_error_dialogs 1');
+shell('settings put secure show_ime_with_hard_keyboard 1'); // the emulator counts this computer's keyboard as its own, and would not show one
 adb('install', '-r', APK);
 const first = await open();
+// That setting stops new messages. One that came up while the phone was starting has to be answered.
+const inFront = await until(() => {
+  if (new RegExp(`mCurrentFocus=.*${ID}`).test(shell('dumpsys window'))) return true;
+  const wait = bounds('text="Wait"');
+  if (wait) tap(wait);
+}, 30);
+check('nothing covers the app', Boolean(inFront));
 check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
 await sleep(2500);
 shot('1-first-run');
@@ -68,6 +85,45 @@ await run('document.querySelector(".fcard [data-next]").click()');
 check('Next moves to the second card', await until(() => run('const f = document.querySelector("[role=feed]"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
 shot('2-second-card');
 
+// A round has the whole screen, and what it asks for stays clear of the phone's own bars.
+await run('location.hash = "#/play"');
+await until(() => run(`const a = document.querySelector('a[href="#/quiz"]'); a?.click(); return Boolean(a)`), 10);
+check('a round has the whole screen', await until(() => run(`return Boolean(document.querySelector('.round .fcard')) && getComputedStyle(document.querySelector('.tabbar')).display === 'none'`), 10));
+await run('document.querySelector(".fcard [role=group] button").click()');
+await until(() => run('return Boolean(document.querySelector(".fcard [data-next]"))'), 10);
+await sleep(1500);
+const room = await run(`
+  const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
+  const { paddingTop, paddingBottom } = getComputedStyle(probe);
+  probe.remove();
+  const close = document.querySelector('[aria-label=Close]').getBoundingClientRect(), next = document.querySelector('.fcard [data-next]').getBoundingClientRect();
+  return { above: close.top - parseFloat(paddingTop), below: innerHeight - parseFloat(paddingBottom) - next.bottom };`);
+check('its buttons are clear of the phone’s bars', room.above >= 0 && room.below >= 0, JSON.stringify(room));
+shot('2-round');
+await run('document.querySelector("[aria-label=Options]").click()');
+await sleep(1500);
+shot('2-round-options');
+// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
+const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
+shell('input keyevent 4');
+check('back closes its options first', (await soon(() => run('return !document.querySelector(".sheet-close")'))) && (await run('return location.hash')) === '#/quiz');
+shell('input keyevent 4');
+check('back then leaves the round', await soon(async () => (await run('return location.hash')) === '#/play'), await run('return location.hash'));
+
+// Typing an answer: the phone's keyboard must leave the box, and the button under it, in view.
+await run('location.hash = "#/practice"');
+const typeIt = await until(() => bounds('text="Type it"'), 20);
+if (typeIt) tap(typeIt);
+const keyboard = () => shell('dumpsys window').match(/type=ime m?frame=\[\d+, ?(\d+)\]\[\d+, ?\d+\][^\n]*visible=true/i)?.[1];
+const keys = await until(keyboard, 30);
+await sleep(1500);
+const typed = await until(() => bounds('class="android.widget.EditText"'), 10);
+const under = await until(() => bounds('text="Show a strong answer"'), 10);
+check('the keyboard leaves the box and its button in view', Boolean(keys && typed && under) && typed[3] <= under[1] && under[3] <= Number(keys), JSON.stringify({ box: typed, button: under, keyboardFrom: keys, page: await run('return [innerHeight, Math.round(visualViewport.height), screen.height, devicePixelRatio]') }));
+shot('2-typing');
+if (!keys) console.log(shell('dumpsys window').split('\n').filter((l) => /type=ime/i.test(l)).slice(0, 4).join('\n'));
+shell('input keyevent 4'); // puts the keyboard away
+
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
 await run(`await Capacitor.Plugins.Preferences.set({key:'apologetics-progress-v1', value: ${JSON.stringify(JSON.stringify(saved))}}); localStorage.clear()`);
@@ -81,8 +137,6 @@ check('brings back lost progress', /"xp":45/.test(await run('return localStorage
 await run('location.hash = "#/progress"');
 await sleep(800);
 shell('input keyevent 4');
-// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
-const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
 const onTop = () => shell('dumpsys activity activities').split('\n').filter((l) => /topResumedActivity/.test(l)).join(' ').trim();
 const wentBack = await soon(async () => ['', '#/'].includes(await run('return location.hash')));
 if (!wentBack) shot('back-stuck');
@@ -118,11 +172,9 @@ check('the reminder arrives', Boolean(note));
 shell('cmd statusbar expand-notifications');
 await sleep(2000);
 shot('4-reminder');
-shell('uiautomator dump /sdcard/ui.xml');
-const box = shell('cat /sdcard/ui.xml').match(/text="Time for today[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/);
+const box = bounds('text="Time for today');
 if (box) {
-  const [x1, y1, x2, y2] = box.slice(1).map(Number);
-  shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
+  tap(box);
   await sleep(3000);
 }
 check('tapping it opens the app at home', Boolean(box) && ['', '#/'].includes(await run('return location.hash')));

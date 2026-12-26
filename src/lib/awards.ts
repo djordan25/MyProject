@@ -1,4 +1,5 @@
 import { topics } from '../content';
+import { rootOf } from './cards';
 import { topicCleared } from './path';
 import { BOSS_PASS, currentStreak, EXAM_PASS, objectionScore, topicSealed, type Progress } from './progress';
 
@@ -20,12 +21,13 @@ export interface Award {
 
 const objectionIds = topics.flatMap((t) => t.objections.map((o) => o.id));
 const solid = (p: Progress) => objectionIds.filter((id) => objectionScore(p, id) === 1).length;
-/** Comebacks are rated in the feed under the objection's id with ".0" added. */
-const comebacks = (p: Progress) => objectionIds.filter((id) => objectionScore(p, `${id}.0`) === 1).length;
+const known = new Set(objectionIds);
+/** Comebacks are rated under the objection's id with their place added: ".0", ".1.0". */
+const comebacks = (p: Progress) => Object.keys(p.confidence).filter((id) => id.includes('.') && known.has(rootOf(id)) && objectionScore(p, id) === 1).length;
 
 export const AWARDS: Award[] = [
   { id: 'first-answer', title: 'First answer', earned: 'You answered your first objection.', task: 'Answer one objection', of: 1, at: (p) => objectionIds.filter((id) => p.drills[id]).length },
-  { id: 'full-round', title: 'Full round', earned: 'You answered every card in a round.', task: 'Answer every card in a round', of: 1, at: (p) => p.rounds },
+  { id: 'full-round', title: 'Full round', earned: 'You answered every one of today’s cards.', task: 'Answer every one of today’s cards', of: 1, at: (p) => p.rounds },
   { id: 'second-look', title: 'Second look', earned: 'You missed one, came back to it and got it right.', task: 'Get something right that you missed before', of: 1, at: (p) => p.recovered },
   { id: 'held-ground', title: 'Held your ground', earned: 'Three times they pushed back, and you had a solid reply.', task: 'Rate three pushback replies Solid', of: 3, at: comebacks },
   { id: 'five-solid', title: 'Five solid', earned: 'Five objections you could answer today.', task: 'Rate five objections Solid', of: 5, at: solid },

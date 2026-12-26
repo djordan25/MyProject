@@ -71,6 +71,46 @@
     check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
     await shot('4-second-card', 15000);
 
+    // A round has the whole screen, and what it asks for stays clear of the phone's own bars.
+    location.hash = '#/play';
+    (await until(() => document.querySelector('a[href="#/quiz"]'), 10)).click();
+    check('a round has the whole screen', await until(() => document.querySelector('.round .fcard') && getComputedStyle(document.querySelector('.tabbar')).display === 'none', 10));
+    document.querySelector('.fcard [role=group] button').click();
+    const next = await until(() => document.querySelector('.fcard [data-next]'), 10);
+    await sleep(1500);
+    const probe = document.body.appendChild(Object.assign(document.createElement('div'), { style: 'position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)' }));
+    const { paddingTop, paddingBottom } = getComputedStyle(probe);
+    const above = document.querySelector('[aria-label=Close]').getBoundingClientRect().top - parseFloat(paddingTop);
+    const below = innerHeight - parseFloat(paddingBottom) - next.getBoundingClientRect().bottom;
+    check('its buttons are clear of the phone’s bars', above >= 0 && below >= 0, `${above} above, ${below} below, insets ${paddingTop} ${paddingBottom}`);
+    probe.remove();
+    await shot('4-round', 12000);
+    document.querySelector('[aria-label=Options]').click();
+    await shot('4-round-options', 12000);
+    document.querySelector('.sheet-close').click();
+    document.querySelector('[aria-label=Close]').click();
+    check('closing it goes back', await until(() => location.hash === '#/play', 10), location.hash);
+
+    // Typing an answer: the phone's keyboard must leave the box, and the button under it, in view.
+    const tall = visualViewport.height;
+    location.hash = '#/practice';
+    (await until(() => button(/^Type it$/), 10)).click();
+    const box = await until(() => document.querySelector('.fcard textarea'), 10);
+    const keys = await until(() => visualViewport.height < tall - 100, 10);
+    await sleep(1500);
+    const [boxAt, buttonAt] = [box, button(/strong answer$/)].map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.top), Math.round(r.bottom)]);
+    const { offsetTop, height, scale } = visualViewport;
+    const [seenFrom, seenTo] = [offsetTop, offsetTop + height].map(Math.round);
+    const where = `box ${boxAt.join(' to ')}, button ${buttonAt.join(' to ')}, seen ${seenFrom} to ${seenTo}, was ${Math.round(tall)}, zoom ${scale}`;
+    if (keys) check('the keyboard leaves the box and its button in view', boxAt[0] >= seenFrom && boxAt[1] <= buttonAt[0] && buttonAt[1] <= seenTo && scale === 1, where);
+    else log(`no keyboard came up, so typing was not checked (${where})`);
+    await shot('4-typing', 12000);
+    box.blur();
+    const whole = () => Math.abs(document.querySelector('.app').getBoundingClientRect().bottom - innerHeight) < 1 && visualViewport.offsetTop === 0;
+    check('the card has the whole screen again', await until(whole, 10), `${Math.round(document.querySelector('.app').getBoundingClientRect().bottom)} of ${innerHeight}`);
+    document.querySelector('[aria-label=Close]').click();
+    await until(() => location.hash === '#/play', 10);
+
     const from = Date.now();
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);

@@ -4,7 +4,8 @@ import passages from '../content/data/passages.json';
 import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, newAwards } from './awards';
-import { answered, asks, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, isReturn, PARTS, ROUND, standsAlone, withReturn, type CardOf, type FeedAnswer, type FeedCard } from './feed';
+import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
+import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, PARTS, ROUND, standsAlone, withReturn } from './feed';
 import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
@@ -13,8 +14,8 @@ import { currentProgress, emptyProgress, progress, type Progress } from './progr
 
 const DAY = 864e5;
 const NOW = new Date(2026, 2, 2, 12).getTime();
-const good = (c: FeedCard): FeedAnswer => (c.kind === 'judge' ? c.verdict : c.kind === 'choice' || c.kind === 'verse' ? c.answer : 'solid');
-const bad = (c: FeedCard): FeedAnswer => (c.kind === 'judge' ? 'nothing' : c.kind === 'choice' || c.kind === 'verse' ? (c.answer + 1) % c.options.length : 'again');
+const good = (c: Card): Answer => (c.kind === 'judge' ? c.verdict : c.kind === 'choice' || c.kind === 'verse' ? c.answer : 'solid');
+const bad = (c: Card): Answer => (c.kind === 'judge' ? 'nothing' : c.kind === 'choice' || c.kind === 'verse' ? (c.answer + 1) % c.options.length : 'again');
 
 /** Goes through a round from top to bottom, as a learner swiping would. */
 function play(r: Round, answer = good): Round {

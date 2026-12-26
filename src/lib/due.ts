@@ -3,15 +3,21 @@ import { isDue, type Progress } from './progress';
 import { dueIn } from './quizDraw';
 import { dueRecallItems, type RecallItem } from './recall';
 
+/** An objection to practice, with the lesson it comes from. */
+export interface Drill {
+  objection: Objection;
+  topic: Topic;
+}
+
 /** Everything practiced before that is due again. Items never tried are not due: they wait on the path. */
 export interface Due {
-  objections: { objection: Objection; topic: Topic }[];
+  objections: Drill[];
   recall: RecallItem[];
   quiz: QuizQuestion[];
 }
 
 /** Objections practiced before that are due again, those waiting longest first. */
-export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.now()): Due['objections'] =>
+export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.now()): Drill[] =>
   topics
     .flatMap((topic) => topic.objections.map((objection) => ({ objection, topic })))
     .filter(({ objection }) => p.drills[objection.id] && isDue(p, objection.id, now))

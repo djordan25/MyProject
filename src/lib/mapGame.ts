@@ -23,17 +23,16 @@ const apart = (a: Place, b: Place, view: MapView): boolean => {
   return Math.hypot(pa.x - pb.x, pa.y - pb.y) >= TOO_CLOSE * view.u;
 };
 
-/** Topics whose maps can be used: every lesson map. */
-export const mapTopics = (): string[] => Object.keys(MAPS);
+/** The places on a lesson's map, if it has one. */
+export const placesIn = (topicId: string): Place[] => (MAPS[topicId] ?? []).map(placeNamed).filter((p): p is Place => !!p);
 
 /**
  * Marks one place on a lesson's map and offers four names. The wrong names are other places on the same map where
  * they are far enough from the marked one to be told apart, so the choice is between places the lesson itself names.
  */
-export function mapQuestion(topicId: string, count = 4): MapQuestion {
-  const places = (MAPS[topicId] ?? []).map(placeNamed).filter((p): p is Place => !!p);
+export function mapQuestion(topicId: string, target: Place, count = 4): MapQuestion {
+  const places = placesIn(topicId);
   const view = layoutMap(places);
-  const target = shuffle(places)[0];
   const wrong: string[] = [];
   for (const p of [...shuffle(places), ...shuffle(PLACES)]) {
     if (wrong.length === count - 1) break;

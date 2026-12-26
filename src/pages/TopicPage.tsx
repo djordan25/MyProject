@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, Route, Routes, useParams } from 'react-router-dom';
-import { getTopic, trackForTopic, type Topic } from '../content';
-import { objectionScore, overdueReviews, progress, SEAL_QUIZ, topicSealed, useProgress, XP } from '../lib/progress';
+import { getTopic, trackForTopic, type Objection, type Topic } from '../content';
+import { objectionScore, overdueReviews, progress, SEAL_QUIZ, topicSealed, useProgress } from '../lib/progress';
 import { stepLink, stepTitle, TEST_OUT, topicAccess, topicCleared } from '../lib/path';
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
@@ -12,10 +12,8 @@ import LessonBody from '../components/LessonBody';
 import LessonSteps from '../components/LessonSteps';
 import { placeVisuals } from '../lib/lessonSteps';
 import { EdButton, EdIcon, EdNotification, EdStatusBadge } from 'editorial-ui';
-import Drill, { FormatToggle } from '../components/Drill';
-import { useDrillFormat } from '../lib/drillFormat';
-import Quiz from '../components/Quiz';
-import Recall from '../components/Recall';
+import ConfidenceBadge from '../components/ConfidenceBadge';
+import ObjectionSheet from '../components/ObjectionSheet';
 import RefText from '../components/RefText';
 import RefList from '../components/RefList';
 import NotFound from './NotFound';
@@ -46,7 +44,7 @@ export default function TopicPage() {
             <div className="row center">
               <EdButton asChild variant="primary"><Link to={stepLink(blocker)}>Go to {blocker.kind === 'topic' ? 'that topic' : 'the challenge'} <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
               {blocker.kind === 'topic' && (
-                <EdButton asChild variant="secondary"><Link to={`/topic/${blocker.topic.id}/quiz`}>Test out of it</Link></EdButton>
+                <EdButton asChild variant="secondary"><Link to={`/quiz?topic=${blocker.topic.id}`}>Test out of it</Link></EdButton>
               )}
             </div>
           )}
@@ -87,23 +85,26 @@ export default function TopicPage() {
   );
 }
 
-/** The topic quiz, with the pass mark, the test-out mark, and the way onward once the topic is cleared. */
+/** Where the lesson's quizzes start, and what a score does. */
 function QuizTab({ topic }: { topic: Topic }) {
   const p = useProgress();
-  const cleared = topicCleared(p, topic);
   const best = p.quizBest[topic.id];
   return (
     <>
-      {!cleared && (
-        <p className="muted">
-          Score {Math.round(SEAL_QUIZ * 100)}% to pass. Score {Math.round(TEST_OUT * 100)}% and the topic is cleared even without the
-          lesson and drills.{best !== undefined ? ` Your best so far: ${Math.round(best * 100)}%.` : ''}
+      <section className="card start-card">
+        <h2>Quiz</h2>
+        <p>
+          Ten of its {topic.quiz.length} questions, a different ten each time. Score {Math.round(SEAL_QUIZ * 100)}% to pass.
+          {!topicCleared(p, topic) && ` Score ${Math.round(TEST_OUT * 100)}% and the topic is cleared even without the lesson and objections.`}
         </p>
-      )}
-      <Quiz key={topic.id} questions={topic.quiz} limit={10} onFinish={(s, correct) => progress.recordQuiz(topic.id, s, correct)} />
-      <h2 className="section-title">From memory</h2>
-      <p className="muted">Fill the gap in a key line, put an argument’s steps in order, or name the passage the lesson cites. Nothing to pick from, so it shows what has really stuck.</p>
-      <Recall key={`recall-${topic.id}`} topics={[topic]} onFinish={(correct) => progress.award(correct * XP.quizCorrect)} />
+        {best !== undefined && <p className="muted">Your best so far: {Math.round(best * 100)}%.</p>}
+        <EdButton asChild variant="primary" size="xl" fullWidth><Link to={`/quiz?topic=${topic.id}`}>Start the quiz</Link></EdButton>
+      </section>
+      <section className="card start-card">
+        <h2>From memory</h2>
+        <p>Fill the gap in a key line, put an argument’s steps in order, or name the passage the lesson cites. Nothing to pick from, so it shows what has really stuck.</p>
+        <EdButton asChild variant="secondary" size="xl" fullWidth><Link to={`/recall?topic=${topic.id}`}>Try it from memory</Link></EdButton>
+      </section>
     </>
   );
 }
@@ -197,7 +198,7 @@ function Learn({ topic }: { topic: Topic }) {
             ) : (
               <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => progress.markLessonRead(topic.id)}>Mark lesson complete</EdButton>
             )}
-            <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/objections`}>Practice objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
+            <EdButton asChild variant="primary"><Link to={`/practice?topic=${topic.id}`}>Practice objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
           </div>
         </>
       )}
@@ -205,22 +206,31 @@ function Learn({ topic }: { topic: Topic }) {
   );
 }
 
+/** The lesson's objections, each opening to everything the lesson says about it, and where practice starts. */
 function Objections({ topic }: { topic: Topic }) {
-  const [format, setFormat] = useDrillFormat();
+  const p = useProgress();
+  const [open, setOpen] = useState<Objection | null>(null);
+  const fresh = topic.objections.filter((o) => !p.drills[o.id]).length;
   return (
     <>
-      <div className="row between">
-        <p className="muted">
-          {format === 'sparring'
-            ? 'Each objection plays out as a conversation: reply in your own words, see a strong answer, then hear their comeback.'
-            : 'Read each objection, try answering it in your own words, then compare with the model response.'}
+      <section className="card start-card">
+        <h2>Practice them</h2>
+        <p>
+          Someone says it, you answer in your own words, then see a strong answer and hear their comeback.
+          {fresh > 0 && ` ${fresh === topic.objections.length ? 'All' : fresh} of these ${fresh === 1 ? 'is' : 'are'} new to you.`}
         </p>
-        <FormatToggle format={format} onChange={setFormat} />
+        <EdButton asChild variant="primary" size="xl" fullWidth><Link to={`/practice?topic=${topic.id}`}>Start a round</Link></EdButton>
+      </section>
+      <div className="list">
+        {topic.objections.map((o) => (
+          <button key={o.id} type="button" className="list-row" onClick={() => setOpen(o)}>
+            <span className="list-row-body"><span className="list-row-title">“{o.objection}”</span></span>
+            <ConfidenceBadge level={p.confidence[o.id]} />
+            <span aria-hidden className="muted">›</span>
+          </button>
+        ))}
       </div>
-      {topic.objections.map((o) => <Drill key={`${format}-${o.id}`} format={format} objection={o} />)}
-      <div className="row end">
-        <EdButton asChild variant="primary"><Link to={`/topic/${topic.id}/quiz`}>Take the quiz <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
-      </div>
+      {open && <ObjectionSheet objection={open} topic={topic} onClose={() => setOpen(null)} />}
     </>
   );
 }
