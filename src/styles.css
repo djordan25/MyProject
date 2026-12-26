@@ -1,5 +1,5 @@
 /*
- * Reading Room — the Apologetics Trainer's design system, built on EditorialUI v0.8.0.
+ * Reading Room — the Apologetics Trainer's design system, built on EditorialUI v0.9.0.
  * Every value resolves through EditorialUI's --ed-* tokens (editorial-ui/tokens.css) or the app layer below.
  * The one signature color is the rubric (vermilion): the objection rule, round labels, verse numbers and the seal.
  */
@@ -829,55 +829,31 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 /* ---------- The feed ---------- */
 :root, [data-theme='light'] {
   --at-feed-objection: #b4382a; --at-feed-idea: #0b4066; --at-feed-night: #171c22; --at-feed-blush: #fbe6e0; --at-feed-page: #ffffff;
-  --at-right: #176a43; --at-right-bg: #e2f3ea; --at-wrong: #a92f22; --at-wrong-bg: #fce8e4;
+  --at-right: #176a43;
 }
 [data-theme='dark'] {
   --at-feed-objection: #8f2a1f; --at-feed-idea: #0c3454; --at-feed-night: #0d1013; --at-feed-blush: #33201d; --at-feed-page: #16191e;
-  --at-right: #6fd3a0; --at-right-bg: #17342a; --at-wrong: #ff9c8c; --at-wrong-bg: #3b211d;
+  --at-right: #6fd3a0;
 }
 .app.feeding { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
 .app.feeding main { max-width: none; padding: 0; min-height: 0; display: flex; justify-content: center; background: var(--ed-color-surface-2); }
 .app.feeding .footer { display: none; }
 .feed { position: relative; width: 100%; max-width: 480px; overflow: hidden; font-size: 17px; line-height: 1.5; }
-.on-objection { --ground: var(--at-feed-objection); --on: #fff; }
-.on-idea, .on-read { --ground: var(--at-feed-idea); --on: #fff; }
-.on-judge, .on-step, .on-finish { --ground: var(--at-feed-night); --on: #fff; }
-.on-verse, .on-recite, .on-scripture { --ground: var(--at-feed-blush); --on: var(--ed-color-text-primary); }
-.on-choice { --ground: var(--at-feed-page); --on: var(--ed-color-text-primary); }
-.feed-head { position: absolute; inset: 0 0 auto; z-index: 3; padding: 12px 16px 6px; background: var(--ground); color: var(--on); transition: background 0.25s, color 0.25s; }
-.feed-segs { display: flex; gap: 4px; }
-.feed-segs i { flex: 1; height: 4px; border-radius: 2px; background: currentColor; opacity: 0.28; }
-.feed-segs i.on { opacity: 1; }
+.on-objection { --ed-swipe-ground: var(--at-feed-objection); }
+.on-idea, .on-read { --ed-swipe-ground: var(--at-feed-idea); }
+.on-judge, .on-step, .on-finish { --ed-swipe-ground: var(--at-feed-night); }
+.on-verse, .on-recite, .on-scripture { --ed-swipe-ground: var(--at-feed-blush); }
+.on-choice { --ed-swipe-ground: var(--at-feed-page); }
 .feed-stat { display: flex; justify-content: space-between; align-items: center; min-height: 32px; font-size: 14px; font-weight: 600; color: inherit; text-decoration: none; }
 .feed-stat span { display: inline-flex; align-items: center; gap: 5px; }
-.feed-cards { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; }
-.feed-cards::-webkit-scrollbar { display: none; }
-.fcard {
-  position: relative; min-height: 100%; scroll-snap-align: start; scroll-snap-stop: always; display: flex; flex-direction: column; gap: 16px;
-  padding: 72px 20px 20px; background: var(--ground); color: var(--on);
-}
-.fcard:focus { outline: none; }
-.feed :focus-visible, .award-moment :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
-.fcard:focus-visible { outline: none; }
-.fcard p, .fcard h2, .fcard ul { margin: 0; }
-.fcard p { text-wrap: pretty; }
 .fcard h2 { color: inherit; font-size: clamp(25px, 7.4vw, 34px); line-height: 1.14; letter-spacing: -0.02em; text-wrap: balance; }
-.fcard button.cite, .fcard a:not(.fbtn) { color: inherit; text-decoration-color: currentColor; }
-.fcard .fkind { font-size: 15px; font-weight: 600; opacity: 0.85; }
-.fmid { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px; min-width: 0; }
-.ffoot { display: grid; gap: 10px; margin-top: auto; }
-.fbtn {
-  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 54px; padding: 10px 18px; border: 0; border-radius: 14px;
-  font: 600 17px/1.2 var(--ed-font-sans); text-decoration: none; text-align: center; background: #fff; color: #14181d; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
-}
-.fbtn.line { background: none; color: inherit; border: 1.5px solid currentColor; }
-.on-choice .fbtn, .on-verse .fbtn, .on-recite .fbtn, .on-scripture .fbtn:not(.line) { background: var(--ed-color-text-primary); color: var(--ed-color-surface-1); }
-.fbtn:active, .fopt:active:not(:disabled) { transform: scale(0.98); }
-.fhint { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: 500 14px/1.2 var(--ed-font-sans); opacity: 0.85; cursor: pointer; }
+.fcard button.cite { color: inherit; text-decoration-color: currentColor; }
 .fask { font-weight: 600; text-align: center; }
+.fcard .fbtn { border-radius: var(--ed-radius-xl); }
 .frate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.frate .fbtn { padding: 8px 4px; }
+.frate > * { padding-inline: 4px; }
 .fbubble { background: #fff; color: #14181d; border-radius: 24px 24px 24px 5px; padding: 22px 22px 24px; font-size: clamp(25px, 7.2vw, 32px); line-height: 1.16; font-weight: 600; letter-spacing: -0.018em; text-wrap: balance; }
+.fbubble > span { display: block; text-wrap: inherit; } /* a block, so that it can keep its shape while the bubble changes size */
 .fbubble.long { font-size: 22px; line-height: 1.26; }
 .fbubble.small { font-size: 18px; line-height: 1.3; padding: 13px 17px 15px; border-radius: 18px 18px 18px 4px; }
 .freply { align-self: flex-end; background: rgb(0 0 0 / 0.24); border-radius: 24px 24px 5px 24px; padding: 16px 18px; margin-left: 16px !important; font-size: 16px; line-height: 1.45; }
@@ -894,22 +870,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .flead { font-size: 19px; line-height: 1.4; }
 .on-choice h2 { font-size: clamp(22px, 6.3vw, 28px); line-height: 1.18; }
 .fcard .fclaim { font-size: clamp(22px, 6.2vw, 28px); line-height: 1.22; letter-spacing: -0.015em; }
-.fopts { display: grid; gap: 9px; }
-.fopt {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 54px; padding: 11px 15px; border: 1.5px solid var(--ed-color-hairline-strong); border-radius: 14px;
-  background: none; color: inherit; font: 500 16.5px/1.3 var(--ed-font-sans); text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
-}
-.on-judge .fopt { border-color: rgb(255 255 255 / 0.35); min-height: 64px; }
-.fopt { transition: background 0.24s, border-color 0.24s, color 0.24s, opacity 0.24s; }
-.fopt > svg, .fopt > .ed-icon { animation: tick-in 0.3s var(--at-ease); }
-@keyframes tick-in { from { opacity: 0; transform: scale(0.4); } }
 .fgap.ok { animation: fade-in 0.4s ease-out; }
-.fcard .fghost { position: absolute; margin: 0; opacity: 0; background: none; pointer-events: none; transform-origin: 0 0; }
-.fopt small { display: block; font-size: 14px; font-weight: 400; opacity: 0.8; }
-.fopt:disabled { cursor: default; }
-.fcard .fopt.right { background: var(--at-right-bg); border-color: var(--at-right); color: var(--at-right); }
-.fcard .fopt.wrong { background: var(--at-wrong-bg); border-color: var(--at-wrong); color: var(--at-wrong); }
-.fopt.dim { opacity: 0.55; }
 .fwhy { border-radius: 14px; padding: 13px 15px; background: var(--ed-color-surface-2); font-size: 15.5px; line-height: 1.45; }
 .on-judge .fwhy { background: rgb(255 255 255 / 0.1); }
 .fverse { font-size: clamp(22px, 6.4vw, 29px); line-height: 1.32; font-weight: 500; letter-spacing: -0.012em; }
@@ -922,8 +883,6 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fcard .fplace { text-align: center; font-size: 14px; font-weight: 600; opacity: 0.8; }
 .fgap { display: inline-block; min-width: 3.6em; text-align: center; border-bottom: 3px solid var(--at-rubric); color: var(--at-rubric-ink); font-weight: 700; line-height: 1.1; }
 .fgap.ok { min-width: 0; color: var(--at-right); border-color: var(--at-right); }
-.ftiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.ftiles .fopt { justify-content: center; text-align: center; font-weight: 600; background: var(--ed-color-surface-1); }
 .fcard.on-finish h2 { font-size: clamp(36px, 10.5vw, 46px); }
 .ftally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 0; border-block: 1px solid rgb(255 255 255 / 0.22); }
 .ftally b { display: block; font-size: 34px; line-height: 1.1; font-weight: 600; }
@@ -942,21 +901,13 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 @media (max-width: 640px) {
   .app.feeding .appbar { display: none; }
   .app.feeding main { margin-bottom: calc(var(--at-tabbar-h) + env(safe-area-inset-bottom)); flex: 1; }
-  .feed-head { padding-top: calc(12px + env(safe-area-inset-top)); }
-  .fcard { padding-top: calc(72px + env(safe-area-inset-top)); }
+  .feed { --ed-swipe-inset-top: env(safe-area-inset-top); }
 }
 @media (min-width: 641px) { .feed { border-inline: 1px solid var(--ed-color-hairline); } }
 /* Shorter phones: everything tightens so that an answered card still fits. */
 @media (max-height: 760px) {
-  .fcard { gap: 10px; padding-inline: 18px; padding-bottom: 12px; }
-  .fmid { gap: 11px; }
-  .ffoot { gap: 7px; }
+  .fcard { --ed-space-5: 14px; --ed-space-4: 11px; --ed-space-3: 10px; --ed-space-2: 7px; --ed-space-12: 46px; --ed-control-h-xl: 46px; --ed-control-h-lg: 38px; --ed-font-size-lg: 15.5px; --ed-line-height-snug: 1.25; }
   .fart { width: min(38vw, 150px); }
-  .fbtn { min-height: 46px; font-size: 16px; padding-block: 8px; }
-  .fhint { min-height: 36px; }
-  .fopts, .ftiles { gap: 7px; }
-  .fopt { min-height: 46px; padding: 8px 13px; font-size: 15.5px; line-height: 1.25; }
-  .on-judge .fopt { min-height: 54px; }
   .on-choice h2, .fcard .fclaim { font-size: 21px; }
   .fverse { font-size: 21px; }
   .fverse.long { font-size: 18.5px; }
@@ -993,5 +944,5 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .award-moment > :nth-child(4) { animation-delay: 0.4s; }
 .award-moment h2 { margin: 0; color: inherit; font-size: 36px; line-height: 1.1; }
 .award-moment p { margin: 0; max-width: 28ch; font-size: 18px; }
-.award-moment .fbtn { max-width: 360px; margin-top: 20px; }
+.award-close { width: 100%; max-width: 360px; min-height: 54px; margin-top: 20px; border: 0; border-radius: 14px; background: #fff; color: #14181d; font: 600 17px/1.2 var(--ed-font-sans); cursor: pointer; }
 @keyframes award-stamp { from { transform: scale(1.7) rotate(-14deg); opacity: 0; } }

@@ -28,7 +28,7 @@
     "@fontsource/jetbrains-mono": "^5.3.0",
     "@tanstack/react-table": "^8.21.3",
     "@tanstack/react-virtual": "^3.14.26",
-    "editorial-ui": "github:djordan25/EditorialUi#v0.8.0",
+    "editorial-ui": "github:djordan25/EditorialUi#1582cec3b331ba4893e76eedf32aa918d22d3b7e",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.5"
