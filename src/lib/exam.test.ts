@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getTrack, tracks } from '../content';
-import { drawExam, examLength, examLessons, examStatus } from './exam';
-import { trackPath } from './path';
+import { drawExam, examLength, examLessons, examNote, examStatus } from './exam';
+import { bossNote, trackPath, type BossStep } from './path';
 import { emptyProgress, progress, XP, type Progress } from './progress';
 
 const section = (id: string) => id.replace(/:[^:]*$/, '');
@@ -58,5 +58,22 @@ describe('track exams', () => {
     expect(now().xp).toBe(66 * XP.quizCorrect + XP.examPass + XP.examRepeat);
     expect(now().exams.t).toBe(0.9);
     progress.reset();
+  });
+
+  it('says what stands before it, what it holds and how it went, and so does a section challenge', () => {
+    const foundations = getTrack('foundations')!;
+    const steps = trackPath(emptyProgress(), foundations, null).flat();
+    expect(examNote(emptyProgress(), foundations)).toBe(`${steps.length} steps to go`);
+    const boss = (score: number) => bossNote(trackPath({ ...emptyProgress(), bosses: { 'foundations:0': score } }, foundations, null)[0].at(-1) as BossStep);
+    expect([boss(0), boss(0.5), boss(0.9)]).toEqual(['Mixed objections from this section', 'Mixed objections from this section · best 50%', 'Passed · best 90%']);
+    const p: Progress = {
+      ...emptyProgress(),
+      quizBest: Object.fromEntries(steps.flatMap((s) => (s.kind === 'topic' ? [[s.topic.id, 1]] : []))),
+      bosses: Object.fromEntries(steps.flatMap((s) => (s.kind === 'boss' ? [[s.key, 1]] : []))),
+    };
+    expect(examNote({ ...p, bosses: { ...p.bosses, 'foundations:0': 0 } }, foundations)).toBe('1 step to go');
+    expect(examNote(p, foundations)).toBe('30 questions, drawn from every lesson');
+    expect(examNote({ ...p, exams: { foundations: 0.5 } }, foundations)).toBe('30 questions, drawn from every lesson · best 50%');
+    expect(examNote({ ...p, exams: { foundations: 0.88 } }, foundations)).toBe('Passed · best 88%');
   });
 });

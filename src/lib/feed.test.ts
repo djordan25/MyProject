@@ -3,7 +3,7 @@ import { getTopic, topics } from '../content';
 import passages from '../content/data/passages.json';
 import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
-import { AWARDS, newAwards } from './awards';
+import { AWARDS, nearestAward, newAwards } from './awards';
 import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
 import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, PARTS, ROUND, standsAlone, withReturn } from './feed';
 import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
@@ -307,6 +307,16 @@ describe('awards', () => {
     progress.rateDrill('x', 'again');
     progress.rateDrill('x', 'solid');
     expect(currentProgress().recovered).toBe(2);
+  });
+
+  it('show the one that is nearest to being earned', () => {
+    const p = emptyProgress();
+    expect(nearestAward(p).id).toBe('first-answer');
+    const solid = topics.flatMap((t) => t.objections).slice(0, 4).map((o) => o.id);
+    const four: Progress = { ...p, awards: { 'first-answer': '2026-03-02' }, drills: Object.fromEntries(solid.map((id) => [id, 'got'])), confidence: Object.fromEntries(solid.map((id) => [id, 'solid'])) };
+    expect(nearestAward(four).id).toBe('five-solid');
+    expect(nearestAward({ ...four, awards: { 'first-answer': '2026-03-02', 'five-solid': '2026-03-02' } }).id).toBe('twenty-five-solid');
+    expect(nearestAward({ ...four, awards: Object.fromEntries(AWARDS.map((a) => [a.id, '2026-03-02'])) })).toBe(AWARDS[AWARDS.length - 1]);
   });
 
   it('count solid replies to comebacks', () => {

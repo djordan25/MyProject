@@ -12,7 +12,7 @@ import { useProgress } from '../lib/progress';
 export default function PathPage() {
   const p = useProgress();
   const audience = useAudience();
-  if (!audience) return <Onboarding />;
+  if (!audience) return <><h1>Your path</h1><Onboarding /></>;
   const next = nextUp(p, audience);
   const rank = next && trackRank(p, next.track);
   return (

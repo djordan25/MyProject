@@ -6,5 +6,5 @@ const TONE = { again: 'danger', shaky: 'warning', solid: 'success', teach: 'bran
 /** An objection's last confidence rating, as a status badge with its word. */
 export default function ConfidenceBadge({ level }: { level?: Confidence }) {
   if (!level) return null;
-  return <EdStatusBadge tone={TONE[level]} dot>{CONFIDENCE.find((c) => c.id === level)?.label}</EdStatusBadge>;
+  return <EdStatusBadge className="rated" tone={TONE[level]} dot>{CONFIDENCE.find((c) => c.id === level)?.label}</EdStatusBadge>;
 }
