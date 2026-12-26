@@ -945,4 +945,5 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .award-moment h2 { margin: 0; color: inherit; font-size: 36px; line-height: 1.1; }
 .award-moment p { margin: 0; max-width: 28ch; font-size: 18px; }
 .award-close { width: 100%; max-width: 360px; min-height: 54px; margin-top: 20px; border: 0; border-radius: 14px; background: #fff; color: #14181d; font: 600 17px/1.2 var(--ed-font-sans); cursor: pointer; }
+.award-close:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 @keyframes award-stamp { from { transform: scale(1.7) rotate(-14deg); opacity: 0; } }

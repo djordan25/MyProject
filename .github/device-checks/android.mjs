@@ -65,7 +65,7 @@ shot('2-award');
 await press('/^Continue$/');
 await sleep(500);
 await run('document.querySelector(".fcard [data-next]").click()');
-check('Next moves to the second card', await until(() => run('const f = document.querySelector(".feed-cards"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
+check('Next moves to the second card', await until(() => run('const f = document.querySelector("[role=feed]"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
 shot('2-second-card');
 
 // Progress survives the web view losing its storage.
