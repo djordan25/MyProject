@@ -1,11 +1,15 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdChip, EdDisclosure, EdEmptyState, EdIcon } from 'editorial-ui';
+import { topicAccess } from '../lib/path';
+import { useProgress } from '../lib/progress';
 import { quickAnswers, SAID_EXAMPLES, type SaidLine } from '../lib/quickAnswer';
 import RefList from './RefList';
 import RefText from './RefText';
 
 function AnswerBody({ r }: { r: SaidLine }) {
+  // The page of a lesson further along the path is still locked, but this one objection can be practiced today.
+  const locked = topicAccess(useProgress(), r.topicId).state === 'locked';
   return (
     <>
       <span className="eyebrow">A strong answer</span>
@@ -21,7 +25,7 @@ function AnswerBody({ r }: { r: SaidLine }) {
       <RefList refs={r.references} />
       <div className="row end">
         <EdButton asChild variant="secondary" size="sm">
-          <Link to={`/topic/${r.topicId}/objections`}>Practice this topic <EdIcon name="ArrowRight" size="xs" /></Link>
+          <Link to={locked ? `/practice?ids=${r.objectionId}` : `/topic/${r.topicId}/objections`}>Practice this {locked ? 'one' : 'topic'} <EdIcon name="ArrowRight" size="xs" /></Link>
         </EdButton>
       </div>
     </>

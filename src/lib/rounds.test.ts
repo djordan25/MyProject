@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { getTopic, getTrack, topics, topicsInTrack, type Topic } from '../content';
 import { TIMELINE } from '../content/games';
-import { asks, placed, record, recallCard, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
+import { asks, nextOpen, placed, record, recallCard, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
 import { newAwards } from './awards';
 import { drawExam, examLessons } from './exam';
 import { orderedTopics } from './profile';
@@ -107,6 +107,14 @@ describe('the cards themselves', () => {
     }
   });
 
+  it('never offer the same words twice among their options', () => {
+    const p = after(65);
+    times(8, () => {
+      const all = [...Object.values(GAMES).flatMap((make) => make(path, p)), ...path.flatMap(volleyRound), ...memoryRound(path, 400, p), ...quizRound(path.flatMap((t) => t.quiz), 2000, p), ...challengeRound(path)];
+      for (const c of all) if ('options' in c) expect(new Set(c.options).size, c.key).toBe(c.options.length);
+    });
+  });
+
   it('put dates in order and say how long passed between them', () => {
     times(20, () => {
       for (const c of timelineRound(path, after(99)) as CardOf<'order'>[]) {
@@ -132,6 +140,16 @@ describe('the cards themselves', () => {
     const back = returned(c) as CardOf<'choice'>;
     expect(back.options[back.answer]).toBe(c.options[c.answer]);
     expect(back.options).not.toEqual(c.options);
+  });
+});
+
+describe('moving through a round', () => {
+  it('goes on to the next card still to do, over those already done', () => {
+    expect(nextOpen([true, false, false], 0)).toBe(1);
+    expect(nextOpen([true, true, true, false, true], 0)).toBe(3);
+    // Nothing after it is left: the end of the round, even with some left before it.
+    expect(nextOpen([false, true, true], 1)).toBe(3);
+    expect(nextOpen([false, false], 1)).toBe(2);
   });
 });
 

@@ -69,7 +69,7 @@ export default function TopicPage() {
         </Link>
       )}
       <nav className="tabs">
-        <NavLink to={base} end>Learn</NavLink>
+        <NavLink to={base} end state="tab">Learn</NavLink>
         <NavLink to={`${base}/objections`}>Objections ({topic.objections.length})</NavLink>
         <NavLink to={`${base}/quiz`}>Quiz</NavLink>
         <NavLink to={`${base}/summary`}>Summary</NavLink>
@@ -167,10 +167,6 @@ function Learn({ topic }: { topic: Topic }) {
       return !v;
     });
   };
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [topic.id]);
-
   return (
     <>
       <p className="view-switch">

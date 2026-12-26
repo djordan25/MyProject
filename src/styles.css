@@ -48,7 +48,7 @@ a { color: var(--ed-color-text-link); text-underline-offset: 3px; }
 :focus-visible { outline: var(--ed-border-thick) solid var(--ed-color-focus-ring); outline-offset: 2px; }
 /* A tap goes to the button itself, not to what is in it. Otherwise Safari on many iPhones rings whatever the app then
    focuses, such as Next after every answer (WebKit bug 278019). */
-button > * { pointer-events: none; }
+button > :not([role='button']) { pointer-events: none; }
 /* iPhones zoom the page in on a field whose text is smaller than this. */
 @media (pointer: coarse) { input:not([type='checkbox'], [type='radio']), textarea, select { font-size: 16px !important; } }
 /* Text fields show focus on their own border (EditorialUI fields and textarea below), so no second ring. */
@@ -102,7 +102,7 @@ main { width: 100%; max-width: var(--at-content-max); margin: 0 auto; padding: v
 }
 .btn:hover { background: var(--ed-color-surface-3); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-.link-btn { font: inherit; color: var(--ed-color-text-link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.link-btn { font: inherit; text-align: inherit; color: var(--ed-color-text-link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .theme-toggle { font: inherit; font-size: var(--ed-font-size-sm); background: none; border: 1px solid var(--ed-color-hairline-strong); border-radius: var(--ed-radius-sm); padding: 2px var(--ed-space-2); color: var(--ed-color-text-muted); cursor: pointer; }
 .row { display: flex; align-items: center; gap: var(--ed-space-2); flex-wrap: wrap; margin: var(--ed-space-3) 0; }
 .row.end { justify-content: flex-end; }
@@ -632,6 +632,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 }
 .app.feeding { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
 .app.feeding main { max-width: none; padding: 0; min-height: 0; display: flex; justify-content: center; background: var(--ed-color-surface-2); }
+.app.feeding main > .card { align-self: center; }
 .app.feeding .footer { display: none; }
 .feed { position: relative; width: 100%; max-width: 480px; overflow: hidden; font-size: 17px; line-height: 1.5; }
 .on-objection, .on-reply { --ed-swipe-ground: var(--at-feed-objection); }
@@ -687,6 +688,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .ftally b { display: block; font-size: 34px; line-height: 1.1; font-weight: 600; }
 .ftally span { display: block; font-size: 14px; line-height: 1.3; opacity: 0.8; }
 .fnews { display: flex; align-items: flex-start; gap: 8px; font-weight: 600; }
+.fnews > svg { flex: none; margin-top: 4px; }
 .fcard .card { color: var(--ed-color-text-primary); margin: 0; }
 /* The foot of a card stays on the screen, however long the card is. */
 .fcard { --at-foot: calc(var(--ed-space-5) + var(--ed-swipe-inset-bottom, 0px)); --ed-radius-sm: 12px; }

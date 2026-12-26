@@ -5,6 +5,7 @@ import { getTopic, getTrack, type Track } from '../content';
 import type { Answer } from '../lib/cards';
 import { drawExam, examAnswer, examCard, examLength, examLessons, examStatus, loadAttempt, saveAttempt, type Attempt, type ExamAnswer, type ExamItem } from '../lib/exam';
 import { buzz } from '../lib/haptics';
+import { useKept } from '../lib/kept';
 import { EXAM_PASS, progress, useProgress } from '../lib/progress';
 import CardView, { CardButton, EndCard } from '../components/Cards';
 import RefText from '../components/RefText';
@@ -28,19 +29,20 @@ function TrackExam({ track }: { track: Track }) {
   const status = examStatus(p, track);
   const [saved, setSaved] = useState(() => loadAttempt(track.id));
   const [attempt, setAttempt] = useState<Attempt | null>(null);
-  const [reviewing, setReviewing] = useState(false);
+  // Kept, so that a look at one of the lessons it lists does not lose the rest.
+  const [review, setReview] = useKept<Attempt | null>('review', () => null);
   const back = <Link to={`/track/${track.id}`} className="back">← {track.title}</Link>;
 
   const start = () => {
     const fresh = { items: drawExam(examLessons(track)), answers: [] };
     saveAttempt(track.id, fresh);
     setSaved(null);
-    setReviewing(false);
+    setReview(null);
     setAttempt(fresh);
   };
 
-  if (attempt && reviewing) return <>{back}<Review attempt={attempt} onAgain={start} /></>;
-  if (attempt) return <Paper track={track} attempt={attempt} onChange={setAttempt} onAgain={start} onReview={() => { setReviewing(true); window.scrollTo(0, 0); }} />;
+  if (review) return <>{back}<Review attempt={review} onAgain={start} /></>;
+  if (attempt) return <Paper track={track} attempt={attempt} onChange={setAttempt} onAgain={start} onReview={() => { setReview(attempt); window.scrollTo(0, 0); }} />;
 
   if (status.state === 'locked') {
     return (

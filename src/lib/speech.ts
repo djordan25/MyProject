@@ -51,18 +51,40 @@ function utter(text: string, rate: number, done: () => void): void {
 
 const hush = () => (isNative ? void bridge().then((b) => b.hush()) : window.speechSynthesis.cancel());
 
+let cut: (() => void) | undefined;
+/** Stops whatever is being read. */
+export const quiet = (): void => cut?.();
+
 /**
- * Reads the segments in order. Returns a function that stops reading.
- * onSegment fires as each segment starts; onEnd once all have been read (not when stopped).
+ * Reads the segments in order, in place of anything being read already. Returns a function that stops reading.
+ * onSegment fires as each segment starts; onEnd once all have been read; onCut if something else puts a stop to it.
  */
-export function speak(segments: Segment[], handlers: { onSegment?: (i: number) => void; onEnd?: () => void } = {}, rate = 1): () => void {
+export function speak(segments: Segment[], handlers: { onSegment?: (i: number) => void; onEnd?: () => void; onCut?: () => void } = {}, rate = 1): () => void {
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | undefined;
+  const end = () => {
+    stopped = true;
+    cut = undefined;
+  };
+  const stop = () => {
+    if (stopped) return;
+    end();
+    clearTimeout(timer);
+    hush();
+  };
+  quiet();
   hush();
+  cut = () => {
+    stop();
+    handlers.onCut?.();
+  };
 
   const play = (i: number) => {
     if (stopped) return;
-    if (i >= segments.length) return handlers.onEnd?.();
+    if (i >= segments.length) {
+      end();
+      return handlers.onEnd?.();
+    }
     handlers.onSegment?.(i);
     const parts = sentences(forSpeech(segments[i].text));
     const say = (j: number) => {
@@ -77,9 +99,5 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
   };
 
   play(0);
-  return () => {
-    stopped = true;
-    clearTimeout(timer);
-    hush();
-  };
+  return stop;
 }

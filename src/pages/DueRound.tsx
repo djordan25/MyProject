@@ -26,10 +26,10 @@ function Reviews({ track }: { track?: Track }) {
     <Round
       label={track ? `Reviews: ${track.title}` : 'Reviews'} parent="/progress" cards={cards} named practice skippable
       empty={{ title: 'Nothing is due', line: `${track ? `Everything you have practiced in ${track.title}` : 'Everything you have practiced'} is up to date. It comes back here when it is time to review it.` }}
-      end={({ right, total, leave }) => (
+      end={({ right, total, sealed, leave }) => (
         <EndCard
           title={more ? 'Round complete' : 'All caught up'} line={more ? `Still due: ${dueLabel(left)}. Anything you missed stays here until you get it right.` : 'Nothing else is due here.'}
-          tally={[[total, 'reviewed'], [right, 'right or solid'], [`${daysPracticed(p)}/7`, 'days this week']]} actions={<EndActions again={more ? again : undefined} leave={leave} />}
+          tally={[[total, 'reviewed'], [right, 'right or solid'], [`${daysPracticed(p)}/7`, 'days this week']]} actions={<EndActions again={more ? again : undefined} leave={leave} />} sealed={sealed}
         >
           <ReminderCard offer />
         </EndCard>

@@ -4,12 +4,13 @@ import { EdIcon, EdProgressSegmented, EdSwipeFeed } from 'editorial-ui';
 import { getTopic, topics, type Topic } from '../content';
 import { asks, wasRight, type Answer, type Card } from '../lib/cards';
 import { coverOf } from '../lib/feed';
-import { answerCard, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from '../lib/feedState';
+import { answerCard, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, onOtherTab, openRound, rightIn, savedRound, saveRound, type Round } from '../lib/feedState';
 import { buzz } from '../lib/haptics';
 import { nextUp } from '../lib/nextUp';
 import { ideaKey } from '../lib/path';
 import type { Audience } from '../lib/profile';
 import { currentStreak, localDate, objectionScore, useProgress, xpToday, type Progress } from '../lib/progress';
+import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf } from './Cards';
 import LessonSheet from './LessonSheet';
 import ReminderCard from './ReminderCard';
@@ -37,13 +38,16 @@ export default function Feed({ audience }: { audience: Audience }) {
   }, []);
   const go = (i: number) => feed.current?.goTo(i);
 
-  const start = useCallback(() => update(newRound(audience)), [audience, update]);
-  // A new round opens at its first card.
-  const drawn = useRef(round.cards);
+  // Rounds started since the page opened. The cards of a round change as missed ones are put back, so they do not tell.
+  const [nth, setNth] = useState(0);
+  const start = useCallback(() => {
+    update(newRound(audience));
+    setNth((n) => n + 1);
+  }, [audience, update]);
+  // A new round opens at its first card, and one brought over from another tab at the card it has got to.
   useLayoutEffect(() => {
-    if (drawn.current !== round.cards) feed.current?.goTo(0, { instant: true });
-    drawn.current = round.cards;
-  }, [round.cards]);
+    if (nth) feed.current?.goTo(live.current.at, { instant: true });
+  }, [nth]);
 
   // A round just drawn is kept at once, so that a reload shows the same cards.
   useEffect(() => saveRound(live.current), []);
@@ -54,6 +58,15 @@ export default function Feed({ audience }: { audience: Audience }) {
     document.addEventListener('visibilitychange', check);
     return () => document.removeEventListener('visibilitychange', check);
   }, [start]);
+
+  // Swiped through in another tab, the round goes on from there in this one.
+  useEffect(() => onOtherTab(() => {
+    const theirs = savedRound(audience);
+    if (!theirs) return;
+    live.current = theirs;
+    setRound(theirs);
+    setNth((n) => n + 1);
+  }), [audience]);
 
   const answer = (card: Card, a: Answer) => {
     buzz(wasRight(card, a) ? 'success' : a === 'shaky' ? 'tap' : 'miss');
@@ -78,7 +91,7 @@ export default function Feed({ audience }: { audience: Audience }) {
         header={header} headerTone={toneOf(kind)} headerClassName={`on-${kind}`} pageKeys inert={reading !== null}
       >
         {round.cards.map((card, i) => (
-          <CardView key={card.key} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onSkip={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
+          <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(nextFrom(live.current, i))} onSkip={() => go(nextLeft(live.current, i))} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
         <Finish key="finish" round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
       </EdSwipeFeed>
@@ -92,6 +105,7 @@ function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progr
   const solid = topics.flatMap((t) => t.objections).filter((o) => objectionScore(p, o.id) === 1).length;
   const streak = currentStreak(p);
   const cleared = round.cleared.map((id) => getTopic(id)?.title).filter(Boolean);
+  const sealed = round.had ? sealedIn(p).filter((t) => !round.had!.includes(t.id)) : [];
   const next = nextUp(p, audience);
   const topic = next?.kind === 'topic' ? next.topic : null;
   const cover = topic && coverOf(p, topic);
@@ -107,7 +121,7 @@ function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progr
       title={skipped ? `${skipped} card${skipped === 1 ? '' : 's'} left` : 'Done for today'}
       line={skipped ? 'You swiped past some. Go back to them, or carry on.' : 'That’s enough to keep it fresh. Come back tomorrow, or keep going if you’re enjoying it.'}
       tally={[[rightIn(round), 'right or solid'], [solid, 'objections solid so far'], [streak, `day${streak === 1 ? '' : 's'} in a row`]]}
-      actions={actions}
+      actions={actions} sealed={sealed}
     >
       {cleared.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Lesson cleared: {cleared.join(', ')}</p>}
       {topic && cover && (

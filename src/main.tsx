@@ -11,10 +11,13 @@ import '@fontsource/jetbrains-mono/500.css';
 import 'editorial-ui/tokens.css';
 import App from './App';
 import './styles.css';
+import { steadyTaps } from './lib/taps';
 import { applyTheme, loadTheme } from './lib/theme';
+import { updateReady } from './lib/update';
 
-registerSW({ immediate: true });
+registerSW({ immediate: true, onNeedReload: updateReady });
 applyTheme(loadTheme());
+steadyTaps();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

@@ -38,7 +38,7 @@ function LessonQuiz({ topic }: { topic: Topic }) {
     <Round
       label={`Quiz: ${topic.title}`} parent={`/topic/${topic.id}/quiz`} cards={cards}
       onDone={({ right, total }) => progress.recordQuiz(topic.id, right / total)}
-      end={({ right, total, turns, leave }) => {
+      end={({ right, total, turns, sealed, leave }) => {
         const score = right / total;
         const back = missedIn(topic.quiz, p).length;
         return (
@@ -46,7 +46,7 @@ function LessonQuiz({ topic }: { topic: Topic }) {
             title={praise(score, PRAISE)}
             line={score >= TEST_OUT ? 'That score clears the lesson by itself.' : score >= SEAL_QUIZ ? `That passes the quiz. ${pct(TEST_OUT)} clears the lesson by itself.` : `${pct(SEAL_QUIZ)} passes the quiz. Each one draws ${total} of ${topic.quiz.length} questions, and those you missed come back first.`}
             tally={[[`${right}/${total}`, 'right'], [pct(p.quizBest[topic.id] ?? score), 'your best'], [back, 'to come back']]}
-            actions={<EndActions next={onward} again={again} leave={leave} />}
+            actions={<EndActions next={onward} again={again} leave={leave} />} sealed={sealed}
           >
             {!onward && <Revisit turns={turns} />}
           </EndCard>

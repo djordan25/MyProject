@@ -23,6 +23,16 @@ describe('recall practice', () => {
     }
   });
 
+  it('never tells the missing word in the heading, the lesson’s title or the rest of the line', () => {
+    const stem = (w: string) => w.toLowerCase().slice(0, 5);
+    const words = (s: string) => (s.match(/[\p{L}’'-]+/gu) ?? []).map(stem);
+    for (let n = 0; n < 5; n++) {
+      for (const t of topics) {
+        for (const r of recallItems(t)) if (r.kind === 'key') expect(words(`${r.heading} ${t.title} ${r.before} ${r.after}`), `${r.id} ${r.word}`).not.toContain(stem(r.word));
+      }
+    }
+  });
+
   it('forgives case, accents and a slip in a long word, but not a different word', () => {
     expect(wordMatches('Eyewitnesses', 'eyewitnesses')).toBe(true);
     expect(wordMatches('eyewitneses', 'eyewitnesses')).toBe(true);

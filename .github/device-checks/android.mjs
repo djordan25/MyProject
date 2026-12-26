@@ -124,6 +124,19 @@ shot('2-typing');
 if (!keys) console.log(shell('dumpsys window').split('\n').filter((l) => /type=ime/i.test(l)).slice(0, 4).join('\n'));
 shell('input keyevent 4'); // puts the keyboard away
 
+// Two quick taps on Skip. The first brings up the next card, whose own Skip is under the finger: the second must not pass that one by as well.
+await run('location.hash = "#/play"');
+await sleep(500);
+await run('location.hash = "#/practice"; window.taps = []; addEventListener("click", (e) => window.taps.push(Math.round(e.timeStamp)), true)');
+const skip = await until(() => bounds('text="Skip"'), 20);
+if (skip) shell(Array(2).fill(`input tap ${(skip[0] + skip[2]) >> 1} ${(skip[1] + skip[3]) >> 1}`).join('; '));
+await sleep(1500);
+const { taps, card } = await run('const f = document.querySelector("[role=feed]"); return { taps: window.taps, card: [...f.children].findIndex((c) => Math.abs(c.offsetTop - f.scrollTop) < 2) }');
+const apart = taps[1] - taps[0];
+if (apart >= 400) console.log(`     two taps came ${apart} ms apart here, too slow for a double tap, so that was not checked`);
+else check('a double tap on Skip passes one card, not two', apart > 0 && card === 1, JSON.stringify({ taps, card }));
+shot('2-double-tap');
+
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
 await run(`await Capacitor.Plugins.Preferences.set({key:'apologetics-progress-v1', value: ${JSON.stringify(JSON.stringify(saved))}}); localStorage.clear()`);

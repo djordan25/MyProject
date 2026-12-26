@@ -76,7 +76,7 @@ export default function ProgressPage() {
             a.href = url;
             a.download = 'apologetics-progress.json';
             a.click();
-            URL.revokeObjectURL(url);
+            setTimeout(() => URL.revokeObjectURL(url), 60_000); // a phone may still be asking where to save it
           }}
         >
           {isNative ? 'Save backup' : 'Download backup'}

@@ -1,5 +1,5 @@
-import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useId, useRef, useState } from 'react';
+import { Link, useLocation, useNavigationType } from 'react-router-dom';
 import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon } from 'editorial-ui';
 import { topics, type QuizQuestion, type Topic } from '../content';
 import { XP, currentProgress, progress, useProgress } from '../lib/progress';
@@ -18,6 +18,32 @@ type Screen =
   | { kind: 'gap'; index: number; q: GapQuestion }
   | { kind: 'recap' };
 
+/** The lesson's sections, each with a check on it, and a recap at the end. */
+function screensOf(topic: Topic): Screen[] {
+  const checks = sectionChecks(topic);
+  const all = argumentsOf(topics);
+  return [
+    ...topic.lesson.flatMap((s, index): Screen[] => {
+      const arg = all.find((a) => a.topic.id === topic.id && a.heading === s.heading);
+      // A different question each visit where the section has several, missed and unseen ones first, options shuffled.
+      const pick = drawQuestions(checks[index], 1, currentProgress())[0];
+      const check: Screen[] = pick ? [{ kind: 'quiz', index, q: shuffleOptions(pick) }] : arg ? [{ kind: 'gap', index, q: gapQuestion(arg, all) }] : [];
+      return [{ kind: 'section', index }, ...check];
+    }),
+    { kind: 'recap' },
+  ];
+}
+
+/** How far through a lesson the learner is. */
+interface Place {
+  screens: Screen[];
+  at: number;
+  picked: number | null;
+  right: number;
+}
+/** Where each lesson was left, so that a look at another tab, or a round, does not start it again. */
+const places = new Map<string, Place>();
+
 /**
  * A lesson as a run of short steps: one section to a screen, a quick check after it, and a recap at the end.
  * Reaching the recap marks the lesson read.
@@ -25,23 +51,15 @@ type Screen =
 export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals: Visuals }) {
   const p = useProgress();
   const wasRead = useRef(!!p.lessonsRead[topic.id]);
-  const screens = useMemo<Screen[]>(() => {
-    const checks = sectionChecks(topic);
-    const all = argumentsOf(topics);
-    return [
-      ...topic.lesson.flatMap((s, index): Screen[] => {
-        const arg = all.find((a) => a.topic.id === topic.id && a.heading === s.heading);
-        // A different question each visit where the section has several, missed and unseen ones first, options shuffled.
-        const pick = drawQuestions(checks[index], 1, currentProgress())[0];
-        const check: Screen[] = pick ? [{ kind: 'quiz', index, q: shuffleOptions(pick) }] : arg ? [{ kind: 'gap', index, q: gapQuestion(arg, all) }] : [];
-        return [{ kind: 'section', index }, ...check];
-      }),
-      { kind: 'recap' },
-    ];
-  }, [topic]);
-  const [at, setAt] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [right, setRight] = useState(0);
+  // A finished lesson opens on its recap only from its own tabs or by going back. Otherwise it starts again.
+  const how = useNavigationType();
+  const { state } = useLocation();
+  const [place, setPlace] = useState<Place>(() => {
+    const left = places.get(topic.id);
+    return left && (how === 'POP' || state === 'tab' || left.screens[left.at].kind !== 'recap') ? left : { screens: screensOf(topic), at: 0, picked: null, right: 0 };
+  });
+  useEffect(() => void places.set(topic.id, place), [topic.id, place]);
+  const { screens, at, picked, right } = place;
   const top = useRef<HTMLDivElement>(null);
   const asks = useId();
   const screen = screens[at];
@@ -52,16 +70,14 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
   }, [screen.kind, topic.id]);
 
   const go = (to: number) => {
-    setAt(to);
-    setPicked(null);
+    setPlace({ ...place, at: to, picked: null });
     top.current?.scrollIntoView({ block: 'start' });
   };
   const choose = (n: number, answer: number) => {
     if (picked !== null) return;
-    setPicked(n);
+    setPlace({ ...place, picked: n, right: right + (n === answer ? 1 : 0) });
     if (screen.kind === 'quiz') progress.recordAnswer(screen.q.id, n === answer);
     buzz(n === answer ? 'success' : 'miss');
-    if (n === answer) setRight((r) => r + 1);
   };
 
   const nav = (canNext = true, label = 'Next') => (

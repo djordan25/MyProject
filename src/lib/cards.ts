@@ -119,6 +119,12 @@ export const buildCard = ({ argument, gap, options, answer, whys }: GapQuestion)
 
 export const placeCard = ({ topicId, target, view, options, answer }: MapQuestion): Card => ({ key: `p:${topicId}:${target.name}`, kind: 'place', topicId, view, options, answer });
 
+/** Where to go from card `i` once it is dealt with: the first card after it that is not `done`, or past the last. */
+export function nextOpen(done: readonly boolean[], i: number): number {
+  const next = done.findIndex((d, n) => n > i && !d);
+  return next < 0 ? done.length : next;
+}
+
 /* ---------- Answering them ---------- */
 
 /** A rating, a verdict, the word typed ('' for none), an order as "2,0,1", or the index picked (-1 when time ran out). */
