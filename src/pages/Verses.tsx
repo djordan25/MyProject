@@ -2,11 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdChip, EdEmptyState, EdIcon, EdIconButton } from 'editorial-ui';
 import { loadPassages, type Passage } from '../lib/passages';
-import { isDue, progress, useProgress } from '../lib/progress';
+import { daysTo, inDays, isDue, progress, useProgress } from '../lib/progress';
 import { STARTER_SETS, verseId, verseText } from '../lib/verses';
 import ConfidenceBadge from '../components/ConfidenceBadge';
 
-const DAY = 24 * 60 * 60 * 1000;
 const clip = (s: string) => (s.length > 90 ? `${s.slice(0, 90).replace(/\s+\S*$/, '')}…` : s);
 
 /** The learner's memory verses: practice them, manage the list, and add from starter sets. */
@@ -23,7 +22,7 @@ export default function Verses() {
     const id = verseId(ref);
     if (!p.drills[id]) return 'new';
     if (isDue(p, id)) return 'due now';
-    return `review in ${Math.max(1, Math.ceil(((p.review[id]?.due ?? 0) - Date.now()) / DAY))}d`;
+    return `review ${inDays(daysTo(p.review[id]?.due ?? 0))}`;
   };
 
   return (

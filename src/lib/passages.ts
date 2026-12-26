@@ -16,5 +16,6 @@ let cache: Promise<Record<string, Passage>> | null = null;
 /** Lazily loads the bundled passage texts (a separate chunk, precached by the service worker). */
 export function loadPassages(): Promise<Record<string, Passage>> {
   cache ??= import('../content/data/passages.json').then((m) => m.default as unknown as Record<string, Passage>);
+  cache.catch(() => { cache = null; }); // so that the next one to ask tries again
   return cache;
 }

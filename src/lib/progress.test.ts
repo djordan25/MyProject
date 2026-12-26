@@ -1,16 +1,26 @@
 import { describe, expect, it } from 'vitest';
-import { daysPracticed, daysUntilReview, emptyProgress, isDue, localDate, nextReview, progress, topicCompletion, topicSealed, type Progress } from './progress';
+import { dayStart, daysPracticed, daysTo, daysUntilReview, emptyProgress, isDue, localDate, nextReview, progress, topicCompletion, topicSealed, type Progress } from './progress';
 
 const DAY = 24 * 60 * 60 * 1000;
 
 describe('spaced repetition', () => {
   it('lengthens the interval with each correct answer and resets on a miss', () => {
     const a = nextReview(undefined, 'got', 0);
-    expect(a).toEqual({ due: 1 * DAY, streak: 1 });
+    expect(a).toEqual({ due: dayStart(0, 1), streak: 1 });
     const b = nextReview(a, 'got', 0);
-    expect(b).toEqual({ due: 3 * DAY, streak: 2 });
-    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(30 * DAY);
+    expect(b).toEqual({ due: dayStart(0, 3), streak: 2 });
+    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(dayStart(0, 30));
     expect(nextReview(b, 'review', 5)).toEqual({ due: 5, streak: 0 });
+  });
+
+  it('has what was practiced in the evening ready the next morning', () => {
+    const evening = new Date(2026, 4, 11, 21, 30).getTime();
+    const { due } = nextReview(undefined, 'solid', evening);
+    expect(due).toBeGreaterThan(new Date(2026, 4, 11, 23, 59).getTime());
+    expect(due).toBeLessThan(new Date(2026, 4, 12, 6).getTime());
+    expect(daysTo(due, evening)).toBe(1);
+    expect(daysTo(nextReview(undefined, 'teach', evening).due, evening)).toBe(14);
+    expect(daysTo(nextReview(undefined, 'again', evening).due, evening)).toBe(0);
   });
 
   it('treats unseen, missed and expired objections as due', () => {
@@ -47,10 +57,10 @@ describe('spaced repetition', () => {
 describe('confidence ratings', () => {
   it('schedules each level differently', () => {
     expect(nextReview(undefined, 'again', 5)).toEqual({ due: 5, streak: 0 });
-    expect(nextReview({ due: 0, streak: 3 }, 'shaky', 0)).toEqual({ due: 1 * DAY, streak: 0 });
-    expect(nextReview({ due: 0, streak: 1 }, 'solid', 0)).toEqual({ due: 3 * DAY, streak: 2 });
-    expect(nextReview(undefined, 'teach', 0)).toEqual({ due: 14 * DAY, streak: 4 });
-    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: 30 * DAY, streak: 6 });
+    expect(nextReview({ due: 0, streak: 3 }, 'shaky', 0)).toEqual({ due: dayStart(0, 1), streak: 0 });
+    expect(nextReview({ due: 0, streak: 1 }, 'solid', 0)).toEqual({ due: dayStart(0, 3), streak: 2 });
+    expect(nextReview(undefined, 'teach', 0)).toEqual({ due: dayStart(0, 14), streak: 4 });
+    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 30), streak: 6 });
     expect(daysUntilReview(undefined, 'solid')).toBe(1);
   });
 
@@ -103,6 +113,15 @@ describe('backup', () => {
     expect(JSON.parse(progress.exportJson()).notes).toEqual({ 'some-topic': 'remember Luke 1' });
     expect(progress.importJson('not json')).toBe(false);
     expect(progress.importJson('{"foo":1}')).toBe(false);
+    expect(progress.importJson('{"drills":null,"lessonsRead":{}}')).toBe(false);
+    progress.reset();
+  });
+
+  it('leaves out the damaged parts of a file and keeps the rest', () => {
+    const file = { drills: { a: 'got' }, lessonsRead: { t: true }, days: null, verses: { 0: 'John 1:1' }, conversations: 'none', xp: '12', freezes: 0, awards: { first: '2026-11-01' } };
+    expect(progress.importJson(JSON.stringify(file))).toBe(true);
+    const p = JSON.parse(progress.exportJson()) as Progress;
+    expect(p).toEqual({ ...emptyProgress(), drills: { a: 'got' }, lessonsRead: { t: true }, freezes: 0, awards: { first: '2026-11-01' } });
     progress.reset();
   });
 });

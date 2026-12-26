@@ -1,11 +1,12 @@
 import { getTopic } from '../content';
-import { asks, isReturn, record, wasRight, type Answer, type Card, type CardOf } from './cards';
+import { asks, isReturn, nextOpen, record, wasRight, type Answer, type Card, type CardOf } from './cards';
 import { buildFeed, feedScore, withReturn } from './feed';
 import { nextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicCleared } from './path';
 import type { Audience } from './profile';
 import { currentProgress, localDate, progress, type Progress } from './progress';
 import { store } from './store';
+import { sealedIn } from './trackProgress';
 
 /** A round of the feed under way, kept on the device so that leaving it loses nothing. */
 export interface Round {
@@ -20,6 +21,8 @@ export interface Round {
   at: number;
   /** Lessons cleared during the round. */
   cleared: string[];
+  /** Lessons that had their seal when it was made. */
+  had?: string[];
 }
 
 const KEY = 'apologetics-feed';
@@ -31,27 +34,47 @@ function stepKey(p: Progress, audience: Audience | null): string {
 }
 
 export function newRound(audience: Audience | null, p: Progress = currentProgress(), now = Date.now()): Round {
-  return { day: localDate(now), audience, step: stepKey(p, audience), cards: buildFeed(p, audience, now), answers: {}, at: 0, cleared: [] };
+  return { day: localDate(now), audience, step: stepKey(p, audience), cards: buildFeed(p, audience, now), answers: {}, at: 0, cleared: [], had: sealedIn(p).map((t) => t.id) };
 }
 
-/** The round to show on opening the feed: the one under way, or a new one if it is from another day or has been overtaken. */
-export function openRound(audience: Audience | null, now = Date.now()): Round {
-  const p = currentProgress();
+/** Whether a saved record has all that the feed needs to show it. */
+const isWhole = (r: Round | null): r is Round =>
+  Boolean(r?.answers) && Array.isArray(r!.cleared) && Array.isArray(r!.cards) && r!.cards.every((c) => typeof c?.key === 'string' && typeof c.kind === 'string') && r!.at >= 0;
+
+/** The round under way on this device, unless it is from another day, for someone else, or has been overtaken. */
+export function savedRound(audience: Audience | null, now = Date.now()): Round | null {
   try {
     const r = JSON.parse(store.get(KEY) ?? 'null') as Round | null;
-    const passed = r?.step && r.step !== stepKey(p, audience);
-    if (r && Array.isArray(r.cards) && r.answers && r.day === localDate(now) && r.audience === audience && !passed) return r;
+    if (!isWhole(r) || r.day !== localDate(now) || r.audience !== audience) return null;
+    return r.step && r.step !== stepKey(currentProgress(), audience) ? null : r;
   } catch {
-    /* a damaged record: start again */
+    return null; // a damaged record: start again
   }
-  return newRound(audience, p, now);
 }
+
+/** The round to show on opening the feed. */
+export const openRound = (audience: Audience | null, now = Date.now()): Round => savedRound(audience, now) ?? newRound(audience, currentProgress(), now);
 
 export const saveRound = (r: Round): void => store.set(KEY, JSON.stringify(r));
 export const clearFeed = (): void => store.set(KEY, null);
 
+/** Calls back when another tab of the website changes the round. Returns a function that stops it. */
+export function onOtherTab(changed: () => void): () => void {
+  const hear = (e: StorageEvent) => e.key === KEY && changed();
+  window.addEventListener('storage', hear);
+  return () => window.removeEventListener('storage', hear);
+}
+
 export const left = (r: Round): number => r.cards.filter((c) => asks(c) && r.answers[c.key] === undefined).length;
 export const firstLeft = (r: Round): number => r.cards.findIndex((c) => asks(c) && r.answers[c.key] === undefined);
+
+/** The next card still to be answered or read after card `i`, or the end of the round. */
+export function nextLeft(r: Round, i: number): number {
+  const { ideas } = currentProgress();
+  return nextOpen(r.cards.map((c) => (asks(c) ? r.answers[c.key] !== undefined : 'section' in c && Boolean(ideas[ideaKey(c.topicId, c.section)]))), i);
+}
+/** Where a card's button leads: from one just answered on to what is left, over any answered before it. From any other, to the one after it. */
+export const nextFrom = (r: Round, i: number): number => (Object.keys(r.answers).at(-1) === r.cards[i].key ? nextLeft(r, i) : i + 1);
 /** Cards answered right or called Solid, each counted once however often it came back. */
 export const rightIn = (r: Round): number => {
   const right = r.cards.filter((c) => wasRight(c, r.answers[c.key]));

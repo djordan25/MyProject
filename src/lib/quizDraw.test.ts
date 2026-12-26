@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { QuizQuestion } from '../content';
 import { drawQuestions, dueIn, missedIn, shuffleOptions } from './quizDraw';
-import { answerRecorded, questionDue } from './progress';
+import { answerRecorded, dayStart, questionDue } from './progress';
 
 const q = (id: string): QuizQuestion => ({ id, question: id, options: ['a', 'b', 'c', 'd'], answer: 2, explanation: '' });
 const DAY = 24 * 60 * 60 * 1000;
@@ -39,16 +39,16 @@ describe('quiz draw', () => {
   });
 
   it('spaces out right answers and brings back a miss at once', () => {
-    const now = 1_000 * DAY;
+    const now = new Date(2026, 4, 4, 21).getTime();
     let p = { quizLog: {}, quizDue: {} } as Parameters<typeof answerRecorded>[0];
     p = answerRecorded(p, 'q1', true, now);
-    expect(p.quizDue.q1.due).toBe(now + DAY);
+    expect(p.quizDue.q1.due).toBe(dayStart(now, 1));
     expect(questionDue(p, 'q1', now)).toBe(false);
-    expect(questionDue(p, 'q1', now + DAY)).toBe(true);
+    expect(questionDue(p, 'q1', dayStart(now, 1))).toBe(true);
     // Answering again early does not rush it on.
     expect(answerRecorded(p, 'q1', true, now + 1).quizDue.q1).toEqual(p.quizDue.q1);
     p = answerRecorded(p, 'q1', true, now + DAY);
-    expect(p.quizDue.q1.due).toBe(now + 4 * DAY);
+    expect(p.quizDue.q1.due).toBe(dayStart(now, 4));
     p = answerRecorded(p, 'q1', false, now + 4 * DAY);
     expect(questionDue(p, 'q1', now + 4 * DAY)).toBe(true);
     expect(p.quizDue.q1.streak).toBe(0);

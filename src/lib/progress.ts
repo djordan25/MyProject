@@ -81,34 +81,48 @@ const DAY = 24 * 60 * 60 * 1000;
 /** Days until the next review after 1, 2, 3… correct answers in a row. */
 const INTERVALS = [1, 3, 7, 14, 30];
 
-/**
- * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30 days.
- * Could teach it: skips ahead to at least 14 days. A plain 'got' / 'review' counts as Solid / Again.
- */
-export function nextReview(prev: ReviewState | undefined, rating: DrillRating | Confidence, now: number): ReviewState {
-  const level: Confidence = rating === 'got' ? 'solid' : rating === 'review' ? 'again' : rating;
-  if (level === 'again') return { due: now, streak: 0 };
-  if (level === 'shaky') return { due: now + DAY, streak: 0 };
-  const prior = prev?.streak ?? 0;
-  const streak = level === 'teach' ? Math.max(prior + 2, 4) : prior + 1;
-  return { due: now + INTERVALS[Math.min(streak, INTERVALS.length) - 1] * DAY, streak };
-}
-
-/** Whole days until the next review if the learner picks this level now (0 = today). */
-export function daysUntilReview(prev: ReviewState | undefined, level: Confidence): number {
-  return Math.round(nextReview(prev, level, 0).due / DAY);
-}
-
 export function localDate(t: number): string {
   const d = new Date(t);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-/** How many of the last seven days (today included) the learner practiced on. */
-export function daysPracticed(p: Progress, now = Date.now()): number {
-  const week = new Set(Array.from({ length: 7 }, (_, i) => localDate(now - i * DAY)));
-  return p.days.filter((d) => week.has(d)).length;
+/** The start of the local day `n` days after the one this time falls on. By the calendar, because the days on which clocks change are not 24 hours long. */
+export function dayStart(t: number, n = 0): number {
+  const d = new Date(t);
+  return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n).getTime();
 }
+
+const daysAgo = (n: number, now: number): string => localDate(dayStart(now, -n));
+
+/** How many days from now a review comes, by the calendar: 0 today, 1 tomorrow. */
+export const daysTo = (due: number, now = Date.now()): number => Math.round((dayStart(due) - dayStart(now)) / DAY);
+export const inDays = (n: number): string => (n <= 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
+
+/** The wait after a rating, and the run of right answers it leaves. */
+function nextStep(prev: ReviewState | undefined, rating: DrillRating | Confidence): { days: number; streak: number } {
+  const level: Confidence = rating === 'got' ? 'solid' : rating === 'review' ? 'again' : rating;
+  if (level === 'again') return { days: 0, streak: 0 };
+  if (level === 'shaky') return { days: 1, streak: 0 };
+  const prior = prev?.streak ?? 0;
+  const streak = level === 'teach' ? Math.max(prior + 2, 4) : prior + 1;
+  return { days: INTERVALS[Math.min(streak, INTERVALS.length) - 1], streak };
+}
+
+/**
+ * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30 days.
+ * Could teach it: skips ahead to at least 14 days. A plain 'got' / 'review' counts as Solid / Again. It is due from the
+ * start of its day, so that what was practiced in the evening is there the next morning.
+ */
+export function nextReview(prev: ReviewState | undefined, rating: DrillRating | Confidence, now: number): ReviewState {
+  const { days, streak } = nextStep(prev, rating);
+  return { due: days ? dayStart(now, days) : now, streak };
+}
+
+/** Days until the next review if the learner picks this level now (0 = today). */
+export const daysUntilReview = (prev: ReviewState | undefined, level: Confidence): number => nextStep(prev, level).days;
+
+/** How many of the last seven days (today included) the learner practiced on. */
+export const daysPracticed = (p: Progress, now = Date.now()): number => Array.from({ length: 7 }, (_, n) => daysAgo(n, now)).filter((d) => p.days.includes(d)).length;
 
 /** Points for each kind of work. Drills pay the same whatever the self-rating, so there is no reason to inflate it. */
 export const XP = { lesson: 20, drill: 5, onTime: 3, quizCorrect: 2, quizPass: 15, gameCorrect: 2, bossPass: 40, bossRepeat: 10, examPass: 100, examRepeat: 20 } as const;
@@ -147,29 +161,31 @@ export const xpToday = (p: Progress, now = Date.now()): number => p.xpDays[local
  * If yesterday was missed and a freeze is held, the run still shows, because the freeze will cover it at the next practice.
  */
 export function currentStreak(p: Pick<Progress, 'days' | 'frozen' | 'freezes'>, now = Date.now()): number {
-  const practiced = new Set(p.days);
-  const covered = new Set(p.frozen);
-  let t = now;
-  if (!practiced.has(localDate(t))) {
-    t -= DAY;
-    if (!practiced.has(localDate(t)) && !covered.has(localDate(t))) {
-      if (p.freezes < 1 || !practiced.has(localDate(t - DAY))) return 0;
-      t -= DAY;
+  const days = new Set(p.days);
+  const frozen = new Set(p.frozen);
+  const practiced = (n: number) => days.has(daysAgo(n, now));
+  const covered = (n: number) => frozen.has(daysAgo(n, now));
+  let n = 0;
+  if (!practiced(0)) {
+    n = 1;
+    if (!practiced(1) && !covered(1)) {
+      if (p.freezes < 1 || !practiced(2)) return 0;
+      n = 2;
     }
   }
-  let n = 0;
-  for (; practiced.has(localDate(t)) || covered.has(localDate(t)); t -= DAY) if (practiced.has(localDate(t))) n++;
-  return n;
+  let run = 0;
+  for (; practiced(n) || covered(n); n++) if (practiced(n)) run++;
+  return run;
 }
 
 /** Marks today as practiced and adds points. Spends a freeze on a single missed day, and awards one for every seventh day of a run. */
 function touch(s: Progress, gain = 0, now = Date.now()): Progress {
   const today = localDate(now);
   let { days, freezes, frozen } = s;
-  if (days[days.length - 1] !== today) {
-    const yesterday = localDate(now - DAY);
-    if (days[days.length - 1] === localDate(now - 2 * DAY) && freezes > 0) {
-      frozen = [...frozen, yesterday].slice(-60);
+  // Looked for in the whole list, since a traveler's date can go back a day.
+  if (!days.includes(today)) {
+    if (freezes > 0 && !days.includes(daysAgo(1, now)) && days.includes(daysAgo(2, now))) {
+      frozen = [...frozen, daysAgo(1, now)].slice(-60);
       freezes -= 1;
     }
     days = [...days, today].slice(-400);
@@ -224,10 +240,17 @@ const empty: Progress = {
   xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, ideas: {}, rounds: 0, recovered: 0,
 };
 
+const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ? 'null' : typeof x);
+
+/** A saved record, with anything in it of the wrong kind left blank: one damaged part must not keep the app from opening. */
+function mended(saved: unknown): Progress {
+  const parts = kindOf(saved) === 'object' ? Object.entries(saved as object) : [];
+  return { ...empty, ...Object.fromEntries(parts.filter(([k, v]) => !(k in empty) || kindOf(v) === kindOf(empty[k as keyof Progress]))) };
+}
+
 function load(): Progress {
   try {
-    const raw = store.get(KEY);
-    return raw ? { ...empty, ...JSON.parse(raw) } : empty;
+    return mended(JSON.parse(store.get(KEY) ?? 'null'));
   } catch {
     return empty;
   }
@@ -241,11 +264,21 @@ export const currentProgress = (): Progress => state;
 
 let state = load();
 const listeners = new Set<() => void>();
+const tell = () => listeners.forEach((l) => l());
 
 function set(next: Progress) {
   state = next;
   store.set(KEY, JSON.stringify(state));
-  listeners.forEach((l) => l());
+  tell();
+}
+
+// What is done in another tab is taken in here, or the next change made here would undo it.
+if (typeof window !== 'undefined') {
+  window.addEventListener('storage', (e) => {
+    if (e.key !== KEY && e.key !== null) return;
+    state = load();
+    tell();
+  });
 }
 
 export const progress = {
@@ -331,8 +364,8 @@ export const progress = {
   importJson: (text: string): boolean => {
     try {
       const data = JSON.parse(text);
-      if (!data || typeof data !== 'object' || typeof data.drills !== 'object' || typeof data.lessonsRead !== 'object') return false;
-      set({ ...empty, ...data });
+      if (kindOf(data?.drills) !== 'object' || kindOf(data.lessonsRead) !== 'object') return false;
+      set(mended(data));
       return true;
     } catch {
       return false;

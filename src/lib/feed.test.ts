@@ -6,7 +6,7 @@ import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, newAwards } from './awards';
 import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
 import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, PARTS, ROUND, standsAlone, withReturn } from './feed';
-import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from './feedState';
+import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
 import { orderedTracks } from './profile';
@@ -208,6 +208,17 @@ describe('the saved round', () => {
     expect(openRound('skeptic').cards.length).toBeGreaterThan(5);
   });
 
+  it('is left alone when it is damaged', () => {
+    const r = newRound('skeptic');
+    for (const broken of ['{', 'null', '{}', '[]', { ...r, cards: [null] }, { ...r, cards: [{ key: 'x' }] }, { ...r, at: 'two' }, { ...r, cleared: null }, { ...r, answers: null }]) {
+      localStorage.setItem('apologetics-feed', typeof broken === 'string' ? broken : JSON.stringify(broken));
+      expect(savedRound('skeptic'), JSON.stringify(broken).slice(0, 60)).toBeNull();
+      expect(openRound('skeptic').cards.length).toBeGreaterThan(5);
+    }
+    saveRound(r);
+    expect(savedRound('skeptic')).toEqual(r);
+  });
+
   it('counts what is left and what was right, a returned card once', () => {
     let r = newRound('skeptic');
     const quiz = r.cards.find((c) => c.kind === 'choice')!;
@@ -219,6 +230,32 @@ describe('the saved round', () => {
     r = answerCard(r, back, good(back));
     expect(rightIn(r)).toBe(1);
     expect(firstLeft(r)).toBe(0);
+  });
+});
+
+describe('finding the way', () => {
+  it('leads back over the cards already done to the ones swiped past', () => {
+    let r = newRound('skeptic');
+    const asking = r.cards.flatMap((c, i) => (asks(c) ? [i] : []));
+    const [first, second] = [asking[1], asking[4]];
+    for (let i = 0; i < r.cards.length; i++) {
+      r = moveTo(r, i);
+      if (asks(r.cards[i]) && i !== first && i !== second) r = answerCard(r, r.cards[i], good(r.cards[i]));
+    }
+    r = moveTo(r, r.cards.length);
+    expect(firstLeft(r)).toBe(first);
+    r = answerCard(moveTo(r, first), r.cards[first], good(r.cards[first]));
+    expect(nextFrom(r, first)).toBe(second);
+    r = answerCard(moveTo(r, second), r.cards[second], good(r.cards[second]));
+    // A challenge that has opened is still ahead; otherwise there is only the end.
+    expect(nextFrom(r, second)).toBe(r.cards.at(-1)!.kind === 'step' ? r.cards.length - 1 : r.cards.length);
+    // From a card only looked back at, one step at a time.
+    expect(nextFrom(r, first)).toBe(first + 1);
+  });
+
+  it('skips to the next card when nothing has been answered yet', () => {
+    const r = newRound('skeptic');
+    r.cards.forEach((_, i) => expect(nextLeft(r, i)).toBe(i + 1));
   });
 });
 

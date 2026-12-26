@@ -1,35 +1,41 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdChip, EdEmptyState, EdIcon, EdIconButton, EdTextField } from 'editorial-ui';
-import { topics } from '../content';
+import { topics, type Objection, type Topic } from '../content';
+import ObjectionSheet from '../components/ObjectionSheet';
 import { localDate, progress, useProgress } from '../lib/progress';
 import { quickAnswers } from '../lib/quickAnswer';
 
-const BY_ID = new Map(topics.flatMap((t) => t.objections.map((o) => [o.id, { line: o.objection, topicId: t.id, topicTitle: t.title }] as const)));
+const BY_ID = new Map(topics.flatMap((topic) => topic.objections.map((objection) => [objection.id, { objection, topic }] as const)));
 const clip = (s: string) => (s.length > 48 ? `${s.slice(0, 48).replace(/\s+\S*$/, '')}…` : s);
+
+const blank = () => ({ who: '', date: localDate(Date.now()), notes: '', next: '', said: '', tagged: [] as string[] });
+type Draft = ReturnType<typeof blank>;
+const isEmpty = (d: Draft) => !d.who.trim() && !d.notes.trim() && !d.next.trim() && !d.tagged.length;
+/** What has been typed but not saved, so that a tap on another page does not lose it. */
+let unsaved = blank();
 
 /** A private log of real conversations: who, what came up, how it went, and what to do next. */
 export default function Journal() {
   const p = useProgress();
   const entries = p.conversations;
-  const [open, setOpen] = useState(false);
-  const [who, setWho] = useState('');
-  const [date, setDate] = useState(() => localDate(Date.now()));
-  const [notes, setNotes] = useState('');
-  const [next, setNext] = useState('');
-  const [said, setSaid] = useState('');
-  const [tagged, setTagged] = useState<string[]>([]);
-  const matches = useMemo(() => quickAnswers(said, 4).filter((m) => !tagged.includes(m.objectionId)), [said, tagged]);
+  const [draft, setDraft] = useState(() => (isEmpty(unsaved) ? blank() : unsaved));
+  useEffect(() => { unsaved = draft; }, [draft]);
+  const edit = (part: Partial<Draft>) => setDraft((d) => ({ ...d, ...part }));
+  const { who, date, notes, next, said, tagged } = draft;
+  const empty = isEmpty(draft);
+  const [open, setOpen] = useState(!empty);
+  const [reading, setReading] = useState<{ objection: Objection; topic: Topic } | null>(null);
+  // Several lines of one objection may match: it is offered once.
+  const matches = useMemo(
+    () => quickAnswers(said, 12).filter((m, i, all) => !tagged.includes(m.objectionId) && all.findIndex((x) => x.objectionId === m.objectionId) === i).slice(0, 4),
+    [said, tagged],
+  );
   const showForm = open || entries.length === 0;
-  const empty = !who.trim() && !notes.trim() && !next.trim() && !tagged.length;
 
   const save = () => {
-    progress.addConversation({ date, who: who.trim(), notes: notes.trim(), next: next.trim(), objectionIds: tagged });
-    setWho('');
-    setNotes('');
-    setNext('');
-    setSaid('');
-    setTagged([]);
+    progress.addConversation({ date: date || localDate(Date.now()), who: who.trim(), notes: notes.trim(), next: next.trim(), objectionIds: tagged });
+    setDraft(blank());
     setOpen(false);
   };
 
@@ -50,8 +56,8 @@ export default function Journal() {
       {showForm && (
         <section className="card journal-form" aria-label="Log a conversation">
           <div className="journal-two">
-            <EdTextField label="Who with" fullWidth value={who} onChange={(e) => setWho(e.target.value)} placeholder="A first name or initials is enough" />
-            <EdTextField label="When" type="date" fullWidth value={date} max={localDate(Date.now())} onChange={(e) => setDate(e.target.value)} />
+            <EdTextField label="Who with" fullWidth value={who} onChange={(e) => edit({ who: e.target.value })} placeholder="A first name or initials is enough" />
+            <EdTextField label="When" type="date" fullWidth value={date} max={localDate(Date.now())} onChange={(e) => edit({ date: e.target.value })} />
           </div>
           <div>
             <EdTextField
@@ -59,21 +65,18 @@ export default function Journal() {
               hint="Type roughly what they said, then tap the closest objection to tag it."
               fullWidth
               value={said}
-              onChange={(e) => setSaid(e.target.value)}
+              onChange={(e) => edit({ said: e.target.value })}
               placeholder="e.g. the Bible has been changed"
             />
             {matches.length > 0 && (
               <div className="journal-matches">
                 {matches.map((m) => (
                   <button
-                    key={`${m.objectionId}-${m.line}`}
+                    key={m.objectionId}
                     type="button"
-                    onClick={() => {
-                      setTagged([...tagged, m.objectionId]);
-                      setSaid('');
-                    }}
+                    onClick={() => edit({ tagged: [...tagged, m.objectionId], said: '' })}
                   >
-                    <span>“{BY_ID.get(m.objectionId)?.line ?? m.line}”</span>
+                    <span>“{BY_ID.get(m.objectionId)?.objection.objection ?? m.line}”</span>
                     <span className="list-row-meta">{m.topicTitle}</span>
                   </button>
                 ))}
@@ -82,15 +85,15 @@ export default function Journal() {
             {tagged.length > 0 && (
               <div className="format-toggle journal-tags" aria-label="Tagged objections">
                 {tagged.map((id) => (
-                  <EdChip key={id} kind="input" onRemove={() => setTagged(tagged.filter((x) => x !== id))} removeLabel="Remove">
-                    {clip(BY_ID.get(id)?.line ?? id)}
+                  <EdChip key={id} kind="input" onRemove={() => edit({ tagged: tagged.filter((x) => x !== id) })} removeLabel="Remove">
+                    {clip(BY_ID.get(id)?.objection.objection ?? id)}
                   </EdChip>
                 ))}
               </div>
             )}
           </div>
-          <EdTextField label="Notes" hint="How it went, and what you would say differently." multiline minRows={3} fullWidth value={notes} onChange={(e) => setNotes(e.target.value)} />
-          <EdTextField label="Next step" fullWidth value={next} onChange={(e) => setNext(e.target.value)} placeholder="Something to send, ask, or pray for" />
+          <EdTextField label="Notes" hint="How it went, and what you would say differently." multiline minRows={3} fullWidth value={notes} onChange={(e) => edit({ notes: e.target.value })} />
+          <EdTextField label="Next step" fullWidth value={next} onChange={(e) => edit({ next: e.target.value })} placeholder="Something to send, ask, or pray for" />
           <div className="row end">
             {entries.length > 0 && <EdButton variant="ghost" onClick={() => setOpen(false)}>Cancel</EdButton>}
             <EdButton variant="primary" disabled={empty} onClick={save}>Save conversation</EdButton>
@@ -122,7 +125,7 @@ export default function Journal() {
                     const o = BY_ID.get(id);
                     return o ? (
                       <li key={id}>
-                        <Link to={`/topic/${o.topicId}/objections`}>“{o.line}”</Link> <span className="muted">· {o.topicTitle}</span>
+                        <button type="button" className="link-btn" onClick={() => setReading(o)}>“{o.objection.objection}”</button> <span className="muted">· {o.topic.title}</span>
                       </li>
                     ) : null;
                   })}
@@ -141,6 +144,7 @@ export default function Journal() {
           </article>
         ))
       )}
+      {reading && <ObjectionSheet {...reading} onClose={() => setReading(null)} />}
     </>
   );
 }

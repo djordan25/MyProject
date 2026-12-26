@@ -1,11 +1,14 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { edGlide, EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
-import { getTopic } from '../content';
-import { asks, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
+import { getTopic, type Topic } from '../content';
+import { asks, nextOpen, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { buzz } from '../lib/haptics';
 import { hasPageBefore } from '../lib/history';
+import { useKept } from '../lib/kept';
 import { useWholeScreen } from '../lib/playing';
+import { currentProgress } from '../lib/progress';
+import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf, type EndCardProps, type Ground } from './Cards';
 import ObjectionSheet from './ObjectionSheet';
 import Sheet from './Sheet';
@@ -19,7 +22,7 @@ export function useLeave(parent: string): () => void {
 
 /** Cards drawn when a round starts, and again when the learner asks for another or changes what it draws `on`. */
 export function useDraw<T>(make: () => T, on = ''): [T, () => void] {
-  const [last, setLast] = useState(() => ({ on, drawn: make() }));
+  const [last, setLast] = useKept('drawn', () => ({ on, drawn: make() }));
   let now = last;
   if (last.on !== on) {
     now = { on, drawn: make() };
@@ -45,6 +48,8 @@ interface ScreenProps {
   /** A line of its own under the bar. */
   under?: ReactNode;
   onOptions?: () => void;
+  /** The card shown first. */
+  from?: number;
   onAt?: (i: number) => void;
   /** Laid over the cards. */
   sheet?: ReactNode;
@@ -53,7 +58,7 @@ interface ScreenProps {
 }
 
 /** The whole-screen frame around a round's cards: the way out, how far along it is, and its options. */
-export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, onAt, sheet, className = '', children }: ScreenProps) {
+export function RoundScreen({ label, stage, ground, total, done, leave, status, under, onOptions, from, onAt, sheet, className = '', children }: ScreenProps) {
   useWholeScreen();
   const place = { ariaLabel: label, valueText: `${done} of ${total}` };
   const header = (
@@ -71,7 +76,7 @@ export function RoundScreen({ label, stage, ground, total, done, leave, status, 
   );
   return (
     <div ref={stage.box} className={`feed round ${className}`}>
-      <EdSwipeFeed ref={stage.feed} label={label} onIndexChange={onAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys inert={Boolean(sheet)}>
+      <EdSwipeFeed ref={stage.feed} label={label} defaultIndex={from} onIndexChange={onAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys inert={Boolean(sheet)}>
         {children}
       </EdSwipeFeed>
       {sheet}
@@ -92,8 +97,23 @@ export interface Result {
   turns: Turn[];
   right: number;
   total: number;
+  /** Lessons that earned their seal during the round. */
+  sealed: Topic[];
   leave: () => void;
 }
+
+/** A round under way. */
+interface Play {
+  cards: Card[];
+  /** Rounds started before it on this page. */
+  nth: number;
+  turns: Turn[];
+  /** The card in view. */
+  at: number;
+  /** Lessons that had their seal when it started. */
+  had: Topic[];
+}
+const newPlay = (cards: Card[], nth = 0): Play => ({ cards, nth, turns: [], at: 0, had: sealedIn(currentProgress()) });
 
 interface RoundProps {
   label: string;
@@ -125,15 +145,11 @@ interface RoundProps {
 /** Any quiz, game, review or challenge: cards one to a screen, then a card that says how it went. */
 export default function Round({ label, parent, cards, intro, skippable = false, named, practice = false, seconds = 0, over = () => false, status, options, empty, onDone, end }: RoundProps) {
   const leave = useLeave(parent);
-  const [drawn, setDrawn] = useState({ cards, nth: 0 });
-  const [turns, setTurns] = useState<Turn[]>([]);
-  const [at, setAt] = useState(0);
+  const [last, setPlay] = useKept('play', () => newPlay(cards));
+  const play = last.cards === cards ? last : newPlay(cards, last.nth + 1);
+  if (play !== last) setPlay(play);
+  const { nth, turns, at } = play;
   const [sheet, setSheet] = useState<'options' | CardOf<'objection'> | null>(null);
-  if (drawn.cards !== cards) {
-    setDrawn({ cards, nth: drawn.nth + 1 });
-    setTurns([]);
-    setAt(0);
-  }
   const live = useRef(turns);
   live.current = turns;
   const clock = useRef(0);
@@ -150,13 +166,19 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
   const go = (i: number) => stage.feed.current?.goTo(i);
 
   // A new round opens at its first card. Behind the options sheet the keyboard stays where it is.
-  const last = useRef(cards);
+  const showing = useRef(cards);
   useLayoutEffect(() => {
-    if (last.current !== cards) stage.feed.current?.goTo(0, { instant: true, focus: sheet === null });
-    last.current = cards;
+    if (showing.current !== cards) stage.feed.current?.goTo(0, { instant: true, focus: sheet === null });
+    showing.current = cards;
   }, [cards]);
 
-  const result = (ts: Turn[]): Result => ({ turns: ts, right: ts.filter((t) => t.right).length, total: cards.length, leave });
+  // From a card just dealt with to the next one still to do, over any answered before it. From one looked back at, to the one after it.
+  const onward = (i: number) => nextOpen(shown.map((c) => answers.has(c.key)), i);
+  const after = (c: Card, i: number) => (turns.at(-1)?.card.key === c.key ? onward(i) : i + 1);
+
+  const result = (ts: Turn[]): Result => ({
+    turns: ts, right: ts.filter((t) => t.right).length, total: cards.length, sealed: sealedIn(currentProgress()).filter((t) => !play.had.includes(t)), leave,
+  });
   const answer = (c: Card, a: Answer) => {
     if (live.current.some((t) => t.card.key === c.key)) return;
     const right = wasRight(c, a);
@@ -164,7 +186,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     record(c, a);
     const next = [...live.current, { card: c, answer: a, right, left: seconds ? clock.current : 0 }];
     live.current = next;
-    setTurns(next);
+    setPlay((p) => ({ ...p, turns: next }));
     if (isOver(next)) onDone?.(result(next));
   };
   const timeOut = (c: Card) => {
@@ -202,7 +224,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
   };
   return (
     <RoundScreen
-      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} onAt={setAt}
+      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} from={at} onAt={(i) => setPlay((p) => ({ ...p, at: i }))}
       status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={overlay()}
       under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => timeOut(open)} />}
     >
@@ -215,8 +237,8 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       )}
       {shown.map((c, i) => (
         <CardView
-          key={`${drawn.nth} ${c.key}`} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
-          onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + i + 1)} onSkip={skippable ? () => go(lead + i + 1) : undefined}
+          key={`${nth} ${c.key}`} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
+          onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + after(c, i))} onSkip={skippable ? () => go(lead + onward(i)) : undefined}
         />
       ))}
       {(finished || skippable) && <Last key="end">{ending()}</Last>}

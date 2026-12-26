@@ -21,6 +21,7 @@ export default function AwardMoment() {
   const last = useRef(path);
 
   useEffect(() => {
+    if (document.hidden) return; // earned in another tab, which shows it
     const now = currentProgress();
     const won = newAwards(now);
     // Progress made before there were awards earns its own without a word: a dozen at once would mean nothing.

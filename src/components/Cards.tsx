@@ -8,13 +8,14 @@ import { isReturn, placed, suggestFromPoints, wasRight, type Answer, type Card, 
 import { snippet } from '../lib/games';
 import { showField } from '../lib/keyboard';
 import { loadPassages, type Passage } from '../lib/passages';
-import { CONFIDENCE, currentProgress, daysUntilReview, useProgress, type Confidence } from '../lib/progress';
+import { CONFIDENCE, currentProgress, daysTo, daysUntilReview, inDays, useProgress, type Confidence } from '../lib/progress';
 import { KIND_LABEL, parseRef } from '../lib/references';
 import { compareRecall, firstLetters, suggestFromRecall, verseText, type RecallMode } from '../lib/verses';
 import ArgumentDiagram from './ArgumentDiagram';
 import Emblem from './Emblem';
 import ListenButton from './ListenButton';
 import RefText from './RefText';
+import Seal from './Seal';
 
 export interface CardProps<C extends Card = Card> {
   card: C;
@@ -81,17 +82,20 @@ const Foot = ({ answer, onNext, onSkip }: Pick<CardProps, 'answer' | 'onNext' | 
 /** In an exam: the button that confirms an answer, which cannot then be changed. */
 const Confirm = (props: EdButtonProps) => <CardButton {...props}>Answer</CardButton>;
 
-const inDays = (n: number) => (n <= 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
 const SHORT: Record<Confidence, string> = { again: 'Again', shaky: 'Shaky', solid: 'Solid', teach: 'Teach it' };
 
-/** The foot of a card the learner rates: show the answer, rate it, move on. In practice each rating says when the card will come back. */
+/**
+ * The foot of a card the learner rates: show the answer, rate it, move on. In practice each rating says when the card will
+ * come back. A comeback never does on its own, only with its objection, so it is given no date.
+ */
 function Rate({ card, answer, shown, ask = 'How did yours compare?', full, suggested, onAnswer, onNext, children }: Pick<CardProps<CardOf<'objection' | 'recite'>>, 'card' | 'answer' | 'onAnswer' | 'onNext'> & {
   shown: boolean; ask?: string; full: boolean; suggested?: Confidence; children: ReactNode;
 }) {
   const review = useProgress().review[card.id];
+  const dated = full && !('after' in card);
   if (answer !== undefined) {
     const level = CONFIDENCE.find((r) => r.id === answer)?.label;
-    const back = full && review ? ` Back ${inDays(Math.round((review.due - Date.now()) / 864e5))}.` : answer === 'again' && !isReturn(card) ? ' It will come back.' : '';
+    const back = dated && review ? ` Back ${inDays(daysTo(review.due))}.` : !full && answer === 'again' && !isReturn(card) ? ' It will come back.' : '';
     return <><p className="fask" data-ed-glide="text" role="status">You said: {level}.{back}</p><Next onNext={onNext} /></>;
   }
   if (!shown) return children;
@@ -100,10 +104,9 @@ function Rate({ card, answer, shown, ask = 'How did yours compare?', full, sugge
       <Ask>{ask}</Ask>
       <div className={`frate${full ? ' full' : ''}`} data-ed-glide="items">
         {CONFIDENCE.filter((r) => full || r.id !== 'teach').map(({ id, label }) => {
-          const when = full && inDays(daysUntilReview(review, id));
           return (
             <CardButton key={id} className={`fbtn${id === suggested ? ' suggested' : ''}`} onClick={() => onAnswer(id)}>
-              {when ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{when}</small></span> : label}
+              {dated ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{inDays(daysUntilReview(review, id))}</small></span> : full ? SHORT[id] : label}
             </CardButton>
           );
         })}
@@ -168,7 +171,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
   );
   return (
     <Shell {...props} actions={foot}>
-      {card.after && !shown && <p className="freply">You answered “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
+      {card.after && !shown && <p className="freply">They said “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
       <p data-ed-glide="resize" className={`fbubble${shown || typing ? ' small' : card.says.length > 90 ? ' long' : ''}`}><span>{card.says}</span></p>
       {typing && !shown && <Draft label="Your reply" value={draft} onChange={setDraft} />}
       {shown && (
@@ -227,7 +230,8 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
   const shown = peeked || answer !== undefined;
   const check = shown && draft.trim() ? compareRecall(draft, text) : null;
   const verse = useRevealed<HTMLParagraphElement>(peeked);
-  const foot = (
+  // Without its words there is nothing to practice or to rate.
+  const foot = passage === null && answer === undefined ? <Skip onSkip={onSkip} /> : (
     <Rate {...props} shown={shown} full={practice} suggested={check ? suggestFromRecall(check.correct, check.total) : undefined} ask={check ? `${check.correct} of ${check.total} words. How was it?` : undefined}>
       {help === 'read' ? (
         <>
@@ -252,6 +256,7 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
   return (
     <Shell {...props} actions={foot}>
       <h2>{card.ref}</h2>
+      {passage === null && <NoText />}
       {shown || help === 'read'
         ? <p key="verse" ref={verse} tabIndex={-1} className={`fverse${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
         : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
@@ -300,17 +305,18 @@ function ReadCard(props: CardProps<CardOf<'read'>>) {
   );
 }
 
-/** The bundled passage under this reference, or undefined until it has loaded. */
-function usePassage(ref: string | undefined): Passage | undefined {
-  const [passage, setPassage] = useState<Passage>();
+/** The bundled passage under this reference: undefined until it has loaded, and null if it cannot be. */
+function usePassage(ref: string | undefined): Passage | null | undefined {
+  const [passage, setPassage] = useState<Passage | null>();
   useEffect(() => {
     if (!ref) return;
     let live = true;
-    void loadPassages().then((all) => live && setPassage(all[ref])).catch(() => undefined);
+    loadPassages().then((all) => live && setPassage(all[ref] ?? null)).catch(() => live && setPassage(null));
     return () => { live = false; };
   }, [ref]);
   return passage;
 }
+const NoText = () => <p className="fnote">The words of this passage could not be loaded. Try again when you are online.</p>;
 
 /** Scripture on a card of its own: one verse, or words the lesson quotes. Its source is always named. */
 function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
@@ -322,7 +328,7 @@ function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
   return (
     <Shell {...props} actions={<ReadFoot {...props} card={card} />}>
       {kind && <p className="ffrom">{kind === 'bible' || kind === 'quran' ? `The ${KIND_LABEL[kind]}` : KIND_LABEL[kind]}</p>}
-      <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>
+      {passage === null ? <NoText /> : <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>}
       <p className="fcite"><RefText text={cite} />{passage && <span>{passage.src.replace(/^Quran · /, '')}</span>}</p>
     </Shell>
   );
@@ -621,16 +627,19 @@ export interface EndCardProps {
   line?: ReactNode;
   tally?: [value: ReactNode, what: string][];
   actions: ReactNode;
+  /** Lessons that earned their seal in the round, which is shown over the title. */
+  sealed?: Topic[];
   children?: ReactNode;
 }
 
 /** The card a round ends on: how it went, then what to do next. */
-export function EndCard({ art, title, line, tally, actions, children }: EndCardProps) {
+export function EndCard({ art, title, line, tally, actions, sealed = [], children }: EndCardProps) {
   return (
     <EdSwipeCard tone={toneOf('finish')} className="fcard on-finish" label="End of the round" actions={actions}>
-      {art}
+      {sealed.length > 0 ? <Seal size={88} /> : art}
       <h2>{title}</h2>
       {line && <p className="flead">{line}</p>}
+      {sealed.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Seal earned: {sealed.map((t) => t.title).join(', ')}</p>}
       {tally && <div className="ftally">{tally.map(([value, what]) => <div key={what}><b>{value}</b><span>{what}</span></div>)}</div>}
       {children}
     </EdSwipeCard>

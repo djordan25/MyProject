@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
 import { loadPassages, type Passage } from '../lib/passages';
 import { parseRef } from '../lib/references';
 import { EdIcon } from 'editorial-ui';
@@ -38,6 +39,9 @@ export function PassageProvider({ children }: { children: ReactNode }) {
     const cur = current.current;
     setOpen(cur?.ref === ref && cur.anchor === anchor ? null : { id: Date.now(), ref, anchor });
   }, []);
+  // The browser's back button leaves the page the passage was opened from.
+  const place = useLocation();
+  useEffect(() => setOpen(null), [place]);
   const close = useCallback(() => {
     current.current?.anchor.focus({ preventScroll: true });
     setOpen(null);
@@ -88,8 +92,9 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     const onDown = (e: PointerEvent) => {
-      const t = e.target as Node;
-      if (!box.current?.contains(t) && !anchor.contains(t)) onClose();
+      const t = e.target as Element;
+      // The backdrop closes on the click instead. Gone any sooner, that would land on whatever is under it.
+      if (!box.current?.contains(t) && !anchor.contains(t) && !t.closest('.passage-backdrop')) onClose();
     };
     window.addEventListener('keydown', onKey);
     window.addEventListener('pointerdown', onDown);
@@ -106,7 +111,7 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
 
   return (
     <>
-      <div className="passage-backdrop" aria-hidden />
+      <div className="passage-backdrop" onClick={onClose} aria-hidden />
       <div
         ref={box}
         className={`passage ${parsed?.kind ?? ''}`}

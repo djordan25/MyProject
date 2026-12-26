@@ -46,7 +46,7 @@ export default function PracticeRound() {
   const of = (s: (typeof SHOW)[number]) => pool.filter((d) => s.has(p, d.objection.id));
   const [{ deck, cards }, again] = useDraw(() => {
     if (format === 'listen') return { deck: shuffle(of(show)), cards: [] };
-    const drawn = drawObjections(of(show), COUNT[format], p);
+    const drawn = drawObjections(of(show), ids ? pool.length : COUNT[format], p); // the chosen few are all asked
     return { deck: drawn, cards: drillCards(drawn, format === 'sparring') };
   }, `${params} ${format}`);
 
@@ -71,11 +71,11 @@ export default function PracticeRound() {
     <Round
       label={label} parent={parent} cards={cards} named={!topic} practice skippable options={options}
       empty={{ title: show.none, line: 'Objections come back for review based on how confident you said you were.' }}
-      end={({ right, total, leave }) => (
+      end={({ right, total, sealed, leave }) => (
         <EndCard
           title="Round complete" line="Each one comes back based on how sure of it you were."
           tally={[[`${right}/${total}`, 'solid'], [toDo, topic ? 'still new in this lesson' : 'still new to you'], [of(SHOW[2]).length, 'due for review']]}
-          actions={<EndActions next={quiz} again={again} leave={leave} />}
+          actions={<EndActions next={quiz} again={again} leave={leave} />} sealed={sealed}
         />
       )}
     />

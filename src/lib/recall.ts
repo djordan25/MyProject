@@ -28,15 +28,28 @@ function blankable(line: string): [number, number][] {
   return out;
 }
 
+/** The stems of a text's words, by which "hallucinate" and "hallucination" are the same. */
+const stems = (text: string): string[] => (text.toLowerCase().match(/[\p{L}’'-]+/gu) ?? []).map((w) => w.slice(0, 5));
+
+/** Those of a line's words worth blanking that nothing else on the card tells: neither its heading, its lesson's title nor the rest of the line. */
+export function untold(line: string, ...shown: string[]): [number, number][] {
+  const told = new Set(stems(shown.join(' ')));
+  const own = stems(line);
+  return blankable(line).filter(([a, b]) => {
+    const [stem] = stems(line.slice(a, b));
+    return !told.has(stem) && own.filter((s) => s === stem).length === 1;
+  });
+}
+
 /** Book and chapter of a citation, so that a wrong option is never the same chapter as the right one. */
 const chapterOf = (ref: string) => ref.replace(/:.*$/, '').trim();
 
-/** Every recall item a topic offers. The key-line word is chosen at random among the longest few. */
+/** Every recall item a topic offers. The key-line word is chosen at random among the longest few that the card does not give away. */
 export function recallItems(topic: Topic): RecallItem[] {
   const items: RecallItem[] = [];
   topic.lesson.forEach((s, i) => {
     if (s.keyLine) {
-      const spots = blankable(s.keyLine).sort((a, b) => b[1] - b[0] - (a[1] - a[0])).slice(0, 3);
+      const spots = untold(s.keyLine, s.heading, topic.title).sort((a, b) => b[1] - b[0] - (a[1] - a[0])).slice(0, 3);
       if (spots.length) {
         const [start, end] = spots[Math.floor(Math.random() * spots.length)];
         items.push({
