@@ -67,7 +67,7 @@
     await shot('4-award');
     award?.click();
     document.querySelectorAll('.fcard')[0].querySelector('[data-next]').click();
-    const feed = document.querySelector('.feed-cards');
+    const feed = document.querySelector('[role=feed]');
     check('Next moves to the second card', await until(() => Math.abs(feed.scrollTop - feed.children[1].offsetTop) < 2, 10), `${feed.scrollTop} of ${feed.children[1].offsetTop}`);
     await shot('4-second-card', 15000);
 
