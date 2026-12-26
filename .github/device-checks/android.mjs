@@ -33,20 +33,45 @@ function bounds(what) {
 }
 const tap = ([x1, y1, x2, y2]) => shell(`input tap ${(x1 + x2) >> 1} ${(y1 + y2) >> 1}`);
 
-/** Runs code inside the app's web view, through the debugging port that debug builds open. */
-async function run(code) {
+/** Opens a line to the app's web view, through the debugging port that debug builds open. */
+async function connect() {
   const pid = shell(`pidof ${ID}`).trim();
   adb('forward', 'tcp:9222', `localabstract:webview_devtools_remote_${pid}`);
   const [page] = await (await fetch('http://127.0.0.1:9222/json')).json();
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise((resolve, reject) => { ws.onopen = resolve; ws.onerror = reject; });
-  const reply = await new Promise((resolve) => {
-    ws.onmessage = (m) => resolve(JSON.parse(m.data));
-    ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: `(async()=>{${code}})()`, awaitPromise: true, returnByValue: true } }));
+  let sent = 0;
+  const ask = (method, params) => new Promise((resolve) => {
+    const id = ++sent;
+    ws.addEventListener('message', (m) => {
+      const reply = JSON.parse(m.data);
+      if (reply.id === id) resolve(reply.result);
+    });
+    ws.send(JSON.stringify({ id, method, params }));
   });
-  ws.close();
-  if (reply.result?.exceptionDetails) throw new Error(JSON.stringify(reply.result.exceptionDetails));
-  return reply.result?.result?.value;
+  return { ask, close: () => ws.close() };
+}
+/** Runs code inside the web view. */
+async function run(code) {
+  const view = await connect();
+  const reply = await view.ask('Runtime.evaluate', { expression: `(async()=>{${code}})()`, awaitPromise: true, returnByValue: true });
+  view.close();
+  if (reply?.exceptionDetails) throw new Error(JSON.stringify(reply.exceptionDetails));
+  return reply?.result?.value;
+}
+/** Two quick taps on one spot of the page, as a finger makes them. A slow phone is not waited for in between, or they would not be quick. */
+async function doubleTap(x, y) {
+  const view = await connect();
+  const touch = (type, touchPoints) => view.ask('Input.dispatchTouchEvent', { type, touchPoints });
+  let done;
+  for (let i = 0; i < 2; i++) {
+    void touch('touchStart', [{ x, y }]);
+    await sleep(40);
+    done = touch('touchEnd', []);
+    await sleep(80);
+  }
+  await done;
+  view.close();
 }
 const open = async () => {
   shell(`am start -W -n ${ID}/.MainActivity`);
@@ -100,6 +125,12 @@ const room = await run(`
   return { above: close.top - parseFloat(paddingTop), below: innerHeight - parseFloat(paddingBottom) - next.bottom };`);
 check('its buttons are clear of the phone’s bars', room.above >= 0 && room.below >= 0, JSON.stringify(room));
 shot('2-round');
+// Two quick taps on Next: the first moves on, and the second must not press whatever has come under the finger.
+const next = await run('const r = document.querySelector(".fcard [data-next]").getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]');
+await doubleTap(...next);
+await sleep(2000);
+const after = await run('const f = document.querySelector("[role=feed]"); return { cards: f.querySelectorAll(".fcard").length, answered: f.querySelectorAll("[data-next]").length, off: Math.round(f.scrollTop - f.children[1].offsetTop) }');
+check('a double tap on Next only moves on', after.cards === 2 && after.answered === 1 && Math.abs(after.off) < 2, JSON.stringify(after));
 await run('document.querySelector("[aria-label=Options]").click()');
 await sleep(1500);
 shot('2-round-options');
