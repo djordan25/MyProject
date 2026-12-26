@@ -1,6 +1,6 @@
 /** What the phone app does that a website cannot. Reached only through lib/native, so the website never loads it. */
 import { App as Phone } from '@capacitor/app';
-import { Capacitor, registerPlugin, SystemBars, SystemBarsStyle } from '@capacitor/core';
+import { Capacitor, registerPlugin, SystemBars, SystemBarsStyle, SystemBarType } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
 import { LocalNotifications } from '@capacitor/local-notifications';
@@ -21,9 +21,10 @@ const quiet = () => undefined;
 /** Android only (BarColorPlugin.java). */
 const BarColor = registerPlugin<{ set(o: { color: string }): Promise<void> }>('BarColor');
 
-export async function setBars(theme: 'light' | 'dark'): Promise<void> {
+export async function setBars(theme: 'light' | 'dark', darkTop: boolean): Promise<void> {
   const dark = theme === 'dark';
-  await SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(quiet);
+  await SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar: SystemBarType.NavigationBar }).catch(quiet);
+  await SystemBars.setStyle({ style: darkTop ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar: SystemBarType.StatusBar }).catch(quiet);
   if (Capacitor.getPlatform() === 'android') await BarColor.set({ color: dark ? '#0e1216' : '#ffffff' }).catch(quiet);
 }
 
@@ -130,7 +131,8 @@ export const askToRemind = async (): Promise<boolean> => (await LocalNotificatio
 /* ---------- Start-up ---------- */
 
 function onBack({ canGoBack }: { canGoBack: boolean }): void {
-  const popup = document.querySelector<HTMLButtonElement>('.passage-close');
+  // Whatever lies on top closes first.
+  const popup = ['.award-close', '.passage-close', '.sheet-close'].map((c) => document.querySelector<HTMLButtonElement>(c)).find(Boolean);
   if (popup) popup.click();
   else if (['', '#/', '#'].includes(location.hash)) void Phone.minimizeApp();
   else if (canGoBack) history.back();

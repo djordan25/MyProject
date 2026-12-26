@@ -17,11 +17,12 @@ interface Game {
   best?: string;
 }
 
-/** The games: quick ways to rehearse what the lessons teach, each paying points for right answers. */
+/** Everything to practice beyond the feed: objections, games, quizzes and memory verses. */
 export default function Play() {
   const p = useProgress();
   const volleyBest = Math.max(0, ...Object.entries(p.games).filter(([k]) => k.startsWith('volley:')).map(([, v]) => v));
   const games: Game[] = [
+    { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', summary: 'Any track, as a conversation, as cards or hands-free. Filter to what is new, due or weak.' },
     { to: '/play/volley', icon: 'Swords', title: 'Volley', summary: 'A conversation at speed. They object, you pick the reply, they come back. Each right answer builds your combo.', best: volleyBest ? `Best ${volleyBest}` : undefined },
     { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', summary: 'Judge the argument: use it, overstated, or leave alone. Learn which claims will not stand up.', best: p.games.sort !== undefined ? `Best ${p.games.sort}/8` : undefined },
     { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', summary: 'Put the sources and events in order, from Merneptah’s monument to the Dome of the Rock.', best: p.games.timeline !== undefined ? `Best ${p.games.timeline}/${HAND}` : undefined },
@@ -41,8 +42,8 @@ export default function Play() {
 
   return (
     <>
-      <h1>Games</h1>
-      <p className="muted">Short rounds that rehearse what you have learned. Points are for right answers, never for tapping through.</p>
+      <h1>Practice</h1>
+      <p className="muted">More of one thing at a time, for when today’s cards are done. Points are for right answers, never for tapping through.</p>
       <PlayerStrip />
       {bosses.length + exams.length > 0 && (
         <>
@@ -53,7 +54,7 @@ export default function Play() {
           </div>
         </>
       )}
-      <div className="section-head"><h2>Play</h2></div>
+      <div className="section-head"><h2>Rounds and games</h2></div>
       <div className="list">
         {games.map((g) => (
           <Link key={g.to} to={g.to} className="list-row">

@@ -33,7 +33,7 @@ export default function MixedQuiz() {
 
   return (
     <>
-      <Link to={track ? `/track/${track.id}` : '/'} className="back">← {track ? track.title : 'Home'}</Link>
+      <Link to={track ? `/track/${track.id}` : '/play'} className="back">← {track ? track.title : 'Practice'}</Link>
       <h1>Mixed quiz</h1>
       <p className="muted">
         Random questions from the topics you have opened in {track ? `${parent ? `${parent.title}: ` : ''}${track.title}` : 'all tracks'}, drawn from a bank of {bank.length}. Questions you missed come back first, and ones you got right return after a few days, then weeks.

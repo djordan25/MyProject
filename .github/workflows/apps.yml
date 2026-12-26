@@ -28,11 +28,13 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false } # the saved login would be sent in place of the design kit's key
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21, cache: gradle }
-      - run: npm ci
+      - uses: ./.github/actions/install
+        with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
       - run: npm run build:app
       # The store version is signed here with a throwaway key, only so that it can be tried. It is not kept: Google Play
       # ties an app to the key of its first upload, which must be the owner's own.
@@ -72,9 +74,11 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false } # the saved login would be sent in place of the design kit's key
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
-      - run: npm ci
+      - uses: ./.github/actions/install
+        with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
       - run: npm run build:app
       - name: Build for the simulator
         run: |

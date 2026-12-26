@@ -27,7 +27,7 @@ export default function TrackPage() {
   const rank = trackRank(p, track);
   return (
     <>
-      <Link to={parent ? `/track/${parent.id}` : '/'} className="back">← {parent ? parent.title : 'All tracks'}</Link>
+      <Link to={parent ? `/track/${parent.id}` : '/path'} className="back">← {parent ? parent.title : 'All tracks'}</Link>
       {parent && <div className="eyebrow">{parent.title} · sub-track</div>}
       <h1 className="track-title"><TopicIcon glyph={track.icon} size="lg" /> {track.title}</h1>
       <p className="muted seal-line">

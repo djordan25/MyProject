@@ -13,12 +13,23 @@ export function loadTheme(): Theme {
 
 let current: Theme = 'auto';
 
+/** A page that runs its own color up behind the status bar: the color, and whether light text is needed on it. */
+export type Tone = { color: string; dark: boolean };
+let tone: (() => Tone | null) | null = null;
+
+/** Lets a page color the top of the screen while it is open. It is asked again whenever the theme changes. */
+export function setTone(ask: (() => Tone | null) | null): void {
+  tone = ask;
+  paint();
+}
+
 /** EditorialUI switches on data-theme, so 'auto' resolves the device setting to light or dark and follows changes. */
 function paint() {
   const resolved = current === 'auto' ? (dark() ? 'dark' : 'light') : current;
   document.documentElement.dataset.theme = resolved;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0e1216' : '#f8fafd');
-  setBars(resolved);
+  const own = tone?.();
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', own?.color ?? (resolved === 'dark' ? '#0e1216' : '#f8fafd'));
+  setBars(resolved, own?.dark ?? resolved === 'dark');
 }
 
 if (typeof window !== 'undefined' && window.matchMedia) {

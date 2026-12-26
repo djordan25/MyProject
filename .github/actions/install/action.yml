@@ -1,0 +1,25 @@
+name: Install packages
+description: Runs npm ci, with a read-only key for the private design kit (EditorialUi)
+inputs:
+  kit-token:
+    description: A GitHub token that can read djordan25/EditorialUi, from the EDITORIAL_UI_TOKEN secret
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        KIT_TOKEN: ${{ inputs.kit-token }}
+      run: |
+        if [ -z "$KIT_TOKEN" ]; then
+          echo '::error::The EDITORIAL_UI_TOKEN secret is missing, so the private design kit cannot be downloaded. See the README.'
+          exit 1
+        fi
+        # Only the design kit's address is given the key, and only while packages install.
+        export GIT_CONFIG_GLOBAL="$RUNNER_TEMP/kit.gitconfig"
+        trap 'rm -f "$GIT_CONFIG_GLOBAL"' EXIT
+        kit="url.https://x-access-token:$KIT_TOKEN@github.com/djordan25/EditorialUi.insteadOf"
+        for from in ssh://git@github.com/ git@github.com: https://github.com/; do
+          git config --global --add "$kit" "${from}djordan25/EditorialUi"
+        done
+        npm ci

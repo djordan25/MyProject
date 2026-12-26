@@ -1,17 +1,14 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import Drill from './Drill';
 import Quiz from './Quiz';
 import Recall from './Recall';
 import ReminderCard from './ReminderCard';
-import VerseDrill from './VerseDrill';
 import { EdProgressSegmented, EdStat, EdStatGrid } from 'editorial-ui';
 import Seal from './Seal';
 import { useDrillFormat } from '../lib/drillFormat';
 import { daysPracticed, progress, useProgress, XP } from '../lib/progress';
 import type { Session } from '../lib/session';
-
-const LABEL = { review: 'Review', new: 'New objection', refresh: 'Refresher' };
 
 interface Props {
   /** Fixed by the caller when the round starts: rating cards must not reshuffle it. */
@@ -24,7 +21,7 @@ interface Props {
   actions: ReactNode;
 }
 
-/** Runs a session step by step: objections, a verse, recall, the quiz, then a summary. */
+/** Runs a round of reviews step by step: objections, recall, the quiz, then a summary. */
 export default function SessionRun({ session, back, eyebrow, title, note, actions }: Props) {
   const p = useProgress();
   const [format] = useDrillFormat();
@@ -33,21 +30,12 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
   const [recalled, setRecalled] = useState<number | null>(null);
   const [quizScore, setQuizScore] = useState<number | null>(null);
 
-  const { drills, quiz, recall, verse } = session;
-  const total = drills.length + (verse ? 1 : 0) + (recall.length ? 1 : 0) + (quiz.length ? 1 : 0);
+  const { drills, quiz, recall } = session;
+  const total = drills.length + (recall.length ? 1 : 0) + (quiz.length ? 1 : 0);
   const inDrills = step < drills.length;
-  const inVerse = Boolean(verse) && step === drills.length;
-  const inRecall = recall.length > 0 && step === drills.length + (verse ? 1 : 0);
-  const inQuiz = quiz.length > 0 && step === drills.length + (verse ? 1 : 0) + (recall.length ? 1 : 0);
+  const inRecall = recall.length > 0 && step === drills.length;
+  const inQuiz = quiz.length > 0 && step === drills.length + (recall.length ? 1 : 0);
   const done = step >= total;
-
-  // Once this round's reviews are answered (they come first), home stops asking for a warm-up today,
-  // however many are still due and whether or not the rest of the round is finished.
-  const reviewCount = drills.filter((d) => d.kind === 'review').length;
-  const warmedUp = done || (reviewCount > 0 && step >= reviewCount);
-  useEffect(() => {
-    if (warmedUp) progress.finishWarmUp();
-  }, [warmedUp]);
 
   if (done) {
     return (
@@ -58,7 +46,7 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
         <h1>{title}</h1>
         <div className="done-stats">
           <EdStatGrid columns={3}>
-            <EdStat label="Practiced" value={drills.length + (verse ? 1 : 0) + recall.length + quiz.length} />
+            <EdStat label="Practiced" value={drills.length + recall.length + quiz.length} />
             <EdStat label="Now solid" value={solid} tone={solid ? 'success' : 'neutral'} />
             <EdStat label="Days this week" value={`${daysPracticed(p)}/7`} />
           </EdStatGrid>
@@ -88,14 +76,13 @@ export default function SessionRun({ session, back, eyebrow, title, note, action
           key={current.objection.id}
           format={format}
           objection={current.objection}
-          context={`${LABEL[current.kind]} · ${current.topic.title}`}
+          context={`Review · ${current.topic.title}`}
           onRated={(level) => {
             if (level === 'solid' || level === 'teach') setSolid((n) => n + 1);
             setStep(step + 1);
           }}
         />
       )}
-      {inVerse && verse && <VerseDrill refName={verse} onRated={() => setStep(step + 1)} />}
       {inRecall && (
         <Recall
           fixed={recall}

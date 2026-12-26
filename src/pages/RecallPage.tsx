@@ -9,7 +9,7 @@ export default function RecallPage() {
   const open = openTopics(p);
   return (
     <>
-      <Link to="/play" className="back">← Play</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <h1>From memory</h1>
       <p className="muted">
         Fill the gap in a key line, put an argument’s steps in order, or name the passage the lesson cites, from the {open.length} topics you have opened. What is due for review comes first.

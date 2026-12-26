@@ -21,7 +21,7 @@ export default function DueCard() {
         <p className="muted">Nothing is due right now. What you practice comes back here when it is time to review it, and anything you miss comes back at once.</p>
       ) : (
         <>
-          <p className="muted">Things you have practiced that are ready for review. Today’s practice brings back a few each day; start a round here to clear more.</p>
+          <p className="muted">Things you have practiced that are ready for review. Today’s cards bring back a few each day; start a round here to clear more.</p>
           <div className="list">
             {rows.map(({ track, due }) => (
               <Link key={track.id} to={`/due/${track.id}`} className="list-row">

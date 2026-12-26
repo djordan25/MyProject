@@ -73,8 +73,9 @@ export default function Practice() {
 
   return (
     <>
+      <Link to="/play" className="back">← Practice</Link>
       <div className="page-head">
-        <h1>Practice</h1>
+        <h1>Answer objections</h1>
         <EdButton asChild variant="secondary">
           <Link to="/verses"><EdIcon name="Bookmark" size="sm" /> Memory verses{dueVerses ? ` · ${dueVerses} due` : ''}</Link>
         </EdButton>

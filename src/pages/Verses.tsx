@@ -62,11 +62,11 @@ export default function Verses() {
 
   return (
     <>
-      <Link to="/practice" className="back">← Practice</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <h1>Memory verses</h1>
       <p className="muted">
         An answer lands better when you can quote the verse. Save passages here, then recall them with less and less help.
-        They come back for review the same way objections do, and one due verse joins Today’s practice.
+        They come back for review the same way objections do, and one due verse joins today’s cards.
       </p>
 
       {saved.length === 0 ? (

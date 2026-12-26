@@ -26,12 +26,24 @@ brew trust --formula wix/brew/applesimutils # only this one tool, on a throwaway
 brew install wix/brew/applesimutils
 applesimutils --byId "$UDID" --bundle $ID --setPermissions notifications=YES
 
-# That restarts the simulator's home screen, and nothing can be opened until it is back.
-for _ in 1 2 3 4 5 6; do
+# That restarts the simulator's home screen, and nothing can be opened until it is back. Sometimes the simulator never
+# recovers and stays black with nothing in the app's log, so it is then restarted.
+for try in 1 2 3; do
   sleep 20
   xcrun simctl launch --console-pty "$UDID" $ID > $LOG 2>&1 &
-  sleep 20
-  grep -aq 'An error was encountered' $LOG || break
+  LAUNCH=$!
+  for _ in $(seq 1 45); do
+    grep -aq 'CHECK' $LOG && break 2
+    grep -aq 'An error was encountered' $LOG && break
+    sleep 4
+  done
+  [ "$try" = 3 ] && break
+  echo "The app gave no sign of opening on try $try"
+  cp $LOG "screens/console-try-$try.txt"
+  kill $LAUNCH 2>/dev/null || true
+  xcrun simctl shutdown "$UDID" || true
+  xcrun simctl boot "$UDID"
+  xcrun simctl bootstatus "$UDID" -b | tail -1
 done
 taken=''
 for _ in $(seq 1 300); do

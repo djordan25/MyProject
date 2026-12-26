@@ -45,7 +45,7 @@ export default function BuildGame() {
 
   const head = (
     <>
-      <Link to="/play" className="back">← Games</Link>
+      <Link to="/play" className="back">← Practice</Link>
       <div className="game-head">
         <h1>Build the argument</h1>
         <span className="game-score mono" aria-label={`${right} right`}>{right}/{questions.length}</span>

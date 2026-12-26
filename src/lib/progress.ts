@@ -50,8 +50,14 @@ export interface Progress {
   quizLog: Record<string, number>;
   /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, then 30 days. */
   quizDue: Record<string, ReviewState>;
-  /** The local date (YYYY-MM-DD) on which the daily warm-up was last finished. */
-  warmUp?: string;
+  /** Lesson ideas met in the daily feed, keyed topicId:section. */
+  ideas: Record<string, boolean>;
+  /** Rounds of the daily feed finished with every card answered. */
+  rounds: number;
+  /** Times something missed before was then answered right. */
+  recovered: number;
+  /** Awards earned, with the local date of each. Missing until the first check, so that a record from before awards existed earns its own quietly. */
+  awards?: Record<string, string>;
 }
 
 export interface Conversation {
@@ -187,11 +193,6 @@ export interface GainEvent {
 }
 let gainEvent: GainEvent | null = null;
 
-/** Whether the daily warm-up has been finished today. */
-export function warmedUpToday(p: Progress, now = Date.now()): boolean {
-  return p.warmUp === localDate(now);
-}
-
 /**
  * The quiz record after one answer. A miss is due again at once and restarts the run. A right answer moves the
  * question to its next step (1, 3, 7, 14, 30 days) only when it was due or new, so repeating it early does not rush it.
@@ -220,7 +221,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {},
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, ideas: {}, rounds: 0, recovered: 0,
 };
 
 function load(): Progress {
@@ -270,6 +271,7 @@ export const progress = {
           drills: { ...state.drills, [objectionId]: ratingOf(level) },
           confidence: { ...state.confidence, [objectionId]: level },
           review: { ...state.review, [objectionId]: nextReview(state.review[objectionId], level, now) },
+          recovered: state.recovered + (state.confidence[objectionId] === 'again' && ratingOf(level) === 'got' ? 1 : 0),
         },
         XP.drill + (onTime ? XP.onTime : 0),
         now,
@@ -278,12 +280,18 @@ export const progress = {
   },
   /** Records one quiz answer, so that a missed question comes back in later quizzes until it is answered right. */
   recordAnswer: (questionId: string, right: boolean, now = Date.now()) => {
-    set({ ...state, ...answerRecorded(state, questionId, right, now) });
+    const recovered = state.recovered + (right && state.quizLog[questionId] === 0 ? 1 : 0);
+    set({ ...state, ...answerRecorded(state, questionId, right, now), recovered });
   },
-  /** Marks today's warm-up as done, so that home stops asking for it and leads with the path. */
-  finishWarmUp: () => {
+  /** Marks one idea from a lesson as met in the feed. */
+  meetIdea: (key: string) => {
+    if (!state.ideas[key]) set(touch({ ...state, ideas: { ...state.ideas, [key]: true } }));
+  },
+  finishRound: () => set({ ...state, rounds: state.rounds + 1 }),
+  /** Adds awards to the record, dated today. An empty list still marks the record as checked. */
+  giveAwards: (ids: string[]) => {
     const today = localDate(Date.now());
-    if (state.warmUp !== today) set({ ...state, warmUp: today });
+    set({ ...state, awards: { ...state.awards, ...Object.fromEntries(ids.map((id) => [id, today])) } });
   },
   /** Adds points for practice that has no record of its own (the daily session's quiz, a mixed quiz). */
   award: (xp: number) => set(touch(state, xp)),

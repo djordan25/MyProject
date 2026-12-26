@@ -57,6 +57,16 @@ console.log('     web view:', await run('return navigator.userAgent'), '| top in
 await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
 await sleep(1500);
 shot('2-home');
+const press = (words) => run(`const b = [...document.querySelectorAll('button')].find(b => ${words}.test(b.textContent)); b?.click(); return Boolean(b)`);
+check('answering it opens the feed', await until(() => press('/Show a strong answer/'), 10));
+await until(() => press('/^Solid$/'), 10);
+check('the first answer earns its award', await until(() => run('return Boolean(document.querySelector(".award-close"))'), 10));
+shot('2-award');
+await press('/^Continue$/');
+await sleep(500);
+await run('document.querySelector(".fcard [data-next]").click()');
+check('Next moves to the second card', await until(() => run('const f = document.querySelector(".feed-cards"); return Math.abs(f.scrollTop - f.children[1].offsetTop) < 2'), 10));
+shot('2-second-card');
 
 // Progress survives the web view losing its storage.
 const saved = { xp: 45, days: [], lessonsRead: {}, drills: {} };
@@ -71,11 +81,14 @@ check('brings back lost progress', /"xp":45/.test(await run('return localStorage
 await run('location.hash = "#/progress"');
 await sleep(800);
 shell('input keyevent 4');
-await sleep(800);
-check('back returns to the last page', ['', '#/'].includes(await run('return location.hash')));
+// Each press is sent once and given time to land: these machines can be slow, but a lost press is still a failure.
+const soon = async (fn) => { for (let i = 0; i < 20; i++) { if (await fn()) return true; await sleep(500); } return false; };
+const onTop = () => shell('dumpsys activity activities').split('\n').filter((l) => /topResumedActivity/.test(l)).join(' ').trim();
+const wentBack = await soon(async () => ['', '#/'].includes(await run('return location.hash')));
+if (!wentBack) shot('back-stuck');
+check('back returns to the last page', wentBack, `${await run('return location.hash')} ${shell('dumpsys window').split('\n').filter((l) => /mCurrentFocus/.test(l)).join(' ').trim()}`);
 shell('input keyevent 4');
-await sleep(1500);
-check('back from home leaves the app', !shell('dumpsys activity activities').split('\n').some((l) => /topResumedActivity/.test(l) && l.includes(ID)));
+check('back from home leaves the app', await soon(() => !onTop().includes(ID)), onTop());
 await open();
 
 // Reading aloud: the call resolves once the sentence has been spoken.
