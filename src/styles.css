@@ -61,6 +61,7 @@ small { font-size: var(--ed-font-size-sm); }
 .mono { font-family: var(--ed-font-mono); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-delay: 0s !important; scroll-behavior: auto !important; }
+  main { transition: none !important; } /* or its new margins come one frame late */
 }
 
 /* ---------- Shell ---------- */
