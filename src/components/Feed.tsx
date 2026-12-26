@@ -37,13 +37,16 @@ export default function Feed({ audience }: { audience: Audience }) {
   }, []);
   const go = (i: number) => feed.current?.goTo(i);
 
-  const start = useCallback(() => update(newRound(audience)), [audience, update]);
+  // Rounds started since the page opened. The cards of a round change as missed ones are put back, so they do not tell.
+  const [nth, setNth] = useState(0);
+  const start = useCallback(() => {
+    update(newRound(audience));
+    setNth((n) => n + 1);
+  }, [audience, update]);
   // A new round opens at its first card.
-  const drawn = useRef(round.cards);
   useLayoutEffect(() => {
-    if (drawn.current !== round.cards) feed.current?.goTo(0, { instant: true });
-    drawn.current = round.cards;
-  }, [round.cards]);
+    if (nth) feed.current?.goTo(0, { instant: true });
+  }, [nth]);
 
   // A round just drawn is kept at once, so that a reload shows the same cards.
   useEffect(() => saveRound(live.current), []);
@@ -78,7 +81,7 @@ export default function Feed({ audience }: { audience: Audience }) {
         header={header} headerTone={toneOf(kind)} headerClassName={`on-${kind}`} pageKeys inert={reading !== null}
       >
         {round.cards.map((card, i) => (
-          <CardView key={card.key} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onSkip={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
+          <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onSkip={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
         <Finish key="finish" round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
       </EdSwipeFeed>

@@ -125,12 +125,12 @@ interface RoundProps {
 /** Any quiz, game, review or challenge: cards one to a screen, then a card that says how it went. */
 export default function Round({ label, parent, cards, intro, skippable = false, named, practice = false, seconds = 0, over = () => false, status, options, empty, onDone, end }: RoundProps) {
   const leave = useLeave(parent);
-  const [drawn, setDrawn] = useState(cards);
+  const [drawn, setDrawn] = useState({ cards, nth: 0 });
   const [turns, setTurns] = useState<Turn[]>([]);
   const [at, setAt] = useState(0);
   const [sheet, setSheet] = useState<'options' | CardOf<'objection'> | null>(null);
-  if (drawn !== cards) {
-    setDrawn(cards);
+  if (drawn.cards !== cards) {
+    setDrawn({ cards, nth: drawn.nth + 1 });
     setTurns([]);
     setAt(0);
   }
@@ -215,7 +215,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       )}
       {shown.map((c, i) => (
         <CardView
-          key={c.key} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
+          key={`${drawn.nth} ${c.key}`} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
           onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + i + 1)} onSkip={skippable ? () => go(lead + i + 1) : undefined}
         />
       ))}
