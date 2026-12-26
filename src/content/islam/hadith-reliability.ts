@@ -20,7 +20,7 @@ export const hadithReliability: Topic = {
       keyLine: 'The authoritative Sahih collections of al-Bukhari and Muslim were compiled roughly 200 to 240 years after Muhammad’s death.',
       body: [
         'Muhammad died in AD 632. Al-Bukhari, compiler of Sahih al-Bukhari, died in AD 870; Muslim ibn al-Hajjaj died in AD 875. Their collections were compiled roughly 200 to 240 years after Muhammad’s death. Earlier collections existed, such as Malik’s Muwatta (before 796) and the eleven-volume Musannaf of Abd al-Razzaq (before 826), but the authoritative Sahih collections come from this later period.',
-        'Each hadith comes with a chain of narrators (isnad): “Narrated A: B told me that C said that he heard D…” — usually several links of people passing a report on across generations. Muslims rightly object to “telephone game” transmission of the Bible; here the comparison actually applies.',
+        'Each hadith comes with a chain of narrators (isnad): “Narrated A: B told me that C said that he heard D…” — usually several links of people passing a report on across generations. Muslims sometimes compare the Bible to a game of telephone; the comparison fits a chain like this one better.',
         'For contrast, Paul’s letters and, on the usual dating, the Gospels were written within the lifetime of eyewitnesses — Paul could point to over 500 witnesses “most of whom are still living” (1 Corinthians 15:6; see also Luke 1:1-4).',
       ],
       references: ['1 Corinthians 15:6', 'Luke 1:1-4'],
@@ -474,7 +474,7 @@ export const hadithReliability: Topic = {
         'To the written text of the Quran',
       ],
       answer: 0,
-      explanation: 'Muslims rightly object to “telephone game” transmission of the Bible, but with chains of narrators across generations, “here the comparison actually applies.”',
+      explanation: 'The Bible was copied in writing and its copies can be compared. A report passed from one narrator to the next across generations is closer to a game of telephone.',
     },
     {
       id: 'hr-q24',

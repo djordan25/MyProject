@@ -8,6 +8,7 @@ import { glide } from '../lib/glide';
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
 import { nextUp } from '../lib/nextUp';
+import { ideaKey } from '../lib/path';
 import type { Audience } from '../lib/profile';
 import { currentStreak, localDate, objectionScore, useProgress, xpToday, type Progress } from '../lib/progress';
 import { setTone } from '../lib/theme';
@@ -16,7 +17,7 @@ import LessonSheet from './LessonSheet';
 import ReminderCard from './ReminderCard';
 
 /** Cards whose ground is dark in both themes, so that text over them is always light. */
-const DARK = new Set(['objection', 'idea', 'judge', 'step', 'finish']);
+const DARK = new Set(['objection', 'idea', 'read', 'judge', 'step', 'finish']);
 const days = (n: number) => `${n} day${n === 1 ? '' : 's'}`;
 
 /**
@@ -161,7 +162,7 @@ function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progr
         {topic && cover && (
           <p>
             {cleared.length > 0 ? 'Next lesson' : 'Your lesson'}: <Link to={`/topic/${topic.id}`}>{topic.title}</Link>
-            {cover.asked + Number(cover.ideas) > 0 && !cleared.length && <> · {cover.ideas ? 'every idea met' : 'ideas still to come'}, {topic.objections.filter((o) => p.drills[o.id]).length} of {topic.objections.length} objections answered</>}
+            {!cleared.length && <> · {cover.ideas ? topic.lesson.length : topic.lesson.filter((_, i) => p.ideas[ideaKey(topic.id, i)]).length} of {topic.lesson.length} parts read, {topic.objections.filter((o) => p.drills[o.id]).length} of {topic.objections.length} objections answered</>}
           </p>
         )}
         <ReminderCard offer />

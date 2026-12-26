@@ -401,6 +401,7 @@ select {
 .big { display: block; font-size: var(--ed-font-size-display); line-height: 44px; font-weight: var(--ed-font-weight-semibold); letter-spacing: var(--ed-tracking-tight); margin: var(--ed-space-2) 0; }
 
 /* ---------- Citations ---------- */
+.cite-hold { display: inline-block; max-width: 100%; }
 button.cite {
   font: inherit; font-family: var(--ed-font-mono); font-size: 0.85em; color: var(--ed-color-text-link); background: none; border: 0; padding: 0; cursor: pointer;
   text-decoration: underline; text-decoration-color: var(--ed-color-hairline-bold); text-underline-offset: 3px; white-space: nowrap;
@@ -839,9 +840,9 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .app.feeding .footer { display: none; }
 .feed { position: relative; width: 100%; max-width: 480px; overflow: hidden; font-size: 17px; line-height: 1.5; }
 .on-objection { --ground: var(--at-feed-objection); --on: #fff; }
-.on-idea { --ground: var(--at-feed-idea); --on: #fff; }
+.on-idea, .on-read { --ground: var(--at-feed-idea); --on: #fff; }
 .on-judge, .on-step, .on-finish { --ground: var(--at-feed-night); --on: #fff; }
-.on-verse, .on-recite { --ground: var(--at-feed-blush); --on: var(--ed-color-text-primary); }
+.on-verse, .on-recite, .on-scripture { --ground: var(--at-feed-blush); --on: var(--ed-color-text-primary); }
 .on-choice { --ground: var(--at-feed-page); --on: var(--ed-color-text-primary); }
 .feed-head { position: absolute; inset: 0 0 auto; z-index: 3; padding: 12px 16px 6px; background: var(--ground); color: var(--on); transition: background 0.25s, color 0.25s; }
 .feed-segs { display: flex; gap: 4px; }
@@ -870,7 +871,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
   font: 600 17px/1.2 var(--ed-font-sans); text-decoration: none; text-align: center; background: #fff; color: #14181d; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
 .fbtn.line { background: none; color: inherit; border: 1.5px solid currentColor; }
-.on-choice .fbtn, .on-verse .fbtn, .on-recite .fbtn { background: var(--ed-color-text-primary); color: var(--ed-color-surface-1); }
+.on-choice .fbtn, .on-verse .fbtn, .on-recite .fbtn, .on-scripture .fbtn:not(.line) { background: var(--ed-color-text-primary); color: var(--ed-color-surface-1); }
 .fbtn:active, .fopt:active:not(:disabled) { transform: scale(0.98); }
 .fhint { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: 500 14px/1.2 var(--ed-font-sans); opacity: 0.85; cursor: pointer; }
 .fask { font-weight: 600; text-align: center; }
@@ -912,6 +913,13 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fwhy { border-radius: 14px; padding: 13px 15px; background: var(--ed-color-surface-2); font-size: 15.5px; line-height: 1.45; }
 .on-judge .fwhy { background: rgb(255 255 255 / 0.1); }
 .fverse { font-size: clamp(22px, 6.4vw, 29px); line-height: 1.32; font-weight: 500; letter-spacing: -0.012em; }
+.fverse.long { font-size: clamp(19px, 5.5vw, 24px); line-height: 1.38; }
+.fread { font-size: clamp(21px, 5.9vw, 26px); line-height: 1.42; font-weight: 450; letter-spacing: -0.008em; }
+.fread.long { font-size: clamp(18.5px, 5.1vw, 22px); line-height: 1.46; }
+.ffrom { font-weight: 600; color: var(--at-rubric-ink); }
+.fcite { font-weight: 600; }
+.fcite span { display: block; font-size: 14px; font-weight: 400; opacity: 0.8; }
+.fcard .fplace { text-align: center; font-size: 14px; font-weight: 600; opacity: 0.8; }
 .fgap { display: inline-block; min-width: 3.6em; text-align: center; border-bottom: 3px solid var(--at-rubric); color: var(--at-rubric-ink); font-weight: 700; line-height: 1.1; }
 .fgap.ok { min-width: 0; color: var(--at-right); border-color: var(--at-right); }
 .ftiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -951,6 +959,9 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
   .on-judge .fopt { min-height: 54px; }
   .on-choice h2, .fcard .fclaim { font-size: 21px; }
   .fverse { font-size: 21px; }
+  .fverse.long { font-size: 18.5px; }
+  .fread { font-size: 20px; }
+  .fread.long { font-size: 17.5px; }
   .fbubble { padding: 16px 18px; font-size: 25px; }
   .fbubble.long { font-size: 19px; }
   .fbubble.small { font-size: 16px; padding: 10px 14px; }
