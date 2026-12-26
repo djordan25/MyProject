@@ -4,8 +4,10 @@
   const log = (s) => console.log(`CHECK ${s}`);
   const check = (name, ok, detail = '') => log(`${ok ? 'ok' : 'FAIL'} ${name}${detail === '' ? '' : ` (${detail})`}`);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  // Pictures are asked for through the log and can take a while, so the screen is held still for each one.
-  const shot = async (name, hold = 9000) => { await sleep(1500); log(`shot ${name}`); await sleep(hold); };
+  // Pictures are asked for through the log and can take a while, so the screen is held still for each one. A slow machine
+  // can also be late to draw the screen in the first place.
+  const drawn = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const shot = async (name, hold = 9000) => { await within(drawn(), 60); await sleep(1500); log(`shot ${name}`); await sleep(hold); };
   const until = async (fn, seconds) => {
     for (let i = 0; i < seconds * 4; i++) {
       const v = await fn();
