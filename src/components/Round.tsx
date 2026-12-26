@@ -8,6 +8,7 @@ import { hasPageBefore } from '../lib/history';
 import { useKept } from '../lib/kept';
 import { useWholeScreen } from '../lib/playing';
 import { currentProgress } from '../lib/progress';
+import { quiet } from '../lib/speech';
 import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf, type EndCardProps, type Ground } from './Cards';
 import ObjectionSheet from './ObjectionSheet';
@@ -224,7 +225,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
   };
   return (
     <RoundScreen
-      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} from={at} onAt={(i) => setPlay((p) => ({ ...p, at: i }))}
+      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} from={at} onAt={(i) => { quiet(); setPlay((p) => ({ ...p, at: i })); }}
       status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={overlay()}
       under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => timeOut(open)} />}
     >

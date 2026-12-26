@@ -19,7 +19,8 @@ export default function ListenButton({ segments, label = 'Listen' }: { segments:
           return;
         }
         setPlaying(true);
-        stop.current = speak(segments, { onEnd: () => setPlaying(false) });
+        const done = () => setPlaying(false);
+        stop.current = speak(segments, { onEnd: done, onCut: done });
       }}
     >
       <svg viewBox="0 0 24 24" aria-hidden>
