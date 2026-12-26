@@ -1,6 +1,6 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useId, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { EdIcon } from 'editorial-ui';
+import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon, EdSwipeCard, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
 import { isReturn, wasRight, type CardOf, type FeedAnswer, type FeedCard } from '../lib/feed';
@@ -28,10 +28,26 @@ const KIND: Record<FeedCard['kind'], string> = {
 export const kindOf = (c: FeedCard): string =>
   isReturn(c) ? 'Back again' : c.kind === 'objection' && c.after ? 'They push back' : c.kind === 'idea' ? getTopic(c.topicId)?.title ?? '' : c.kind === 'read' || c.kind === 'scripture' ? c.title : KIND[c.kind];
 
-const Next = ({ onNext }: { onNext: () => void }) => <button type="button" className="fbtn" data-next onClick={onNext}>Next</button>;
-const Skip = ({ onNext }: { onNext: () => void }) => (
-  <button type="button" className="fhint" onClick={onNext}><EdIcon name="ChevronUp" size="sm" aria-hidden /> Swipe up to skip</button>
+/** Whether a card's ground is strong in both themes, so that everything on it is drawn from its own two colors. */
+const STRONG = new Set<FeedCard['kind'] | 'finish'>(['objection', 'idea', 'read', 'judge', 'step', 'finish']);
+export const isStrong = (kind: FeedCard['kind'] | 'finish'): boolean => STRONG.has(kind);
+export const toneOf = (kind: FeedCard['kind'] | 'finish'): EdSwipeCardTone => (isStrong(kind) ? 'brand' : 'default');
+
+function Shell({ card, actions, children }: Pick<CardProps, 'card'> & { actions: ReactNode; children: ReactNode }) {
+  const kind = kindOf(card);
+  return (
+    <EdSwipeCard tone={toneOf(card.kind)} className={`fcard on-${card.kind}`} label={kind} eyebrow={kind} actions={actions}>
+      {children}
+    </EdSwipeCard>
+  );
+}
+
+export const FeedButton = (props: EdButtonProps) => <EdButton variant="ink" size="xl" fullWidth className="fbtn" {...props} />;
+const Next = ({ onNext }: { onNext: () => void }) => <FeedButton data-next="" onClick={onNext}>Next</FeedButton>;
+const Hint = ({ onNext, children }: { onNext: () => void; children: ReactNode }) => (
+  <EdButton variant="ghost" size="lg" fullWidth className="fbtn" leadingIcon={<EdIcon name="ChevronUp" size="sm" aria-hidden />} onClick={onNext}>{children}</EdButton>
 );
+const Skip = ({ onNext }: { onNext: () => void }) => <Hint onNext={onNext}>Swipe up to skip</Hint>;
 
 const RATINGS: { id: Confidence; label: string }[] = [{ id: 'again', label: 'Again' }, { id: 'shaky', label: 'Shaky' }, { id: 'solid', label: 'Solid' }];
 
@@ -40,20 +56,20 @@ function Rate({ card, answer, shown, ask, show, onShow, onAnswer, onNext }: Card
   if (answer !== undefined) {
     return (
       <>
-        <p className="fask" role="status">You said: {RATINGS.find((r) => r.id === answer)?.label}.{answer === 'again' && !isReturn(card) ? ' It will come back.' : ''}</p>
+        <p className="fask" data-ed-glide="text" role="status">You said: {RATINGS.find((r) => r.id === answer)?.label}.{answer === 'again' && !isReturn(card) ? ' It will come back.' : ''}</p>
         <Next onNext={onNext} />
       </>
     );
   }
   return shown ? (
     <>
-      <p className="fask">How did yours compare?</p>
-      <div className="frate">{RATINGS.map((r) => <button key={r.id} type="button" className="fbtn" onClick={() => onAnswer(r.id)}>{r.label}</button>)}</div>
+      <p className="fask" data-ed-glide="text">How did yours compare?</p>
+      <div className="frate" data-ed-glide="items">{RATINGS.map((r) => <FeedButton key={r.id} onClick={() => onAnswer(r.id)}>{r.label}</FeedButton>)}</div>
     </>
   ) : (
     <>
-      <p className="fask">{ask}</p>
-      <button type="button" className="fbtn" onClick={onShow}>{show}</button>
+      <p className="fask" data-ed-glide="text">{ask}</p>
+      <FeedButton onClick={onShow}>{show}</FeedButton>
       <Skip onNext={onNext} />
     </>
   );
@@ -68,24 +84,21 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
   const [all, setAll] = useState(card.answer.length <= LONG);
   const shown = peeked || answer !== undefined;
   return (
-    <>
-      <div className="fmid">
-        {card.after && !shown && <p className="freply">You answered “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
-        <p className={`fbubble${shown ? ' small' : card.says.length > 90 ? ' long' : ''}`}><span>{card.says}</span></p>
-        {shown && (
-          <>
-            <div className="freply">
-              <RefText text={all ? card.answer : snippet(card.answer, 220, LONG)} />
-              {!all && <> <button type="button" className="fmore" onClick={() => setAll(true)}>Read all of it</button></>}
-            </div>
-            {card.points.length > 0 && (
-              <ul className="fkeys">{card.points.map((k) => <li key={k}><EdIcon name="Check" size="sm" aria-hidden /><span><RefText text={k} /></span></li>)}</ul>
-            )}
-          </>
-        )}
-      </div>
-      <div className="ffoot"><Rate {...props} shown={shown} ask="What would you say? Try it out loud." show="Show a strong answer" onShow={() => setPeeked(true)} /></div>
-    </>
+    <Shell {...props} actions={<Rate {...props} shown={shown} ask="What would you say? Try it out loud." show="Show a strong answer" onShow={() => setPeeked(true)} />}>
+      {card.after && !shown && <p className="freply">You answered “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
+      <p data-ed-glide="resize" className={`fbubble${shown ? ' small' : card.says.length > 90 ? ' long' : ''}`}><span>{card.says}</span></p>
+      {shown && (
+        <>
+          <div className="freply">
+            <RefText text={all ? card.answer : snippet(card.answer, 220, LONG)} />
+            {!all && <> <button type="button" className="fmore" onClick={() => setAll(true)}>Read all of it</button></>}
+          </div>
+          {card.points.length > 0 && (
+            <ul className="fkeys" data-ed-glide="items">{card.points.map((k) => <li key={k}><EdIcon name="Check" size="sm" aria-hidden /><span><RefText text={k} /></span></li>)}</ul>
+          )}
+        </>
+      )}
+    </Shell>
   );
 }
 
@@ -95,60 +108,47 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
   const passage = usePassage(card.ref);
   const shown = peeked || answer !== undefined;
   return (
-    <>
-      <div className="fmid">
-        <h2>{card.ref}</h2>
-        {shown && <p className="fverse">{passage && verseText(passage)}</p>}
-      </div>
-      <div className="ffoot"><Rate {...props} shown={shown} ask="Say it from memory, out loud if you can." show="Show the verse" onShow={() => setPeeked(true)} /></div>
-    </>
+    <Shell {...props} actions={<Rate {...props} shown={shown} ask="Say it from memory, out loud if you can." show="Show the verse" onShow={() => setPeeked(true)} />}>
+      <h2>{card.ref}</h2>
+      {shown && <p className="fverse">{passage && verseText(passage)}</p>}
+    </Shell>
   );
 }
 
-function IdeaCard({ card, onNext }: CardProps<CardOf<'idea'>>) {
+function IdeaCard(props: CardProps<CardOf<'idea'>>) {
+  const { card, onNext } = props;
   const topic = getTopic(card.topicId);
   return (
-    <>
-      <div className="fmid">
-        {topic && <div className="fart"><Emblem topic={topic} size={240} /></div>}
-        <h2>{card.title}</h2>
-        <p className="flead"><RefText text={card.line} /></p>
-      </div>
-      <div className="ffoot">
-        <KeepReading onNext={onNext} />
-      </div>
-    </>
+    <Shell {...props} actions={<KeepReading onNext={onNext} />}>
+      {topic && <div className="fart"><Emblem topic={topic} size={240} /></div>}
+      <h2>{card.title}</h2>
+      <p className="flead"><RefText text={card.line} /></p>
+    </Shell>
   );
 }
 
-const KeepReading = ({ onNext }: { onNext: () => void }) => (
-  <button type="button" className="fhint" onClick={onNext}><EdIcon name="ChevronUp" size="sm" aria-hidden /> Swipe up to read on</button>
-);
+const KeepReading = ({ onNext }: { onNext: () => void }) => <Hint onNext={onNext}>Swipe up to read on</Hint>;
 
 /** The foot of a reading card. The last one in a part opens the rest of what the lesson says there. */
 function ReadFoot({ card, onNext, onRead }: CardProps<CardOf<'read'> | CardOf<'scripture'>>) {
   const topic = getTopic(card.topicId);
-  if (card.n < card.of || !topic) return <div className="ffoot"><KeepReading onNext={onNext} /></div>;
+  const place = <p className="fplace">{card.n} of {card.of}</p>;
+  if (card.n < card.of || !topic) return <>{place}<KeepReading onNext={onNext} /></>;
   return (
-    <div className="ffoot">
+    <>
+      {place}
       <Next onNext={onNext} />
-      <button type="button" className="fbtn line" onClick={() => onRead(topic, card.section)}>Go deeper</button>
-    </div>
+      <FeedButton variant="secondary" onClick={() => onRead(topic, card.section)}>Go deeper</FeedButton>
+    </>
   );
 }
-
-const Place = ({ card }: { card: { n: number; of: number } }) => <p className="fplace">{card.n} of {card.of}</p>;
 
 function ReadCard(props: CardProps<CardOf<'read'>>) {
   const { card } = props;
   return (
-    <>
-      <div className="fmid">
-        <p className={`fread${card.text.length > 250 ? ' long' : ''}`}><RefText text={card.text} /></p>
-      </div>
-      <Place card={card} />
-      <ReadFoot {...props} card={card} />
-    </>
+    <Shell {...props} actions={<ReadFoot {...props} card={card} />}>
+      <p className={`fread${card.text.length > 250 ? ' long' : ''}`}><RefText text={card.text} /></p>
+    </Shell>
   );
 }
 
@@ -172,44 +172,32 @@ function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
   const text = 'ref' in card ? passage?.v?.find(([n]) => n === card.verse)?.[1] ?? '' : `“${card.quote}”`;
   const kind = parseRef(cite.split(/[;,]/)[0])?.kind;
   return (
-    <>
-      <div className="fmid">
-        {kind && <p className="ffrom">{kind === 'bible' || kind === 'quran' ? `The ${KIND_LABEL[kind]}` : KIND_LABEL[kind]}</p>}
-        <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>
-        <p className="fcite"><RefText text={cite} />{passage && <span>{passage.src.replace(/^Quran · /, '')}</span>}</p>
-      </div>
-      <Place card={card} />
-      <ReadFoot {...props} card={card} />
-    </>
+    <Shell {...props} actions={<ReadFoot {...props} card={card} />}>
+      {kind && <p className="ffrom">{kind === 'bible' || kind === 'quran' ? `The ${KIND_LABEL[kind]}` : KIND_LABEL[kind]}</p>}
+      <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>
+      <p className="fcite"><RefText text={cite} />{passage && <span>{passage.src.replace(/^Quran · /, '')}</span>}</p>
+    </Shell>
   );
 }
 
-function Option({ label, detail, done, right, mine, onPick }: { label: string; detail?: string; done: boolean; right: boolean; mine: boolean; onPick: () => void }) {
-  return (
-    <button type="button" className={`fopt${done ? (right ? ' right' : mine ? ' wrong' : ' dim') : ''}`} disabled={done} onClick={onPick}>
-      <span>{label}{detail && <small>{detail}</small>}</span>
-      {done && (right || mine) && <EdIcon name={right ? 'Check' : 'X'} size="sm" aria-label={right ? 'Right answer' : 'Your answer'} />}
-    </button>
-  );
-}
+const stateOf = (done: boolean, right: boolean, mine: boolean): EdAnswerState => (!done ? 'open' : right ? 'right' : mine ? 'wrong' : 'dimmed');
 
 function Why({ card, answer, text }: { card: FeedCard; answer: FeedAnswer; text: string }) {
   const right = wasRight(card, answer);
   return <p className="fwhy" role="status"><strong>{right ? 'Right.' : 'Not quite.'}</strong> <RefText text={text} />{right || isReturn(card) ? '' : ' You’ll see this one again.'}</p>;
 }
 
-function ChoiceCard({ card, answer, onAnswer, onNext }: CardProps<CardOf<'choice'>>) {
+function ChoiceCard(props: CardProps<CardOf<'choice'>>) {
+  const asked = useId();
+  const { card, answer, onAnswer, onNext } = props;
   const done = answer !== undefined;
   return (
-    <>
-      <div className="fmid">
-        {card.claim && <p className="flead">“{card.claim}”</p>}
-        <h2>{card.question}</h2>
-        <div className="fopts">{card.options.map((o, n) => <Option key={o} label={o} done={done} right={n === card.answer} mine={n === answer} onPick={() => onAnswer(n)} />)}</div>
-        {done && <Why card={card} answer={answer} text={card.why} />}
-      </div>
-      <div className="ffoot">{done ? <Next onNext={onNext} /> : <Skip onNext={onNext} />}</div>
-    </>
+    <Shell {...props} actions={done ? <Next onNext={onNext} /> : <Skip onNext={onNext} />}>
+      {card.claim && <p className="flead">“{card.claim}”</p>}
+      <h2 id={asked}>{card.question}</h2>
+      <EdAnswerGroup aria-labelledby={asked}>{card.options.map((o, n) => <EdAnswerOption key={o} label={o} state={stateOf(done, n === card.answer, n === answer)} onClick={() => onAnswer(n)} />)}</EdAnswerGroup>
+      {done && <Why card={card} answer={answer} text={card.why} />}
+    </Shell>
   );
 }
 
@@ -219,66 +207,63 @@ const VERDICT: { id: Verdict; label: string; detail: string }[] = [
   { id: 'avoid', label: 'Leave it alone', detail: 'It won’t stand up' },
 ];
 
-function JudgeCard({ card, answer, onAnswer, onNext }: CardProps<CardOf<'judge'>>) {
+function JudgeCard(props: CardProps<CardOf<'judge'>>) {
+  const asked = useId();
+  const { card, answer, onAnswer, onNext } = props;
   const done = answer !== undefined;
   return (
-    <>
-      <div className="fmid">
-        <h2 className="fclaim">“{card.claim}”</h2>
-        <div className="fopts">{VERDICT.map((v) => <Option key={v.id} label={v.label} detail={v.detail} done={done} right={v.id === card.verdict} mine={v.id === answer} onPick={() => onAnswer(v.id)} />)}</div>
-        {done && <Why card={card} answer={answer} text={card.why} />}
-      </div>
-      <div className="ffoot">{done ? <Next onNext={onNext} /> : <Skip onNext={onNext} />}</div>
-    </>
+    <Shell {...props} actions={done ? <Next onNext={onNext} /> : <Skip onNext={onNext} />}>
+      <h2 id={asked} className="fclaim">“{card.claim}”</h2>
+      <EdAnswerGroup aria-labelledby={asked}>{VERDICT.map((v) => <EdAnswerOption key={v.id} label={v.label} detail={v.detail} state={stateOf(done, v.id === card.verdict, v.id === answer)} onClick={() => onAnswer(v.id)} />)}</EdAnswerGroup>
+      {done && <Why card={card} answer={answer} text={card.why} />}
+    </Shell>
   );
 }
 
-function VerseCard({ card, answer, onAnswer, onNext }: CardProps<CardOf<'verse'>>) {
+function VerseCard(props: CardProps<CardOf<'verse'>>) {
+  const { card, answer, onAnswer, onNext } = props;
   const done = answer !== undefined;
   const word = card.options[card.answer];
   const right = wasRight(card, answer);
-  return (
+  const actions = done ? (
     <>
-      <div className="fmid">
-        <p className="fverse">
-          “{card.text.split(/\{.+?\}/).flatMap((part, i): ReactNode[] => (i ? [<span key={i} className={`fgap${done ? ' ok' : ''}`}>{done ? word : <><span className="sr-only">blank</span>&nbsp;</>}</span>, part] : [part]))}”
-        </p>
-        <p>{card.ref}, Berean Standard Bible</p>
-      </div>
-      <div className="ffoot">
-        {done ? (
-          <>
-            <p className="fask" role="status">{right ? 'That’s it.' : `Not “${card.options[answer as number]}.”${isReturn(card) ? '' : ' It will come back.'}`}</p>
-            <Next onNext={onNext} />
-          </>
-        ) : (
-          <>
-            <div className="ftiles">{card.options.map((o, n) => <button key={o} type="button" className="fopt" onClick={() => onAnswer(n)}>{o}</button>)}</div>
-            <Skip onNext={onNext} />
-          </>
-        )}
-      </div>
+      <p className="fask" data-ed-glide="text" role="status">{right ? 'That’s it.' : `Not “${card.options[answer as number]}.”${isReturn(card) ? '' : ' It will come back.'}`}</p>
+      <Next onNext={onNext} />
     </>
+  ) : (
+    <>
+      <EdAnswerGroup layout="tiles" aria-label="Words">{card.options.map((o, n) => <EdAnswerOption key={o} label={o} onClick={() => onAnswer(n)} />)}</EdAnswerGroup>
+      <Skip onNext={onNext} />
+    </>
+  );
+  return (
+    <Shell {...props} actions={actions}>
+      <p className="fverse">
+        “{card.text.split(/\{.+?\}/).flatMap((part, i): ReactNode[] => (i ? [<span key={i} className={`fgap${done ? ' ok' : ''}`}>{done ? word : <><span className="sr-only">blank</span>&nbsp;</>}</span>, part] : [part]))}”
+      </p>
+      <p>{card.ref}, Berean Standard Bible</p>
+    </Shell>
   );
 }
 
-function StepCard({ card, onNext }: CardProps<CardOf<'step'>>) {
-  return (
+function StepCard(props: CardProps<CardOf<'step'>>) {
+  const { card, onNext } = props;
+  const actions = (
     <>
-      <div className="fmid">
-        <EdIcon name={card.to.startsWith('/exam') ? 'GraduationCap' : 'Swords'} size="xl" aria-hidden />
-        <h2>{card.title}</h2>
-        <p className="flead">{card.line}</p>
-      </div>
-      <div className="ffoot">
-        <Link className="fbtn" to={card.to}>{card.button}</Link>
-        <button type="button" className="fbtn line" onClick={onNext}>Later</button>
-      </div>
+      <FeedButton asChild><Link to={card.to}>{card.button}</Link></FeedButton>
+      <FeedButton variant="secondary" onClick={onNext}>Later</FeedButton>
     </>
+  );
+  return (
+    <Shell {...props} actions={actions}>
+      <EdIcon name={card.to.startsWith('/exam') ? 'GraduationCap' : 'Swords'} size="xl" aria-hidden />
+      <h2>{card.title}</h2>
+      <p className="flead">{card.line}</p>
+    </Shell>
   );
 }
 
-export default function CardBody(props: CardProps) {
+export default function FeedCardView(props: CardProps) {
   const { card } = props;
   switch (card.kind) {
     case 'objection': return <ObjectionCard {...props} card={card} />;

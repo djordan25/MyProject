@@ -1,10 +1,9 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdIcon } from 'editorial-ui';
+import { EdIcon, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdSwipeFeedHandle } from 'editorial-ui';
 import { getTopic, topics, type Topic } from '../content';
 import { asks, coverOf, wasRight, type FeedAnswer, type FeedCard } from '../lib/feed';
 import { answerCard, firstLeft, left, moveTo, newRound, openRound, rightIn, saveRound, type Round } from '../lib/feedState';
-import { glide } from '../lib/glide';
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
 import { nextUp } from '../lib/nextUp';
@@ -12,12 +11,10 @@ import { ideaKey } from '../lib/path';
 import type { Audience } from '../lib/profile';
 import { currentStreak, localDate, objectionScore, useProgress, xpToday, type Progress } from '../lib/progress';
 import { setTone } from '../lib/theme';
-import CardBody, { kindOf } from './FeedCards';
+import FeedCardView, { FeedButton, isStrong, toneOf } from './FeedCards';
 import LessonSheet from './LessonSheet';
 import ReminderCard from './ReminderCard';
 
-/** Cards whose ground is dark in both themes, so that text over them is always light. */
-const DARK = new Set(['objection', 'idea', 'read', 'judge', 'step', 'finish']);
 const days = (n: number) => `${n} day${n === 1 ? '' : 's'}`;
 
 /**
@@ -30,42 +27,23 @@ export default function Feed({ audience }: { audience: Audience }) {
   const [reading, setReading] = useState<{ topic: Topic; section: number } | null>(null);
   const live = useRef(round);
   const box = useRef<HTMLDivElement>(null);
-  const head = useRef<HTMLElement>(null);
+  const feed = useRef<EdSwipeFeedHandle>(null);
 
   const update = useCallback((next: Round) => {
     live.current = next;
     saveRound(next);
     setRound(next);
   }, []);
-  const cardAt = (i: number) => box.current?.children[i] as HTMLElement | undefined;
+  const cardAt = (i: number) => box.current?.querySelectorAll<HTMLElement>('.fcard')[i];
+  const go = (i: number) => feed.current?.goTo(i);
 
-  const go = useCallback((i: number) => {
-    const el = cardAt(i);
-    if (!el) return;
-    box.current!.scrollTo({ top: el.offsetTop, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    el.focus({ preventScroll: true });
-  }, []);
-
-  /** The card across the middle of the screen. */
-  const settle = useCallback(() => {
-    const el = box.current;
-    if (!el) return;
-    const middle = el.scrollTop + el.clientHeight / 2;
-    const i = Array.from(el.children).findIndex((c) => (c as HTMLElement).offsetTop + (c as HTMLElement).offsetHeight > middle);
-    if (i >= 0 && i !== live.current.at) update(moveTo(live.current, i));
-  }, [update]);
-
-  // Back to where the learner was, in this round or at the top of a new one.
-  const started = round.cards[0]?.key + round.day;
+  const start = useCallback(() => update(newRound(audience)), [audience, update]);
+  // A new round opens at its first card.
+  const drawn = useRef(round.cards);
   useLayoutEffect(() => {
-    const el = cardAt(live.current.at);
-    if (el) box.current!.scrollTop = el.offsetTop;
-  }, [started]);
-
-  const start = useCallback(() => {
-    update(newRound(audience));
-    if (box.current) box.current.scrollTop = 0;
-  }, [audience, update]);
+    if (drawn.current !== round.cards) feed.current?.goTo(0, { instant: true });
+    drawn.current = round.cards;
+  }, [round.cards]);
 
   // A round just drawn is kept at once, so that a reload shows the same cards.
   useEffect(() => saveRound(live.current), []);
@@ -84,23 +62,12 @@ export default function Feed({ audience }: { audience: Audience }) {
   useEffect(() => {
     setTone(() => {
       const card = cardAt(live.current.at);
-      const below = isNative && head.current !== null && parseFloat(getComputedStyle(head.current).paddingTop) < 20;
+      const below = isNative && !(parseFloat(getComputedStyle(box.current!).getPropertyValue('--ed-swipe-inset-top')) >= 8);
       if (!card || below) return null;
-      return { color: getComputedStyle(card).backgroundColor, dark: DARK.has(kind) || document.documentElement.dataset.theme === 'dark' };
+      return { color: getComputedStyle(card).backgroundColor, dark: isStrong(kind) || document.documentElement.dataset.theme === 'dark' };
     });
     return () => setTone(null);
   }, [kind]);
-
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const by = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
-      if (!by || e.altKey || e.metaKey || e.ctrlKey || document.querySelector('[role=dialog]') || (e.target as HTMLElement).closest('input, select, textarea')) return;
-      e.preventDefault();
-      go(live.current.at + by);
-    };
-    document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
-  }, [go]);
 
   const answer = (card: FeedCard, a: FeedAnswer) => {
     buzz(wasRight(card, a) ? 'success' : a === 'shaky' ? 'tap' : 'miss');
@@ -115,26 +82,27 @@ export default function Feed({ audience }: { audience: Audience }) {
   }, [answered]);
 
   const streak = currentStreak(p);
+  const lit = round.cards.flatMap((c, i) => ((asks(c) ? round.answers[c.key] !== undefined : i <= round.at) ? [i] : []));
+  const header = (
+    <>
+      <EdProgressSegmented segments={round.cards.length} filled={lit} ariaLabel="This round" valueText={finished ? 'End of the round' : `Card ${round.at + 1} of ${round.cards.length}`} />
+      <Link to="/progress" className="feed-stat">
+        <span><EdIcon name="Flame" size="sm" aria-hidden /> {streak ? days(streak) : 'Start a streak'}</span>
+        <span><EdIcon name="Star" size="sm" aria-hidden /> {xpToday(p)} points today</span>
+      </Link>
+    </>
+  );
   return (
-    <div className="feed">
-      <header ref={head} className={`feed-head on-${kind}`}>
-        <div className="feed-segs" role="img" aria-label={finished ? 'End of the round' : `Card ${round.at + 1} of ${round.cards.length}`}>
-          {round.cards.map((c, i) => <i key={c.key} className={(asks(c) ? round.answers[c.key] !== undefined : i <= round.at) ? 'on' : undefined} />)}
-        </div>
-        <Link to="/progress" className="feed-stat">
-          <span><EdIcon name="Flame" size="sm" aria-hidden /> {streak ? days(streak) : 'Start a streak'}</span>
-          <span><EdIcon name="Star" size="sm" aria-hidden /> {xpToday(p)} points today</span>
-        </Link>
-      </header>
-      <div ref={box} className="feed-cards" onScroll={settle} inert={reading !== null}>
+    <div ref={box} className="feed">
+      <EdSwipeFeed
+        ref={feed} label="Today’s cards" defaultIndex={round.at} onIndexChange={(i) => i !== live.current.at && update(moveTo(live.current, i))}
+        header={header} headerTone={toneOf(kind)} headerClassName={`on-${kind}`} pageKeys inert={reading !== null}
+      >
         {round.cards.map((card, i) => (
-          <section key={card.key} className={`fcard on-${card.kind}`} aria-label={`${kindOf(card)}, card ${i + 1} of ${round.cards.length}`} tabIndex={-1} onClickCapture={(e) => glide(e.currentTarget)}>
-            <p className="fkind">{kindOf(card)}</p>
-            <CardBody card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
-          </section>
+          <FeedCardView key={card.key} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(i + 1)} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
-        <Finish round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
-      </div>
+        <Finish key="finish" round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
+      </EdSwipeFeed>
       {reading && <LessonSheet {...reading} onClose={() => setReading(null)} />}
     </div>
   );
@@ -148,30 +116,30 @@ function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progr
   const next = nextUp(p, audience);
   const topic = next?.kind === 'topic' ? next.topic : null;
   const cover = topic && coverOf(p, topic);
+  const actions = (
+    <>
+      {skipped > 0 && <FeedButton onClick={onBack}>Go back to them</FeedButton>}
+      <FeedButton variant={skipped ? 'secondary' : 'ink'} onClick={onMore}>Keep going</FeedButton>
+      <FeedButton variant="secondary" asChild><Link to="/path">See your path</Link></FeedButton>
+    </>
+  );
   return (
-    <section className="fcard on-finish" aria-label="End of the round" tabIndex={-1}>
-      <div className="fmid">
-        <h2>{skipped ? `${skipped} card${skipped === 1 ? '' : 's'} left` : 'Done for today'}</h2>
-        <p className="flead">{skipped ? 'You swiped past some. Go back to them, or carry on.' : 'That’s enough to keep it fresh. Come back tomorrow, or keep going if you’re enjoying it.'}</p>
-        <div className="ftally">
-          <div><b>{rightIn(round)}</b><span>right or solid</span></div>
-          <div><b>{solid}</b><span>objections solid so far</span></div>
-          <div><b>{streak}</b><span>day{streak === 1 ? '' : 's'} in a row</span></div>
-        </div>
-        {cleared.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Lesson cleared: {cleared.join(', ')}</p>}
-        {topic && cover && (
-          <p>
-            {cleared.length > 0 ? 'Next lesson' : 'Your lesson'}: <Link to={`/topic/${topic.id}`}>{topic.title}</Link>
-            {!cleared.length && <> · {cover.ideas ? topic.lesson.length : topic.lesson.filter((_, i) => p.ideas[ideaKey(topic.id, i)]).length} of {topic.lesson.length} parts read, {topic.objections.filter((o) => p.drills[o.id]).length} of {topic.objections.length} objections answered</>}
-          </p>
-        )}
-        <ReminderCard offer />
+    <EdSwipeCard tone={toneOf('finish')} className="fcard on-finish" label="End of the round" actions={actions}>
+      <h2>{skipped ? `${skipped} card${skipped === 1 ? '' : 's'} left` : 'Done for today'}</h2>
+      <p className="flead">{skipped ? 'You swiped past some. Go back to them, or carry on.' : 'That’s enough to keep it fresh. Come back tomorrow, or keep going if you’re enjoying it.'}</p>
+      <div className="ftally">
+        <div><b>{rightIn(round)}</b><span>right or solid</span></div>
+        <div><b>{solid}</b><span>objections solid so far</span></div>
+        <div><b>{streak}</b><span>day{streak === 1 ? '' : 's'} in a row</span></div>
       </div>
-      <div className="ffoot">
-        {skipped > 0 && <button type="button" className="fbtn" onClick={onBack}>Go back to them</button>}
-        <button type="button" className={`fbtn${skipped ? ' line' : ''}`} onClick={onMore}>Keep going</button>
-        <Link className="fbtn line" to="/path">See your path</Link>
-      </div>
-    </section>
+      {cleared.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Lesson cleared: {cleared.join(', ')}</p>}
+      {topic && cover && (
+        <p>
+          {cleared.length > 0 ? 'Next lesson' : 'Your lesson'}: <Link to={`/topic/${topic.id}`}>{topic.title}</Link>
+          {!cleared.length && <> · {cover.ideas ? topic.lesson.length : topic.lesson.filter((_, i) => p.ideas[ideaKey(topic.id, i)]).length} of {topic.lesson.length} parts read, {topic.objections.filter((o) => p.drills[o.id]).length} of {topic.objections.length} objections answered</>}
+        </p>
+      )}
+      <ReminderCard offer />
+    </EdSwipeCard>
   );
 }

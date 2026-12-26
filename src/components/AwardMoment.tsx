@@ -54,7 +54,7 @@ export default function AwardMoment() {
       <AwardSeal key={award.id} id={award.id} on />
       <h2 id="award-title">{award.title}</h2>
       <p>{award.earned}</p>
-      <button ref={button} type="button" className="award-close fbtn" onClick={close}>Continue</button>
+      <button ref={button} type="button" className="award-close" onClick={close}>Continue</button>
     </div>
   );
 }
