@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import Back from '../components/Back';
 import Motto from '../components/Motto';
+import { READERS } from '../lib/clips';
 import { isNative } from '../lib/native';
 
 export default function About() {
@@ -67,7 +68,7 @@ export default function About() {
         <p>
           The voices you hear are not people in a studio. They are computer voices made by{' '}
           <a href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">ElevenLabs</a>, reading the words on the
-          screen. Citations in parentheses are left out. Choose between two voices in <Link to="/settings">Settings</Link>.
+          screen. Citations in parentheses are left out.{READERS.length > 1 && <> Choose between two voices in <Link to="/settings">Settings</Link>.</>}
         </p>
       </section>
       <section className="card lesson">

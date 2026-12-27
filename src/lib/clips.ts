@@ -9,10 +9,12 @@ import { store } from './store';
 const PLACE = isNative ? 'https://djordan25.github.io/MyProject/voice' : 'voice';
 
 export type Reader = 'philippa' | 'james';
-export const READERS: { id: Reader; label: string }[] = [{ id: 'philippa', label: 'Female' }, { id: 'james', label: 'Male' }];
+/** Those whose recordings are made. Add 'james' once his are: until then, choosing him would give the device's own voice. */
+const RECORDED: Reader[] = ['philippa'];
+export const READERS = ([{ id: 'philippa', label: 'Female' }, { id: 'james', label: 'Male' }] as const).filter((r) => RECORDED.includes(r.id));
 
 const KEY = 'apologetics-voice';
-export const getReader = (): Reader => (store.get(KEY) === 'james' ? 'james' : 'philippa');
+export const getReader = (): Reader => READERS.find((r) => r.id === store.get(KEY))?.id ?? 'philippa';
 export const setReader = (r: Reader): void => store.set(KEY, r);
 
 /** The name of the recording of these words (cyrb53: short, and the same everywhere; a test makes sure no two are alike). */

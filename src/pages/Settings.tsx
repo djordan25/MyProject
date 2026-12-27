@@ -32,7 +32,7 @@ export default function Settings() {
         </EdRadioGroup>
       </section>
       <ReminderCard />
-      {canSpeak && <Voice />}
+      {canSpeak && READERS.length > 1 && <Voice />}
       {isNative && <Vibration />}
       <section className="setting">
         <h2>Colors</h2>

@@ -45,14 +45,16 @@ describe('reading aloud from recordings', () => {
   it('plays each one in the chosen voice, asking for it once', async () => {
     const ask = vi.fn(async (_: string) => found());
     vi.stubGlobal('fetch', ask);
-    const { setReader } = await import('./clips');
+    const { READERS, setReader } = await import('./clips');
     await read(['One.', 'Two.', 'One.']);
     expect(FakeAudio.played).toHaveLength(3);
     expect(ask.mock.calls.map(([url]) => url).every((url) => /^voice\/philippa\/\w+\.mp3$/.test(url))).toBe(true);
     expect(ask).toHaveBeenCalledTimes(2);
-    setReader('james');
-    await read(['One.']);
-    expect(ask.mock.lastCall?.[0]).toMatch(/^voice\/james\//);
+    for (const r of READERS) {
+      setReader(r.id);
+      await read(['Three.']);
+      expect(ask.mock.lastCall?.[0]).toMatch(new RegExp(`^voice/${r.id}/`));
+    }
     expect(said).toEqual([]);
   });
 
