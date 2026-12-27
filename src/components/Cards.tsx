@@ -13,6 +13,7 @@ import { KIND_LABEL, parseRef } from '../lib/references';
 import { compareRecall, firstLetters, suggestFromRecall, verseText, type RecallMode } from '../lib/verses';
 import ArgumentDiagram from './ArgumentDiagram';
 import Emblem from './Emblem';
+import { spoken } from '../lib/spoken';
 import ListenButton from './ListenButton';
 import RefText from './RefText';
 import Seal from './Seal';
@@ -261,7 +262,7 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
         ? <p key="verse" ref={verse} tabIndex={-1} className={`fverse${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
         : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
       {typing && !shown && help !== 'read' && <Draft label="Type the verse" value={draft} onChange={setDraft} />}
-      {practice && passage && (shown || help === 'read') && <div><ListenButton segments={[{ text: `${card.ref}. ${text}` }]} /></div>}
+      {practice && passage && (shown || help === 'read') && <div><ListenButton segments={[{ text: spoken.passage(card.ref, passage) }]} /></div>}
     </Shell>
   );
 }

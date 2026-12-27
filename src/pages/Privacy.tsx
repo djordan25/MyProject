@@ -26,8 +26,10 @@ export default function Privacy() {
         </p>
         <h2>Listening</h2>
         <p>
-          Lessons are read aloud by the voice built into your phone or browser. Some voices work over the internet, in
-          which case the company that makes the voice handles the text being read.
+          What you listen to is a recording, downloaded from this app’s website the first time you play it and then kept
+          on your device. GitHub hosts the website and keeps ordinary server records of downloads, such as internet
+          addresses. Without a connection, the voice built into your phone or browser reads instead. Some of those voices
+          work over the internet, in which case the company that makes the voice handles the text being read.
         </p>
         <h2>Supporting the app</h2>
         <p>

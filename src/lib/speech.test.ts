@@ -1,5 +1,11 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { quiet, speak } from './speech';
+import { objectionSegments } from '../components/ListenButton';
+import { topics } from '../content';
+import passages from '../content/data/passages.json';
+import { clipName, getReader } from './clips';
+import type { Passage } from './passages';
+import { forSpeech, quiet, speak } from './speech';
+import { recordings, spoken } from './spoken';
 
 /** A stand-in for the browser's voice: a second to a sentence, one after another, and a word to each one cut off. */
 interface Utterance { text: string; onend?: () => void; onerror?: () => void }
@@ -62,5 +68,32 @@ describe('reading aloud', () => {
     vi.runAllTimers();
     expect(said).toEqual(['One.']);
     expect(heard.onEnd.mock.calls.length + heard.onCut.mock.calls.length).toBe(0);
+  });
+});
+
+describe('recordings', () => {
+  const lists = recordings(topics, passages as unknown as Record<string, Passage>);
+  const every = Object.values(lists).flat();
+
+  it('have a name each', () => {
+    expect(new Set(every.map(clipName)).size).toBe(new Set(every).size);
+  });
+
+  it('are named as the app will ask for them', () => {
+    const names = new Set(every.map(clipName));
+    const o = topics[0].objections[0];
+    for (const { text } of objectionSegments(o, true)) expect(names.has(clipName(forSpeech(text)))).toBe(true);
+    for (const ref of ['John 3:16', 'Quran 4:157', 'Sahih al-Bukhari 4987']) {
+      expect(names.has(clipName(forSpeech(spoken.passage(ref, (passages as unknown as Record<string, Passage>)[ref]))))).toBe(true);
+    }
+  });
+
+  it('say numbers, names and signs as a person would', () => {
+    expect(forSpeech('1 Peter 3:15. Success ≠ truth. Variants = evidence. 1 + 1 = 2. The LORD said')).toBe('First Peter 3, verse 15. Success is not truth. Variants: evidence. 1 + 1 = 2. The Lord said');
+    expect(every.filter((t) => /[≠→<>[\]{}|*_#]/.test(t))).toEqual([]);
+  });
+
+  it('are Philippa’s unless the learner chooses otherwise', () => {
+    expect(getReader()).toBe('philippa');
   });
 });

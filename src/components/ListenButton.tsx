@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { canSpeak, speak, type Segment } from '../lib/speech';
+import { spoken } from '../lib/spoken';
+import type { Objection } from '../content';
 
 /** A small play/stop button that reads the given segments aloud. Renders nothing where speech is unavailable. */
 export default function ListenButton({ segments, label = 'Listen' }: { segments: Segment[]; label?: string }) {
@@ -32,8 +34,8 @@ export default function ListenButton({ segments, label = 'Listen' }: { segments:
 }
 
 /** What to read for an objection: the objection, then (if shown) the model answer and key points. */
-export function objectionSegments(o: { objection: string; response: string; keyPoints: string[] }, withAnswer: boolean): Segment[] {
-  const head: Segment[] = [{ text: `They say: ${o.objection}`, pauseAfter: withAnswer ? 900 : 0 }];
+export function objectionSegments(o: Objection, withAnswer: boolean): Segment[] {
+  const head: Segment[] = [{ text: spoken.objection(o), pauseAfter: withAnswer ? 900 : 0 }];
   if (!withAnswer) return head;
-  return [...head, { text: `A strong answer. ${o.response}`, pauseAfter: 700 }, { text: `Key points. ${o.keyPoints.join(' ')}` }];
+  return [...head, { text: spoken.answer(o), pauseAfter: 700 }, { text: spoken.points(o) }];
 }

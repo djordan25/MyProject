@@ -2,12 +2,16 @@ import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdRadio, EdRadioGroup, EdSwitch } from 'editorial-ui';
 import Back from '../components/Back';
+import ListenButton from '../components/ListenButton';
 import ReminderCard from '../components/ReminderCard';
+import { getReader, READERS, setReader, type Reader } from '../lib/clips';
 import { clearFeed } from '../lib/feedState';
 import { buzz, setVibrates, vibrates } from '../lib/haptics';
 import { bridge, isNative } from '../lib/native';
 import { AUDIENCES, setAudience, useAudience, type Audience } from '../lib/profile';
 import { progress } from '../lib/progress';
+import { canSpeak, quiet } from '../lib/speech';
+import { spoken } from '../lib/spoken';
 import { applyTheme, loadTheme, type Theme } from '../lib/theme';
 
 const THEMES: [Theme, string][] = [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']];
@@ -28,6 +32,7 @@ export default function Settings() {
         </EdRadioGroup>
       </section>
       <ReminderCard />
+      {canSpeak && <Voice />}
       {isNative && <Vibration />}
       <section className="setting">
         <h2>Colors</h2>
@@ -51,6 +56,27 @@ export default function Settings() {
         </div>
       </section>
     </>
+  );
+}
+
+/** Whose recordings are played wherever there is a Listen button. */
+function Voice() {
+  const [reader, choose] = useState(getReader);
+  return (
+    <section className="setting">
+      <h2>Voice for listening</h2>
+      <EdRadioGroup
+        aria-label="Voice for listening" orientation="horizontal" className="list choices" value={reader}
+        onValueChange={(r) => {
+          quiet();
+          setReader(r as Reader);
+          choose(r as Reader);
+        }}
+      >
+        {READERS.map((r) => <EdRadio key={r.id} value={r.id} label={r.label} />)}
+      </EdRadioGroup>
+      <div className="voice-try"><ListenButton key={reader} segments={[{ text: spoken.sample }]} label="Hear this voice" /></div>
+    </section>
   );
 }
 

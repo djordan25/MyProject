@@ -63,6 +63,14 @@ export default function About() {
         </p>
       </section>
       <section className="card lesson">
+        <h2>The voices</h2>
+        <p>
+          The voices you hear are not people in a studio. They are computer voices made by{' '}
+          <a href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">ElevenLabs</a>, reading the words on the
+          screen. Citations in parentheses are left out. Choose between two voices in <Link to="/settings">Settings</Link>.
+        </p>
+      </section>
+      <section className="card lesson">
         <h2>How accuracy is checked</h2>
         <p>
           Every reference must point to a real verse or hadith, and every quotation that is followed by a reference

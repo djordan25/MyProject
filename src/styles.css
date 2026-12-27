@@ -230,6 +230,7 @@ textarea:not([class]):focus { outline: none; border-color: var(--ed-color-border
 .listen-btn:disabled { opacity: 0.6; cursor: progress; }
 .listen-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .listen-btn svg rect { fill: currentColor; stroke: none; }
+.voice-try { margin-top: var(--ed-space-3); }
 .listen-btn[aria-pressed='true'] { background: var(--ed-color-brand); border-color: var(--ed-color-brand); color: var(--ed-color-brand-contrast); }
 
 /* ---------- Practice ---------- */

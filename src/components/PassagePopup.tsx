@@ -2,6 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useLayoutEffect, use
 import { useLocation } from 'react-router-dom';
 import { loadPassages, type Passage } from '../lib/passages';
 import { parseRef } from '../lib/references';
+import { spoken } from '../lib/spoken';
+import ListenButton from './ListenButton';
 import { EdIcon } from 'editorial-ui';
 import { progress, useProgress } from '../lib/progress';
 
@@ -150,6 +152,7 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
             <a className="passage-link" href={parsed.url} target="_blank" rel="noopener noreferrer">
               {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} <span aria-hidden>{'↗\uFE0E'}</span>
             </a>
+            {(passage?.v || passage?.s) && <ListenButton segments={[{ text: spoken.passage(ref, passage) }]} />}
             {parsed.kind === 'bible' && passage?.v && (
               <button type="button" className="listen-btn" aria-pressed={saved} onClick={() => progress.toggleVerse(ref)}>
                 <EdIcon name={saved ? 'BookmarkCheck' : 'Bookmark'} size="sm" />
