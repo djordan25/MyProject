@@ -1,0 +1,87 @@
+# Sends the iPhone app to TestFlight, Apple's app for trying versions that are not in the App Store: after every merge
+# that changes the app, or from the Actions tab for any branch. The same build can later be submitted to the App Store.
+# Keep this file's name: the build number is the count of its runs, and Apple takes no number twice.
+name: TestFlight
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'ios/**'
+      - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'vite.config.ts'
+      - 'capacitor.config.ts'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: testflight # one at a time, and never stopped halfway through
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - id: check
+        run: node .github/release/app-store.mjs check
+        env:
+          APP_STORE_KEY: ${{ secrets.APP_STORE_KEY }}
+          APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
+          APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
+
+  send:
+    needs: check
+    if: needs.check.outputs.ready == 'true'
+    runs-on: macos-15-intel # the Apple silicon machines are often fully booked
+    timeout-minutes: 60
+    outputs:
+      build: ${{ steps.number.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false } # the saved login would be sent in place of the design kit's key
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: ./.github/actions/install
+        with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
+      - run: npm test
+      - run: npm run build:app
+      - id: number
+        run: |
+          build=$GITHUB_RUN_NUMBER
+          [ "$GITHUB_RUN_ATTEMPT" = 1 ] || build=$build.$GITHUB_RUN_ATTEMPT # a second try needs a number of its own
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+      - name: Build
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" # the App Store requires this one or later
+          bash .github/release/ios.sh archive
+        env:
+          BUILD: ${{ steps.number.outputs.build }}
+      - name: Sign and send to Apple
+        run: bash .github/release/ios.sh send
+        env: # given to this step only: nothing that npm downloads runs with it
+          APP_STORE_KEY: ${{ secrets.APP_STORE_KEY }}
+          APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
+          APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
+
+  arrive:
+    needs: send
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: node .github/release/app-store.mjs wait
+        env:
+          APP_STORE_KEY: ${{ secrets.APP_STORE_KEY }}
+          APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
+          APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
+          BUILD: ${{ needs.send.outputs.build }}

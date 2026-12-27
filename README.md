@@ -136,10 +136,14 @@ npx cap open ios              # Xcode, on a Mac
 
 Run `npm run build:app` after any change to the app, before building in Android Studio or Xcode. `.github/workflows/apps.yml` builds both apps and tries them on a simulated phone (`.github/device-checks/`) whenever the phone side changes; screenshots are attached to each run.
 
-**Releasing.** Raise `version` in `package.json` and `MARKETING_VERSION` in the Xcode project together. Every upload also needs a higher build number (`BUILD_NUMBER` for Android, `CURRENT_PROJECT_VERSION` for iPhone).
+**Releasing.** Raise `version` in `package.json` for a new version. Every upload also needs a higher build number (`BUILD_NUMBER` for Android; the iPhone's is set by the workflow below).
 
 - *Google Play:* make an upload key once with `keytool -genkeypair -keystore upload.jks -alias upload -keyalg RSA -validity 10000` and keep it, with its password, somewhere safe and outside the repository. Set `ANDROID_KEYSTORE`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`, then run `./gradlew bundleRelease` in `android/` and upload the `.aab`.
-- *App Store:* open the project in Xcode, choose the developer team, then Product → Archive → Distribute.
+- *App Store:* `.github/workflows/testflight.yml` builds, signs and sends the iPhone app to TestFlight after every merge that changes it, or for any branch from Actions → TestFlight → Run workflow. No Mac is needed, and any of these builds can be submitted to the App Store later. It waits until Apple has gone through the build, so a green run means that it can be installed. Set up once:
+  1. Register the App ID `com.apologeticstrainer.app` under [Identifiers](https://developer.apple.com/account/resources/identifiers/list), and add the app with it in [App Store Connect](https://appstoreconnect.apple.com/apps).
+  2. In App Store Connect, under Users and Access → Integrations, make a **team key with Admin access** (Apple signs for the store with no lesser one). Its file can be downloaded only once.
+  3. Save three secrets in the repository's Settings → Secrets and variables → Actions: `APP_STORE_KEY` (the whole text of the `.p8` file), `APP_STORE_KEY_ID` and `APP_STORE_ISSUER_ID`. Until then the workflow sends nothing.
+  4. Under the app's TestFlight tab, make an internal testing group with automatic distribution on, and add the testers.
 - The app's identity, `com.apologeticstrainer.app` (in `capacitor.config.ts` and both projects), cannot change after the first upload.
 - *Products to create before Support this app can sell anything* (until then its page says the store cannot be reached). The names are fixed in `src/lib/support.ts`, and the app shows the store's own prices:
 

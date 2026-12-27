@@ -12,6 +12,7 @@ on:
       - 'package-lock.json'
       - '.github/workflows/apps.yml'
       - '.github/device-checks/**'
+      - '.github/release/**'
   workflow_dispatch:
 
 permissions:
@@ -86,10 +87,9 @@ jobs:
           xcodebuild -version
           xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO -quiet build
-      - name: Build for a real iPhone, unsigned
-        run: |
-          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos \
-            -destination 'generic/platform=iOS' -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Build for a real iPhone, unsigned, as testflight.yml does
+        run: bash .github/release/ios.sh archive
+        env: { BUILD: '${{ github.run_number }}' }
       - name: Try it on a simulated iPhone
         run: bash .github/device-checks/ios.sh
       - if: always()
