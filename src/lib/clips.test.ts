@@ -66,6 +66,15 @@ describe('reading aloud from recordings', () => {
     expect(FakeAudio.played).toHaveLength(1);
   });
 
+  it('asks again for one the server was too busy to send', async () => {
+    const answers = [new Response('', { status: 503 }), found()];
+    vi.stubGlobal('fetch', async () => answers.shift());
+    await read(['One.']);
+    await read(['One.']);
+    expect(said).toEqual(['One.']);
+    expect(FakeAudio.played).toHaveLength(1);
+  });
+
   it('does not keep trying without a connection', async () => {
     const ask = vi.fn(async () => { throw new TypeError('Failed to fetch'); });
     vi.stubGlobal('fetch', ask);
