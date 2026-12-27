@@ -1,0 +1,61 @@
+name: Voice
+
+# Records what the app reads aloud with ElevenLabs. It spends credits, so it runs only when someone starts it by hand.
+# Only texts without a recording are sent. See “Recordings” in the README.
+on:
+  workflow_dispatch:
+    inputs:
+      reader:
+        description: Voice
+        type: choice
+        options: [philippa, james]
+      what:
+        description: What to record
+        type: choice
+        options: [answers, passages, everything]
+      most:
+        description: Stop before this many characters have been sent
+        default: '270000'
+      dry:
+        description: Only count, and spend nothing
+        type: boolean
+        default: true
+
+permissions:
+  contents: write # the recordings are kept with a release
+  actions: write # to publish the website with them
+
+concurrency:
+  group: voice
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: ./.github/actions/install
+        with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: bash scripts/voice-store.sh fetch voice
+      - id: record
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          READER: ${{ inputs.reader }}
+          WHAT: ${{ inputs.what }}
+          MOST: ${{ inputs.most }}
+          DRY: ${{ inputs.dry && '--dry' || '' }}
+        run: node scripts/record-voice.mjs --to voice --reader "$READER" --what "$WHAT" --most "$MOST" $DRY
+      # Whatever was recorded has been paid for, so it is kept even if the step was cut short.
+      - if: ${{ !cancelled() && !inputs.dry && steps.record.outcome != 'skipped' }}
+        env: { READER: "${{ inputs.reader }}" }
+        run: bash scripts/voice-store.sh save voice "$READER"
+      - if: ${{ !inputs.dry && github.ref_name == github.event.repository.default_branch }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"

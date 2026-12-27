@@ -4,6 +4,7 @@ import type { Drill } from '../lib/due';
 import { bridge, isNative } from '../lib/native';
 import { progress } from '../lib/progress';
 import { speak } from '../lib/speech';
+import { spoken } from '../lib/spoken';
 import { CardButton } from './Cards';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
@@ -46,10 +47,11 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
   useEffect(() => {
     if (!playing) return;
     const said: { id: Phase; text: string; pauseAfter: number }[] = [
-      { id: 'objection', text: `${topic.title}. They say: ${o.objection}`, pauseAfter: 300 },
-      ...(think ? [{ id: 'think' as const, text: 'How would you answer?', pauseAfter: think * 1000 }] : []),
-      { id: 'answer', text: `A strong answer. ${o.response}`, pauseAfter: 600 },
-      { id: 'points', text: `Key points. ${o.keyPoints.join(' ')}`, pauseAfter: 1500 },
+      { id: 'objection', text: spoken.title(topic), pauseAfter: 400 },
+      { id: 'objection', text: spoken.objection(o), pauseAfter: 300 },
+      ...(think ? [{ id: 'think' as const, text: spoken.prompt, pauseAfter: think * 1000 }] : []),
+      { id: 'answer', text: spoken.answer(o), pauseAfter: 600 },
+      { id: 'points', text: spoken.points(o), pauseAfter: 1500 },
     ];
     stop.current = speak(said, {
       onSegment: (k) => to(said[k].id),

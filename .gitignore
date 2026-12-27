@@ -8,3 +8,6 @@ npm-debug.log*
 .sources
 *.tsbuildinfo
 dist-app
+
+# Recordings, kept with the release named “voice”
+/voice/

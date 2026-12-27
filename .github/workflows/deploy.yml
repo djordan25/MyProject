@@ -28,6 +28,9 @@ jobs:
         with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
       - run: npm test
       - run: npm run build
+      # The recordings are kept with the release named “voice”, because they would make the repository very large.
+      - run: bash scripts/voice-store.sh fetch dist/voice
+        env: { GH_TOKEN: '${{ github.token }}' }
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -1,0 +1,125 @@
+import { isNative } from './native';
+import { store } from './store';
+
+/**
+ * Recordings of what the app reads aloud, made with ElevenLabs by scripts/record-voice.mjs. They are on the website and
+ * not in the phone app, which they would make hundreds of megabytes larger: each is downloaded the first time it is
+ * played, and kept. Each is named after its words, so a text that is edited has none until it is recorded again.
+ */
+const PLACE = isNative ? 'https://djordan25.github.io/MyProject/voice' : 'voice';
+
+export type Reader = 'philippa' | 'james';
+export const READERS: { id: Reader; label: string }[] = [{ id: 'philippa', label: 'Female' }, { id: 'james', label: 'Male' }];
+
+const KEY = 'apologetics-voice';
+export const getReader = (): Reader => (store.get(KEY) === 'james' ? 'james' : 'philippa');
+export const setReader = (r: Reader): void => store.set(KEY, r);
+
+/** The name of the recording of these words (cyrb53: short, and the same everywhere; a test makes sure no two are alike). */
+export function clipName(words: string): string {
+  let a = 0xdeadbeef, b = 0x41c6ce57;
+  for (let i = 0; i < words.length; i++) {
+    const c = words.charCodeAt(i);
+    a = Math.imul(a ^ c, 2654435761);
+    b = Math.imul(b ^ c, 1597334677);
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36).padStart(11, '0');
+}
+
+/* ---------- Kept recordings ---------- */
+
+const KEPT = 'clips';
+let shelf: Promise<IDBDatabase> | undefined;
+const openShelf = () =>
+  (shelf ??= new Promise((resolve, reject) => {
+    const r = indexedDB.open('apologetics-voice', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore(KEPT);
+    r.onsuccess = () => resolve(r.result);
+    r.onerror = () => reject(r.error);
+  }));
+
+/** Kept as bytes, because some phones lose track of the files behind a saved blob. */
+async function kept(path: string): Promise<ArrayBuffer | undefined> {
+  const db = await openShelf();
+  return new Promise((resolve, reject) => {
+    const r = db.transaction(KEPT).objectStore(KEPT).get(path);
+    r.onsuccess = () => resolve(r.result as ArrayBuffer | undefined);
+    r.onerror = () => reject(r.error);
+  });
+}
+const keep = async (path: string, bytes: ArrayBuffer) => void (await openShelf()).transaction(KEPT, 'readwrite').objectStore(KEPT).put(bytes, path);
+
+/* ---------- Getting one ---------- */
+
+const asked = new Map<string, Promise<Blob | null>>();
+const WAIT = 6000;
+/** After a failed download the next minute goes without, so that a reading is not held up again at every line. */
+const REST = 60_000;
+let lost = -REST;
+
+async function find(path: string): Promise<Blob | null> {
+  const old = await kept(path).catch(() => undefined);
+  if (old) return new Blob([old], { type: 'audio/mpeg' });
+  if (performance.now() - lost < REST) throw new Error('Out of reach');
+  const r = await fetch(`${PLACE}/${path}.mp3`, { signal: AbortSignal.timeout(WAIT) }).catch((e: Error) => {
+    lost = performance.now();
+    throw e;
+  });
+  // A server that has no such file may answer with a page.
+  if (!r.ok || /text\/html/.test(r.headers.get('content-type') ?? '')) return null;
+  const bytes = await r.arrayBuffer();
+  void keep(path, bytes).catch(() => undefined); // it plays all the same if there is no room to keep it
+  return new Blob([bytes], { type: 'audio/mpeg' });
+}
+
+/** The recording of these words in the chosen voice, or null when there is none or it cannot be reached. */
+export function getClip(words: string): Promise<Blob | null> {
+  const path = `${getReader()}/${clipName(words)}`;
+  const before = asked.get(path);
+  if (before) return before;
+  const now = find(path).catch(() => {
+    asked.delete(path); // out of reach for now, so the next one to ask tries again
+    return null;
+  });
+  if (asked.size > 40) asked.clear(); // those played long ago are kept on the device, and need no memory
+  asked.set(path, now);
+  return now;
+}
+
+/* ---------- Playing one ---------- */
+
+export const canPlayClips = typeof Audio !== 'undefined' && typeof indexedDB !== 'undefined';
+let player: HTMLAudioElement | undefined;
+let source = '';
+const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+
+/** Browsers let a page make a sound only as something is pressed. This is called then, so that a recording may start a moment later. */
+export function readyPlayer(): void {
+  if (!canPlayClips || player) return;
+  player = new Audio(SILENCE);
+  void player.play().catch(() => undefined);
+}
+
+export function stopClip(): void {
+  if (!player) return;
+  player.onended = player.onerror = null;
+  player.pause();
+}
+
+/** Plays a recording. True once it has been heard to its end, false if it would not play. */
+export function playClip(clip: Blob, rate: number): Promise<boolean> {
+  return new Promise((resolve) => {
+    player ??= new Audio();
+    stopClip();
+    const last = source;
+    source = URL.createObjectURL(clip);
+    player.onended = () => resolve(true);
+    player.onerror = () => resolve(false);
+    player.src = source;
+    URL.revokeObjectURL(last);
+    player.defaultPlaybackRate = player.playbackRate = rate;
+    player.play().catch((e: Error) => e.name !== 'AbortError' && resolve(false));
+  });
+}

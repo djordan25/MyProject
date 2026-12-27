@@ -68,7 +68,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 - **What's due:** the big button on the Progress page starts a round of only what is due for review (`/due`): up to five objections, five From memory items, ten quiz questions and three memory verses, with another round offered while anything is still due (`src/lib/due.ts`). When that comes from more than one track, or from memory verses too, each also has a row of its own that starts a round of just those (`/due/:trackId`).
 - **First-run focus:** a first visit shows one full-screen card, drawn like the feed's: what the app is for, and one question, who you are preparing to talk with (a skeptical friend, a Muslim friend or coworker, your own doubts, or everything). The answer is marked at once, and the card lifts away as a swiped card does. It orders the tracks, the next step and the feed. Change it in Settings.
 - **How it works** (`src/components/Intro.tsx`): shown once, after that first question and before any practice, on three or four cards that are swiped as every other card is: one card at a time, answer before you look, a few minutes and then you're done (with an offer of a daily reminder), and, in the phone app, that the app is free and a tip is welcome but never required. It can be skipped, and is in Settings to look at again.
-- **Listen:** in the options of Practice → Answer objections, choose Listen to hear each objection, pause to answer in your head, then hear a strong answer and the key points, hands-free. An objection's full answer has a Listen button too. Uses the device's built-in voices; citations in parentheses are skipped. Some phones pause speech when the screen locks.
+- **Listen:** in the options of Practice → Answer objections, choose Listen to hear each objection, pause to answer in your head, then hear a strong answer and the key points, hands-free. An objection's full answer has a Listen button too. Bible, Quran and hadith popups have one too. The voice is a recording, Female or Male as chosen in Settings (see [Recordings](#recordings)); citations in parentheses are skipped. Some phones pause it when the screen locks.
 - **Share a card:** on an objection's full answer, Share card makes a 1080×1350 image of the objection, answer, key points and references, and opens the share sheet (or downloads it on desktop).
 - **Memory verses:** tap Memorize on any Bible passage's popup, or pick from starter sets on the Memory verses page (Practice → Memory verses, `/verses`). Recall a verse with the full text, with only first letters, or from memory; a typed attempt is checked word by word. Verses use the same confidence ratings and review schedule as objections, and one due verse joins the feed. The starter list is in `src/lib/verses.ts`; a test checks each one is in the bundled Berean text.
 - **Conversations:** a private journal of real conversations (Progress → Conversations, `/journal`): who, when, what came up, notes and a next step. Tag the objections that came up by typing roughly what was said; tagged objections you have practiced become due for review, and Practice these opens just those. Entries are saved on the device and included in the progress backup.
@@ -84,6 +84,15 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 - **Summary tab:** each topic has a printable one-page review of its main points and objections.
 - **Glossary:** Islamic terms in plain English (`src/content/glossary.ts`).
 - **Progress backup:** download or restore progress in Settings. If part of a saved record is damaged, only that part is dropped. Tabs open side by side share their progress, and a new version of the site loads when the learner next changes page, never during a round.
+
+## Recordings
+
+Everything with a Listen button is recorded with [ElevenLabs](https://elevenlabs.io), in two voices: Philippa (Female, the default) and James (Male). `src/lib/spoken.ts` holds the words of every recording and `src/lib/clips.ts` finds, plays and keeps them. Where there is no recording, or no connection the first time, the device's own voice reads instead.
+
+- Each recording is an MP3 named after its words, so a text that is edited falls back to the device's voice until it is recorded again.
+- They are kept as `philippa.zip` and `james.zip` with the release named `voice` and not in the repository. The deploy puts them on the website under `voice/`; the phone apps download each from there the first time it is played.
+- To record: Actions → Voice → Run workflow. It needs an `ELEVENLABS_API_KEY` secret from an account on a paid plan, sends only texts without a recording, and stops at the number of characters you give it. It starts with “Only count” on, which spends nothing.
+- To count on your own computer: `node scripts/record-voice.mjs --to voice --reader philippa --what everything --dry`
 
 ## The guided path, points and games
 
@@ -128,7 +137,7 @@ The iPhone and Android apps are this same app, built with `--mode native` and wr
 - **Safer progress:** a second copy in the phone's own settings store, brought back if the phone clears the web view's storage.
 - **Support this app** (Settings → Support this app, `src/pages/Support.tsx`): the app is free and nothing is locked. Someone who wants to help pay for it can leave a one-time tip or start a Supporter plan, bought through the phone's own store with `@capgo/native-purchases` (no account, no server, and nothing about the buyer reaches the app). A Supporter may choose another home-screen icon (`HomeIconPlugin` in each phone project). The last card of “How it works” mentions it on a first visit. After that the only invitation is one quiet card at the end of a Today round: not before ten days of practice, at most once in ninety days, never beside the reminder offer, and “Don’t show this again” ends it for good (`mayAsk` in `src/lib/support.ts`). These are payments to the app's maker, so the wording never says “donation.”
 - **Vibration** (`src/lib/haptics.ts`): a light tap as each card settles into place and when an answer is marked, with a switch in Settings.
-- The phone's voice for Listen, the share sheet for cards and backups, the Android back button, and status bar colors that follow the theme. Print is hidden.
+- The phone's own voice where Listen has no recording, the share sheet for cards and backups, the Android back button, and status bar colors that follow the theme. Print is hidden.
 
 ```sh
 npm run build:app             # needs Node 24; builds dist-app/ and copies it into android/ and ios/
