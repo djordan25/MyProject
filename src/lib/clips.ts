@@ -69,6 +69,8 @@ async function find(path: string): Promise<Blob | null> {
     lost = performance.now();
     throw e;
   });
+  // Too busy just now, which says nothing about whether there is one.
+  if (r.status >= 500 || r.status === 429) throw new Error(`Answered ${r.status}`);
   // A server that has no such file may answer with a page.
   if (!r.ok || /text\/html/.test(r.headers.get('content-type') ?? '')) return null;
   const bytes = await r.arrayBuffer();
