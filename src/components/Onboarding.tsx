@@ -1,24 +1,15 @@
-import { EdIcon, type EdIconName } from 'editorial-ui';
-import { AUDIENCES, setAudience, type Audience } from '../lib/profile';
+import { useId } from 'react';
+import { setAudience } from '../lib/profile';
+import Audiences from './Audiences';
 
-const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', doubts: 'CloudRain', all: 'Library' };
-
-/** First-run question: who is the learner preparing to talk with? */
+/** The first question, on a page reached before it was answered on the first screen: it sets what the app shows first. */
 export default function Onboarding() {
+  const asked = useId();
   return (
-    <section className="card onboarding" aria-labelledby="onboarding-title">
-      <div className="eyebrow">Welcome</div>
-      <h2 id="onboarding-title">Who are you preparing to talk with?</h2>
-      <p className="muted">We’ll put the right track first and shape your daily practice around it. You can change this any time.</p>
-      <div className="audiences">
-        {AUDIENCES.map((a) => (
-          <button key={a.id} type="button" className="audience" onClick={() => setAudience(a.id)}>
-            <EdIcon name={ICON[a.id]} size="lg" color="brand" aria-hidden />
-            <strong>{a.label}</strong>
-            <small>{a.detail}</small>
-          </button>
-        ))}
-      </div>
+    <section className="card onboarding" aria-labelledby={asked}>
+      <h2 id={asked}>Who are you preparing to talk with?</h2>
+      <p>This puts the right lessons first. You can change it any time in Settings.</p>
+      <Audiences asked={asked} onChoose={setAudience} />
     </section>
   );
 }

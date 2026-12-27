@@ -29,13 +29,13 @@ import Game from './pages/Game';
 import TimelinePage from './pages/TimelinePage';
 import Challenge from './pages/Challenge';
 import Exam from './pages/Exam';
+import Motto from './components/Motto';
 import Seal from './components/Seal';
 import { PassageProvider } from './components/PassagePopup';
 import SafePage from './components/SafePage';
 import XpToast from './components/XpToast';
 import AwardMoment from './components/AwardMoment';
 import { usePlaying } from './lib/playing';
-import { useAudience } from './lib/profile';
 
 const NAV: { to: string; label: string; icon: EdIconName }[] = [
   { to: '/', label: 'Today', icon: 'Flame' },
@@ -56,9 +56,9 @@ const isActive = (to: string, path: string) => (to === '/' ? path === '/' : UNDE
 
 export default function App() {
   const path = useLocation().pathname;
-  // The feed fills the screen between the bars, and scrolls by itself. A round has the whole screen on a phone.
+  // The feed fills the screen between the bars, and scrolls by itself. A round, and the first screen, have the whole of it on a phone.
   const playing = usePlaying();
-  const feeding = (useAudience() !== null && path === '/') || playing;
+  const feeding = path === '/' || playing;
   const app = useRef<HTMLDivElement>(null);
   useAboveKeyboard(app, feeding);
   useScrollPlace(feeding);
@@ -128,10 +128,7 @@ export default function App() {
           ))}
         </nav>
         <footer className="footer">
-          <p className="footer-verse">
-            “Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond
-            with gentleness and respect.” <span className="mono">1 Pet 3:15</span>
-          </p>
+          <Motto className="footer-verse" />
           <div className="footer-links">
             <NavLink to="/about">About and sources</NavLink>
             <NavLink to="/glossary">Glossary</NavLink>
