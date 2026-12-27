@@ -39,12 +39,22 @@
     }
 
     check('opens to the first question', await until(() => /Be ready with an answer/.test(text()), 60));
-    // It has the whole screen, and keeps clear of the phone's own bars.
+    // It has the whole screen, and keeps clear of the phone's own bars. It is given a moment to come in first: a slow
+    // machine can ask while the screen is still being put together, and then measures a screen nobody sees.
     const tabs = () => getComputedStyle(document.querySelector('.tabbar')).display !== 'none';
     const [top, bottom] = insets();
-    const card = document.querySelector('.welcome article').getBoundingClientRect();
-    const sign = document.querySelector('.welcome-brand').getBoundingClientRect(), foot = document.querySelector('.welcome .fnote').getBoundingClientRect();
-    check('the first screen has the whole screen', !tabs() && card.top === 0 && card.bottom >= innerHeight && sign.top >= top && card.bottom - foot.bottom >= bottom, `${sign.top - top} above, ${card.bottom - foot.bottom - bottom} below, insets ${top} ${bottom}`);
+    const first = () => {
+      const card = document.querySelector('.welcome article').getBoundingClientRect();
+      const sign = document.querySelector('.welcome-brand').getBoundingClientRect(), foot = document.querySelector('.welcome .fnote').getBoundingClientRect();
+      const room = [sign.top - top, card.bottom - foot.bottom - bottom];
+      const still = !document.querySelector('.welcome').getAnimations({ subtree: true }).length;
+      return {
+        whole: still && !tabs() && card.top === 0 && card.bottom >= innerHeight && room.every((r) => r >= 0),
+        seen: `${room[0]} above, ${room[1]} below, insets ${top} ${bottom}, card ${card.top} to ${card.bottom} of ${innerHeight}, tabs ${tabs()}, still ${still}`,
+      };
+    };
+    await until(() => first().whole, 10);
+    check('the first screen has the whole screen', first().whole, first().seen);
     await shot('1-first-run', 20000); // the first picture is the slowest to be taken
     button(/skeptical/i).click();
     check('answering it opens the feed', await until(() => /What would you say/.test(text()), 10));
