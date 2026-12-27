@@ -40,8 +40,22 @@ jobs:
           APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
           APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
 
-  send:
+  test: # not on the Mac, which is so slow that a test can run out of time there
     needs: check
+    if: needs.check.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: ./.github/actions/install
+        with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
+      - run: npm test
+
+  send:
+    needs: [check, test]
     if: needs.check.outputs.ready == 'true'
     runs-on: macos-15-intel # the Apple silicon machines are often fully booked
     timeout-minutes: 60
@@ -54,7 +68,6 @@ jobs:
         with: { node-version: 24, cache: npm }
       - uses: ./.github/actions/install
         with: { kit-token: '${{ secrets.EDITORIAL_UI_TOKEN }}' }
-      - run: npm test
       - run: npm run build:app
       - id: number
         run: |
