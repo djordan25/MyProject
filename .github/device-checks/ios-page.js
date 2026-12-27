@@ -38,14 +38,14 @@
       return;
     }
 
-    check('opens to the first question', await until(() => /Be ready with an answer/.test(text()), 60));
+    check('opens by saying what it is for', await until(() => /Be ready with an answer/.test(text()), 60));
     // It has the whole screen, and keeps clear of the phone's own bars. It is given a moment to come in first: a slow
     // machine can ask while the screen is still being put together, and then measures a screen nobody sees.
     const tabs = () => getComputedStyle(document.querySelector('.tabbar')).display !== 'none';
     const [top, bottom] = insets();
-    const first = () => {
+    const first = (last) => {
       const card = document.querySelector('.welcome article').getBoundingClientRect();
-      const sign = document.querySelector('.welcome-brand').getBoundingClientRect(), foot = document.querySelector('.welcome .fnote').getBoundingClientRect();
+      const sign = document.querySelector('.welcome-brand').getBoundingClientRect(), foot = document.querySelector(last).getBoundingClientRect();
       const room = [sign.top - top, card.bottom - foot.bottom - bottom];
       const still = !document.querySelector('.welcome').getAnimations({ subtree: true }).length;
       return {
@@ -53,9 +53,14 @@
         seen: `${room[0]} above, ${room[1]} below, insets ${top} ${bottom}, card ${card.top} to ${card.bottom} of ${innerHeight}, tabs ${tabs()}, still ${still}`,
       };
     };
-    await until(() => first().whole, 10);
-    check('the first screen has the whole screen', first().whole, first().seen);
+    await until(() => first('.opening .fbtn').whole, 20);
+    check('the first screen has the whole screen', first('.opening .fbtn').whole, first('.opening .fbtn').seen);
     await shot('1-first-run', 20000); // the first picture is the slowest to be taken
+    button(/Get started/).click();
+    check('and lifts away from the question', await until(() => !document.querySelector('.opening') && /Who are you preparing to talk with/.test(text()), 10));
+    await until(() => first('.welcome .fnote').whole, 10);
+    check('which has the whole screen too', first('.welcome .fnote').whole, first('.welcome .fnote').seen);
+    await shot('1-question');
     button(/skeptical/i).click();
     check('answering it shows how the app works', await until(() => !document.querySelector('.welcome') && document.querySelector('.intro .fcard'), 10));
     await shot('1-how');

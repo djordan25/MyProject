@@ -3,6 +3,10 @@ import { AUDIENCES, type Audience } from '../lib/profile';
 
 const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', doubts: 'CloudRain', all: 'Library' };
 
+/** Why it is asked, said wherever it is. */
+export const WHY = 'Different people ask different questions. Your choice puts the lessons you’ll need most at the front.';
+export const WHATEVER = 'You’ll still get every lesson, and you can change this any time in Settings.';
+
 interface Props {
   /** The id of the question they answer. */
   asked: string;

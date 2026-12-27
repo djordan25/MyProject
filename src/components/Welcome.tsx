@@ -1,10 +1,11 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { EdSwipeCard } from 'editorial-ui';
 import { buzz } from '../lib/haptics';
 import { useWholeScreen } from '../lib/playing';
 import { setAudience, type Audience } from '../lib/profile';
 import { colorTop } from '../lib/theme';
-import Audiences from './Audiences';
+import Audiences, { WHATEVER, WHY } from './Audiences';
+import Opening from './Opening';
 import Seal from './Seal';
 import { topTone } from './useCards';
 
@@ -14,13 +15,29 @@ interface Props {
   onGone: () => void;
 }
 
-/** The first screen: what the app is for, and the one question that decides what it shows first. A card like the feed's. */
+/** Whether the opening has been watched. Someone who looks at another page and comes back goes straight to the question. */
+let watched = false;
+
+/** The first screens: what the app is for, and then the one question that decides what it shows first, with the reason for asking. */
 export default function Welcome({ chosen, onGone }: Props) {
   const box = useRef<HTMLDivElement>(null);
+  const question = useRef<HTMLHeadingElement>(null);
   const asked = useId();
+  // The question is put under the opening as that starts to lift.
+  const [opening, setOpening] = useState<'on' | 'lifting' | 'gone'>(watched ? 'gone' : 'on');
+  const begin = () => {
+    if (opening !== 'on') return;
+    watched = true;
+    buzz('tap');
+    setOpening('lifting');
+  };
+  useLayoutEffect(() => {
+    if (opening === 'lifting') question.current?.focus({ preventScroll: true });
+  }, [opening]);
   // On a phone it has the whole screen until it is answered. The tabs are back under it before it lifts.
   useWholeScreen(chosen === null);
-  useEffect(() => colorTop(() => topTone(box.current, box.current?.querySelector<HTMLElement>('article'), true), true), []);
+  const gone = opening === 'gone';
+  useEffect(() => colorTop(() => topTone(box.current, box.current?.querySelector<HTMLElement>('article'), true), true), [gone]);
   // In case it is never told that it has moved away, as when the app is put aside meanwhile.
   useEffect(() => {
     if (chosen === null) return undefined;
@@ -48,21 +65,21 @@ export default function Welcome({ chosen, onGone }: Props) {
     setPicked(a);
   };
   return (
-    <div ref={box} className={`welcome${chosen ? ' chosen' : ''}`} onAnimationEnd={(e) => e.target === e.currentTarget && e.animationName === 'welcome-lift' && onGone()}>
-      <EdSwipeCard
-        tone="brand" className="on-idea" animateChanges={false} label="Welcome"
+    <div ref={box} className={`welcome${chosen ? ' chosen' : ''}${gone ? '' : ' covered'}`} onAnimationEnd={(e) => e.target === e.currentTarget && e.animationName === 'welcome-lift' && onGone()}>
+      {!gone && <Opening lifting={opening === 'lifting'} onStart={begin} onGone={() => setOpening('gone')} />}
+      {opening !== 'on' && <EdSwipeCard
+        tone="brand" className="on-idea" animateChanges={false} label="Who are you preparing to talk with?"
         eyebrow={<><span className="welcome-brand"><Seal size={26} /> Apologetics Trainer</span><span className="welcome-hello">Welcome</span></>}
         actions={
           <>
-            <h2 id={asked}>Who are you preparing to talk with?</h2>
             <Audiences asked={asked} chosen={chosen ?? picked} onChoose={choose} />
-            <p className="fnote">This puts the right lessons first. You can change it any time in Settings.</p>
+            <p className="fnote">{WHATEVER}</p>
           </>
         }
       >
-        <h1>Be ready with an answer</h1>
-        <p className="flead">Learn the arguments and practice answering real objections, a few minutes at a time.</p>
-      </EdSwipeCard>
+        <h1 ref={question} id={asked} tabIndex={-1}>Who are you preparing to talk with?</h1>
+        <p className="flead">{WHY}</p>
+      </EdSwipeCard>}
     </div>
   );
 }

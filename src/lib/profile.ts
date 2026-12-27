@@ -6,10 +6,10 @@ import { getTopic, topLevelTracks, topicsInTrack, type Topic, type Track } from 
 export type Audience = 'skeptic' | 'muslim' | 'doubts' | 'all';
 
 export const AUDIENCES: { id: Audience; label: string; detail: string; focus: string }[] = [
-  { id: 'skeptic', label: 'A skeptical friend', detail: 'Truth, God, the Bible and the resurrection, in that order.', focus: 'a skeptical friend' },
-  { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'The Islam course first, then the foundations.', focus: 'a Muslim friend or coworker' },
-  { id: 'doubts', label: 'My own questions and doubts', detail: 'The hardest questions first: suffering, hard passages, the evidence.', focus: 'your own questions and doubts' },
-  { id: 'all', label: 'Show me everything', detail: 'All tracks in their usual order.', focus: 'every track, in order' },
+  { id: 'skeptic', label: 'A skeptical friend', detail: 'Starts with truth, God and the Bible.', focus: 'a skeptical friend' },
+  { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'Starts with Islam, then the foundations.', focus: 'a Muslim friend or coworker' },
+  { id: 'doubts', label: 'My own questions and doubts', detail: 'Starts with suffering and hard passages.', focus: 'your own questions and doubts' },
+  { id: 'all', label: 'Anyone who asks', detail: 'Not sure yet? Every lesson, in order.', focus: 'anyone who asks' },
 ];
 
 /** Topics to put first for someone working through their own doubts. */
