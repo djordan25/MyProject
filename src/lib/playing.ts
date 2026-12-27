@@ -7,12 +7,13 @@ const change = (by: number) => {
   listeners.forEach((l) => l());
 };
 
-/** Gives a round the whole screen for as long as it is mounted: the app's bars and footer make way for it. */
-export function useWholeScreen(): void {
+/** Gives a round the whole screen for as long as it is mounted and `on`: the app's bars and footer make way for it. */
+export function useWholeScreen(on = true): void {
   useLayoutEffect(() => {
+    if (!on) return undefined;
     change(1);
     return () => change(-1);
-  }, []);
+  }, [on]);
 }
 
 /** Whether a round has the screen. */

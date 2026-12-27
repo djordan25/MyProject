@@ -73,10 +73,11 @@ main { width: 100%; max-width: var(--at-content-max); margin: 0 auto; padding: v
 .brand { display: inline-flex; align-items: center; gap: var(--ed-space-2); font-weight: var(--ed-font-weight-semibold); color: var(--ed-color-text-primary); text-decoration: none; }
 .footer { text-align: center; color: var(--ed-color-text-muted); font-size: var(--ed-font-size-sm); padding: var(--ed-space-6) var(--ed-space-4); border-top: 1px solid var(--ed-color-hairline); }
 .footer-verse { max-width: 60ch; margin: 0 auto var(--ed-space-2); color: var(--ed-color-text-secondary); }
+/* On a phone, which has no footer, the verse is at the top of the About page. */
+.motto { display: none; margin: 0 0 var(--ed-space-4); color: var(--ed-color-text-secondary); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--ed-space-3); }
 .tabbar { display: none; }
 @media (max-width: 640px) {
-  .appbar nav { display: none; }
   .tabbar {
     display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; z-index: 20; left: 0; right: 0; bottom: 0;
     height: calc(var(--at-tabbar-h) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
@@ -88,9 +89,14 @@ main { width: 100%; max-width: var(--at-content-max); margin: 0 auto; padding: v
   }
   .tabbar a.active { color: var(--ed-color-brand); }
   .tabbar a.active::before { content: ''; position: absolute; top: 0; left: 30%; right: 30%; height: 2px; background: var(--ed-color-brand); }
-  .footer { padding-bottom: calc(var(--ed-space-6) + var(--at-tabbar-h) + env(safe-area-inset-bottom)); }
-  html { scroll-padding-bottom: calc(var(--at-tabbar-h) + var(--ed-space-4) + env(safe-area-inset-bottom)); }
-  main { padding-top: var(--ed-space-4); }
+  /* A phone has the tabs for all that the top bar and the footer hold, so its pages get their room. */
+  .appbar, .footer { display: none; }
+  .motto { display: block; }
+  html { scroll-padding: calc(var(--ed-space-3) + env(safe-area-inset-top)) 0 calc(var(--at-tabbar-h) + var(--ed-space-4) + env(safe-area-inset-bottom)); }
+  main { padding-top: calc(var(--ed-space-4) + env(safe-area-inset-top)); padding-bottom: calc(var(--ed-space-10) + var(--at-tabbar-h) + env(safe-area-inset-bottom)); }
+  /* What scrolls past does not show through the phone's status bar. */
+  .app::before { content: ''; position: fixed; z-index: 10; inset: 0 0 auto; height: env(safe-area-inset-top); background: var(--ed-color-surface-0); }
+  .app.feeding::before { content: none; }
 }
 
 /* ---------- Buttons (links and plain buttons styled like EdButton) ---------- */
@@ -140,26 +146,17 @@ button.list-row { width: 100%; grid-template-columns: 1fr auto auto; font: inher
 .topic-icon-sm { width: 28px; height: 28px; border-radius: var(--ed-radius-sm); }
 
 /* ---------- Home ---------- */
-.hero { padding: var(--ed-space-4) 0 var(--ed-space-2); }
-.hero h1 { font-size: var(--ed-font-size-display); line-height: 44px; letter-spacing: var(--ed-tracking-tight); margin: 0 0 var(--ed-space-2); }
-.hero p { color: var(--ed-color-text-secondary); font-size: var(--ed-font-size-lg); line-height: 24px; margin: 0 0 var(--ed-space-5); max-width: 52ch; }
 .focus-line strong { color: var(--ed-color-text-primary); font-weight: var(--ed-font-weight-medium); }
-@media (max-width: 520px) { .hero h1 { font-size: var(--ed-font-size-3xl); line-height: 34px; } }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; margin: var(--ed-space-8) 0 var(--ed-space-3); }
 .section-head h2 { margin: 0; font-size: var(--ed-font-size-xl); line-height: 28px; }
 
-/* ---------- Onboarding ---------- */
+/* ---------- The first question ---------- */
 .onboarding h2 { margin: 0 0 var(--ed-space-1); }
 .onboarding > p { color: var(--ed-color-text-secondary); margin: 0 0 var(--ed-space-4); }
-.audiences { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--ed-space-3); }
-.audience {
-  font: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: var(--ed-space-1);
-  padding: var(--ed-space-4); border-radius: var(--ed-radius-md); border: 1px solid var(--ed-color-hairline-strong);
-  background: var(--ed-color-surface-1); color: var(--ed-color-text-primary); transition: border-color var(--ed-transition-base), background var(--ed-transition-base);
-}
-.audience:hover { border-color: var(--ed-color-brand); }
-.audience strong { font-size: var(--ed-font-size-lg); font-weight: var(--ed-font-weight-semibold); margin-top: var(--ed-space-2); }
-.audience small { color: var(--ed-color-text-secondary); line-height: 18px; }
+.audience { display: flex; align-items: center; gap: var(--ed-space-3); }
+.audience > i { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--ed-color-surface-3); color: var(--ed-color-brand); transition: background-color var(--ed-transition-slow); }
+.audience strong { display: block; font-weight: var(--ed-font-weight-semibold); }
+.audience small { display: block; margin-top: 1px; font-size: 14px; line-height: 1.35; font-weight: var(--ed-font-weight-regular); color: var(--ed-color-text-secondary); }
 
 /* ---------- Tracks and topics ---------- */
 .track-title { display: flex; align-items: center; gap: var(--ed-space-3); }
@@ -806,14 +803,47 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .app.feeding .xp-toast-wrap { bottom: auto; top: calc(56px + env(safe-area-inset-top)); }
 .app.feeding .xp-toast:not(.level) { display: none; }
 
-/* On a phone the feed runs up behind the status bar, and the app's own top bar gives way to it. */
+/* The first screen: a card like the feed's, lying over the cards it opens. Once its question is answered it lifts away
+   as a card swiped past does, and the first of today's comes up behind it. */
+.home { position: relative; display: flex; width: 100%; max-width: 480px; overflow: hidden; }
+.welcome { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; font-size: 17px; line-height: 1.5; }
+.welcome h1 { margin: 0; color: inherit; font-size: clamp(38px, 11.6vw, 52px); line-height: 1.03; letter-spacing: -0.032em; text-wrap: balance; }
+.welcome .flead { max-width: 30ch; }
+.welcome h2 { margin: 0 0 var(--ed-space-1); color: inherit; font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; text-wrap: balance; }
+.welcome .fnote { margin-top: var(--ed-space-1); }
+.welcome-brand { display: none; align-items: center; gap: 9px; }
+.welcome-brand .seal { border-radius: 7px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.22); }
+.welcome [data-state='right'] { border-color: var(--ed-swipe-on-ink); background: var(--ed-swipe-on-ink); color: var(--ed-swipe-on-ground); }
+.welcome [data-state='right'] :is(i, small, svg) { color: inherit; }
+.welcome [data-state='right'] i { background: color-mix(in srgb, var(--ed-swipe-on-ground) 12%, transparent); }
+.welcome .audiences > button { padding-inline: var(--ed-space-3); }
+.welcome > article > div > * { animation: reveal-in var(--at-enter) 0.05s backwards; }
+.welcome > article > div > :nth-child(2) { animation-delay: 0.12s; }
+.welcome > article > div > :nth-child(3) { animation-delay: 0.22s; }
+.welcome.chosen { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s forwards; }
+.home.opening > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
+/* A short screen keeps to the answers themselves. */
+@media (max-height: 660px) {
+  .welcome h1 { font-size: clamp(34px, 11.6vw, 52px); }
+  .welcome .audience small { display: none; }
+  .welcome .audience > i { width: 32px; height: 32px; border-radius: 10px; }
+  .welcome h2 { margin-bottom: 0; font-size: 19px; }
+  .welcome .fnote { margin-top: 0; font-size: 13px; }
+}
+@keyframes welcome-lift { to { transform: translateY(-100%); } }
+@keyframes welcome-next { from { transform: translateY(100%); } }
+
+/* On a phone the feed runs up behind the status bar. */
 @media (max-width: 640px) {
-  .app.feeding .appbar { display: none; }
   .app.feeding main { margin-bottom: calc(var(--at-tabbar-h) + env(safe-area-inset-bottom)); flex: 1; }
   .feed { --ed-swipe-inset-top: env(safe-area-inset-top); }
   .app.playing .tabbar { display: none; }
   .app.playing main { margin-bottom: 0; }
   .round { --ed-swipe-inset-bottom: env(safe-area-inset-bottom); }
+  /* Over the tabs too, which are under it again by the time it lifts. */
+  .welcome { position: fixed; z-index: 30; --ed-swipe-inset-top: env(safe-area-inset-top); --ed-swipe-inset-bottom: env(safe-area-inset-bottom); }
+  .welcome-brand { display: flex; }
+  .welcome-hello { display: none; }
 }
 /* While the phone's keyboard lies over the page, the cards end where it begins (src/lib/keyboard.ts). */
 .app[data-keyboard] { position: relative; }
@@ -831,7 +861,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
   .on-finish [data-ed-glide='actions'] > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 }
 @media (max-height: 760px) {
-  .fcard { --ed-space-5: 14px; --ed-space-4: 11px; --ed-space-3: 10px; --ed-space-2: 7px; --ed-space-12: 46px; --ed-control-h-xl: 46px; --ed-control-h-lg: 38px; --ed-font-size-lg: 15.5px; --ed-line-height-snug: 1.25; }
+  .fcard, .welcome { --ed-space-5: 14px; --ed-space-4: 11px; --ed-space-3: 10px; --ed-space-2: 7px; --ed-space-12: 46px; --ed-control-h-xl: 46px; --ed-control-h-lg: 38px; --ed-font-size-lg: 15.5px; --ed-line-height-snug: 1.25; }
   .fart { width: min(38vw, 150px); }
   .on-choice h2, .fcard .fclaim { font-size: 21px; }
   .fverse { font-size: 21px; }

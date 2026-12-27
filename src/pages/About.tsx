@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Back from '../components/Back';
+import Motto from '../components/Motto';
 import { isNative } from '../lib/native';
 
 export default function About() {
@@ -7,6 +8,7 @@ export default function About() {
     <>
       <Back to="/settings" />
       <h1>About and sources</h1>
+      <Motto className="motto" />
       <section className="card lesson">
         <h2>What this is</h2>
         <p>
