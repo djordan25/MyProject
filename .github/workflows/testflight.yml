@@ -5,7 +5,7 @@ name: TestFlight
 
 on:
   push:
-    branches: [master]
+    branches: [master, claude/keen-fermat-lz3tpa] # the second only until this is merged
     paths:
       - 'src/**'
       - 'public/**'
@@ -15,6 +15,8 @@ on:
       - 'package-lock.json'
       - 'vite.config.ts'
       - 'capacitor.config.ts'
+      - '.github/workflows/testflight.yml'
+      - '.github/release/**'
   workflow_dispatch:
 
 permissions:
