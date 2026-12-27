@@ -20,6 +20,11 @@ for (const size of [192, 512]) await draw(`public/icon-${size}.png`, size, sized
 // iPhone: a full square (the phone rounds the corners itself), and the mark alone on the opening screen, light and dark.
 const assets = 'ios/App/App/Assets.xcassets';
 await draw(`${assets}/AppIcon.appiconset/AppIcon-512@2x.png`, 1024, sized(svg.replace(/ rx="144"/, ''), 1024));
+// The icons a Supporter may choose instead (src/lib/support.ts has the same colors, and Android's are in its res folder).
+for (const [name, bg, ink] of [['IconPaper', '#f8fafd', '#c74c3d'], ['IconNight', '#0e1216', '#e0624f'], ['IconGold', '#0e1216', '#d9b24c']]) {
+  const other = svg.replace(/ rx="144"/, '').replace('fill="#c74c3d"', `fill="${bg}"`).replaceAll('#ffffff', ink);
+  await draw(`${assets}/${name}.appiconset/${name}-512@2x.png`, 1024, sized(other, 1024));
+}
 const mark = svg.replace(/<rect width="512".*?\/>/, '').replaceAll('#ffffff', '#c74c3d');
 for (const [name, bg] of [['splash', '#f8fafd'], ['splash-dark', '#0e1216']]) {
   await draw(`${assets}/Splash.imageset/${name}.png`, 2732, `<style>body{background:${bg}}</style>${sized(mark, 620)}`);

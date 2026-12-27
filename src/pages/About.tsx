@@ -1,4 +1,6 @@
+import { Link } from 'react-router-dom';
 import Back from '../components/Back';
+import { isNative } from '../lib/native';
 
 export default function About() {
   return (
@@ -68,6 +70,15 @@ export default function About() {
         </p>
         <p>No tool replaces your own checking. If something looks wrong, read the source and correct it.</p>
       </section>
+      {isNative && (
+        <section className="card lesson">
+          <h2>How it is paid for</h2>
+          <p>
+            The app is free, with no ads, and nothing in it is locked. It is paid for by its maker and by people who choose
+            to <Link to="/support">support it</Link>.
+          </p>
+        </section>
+      )}
     </>
   );
 }

@@ -125,6 +125,7 @@ The iPhone and Android apps are this same app, built with `--mode native` and wr
 
 - **Practice reminders** (`src/lib/reminders.ts`, off until turned on in Settings or when offered at the end of a round): one notification a day at a chosen time, skipped on days already practiced, then once a week after two weeks away. They are worked out again after each practice and handed to the phone, so no server or connection is needed. The wording never names a lesson or a religion, because others may see a lock screen.
 - **Safer progress:** a second copy in the phone's own settings store, brought back if the phone clears the web view's storage.
+- **Support this app** (Settings → Support this app, `src/pages/Support.tsx`): the app is free and nothing is locked. Someone who wants to help pay for it can leave a one-time tip or start a Supporter plan, bought through the phone's own store with `@capgo/native-purchases` (no account, no server, and nothing about the buyer reaches the app). A Supporter may choose another home-screen icon (`HomeIconPlugin` in each phone project). The only invitation is one quiet card at the end of a Today round: not before ten days of practice, at most once in ninety days, never beside the reminder offer, and “Don’t show this again” ends it for good (`mayAsk` in `src/lib/support.ts`). These are payments to the app's maker, so the wording never says “donation”.
 - The phone's voice for Listen, the share sheet for cards and backups, vibration, the Android back button, and status bar colors that follow the theme. Print is hidden.
 
 ```sh
@@ -140,6 +141,15 @@ Run `npm run build:app` after any change to the app, before building in Android 
 - *Google Play:* make an upload key once with `keytool -genkeypair -keystore upload.jks -alias upload -keyalg RSA -validity 10000` and keep it, with its password, somewhere safe and outside the repository. Set `ANDROID_KEYSTORE`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD`, then run `./gradlew bundleRelease` in `android/` and upload the `.aab`.
 - *App Store:* open the project in Xcode, choose the developer team, then Product → Archive → Distribute.
 - The app's identity, `com.apologeticstrainer.app` (in `capacitor.config.ts` and both projects), cannot change after the first upload.
+- *Products to create before Support this app can sell anything* (until then its page says the store cannot be reached). The names are fixed in `src/lib/support.ts`, and the app shows the store's own prices:
+
+  | | App Store Connect | Google Play Console |
+  |---|---|---|
+  | Tips | four **consumable** in-app purchases: `tip_1`, `tip_2`, `tip_3`, `tip_4` (suggested $2.99, $4.99, $9.99, $24.99) | four one-time products with the same ids |
+  | Supporter plan | one subscription group with two auto-renewable subscriptions: `supporter_monthly` ($3.99) and `supporter_yearly` ($39.99) | one subscription `supporter` with two base plans: `monthly` and `yearly` |
+
+  Apple also needs the Paid Apps agreement, bank and tax details, and (for the 15% rate) the Small Business Program; Google needs a payments profile. The App Store listing of an app with a subscription must link to the privacy policy and to terms of use: the app links to Apple's standard agreement, so choose that one in App Store Connect.
+- *Home-screen icons.* `npm run icons` draws the iPhone ones; Android's are vectors in `res/`. On Android each icon is an `activity-alias` in `AndroidManifest.xml`, whose names must never change after release.
 - Both stores ask for a privacy policy address: use the site's `#/privacy` page.
 
 ## Design: Reading Room

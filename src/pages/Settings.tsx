@@ -43,7 +43,7 @@ export default function Settings() {
       <section className="setting">
         <h2>About the app</h2>
         <div className="list">
-          {[['/about', 'About and sources'], ['/glossary', 'Glossary'], ['/privacy', 'Privacy']].map(([to, title]) => (
+          {[['/about', 'About and sources'], ['/glossary', 'Glossary'], ['/privacy', 'Privacy'], ...(isNative ? [['/support', 'Support this app']] : [])].map(([to, title]) => (
             <Link key={to} to={to} className="list-row plain"><span className="list-row-title">{title}</span><span aria-hidden className="muted">›</span></Link>
           ))}
         </div>

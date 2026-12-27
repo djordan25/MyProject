@@ -14,6 +14,7 @@ import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf } from './Cards';
 import LessonSheet from './LessonSheet';
 import ReminderCard from './ReminderCard';
+import SupportAsk from './SupportAsk';
 import { useCards } from './useCards';
 
 const days = (n: number) => `${n} day${n === 1 ? '' : 's'}`;
@@ -93,14 +94,14 @@ export default function Feed({ audience }: { audience: Audience }) {
         {round.cards.map((card, i) => (
           <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(nextFrom(live.current, i))} onSkip={() => go(nextLeft(live.current, i))} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
-        <Finish key="finish" round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
+        <Finish key="finish" seen={finished} round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
       </EdSwipeFeed>
       {reading && <LessonSheet {...reading} onClose={() => setReading(null)} />}
     </div>
   );
 }
 
-function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progress; audience: Audience; onBack: () => void; onMore: () => void }) {
+function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; round: Round; p: Progress; audience: Audience; onBack: () => void; onMore: () => void }) {
   const skipped = left(round);
   const solid = topics.flatMap((t) => t.objections).filter((o) => objectionScore(p, o.id) === 1).length;
   const streak = currentStreak(p);
@@ -131,6 +132,7 @@ function Finish({ round, p, audience, onBack, onMore }: { round: Round; p: Progr
         </p>
       )}
       <ReminderCard offer />
+      <SupportAsk seen={seen} days={p.days.length} />
     </EndCard>
   );
 }

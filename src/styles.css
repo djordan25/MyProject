@@ -877,3 +877,14 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .award-close { width: 100%; max-width: 360px; min-height: 54px; margin-top: 20px; border: 0; border-radius: 14px; background: #fff; color: #14181d; font: 600 17px/1.2 var(--ed-font-sans); cursor: pointer; }
 .award-close:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 @keyframes award-stamp { from { transform: scale(1.7) rotate(-14deg); opacity: 0; } }
+
+/* Supporting the app (phone app only) */
+.fine { margin: var(--ed-space-3) 0 0; font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); max-width: var(--at-measure); }
+.support-said { margin: var(--ed-space-3) 0 0; font-weight: var(--ed-font-weight-semibold); }
+.support-said:empty { margin: 0; } /* kept in the page, so that a screen reader hears what is put in it */
+.support-said:not(:empty) { animation: reveal-in var(--at-enter) backwards; }
+.list-row:disabled { opacity: 0.55; cursor: default; }
+.icon-preview { width: 44px; height: 44px; flex: none; border-radius: 10px; box-shadow: 0 0 0 1px var(--ed-color-hairline); }
+.choices.icons > label { flex-direction: column; padding-block: var(--ed-space-3); }
+.choices.icons > label [id$='-label'] { display: flex; flex-direction: column; align-items: center; gap: var(--ed-space-2); }
+.choices.icons + .list { margin-top: var(--ed-space-3); }

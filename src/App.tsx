@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
 import { useAboveKeyboard } from './lib/keyboard';
+import { isNative } from './lib/native';
 import { useScrollPlace } from './lib/scroll';
 import { takeUpdate } from './lib/update';
 import Home from './pages/Home';
@@ -13,6 +14,7 @@ import ProgressPage from './pages/ProgressPage';
 import Search from './pages/Search';
 import Settings from './pages/Settings';
 import About from './pages/About';
+import Support from './pages/Support';
 import Glossary from './pages/Glossary';
 import Privacy from './pages/Privacy';
 import QuizRound from './pages/QuizRound';
@@ -49,7 +51,7 @@ const NAV: { to: string; label: string; icon: EdIconName }[] = [
 const UNDER: Record<string, string[]> = {
   '/path': ['/path', '/track', '/topic', '/boss', '/exam'],
   '/play': ['/play', '/round', '/practice', '/verses', '/quiz', '/recall', '/timeline'],
-  '/progress': ['/progress', '/journal', '/due', '/settings'],
+  '/progress': ['/progress', '/journal', '/due', '/settings', '/support'],
   '/search': ['/search'],
 };
 const isActive = (to: string, path: string) => (to === '/' ? path === '/' : UNDER[to].some((x) => path.startsWith(x)));
@@ -98,6 +100,7 @@ export default function App() {
               <Route path="/settings" element={<Settings />} />
               <Route path="/search" element={<Search />} />
               <Route path="/about" element={<About />} />
+              {isNative && <Route path="/support" element={<Support />} />}
               <Route path="/glossary" element={<Glossary />} />
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/quiz" element={<QuizRound />} />
