@@ -231,12 +231,12 @@ const time = `${String(at.getHours()).padStart(2, '0')}:${String(at.getMinutes()
 await run(`localStorage['apologetics-reminders'] = JSON.stringify({on:true,asked:true,time:'${time}'})`);
 shell('input keyevent 3'); // going home makes the app set its reminders again
 console.log('     waiting for the', time, 'reminder');
-const note = await until(() => /Time for today|review/.test(shell('dumpsys notification --noredact')), 240);
+const note = await until(() => /practice is ready/.test(shell('dumpsys notification --noredact')), 240);
 check('the reminder arrives', Boolean(note));
 shell('cmd statusbar expand-notifications');
 await sleep(2000);
 shot('4-reminder');
-const box = bounds('text="Time for today');
+const box = bounds('text="[^"]*practice is ready');
 if (box) {
   tap(box);
   await sleep(3000);
