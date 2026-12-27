@@ -153,3 +153,7 @@ EditorialUI's `EdIcon` looks icon names up in the whole lucide set, which would 
 ## Icons
 
 `public/icon.svg` (the wax seal) is the source. Regenerate PNGs with `npm i -D playwright && npm run icons`.
+
+## Store pictures
+
+`npm i -D playwright && npm run shots` writes the pictures the App Store and Google Play ask for to `store/`: nine iPhone screenshots at 1206 × 2622 and again at 1320 × 2868, eight phone screenshots at 1080 × 1920, and Google Play's feature graphic and icon. Each screenshot is a real screen of the phone app under two lines of words. `scripts/make-store-shots.mjs` opens the app as a sample learner (`scripts/store-learner.json`) on a fixed day with a fixed shuffle, so the same pictures come out every time; the words, the screens and the sizes are set at its top. Run it again after a change the pictures should show.
