@@ -1,0 +1,77 @@
+import { EdIcon, EdProgressSegmented, EdSwipeCard, EdSwipeFeed } from 'editorial-ui';
+import { useState, type ReactNode } from 'react';
+import { isNative } from '../lib/native';
+import { useWholeScreen } from '../lib/playing';
+import { CardButton, toneOf, type Ground } from './Cards';
+import ReminderCard from './ReminderCard';
+import Seal from './Seal';
+import { useCards } from './useCards';
+
+interface Props {
+  /** Said on the last card's button. */
+  start: string;
+  onDone: () => void;
+  /** Opens the page where a tip can be left. */
+  onTip: () => void;
+}
+
+/**
+ * How the app works, on a few cards that work as the rest of it does, so that reading them is already using it. The
+ * last one, in the phone app, says how the app is paid for.
+ */
+export default function Intro({ start, onDone, onTip }: Props) {
+  const grounds: Ground[] = ['idea', 'objection', 'finish', ...(isNative ? ['recite' as const] : [])];
+  const [at, setAt] = useState(0);
+  const ground = grounds[at];
+  const last = grounds.length - 1;
+  const { box, feed } = useCards(at, ground, 0);
+  useWholeScreen();
+
+  const next = (i: number) => (i === last ? <CardButton onClick={onDone}>{start}</CardButton> : <CardButton data-next="" onClick={() => feed.current?.goTo(i + 1)}>Next</CardButton>);
+  const card = (i: number, label: string, body: ReactNode, actions: ReactNode = next(i)) => (
+    <EdSwipeCard key={grounds[i]} tone={toneOf(grounds[i])} className={`fcard on-${grounds[i]}`} label={label} eyebrow={i === last && isNative ? 'One last thing' : 'How it works'} actions={actions}>
+      {body}
+    </EdSwipeCard>
+  );
+  const header = (
+    <div className="rhead">
+      <div className="rbar"><EdProgressSegmented segments={grounds.length} filled={at + 1} ariaLabel="How it works" valueText={`${at + 1} of ${grounds.length}`} /></div>
+      {at < last && <button type="button" className="intro-skip" onClick={onDone}>Skip</button>}
+    </div>
+  );
+  return (
+    <div ref={box} className="feed round intro">
+      <EdSwipeFeed ref={feed} label="How it works" onIndexChange={setAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys>
+        {card(0, 'One card at a time', (
+          <>
+            <div className="intro-swipe" aria-hidden><i /><i /><i><EdIcon name="ChevronUp" size="lg" /></i></div>
+            <h2>One card at a time</h2>
+            <p className="flead">Each card has one thing to read, answer or decide. Swipe up for the next.</p>
+          </>
+        ))}
+        {card(1, 'Answer before you look', (
+          <>
+            <p className="fbubble small"><span>That’s just your opinion.</span></p>
+            <p className="freply">What would you say?</p>
+            <h2>Answer before you look</h2>
+            <p className="flead">Say your answer out loud, then compare it with a strong one. You remember more by trying first than by reading it again.</p>
+          </>
+        ))}
+        {card(2, 'A few minutes, then you’re done', (
+          <>
+            <h2>A few minutes, then you’re done</h2>
+            <p className="flead">Each day’s cards are picked for you: what is due for review, then something new. What you miss comes back sooner. When you have finished, the app says so.</p>
+            <ReminderCard offer brief />
+          </>
+        ))}
+        {isNative && card(3, 'Free for everyone', (
+          <>
+            <Seal size={72} />
+            <h2>Free for everyone</h2>
+            <p className="flead">No ads, no account, and nothing is locked. If you’d like to help make projects like this possible, you can leave a tip. It’s never required.</p>
+          </>
+        ), <>{next(3)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
+      </EdSwipeFeed>
+    </div>
+  );
+}

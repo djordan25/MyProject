@@ -1,15 +1,14 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdIcon, EdProgressSegmented, EdSwipeFeed } from 'editorial-ui';
 import { getTopic, topics, type Topic } from '../content';
 import { asks, wasRight, type Answer, type Card } from '../lib/cards';
-import { coverOf } from '../lib/feed';
-import { answerCard, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, onOtherTab, openRound, rightIn, savedRound, saveRound, type Round } from '../lib/feedState';
+import { minutesFor, planFor } from '../lib/feed';
+import { ahead, answerCard, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, onOtherTab, openRound, rightIn, savedRound, saveRound, type Round } from '../lib/feedState';
 import { buzz } from '../lib/haptics';
 import { nextUp } from '../lib/nextUp';
-import { ideaKey } from '../lib/path';
 import type { Audience } from '../lib/profile';
-import { currentStreak, localDate, objectionScore, useProgress, xpToday, type Progress } from '../lib/progress';
+import { currentStreak, localDate, objectionScore, useProgress, type Progress } from '../lib/progress';
 import { sealedIn } from '../lib/trackProgress';
 import CardView, { CardButton, EndCard, toneOf } from './Cards';
 import LessonSheet from './LessonSheet';
@@ -17,7 +16,8 @@ import ReminderCard from './ReminderCard';
 import SupportAsk from './SupportAsk';
 import { useCards } from './useCards';
 
-const days = (n: number) => `${n} day${n === 1 ? '' : 's'}`;
+const count = (n: number, what: string) => `${n} ${what}${n === 1 ? '' : 's'}`;
+const DAY = 24 * 60 * 60 * 1000;
 
 /**
  * Today's cards, one to a screen: swipe up for the next. A round ends on a finish card, and another starts only when
@@ -41,8 +41,8 @@ export default function Feed({ audience }: { audience: Audience }) {
 
   // Rounds started since the page opened. The cards of a round change as missed ones are put back, so they do not tell.
   const [nth, setNth] = useState(0);
-  const start = useCallback(() => {
-    update(newRound(audience));
+  const start = useCallback((extra = false) => {
+    update({ ...newRound(audience), extra });
     setNth((n) => n + 1);
   }, [audience, update]);
   // A new round opens at its first card, and one brought over from another tab at the card it has got to.
@@ -75,13 +75,14 @@ export default function Feed({ audience }: { audience: Audience }) {
   };
 
   const streak = currentStreak(p);
+  const toDo = ahead(round);
   const lit = round.cards.flatMap((c, i) => ((asks(c) ? round.answers[c.key] !== undefined : i <= round.at) ? [i] : []));
   const header = (
     <>
       <EdProgressSegmented segments={round.cards.length} filled={lit} ariaLabel="This round" valueText={finished ? 'End of the round' : `Card ${round.at + 1} of ${round.cards.length}`} />
       <Link to="/progress" className="feed-stat">
-        <span><EdIcon name="Flame" size="sm" aria-hidden /> {streak ? days(streak) : 'Start a streak'}</span>
-        <span><EdIcon name="Star" size="sm" aria-hidden /> {xpToday(p)} points today</span>
+        <span><EdIcon name="Flame" size="sm" aria-hidden /> {streak ? count(streak, 'day') : 'Day 1'}</span>
+        <span>{round.extra ? 'Extra practice' : toDo.length ? `About ${minutesFor(toDo)} min left today` : <><EdIcon name="CircleCheck" size="sm" aria-hidden /> Done for today</>}</span>
       </Link>
     </>
   );
@@ -94,7 +95,7 @@ export default function Feed({ audience }: { audience: Audience }) {
         {round.cards.map((card, i) => (
           <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(nextFrom(live.current, i))} onSkip={() => go(nextLeft(live.current, i))} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
-        <Finish key="finish" seen={finished} round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={start} />
+        <Finish key="finish" seen={finished} round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={() => start(true)} />
       </EdSwipeFeed>
       {reading && <LessonSheet {...reading} onClose={() => setReading(null)} />}
     </div>
@@ -107,28 +108,29 @@ function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; r
   const streak = currentStreak(p);
   const cleared = round.cleared.map((id) => getTopic(id)?.title).filter(Boolean);
   const sealed = round.had ? sealedIn(p).filter((t) => !round.had!.includes(t.id)) : [];
+  // What tomorrow holds, worked out once this card is the one on screen.
+  const tomorrow = useMemo(() => (seen && !skipped ? planFor(p, audience, Date.now() + DAY) : null), [seen, skipped, p, audience]);
   const next = nextUp(p, audience);
-  const topic = next?.kind === 'topic' ? next.topic : null;
-  const cover = topic && coverOf(p, topic);
   const actions = (
     <>
       {skipped > 0 && <CardButton onClick={onBack}>Go back to them</CardButton>}
-      <CardButton variant={skipped ? 'secondary' : 'ink'} onClick={onMore}>Keep going</CardButton>
-      <CardButton variant="secondary" asChild><Link to="/path">See your path</Link></CardButton>
+      {!skipped && <CardButton asChild><Link to="/path">See your path</Link></CardButton>}
+      <CardButton variant="secondary" onClick={onMore}>{skipped ? 'Start a new round' : 'Practice a little extra'}</CardButton>
     </>
   );
   return (
     <EndCard
-      title={skipped ? `${skipped} card${skipped === 1 ? '' : 's'} left` : 'Done for today'}
-      line={skipped ? 'You swiped past some. Go back to them, or carry on.' : 'That’s enough to keep it fresh. Come back tomorrow, or keep going if you’re enjoying it.'}
+      title={skipped ? `${count(skipped, 'card')} left` : round.extra ? 'Extra round done' : 'Done for today'}
+      line={skipped ? 'You swiped past some. Go back to them to finish today’s practice.' : 'That is all of today’s practice. There is nothing more you need to do.'}
       tally={[[rightIn(round), 'right or solid'], [solid, 'objections solid so far'], [streak, `day${streak === 1 ? '' : 's'} in a row`]]}
       actions={actions} sealed={sealed}
     >
       {cleared.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Lesson cleared: {cleared.join(', ')}</p>}
-      {topic && cover && (
-        <p>
-          {cleared.length > 0 ? 'Next lesson' : 'Your lesson'}: <Link to={`/topic/${topic.id}`}>{topic.title}</Link>
-          {!cleared.length && <> · {cover.ideas ? topic.lesson.length : topic.lesson.filter((_, i) => p.ideas[ideaKey(topic.id, i)]).length} of {topic.lesson.length} parts read, {topic.objections.filter((o) => p.drills[o.id]).length} of {topic.objections.length} objections answered</>}
+      {tomorrow && (
+        <p className="ftomorrow">
+          <strong>Tomorrow, about {count(tomorrow.minutes, 'minute')}</strong>
+          {tomorrow.reviews > 0 && <>{count(tomorrow.reviews, 'card')} to review{tomorrow.fresh ? ', then ' : '.'}</>}
+          {tomorrow.fresh && (next?.kind === 'topic' ? <>{tomorrow.reviews ? 'more' : 'More'} of <Link to={`/topic/${next.topic.id}`}>{next.topic.title}</Link>.</> : `${tomorrow.reviews ? 'something' : 'Something'} new.`)}
         </p>
       )}
       <ReminderCard offer />

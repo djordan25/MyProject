@@ -1,9 +1,10 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdRadio, EdRadioGroup } from 'editorial-ui';
+import { EdRadio, EdRadioGroup, EdSwitch } from 'editorial-ui';
 import Back from '../components/Back';
 import ReminderCard from '../components/ReminderCard';
 import { clearFeed } from '../lib/feedState';
+import { buzz, setVibrates, vibrates } from '../lib/haptics';
 import { bridge, isNative } from '../lib/native';
 import { AUDIENCES, setAudience, useAudience, type Audience } from '../lib/profile';
 import { progress } from '../lib/progress';
@@ -27,6 +28,7 @@ export default function Settings() {
         </EdRadioGroup>
       </section>
       <ReminderCard />
+      {isNative && <Vibration />}
       <section className="setting">
         <h2>Colors</h2>
         <EdRadioGroup
@@ -43,12 +45,32 @@ export default function Settings() {
       <section className="setting">
         <h2>About the app</h2>
         <div className="list">
-          {[['/about', 'About and sources'], ['/glossary', 'Glossary'], ['/privacy', 'Privacy'], ...(isNative ? [['/support', 'Support this app']] : [])].map(([to, title]) => (
+          {[['/intro', 'How it works'], ['/about', 'About and sources'], ['/glossary', 'Glossary'], ['/privacy', 'Privacy'], ...(isNative ? [['/support', 'Support this app']] : [])].map(([to, title]) => (
             <Link key={to} to={to} className="list-row plain"><span className="list-row-title">{title}</span><span aria-hidden className="muted">›</span></Link>
           ))}
         </div>
       </section>
     </>
+  );
+}
+
+/** Whether the phone gives a light tap as cards change and answers are marked. */
+function Vibration() {
+  const [on, setOn] = useState(vibrates);
+  return (
+    <section className="setting">
+      <h2>Vibration</h2>
+      <div className="card reminder">
+        <EdSwitch
+          layout="row" label="Feel each card" description="A light tap as a card settles into place, and when an answer is marked." checked={on}
+          onCheckedChange={(next) => {
+            setVibrates(next);
+            setOn(next);
+            buzz('tap');
+          }}
+        />
+      </div>
+    </section>
   );
 }
 

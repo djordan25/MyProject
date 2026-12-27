@@ -23,6 +23,8 @@ export interface Round {
   cleared: string[];
   /** Lessons that had their seal when it was made. */
   had?: string[];
+  /** Asked for after the day's own round was done. */
+  extra?: boolean;
 }
 
 const KEY = 'apologetics-feed';
@@ -66,6 +68,8 @@ export function onOtherTab(changed: () => void): () => void {
 }
 
 export const left = (r: Round): number => r.cards.filter((c) => asks(c) && r.answers[c.key] === undefined).length;
+/** The cards still ahead: those not answered, and those not yet read. */
+export const ahead = (r: Round): Card[] => r.cards.filter((c, i) => (asks(c) ? r.answers[c.key] === undefined : i >= r.at));
 export const firstLeft = (r: Round): number => r.cards.findIndex((c) => asks(c) && r.answers[c.key] === undefined);
 
 /** The next card still to be answered or read after card `i`, or the end of the round. */

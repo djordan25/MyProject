@@ -6,6 +6,7 @@ import { isNative } from './lib/native';
 import { useScrollPlace } from './lib/scroll';
 import { takeUpdate } from './lib/update';
 import Home from './pages/Home';
+import IntroPage from './pages/IntroPage';
 import PathPage from './pages/PathPage';
 import TopicPage from './pages/TopicPage';
 import TrackPage from './pages/TrackPage';
@@ -98,6 +99,7 @@ export default function App() {
               <Route path="/practice" element={<PracticeRound />} />
               <Route path="/progress" element={<ProgressPage />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/intro" element={<IntroPage />} />
               <Route path="/search" element={<Search />} />
               <Route path="/about" element={<About />} />
               {isNative && <Route path="/support" element={<Support />} />}

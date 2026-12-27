@@ -97,7 +97,16 @@ const whole = await run(`
 check('the first screen has the whole screen', !whole.tabs && whole.top === 0 && whole.short <= 0 && whole.above >= 0 && whole.below >= 0, JSON.stringify(whole));
 
 await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
-check('the first screen lifts away', await until(() => run(`return !document.querySelector('.welcome') && ${TABS}`), 10));
+check('answering it shows how the app works', await until(() => run(`return !document.querySelector('.welcome') && Boolean(document.querySelector('.intro .fcard'))`), 10));
+await sleep(1500);
+shot('1-how');
+for (let i = 0; i < 3; i++) {
+  await run(`document.querySelectorAll('.intro .fcard')[${i}].querySelector('[data-next]').click()`);
+  await sleep(1500);
+  if (i > 0) shot(`1-how-${i + 2}`);
+}
+await run(`[...document.querySelectorAll('button')].find(b => /^Start today/.test(b.textContent)).click()`);
+check('and then opens the feed', await until(() => run(`return !document.querySelector('.intro') && ${TABS}`), 10));
 await sleep(1500);
 shot('2-home');
 const press = (words) => run(`const b = [...document.querySelectorAll('button')].find(b => ${words}.test(b.textContent)); b?.click(); return Boolean(b)`);
@@ -222,12 +231,12 @@ const time = `${String(at.getHours()).padStart(2, '0')}:${String(at.getMinutes()
 await run(`localStorage['apologetics-reminders'] = JSON.stringify({on:true,asked:true,time:'${time}'})`);
 shell('input keyevent 3'); // going home makes the app set its reminders again
 console.log('     waiting for the', time, 'reminder');
-const note = await until(() => /Time for today|review/.test(shell('dumpsys notification --noredact')), 240);
+const note = await until(() => /practice is ready/.test(shell('dumpsys notification --noredact')), 240);
 check('the reminder arrives', Boolean(note));
 shell('cmd statusbar expand-notifications');
 await sleep(2000);
 shot('4-reminder');
-const box = bounds('text="Time for today');
+const box = bounds('text="[^"]*practice is ready');
 if (box) {
   tap(box);
   await sleep(3000);
