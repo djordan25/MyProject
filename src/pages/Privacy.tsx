@@ -29,6 +29,12 @@ export default function Privacy() {
           Lessons are read aloud by the voice built into your phone or browser. Some voices work over the internet, in
           which case the company that makes the voice handles the text being read.
         </p>
+        <h2>Supporting the app</h2>
+        <p>
+          The phone app is free. If you choose to leave a tip or become a Supporter, the payment is made through the App
+          Store or Google Play, under your account there. Apple or Google handles your payment details; we never see them,
+          and we are not told who you are. The app keeps only a note on your phone that a Supporter plan is active.
+        </p>
         <h2>Links to other sites</h2>
         <p>
           References link to sites such as Bible, Quran, and hadith libraries. When you follow a link, that site’s own privacy
@@ -36,7 +42,7 @@ export default function Privacy() {
           visits, such as internet addresses.
         </p>
         <h2>Changes</h2>
-        <p>If this ever changes, this page will change first. Last updated December 22, 2026.</p>
+        <p>If this ever changes, this page will change first. Last updated December 27, 2026.</p>
       </section>
     </>
   );

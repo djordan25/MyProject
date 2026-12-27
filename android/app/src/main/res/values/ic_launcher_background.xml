@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ic_launcher_background">#C74C3D</color>
+    <!-- The icons a Supporter may choose instead. -->
+    <color name="ic_icon_paper_background">#F8FAFD</color>
+    <color name="ic_icon_night_background">#0E1216</color>
 </resources>

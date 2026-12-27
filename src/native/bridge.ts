@@ -8,11 +8,13 @@ import { Share } from '@capacitor/share';
 import { SplashScreen } from '@capacitor/splash-screen';
 import { KeepAwake } from '@capacitor-community/keep-awake';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
+import { NativePurchases, PURCHASE_TYPE, type Product, type Transaction } from '@capgo/native-purchases';
 import type { Buzz } from '../lib/haptics';
 import { hasPageBefore } from '../lib/history';
 import { loadReminders, MAX_REMINDERS, planReminders } from '../lib/reminders';
 import { currentProgress, onProgress } from '../lib/progress';
 import { getAudience } from '../lib/profile';
+import { ANDROID_PLAN_PRODUCT, loadSupport, PLANS, saveSupport, TIP_IDS, type IconId, type PlanId } from '../lib/support';
 import { flush } from './storage';
 
 const quiet = () => undefined;
@@ -129,6 +131,113 @@ export const remindersAllowed = async (): Promise<boolean> => (await LocalNotifi
 /** Asks the phone's permission. Once refused, phones do not ask again: it can then only be changed in their settings. */
 export const askToRemind = async (): Promise<boolean> => (await LocalNotifications.requestPermissions()).display === 'granted';
 
+/* ---------- Supporting the app ---------- */
+
+/**
+ * Tips and the Supporter plan are bought through the phone's own store (StoreKit, Google Play Billing). The store takes
+ * the payment and tells the app only what was bought: the app learns nothing about the buyer and sends nothing anywhere.
+ */
+const android = Capacitor.getPlatform() === 'android';
+const isIos = Capacitor.getPlatform() === 'ios';
+export const storeName = android ? 'Google Play' : 'the App Store';
+/** Apple asks that an app with a renewing plan link to its terms; this is Apple's own standard agreement. */
+export const termsUrl = isIos ? 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' : null;
+
+export interface Offer {
+  id: string;
+  /** As the store words it, in the buyer's own currency. */
+  price: string;
+}
+export interface Offers {
+  tips: Offer[];
+  plans: (Offer & { id: PlanId })[];
+}
+
+const planProducts = android ? [ANDROID_PLAN_PRODUCT] : PLANS.map((p) => p.ios);
+/** Which plan a product from the store is. On Android the store names a base plan by the plan's own id. */
+const planOf = (p: Product): PlanId | undefined => PLANS.find((x) => (android ? x.id : x.ios) === p.identifier)?.id;
+
+/** What can be bought, with the store's prices. Empty lists if the store cannot be reached or has no such products. */
+export async function loadOffers(): Promise<Offers> {
+  const ask = (productIdentifiers: string[], productType: PURCHASE_TYPE) =>
+    NativePurchases.getProducts({ productIdentifiers, productType }).then((r) => r.products, () => [] as Product[]);
+  const [tips, plans] = await Promise.all([ask(TIP_IDS, PURCHASE_TYPE.INAPP), ask(planProducts, PURCHASE_TYPE.SUBS)]);
+  const byPrice = (a: Product, b: Product) => a.price - b.price;
+  return {
+    tips: tips.filter((p) => TIP_IDS.includes(p.identifier)).sort(byPrice).map((p) => ({ id: p.identifier, price: p.priceString })),
+    plans: plans.sort(byPrice).flatMap((p) => {
+      const id = planOf(p);
+      return id ? [{ id, price: p.priceString }] : [];
+    }),
+  };
+}
+
+export type Bought = 'done' | 'pending' | 'canceled' | 'failed';
+
+/** Android reports a payment still waiting (cash at a shop, a parent's approval) as a purchase that is not yet made. */
+const paid = (t: Transaction) => !android || t.purchaseState === 'PURCHASED' || t.purchaseState === '1';
+
+async function buy(options: Parameters<typeof NativePurchases.purchaseProduct>[0]): Promise<Bought> {
+  try {
+    return paid(await NativePurchases.purchaseProduct(options)) ? 'done' : 'pending';
+  } catch (e) {
+    const said = `${(e as { code?: unknown })?.code ?? ''} ${(e as { message?: unknown })?.message ?? ''}`;
+    return /cancel/i.test(said) ? 'canceled' : 'failed';
+  }
+}
+
+/** A tip is used up as it is given, so that the same amount can be given again. */
+export const buyTip = (id: string): Promise<Bought> => buy({ productIdentifier: id, productType: PURCHASE_TYPE.INAPP, isConsumable: true, quantity: 1 });
+
+export async function buyPlan(id: PlanId): Promise<Bought> {
+  const result = await buy(
+    android
+      ? { productIdentifier: ANDROID_PLAN_PRODUCT, planIdentifier: id, productType: PURCHASE_TYPE.SUBS }
+      : { productIdentifier: PLANS.find((p) => p.id === id)!.ios, productType: PURCHASE_TYPE.SUBS },
+  );
+  if (result === 'done') saveSupport({ supporter: true });
+  return result;
+}
+
+/**
+ * Asks the store whether a Supporter plan is running, and keeps the answer. If the store cannot be reached the last
+ * answer stands. A plan that has ended takes its icon with it.
+ */
+export async function checkSupporter(): Promise<boolean> {
+  try {
+    const { purchases } = await NativePurchases.getPurchases({ productType: PURCHASE_TYPE.SUBS, onlyCurrentEntitlements: true });
+    const supporter = purchases.some((t) => planProducts.includes(t.productIdentifier) && paid(t) && t.isActive !== false);
+    if (supporter !== loadSupport().supporter) saveSupport({ supporter });
+    if (!supporter && loadSupport().icon !== 'IconDefault') await setIcon('IconDefault');
+  } catch {
+    /* offline, or no store on this phone */
+  }
+  return loadSupport().supporter;
+}
+
+/** For someone who has reinstalled the app or changed phones. */
+export async function restorePurchases(): Promise<boolean> {
+  await NativePurchases.restorePurchases().catch(quiet);
+  return checkSupporter();
+}
+
+/** Opens the phone's own page for changing or canceling a plan. */
+export const manageSubscription = (): Promise<void> => NativePurchases.manageSubscriptions().catch(quiet);
+
+/** HomeIconPlugin, in each phone project. */
+const HomeIcon = registerPlugin<{ set(o: { name: IconId }): Promise<void> }>('HomeIcon');
+
+/** Changes the app's icon on the home screen. False if the phone would not. */
+export async function setIcon(name: IconId): Promise<boolean> {
+  try {
+    await HomeIcon.set({ name });
+    saveSupport({ icon: name });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /* ---------- Start-up ---------- */
 
 function onBack(): void {
@@ -155,6 +264,7 @@ export function connect(): void {
   const arrive = () => {
     void LocalNotifications.removeAllDeliveredNotifications().catch(quiet);
     void syncReminders();
+    void checkSupporter(); // a plan may have been started, or ended, in the phone's settings
   };
   void Phone.addListener('resume', arrive);
   void Phone.addListener('backButton', onBack);
