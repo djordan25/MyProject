@@ -75,9 +75,7 @@ const inFront = await until(() => {
   if (wait) tap(wait);
 }, 30);
 check('nothing covers the app', Boolean(inFront));
-check('opens to the first question', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
-await sleep(2500);
-shot('1-first-run');
+check('opens by saying what it is for', /Be ready with an answer/.test(first ?? ''), first?.slice(0, 60));
 check('no website cache in the app', (await run('return (await navigator.serviceWorker?.getRegistrations?.() ?? []).length')) === 0);
 // The room the phone's own bars take at the top and bottom of the screen.
 const INSETS = `(() => {
@@ -89,12 +87,22 @@ const INSETS = `(() => {
 const TABS = `getComputedStyle(document.querySelector('.tabbar')).display !== 'none'`;
 console.log('     web view:', await run('return navigator.userAgent'), '| insets:', JSON.stringify(await run(`return ${INSETS}`)));
 // It has the whole screen, and keeps clear of the phone's own bars.
-const whole = await run(`
-  const [top, bottom] = ${INSETS};
-  const card = document.querySelector('.welcome article').getBoundingClientRect();
-  const first = document.querySelector('.welcome-brand').getBoundingClientRect(), last = document.querySelector('.welcome .fnote').getBoundingClientRect();
-  return { tabs: ${TABS}, top: card.top, short: innerHeight - card.bottom, above: first.top - top, below: card.bottom - last.bottom - bottom };`);
-check('the first screen has the whole screen', !whole.tabs && whole.top === 0 && whole.short <= 0 && whole.above >= 0 && whole.below >= 0, JSON.stringify(whole));
+const STILL = `!document.querySelector('.welcome').getAnimations({ subtree: true }).length`;
+async function whole(name, foot) {
+  await until(() => run(`return ${STILL}`), 20);
+  const at = await run(`
+    const [top, bottom] = ${INSETS};
+    const card = document.querySelector('.welcome article').getBoundingClientRect();
+    const first = document.querySelector('.welcome-brand').getBoundingClientRect(), last = document.querySelector('${foot}').getBoundingClientRect();
+    return { tabs: ${TABS}, top: card.top, short: innerHeight - card.bottom, above: first.top - top, below: card.bottom - last.bottom - bottom };`);
+  check(name, !at.tabs && at.top === 0 && at.short <= 0 && at.above >= 0 && at.below >= 0, JSON.stringify(at));
+}
+await whole('the first screen has the whole screen', '.opening .fbtn');
+shot('1-first-run');
+await run(`[...document.querySelectorAll('button')].find(b => /Get started/.test(b.textContent)).click()`);
+check('it lifts away from the question', await until(() => run(`return !document.querySelector('.opening') && /Who are you preparing to talk with/.test(document.querySelector('main').innerText)`), 10));
+await whole('which has the whole screen too', '.welcome .fnote');
+shot('1-question');
 
 await run(`[...document.querySelectorAll('button')].find(b => /skeptical/i.test(b.textContent)).click()`);
 check('answering it shows how the app works', await until(() => run(`return !document.querySelector('.welcome') && Boolean(document.querySelector('.intro .fcard'))`), 10));

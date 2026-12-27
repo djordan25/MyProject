@@ -637,7 +637,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fcard [tabindex='-1']:focus { outline: none; }
 .fcard button.cite { color: inherit; text-decoration-color: currentColor; }
 .fask { font-weight: 600; text-align: center; }
-:is(.fcard, .start) .fbtn { border-radius: var(--ed-radius-xl); }
+:is(.fcard, .start, .opening) .fbtn { border-radius: var(--ed-radius-xl); }
 .frate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .frate > * { padding-inline: 4px; }
 .fbubble { background: #fff; color: #14181d; border-radius: 24px 24px 24px 5px; padding: 22px 22px 24px; font-size: clamp(25px, 7.2vw, 32px); line-height: 1.16; font-weight: 600; letter-spacing: -0.018em; text-wrap: balance; }
@@ -806,13 +806,13 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .app.feeding .xp-toast-wrap { bottom: auto; top: calc(56px + env(safe-area-inset-top)); }
 .app.feeding .xp-toast:not(.level) { display: none; }
 
-/* The first screen: a card like the feed's, lying over the cards it opens. Once its question is answered it lifts away
+/* The first screens: cards like the feed's, lying over the cards they open. Once the question is answered it lifts away
    as a card swiped past does, and the first of today's comes up behind it. */
 .home { position: relative; display: flex; width: 100%; max-width: 480px; overflow: hidden; }
 .welcome { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; font-size: 17px; line-height: 1.5; }
-.welcome h1 { margin: 0; color: inherit; font-size: clamp(38px, 11.6vw, 52px); line-height: 1.03; letter-spacing: -0.032em; text-wrap: balance; }
-.welcome .flead { max-width: 30ch; }
-.welcome h2 { margin: 0 0 var(--ed-space-1); color: inherit; font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; text-wrap: balance; }
+.welcome h1 { margin: 0; color: inherit; font-size: clamp(30px, 9vw, 40px); line-height: 1.08; letter-spacing: -0.028em; text-wrap: balance; }
+.welcome h1:focus { outline: none; }
+.welcome .flead { max-width: 32ch; text-wrap: balance; }
 .welcome .fnote { margin-top: var(--ed-space-1); }
 .welcome-brand { display: none; align-items: center; gap: 9px; }
 .welcome-brand .seal { border-radius: 7px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.22); }
@@ -820,9 +820,47 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .welcome [data-state='right'] :is(i, small, svg) { color: inherit; }
 .welcome [data-state='right'] i { background: color-mix(in srgb, var(--ed-swipe-on-ground) 12%, transparent); }
 .welcome .audiences > button { padding-inline: var(--ed-space-3); }
-.welcome > article > div > * { animation: reveal-in var(--at-enter) 0.05s backwards; }
-.welcome > article > div > :nth-child(2) { animation-delay: 0.12s; }
-.welcome > article > div > :nth-child(3) { animation-delay: 0.22s; }
+.welcome > article > div > * { animation: reveal-in var(--at-enter) 0.3s backwards; }
+.welcome > article > div > :nth-child(1) { animation: none; }
+.welcome > article > div > :nth-child(3) { animation-delay: 0.42s; }
+.welcome.covered > article { pointer-events: none; }
+/* The opening. It starts as the phone's launch screen ends: that picture's red shield, in its place and at its size. Red
+   floods out from the middle of it, and its lines turn white as it passes. */
+.opening { --mark: 22.58vh; position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; overflow: hidden; animation: opening-page 1.3s step-end; }
+.opening > article { flex: 1; animation: opening-flood 0.66s cubic-bezier(0.5, 0, 0.4, 1) 0.62s backwards; }
+.opening h1 { font-size: clamp(38px, 11.6vw, 52px); line-height: 1.03; letter-spacing: -0.032em; }
+.opening .seal { box-shadow: none; }
+.opening .seal-bg { fill: transparent; }
+.opening-mark { position: absolute; top: 50%; left: 50%; width: var(--mark); height: var(--mark); margin: calc(var(--mark) / -2) 0 0 calc(var(--mark) / -2); pointer-events: none; opacity: 0; }
+.opening-mark .seal { display: block; width: 100%; height: 100%; }
+.opening-mark.red { animation: opening-press 0.4s ease-in-out 0.3s backwards, opening-shown 1.3s step-end; }
+.opening-mark.red .seal-shield { stroke: #c74c3d; }
+.opening-mark.red .seal-cross { fill: #c74c3d; }
+.opening-mark.white { animation: opening-press 0.4s ease-in-out 0.3s backwards, opening-flood 0.66s cubic-bezier(0.5, 0, 0.4, 1) 0.62s backwards, opening-fly 0.6s cubic-bezier(0.6, 0, 0.15, 1) 1.1s backwards; }
+.opening .welcome-brand .seal { animation: opening-hidden 1.7s step-end; }
+.opening .welcome-brand b { font-weight: inherit; animation: fade-in 0.3s 1.6s backwards; }
+.opening .welcome-hello { animation: fade-in 0.3s 1.3s backwards; }
+.opening-talk { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-bottom: var(--ed-space-6); }
+.opening-talk > * { margin: 0; }
+.opening-talk > .fbubble { transform-origin: 0 100%; animation: opening-ask 0.42s cubic-bezier(0.2, 1.3, 0.4, 1) backwards; }
+.opening-talk > :nth-child(1) { animation-delay: 1.45s; }
+.opening-talk > :nth-child(2) { animation-delay: 1.83s; }
+.opening-talk > :nth-child(3) { animation-delay: 2.21s; }
+.opening-talk > .freply { font-size: 18px; transform-origin: 100% 100%; animation: opening-ask 0.46s cubic-bezier(0.2, 1.3, 0.4, 1) 2.75s backwards; }
+.opening h1 { animation: reveal-in 0.5s var(--at-ease) 3.1s backwards; }
+.opening .flead { animation: reveal-in 0.5s var(--at-ease) 3.22s backwards; }
+.opening .fbtn { animation: reveal-in 0.5s var(--at-ease) 3.34s backwards; }
+.opening.lifting { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.06s forwards; }
+@keyframes opening-page { from { background: #f8fafd; } }
+[data-theme='dark'] .opening:not(.lifting) { animation-name: opening-night; }
+@keyframes opening-night { from { background: #0e1216; } }
+@keyframes opening-flood { from { clip-path: circle(0 at 50% 50%); } to { clip-path: circle(75vmax at 50% 50%); } }
+@keyframes opening-press { 50% { transform: scale(0.9); } }
+@keyframes opening-shown { from { opacity: 1; } }
+/* Where the app's name is not on the card, as on a computer, it has nowhere to fly to, and fades. */
+@keyframes opening-fly { from { translate: 0 0; scale: 1; opacity: 1; } to { translate: var(--to, 0 0); scale: var(--small, 0.7); opacity: var(--end, 0); } }
+@keyframes opening-hidden { from { opacity: 0; } }
+@keyframes opening-ask { from { opacity: 0; transform: scale(0.72) translateY(12px); } }
 .welcome.chosen { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s forwards; }
 .home.opening > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
 /* How the app works: cards like the feed's, shown once after the first screen. */
@@ -841,10 +879,11 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 @media (prefers-reduced-motion: reduce) { .intro-swipe i:nth-child(3) { animation: none; } }
 /* A short screen keeps to the answers themselves. */
 @media (max-height: 660px) {
-  .welcome h1 { font-size: clamp(34px, 11.6vw, 52px); }
+  .welcome h1 { font-size: clamp(27px, 8.4vw, 40px); }
+  .opening h1 { font-size: clamp(34px, 11.6vw, 52px); }
+  .opening-talk { margin-bottom: var(--ed-space-4); }
   .welcome .audience small { display: none; }
   .welcome .audience > i { width: 32px; height: 32px; border-radius: 10px; }
-  .welcome h2 { margin-bottom: 0; font-size: 19px; }
   .welcome .fnote { margin-top: 0; font-size: 13px; }
 }
 @keyframes welcome-lift { to { transform: translateY(-100%); } }
@@ -869,7 +908,10 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 /* Where it leaves hardly any room, as on a phone held sideways, the field has that to itself and the buttons wait below. */
 .app[data-tight] .appbar { display: none; }
 .app[data-tight] .fcard [data-ed-glide='actions'] { position: static; }
-@media (min-width: 641px) { .feed { border-inline: 1px solid var(--ed-color-hairline); } }
+@media (min-width: 641px) {
+  .feed { border-inline: 1px solid var(--ed-color-hairline); }
+  .app .opening:not(.lifting) { animation: none; } /* there is no launch screen to follow */
+}
 /* Shorter phones: everything tightens so that an answered card still fits. */
 /* A phone held sideways: the last card's buttons share rows, so they don't cover what it says. */
 @media (max-height: 480px) {
