@@ -7,8 +7,9 @@ import { loadReminders, saveReminders, type ReminderSettings } from '../lib/remi
 /**
  * Turns the daily practice reminder on or off and sets its time. Phone app only: a website cannot remind anyone
  * without a server. With `offer` it is an invitation at the end of a session, shown until the learner answers it once.
+ * A `brief` one can simply be passed by, and is then made again later.
  */
-export default function ReminderCard({ offer = false }: { offer?: boolean }) {
+export default function ReminderCard({ offer = false, brief = false }: { offer?: boolean; brief?: boolean }) {
   const [s, setS] = useState(loadReminders);
   const [offered] = useState(() => !s.asked && !s.on);
   const [blocked, setBlocked] = useState(false);
@@ -53,14 +54,14 @@ export default function ReminderCard({ offer = false }: { offer?: boolean }) {
     return (
       <section className="card reminder">
         <h2><EdIcon name="Bell" size="sm" aria-hidden /> {s.on ? 'Reminder set' : 'Want a daily reminder?'}</h2>
-        <p className="muted">{s.on ? <>You can change the time or turn it off in <Link to="/settings">Settings</Link>.</> : 'A short nudge to practice, at a time you choose. Days you have already practiced are skipped.'}</p>
+        {(s.on || !brief) && <p className="muted">{s.on ? <>You can change the time or turn it off in <Link to="/settings">Settings</Link>.</> : 'One a day, when there is practice to do. It says how long it will take, and it is skipped once you have practiced.'}</p>}
         {help}
         <div className="row">
           {time}
           {!s.on && !blocked && (
             <>
               <EdButton variant="primary" onClick={() => void turn(true)}>Remind me</EdButton>
-              <EdButton variant="ghost" onClick={() => save({ ...s, asked: true })}>No thanks</EdButton>
+              {!brief && <EdButton variant="ghost" onClick={() => save({ ...s, asked: true })}>No thanks</EdButton>}
             </>
           )}
         </div>
@@ -73,7 +74,7 @@ export default function ReminderCard({ offer = false }: { offer?: boolean }) {
     <section className="setting">
       <h2>Daily reminder</h2>
       <div className={`card reminder${more ? ' open' : ''}`}>
-        <EdSwitch layout="row" label="Remind me to practice" description="Once a day, skipped on days you have already practiced." checked={s.on && !blocked} onCheckedChange={(on) => void turn(on)} />
+        <EdSwitch layout="row" label="Remind me to practice" description="Once a day, when there is practice to do. Skipped on days you have already practiced." checked={s.on && !blocked} onCheckedChange={(on) => void turn(on)} />
         <div className="fold"><div inert={!more}>{help || time}</div></div>
       </div>
     </section>

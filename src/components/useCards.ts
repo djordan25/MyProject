@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { EdSwipeFeedHandle } from 'editorial-ui';
+import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
 import { colorTop, type Tone } from '../lib/theme';
 import { isStrong, type Ground } from './Cards';
@@ -16,7 +17,7 @@ export function topTone(box: HTMLElement | null, card: HTMLElement | null | unde
 
 /**
  * What the feed and a round share: a way to the cards on the page, the top of the screen painted like the card in view,
- * and the keyboard taken to the button that moves on once a card has been answered.
+ * a light touch as each card settles into place, and the keyboard taken to the button that moves on once a card has been answered.
  */
 export function useCards(at: number, ground: Ground, answered: number) {
   const box = useRef<HTMLDivElement>(null);
@@ -27,6 +28,12 @@ export function useCards(at: number, ground: Ground, answered: number) {
 
   // The card's color runs up behind the status bar.
   useEffect(() => colorTop(() => topTone(box.current, cardAt(), isStrong(ground))), [ground]);
+
+  const felt = useRef(at);
+  useEffect(() => {
+    if (at !== felt.current) buzz('card');
+    felt.current = at;
+  }, [at]);
 
   const before = useRef(answered);
   useEffect(() => {

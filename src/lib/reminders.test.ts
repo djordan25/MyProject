@@ -1,7 +1,13 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { topics } from '../content';
+import { planFor } from './feed';
 import { emptyProgress, localDate, type Progress } from './progress';
 import { loadReminders, MAX_REMINDERS, planReminders, saveReminders } from './reminders';
+
+vi.mock('./feed', async (real) => {
+  const feed = await real<typeof import('./feed')>();
+  return { ...feed, planFor: vi.fn(feed.planFor) };
+});
 
 const at = (y: number, m: number, d: number, h: number, min = 0) => new Date(y, m - 1, d, h, min).getTime();
 const NOW = at(2026, 3, 2, 12);
@@ -31,18 +37,26 @@ describe('practice reminders', () => {
     expect(localDate(plan({ days: ['2026-03-02'] })[0].at.getTime())).toBe('2026-03-03');
   });
 
-  it('mention a streak only while it is still alive', () => {
-    const r = plan({ days: ['2026-02-28', '2026-03-01', '2026-03-02'], freezes: 0 });
-    expect(r[0].body).toContain('3-day streak');
-    expect(r[1].body).not.toContain('streak');
+  it('never press the learner to keep a streak', () => {
+    for (const r of plan({ days: ['2026-02-28', '2026-03-01', '2026-03-02'], freezes: 0 })) expect(`${r.title} ${r.body}`).not.toMatch(/streak|miss|lose/i);
+  });
+
+  it('say how much there is to do, and that it ends', () => {
+    expect(plan()[0].body).toMatch(/^Some new cards\. About \d+ minutes, and then you’re done for today\.$/);
+  });
+
+  it('leave out days with nothing to do', () => {
+    vi.mocked(planFor).mockReturnValue(null);
+    expect(plan()).toHaveLength(6); // only the weekly ones, for someone who has been away
+    vi.mocked(planFor).mockReset();
   });
 
   it('say how many reviews will be ready by then, and open the feed', () => {
     const o = topics[0].objections[0].id;
     const p = { drills: { [o]: 'got' as const }, review: { [o]: { due: at(2026, 3, 4, 9), streak: 1 } } };
     const r = plan(p);
-    expect(r[0]).toMatchObject({ title: 'Time for today’s practice', path: '/' });
-    expect(r[2]).toMatchObject({ title: '1 review ready', path: '/' });
+    expect(r[0].body).toMatch(/^Some new cards\./);
+    expect(r[2]).toMatchObject({ body: expect.stringMatching(/^1 review and some new cards\./), path: '/' });
   });
 
   it('never name a lesson or a religion, since others may see a lock screen', () => {

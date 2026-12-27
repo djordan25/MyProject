@@ -150,6 +150,26 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
   return [...cards, ...end];
 }
 
+/** Seconds a card tends to take: longest where the learner has to say something, shortest where there is only a line to read. */
+const SECONDS: Partial<Record<Card['kind'], number>> = { idea: 10, read: 15, scripture: 15, objection: 35, recite: 35, step: 5 };
+/** About how many minutes these cards will take. Said to the learner, so rounded up. */
+export const minutesFor = (cards: Card[]): number => Math.max(1, Math.ceil(cards.reduce((sum, c) => sum + (SECONDS[c.kind] ?? 20), 0) / 60));
+
+export interface DayPlan {
+  reviews: number;
+  /** Whether there is anything new besides them. */
+  fresh: boolean;
+  minutes: number;
+}
+
+/** What a day's practice will hold if nothing is practiced before then, or null when the path is finished and nothing is due. */
+export function planFor(p: Progress, audience: Audience | null, day: number): DayPlan | null {
+  const reviews = feedReviews(p, audience, day).length;
+  if (!reviews && !nextUp(p, audience)) return null;
+  const cards = buildFeed(p, audience, day);
+  return cards.length ? { reviews, fresh: cards.length > reviews, minutes: minutesFor(cards) } : null;
+}
+
 /* ---------- Answers ---------- */
 
 /** Puts a missed card back into the round a few places on, once, with its options in a new order. */

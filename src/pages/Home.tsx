@@ -1,23 +1,39 @@
 import { useLayoutEffect, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import Feed from '../components/Feed';
+import Intro from '../components/Intro';
 import Welcome from '../components/Welcome';
+import { introDue, introSeen } from '../lib/intro';
 import { useAudience } from '../lib/profile';
 
-/** Today's cards. On a first visit the welcome lies over them, and lifts away once its question is answered. */
+/**
+ * Today's cards. On a first visit the welcome lies over them, and lifts away once its question is answered. How the app
+ * works then comes first, on a few cards of its own.
+ */
 export default function Home() {
   const audience = useAudience();
+  const navigate = useNavigate();
   const [greeting, setGreeting] = useState(audience === null);
+  const [learning, setLearning] = useState(introDue);
+  const [started, setStarted] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const welcoming = greeting || audience === null;
   const opening = welcoming && audience !== null;
   // The keyboard and screen readers go on to the first card at once.
   useLayoutEffect(() => {
-    if (opening) box.current?.querySelector<HTMLElement>('.feed [aria-posinset]')?.focus({ preventScroll: true });
-  }, [opening]);
+    if (opening || started) box.current?.querySelector<HTMLElement>('.feed [aria-posinset]')?.focus({ preventScroll: true });
+  }, [opening, started]);
+  const done = () => {
+    introSeen();
+    setLearning(false);
+    setStarted(true);
+  };
   return (
-    <div ref={box} className={`home${opening ? ' opening' : ''}`}>
-      {!welcoming && <h1 className="sr-only">Today’s cards</h1>}
-      {audience && <Feed key={audience} audience={audience} />}
+    <div ref={box} className={`home${opening || started ? ' opening' : ''}`}>
+      {!welcoming && !learning && <h1 className="sr-only">Today’s cards</h1>}
+      {audience && (learning
+        ? <Intro start="Start today’s cards" onDone={done} onTip={() => { introSeen(); navigate('/support'); }} />
+        : <Feed key={audience} audience={audience} />)}
       {welcoming && <Welcome chosen={audience} onGone={() => setGreeting(false)} />}
     </div>
   );

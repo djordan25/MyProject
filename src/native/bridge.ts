@@ -33,7 +33,7 @@ export async function setBars(theme: 'light' | 'dark', darkTop: boolean): Promis
 
 export function haptic(kind: Buzz): void {
   const act =
-    kind === 'tap' ? Haptics.impact({ style: ImpactStyle.Light })
+    kind === 'tap' || kind === 'card' ? Haptics.impact({ style: ImpactStyle.Light })
       : Haptics.notification({ type: kind === 'success' ? NotificationType.Success : NotificationType.Warning });
   act.catch(quiet);
 }

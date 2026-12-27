@@ -57,8 +57,15 @@
     check('the first screen has the whole screen', first().whole, first().seen);
     await shot('1-first-run', 20000); // the first picture is the slowest to be taken
     button(/skeptical/i).click();
-    check('answering it opens the feed', await until(() => /What would you say/.test(text()), 10));
-    check('the first screen lifts away', await until(() => !document.querySelector('.welcome') && tabs(), 10));
+    check('answering it shows how the app works', await until(() => !document.querySelector('.welcome') && document.querySelector('.intro .fcard'), 10));
+    await shot('1-how');
+    for (let i = 0; i < 3; i++) {
+      document.querySelectorAll('.intro .fcard')[i].querySelector('[data-next]').click();
+      await sleep(1200);
+      if (i > 0) await shot(`1-how-${i + 2}`);
+    }
+    button(/^Start today/).click();
+    check('and then opens the feed', await until(() => !document.querySelector('.intro') && button(/Show a strong answer/) && tabs(), 10));
     await shot('2-home', 15000);
     await shot('2-home-later', 15000);
 

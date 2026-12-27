@@ -1,6 +1,6 @@
 import type { Audience } from './profile';
-import { currentStreak, localDate, type Progress } from './progress';
-import { feedReviews } from './feed';
+import { planFor } from './feed';
+import { localDate, type Progress } from './progress';
 import { store } from './store';
 
 /** Daily practice reminders in the phone app. The phone shows them itself, so they need no server and no connection. */
@@ -42,8 +42,9 @@ export const MAX_REMINDERS = DAILY + WEEKLY;
 
 /**
  * The reminders to leave waiting on the phone, worked out as if the learner did not open the app again. They are
- * replaced each time the learner practices. Today's is left out once they have practiced today. The wording never names
- * a lesson or a religion, because other people can see a lock screen.
+ * replaced each time the learner practices. Each says what there is to do and how long it takes, so that it can be
+ * finished; a day with nothing to do has none, and neither has today once they have practiced. The wording never names a
+ * lesson or a religion, because other people can see a lock screen.
  */
 export function planReminders(p: Progress, audience: Audience | null, time: string, now = Date.now()): Reminder[] {
   const [h, m] = time.split(':').map(Number);
@@ -53,13 +54,9 @@ export function planReminders(p: Progress, audience: Audience | null, time: stri
     const at = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d, h, m);
     if (at.getTime() <= now || p.days.includes(localDate(at.getTime()))) return [];
     if (d >= DAILY) return [{ at, title: 'Pick up where you left off', body: 'Your place is saved. A few minutes is enough.', path: '/' }];
-    const reviews = feedReviews(p, audience, at.getTime()).length;
-    const streak = currentStreak(p, at.getTime());
-    const keep = streak >= 2 ? ` It keeps your ${streak}-day streak going.` : '';
-    return [
-      reviews
-        ? { at, title: `${reviews} review${reviews === 1 ? '' : 's'} ready`, body: `A few minutes keeps your answers fresh.${keep}`, path: '/' }
-        : { at, title: 'Time for today’s practice', body: `A few minutes keeps you moving.${keep}`, path: '/' },
-    ];
+    const plan = planFor(p, audience, at.getTime());
+    if (!plan) return [];
+    const what = [...(plan.reviews ? [`${plan.reviews} review${plan.reviews === 1 ? '' : 's'}`] : []), ...(plan.fresh ? ['some new cards'] : [])].join(' and ');
+    return [{ at, title: 'Today’s practice is ready', body: `${what[0].toUpperCase()}${what.slice(1)}. About ${plan.minutes} minute${plan.minutes === 1 ? '' : 's'}, and then you’re done for today.`, path: '/' }];
   });
 }

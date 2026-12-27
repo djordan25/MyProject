@@ -5,12 +5,13 @@ import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, nearestAward, newAwards } from './awards';
 import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
-import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, PARTS, ROUND, standsAlone, withReturn } from './feed';
-import { answerCard, clearFeed, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
+import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, minutesFor, PARTS, planFor, ROUND, standsAlone, withReturn } from './feed';
+import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
 import { orderedTracks } from './profile';
 import { currentProgress, emptyProgress, progress, type Progress } from './progress';
+import { introDue, introSeen } from './intro';
 
 const DAY = 864e5;
 const NOW = new Date(2026, 2, 2, 12).getTime();
@@ -322,5 +323,34 @@ describe('awards', () => {
   it('count solid replies to comebacks', () => {
     for (const o of topics[0].objections.slice(0, 3)) progress.rateDrill(`${o.id}.0`, 'solid');
     expect(newAwards(currentProgress()).map((a) => a.id)).toEqual(['held-ground']);
+  });
+});
+
+describe('a day’s practice', () => {
+  beforeEach(() => { progress.reset(); clearFeed(); });
+
+  it('says how long is left, down to nothing at its end', () => {
+    const r = newRound('skeptic');
+    expect(ahead(r)).toHaveLength(r.cards.length);
+    const whole = minutesFor(ahead(r));
+    expect(whole).toBeGreaterThanOrEqual(3);
+    expect(whole).toBeLessThanOrEqual(10);
+    expect(ahead(play(r))).toEqual([]);
+  });
+
+  it('still counts what was swiped past', () => {
+    const r = newRound('skeptic');
+    expect(ahead(moveTo(r, r.cards.length))).toHaveLength(r.cards.filter(asks).length);
+  });
+
+  it('is planned for a day to come from what will be due by then', () => {
+    expect(planFor(emptyProgress(), 'skeptic', NOW)).toMatchObject({ reviews: 0, fresh: true });
+    expect(planFor(allDue(topics.slice(0, 3)), 'skeptic', NOW)!.reviews).toBeGreaterThan(0);
+  });
+
+  it('is explained once, before any practice', () => {
+    expect(introDue()).toBe(true);
+    introSeen();
+    expect(introDue()).toBe(false);
   });
 });
