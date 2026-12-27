@@ -5,7 +5,7 @@ name: TestFlight
 
 on:
   push:
-    branches: [master, claude/keen-fermat-lz3tpa] # the second only until this is merged
+    branches: [master]
     paths:
       - 'src/**'
       - 'public/**'
