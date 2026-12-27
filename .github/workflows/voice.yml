@@ -46,6 +46,7 @@ jobs:
       - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - run: bash scripts/voice-store.sh fetch voice
       - id: record
+        timeout-minutes: 270 # well before the job's own limit, so that there is time to keep them
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           READER: ${{ inputs.reader }}
@@ -53,7 +54,7 @@ jobs:
           MOST: ${{ inputs.most }}
           DRY: ${{ inputs.dry && '--dry' || '' }}
         run: node scripts/record-voice.mjs --to voice --reader "$READER" --what "$WHAT" --most "$MOST" $DRY
-      # Whatever was recorded has been paid for, so it is kept even if the step was cut short.
+      # Whatever was recorded has been paid for, so it is kept even if that step failed or ran out of time.
       - if: ${{ !cancelled() && !inputs.dry && steps.record.outcome != 'skipped' }}
         env: { READER: "${{ inputs.reader }}" }
         run: bash scripts/voice-store.sh save voice "$READER"
