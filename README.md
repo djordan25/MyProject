@@ -163,7 +163,7 @@ Run `npm run build:app` after any change to the app, before building in Android 
   | | App Store Connect | Google Play Console |
   |---|---|---|
   | Tips | four **consumable** in-app purchases: `tip_1`, `tip_2`, `tip_3`, `tip_4` (suggested $2.99, $4.99, $9.99, $24.99) | four one-time products with the same ids |
-  | Supporter plan | one subscription group with two auto-renewable subscriptions: `supporter_monthly` ($3.99) and `supporter_yearly` ($39.99) | one subscription `supporter` with two base plans: `monthly` and `yearly` |
+  | Supporter plan | one subscription group with two auto-renewable subscriptions: `supporter_monthly` ($1.99) and `supporter_yearly` ($19.99) | one subscription `supporter` with two base plans: `monthly` and `yearly` |
 
   Apple also needs the Paid Apps agreement, bank and tax details, and (for the 15% rate) the Small Business Program; Google needs a payments profile. The App Store listing of an app with a subscription must link to the privacy policy and to terms of use: the app links to Apple's standard agreement, so choose that one in App Store Connect.
 - *Home-screen icons.* `npm run icons` draws the iPhone ones; Android's are vectors in `res/`. On Android each icon is an `activity-alias` in `AndroidManifest.xml`, whose names must never change after release.
