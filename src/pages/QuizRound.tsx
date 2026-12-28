@@ -36,7 +36,7 @@ function LessonQuiz({ topic }: { topic: Topic }) {
       : toDo > 0 && (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ && <CardButton asChild><Link replace to={`/practice?topic=${topic.id}`}>Practice the objections</Link></CardButton>;
   return (
     <Round
-      label={`Quiz: ${topic.title}`} parent={`/topic/${topic.id}/quiz`} cards={cards}
+      label={`Quiz: ${topic.title}`} parent={`/topic/${topic.id}`} cards={cards}
       onDone={({ right, total }) => progress.recordQuiz(topic.id, right / total)}
       end={({ right, total, turns, sealed, leave }) => {
         const score = right / total;

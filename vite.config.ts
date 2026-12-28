@@ -25,9 +25,9 @@ export default defineConfig(({ mode }) => ({
         // Lesson text is most of the download. Keeping it in its own files means a code change does not force
         // every reader to fetch all the lessons again, and no single file grows past what the service worker caches.
         manualChunks(id) {
-          if (id.includes('/src/content/islam/sects/')) return 'lessons-subtracks';
-          if (id.includes('/src/content/islam/')) return 'lessons-islam';
-          if (id.includes('/src/content/topics/')) return 'lessons-foundations';
+          if (/\/src\/content\/(islam\/sects\/|ways\/branches)/.test(id)) return 'lessons-subtracks';
+          if (/\/src\/content\/(islam\/|ways\/islam)/.test(id)) return 'lessons-islam';
+          if (/\/src\/content\/(topics\/|ways\/foundations)/.test(id)) return 'lessons-foundations';
         },
       },
     },

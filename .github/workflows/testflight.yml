@@ -18,6 +18,11 @@ on:
       - '.github/workflows/testflight.yml'
       - '.github/release/**'
   workflow_dispatch:
+    inputs:
+      shop:
+        description: Only say how the tips and plans stand with Apple, and send nothing
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -39,10 +44,17 @@ jobs:
           APP_STORE_KEY: ${{ secrets.APP_STORE_KEY }}
           APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
           APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
+      - name: Tips and plans
+        if: inputs.shop
+        run: node .github/release/app-store.mjs shop
+        env:
+          APP_STORE_KEY: ${{ secrets.APP_STORE_KEY }}
+          APP_STORE_KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
+          APP_STORE_ISSUER_ID: ${{ secrets.APP_STORE_ISSUER_ID }}
 
   test: # not on the Mac, which is so slow that a test can run out of time there
     needs: check
-    if: needs.check.outputs.ready == 'true'
+    if: needs.check.outputs.ready == 'true' && !inputs.shop
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -56,7 +68,7 @@ jobs:
 
   send:
     needs: [check, test]
-    if: needs.check.outputs.ready == 'true'
+    if: needs.check.outputs.ready == 'true' && !inputs.shop
     runs-on: macos-15-intel # the Apple silicon machines are often fully booked
     timeout-minutes: 60
     outputs:

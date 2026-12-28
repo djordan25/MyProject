@@ -6,5 +6,5 @@ import { useLeave } from '../components/Round';
 export default function IntroPage() {
   const leave = useLeave('/settings');
   const navigate = useNavigate();
-  return <Intro start="Done" onDone={leave} onTip={() => navigate('/support', { replace: true })} />;
+  return <Intro start="Done" onDone={leave} onTip={() => navigate('/support')} />;
 }

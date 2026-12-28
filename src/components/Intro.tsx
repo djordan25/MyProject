@@ -1,5 +1,6 @@
 import { EdIcon, EdProgressSegmented, EdSwipeCard, EdSwipeFeed } from 'editorial-ui';
 import { useState, type ReactNode } from 'react';
+import { useKept } from '../lib/kept';
 import { isNative } from '../lib/native';
 import { useWholeScreen } from '../lib/playing';
 import { CardButton, toneOf, type Ground } from './Cards';
@@ -20,8 +21,9 @@ interface Props {
  * last one, in the phone app, says how the app is paid for.
  */
 export default function Intro({ start, onDone, onTip }: Props) {
-  const grounds: Ground[] = ['idea', 'objection', 'finish', ...(isNative ? ['recite' as const] : [])];
-  const [at, setAt] = useState(0);
+  const grounds: Ground[] = ['idea', 'objection', 'scripture', 'finish', ...(isNative ? ['recite' as const] : [])];
+  const [at, setAt] = useKept('intro', () => 0);
+  const [from] = useState(at);
   const ground = grounds[at];
   const last = grounds.length - 1;
   const { box, feed } = useCards(at, ground, 0);
@@ -41,7 +43,7 @@ export default function Intro({ start, onDone, onTip }: Props) {
   );
   return (
     <div ref={box} className="feed round intro">
-      <EdSwipeFeed ref={feed} label="How it works" onIndexChange={setAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys>
+      <EdSwipeFeed ref={feed} label="How it works" defaultIndex={from} onIndexChange={setAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys>
         {card(0, 'One card at a time', (
           <>
             <div className="intro-swipe" aria-hidden><i /><i /><i><EdIcon name="ChevronUp" size="lg" /></i></div>
@@ -57,20 +59,27 @@ export default function Intro({ start, onDone, onTip }: Props) {
             <p className="flead">Say your answer out loud, then compare it with a strong one. You remember more by trying first than by reading it again.</p>
           </>
         ))}
-        {card(2, 'A few minutes, then you’re done', (
+        {card(2, 'A path, one step at a time', (
+          <>
+            <div className="intro-path" aria-hidden><i className="done"><EdIcon name="Check" size="md" /></i><i className="here"><EdIcon name="BookOpen" size="lg" /></i><i><EdIcon name="Lock" size="sm" /></i></div>
+            <h2>A path, one step at a time</h2>
+            <p className="flead">Lessons follow a path, each building on the last. Today’s cards walk you along it. To see where you are, or to go further, open Path.</p>
+          </>
+        ))}
+        {card(3, 'A few minutes, then you’re done', (
           <>
             <h2>A few minutes, then you’re done</h2>
             <p className="flead">Each day’s cards are picked for you: what is due for review, then something new. What you miss comes back sooner. When you have finished, the app says so.</p>
             <ReminderCard offer brief />
           </>
         ))}
-        {isNative && card(3, 'Free for everyone', (
+        {isNative && card(4, 'Free for everyone', (
           <>
             <Seal size={72} />
             <h2>Free for everyone</h2>
             <p className="flead">No ads, no account, and nothing is locked. If you’d like to help make projects like this possible, you can leave a tip. It’s never required.</p>
           </>
-        ), <>{next(3)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
+        ), <>{next(4)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
       </EdSwipeFeed>
     </div>
   );

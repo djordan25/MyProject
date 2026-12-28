@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { EdIcon, type EdIconName } from 'editorial-ui';
 import type { Topic, Track } from '../content';
 import { examNote, examStatus } from '../lib/exam';
+import { lessonShare } from '../lib/feed';
 import { useKept } from '../lib/kept';
-import { bossNote, stepLink, trackPath, type PathStep, type StepState } from '../lib/path';
+import { bossNote, stepLink, topicCleared, trackPath, type PathStep, type StepState } from '../lib/path';
 import { objectionScore, overdueReviews, topicCompletion, topicSealed, useProgress, type Progress } from '../lib/progress';
 import Emblem from './Emblem';
 import ReadinessRing from './ReadinessRing';
@@ -53,7 +54,7 @@ function Stop({ up, down, state, to, here, topic, gate, title, note, end }: Stop
   return locked ? <div className="stop-row locked">{body}</div> : <Link to={to} className={`stop-row${here ? ' here' : ''}`}>{body}</Link>;
 }
 
-/** What a lesson's stop says of the work done on it, and its readiness or its seal. */
+/** What a lesson's stop says of the work done on it, and how far through it the learner is, or once it is cleared its readiness or its seal. */
 function lessonNote(p: Progress, topic: Topic): { note?: ReactNode; end: ReactNode } {
   const ids = topic.objections.map((o) => o.id);
   const solid = ids.filter((id) => objectionScore(p, id) === 1).length;
@@ -65,7 +66,7 @@ function lessonNote(p: Progress, topic: Topic): { note?: ReactNode; end: ReactNo
     note: faded ? <span className="fading">Seal fading: reviews overdue</span> : done || undefined,
     end: sealed
       ? <span className={faded ? 'seal-faded' : undefined}><Seal size={34} label={faded ? 'Sealed, fading' : 'Sealed'} /></span>
-      : <ReadinessRing value={topicCompletion(p, topic.id, ids)} label={topic.title} />,
+      : <ReadinessRing value={topicCleared(p, topic) ? topicCompletion(p, topic.id, ids) : lessonShare(p, topic)} label={topic.title} />,
   };
 }
 

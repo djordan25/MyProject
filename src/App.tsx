@@ -7,6 +7,7 @@ import { useScrollPlace } from './lib/scroll';
 import { takeUpdate } from './lib/update';
 import Home from './pages/Home';
 import IntroPage from './pages/IntroPage';
+import LessonRound from './pages/LessonRound';
 import PathPage from './pages/PathPage';
 import TopicPage from './pages/TopicPage';
 import TrackPage from './pages/TrackPage';
@@ -50,7 +51,7 @@ const NAV: { to: string; label: string; icon: EdIconName }[] = [
 
 /** The pages that belong to each tab, besides its own. */
 const UNDER: Record<string, string[]> = {
-  '/path': ['/path', '/track', '/topic', '/boss', '/exam'],
+  '/path': ['/path', '/track', '/topic', '/learn', '/boss', '/exam'],
   '/play': ['/play', '/round', '/practice', '/verses', '/quiz', '/recall', '/timeline'],
   '/progress': ['/progress', '/journal', '/due', '/settings', '/support'],
   '/search': ['/search'],
@@ -95,6 +96,7 @@ export default function App() {
               <Route path="/path" element={<PathPage />} />
               <Route path="/track/:trackId" element={<TrackPage />} />
               <Route path="/topic/:topicId/*" element={<TopicPage />} />
+              <Route path="/learn/:topicId" element={<LessonRound />} />
               <Route path="/round" element={<MixedRound />} />
               <Route path="/practice" element={<PracticeRound />} />
               <Route path="/progress" element={<ProgressPage />} />

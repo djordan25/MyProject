@@ -6,7 +6,7 @@ import { dueObjections, dueVerses } from './due';
 import { essentialsOf } from './essentials';
 import { sectionChecks } from './lessonSteps';
 import { nextUp, type NextUp } from './nextUp';
-import { ideaKey, ideasSeen, topicStarted } from './path';
+import { ideaKey, topicCleared, topicStarted } from './path';
 import { orderedTopics, type Audience } from './profile';
 import { SEAL_QUIZ, type Progress } from './progress';
 import { drawQuestions, dueIn } from './quizDraw';
@@ -80,8 +80,11 @@ export function feedReviews(p: Progress, audience: Audience | null, now = Date.n
   return [...mixed.slice(0, verse ? REVIEWS - 1 : REVIEWS), ...lighter].slice(0, REVIEWS);
 }
 
-/** New cards from one lesson, in blocks that must stay together: a part of the lesson with its question, an objection with its comeback. */
-function lessonBlocks(topic: Topic, p: Progress, now: number): Card[][] {
+/**
+ * New cards from one lesson, in blocks that must stay together: a part of the lesson with its question, an objection with
+ * its comeback. With the lesson `alone`, more of its objections take the place of a verse from elsewhere.
+ */
+function lessonBlocks(topic: Topic, p: Progress, now: number, alone = false): Card[][] {
   const fresh = <T extends { id: string }>(xs: readonly T[]) => shuffle(xs.filter((x) => p.quizLog[x.id] === undefined));
   const checks = sectionChecks(topic);
   const asked = new Set<string>();
@@ -99,9 +102,9 @@ function lessonBlocks(topic: Topic, p: Progress, now: number): Card[][] {
   const objections = topic.objections.filter((o) => !p.drills[o.id]).map((o) => [objectionCard(o, topic), ...comebackCard(o, topic)]);
   const judge = fresh(ARGUMENTS.filter((a) => a.topicId === topic.id)).slice(0, 1).map((a) => [judgeCard(a)]);
   const passage = fresh(recallItems(topic).filter(isPassage)).slice(0, 1).map((r) => [recallCard(r)]);
-  const gap = GAPS.filter((g) => p.quizLog[g.id] === undefined).slice(0, 1).map((g) => [verseCard(g)]);
+  const gap = alone ? [] : GAPS.filter((g) => p.quizLog[g.id] === undefined).slice(0, 1).map((g) => [verseCard(g)]);
   const more = Array.from({ length: ROUND }, () => question(topic.quiz));
-  return [objections[0], parts[0], judge[0], parts[1], objections[1], gap[0], passage[0], ...more].filter((b): b is Card[] => Boolean(b?.length));
+  return [objections[0], parts[0], judge[0], parts[1], objections[1], gap[0], passage[0], ...(alone ? objections.slice(2, 4) : []), ...more].filter((b): b is Card[] => Boolean(b?.length));
 }
 
 const stepCard = (n: Exclude<NextUp, { kind: 'topic' }>): Card =>
@@ -123,7 +126,14 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
   const blocks = perTopic.length === 1 ? perTopic[0] : Array.from({ length: Math.max(0, ...perTopic.map((b) => b.length)) }, (_, i) => perTopic.flatMap((b) => (b[i] ? [b[i]] : []))).flat();
 
   const end = next && next.kind !== 'topic' ? [stepCard(next)] : [];
-  const room = ROUND - end.length;
+  return [...deal(blocks, reviews, ROUND - end.length), ...end];
+}
+
+/** The next cards of one lesson, for a learner who goes further than the day's own: those that the days to come would bring. */
+export const buildLesson = (p: Progress, topic: Topic, now = Date.now()): Card[] => deal(lessonBlocks(topic, p, now, true), [], ROUND);
+
+/** As many of the blocks as a round has room for, with a review to open it and one after each block. */
+function deal(blocks: Card[][], reviews: Card[], room: number): Card[] {
   const cards: Card[] = [];
   const has = new Set<string>();
   const asking = (cs: Card[]) => cs.filter(asks).length;
@@ -137,7 +147,6 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
     b.forEach((c) => has.add(c.key));
     cards.push(...b);
   };
-  // A review opens the round and one follows each new block, so new and old take turns.
   const waiting = [...reviews];
   const kept = () => waiting.reduce((n, c) => n + (has.has(c.key) ? 0 : 1), 0);
   if (waiting.length) add([waiting.shift()!]);
@@ -147,7 +156,7 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
     if (full()) break;
   }
   for (const c of waiting) add([c]);
-  return [...cards, ...end];
+  return cards;
 }
 
 /** Seconds a card tends to take: longest where the learner has to say something, shortest where there is only a line to read. */
@@ -191,8 +200,13 @@ const follows = (c: Card, before: Card | undefined): boolean => READING.has(befo
 /* ---------- Clearing a lesson ---------- */
 
 export interface Cover {
-  ideas: boolean;
-  objections: boolean;
+  /** Parts read, and objections answered. */
+  parts: number;
+  objections: number;
+  /** Whether that is all of them. */
+  read: boolean;
+  answered: boolean;
+  /** Different questions asked, and those now answered right. */
   asked: number;
   right: number;
 }
@@ -200,9 +214,13 @@ export interface Cover {
 /** How much of a lesson the learner has met: its ideas, its objections, and its questions with how many they now get right. */
 export function coverOf(p: Progress, topic: Topic): Cover {
   const answers = topic.quiz.map((q) => p.quizLog[q.id]).filter((r) => r !== undefined);
+  const parts = p.lessonsRead[topic.id] ? topic.lesson.length : topic.lesson.filter((_, i) => p.ideas[ideaKey(topic.id, i)]).length;
+  const objections = topic.objections.filter((o) => p.drills[o.id]).length;
   return {
-    ideas: Boolean(p.lessonsRead[topic.id]) || ideasSeen(p, topic),
-    objections: topic.objections.every((o) => p.drills[o.id]),
+    parts,
+    objections,
+    read: parts === topic.lesson.length,
+    answered: objections === topic.objections.length,
     asked: answers.length,
     right: answers.filter((r) => r === 1).length,
   };
@@ -211,7 +229,15 @@ export function coverOf(p: Progress, topic: Topic): Cover {
 /** The quiz score the feed has earned for a lesson once it has covered everything in it, or null until then. */
 export function feedScore(p: Progress, topic: Topic): number | null {
   const c = coverOf(p, topic);
-  if (!c.ideas || !c.objections || c.asked < ENOUGH_ASKED || (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ) return null;
+  if (!c.read || !c.answered || c.asked < ENOUGH_ASKED || (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ) return null;
   const score = c.right / c.asked;
   return score >= SEAL_QUIZ ? score : null;
+}
+
+/** How far through a lesson the learner is, from 0 to 1: its reading, its objections and its questions count alike. */
+export function lessonShare(p: Progress, topic: Topic): number {
+  if (topicCleared(p, topic)) return 1;
+  const c = coverOf(p, topic);
+  const quiz = (p.quizBest[topic.id] ?? 0) >= SEAL_QUIZ ? 1 : c.asked && Math.min(1, c.asked / ENOUGH_ASKED) * Math.min(1, c.right / c.asked / SEAL_QUIZ);
+  return (c.parts / topic.lesson.length + c.objections / topic.objections.length + quiz) / 3;
 }

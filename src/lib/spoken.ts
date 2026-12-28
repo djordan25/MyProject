@@ -19,6 +19,8 @@ export const spoken = {
   passage: (ref: string, p: Passage) => p.s ?? `${ref}. ${verseText(p)}`,
 };
 
+const ways = (id: string): string[] => (OTHER_WAYS[id] ? [OTHER_WAYS[id].short, OTHER_WAYS[id].ask] : []);
+
 export type Shelf = 'answers' | 'passages' | 'cards';
 
 /** Everything there is to record, each once, as it is said. */
@@ -32,8 +34,8 @@ export function recordings(topics: Topic[], passages: Record<string, Passage>): 
     // Lesson by lesson, so that when there are not credits enough for all of them the first ones are whole.
     cards: each(topics.flatMap((t) => [
       ...t.objections.flatMap((o) => [
-        ...(OTHER_WAYS[o.id] ? [OTHER_WAYS[o.id].short, OTHER_WAYS[o.id].ask] : []),
-        ...(o.followUps ?? []).flatMap((f) => [f.reply, f.answer]),
+        ...ways(o.id),
+        ...(o.followUps ?? []).flatMap((f, i) => [f.reply, f.answer, ...ways(`${o.id}.${i}`)]),
       ]),
       ...t.lesson.flatMap((section, i) => [
         ...(section.keyLine ? [spoken.idea(section.heading, section.keyLine)] : []),

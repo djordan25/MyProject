@@ -1,5 +1,6 @@
 // Talks to App Store Connect for the TestFlight workflow, with the owner's API key.
 //   check  before building: is everything on Apple's side in place? Says in plain words what is missing.
+//   shop   says how each tip and Supporter plan stands with Apple, and which are missing
 //   key    writes the key as a clean file, to the path given
 //   team   prints the developer team's ID
 //   wait   after sending: waits until Apple has gone through build $BUILD, so that a refused build fails the run
@@ -66,6 +67,36 @@ if (command === 'check') {
   if (!await appId()) stop('The app is not in App Store Connect yet: https://appstoreconnect.apple.com/apps, then +, New App.');
   console.log('Apple’s side is ready.');
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'ready=true\n');
+}
+
+if (command === 'shop') {
+  const app = await appId();
+  const groups = await ask(`/v1/apps/${app}/subscriptionGroups?limit=50`);
+  const plans = (await Promise.all(groups.map((g) => ask(`/v1/subscriptionGroups/${g.id}/subscriptions?limit=50`)))).flat();
+  const tips = await ask(`/v1/apps/${app}/inAppPurchasesV2?limit=200`);
+  // What a product has to have before Apple calls it ready. Anything Apple has no answer for counts as not there.
+  const has = (url) => get(url).then((d) => (Array.isArray(d) ? d.length > 0 : Boolean(d)), (e) => (e.status === 404 ? false : e.message));
+  const parts = async (list) => {
+    const lacks = [];
+    for (const [what, url] of list) {
+      const there = await has(url);
+      if (there !== true) lacks.push(there ? `${what} (${there})` : what);
+    }
+    return lacks.length ? `, without ${lacks.join(', ')}` : '';
+  };
+  // The names the app asks for, from its own code.
+  const wanted = [...new Set(readFileSync('src/lib/support.ts', 'utf8').match(/tip_\d|supporter_\w+/g))];
+  for (const id of wanted) {
+    const plan = plans.find((x) => x.attributes.productId === id), tip = tips.find((x) => x.attributes.productId === id);
+    const lacks = plan
+      ? await parts([['a price', `/v1/subscriptions/${plan.id}/prices?limit=1`], ['a display name', `/v1/subscriptions/${plan.id}/subscriptionLocalizations`], ['availability', `/v1/subscriptions/${plan.id}/subscriptionAvailability`], ['a review screenshot', `/v1/subscriptions/${plan.id}/appStoreReviewScreenshot`]])
+      : tip
+        ? await parts([['a price', `/v1/inAppPurchasePriceSchedules/${tip.id}/manualPrices?limit=1`], ['a display name', `/v2/inAppPurchases/${tip.id}/inAppPurchaseLocalizations`], ['availability', `/v2/inAppPurchases/${tip.id}/inAppPurchaseAvailability`], ['a review screenshot', `/v2/inAppPurchases/${tip.id}/appStoreReviewScreenshot`]])
+        : '';
+    console.log(`${id}: ${(plan ?? tip)?.attributes.state ?? 'NOT THERE'}${lacks}`);
+  }
+  for (const g of groups) console.log(`Group of plans${await parts([['a display name', `/v1/subscriptionGroups/${g.id}/subscriptionGroupLocalizations`]]) || ': complete'}`);
+  for (const { attributes: a } of [...tips, ...plans]) if (!wanted.includes(a.productId)) console.log(`${a.productId}: ${a.state}, but the app does not ask for it`);
 }
 
 if (command === 'wait') {

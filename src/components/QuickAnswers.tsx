@@ -4,21 +4,17 @@ import { EdButton, EdChip, EdDisclosure, EdEmptyState, EdIcon } from 'editorial-
 import { topicAccess } from '../lib/path';
 import { useProgress } from '../lib/progress';
 import { quickAnswers, SAID_EXAMPLES, type SaidLine } from '../lib/quickAnswer';
-import { hasWays, saidIn, way, WAYS } from '../lib/ways';
-import RadioChips from './RadioChips';
 import RefList from './RefList';
 import RefText from './RefText';
+import Said from './Said';
 
 function AnswerBody({ r }: { r: SaidLine }) {
   // The page of a lesson further along the path is still locked, but this one objection can be practiced today.
-  const said = way.use();
-  const other = r.kind === 'objection' && hasWays(r.objectionId);
   const locked = topicAccess(useProgress(), r.topicId).state === 'locked';
   return (
     <>
       <span className="eyebrow">A strong answer</span>
-      {other && <RadioChips label="How it is said" value={said} onChange={way.set} options={WAYS} />}
-      <p className="reading objection-answer"><RefText text={other ? saidIn(said, r.objectionId, r.answer) : r.answer} /></p>
+      <Said id={r.id} full={r.answer} className="reading objection-answer" />
       {r.keyPoints && (
         <>
           <span className="eyebrow">Key points</span>

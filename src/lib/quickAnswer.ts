@@ -1,7 +1,10 @@
-import { flattenFollowUps, topics } from '../content';
+import { topics } from '../content';
+import { exchangesOf } from './games';
 
 /** Something a person might say, with the answer the lessons give to it. */
 export interface SaidLine {
+  /** The objection’s own id, or the comeback’s: `eog-1.0`. */
+  id: string;
   line: string;
   answer: string;
   kind: 'objection' | 'reply';
@@ -48,16 +51,13 @@ let index: { lines: Indexed[]; idf: Map<string, number> } | null = null;
 function build() {
   const lines: Indexed[] = topics.flatMap((t) => {
     const inTitle = new Set(terms(t.title));
-    return t.objections.flatMap((o) => [
-      {
-        line: o.objection, answer: o.response, kind: 'objection' as const, keyPoints: o.keyPoints, references: o.references, objectionId: o.id,
-        topicId: t.id, topicTitle: t.title, inLine: new Set(terms(o.objection)), inAnswer: new Set(terms(`${o.response} ${o.keyPoints.join(' ')}`)), inTitle,
-      },
-      ...flattenFollowUps(o.followUps).map((f) => ({
-        line: f.reply, answer: f.answer, kind: 'reply' as const, objectionId: o.id,
-        topicId: t.id, topicTitle: t.title, inLine: new Set(terms(f.reply)), inAnswer: new Set(terms(f.answer)), inTitle,
-      })),
-    ]);
+    return exchangesOf(t).map((e): Indexed => {
+      const o = e.depth ? undefined : t.objections.find((x) => x.id === e.id);
+      return {
+        id: e.id, line: e.prompt, answer: e.answer, kind: o ? 'objection' : 'reply', keyPoints: o?.keyPoints, references: o?.references, objectionId: e.id.split('.')[0],
+        topicId: t.id, topicTitle: t.title, inLine: new Set(terms(e.prompt)), inAnswer: new Set(terms([e.answer, ...(o?.keyPoints ?? [])].join(' '))), inTitle,
+      };
+    });
   });
   const df = new Map<string, number>();
   for (const l of lines) for (const w of l.inLine) df.set(w, (df.get(w) ?? 0) + 1);
@@ -94,7 +94,7 @@ export function quickAnswers(said: string, limit = 5): SaidLine[] {
     .filter((r) => r.inLine > 0)
     .sort((a, b) => b.score - a.score)
     .slice(0, limit)
-    .map(({ l }) => ({ line: l.line, answer: l.answer, kind: l.kind, keyPoints: l.keyPoints, references: l.references, topicId: l.topicId, topicTitle: l.topicTitle, objectionId: l.objectionId }));
+    .map(({ l: { inLine: _l, inAnswer: _a, inTitle: _t, ...line } }) => line);
 }
 
 /** Example lines for the empty state. A test checks each finds an answer. */
