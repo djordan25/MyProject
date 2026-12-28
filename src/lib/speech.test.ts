@@ -5,7 +5,7 @@ import passages from '../content/data/passages.json';
 import { OTHER_WAYS } from '../content/ways';
 import { openingSpeech, say, type Speech } from './cardSpeech';
 import type { Card } from './cards';
-import { clipName, getReader } from './clips';
+import { CARDS_RECORDED, clipName, getReader } from './clips';
 import { readingCards } from './feed';
 import { exchangesOf } from './games';
 import type { Passage } from './passages';
@@ -100,8 +100,10 @@ describe('recordings', () => {
       ...topic.lesson.flatMap((s, section): Card[] => [{ key: '', kind: 'idea', topicId: topic.id, section, title: s.heading, line: s.keyLine! }, ...readingCards(topic, section)]),
       ...exchangesOf(topic).map((e): Card => ({ key: '', kind: 'objection', topicId: topic.id, id: e.id, says: e.prompt, answer: e.answer, points: [], ...(e.depth ? { after: e.root } : {}) })),
     ]);
-    expect(cards.filter((c) => !recorded(openingSpeech(c)))).toEqual([]);
-    expect(cards.filter((c) => c.kind === 'idea' || c.kind === 'read').every((c) => openingSpeech(c))).toBe(true);
+    expect(cards.filter((c) => !recorded(openingSpeech(c, true)))).toEqual([]);
+    expect(cards.filter((c) => c.kind === 'idea' || c.kind === 'read').every((c) => openingSpeech(c, true))).toBe(true);
+    // Until those are recorded, only the objections themselves can be heard as a card opens.
+    if (!CARDS_RECORDED) expect(cards.filter((c) => openingSpeech(c)).length).toBe(topics.flatMap((t) => t.objections).length);
     for (const { short, ask } of Object.values(OTHER_WAYS)) expect(recorded(say(short)) && recorded(say(ask))).toBe(true);
   });
 

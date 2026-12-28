@@ -25,7 +25,7 @@ function onceTapped(then: () => void): () => void {
  * The Listen button at the top of a card, which reads whatever the card shows at that moment. While it reads it offers
  * Auto-play: from then on each card is read as it comes into view, and each answer as it is shown.
  */
-export default function CardVoice({ speech, front }: { speech: Speech | undefined; front: boolean }) {
+export default function CardVoice({ speech, front }: { speech: Speech | null; front: boolean }) {
   const auto = autoplay.use() === 'on';
   const [playing, setPlaying] = useState(false);
   const stop = useRef<(() => void) | undefined>(undefined);

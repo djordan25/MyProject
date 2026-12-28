@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { EdDisclosure } from 'editorial-ui';
 import type { FollowUp, Objection, Topic } from '../content';
 import ListenButton, { objectionSegments } from './ListenButton';
+import { sayCard } from '../lib/cardSpeech';
 import { hasWays, saidIn, way, WAYS } from '../lib/ways';
 import RadioChips from './RadioChips';
 import RefList from './RefList';
@@ -30,13 +31,14 @@ function Comebacks({ items, depth = 0 }: { items?: FollowUp[]; depth?: number })
 export default function ObjectionSheet({ objection, topic, onClose }: { objection: Objection; topic: Topic; onClose: () => void }) {
   const said = way.use();
   const text = saidIn(said, objection.id, objection.response);
+  const speech = text === objection.response ? objectionSegments(objection, true) : sayCard(text)?.segments;
   return (
     <Sheet label={objection.objection} title={topic.title} onClose={onClose}>
       <h2>“{objection.objection}”</h2>
       {hasWays(objection.id) && <RadioChips label="How it is said" value={said} onChange={way.set} options={WAYS} />}
       <p className="reading objection-answer"><RefText text={text} /></p>
       <div className="drill-tools">
-        <ListenButton key={text} segments={text === objection.response ? objectionSegments(objection, true) : [{ text }]} />
+        {speech && <ListenButton key={text} segments={speech} />}
         <ShareButton objection={objection} />
       </div>
       <h3>Key points</h3>

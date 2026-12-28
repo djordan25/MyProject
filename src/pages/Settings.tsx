@@ -5,7 +5,7 @@ import Back from '../components/Back';
 import ListenButton from '../components/ListenButton';
 import { autoplay } from '../lib/cardSpeech';
 import ReminderCard from '../components/ReminderCard';
-import { getReader, READERS, setReader, type Reader } from '../lib/clips';
+import { CARDS_RECORDED, getReader, READERS, setReader, type Reader } from '../lib/clips';
 import { clearFeed } from '../lib/feedState';
 import { buzz, setVibrates, vibrates } from '../lib/haptics';
 import { bridge, isNative } from '../lib/native';
@@ -69,7 +69,7 @@ function Listening() {
       <h2>Listening</h2>
       <div className="card reminder">
         <EdSwitch
-          layout="row" label="Auto-play" description="Reads each card aloud as you get to it, and each answer as you show it." checked={auto}
+          layout="row" label="Auto-play" description={`Reads each card aloud as you get to it, and each answer as you show it.${CARDS_RECORDED ? '' : ' Some cards have no recording yet.'}`} checked={auto}
           onCheckedChange={(next) => autoplay.set(next ? 'on' : 'off')}
         />
       </div>

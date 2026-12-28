@@ -6,7 +6,7 @@ import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
 import { MAP_LAND } from '../content/mapLand';
 import { isReturn, placed, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
-import { openingSpeech, say, type Speech } from '../lib/cardSpeech';
+import { openingSpeech, say, sayCard, type Speech } from '../lib/cardSpeech';
 import { snippet } from '../lib/games';
 import { showField } from '../lib/keyboard';
 import { loadPassages, type Passage } from '../lib/passages';
@@ -61,8 +61,8 @@ const STRONG = new Set<Ground>(['objection', 'reply', 'idea', 'read', 'build', '
 export const isStrong = (kind: Ground): boolean => STRONG.has(kind);
 export const toneOf = (kind: Ground): EdSwipeCardTone => (isStrong(kind) ? 'brand' : 'default');
 
-/** `speech` is what can be heard at the moment, if it is no longer what the card opened with. */
-function Shell({ card, named, blind, front = false, speech = openingSpeech(card), actions, children }: Pick<CardProps, 'card' | 'named' | 'blind' | 'front'> & { speech?: Speech; actions: ReactNode; children: ReactNode }) {
+/** `speech` is what can be heard at the moment, if it is no longer what the card opened with; null for nothing. */
+function Shell({ card, named, blind, front = false, speech = openingSpeech(card) ?? null, actions, children }: Pick<CardProps, 'card' | 'named' | 'blind' | 'front'> & { speech?: Speech | null; actions: ReactNode; children: ReactNode }) {
   const kind = blind && card.kind === 'choice' ? 'Choose one' : kindOf(card);
   const from = named && 'topicId' in card && card.topicId && getTopic(card.topicId)?.title;
   return (
@@ -193,7 +193,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
   const mine = draft.trim();
   const ticks = onMore !== undefined && answer === undefined;
   const opening = openingSpeech(card);
-  const heard = !opening ? undefined : text !== card.answer || card.after ? say(text) : say(spoken.answer({ response: text }));
+  const heard = text !== card.answer ? sayCard(text) : card.after ? opening && sayCard(text) : say(spoken.answer({ response: text }));
   const retry = () => {
     hide();
     setDraft('');
@@ -216,7 +216,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
     </>
   );
   return (
-    <Shell {...props} actions={foot} speech={shown ? heard : hidden && opening ? { ...opening, quiet: true } : undefined}>
+    <Shell {...props} actions={foot} speech={shown ? heard ?? null : hidden && opening ? { ...opening, quiet: true } : undefined}>
       {card.after && !shown && <p className="freply">They said “{card.after.replace(/\.$/, '')}” and they’re not done.</p>}
       <p data-ed-glide="resize" className={`fbubble${shown || typing ? ' small' : card.says.length > 90 ? ' long' : ''}`}><span>{card.says}</span></p>
       {typing && !shown && <Draft label="Your reply" value={draft} onChange={setDraft} />}
@@ -372,7 +372,7 @@ function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
   const text = 'ref' in card ? passage?.v?.find(([n]) => n === card.verse)?.[1] ?? '' : `“${card.quote}”`;
   const kind = parseRef(cite.split(/[;,]/)[0])?.kind;
   return (
-    <Shell {...props} actions={<ReadFoot {...props} card={card} />} speech={'ref' in card ? say(text) : undefined}>
+    <Shell {...props} actions={<ReadFoot {...props} card={card} />} speech={'ref' in card ? sayCard(text) ?? null : undefined}>
       {kind && <p className="ffrom">{kind === 'bible' || kind === 'quran' ? `The ${KIND_LABEL[kind]}` : KIND_LABEL[kind]}</p>}
       {passage === null ? <NoText /> : <p className={`fverse${text.length > 210 ? ' long' : ''}`}>{text}</p>}
       <p className="fcite"><RefText text={cite} />{passage && <span>{passage.src.replace(/^Quran · /, '')}</span>}</p>
