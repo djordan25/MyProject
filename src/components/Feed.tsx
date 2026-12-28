@@ -100,7 +100,7 @@ function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; r
         <p className="ftomorrow">
           <strong>Tomorrow, about {count(tomorrow.minutes, 'minute')}</strong>
           {tomorrow.reviews > 0 && <>{count(tomorrow.reviews, 'card')} to review{tomorrow.fresh ? ', then ' : '.'}</>}
-          {tomorrow.fresh && (next?.kind === 'topic' ? <>{tomorrow.reviews ? 'more' : 'More'} of <Link to={`/topic/${next.topic.id}`}>{next.topic.title}</Link>.</> : `${tomorrow.reviews ? 'something' : 'Something'} new.`)}
+          {tomorrow.fresh && (next?.kind === 'topic' ? <>{tomorrow.reviews ? 'more' : 'More'} of <Link to={`/topic/${next.topic.id}`}>your lesson</Link>.</> : `${tomorrow.reviews ? 'something' : 'Something'} new.`)}
         </p>
       )}
       {!skipped && next?.kind === 'topic' && (
