@@ -151,16 +151,25 @@ export interface Offer {
 export interface Offers {
   tips: Offer[];
   plans: (Offer & { id: PlanId })[];
+  /** What the store said if it would not answer. Null when it did, even if it had nothing to offer. */
+  problem: string | null;
 }
 
 const planProducts = android ? [ANDROID_PLAN_PRODUCT] : PLANS.map((p) => p.ios);
 /** Which plan a product from the store is. On Android the store names a base plan by the plan's own id. */
 const planOf = (p: Product): PlanId | undefined => PLANS.find((x) => (android ? x.id : x.ios) === p.identifier)?.id;
 
-/** What can be bought, with the store's prices. Empty lists if the store cannot be reached or has no such products. */
+/**
+ * What can be bought, with the store's prices. The lists are empty if the store cannot be reached, and also if it answers
+ * but sells none of them: Apple does that until the Paid Apps agreement, bank and tax details are all active.
+ */
 export async function loadOffers(): Promise<Offers> {
+  let problem: string | null = null;
   const ask = (productIdentifiers: string[], productType: PURCHASE_TYPE) =>
-    NativePurchases.getProducts({ productIdentifiers, productType }).then((r) => r.products, () => [] as Product[]);
+    NativePurchases.getProducts({ productIdentifiers, productType }).then((r) => r.products, (e: unknown) => {
+      problem = (e as { message?: string } | undefined)?.message || 'No reason given';
+      return [] as Product[];
+    });
   const [tips, plans] = await Promise.all([ask(TIP_IDS, PURCHASE_TYPE.INAPP), ask(planProducts, PURCHASE_TYPE.SUBS)]);
   const byPrice = (a: Product, b: Product) => a.price - b.price;
   return {
@@ -169,6 +178,7 @@ export async function loadOffers(): Promise<Offers> {
       const id = planOf(p);
       return id ? [{ id, price: p.priceString }] : [];
     }),
+    problem,
   };
 }
 

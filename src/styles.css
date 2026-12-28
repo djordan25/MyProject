@@ -998,6 +998,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 
 /* Supporting the app (phone app only) */
 .fine { margin: var(--ed-space-3) 0 0; font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); max-width: var(--at-measure); }
+.support-again { margin-top: var(--ed-space-4); }
 .support-said { margin: var(--ed-space-3) 0 0; font-weight: var(--ed-font-weight-semibold); }
 .support-said:empty { margin: 0; } /* kept in the page, so that a screen reader hears what is put in it */
 .support-said:not(:empty) { animation: reveal-in var(--at-enter) backwards; }
