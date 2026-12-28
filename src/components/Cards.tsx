@@ -1,4 +1,5 @@
-import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode, type Ref } from 'react';
+import { flushSync } from 'react-dom';
 import { Link } from 'react-router-dom';
 import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
@@ -67,9 +68,23 @@ function Shell({ card, named, blind, actions, children }: Pick<CardProps, 'card'
 
 /* ---------- The foot of a card ---------- */
 
-export const CardButton = (props: EdButtonProps) => <EdButton variant="ink" size="xl" fullWidth className="fbtn" {...props} />;
+export const CardButton = (props: EdButtonProps & { ref?: Ref<HTMLButtonElement> }) => <EdButton variant="ink" size="xl" fullWidth className="fbtn" {...props} />;
 const Next = ({ onNext }: { onNext: () => void }) => <CardButton data-next="" onClick={onNext}>Next</CardButton>;
 const Quiet = (props: EdButtonProps) => <EdButton variant="ghost" size="lg" fullWidth className="fbtn" {...props} />;
+/**
+ * Puts an answer out of sight again, to be recalled before it is looked at once more. It fades first, with the buttons
+ * under it: a card sees off only a few things at once by itself, and an answer with its points is more than that.
+ */
+function Hide({ onHide }: { onHide: () => void }) {
+  const hide = async (card: Element) => {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const going = [...card.querySelectorAll('.fanswer, [data-ed-glide="actions"] > *')].map((el) => el.animate({ opacity: 0 }, { duration: still ? 0 : 160, easing: 'ease-in', fill: 'forwards' }));
+    await Promise.allSettled(going.map((g) => g.finished));
+    flushSync(onHide);
+    going.forEach((g) => g.cancel()); // anything the card goes on using has to be seen again
+  };
+  return <Quiet leadingIcon={<EdIcon name="EyeOff" size="sm" aria-hidden />} onClick={(e) => void hide(e.currentTarget.closest('.fcard')!)}>Hide it and try again</Quiet>;
+}
 const Hint = ({ onClick, children }: { onClick: () => void; children: ReactNode }) => (
   <Quiet leadingIcon={<EdIcon name="ChevronUp" size="sm" aria-hidden />} onClick={onClick}>{children}</Quiet>
 );
@@ -86,23 +101,24 @@ const Confirm = (props: EdButtonProps) => <CardButton {...props}>Answer</CardBut
 const SHORT: Record<Confidence, string> = { again: 'Again', shaky: 'Shaky', solid: 'Solid', teach: 'Teach it' };
 
 /**
- * The foot of a card the learner rates: show the answer, rate it, move on. In practice each rating says when the card will
- * come back. A comeback never does on its own, only with its objection, so it is given no date.
+ * The foot of a card the learner rates: show the answer, rate it, move on. As long as the answer is seen it can be hidden
+ * again, for another try. In practice each rating says when the card will come back. A comeback never does on its own, only
+ * with its objection, so it is given no date.
  */
-function Rate({ card, answer, shown, ask = 'How did yours compare?', full, suggested, onAnswer, onNext, children }: Pick<CardProps<CardOf<'objection' | 'recite'>>, 'card' | 'answer' | 'onAnswer' | 'onNext'> & {
-  shown: boolean; ask?: string; full: boolean; suggested?: Confidence; children: ReactNode;
+function Rate({ card, answer, shown, ask = 'How did yours compare?', full, suggested, onAnswer, onNext, onHide, children }: Pick<CardProps<CardOf<'objection' | 'recite'>>, 'card' | 'answer' | 'onAnswer' | 'onNext'> & {
+  shown: boolean; ask?: string; full: boolean; suggested?: Confidence; onHide: () => void; children: ReactNode;
 }) {
   const review = useProgress().review[card.id];
   const dated = full && !('after' in card);
+  if (!shown) return children;
   if (answer !== undefined) {
     const level = CONFIDENCE.find((r) => r.id === answer)?.label;
     const back = dated && review ? ` Back ${inDays(daysTo(review.due))}.` : !full && answer === 'again' && !isReturn(card) ? ' It will come back.' : '';
-    return <><p className="fask" data-ed-glide="text" role="status">You said: {level}.{back}</p><Next onNext={onNext} /></>;
+    return <><p className="fask" data-ed-glide="text" role="status">You said: {level}.{back}</p><Next onNext={onNext} /><Hide onHide={onHide} /></>;
   }
-  if (!shown) return children;
   return (
     <>
-      <Ask>{ask}</Ask>
+      <Ask key="rate">{ask}</Ask>
       <div className={`frate${full ? ' full' : ''}`} data-ed-glide="items">
         {CONFIDENCE.filter((r) => full || r.id !== 'teach').map(({ id, label }) => {
           return (
@@ -112,8 +128,15 @@ function Rate({ card, answer, shown, ask = 'How did yours compare?', full, sugge
           );
         })}
       </div>
+      <Hide onHide={onHide} />
     </>
   );
+}
+
+/** Whether a card shows its answer: once it is asked for or rated, until it is hidden for another try. */
+function useAnswerShown(answered: boolean) {
+  const [asked, setAsked] = useState<boolean>();
+  return { shown: asked ?? answered, peeked: asked === true, hidden: asked === false, show: () => setAsked(true), hide: () => setAsked(false) };
 }
 
 /** A box to write an answer in, ready for typing as soon as it appears. */
@@ -141,7 +164,7 @@ function Reply({ text, revealed = false, children }: { text: string; revealed?: 
   const box = useRevealed<HTMLDivElement>(revealed, opened);
   const all = opened || text.length <= LONG;
   return (
-    <div ref={box} tabIndex={-1} className={`freply${children ? ' judged' : ''}`}>
+    <div ref={box} tabIndex={-1} className={`freply fanswer${children ? ' judged' : ''}`}>
       {children}
       <RefText text={all ? text : snippet(text, 220, LONG)} />
       {!all && <> <button type="button" className="fmore" onClick={() => setOpened(true)}>Read all of it</button></>}
@@ -150,19 +173,24 @@ function Reply({ text, revealed = false, children }: { text: string; revealed?: 
 }
 
 function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
-  const { card, answer, onSkip, onMore } = props;
-  const [peeked, setPeeked] = useState(false);
+  const { card, answer, onNext, onSkip, onMore } = props;
+  const { shown, peeked, hidden, show, hide } = useAnswerShown(answer !== undefined);
   const [typing, setTyping] = useState(false);
   const [draft, setDraft] = useState('');
   const [made, setMade] = useState<number[]>([]);
-  const shown = peeked || answer !== undefined;
+  const again = useRevealed<HTMLButtonElement>(hidden && !typing);
+  const retry = () => {
+    hide();
+    setDraft('');
+    setMade([]);
+  };
   const mine = draft.trim();
   const ticks = onMore !== undefined && answer === undefined;
   const foot = (
-    <Rate {...props} shown={shown} full={onMore !== undefined} suggested={suggestFromPoints(made.length, card.points.length)} ask={ticks && card.points.length ? 'Tap the points you made, then rate it.' : undefined}>
-      <Ask>{typing ? 'Write it the way you’d say it to a friend.' : 'What would you say? Try it out loud.'}</Ask>
-      <CardButton onClick={() => setPeeked(true)}>{mine ? 'Compare with a strong answer' : 'Show a strong answer'}</CardButton>
-      {onMore && !typing ? (
+    <Rate {...props} shown={shown} full={onMore !== undefined} suggested={suggestFromPoints(made.length, card.points.length)} ask={ticks && card.points.length ? 'Tap the points you made, then rate it.' : undefined} onHide={retry}>
+      <Ask>{typing ? 'Write it the way you’d say it to a friend.' : hidden ? 'Now say it from memory, out loud if you can.' : 'What would you say? Try it out loud.'}</Ask>
+      <CardButton ref={again} onClick={show}>{mine ? 'Compare with a strong answer' : hidden ? 'Show it again' : 'Show a strong answer'}</CardButton>
+      {answer !== undefined ? <Quiet onClick={onNext}>Next</Quiet> : onMore && !typing ? (
         <Pair>
           <Quiet leadingIcon={<EdIcon name="PenLine" size="sm" aria-hidden />} onClick={() => setTyping(true)}>Type it</Quiet>
           {onSkip && <Hint onClick={onSkip}>Skip</Hint>}
@@ -177,10 +205,10 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
       {typing && !shown && <Draft label="Your reply" value={draft} onChange={setDraft} />}
       {shown && (
         <>
-          {mine && <p className="fmine"><strong>You:</strong> {mine}</p>}
+          {mine && <p className="fmine fanswer"><strong>You:</strong> {mine}</p>}
           <Reply text={card.answer} revealed={peeked} />
           {card.points.length > 0 && (
-            <ul className="fkeys" data-ed-glide="items">
+            <ul className="fkeys fanswer" data-ed-glide="items">
               {card.points.map((k, i) => {
                 const on = made.includes(i);
                 const point = <span><RefText text={k} /></span>;
@@ -193,7 +221,7 @@ function ObjectionCard(props: CardProps<CardOf<'objection'>>) {
               })}
             </ul>
           )}
-          {onMore && <p><button type="button" className="fmore" onClick={() => onMore(card)}>Sources and more on this</button></p>}
+          {onMore && <p className="fanswer"><button type="button" className="fmore" onClick={() => onMore(card)}>Sources and more on this</button></p>}
         </>
       )}
     </Shell>
@@ -216,7 +244,7 @@ function Tick({ on, onToggle, children }: { on: boolean; onToggle: () => void; c
 
 /** A memory verse. In practice it is learned here too: read it, say it from its first letters, then from nothing. */
 function ReciteCard(props: CardProps<CardOf<'recite'>>) {
-  const { card, answer, onSkip, onMore } = props;
+  const { card, answer, onNext, onSkip, onMore } = props;
   const practice = onMore !== undefined;
   const passage = usePassage(card.ref);
   const text = passage ? verseText(passage) : '';
@@ -225,15 +253,20 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
     const level = currentProgress().confidence[card.id];
     return !practice || level === 'solid' || level === 'teach' ? 'recall' : level === 'shaky' ? 'letters' : 'read';
   });
-  const [peeked, setPeeked] = useState(false);
+  const { shown, peeked, hidden, show, hide } = useAnswerShown(answer !== undefined);
   const [typing, setTyping] = useState(false);
   const [draft, setDraft] = useState('');
-  const shown = peeked || answer !== undefined;
+  const again = useRevealed<HTMLButtonElement>(hidden && !typing);
+  const retry = () => {
+    hide();
+    setDraft('');
+    if (help === 'read') setHelp('letters');
+  };
   const check = shown && draft.trim() ? compareRecall(draft, text) : null;
   const verse = useRevealed<HTMLParagraphElement>(peeked);
   // Without its words there is nothing to practice or to rate.
   const foot = passage === null && answer === undefined ? <Skip onSkip={onSkip} /> : (
-    <Rate {...props} shown={shown} full={practice} suggested={check ? suggestFromRecall(check.correct, check.total) : undefined} ask={check ? `${check.correct} of ${check.total} words. How was it?` : undefined}>
+    <Rate {...props} shown={shown} full={practice} suggested={check ? suggestFromRecall(check.correct, check.total) : undefined} ask={check ? `${check.correct} of ${check.total} words. How was it?` : undefined} onHide={retry}>
       {help === 'read' ? (
         <>
           <Ask>Read it a few times, out loud if you can.</Ask>
@@ -243,8 +276,8 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
       ) : (
         <>
           <Ask>{help === 'letters' ? 'Say it from the first letters.' : 'Say it from memory, out loud if you can.'}</Ask>
-          <CardButton onClick={() => setPeeked(true)}>{draft.trim() ? 'Check it' : 'Show the verse'}</CardButton>
-          {practice ? (
+          <CardButton ref={again} onClick={show}>{draft.trim() ? 'Check it' : 'Show the verse'}</CardButton>
+          {answer !== undefined ? <Quiet onClick={onNext}>Next</Quiet> : practice ? (
             <Pair>
               <Quiet onClick={() => setHelp(help === 'letters' ? 'read' : 'letters')}>{help === 'letters' ? 'Read it again' : 'First letters'}</Quiet>
               {!typing && <Quiet leadingIcon={<EdIcon name="PenLine" size="sm" aria-hidden />} onClick={() => setTyping(true)}>Type it</Quiet>}
@@ -259,10 +292,10 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
       <h2>{card.ref}</h2>
       {passage === null && <NoText />}
       {shown || help === 'read'
-        ? <p key="verse" ref={verse} tabIndex={-1} className={`fverse${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
+        ? <p key="verse" ref={verse} tabIndex={-1} className={`fverse fanswer${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
         : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
       {typing && !shown && help !== 'read' && <Draft label="Type the verse" value={draft} onChange={setDraft} />}
-      {practice && passage && (shown || help === 'read') && <div><ListenButton segments={[{ text: spoken.passage(card.ref, passage) }]} /></div>}
+      {practice && passage && (shown || help === 'read') && <div className="fanswer"><ListenButton segments={[{ text: spoken.passage(card.ref, passage) }]} /></div>}
     </Shell>
   );
 }

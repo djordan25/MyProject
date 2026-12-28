@@ -119,6 +119,8 @@ await sleep(1500);
 shot('2-home');
 const press = (words) => run(`const b = [...document.querySelectorAll('button')].find(b => ${words}.test(b.textContent)); b?.click(); return Boolean(b)`);
 check('answering it opens the feed', await until(() => press('/Show a strong answer/'), 10));
+await until(() => press('/^Hide it/'), 10);
+check('an answer can be hidden again', await until(() => run('return !document.querySelector(".fanswer")'), 5) && await until(() => press('/Show it again/'), 5));
 await until(() => press('/^Solid$/'), 10);
 check('the first answer earns its award', await until(() => run('return Boolean(document.querySelector(".award-close"))'), 10));
 shot('2-award');
