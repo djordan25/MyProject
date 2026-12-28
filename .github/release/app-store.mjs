@@ -1,5 +1,6 @@
 // Talks to App Store Connect for the TestFlight workflow, with the owner's API key.
 //   check  before building: is everything on Apple's side in place? Says in plain words what is missing.
+//   shop   says how each tip and Supporter plan stands with Apple, and which are missing
 //   key    writes the key as a clean file, to the path given
 //   team   prints the developer team's ID
 //   wait   after sending: waits until Apple has gone through build $BUILD, so that a refused build fails the run
@@ -66,6 +67,19 @@ if (command === 'check') {
   if (!await appId()) stop('The app is not in App Store Connect yet: https://appstoreconnect.apple.com/apps, then +, New App.');
   console.log('Apple’s side is ready.');
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'ready=true\n');
+}
+
+if (command === 'shop') {
+  const app = await appId();
+  const groups = await ask(`/v1/apps/${app}/subscriptionGroups?limit=50`);
+  const found = [
+    ...await ask(`/v1/apps/${app}/inAppPurchasesV2?limit=200`),
+    ...(await Promise.all(groups.map((g) => ask(`/v1/subscriptionGroups/${g.id}/subscriptions?limit=50`)))).flat(),
+  ].map((x) => x.attributes);
+  // The names the app asks for, from its own code.
+  const wanted = [...new Set(readFileSync('src/lib/support.ts', 'utf8').match(/tip_\d|supporter_\w+/g))];
+  for (const id of wanted) console.log(`${id}: ${found.find((a) => a.productId === id)?.state ?? 'NOT THERE'}`);
+  for (const a of found) if (!wanted.includes(a.productId)) console.log(`${a.productId}: ${a.state}, but the app does not ask for it`);
 }
 
 if (command === 'wait') {
