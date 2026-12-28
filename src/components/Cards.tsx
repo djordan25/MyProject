@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { EdAnswerGroup, EdAnswerOption, EdButton, edGlide, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
+import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
 import { MAP_LAND } from '../content/mapLand';
@@ -424,8 +424,6 @@ function GapCard(props: CardProps<CardOf<'gap'>>) {
   const word = typed.trim();
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const box = e.currentTarget.closest<HTMLElement>('.fcard');
-    if (box) edGlide(box); // the Enter key is not a tap on the card
     if (word) onAnswer(word);
   };
   const actions = answer !== undefined ? (

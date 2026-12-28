@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { edGlide, EdIcon, EdIconButton, EdSwipeCard } from 'editorial-ui';
+import { EdIcon, EdIconButton, EdSwipeCard } from 'editorial-ui';
 import type { Drill } from '../lib/due';
 import { bridge, isNative } from '../lib/native';
 import { progress } from '../lib/progress';
@@ -38,12 +38,6 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
   }
   const { objection: o, topic } = deck[Math.min(i, deck.length - 1)];
 
-  const to = (next: Phase) => {
-    const card = stage.cardAt();
-    if (card) edGlide(card);
-    setPhase(next);
-  };
-
   useEffect(() => {
     if (!playing) return;
     const said: { id: Phase; text: string; pauseAfter: number }[] = [
@@ -54,9 +48,9 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
       { id: 'points', text: spoken.points(o), pauseAfter: 1500 },
     ];
     stop.current = speak(said, {
-      onSegment: (k) => to(said[k].id),
+      onSegment: (k) => setPhase(said[k].id),
       onEnd: () => {
-        to('idle');
+        setPhase('idle');
         if (i + 1 < deck.length) setI(i + 1);
         else setPlaying(false);
       },
