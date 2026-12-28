@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EdRadio, EdRadioGroup } from 'editorial-ui';
+import { EdButton, EdRadio, EdRadioGroup } from 'editorial-ui';
 import Back from '../components/Back';
 import { bridge } from '../lib/native';
 import { ICONS, PLANS, useSupport, type IconId } from '../lib/support';
@@ -40,6 +40,7 @@ export default function Support() {
   const [offers, setOffers] = useState<Offers | null>(null);
   const [busy, setBusy] = useState(false);
   const [said, setSaid] = useState('');
+  const [tries, setTries] = useState(0);
 
   useEffect(() => {
     let here = true;
@@ -53,7 +54,7 @@ export default function Support() {
     return () => {
       here = false;
     };
-  }, []);
+  }, [tries]);
 
   /** One thing at a time: the store's own sheet is open meanwhile. */
   const act = async (what: () => Promise<string>) => {
@@ -81,7 +82,13 @@ export default function Support() {
       <p className="support-said" role="status">{said}</p>
 
       {offers === null && <p className="muted">Asking {b?.storeName ?? 'the store'}…</p>}
-      {none && <p className="muted">The store cannot be reached right now. Please try again later.</p>}
+      {none && (
+        <>
+          <p>{offers.problem ? 'The store cannot be reached right now.' : `${b?.storeName.replace('the', 'The') ?? 'The store'} has nothing to offer here yet.`} Please try again later.</p>
+          {offers.problem && <p className="fine">It said: {offers.problem}</p>}
+          <div className="row support-again"><EdButton onClick={() => { setOffers(null); setTries(tries + 1); }}>Try again</EdButton></div>
+        </>
+      )}
 
       {offers && offers.tips.length > 0 && (
         <section className="setting">

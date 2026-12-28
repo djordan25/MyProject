@@ -184,9 +184,12 @@
     let still = 0;
     const fits = await until(() => {
       const [boxAt, buttonAt] = [box, button(/strong answer$/)].map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.top), Math.round(r.bottom)]);
-      const { offsetTop, height, scale } = visualViewport;
-      const [seenFrom, seenTo] = [offsetTop, offsetTop + height].map(Math.round);
-      const now = `box ${boxAt.join('–')}, button ${buttonAt.join('–')}, seen ${seenFrom}–${seenTo}, scrolled ${Math.round(document.querySelector('[role=feed]').scrollTop)}, zoom ${scale}`;
+      const { offsetTop, pageTop, height, scale } = visualViewport;
+      // Where the part that is seen starts, by the same measure as the box and the button. offsetTop should say so too, but
+      // when the phone has moved the page itself to show the box, it can go on telling where that was before the move.
+      const from = pageTop + document.documentElement.getBoundingClientRect().top;
+      const [seenFrom, seenTo] = [from, from + height].map(Math.round);
+      const now = `box ${boxAt.join('–')}, button ${buttonAt.join('–')}, seen ${seenFrom}–${seenTo} (offset ${Math.round(offsetTop)}, page ${Math.round(pageTop)}), scrolled ${Math.round(document.querySelector('[role=feed]').scrollTop)}, zoom ${scale}`;
       still = now === last ? still + 1 : 0;
       if (!still) note(now);
       last = now;
@@ -195,7 +198,7 @@
     const where = `was ${Math.round(tall)}; ${steps.join('; ')}`;
     if (keys) check('the keyboard leaves the box and its button in view', fits, where);
     else log(`no keyboard came up, so typing was not checked (${where})`);
-    await shot('4-typing', 12000);
+    await shot('4-typing', 20000);
     box.blur();
     const whole = () => Math.abs(document.querySelector('.app').getBoundingClientRect().bottom - innerHeight) < 1 && visualViewport.offsetTop === 0;
     check('the card has the whole screen again', await until(whole, 10), `${Math.round(document.querySelector('.app').getBoundingClientRect().bottom)} of ${innerHeight}`);
