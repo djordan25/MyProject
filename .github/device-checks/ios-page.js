@@ -99,6 +99,9 @@
     location.hash = '#/';
     await until(() => button(/Show a strong answer/), 10);
     button(/Show a strong answer/).click();
+    (await until(() => button(/^Hide it/), 10)).click();
+    check('an answer can be hidden again', await until(() => button(/Show it again/) && !document.querySelector('.fanswer'), 5));
+    button(/Show it again/)?.click();
     (await until(() => button(/^Solid$/), 10)).click();
     const award = await until(() => document.querySelector('.award-close'), 10);
     check('the first answer earns its award', award);
