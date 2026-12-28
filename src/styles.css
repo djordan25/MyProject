@@ -862,7 +862,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 @keyframes opening-hidden { from { opacity: 0; } }
 @keyframes opening-ask { from { opacity: 0; transform: scale(0.72) translateY(12px); } }
 .welcome.chosen { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s forwards; }
-.home.opening > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
+.home.arriving > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
 /* How the app works: cards like the feed's, shown once after the first screen. */
 .rhead > .intro-skip { width: auto; min-width: 44px; padding: 0 8px; border: 0; background: none; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 .intro .rhead { margin-left: 0; min-height: 44px; }
