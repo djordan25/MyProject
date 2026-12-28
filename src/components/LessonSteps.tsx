@@ -8,7 +8,7 @@ import { sectionChecks, type Visuals } from '../lib/lessonSteps';
 import { drawQuestions, shuffleOptions } from '../lib/quizDraw';
 import { buzz } from '../lib/haptics';
 import ArgumentDiagram from './ArgumentDiagram';
-import Emblem from './Emblem';
+import Finale from './Finale';
 import LessonBody from './LessonBody';
 import RefText from './RefText';
 
@@ -134,7 +134,7 @@ export default function LessonSteps({ topic, visuals }: { topic: Topic; visuals:
       )}
       {screen.kind === 'recap' && (
         <section className="card recap step">
-          <Emblem topic={topic} size={96} />
+          <Finale />
           <div className="eyebrow">Lesson complete</div>
           <h2>{topic.title}</h2>
           <p className="recap-score mono">

@@ -12,7 +12,7 @@ on:
       what:
         description: What to record
         type: choice
-        options: [answers, passages, everything]
+        options: [answers, passages, cards, everything]
       most:
         description: Stop before this many characters have been sent
         default: '270000'

@@ -19,7 +19,7 @@ const LOUDNESS = -18; // LUFS, so that every recording is as loud as the next
 
 const { values: o } = parseArgs({ options: { to: { type: 'string' }, reader: { type: 'string' }, what: { type: 'string' }, most: { type: 'string' }, dry: { type: 'boolean' } } });
 const voice = VOICES[o.reader];
-if (!voice || !o.to || !['answers', 'passages', 'everything'].includes(o.what)) throw new Error('Say --to a folder, --reader philippa or james, and --what: answers, passages or everything');
+if (!voice || !o.to || !['answers', 'passages', 'cards', 'everything'].includes(o.what)) throw new Error('Say --to a folder, --reader philippa or james, and --what: answers, passages, cards or everything');
 const most = o.most === undefined ? Infinity : Number(o.most);
 if (!(most > 0)) throw new Error('--most is a number of characters');
 
@@ -34,7 +34,7 @@ const all = Object.values(lists).flat();
 const have = new Set((await readdir(dir)).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)));
 const wanted = new Set(all.map(clipName));
 const old = [...have].filter((n) => !wanted.has(n));
-const texts = [...(o.what === 'passages' ? [] : lists.answers), ...(o.what === 'answers' ? [] : lists.passages)];
+const texts = [...new Set(o.what === 'everything' ? all : lists[o.what])];
 const missing = texts.filter((t) => !have.has(clipName(t)));
 const length = (ts) => ts.reduce((n, t) => n + t.length, 0);
 console.log(`${o.reader}, ${o.what}: ${texts.length} texts, ${missing.length} to record (${length(missing).toLocaleString('en-US')} characters); ${old.length} recordings are of words no longer used`);

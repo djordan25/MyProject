@@ -4,7 +4,6 @@ import { getTopic, getTrack, type Topic } from '../content';
 import { CardButton, EndCard } from '../components/Cards';
 import Revisit from '../components/Revisit';
 import Round, { EndActions, useDraw } from '../components/Round';
-import Seal from '../components/Seal';
 import { examStatus } from '../lib/exam';
 import { missesAllowed } from '../lib/games';
 import { stepLink, stepTitle, trackPath, type BossStep, type PathStep } from '../lib/path';
@@ -60,7 +59,7 @@ function ChallengeRound({ step, next }: { step: BossStep; next?: PathStep }) {
             : exam && <CardButton asChild><Link replace to={`/exam/${step.track.id}`}>Next: the final exam</Link></CardButton>;
         return (
           <EndCard
-            art={passed && <Seal tone="track" size={88} label="Section seal" />} title={passed ? 'Challenge passed' : 'Not this time'}
+            finale={passed && 'track'} title={passed ? 'Challenge passed' : 'Not this time'}
             line={passed ? `You answered a mixed run from the whole section.${section ? ' The next section is open.' : exam ? ' The final exam is open.' : ''}` : `You may miss ${allowed} of ${total}. Look again at the answers you missed, then try a fresh draw.`}
             tally={[[`${right}/${total}`, 'right'], [`${Math.round(BOSS_PASS * 100)}%`, 'to pass']]} actions={<EndActions next={onward} again={again} won={passed} leave={leave} />}
           >

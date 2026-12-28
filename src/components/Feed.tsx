@@ -30,7 +30,7 @@ export default function Feed({ audience }: { audience: Audience }) {
   const live = useRef(round);
   const finished = round.at >= round.cards.length;
   const kind = finished ? 'finish' : round.cards[round.at].kind;
-  const { box, feed } = useCards(round.at, kind, Object.keys(round.answers).length);
+  const { box, feed, still } = useCards(round.at, kind, Object.keys(round.answers).length);
 
   const update = useCallback((next: Round) => {
     live.current = next;
@@ -87,13 +87,13 @@ export default function Feed({ audience }: { audience: Audience }) {
     </>
   );
   return (
-    <div ref={box} className="feed">
+    <div ref={box} className={`feed${still ? ' still' : ''}`}>
       <EdSwipeFeed
         ref={feed} label="Today’s cards" defaultIndex={round.at} onIndexChange={(i) => i !== live.current.at && update(moveTo(live.current, i))}
         header={header} headerTone={toneOf(kind)} headerClassName={`on-${kind}`} pageKeys inert={reading !== null}
       >
         {round.cards.map((card, i) => (
-          <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} onAnswer={(a) => answer(card, a)} onNext={() => go(nextFrom(live.current, i))} onSkip={() => go(nextLeft(live.current, i))} onRead={(topic, section) => setReading({ topic, section })} />
+          <CardView key={`${nth} ${card.key}`} card={card} answer={round.answers[card.key]} front={i === round.at && !reading} onAnswer={(a) => answer(card, a)} onNext={() => go(nextFrom(live.current, i))} onSkip={() => go(nextLeft(live.current, i))} onRead={(topic, section) => setReading({ topic, section })} />
         ))}
         <Finish key="finish" seen={finished} round={round} p={p} audience={audience} onBack={() => go(firstLeft(round))} onMore={() => start(true)} />
       </EdSwipeFeed>
@@ -123,7 +123,7 @@ function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; r
       title={skipped ? `${count(skipped, 'card')} left` : round.extra ? 'Extra round done' : 'Done for today'}
       line={skipped ? 'You swiped past some. Go back to them to finish today’s practice.' : 'That is all of today’s practice. There is nothing more you need to do.'}
       tally={[[rightIn(round), 'right or solid'], [solid, 'objections solid so far'], [streak, `day${streak === 1 ? '' : 's'} in a row`]]}
-      actions={actions} sealed={sealed}
+      actions={actions} sealed={sealed} finale={skipped ? false : undefined}
     >
       {cleared.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Lesson cleared: {cleared.join(', ')}</p>}
       {tomorrow && (

@@ -2,7 +2,12 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { objectionSegments } from '../components/ListenButton';
 import { topics } from '../content';
 import passages from '../content/data/passages.json';
-import { clipName, getReader } from './clips';
+import { OTHER_WAYS } from '../content/ways';
+import { openingSpeech, say, type Speech } from './cardSpeech';
+import type { Card } from './cards';
+import { CARDS_RECORDED, clipName, getReader } from './clips';
+import { readingCards } from './feed';
+import { exchangesOf } from './games';
 import type { Passage } from './passages';
 import { forSpeech, quiet, speak } from './speech';
 import { recordings, spoken } from './spoken';
@@ -86,6 +91,20 @@ describe('recordings', () => {
     for (const ref of ['John 3:16', 'Quran 4:157', 'Sahih al-Bukhari 4987']) {
       expect(names.has(clipName(forSpeech(spoken.passage(ref, (passages as unknown as Record<string, Passage>)[ref]))))).toBe(true);
     }
+  });
+
+  it('cover whatever a card on Today can read, and the other ways of answering', () => {
+    const names = new Set(every.map(clipName));
+    const recorded = (speech: Speech | undefined) => (speech?.segments ?? []).every(({ text }) => names.has(clipName(forSpeech(text))));
+    const cards = topics.flatMap((topic): Card[] => [
+      ...topic.lesson.flatMap((s, section): Card[] => [{ key: '', kind: 'idea', topicId: topic.id, section, title: s.heading, line: s.keyLine! }, ...readingCards(topic, section)]),
+      ...exchangesOf(topic).map((e): Card => ({ key: '', kind: 'objection', topicId: topic.id, id: e.id, says: e.prompt, answer: e.answer, points: [], ...(e.depth ? { after: e.root } : {}) })),
+    ]);
+    expect(cards.filter((c) => !recorded(openingSpeech(c, true)))).toEqual([]);
+    expect(cards.filter((c) => c.kind === 'idea' || c.kind === 'read').every((c) => openingSpeech(c, true))).toBe(true);
+    // Until those are recorded, only the objections themselves can be heard as a card opens.
+    if (!CARDS_RECORDED) expect(cards.filter((c) => openingSpeech(c)).length).toBe(topics.flatMap((t) => t.objections).length);
+    for (const { short, ask } of Object.values(OTHER_WAYS)) expect(recorded(say(short)) && recorded(say(ask))).toBe(true);
   });
 
   it('say numbers, names and signs as a person would', () => {

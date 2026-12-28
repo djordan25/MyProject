@@ -80,7 +80,7 @@ export function RoundScreen({ label, stage, ground, total, done, leave, status, 
     </>
   );
   return (
-    <div ref={stage.box} className={`feed round ${className}`}>
+    <div ref={stage.box} className={`feed round ${stage.still ? 'still ' : ''}${className}`}>
       <EdSwipeFeed ref={stage.feed} label={label} defaultIndex={from} onIndexChange={onAt} header={header} headerTone={toneOf(ground)} headerClassName={`on-${ground}`} pageKeys inert={Boolean(sheet)}>
         {children}
       </EdSwipeFeed>
@@ -212,12 +212,12 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
           <CardButton variant={options ? 'secondary' : 'ink'} onClick={leave}>Done</CardButton>
         </>
       );
-      return <EndCard title={empty?.title ?? 'Nothing here yet'} line={empty?.line} actions={actions} />;
+      return <EndCard finale={false} title={empty?.title ?? 'Nothing here yet'} line={empty?.line} actions={actions} />;
     }
     const skipped = cards.length - turns.length;
     return (
       <EndCard
-        title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
+        finale={false} title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
         actions={<><CardButton onClick={() => go(lead + cards.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
       />
     );
@@ -237,7 +237,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       )}
       {shown.map((c, i) => (
         <CardView
-          key={`${nth} ${c.key}`} card={c} answer={answers.get(c.key)} named={named} onMore={practice ? setSheet : undefined}
+          key={`${nth} ${c.key}`} card={c} answer={answers.get(c.key)} front={c === card && !sheet} named={named} onMore={practice ? setSheet : undefined}
           onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + after(c, i))} onSkip={skippable ? () => go(lead + onward(i)) : undefined}
         />
       ))}

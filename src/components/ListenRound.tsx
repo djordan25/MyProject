@@ -5,10 +5,10 @@ import { bridge, isNative } from '../lib/native';
 import { progress } from '../lib/progress';
 import { speak } from '../lib/speech';
 import { spoken } from '../lib/spoken';
-import { CardButton } from './Cards';
+import { CardButton, EndCard } from './Cards';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
-import { RoundScreen, useLeave } from './Round';
+import { EndActions, RoundScreen, useLeave } from './Round';
 import { Option } from './RoundOptions';
 import Sheet from './Sheet';
 import { useCards } from './useCards';
@@ -21,7 +21,6 @@ const SPEED = [{ id: 0.9, label: 'Slower' }, { id: 1, label: 'Normal' }, { id: 1
 /** Hands-free practice: reads each objection aloud, leaves time to answer it, then reads a strong answer and moves on. */
 export default function ListenRound({ label, parent, deck, options }: { label: string; parent: string; deck: Drill[]; options: ReactNode }) {
   const leave = useLeave(parent);
-  const stage = useCards(0, 'objection', 0);
   const [drawn, setDrawn] = useState(deck);
   const [i, setI] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -29,12 +28,16 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
   const [think, setThink] = useState(5);
   const [rate, setRate] = useState(1);
   const [choosing, setChoosing] = useState(false);
+  const [over, setOver] = useState(false);
   const stop = useRef<(() => void) | null>(null);
+  const ground = over ? 'finish' : 'objection';
+  const stage = useCards(0, ground, 0);
   if (drawn !== deck) {
     setDrawn(deck);
     setI(0);
     setPlaying(false);
     setPhase('idle');
+    setOver(false);
   }
   const { objection: o, topic } = deck[Math.min(i, deck.length - 1)];
 
@@ -52,7 +55,10 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
       onEnd: () => {
         setPhase('idle');
         if (i + 1 < deck.length) setI(i + 1);
-        else setPlaying(false);
+        else {
+          setPlaying(false);
+          setOver(true);
+        }
       },
     }, rate);
     return () => stop.current?.();
@@ -99,13 +105,18 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
   );
   return (
     <RoundScreen
-      label={label} stage={stage} ground="objection" total={deck.length} done={i} leave={leave} status={`${i + 1} of ${deck.length}`} onOptions={() => setChoosing(true)}
+      label={label} stage={stage} ground={ground} total={deck.length} done={over ? deck.length : i} leave={leave} status={`${i + 1} of ${deck.length}`} onOptions={() => setChoosing(true)}
       sheet={choosing && <Sheet low label="Options" title={label} onClose={() => setChoosing(false)}>{settings}</Sheet>}
     >
-      <EdSwipeCard key="listen" tone="brand" className="fcard on-objection" label={topic.title} eyebrow={<>Someone says<span className="flesson">{topic.title}</span></>} actions={actions}>
+      {over ? (
+        <EndCard
+          key="end" title="Round complete" line={`You listened to ${deck.length === 1 ? 'one objection' : `${deck.length} objections`} and a strong answer to each.`}
+          actions={<EndActions leave={leave} won again={() => { setOver(false); go(0); }} />}
+        />
+      ) : <EdSwipeCard key="listen" tone="brand" className="fcard on-objection" label={topic.title} eyebrow={<>Someone says<span className="flesson">{topic.title}</span></>} actions={actions}>
         <p data-ed-glide="resize" className={`fbubble${answered ? ' small' : o.objection.length > 90 ? ' long' : ''}`}><span>{o.objection}</span></p>
         {answered && <div className="freply"><RefText text={o.response} /></div>}
-      </EdSwipeCard>
+      </EdSwipeCard>}
     </RoundScreen>
   );
 }

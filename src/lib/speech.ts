@@ -19,7 +19,7 @@ export interface Segment {
 const ORDER = { 1: 'First', 2: 'Second', 3: 'Third' };
 const BOOKS = 'Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Enoch|Clement|Esdras';
 
-/** Reads naturally: drops bracketed citations and says chapter, verse, and the number of a book as words. */
+/** Reads naturally: drops citations in parentheses and says chapter, verse, and the number of a book as words. */
 export function forSpeech(text: string): string {
   return text
     .replace(/\s*\((?:[^()]*\d+:\d+[^()]*|Sahih [^()]*\d+[^()]*)\)/g, '')
@@ -27,6 +27,7 @@ export function forSpeech(text: string): string {
     .replace(/(\d+):(\d+)/g, '$1, verse $2')
     .replace(new RegExp(`\\b([123]) (?=(?:${BOOKS})\\b)`, 'g'), (_, n: '1' | '2' | '3') => `${ORDER[n]} `)
     .replace(/\bLORD\b(?! OF)/g, 'Lord')
+    .replace(/\[([^\]]*)\]/g, '$1')
     .replace(/ ≠ /g, ' is not ')
     .replace(/([^\d\s]) = /g, '$1: ')
     .replace(/\s+/g, ' ')
@@ -119,7 +120,7 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
       if (stopped) return;
       if (i + 1 < segments.length) void getClip(forSpeech(segments[i + 1].text)); // so that it is there in time
       if (!clip) return say(0);
-      void playClip(clip, rate).then((heard) => (heard ? next() : say(0)));
+      void playClip(clip, rate).then((heard) => (heard === 'blocked' ? cut?.() : heard ? next() : say(0)));
     });
   };
 
