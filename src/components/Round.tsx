@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { useNavigate, useNavigationType } from 'react-router-dom';
-import { edGlide, EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
+import { EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import { asks, nextOpen, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { buzz } from '../lib/haptics';
@@ -194,11 +194,6 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     setPlay((p) => ({ ...p, turns: next }));
     if (isOver(next)) onDone?.(result(next));
   };
-  const timeOut = (c: Card) => {
-    const el = stage.cardAt();
-    if (el) edGlide(el); // nobody tapped, so the card does not know that it is about to change
-    answer(c, -1);
-  };
 
   const overlay = () => {
     if (!sheet) return null;
@@ -231,7 +226,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     <RoundScreen
       label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} from={at} onAt={(i) => { quiet(); setPlay((p) => ({ ...p, at: i })); }}
       status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={overlay()}
-      under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => timeOut(open)} />}
+      under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => answer(open, -1)} />}
     >
       {lead > 0 && (
         <EdSwipeCard key="intro" tone="brand" className="fcard on-step" label={intro!.title} actions={<CardButton onClick={() => go(1)}>Start</CardButton>}>

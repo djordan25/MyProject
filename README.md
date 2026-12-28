@@ -7,7 +7,7 @@ A web, iPhone and Android app for learning Christian apologetics: lessons steppe
 ## Stack
 
 - **Vite + React + TypeScript** — static site, no server, no database.
-- **EditorialUI v0.9.0** (`github:djordan25/EditorialUi`, pinned to its release commit in `package.json`) — components (`Ed*`) and design tokens (`--ed-*`). Inter Tight and JetBrains Mono are bundled with `@fontsource` so the app works offline. The kit is a private repository: installing needs access to it, and GitHub's builds use a read-only token saved as the `EDITORIAL_UI_TOKEN` Actions secret (when the token expires, make a new one and replace the secret).
+- **EditorialUI v0.10.2** (`github:djordan25/EditorialUi`, pinned to its release commit in `package.json`) — components (`Ed*`) and design tokens (`--ed-*`). Inter Tight and JetBrains Mono are bundled with `@fontsource` so the app works offline. The kit is a private repository: installing needs access to it, and GitHub's builds use a read-only token saved as the `EDITORIAL_UI_TOKEN` Actions secret (when the token expires, make a new one and replace the secret).
 - **vite-plugin-pwa** — manifest + service worker (installable, offline).
 - **HashRouter + relative base** — deploys to any static host with zero config.
 - **localStorage** for progress.
@@ -171,7 +171,7 @@ Run `npm run build:app` after any change to the app, before building in Android 
 
 The look is the *Reading Room* design system: EditorialUI's quiet surfaces, hairlines and Inter Tight, plus one signature color, the rubric (vermilion), used only for the objection being answered, round labels, verse numbers and the wax seal. Everything in `src/styles.css` resolves through EditorialUI's `--ed-*` tokens or the app's own `--at-*` tokens defined at its top; never inline a color. What you *do* fills the screen with bold, colored cards. What you *browse* stays quiet, with at most one bold card, at the top, for the thing to do next (`StartCard`), so that the colors keep their meaning. Under it, tracks are list rows (`TrackRow`), what can be opened or practiced is a small tile (`Tile`), citations are set in mono, each lesson has a drawn emblem (`src/content/emblems/`, colored only through five `e-*` classes), and track and section icons are lucide line icons mapped from the content glyphs in `src/lib/icons.ts`. Light and dark both follow EditorialUI's `data-theme`; "auto" resolves the device setting in `src/lib/theme.ts`.
 
-EditorialUI's barrel imports its optional table libraries, so `@tanstack/react-table` and `@tanstack/react-virtual` are installed even though the app does not use them; they are tree-shaken out of the build.
+EditorialUI's barrel imports the table libraries its data tables are built on, so `@tanstack/react-table` and `@tanstack/react-virtual` are installed even though the app does not use them; they are tree-shaken out of the build.
 
 EditorialUI's `EdIcon` looks icon names up in the whole lucide set, which would add about 800 KB. `vite.config.ts` swaps it for `src/lib/EdIconShim.tsx` (same API and styles) that resolves names from `src/lib/iconRegistry.ts`. **Add an icon to the registry before using its name**; a test checks every topic and track icon is there.
 

@@ -29,7 +29,7 @@ export default function Home() {
     setStarted(true);
   };
   return (
-    <div ref={box} className={`home${opening || started ? ' opening' : ''}`}>
+    <div ref={box} className={`home${opening || started ? ' arriving' : ''}`}>
       {!welcoming && !learning && <h1 className="sr-only">Today’s cards</h1>}
       {audience && (learning
         ? <Intro start="Start today’s cards" onDone={done} onTip={() => { introSeen(); navigate('/support'); }} />

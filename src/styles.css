@@ -1,5 +1,5 @@
 /*
- * Reading Room — the Apologetics Trainer's design system, built on EditorialUI v0.9.0.
+ * Reading Room — the Apologetics Trainer's design system, built on EditorialUI v0.10.2.
  * Every value resolves through EditorialUI's --ed-* tokens (editorial-ui/tokens.css) or the app layer below.
  * The one signature color is the rubric (vermilion): the objection rule, round labels, verse numbers and the seal.
  */
@@ -8,7 +8,6 @@
   --at-rubric: var(--ed-color-accent);
   --at-rubric-ink: #ac3225;
   --at-rubric-bg: #fdeeea;
-  --at-warning-ink: #8a5a12;
   --at-source-bible: var(--ed-color-brand);
   --at-source-quran: var(--ed-color-status-success);
   --at-source-hadith: var(--ed-color-status-warning);
@@ -24,7 +23,6 @@
 [data-theme='dark'] {
   --at-rubric-ink: var(--ed-color-accent);
   --at-rubric-bg: rgba(150, 52, 30, 0.2);
-  --at-warning-ink: var(--ed-color-status-warning);
   color-scheme: dark;
 }
 
@@ -138,7 +136,6 @@ button.list-row { width: 100%; grid-template-columns: 1fr auto auto; font: inher
 .list-row-title { font-size: var(--ed-font-size-lg); line-height: 22px; font-weight: var(--ed-font-weight-semibold); color: var(--ed-color-text-primary); }
 .list-row-summary { font-size: var(--ed-font-size-sm); color: var(--ed-color-text-secondary); }
 .list-row-meta { display: flex; flex-wrap: wrap; gap: var(--ed-space-1) var(--ed-space-3); font: 11px/16px var(--ed-font-mono); color: var(--ed-color-text-muted); margin-top: 2px; }
-.rated { --ed-color-status-warning: var(--at-warning-ink); } /* the library's own is too pale for small words */
 .list-row-meter { margin-top: var(--ed-space-2); }
 .list-row-meter span { white-space: normal; } /* what does not fit goes on a second line instead of being cut off */
 .topic-icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: var(--ed-radius-md); background: var(--ed-color-surface-2); color: var(--ed-color-brand); }
@@ -427,7 +424,7 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .stop-end { display: grid; place-items: center; margin-left: var(--ed-space-3); }
 .boss-tile { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: var(--ed-radius-md); border: 1px solid var(--at-rubric); color: var(--at-rubric-ink); background: var(--at-rubric-bg); }
 .lock-tile { display: grid; place-items: center; width: 48px; height: 48px; margin: 0 auto var(--ed-space-3); border-radius: var(--ed-radius-md); border: 1px dashed var(--ed-color-hairline-strong); color: var(--ed-color-text-muted); }
-.fading { color: var(--at-warning-ink); }
+.fading { color: var(--ed-color-status-warning-text); }
 .seal-faded { display: inline-flex; opacity: 0.4; filter: grayscale(0.8); }
 .rank-chip { flex: none; font: var(--ed-font-weight-medium) 11px/20px var(--ed-font-mono); text-transform: uppercase; letter-spacing: var(--ed-tracking-eyebrow); padding: 0 var(--ed-space-2); border: 1px solid var(--ed-color-brand); border-radius: var(--ed-radius-sm); color: var(--ed-color-brand); }
 .path-next { display: flex; justify-content: space-between; align-items: center; gap: var(--ed-space-3); margin: calc(-1 * var(--ed-space-2)) 0 var(--ed-space-4); padding: var(--ed-space-2) var(--ed-space-3); border: 1px solid var(--ed-color-status-success); border-radius: var(--ed-radius-md); background: var(--ed-color-status-success-bg); color: inherit; text-decoration: none; font-size: var(--ed-font-size-sm); }
@@ -862,7 +859,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 @keyframes opening-hidden { from { opacity: 0; } }
 @keyframes opening-ask { from { opacity: 0; transform: scale(0.72) translateY(12px); } }
 .welcome.chosen { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s forwards; }
-.home.opening > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
+.home.arriving > .feed { animation: welcome-next 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.12s backwards; }
 /* How the app works: cards like the feed's, shown once after the first screen. */
 .rhead > .intro-skip { width: auto; min-width: 44px; padding: 0 8px; border: 0; background: none; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 .intro .rhead { margin-left: 0; min-height: 44px; }
