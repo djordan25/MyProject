@@ -96,6 +96,15 @@ if (command === 'shop') {
     console.log(`${id}: ${(plan ?? tip)?.attributes.state ?? 'NOT THERE'}${lacks}`);
   }
   for (const g of groups) console.log(`Group of plans${await parts([['a display name', `/v1/subscriptionGroups/${g.id}/subscriptionGroupLocalizations`]]) || ': complete'}`);
+  // Whether the app itself may sell, and whether the products are on sale in the United States.
+  const own = (await ask(`/v1/bundleIds?filter[identifier]=${APP}&limit=200`)).find((b) => b.attributes.identifier === APP);
+  const can = own ? (await ask(`/v1/bundleIds/${own.id}/bundleIdCapabilities`)).map((c) => c.attributes.capabilityType) : [];
+  console.log(`In-app purchases for the app’s ID: ${can.includes('IN_APP_PURCHASE') ? 'on' : 'OFF'}`);
+  const inUs = async (kind, id) => (await get(`/v1/${kind}/${id}/availableTerritories?limit=200`).catch(() => [])).some((t) => t.id === 'USA');
+  for (const x of [...tips, ...plans].filter((x) => wanted.includes(x.attributes.productId))) {
+    const sold = plans.includes(x) ? ['subscriptionAvailabilities', await get(`/v1/subscriptions/${x.id}/subscriptionAvailability`).catch(() => null)] : ['inAppPurchaseAvailabilities', await get(`/v2/inAppPurchases/${x.id}/inAppPurchaseAvailability`).catch(() => null)];
+    if (!sold[1] || !(await inUs(sold[0], sold[1].id))) console.log(`${x.attributes.productId}: not on sale in the United States`);
+  }
   for (const { attributes: a } of [...tips, ...plans]) if (!wanted.includes(a.productId)) console.log(`${a.productId}: ${a.state}, but the app does not ask for it`);
 }
 
