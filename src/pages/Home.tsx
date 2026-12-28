@@ -4,6 +4,7 @@ import Feed from '../components/Feed';
 import Intro from '../components/Intro';
 import Welcome from '../components/Welcome';
 import { introDue, introSeen } from '../lib/intro';
+import { useKept } from '../lib/kept';
 import { useAudience } from '../lib/profile';
 
 /**
@@ -14,7 +15,7 @@ export default function Home() {
   const audience = useAudience();
   const navigate = useNavigate();
   const [greeting, setGreeting] = useState(audience === null);
-  const [learning, setLearning] = useState(introDue);
+  const [learning, setLearning] = useKept('learning', introDue); // still there on coming back from the page for tips
   const [started, setStarted] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const welcoming = greeting || audience === null;

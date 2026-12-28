@@ -5,8 +5,8 @@ import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, nearestAward, newAwards } from './awards';
 import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
-import { answered, ASKING, buildFeed, ENOUGH_ASKED, feedReviews, minutesFor, PARTS, planFor, ROUND, standsAlone, withReturn } from './feed';
-import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
+import { answered, ASKING, buildFeed, buildLesson, ENOUGH_ASKED, feedReviews, lessonShare, minutesFor, PARTS, planFor, ROUND, standsAlone, withReturn } from './feed';
+import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newLesson, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
 import { orderedTracks } from './profile';
@@ -231,6 +231,65 @@ describe('the saved round', () => {
     r = answerCard(r, back, good(back));
     expect(rightIn(r)).toBe(1);
     expect(firstLeft(r)).toBe(0);
+  });
+});
+
+describe('a lesson’s own cards', () => {
+  it('are of that lesson alone, whole and none twice, and lead through all of it to clearing it', () => {
+    for (const topic of topics) {
+      let rounds = 0;
+      let share = 0;
+      progress.reset();
+      while (!topicCleared(currentProgress(), topic)) {
+        const r = newLesson(topic);
+        expect(r.cards.length).toBeGreaterThan(0);
+        expect(r.cards.length).toBeLessThanOrEqual(ROUND);
+        expect(new Set(r.cards.map((c) => c.key)).size).toBe(r.cards.length);
+        expect(r.cards.every((c) => 'topicId' in c && c.topicId === topic.id)).toBe(true);
+        play(r);
+        const now = lessonShare(currentProgress(), topic);
+        expect(now).toBeGreaterThan(share);
+        share = now;
+        expect(++rounds).toBeLessThan(10);
+      }
+      expect(share).toBe(1);
+    }
+  });
+
+  it('are the next ones, so that a second round goes on from the first', () => {
+    const topic = getTopic('truth-and-relativism')!;
+    const first = newLesson(topic);
+    play(first);
+    const met = new Set(first.cards.filter((c) => c.kind !== 'choice').map((c) => c.key));
+    expect(buildLesson(currentProgress(), topic, NOW).filter((c) => met.has(c.key))).toEqual([]);
+  });
+
+  it('need not be met again in the day’s round, which is shorter by what was done', () => {
+    let day = newRound('skeptic');
+    saveRound(day);
+    const topic = getTopic((day.cards[0] as CardOf<'objection'>).topicId)!;
+    // The first two cards today, then a round of the lesson on the path.
+    for (const i of [0, 1]) day = answerCard(moveTo(day, i), day.cards[i], good(day.cards[i]));
+    saveRound(day);
+    expect(openRound('skeptic')).toEqual(day);
+    play(newLesson(topic));
+    const now = openRound('skeptic');
+    expect(now.cards.slice(0, 2)).toEqual(day.cards.slice(0, 2));
+    expect(now.cards.length).toBeLessThan(day.cards.length);
+    const p = currentProgress();
+    for (const c of now.cards.slice(2)) {
+      if (c.kind === 'objection') expect(p.drills[c.id]).toBeUndefined();
+      if ('section' in c) expect(p.ideas[ideaKey(c.topicId, c.section)]).toBeUndefined();
+      if (c.kind === 'choice') expect(p.quizLog[c.id]).toBeUndefined();
+    }
+  });
+
+  it('keep the cards of the day’s round that the learner has only gone back past', () => {
+    let day = newRound('skeptic');
+    for (let i = 0; i < day.cards.length; i++) day = moveTo(day, i);
+    day = moveTo(day, 1);
+    saveRound(day);
+    expect(openRound('skeptic').cards).toEqual(day.cards);
   });
 });
 

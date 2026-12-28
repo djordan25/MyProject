@@ -108,23 +108,45 @@ export function readyPlayer(): void {
   void player.play().catch(() => undefined);
 }
 
+/** What the lock screen, a headset or a car can do while something is read: stop it. */
+function onLockScreen(stop: (() => void) | null): void {
+  if (!('mediaSession' in navigator)) return;
+  for (const action of ['pause', 'stop'] as const) {
+    try {
+      navigator.mediaSession.setActionHandler(action, stop);
+    } catch {
+      /* this one is not offered here */
+    }
+  }
+}
+
+/**
+ * Stops, and lets go of what was playing. A recording left in the player stays on the phone's lock screen, where it can
+ * be started again with nothing in the app to stop it.
+ */
 export function stopClip(): void {
   if (!player) return;
   player.onended = player.onerror = null;
   player.pause();
+  onLockScreen(null);
+  if (!source) return;
+  player.removeAttribute('src');
+  player.load();
+  URL.revokeObjectURL(source);
+  source = '';
 }
 
-/** Plays a recording. True once it has been heard to its end, false if it would not play, and 'blocked' where the browser wants a tap first. */
-export function playClip(clip: Blob, rate: number): Promise<boolean | 'blocked'> {
+/** Plays a recording. True once it has been heard to its end, false if it would not play, and 'blocked' where the browser wants a tap first. `stop` is for the lock screen. */
+export function playClip(clip: Blob, rate: number, stop: () => void): Promise<boolean | 'blocked'> {
   return new Promise((resolve) => {
     player ??= new Audio();
-    stopClip();
     const last = source;
     source = URL.createObjectURL(clip);
     player.onended = () => resolve(true);
     player.onerror = () => resolve(false);
     player.src = source;
-    URL.revokeObjectURL(last);
+    if (last) URL.revokeObjectURL(last);
+    onLockScreen(stop);
     player.defaultPlaybackRate = player.playbackRate = rate;
     player.play().catch((e: Error) => e.name !== 'AbortError' && resolve(e.name === 'NotAllowedError' && 'blocked'));
   });

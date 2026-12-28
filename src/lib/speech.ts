@@ -102,6 +102,7 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
     if (stopped) return;
     if (i >= segments.length) {
       end();
+      stopClip();
       return handlers.onEnd?.();
     }
     handlers.onSegment?.(i);
@@ -120,7 +121,7 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
       if (stopped) return;
       if (i + 1 < segments.length) void getClip(forSpeech(segments[i + 1].text)); // so that it is there in time
       if (!clip) return say(0);
-      void playClip(clip, rate).then((heard) => (heard === 'blocked' ? cut?.() : heard ? next() : say(0)));
+      void playClip(clip, rate, quiet).then((heard) => (heard === 'blocked' ? cut?.() : heard ? next() : say(0)));
     });
   };
 

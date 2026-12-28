@@ -51,7 +51,7 @@ export default function PracticeRound() {
   }, `${params} ${format}`);
 
   const label = topic ? `Objections: ${topic.title}` : 'Answer objections';
-  const parent = topic ? `/topic/${topic.id}/objections` : track ? `/track/${track.id}` : '/play';
+  const parent = topic ? `/topic/${topic.id}` : track ? `/track/${track.id}` : '/play';
   const options = (
     <>
       {!topic && !ids && <TrackOption value={track?.id ?? null} onChange={(id) => set('track', id)} />}

@@ -1,5 +1,6 @@
-import { Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { getTrack, ownTopics, subtracksOf, type Track } from '../content';
+import Back from '../components/Back';
 import NextCard from '../components/NextCard';
 import Road from '../components/Road';
 import Seal from '../components/Seal';
@@ -7,7 +8,7 @@ import StartCard from '../components/StartCard';
 import Tile from '../components/Tile';
 import TopicIcon from '../components/TopicIcon';
 import { iconFor } from '../lib/icons';
-import { nextIn, nextLink, type NextUp } from '../lib/nextUp';
+import { nextIn, nextLink, stepNumber, type NextUp } from '../lib/nextUp';
 import { trackRank } from '../lib/path';
 import { useAudience } from '../lib/profile';
 import { useProgress } from '../lib/progress';
@@ -20,8 +21,9 @@ export default function TrackPage() {
 }
 
 /** Where on this track the step to take now is. The page is already headed by the track's name. */
-function whereIn({ sections }: Track, next: NextUp, { cleared, total }: { cleared: number; total: number }): string {
-  if (sections.length === 1 || next.kind === 'exam') return `Step ${cleared + 1} of ${total}`;
+function whereIn({ sections }: Track, next: NextUp, step: number, total: number): string {
+  if (sections.length === 1) return `Step ${step} of ${total}`;
+  if (next.kind === 'exam') return '';
   if (next.kind === 'boss') return `Section ${next.step.sectionIndex + 1} of ${sections.length}`;
   const i = sections.findIndex((s) => s.topicIds.includes(next.topic.id));
   return `Section ${i + 1}: ${sections[i].title}`;
@@ -38,7 +40,7 @@ function OneTrack({ track }: { track: Track }) {
   const next = nextIn(track, p, audience);
   return (
     <>
-      <Link to={parent ? `/track/${parent.id}` : '/path'} className="back">← {parent ? parent.title : 'All tracks'}</Link>
+      <Back to={parent ? `/track/${parent.id}` : '/path'} />
       <h1 className="track-title"><TopicIcon glyph={track.icon} size="lg" /> {track.title}</h1>
       {(parent || !rank.cleared) && <p className="muted">{track.summary}</p>}
       {rank.cleared > 0 && (
@@ -49,7 +51,7 @@ function OneTrack({ track }: { track: Track }) {
         </p>
       )}
       {next ? (
-        <NextCard next={next} where={whereIn(track, next, rank)} />
+        <NextCard next={next} where={whereIn(track, next, stepNumber(p, next), rank.total)} />
       ) : (
         <StartCard on="finish" label="Track complete" eyebrow="Track complete" to={`/practice?track=${track.id}`} button="Practice this track">
           <h2>Every step is cleared</h2>

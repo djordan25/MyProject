@@ -1,14 +1,14 @@
-import { getTopic } from '../content';
+import { getTopic, type Topic } from '../content';
 import { asks, isReturn, nextOpen, record, wasRight, type Answer, type Card, type CardOf } from './cards';
-import { buildFeed, feedScore, withReturn } from './feed';
+import { buildFeed, buildLesson, feedScore, withReturn } from './feed';
 import { nextUp } from './nextUp';
 import { ideaKey, ideasSeen, topicCleared } from './path';
 import type { Audience } from './profile';
-import { currentProgress, localDate, progress, type Progress } from './progress';
+import { currentProgress, isDue, localDate, progress, questionDue, type Progress } from './progress';
 import { store } from './store';
 import { sealedIn } from './trackProgress';
 
-/** A round of the feed under way, kept on the device so that leaving it loses nothing. */
+/** A round of the feed, or of a lesson's own cards, under way. The feed's is kept on the device so that leaving it loses nothing. */
 export interface Round {
   /** The local date it was made on. A new day starts a new round. */
   day: string;
@@ -19,6 +19,8 @@ export interface Round {
   answers: Record<string, Answer>;
   /** The card the learner is on. */
   at: number;
+  /** The furthest card they have been on. */
+  far?: number;
   /** Lessons cleared during the round. */
   cleared: string[];
   /** Lessons that had their seal when it was made. */
@@ -35,9 +37,12 @@ function stepKey(p: Progress, audience: Audience | null): string {
   return n?.kind === 'boss' ? n.step.key : n?.kind === 'exam' ? `exam:${n.track.id}` : '';
 }
 
-export function newRound(audience: Audience | null, p: Progress = currentProgress(), now = Date.now()): Round {
-  return { day: localDate(now), audience, step: stepKey(p, audience), cards: buildFeed(p, audience, now), answers: {}, at: 0, cleared: [], had: sealedIn(p).map((t) => t.id) };
-}
+const roundOf = (cards: Card[], audience: Audience | null, step: string, p: Progress, now: number): Round => ({ day: localDate(now), audience, step, cards, answers: {}, at: 0, cleared: [], had: sealedIn(p).map((t) => t.id) });
+
+export const newRound = (audience: Audience | null, p: Progress = currentProgress(), now = Date.now()): Round => roundOf(buildFeed(p, audience, now), audience, stepKey(p, audience), p, now);
+
+/** The next cards of one lesson. */
+export const newLesson = (topic: Topic, p: Progress = currentProgress(), now = Date.now()): Round => roundOf(buildLesson(p, topic, now), null, '', p, now);
 
 /** Whether a saved record has all that the feed needs to show it. */
 const isWhole = (r: Round | null): r is Round =>
@@ -54,8 +59,26 @@ export function savedRound(audience: Audience | null, now = Date.now()): Round |
   }
 }
 
+/**
+ * The round without the cards ahead that have been dealt with elsewhere since it was made, in a lesson on the path or in
+ * a round of practice: whatever was new then, or due, and is neither now. So what is done there counts for today.
+ */
+export function withoutDone(r: Round, p: Progress = currentProgress(), now = Date.now()): Round {
+  const done = (c: Card): boolean => {
+    if (c.kind === 'objection' || c.kind === 'recite') return !isDue(p, c.id, now);
+    if ('section' in c) return Boolean(p.lessonsRead[c.topicId] || p.ideas[ideaKey(c.topicId, c.section)]);
+    return 'id' in c && c.id !== undefined && p.quizLog[c.id] !== undefined && !questionDue(p, c.id, now);
+  };
+  const been = Math.max(r.at, r.far ?? 0);
+  const cards = r.cards.filter((c, i) => i < been || r.answers[c.key] !== undefined || isReturn(c) || !done(c));
+  return cards.length === r.cards.length ? r : { ...r, cards };
+}
+
 /** The round to show on opening the feed. */
-export const openRound = (audience: Audience | null, now = Date.now()): Round => savedRound(audience, now) ?? newRound(audience, currentProgress(), now);
+export function openRound(audience: Audience | null, now = Date.now()): Round {
+  const saved = savedRound(audience, now);
+  return saved ? withoutDone(saved, currentProgress(), now) : newRound(audience, currentProgress(), now);
+}
 
 export const saveRound = (r: Round): void => store.set(KEY, JSON.stringify(r));
 export const clearFeed = (): void => store.set(KEY, null);
@@ -68,6 +91,8 @@ export function onOtherTab(changed: () => void): () => void {
 }
 
 export const left = (r: Round): number => r.cards.filter((c) => asks(c) && r.answers[c.key] === undefined).length;
+/** The cards behind the learner: those answered, and those read. */
+export const behind = (r: Round): number[] => r.cards.flatMap((c, i) => ((asks(c) ? r.answers[c.key] !== undefined : i <= r.at) ? [i] : []));
 /** The cards still ahead: those not answered, and those not yet read. */
 export const ahead = (r: Round): Card[] => r.cards.filter((c, i) => (asks(c) ? r.answers[c.key] === undefined : i >= r.at));
 export const firstLeft = (r: Round): number => r.cards.findIndex((c) => asks(c) && r.answers[c.key] === undefined);
@@ -111,7 +136,7 @@ const partOf = (r: Round, idea: CardOf<'idea'>) => r.cards.filter((x) => (x.kind
 
 /** Moves to a card. A part of a lesson counts as read once all of its cards have been passed. */
 export function moveTo(r: Round, at: number): Round {
-  let next = { ...r, at };
+  let next: Round = { ...r, at, far: Math.max(at, r.far ?? 0) };
   for (const c of r.cards.slice(0, at)) {
     if (c.kind !== 'idea' || partOf(r, c).some((x) => r.cards.indexOf(x) >= at) || currentProgress().ideas[ideaKey(c.topicId, c.section)]) continue;
     progress.meetIdea(ideaKey(c.topicId, c.section));

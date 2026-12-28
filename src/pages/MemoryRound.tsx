@@ -16,7 +16,7 @@ export default function MemoryRound() {
   const [cards, again] = useDraw(() => (topic ? memoryRound([topic], 8, p) : memoryRound(begunIn(orderedTopics(audience), p), 10, p)), topic?.id);
   return (
     <Round
-      label={topic ? `From memory: ${topic.title}` : 'From memory'} parent={topic ? `/topic/${topic.id}/quiz` : '/play'} cards={cards} named={!topic}
+      label={topic ? `From memory: ${topic.title}` : 'From memory'} parent={topic ? `/topic/${topic.id}` : '/play'} cards={cards} named={!topic}
       end={({ right, total, turns, leave }) => (
         <EndCard
           title={praise(right / total, ['All from memory!', 'Well done!', 'Keep practicing'])} line={`${right === total ? 'These' : 'Misses come back first next time. The rest'} return for review after a day, then after longer gaps.`}

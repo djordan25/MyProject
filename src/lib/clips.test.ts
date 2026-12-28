@@ -3,12 +3,19 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 /** An audio element that finishes each recording at once, and speech that does the same. */
 class FakeAudio {
   static played: string[] = [];
+  static now: FakeAudio;
   onended: (() => void) | null = null;
   onerror: (() => void) | null = null;
   playbackRate = 1;
   defaultPlaybackRate = 1;
-  constructor(public src = '') {}
+  constructor(public src = '') {
+    FakeAudio.now = this;
+  }
   pause() {}
+  load() {}
+  removeAttribute() {
+    this.src = '';
+  }
   play() {
     if (this.src.startsWith('blob:')) {
       FakeAudio.played.push(this.src);
@@ -41,6 +48,26 @@ describe('reading aloud from recordings', () => {
     vi.stubGlobal('URL', Object.assign(URL, { createObjectURL: () => `blob:${++n}`, revokeObjectURL: () => {} }));
   });
   afterEach(() => vi.unstubAllGlobals());
+
+  it('leaves nothing for the lock screen to start again, and can be stopped from there', async () => {
+    const keys: Record<string, (() => void) | null> = {};
+    vi.stubGlobal('navigator', { mediaSession: { setActionHandler: (what: string, go: (() => void) | null) => (keys[what] = go) } });
+    vi.stubGlobal('fetch', async () => found());
+    await read(['One.', 'Two.']);
+    expect(FakeAudio.played).toHaveLength(2);
+    expect(FakeAudio.now.src).toBe('');
+    expect(keys).toEqual({ pause: null, stop: null });
+
+    const { speak } = await import('./speech');
+    const over = vi.fn();
+    void speak([{ text: 'One.', pauseAfter: 200 }, { text: 'Two.', pauseAfter: 0 }], { onCut: over });
+    await vi.waitFor(() => expect(FakeAudio.played).toHaveLength(3));
+    keys.pause!();
+    expect(over).toHaveBeenCalledOnce();
+    expect(FakeAudio.now.src).toBe('');
+    await new Promise((r) => setTimeout(r, 250));
+    expect(FakeAudio.played).toHaveLength(3);
+  });
 
   it('plays each one in the chosen voice, asking for it once', async () => {
     const ask = vi.fn(async (_: string) => found());
