@@ -742,7 +742,8 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .listen-voice { margin-top: var(--ed-space-3); }
 .fways { align-self: flex-end; }
 .fways .format-toggle { justify-content: flex-end; }
-.fways [aria-checked='true'] { background: var(--ed-swipe-on-ink); border-color: transparent; color: var(--ed-swipe-on-ground); }
+/* Named closely enough to win over the chip's own hover, which stays on after a tap on a phone. */
+.fways .format-toggle [role='radio'][aria-checked='true'] { background: var(--ed-swipe-on-ink); border-color: transparent; color: var(--ed-swipe-on-ground); }
 .flisten { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; }
 .frevisit p { font-weight: 600; }
 .frevisit ul { list-style: none; margin: 4px 0 0; padding: 0; }
