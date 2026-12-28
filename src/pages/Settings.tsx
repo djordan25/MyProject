@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { EdRadio, EdRadioGroup, EdSwitch } from 'editorial-ui';
 import Back from '../components/Back';
 import ListenButton from '../components/ListenButton';
+import { autoplay } from '../lib/cardSpeech';
 import ReminderCard from '../components/ReminderCard';
 import { getReader, READERS, setReader, type Reader } from '../lib/clips';
 import { clearFeed } from '../lib/feedState';
@@ -32,7 +33,7 @@ export default function Settings() {
         </EdRadioGroup>
       </section>
       <ReminderCard />
-      {canSpeak && READERS.length > 1 && <Voice />}
+      {canSpeak && <Listening />}
       {isNative && <Vibration />}
       <section className="setting">
         <h2>Colors</h2>
@@ -59,23 +60,34 @@ export default function Settings() {
   );
 }
 
-/** Whose recordings are played wherever there is a Listen button. */
-function Voice() {
+/** Whether cards are read by themselves, and in whose voice, once there is more than one to choose from. */
+function Listening() {
   const [reader, choose] = useState(getReader);
+  const auto = autoplay.use() === 'on';
   return (
     <section className="setting">
-      <h2>Voice for listening</h2>
-      <EdRadioGroup
-        aria-label="Voice for listening" orientation="horizontal" className="list choices" value={reader}
-        onValueChange={(r) => {
-          quiet();
-          setReader(r as Reader);
-          choose(r as Reader);
-        }}
-      >
-        {READERS.map((r) => <EdRadio key={r.id} value={r.id} label={r.label} />)}
-      </EdRadioGroup>
-      <div className="voice-try"><ListenButton key={reader} segments={[{ text: spoken.sample }]} label="Hear this voice" /></div>
+      <h2>Listening</h2>
+      <div className="card reminder">
+        <EdSwitch
+          layout="row" label="Auto-play" description="Reads each card aloud as you get to it, and each answer as you show it." checked={auto}
+          onCheckedChange={(next) => autoplay.set(next ? 'on' : 'off')}
+        />
+      </div>
+      {READERS.length > 1 && (
+        <>
+          <EdRadioGroup
+            aria-label="Voice for listening" orientation="horizontal" className="list choices listen-voice" value={reader}
+            onValueChange={(r) => {
+              quiet();
+              setReader(r as Reader);
+              choose(r as Reader);
+            }}
+          >
+            {READERS.map((r) => <EdRadio key={r.id} value={r.id} label={r.label} />)}
+          </EdRadioGroup>
+          <div className="voice-try"><ListenButton key={reader} segments={[{ text: spoken.sample }]} label="Hear this voice" /></div>
+        </>
+      )}
     </section>
   );
 }

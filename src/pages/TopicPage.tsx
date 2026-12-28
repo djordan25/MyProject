@@ -6,12 +6,13 @@ import { stepLink, stepTitle, TEST_OUT, topicAccess, topicCleared } from '../lib
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
 import { store } from '../lib/store';
+import AwardSeal from '../components/AwardSeal';
 import Seal from '../components/Seal';
 import Emblem from '../components/Emblem';
 import LessonBody from '../components/LessonBody';
 import LessonSteps from '../components/LessonSteps';
 import { placeVisuals } from '../lib/lessonSteps';
-import { EdButton, EdIcon, EdNotification, EdStatusBadge } from 'editorial-ui';
+import { EdButton, EdIcon, EdNotification } from 'editorial-ui';
 import ConfidenceBadge from '../components/ConfidenceBadge';
 import ObjectionSheet from '../components/ObjectionSheet';
 import RefText from '../components/RefText';
@@ -160,6 +161,7 @@ function Learn({ topic }: { topic: Topic }) {
   const p = useProgress();
   const read = !!p.lessonsRead[topic.id];
   const visuals = useMemo(() => placeVisuals(topic), [topic]);
+  const [finished, setFinished] = useState(false); // just now, on this page
   const [paged, setPaged] = useState(() => store.get(VIEW_KEY) !== 'page');
   const switchView = () => {
     setPaged((v) => {
@@ -190,9 +192,9 @@ function Learn({ topic }: { topic: Topic }) {
           )}
           <div className="row end">
             {read ? (
-              <EdStatusBadge tone="success" dot>Lesson complete</EdStatusBadge>
+              <span className={`lesson-done${finished ? ' now' : ''}`} role="status"><AwardSeal id="done" on /> Lesson complete</span>
             ) : (
-              <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => progress.markLessonRead(topic.id)}>Mark lesson complete</EdButton>
+              <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => { progress.markLessonRead(topic.id); setFinished(true); buzz('success'); }}>Mark lesson complete</EdButton>
             )}
             <EdButton asChild variant="primary"><Link to={`/practice?topic=${topic.id}`}>Practice objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
           </div>

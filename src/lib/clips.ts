@@ -112,8 +112,8 @@ export function stopClip(): void {
   player.pause();
 }
 
-/** Plays a recording. True once it has been heard to its end, false if it would not play. */
-export function playClip(clip: Blob, rate: number): Promise<boolean> {
+/** Plays a recording. True once it has been heard to its end, false if it would not play, and 'blocked' where the browser wants a tap first. */
+export function playClip(clip: Blob, rate: number): Promise<boolean | 'blocked'> {
   return new Promise((resolve) => {
     player ??= new Audio();
     stopClip();
@@ -124,6 +124,6 @@ export function playClip(clip: Blob, rate: number): Promise<boolean> {
     player.src = source;
     URL.revokeObjectURL(last);
     player.defaultPlaybackRate = player.playbackRate = rate;
-    player.play().catch((e: Error) => e.name !== 'AbortError' && resolve(false));
+    player.play().catch((e: Error) => e.name !== 'AbortError' && resolve(e.name === 'NotAllowedError' && 'blocked'));
   });
 }

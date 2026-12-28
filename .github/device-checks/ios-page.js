@@ -99,7 +99,7 @@
     location.hash = '#/';
     await until(() => button(/Show a strong answer/), 10);
     button(/Show a strong answer/).click();
-    (await until(() => button(/^Hide it/), 10)).click();
+    (await until(() => button(/^Hide the answer/), 10)).click();
     check('an answer can be hidden again', await until(() => button(/Show it again/) && !document.querySelector('.fanswer'), 5));
     button(/Show it again/)?.click();
     (await until(() => button(/^Solid$/), 10)).click();

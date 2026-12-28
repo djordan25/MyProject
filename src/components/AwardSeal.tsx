@@ -1,5 +1,6 @@
 /** The mark pressed into each award's seal, drawn on a 120-unit square. */
 const MARKS: Record<string, string> = {
+  done: 'M34 62l18 18 34-40',
   'first-answer': 'M34 40h52a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H62L46 92V78H34a8 8 0 0 1-8-8V48a8 8 0 0 1 8-8z',
   'full-round': 'M60 28a32 32 0 1 1-31 24M29 34v18h18M46 61l10 10 19-20',
   'second-look': 'M38 50a26 26 0 1 1-4 16M38 34v17h17',

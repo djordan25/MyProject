@@ -10,7 +10,6 @@ import { EXAM_PASS, progress, useProgress } from '../lib/progress';
 import CardView, { CardButton, EndCard } from '../components/Cards';
 import RefText from '../components/RefText';
 import { RoundScreen, useLeave } from '../components/Round';
-import Seal from '../components/Seal';
 import { useCards } from '../components/useCards';
 import NotFound from './NotFound';
 
@@ -120,7 +119,7 @@ function Paper({ track, attempt, onChange, onAgain, onReview }: { track: Track; 
     <RoundScreen label={`${track.title}: final exam`} stage={stage} ground={ground} className="exam" total={items.length} done={at} leave={leave} status={card && `${at + 1} of ${items.length}`}>
       {card ? <CardView key={card.key} card={card} answer={undefined} blind onAnswer={answer} onNext={leave} /> : (
         <EndCard
-          key="end" art={passed && <Seal tone="track" size={88} label="Exam seal" />} title={passed ? 'Exam passed' : 'Not this time'}
+          key="end" finale={passed && 'track'} title={passed ? 'Exam passed' : 'Not this time'}
           line={`${passed ? 'You answered from the whole track.' : `You need ${Math.ceil(items.length * EXAM_PASS)} of ${items.length} to pass.`}${right < items.length ? ' The questions you missed will come back in your reviews.' : ''}`}
           tally={[[`${right}/${items.length}`, 'right'], [pct(EXAM_PASS), 'to pass']]}
           actions={passed ? <>{done}{review}{again}</> : <>{review}{again}{done}</>}

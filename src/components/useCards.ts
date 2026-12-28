@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { EdSwipeFeedHandle } from 'editorial-ui';
 import { buzz } from '../lib/haptics';
 import { isNative } from '../lib/native';
@@ -42,5 +42,9 @@ export function useCards(at: number, ground: Ground, answered: number) {
     before.current = answered;
   }, [answered]);
 
-  return { box, feed, cardAt };
+  // Opened on its last card, which was finished some time ago, it does not celebrate again.
+  const [still, setStill] = useState(ground === 'finish');
+  if (still && ground !== 'finish') setStill(false);
+
+  return { box, feed, cardAt, still };
 }

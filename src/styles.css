@@ -577,7 +577,11 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .lesson-visual h3 { margin: 0 0 var(--ed-space-2); font-size: var(--ed-font-size-lg); }
 .recap { display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: var(--ed-space-8); }
 .recap h2 { margin: var(--ed-space-1) 0 var(--ed-space-2); }
-.recap .emblem { border-radius: var(--ed-radius-xl); margin-bottom: var(--ed-space-4); }
+.recap .finale { margin-bottom: var(--ed-space-4); }
+.lesson-done { display: inline-flex; align-items: center; gap: var(--ed-space-2); margin-right: auto; font-weight: var(--ed-font-weight-semibold); }
+.lesson-done .award-seal { width: 40px; height: 40px; }
+.lesson-done.now .award-seal { animation: finale-stamp 0.34s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
+.objection-answer { margin-top: var(--ed-space-3); }
 .recap-score { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ed-space-2) var(--ed-space-4); margin: 0 0 var(--ed-space-4); font-size: 12px; color: var(--ed-color-text-secondary); }
 .recap-score .gain { color: var(--at-rubric-ink); font-weight: var(--ed-font-weight-semibold); }
 .recap h3 { align-self: stretch; text-align: left; margin: var(--ed-space-4) 0 var(--ed-space-2); font-size: var(--ed-font-size-md); color: var(--ed-color-text-secondary); }
@@ -669,9 +673,29 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .fgap { display: inline-block; min-width: 3.6em; text-align: center; border-bottom: 3px solid var(--at-rubric); color: var(--at-rubric-ink); font-weight: 700; line-height: 1.1; }
 .fgap.ok { min-width: 0; color: var(--at-right); border-color: var(--at-right); }
 .fcard.on-finish h2 { font-size: clamp(36px, 10.5vw, 46px); }
-/* Pressed in once its card is the one on the screen, which is when the round's header takes the card's color. */
-.on-finish .seal { opacity: 0; }
-.on-finish ~ * .seal { opacity: 1; animation: stamp var(--ed-transition-spring) 0.15s backwards; }
+/* Finale: the round's cards come together, then the seal lands on them and they give a little. */
+.finale { position: relative; align-self: center; width: 168px; height: 132px; margin-bottom: 4px; }
+.finale > i { position: absolute; left: 47px; top: 14px; width: 74px; height: 104px; border-radius: 13px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 6px 14px rgb(0 0 0 / 0.22); transform: rotate(var(--turn)); animation: finale-card 0.5s cubic-bezier(0.2, 0.9, 0.25, 1.1) backwards; }
+.finale > i:nth-of-type(1) { --turn: -13deg; --from: -150px; background: var(--at-feed-blush); }
+.finale > i:nth-of-type(2) { --turn: 11deg; --from: 150px; background: var(--at-feed-idea); animation-delay: 0.09s; }
+.finale > i:nth-of-type(3) { --turn: -5deg; --from: -150px; background: var(--at-feed-objection); animation-delay: 0.18s; }
+.finale > i:nth-of-type(4) { --turn: 2deg; --from: 150px; background: #fff; animation-delay: 0.27s; }
+.finale > svg { position: absolute; left: 4px; top: -14px; width: 160px; height: 160px; fill: none; stroke: #e98a7b; stroke-width: 3; stroke-linecap: round; opacity: 0; animation: finale-rays 0.6s ease-out 0.86s; }
+.finale > span { position: absolute; left: 47px; top: 29px; width: 74px; height: 74px; animation: finale-stamp 0.34s cubic-bezier(0.3, 0, 0.2, 1) 0.66s backwards; }
+.finale .award-seal.on .award-wax { fill: #b4382a; }
+@media (min-height: 780px) { .finale { zoom: 1.2; } }
+@keyframes finale-card { from { opacity: 0; transform: translate(var(--from), 90px) rotate(calc(var(--turn) * 5)); } }
+@keyframes finale-stamp { from { opacity: 0; transform: scale(2.1) rotate(-16deg); } 60% { opacity: 1; transform: scale(0.93); } }
+@keyframes finale-rays { from { opacity: 1; transform: scale(0.62); } to { opacity: 0; transform: scale(1.12); } }
+/* On a round's last card, not before that card is the one on the screen: then the round's header takes its color. What it says follows. */
+.on-finish .finale > * { animation-name: none; opacity: 0; }
+.on-finish ~ * .finale > i { animation-name: finale-card; opacity: 1; }
+.on-finish ~ * .finale > svg { animation-name: finale-rays; }
+.on-finish ~ * .finale > span { animation-name: finale-stamp; opacity: 1; }
+.on-finish ~ * .finale ~ * { animation: reveal-in 0.42s cubic-bezier(0.22, 0.8, 0.24, 1) 0.78s backwards; }
+.on-finish ~ * .finale ~ * ~ * { animation-delay: 0.88s; }
+.on-finish ~ * .finale ~ * ~ * ~ * { animation-delay: 0.98s; }
+.feed.still .on-finish ~ * :is(.finale > *, .finale ~ *) { animation: none; }
 .ftally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 0; border-block: 1px solid rgb(255 255 255 / 0.22); }
 .ftally b { display: block; font-size: 34px; line-height: 1.1; font-weight: 600; }
 .ftally span { display: block; font-size: 14px; line-height: 1.3; opacity: 0.8; }
@@ -718,6 +742,23 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .forder b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid rgb(255 255 255 / 0.5); font-size: 15px; }
 .forder [aria-pressed='true'] b, .forder .right b { background: #fff; border-color: #fff; color: #14181d; }
 .forder small { display: block; margin-top: 2px; font-size: 13.5px; opacity: 0.85; }
+.ftoggle { position: relative; z-index: 1; }
+/* The kind of card, and the button that reads it aloud. */
+.fhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.fhead > :first-child { min-width: 0; }
+.fvoice { display: flex; align-items: center; gap: 6px; flex: none; margin: -10px -8px -14px 0; }
+.fplay { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.fplay svg { width: 34px; height: 34px; padding: 7px; border-radius: 50%; background: color-mix(in srgb, currentColor 14%, transparent); fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; transition: background var(--ed-transition-base); }
+.fplay.on svg { background: color-mix(in srgb, currentColor 26%, transparent); }
+.fplay.on path { animation: fplay-on 0.9s ease-in-out infinite alternate; transform-origin: 50% 50%; }
+@keyframes fplay-on { from { transform: scaleY(0.55); } }
+.fauto { min-height: 34px; padding: 0 13px; border: 1px solid color-mix(in srgb, currentColor 45%, transparent); border-radius: 17px; background: none; color: inherit; font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; animation: fauto-in 0.24s ease-out; -webkit-tap-highlight-color: transparent; }
+.fauto[aria-pressed='true'] { border-color: transparent; background: var(--ed-swipe-on-ink); color: var(--ed-swipe-on-ground); }
+@keyframes fauto-in { from { opacity: 0; transform: translateX(14px); } }
+.listen-voice { margin-top: var(--ed-space-3); }
+.fways { align-self: flex-end; }
+.fways .format-toggle { justify-content: flex-end; }
+.fways [aria-checked='true'] { background: var(--ed-swipe-on-ink); border-color: transparent; color: var(--ed-swipe-on-ground); }
 .flisten { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; }
 .frevisit p { font-weight: 600; }
 .frevisit ul { list-style: none; margin: 4px 0 0; padding: 0; }
@@ -912,7 +953,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 /* Shorter phones: everything tightens so that an answered card still fits. */
 /* A phone held sideways: the last card's buttons share rows, so they don't cover what it says. */
 @media (max-height: 480px) {
-  .on-finish .seal { display: none; }
+  .on-finish .finale { display: none; }
   .on-finish [data-ed-glide='actions'] { grid-template-columns: 1fr 1fr; }
   .on-finish [data-ed-glide='actions'] > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 }

@@ -36,7 +36,7 @@ export const ENOUGH_ASKED = 10;
 const GAPS = VERSE_GAPS.map((g) => ({ ...g, id: gapId(g) }));
 
 /** The essentials of one part of a lesson, to be read straight after its idea. */
-const readingCards = (topic: Topic, section: number): Card[] =>
+export const readingCards = (topic: Topic, section: number): Card[] =>
   essentialsOf(topic, section).map((e, i, all) => {
     const at = { key: `r:${topic.id}:${section}:${i}`, topicId: topic.id, section, title: topic.lesson[section].heading, n: i + 1, of: all.length };
     return 'text' in e ? { ...at, kind: 'read', ...e } : { ...at, kind: 'scripture', ...e };
