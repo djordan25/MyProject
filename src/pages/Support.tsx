@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdRadio, EdRadioGroup } from 'editorial-ui';
 import Back from '../components/Back';
-import { bridge } from '../lib/native';
+import { bridge, STORE } from '../lib/native';
 import { ICONS, PLANS, useSupport, type IconId } from '../lib/support';
 
 type Bridge = Awaited<ReturnType<typeof bridge>>;
@@ -11,10 +11,11 @@ type Offers = Awaited<ReturnType<Bridge['loadOffers']>>;
 const SAID = {
   tip: 'Thank you. That helps keep the app going.',
   plan: 'Thank you for becoming a Supporter. You can choose an app icon below.',
-  pending: 'Your payment is waiting to be approved. Nothing more is needed here.',
-  failed: 'That did not go through, and you have not been charged. Please try again later.',
+  pending: 'Your payment is waiting to be approved. There is no need to pay again.',
+  failed: 'That did not go through. Please try again later.',
   restored: 'Your Supporter plan is back.',
   nothing: 'No Supporter plan was found for this account.',
+  unreached: 'The store did not answer, so your plan could not be looked up. Please try again.',
   noIcon: 'Your phone would not change the icon. Please try again.',
 };
 
@@ -75,16 +76,15 @@ export default function Support() {
       <Back to="/settings" />
       <h1>Support this app</h1>
       <p className="reading">
-        Apologetics Trainer is free, with no ads, and every lesson is open to everyone. If it has helped you and you would
-        like to help pay for the work, you can leave a tip or become a Supporter. Nothing here is required, and nothing in
-        the app is locked.
+        Apologetics Trainer is free, with no ads, and no lesson costs anything. If it has helped you and you would like to
+        help pay for the work, you can leave a tip or become a Supporter. Nothing here is required.
       </p>
       <p className="support-said" role="status">{said}</p>
 
-      {offers === null && <p className="muted">Asking {b?.storeName ?? 'the store'}…</p>}
+      {offers === null && <p className="muted">Asking {STORE}…</p>}
       {none && (
         <>
-          <p>{offers.problem ? 'The store cannot be reached right now.' : `${b?.storeName.replace('the', 'The') ?? 'The store'} has nothing to offer here yet.`} Please try again later.</p>
+          <p>{offers.problem ? 'The store cannot be reached right now.' : `${STORE.replace('the', 'The')} has nothing to offer here yet.`} Please try again later.</p>
           {offers.problem && <p className="fine">It said: {offers.problem}</p>}
           <div className="row support-again"><EdButton onClick={() => { setOffers(null); setTries(tries + 1); }}>Try again</EdButton></div>
         </>
@@ -135,7 +135,7 @@ export default function Support() {
             ))}
           </div>
           <p className="fine">
-            Payment is taken through {b!.storeName}. The plan renews automatically at the price shown until you cancel,
+            Payment is taken through {STORE}. The plan renews automatically at the price shown until you cancel,
             which you can do at any time in your phone’s subscription settings.
           </p>
         </section>
@@ -145,7 +145,7 @@ export default function Support() {
         <section className="setting">
           <div className="list">
             {!supporter && (
-              <button type="button" className="list-row plain" disabled={busy} onClick={() => void act(async () => ((await b!.restorePurchases()) ? SAID.restored : SAID.nothing))}>
+              <button type="button" className="list-row plain" disabled={busy} onClick={() => void act(async () => ({ back: SAID.restored, none: SAID.nothing, failed: SAID.unreached })[await b!.restorePurchases()])}>
                 <span className="list-row-title">Restore a Supporter plan</span>
               </button>
             )}

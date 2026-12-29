@@ -39,7 +39,9 @@ export default function About() {
           in the United States), an English Muslim, checked against scans of the 1930 edition. Lessons quote it unless
           they say otherwise. Words in (parentheses) are his additions and are not in the Arabic. His English is
           old-fashioned, so each popup also shows a modern translation: Translation by Talal Itani,{' '}
-          <a href="https://www.clearquran.com" target="_blank" rel="noopener noreferrer">ClearQuran.com</a>.
+          <a href="https://www.clearquran.com" target="_blank" rel="noopener noreferrer">ClearQuran.com</a>,
+          shown unchanged under the{' '}
+          <a href="https://creativecommons.org/licenses/by-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-ND 4.0</a> license.
         </p>
         <p>
           <strong>Hadith:</strong> Sahih al-Bukhari and Sahih Muslim, the two collections Sunni Muslims regard as most
@@ -85,7 +87,7 @@ export default function About() {
         <section className="card lesson">
           <h2>How it is paid for</h2>
           <p>
-            The app is free, with no ads, and nothing in it is locked. It is paid for by its maker and by people who choose
+            The app is free, with no ads, and no lesson costs anything. It is paid for by its maker and by people who choose
             to <Link to="/support">support it</Link>.
           </p>
         </section>

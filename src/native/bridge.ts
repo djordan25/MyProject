@@ -139,7 +139,6 @@ export const askToRemind = async (): Promise<boolean> => (await LocalNotificatio
  */
 const android = Capacitor.getPlatform() === 'android';
 const isIos = Capacitor.getPlatform() === 'ios';
-export const storeName = android ? 'Google Play' : 'the App Store';
 /** Apple asks that an app with a renewing plan link to its terms; this is Apple's own standard agreement. */
 export const termsUrl = isIos ? 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/' : null;
 
@@ -191,8 +190,9 @@ async function buy(options: Parameters<typeof NativePurchases.purchaseProduct>[0
   try {
     return paid(await NativePurchases.purchaseProduct(options)) ? 'done' : 'pending';
   } catch (e) {
+    // A payment that waits for a parent or a bank also comes back as an error, though it may yet be taken.
     const said = `${(e as { code?: unknown })?.code ?? ''} ${(e as { message?: unknown })?.message ?? ''}`;
-    return /cancel/i.test(said) ? 'canceled' : 'failed';
+    return /cancel/i.test(said) ? 'canceled' : /pending/i.test(said) ? 'pending' : 'failed';
   }
 }
 
@@ -216,7 +216,8 @@ export async function buyPlan(id: PlanId): Promise<Bought> {
 export async function checkSupporter(): Promise<boolean> {
   try {
     const { purchases } = await NativePurchases.getPurchases({ productType: PURCHASE_TYPE.SUBS, onlyCurrentEntitlements: true });
-    const supporter = purchases.some((t) => planProducts.includes(t.productIdentifier) && paid(t) && t.isActive !== false);
+    // The store lists only plans in force, one whose renewal it is still trying to charge among them, though that is past its date.
+    const supporter = purchases.some((t) => planProducts.includes(t.productIdentifier) && paid(t));
     if (supporter !== loadSupport().supporter) saveSupport({ supporter });
     if (!supporter && loadSupport().icon !== 'IconDefault') await setIcon('IconDefault');
   } catch {
@@ -225,10 +226,17 @@ export async function checkSupporter(): Promise<boolean> {
   return loadSupport().supporter;
 }
 
-/** For someone who has reinstalled the app or changed phones. */
-export async function restorePurchases(): Promise<boolean> {
-  await NativePurchases.restorePurchases().catch(quiet);
-  return checkSupporter();
+/** For someone who has reinstalled the app or changed phones. 'failed' if the store did not answer, or the learner closed its sign-in. */
+export async function restorePurchases(): Promise<'back' | 'none' | 'failed'> {
+  const answered = await NativePurchases.restorePurchases().then(() => true, () => false);
+  return (await checkSupporter()) ? 'back' : answered ? 'none' : 'failed';
+}
+
+/** Android keeps a tip that was paid for later (see `paid`) until it is used up, and will not sell the same one again before then. */
+async function useUpTips(): Promise<void> {
+  if (!android) return;
+  const { purchases } = await NativePurchases.getPurchases({ productType: PURCHASE_TYPE.INAPP });
+  for (const t of purchases) if (TIP_IDS.includes(t.productIdentifier) && paid(t) && t.purchaseToken) await NativePurchases.consumePurchase({ purchaseToken: t.purchaseToken });
 }
 
 /** Opens the phone's own page for changing or canceling a plan. */
@@ -277,11 +285,17 @@ export function connect(): void {
     void checkSupporter(); // a plan may have been started, or ended, in the phone's settings
   };
   void Phone.addListener('resume', arrive);
+  // A payment that was waiting has gone through. On Android this also tells the store that it arrived: else it is paid back.
+  void NativePurchases.addListener('transactionUpdated', () => {
+    void useUpTips().catch(quiet);
+    void checkSupporter();
+  }).catch(quiet);
   void Phone.addListener('backButton', onBack);
   void LocalNotifications.addListener('localNotificationActionPerformed', ({ notification }) => {
     const path: unknown = notification.extra?.path;
     if (typeof path === 'string' && path.startsWith('/')) location.hash = path;
   });
   arrive();
+  void useUpTips().catch(quiet);
   requestAnimationFrame(() => requestAnimationFrame(() => void SplashScreen.hide().catch(quiet)));
 }

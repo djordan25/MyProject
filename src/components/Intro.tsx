@@ -77,7 +77,7 @@ export default function Intro({ start, onDone, onTip }: Props) {
           <>
             <Seal size={72} />
             <h2>Free for everyone</h2>
-            <p className="flead">No ads, no account, and nothing is locked. If you’d like to help make projects like this possible, you can leave a tip. It’s never required.</p>
+            <p className="flead">No ads, no account, and no lesson costs anything. If you’d like to help make projects like this possible, you can leave a tip. It’s never required.</p>
           </>
         ), <>{next(4)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
       </EdSwipeFeed>
