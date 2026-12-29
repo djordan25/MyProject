@@ -12,7 +12,7 @@ export const oneGodOrMany: Topic = {
       body: [
         'Walk into a Hindu temple and you may see a dozen gods. There is Ganesha with his elephant’s head, Lakshmi on her lotus and Shiva with a crescent moon in his hair. So Christians often begin, “You believe in many gods.” Many Hindus will answer, “No, we don’t.”',
         'One group of Hindu monks explains it like this: Hindus “all believe in one Supreme God who created the universe,” and he made many gods, “highly advanced spiritual beings, to be His helpers.” The Hindu American Foundation puts it another way. Most Hindus, it says, believe in one divine reality that is in everything. Swami Vivekananda told an audience in Chicago in 1893 that “there is no polytheism in India.”',
-        'Those three answers aren’t quite the same, and that is worth noticing. In one of them God is a person, and the other gods are his servants. In another the gods are faces of a single reality. And there are many ordinary worshipers who have never tried to sort it out. They pray to the god who helps with exams.',
+        'Those three answers aren’t quite the same, and that is worth noticing. In the first, as they put it there, God is a person, and the other gods are his servants. In another the gods are faces of a single reality. And many worshipers simply pray to the god or goddess whom their family has always loved.',
         'So don’t open with “You have too many gods.” Ask, “When you pray, who are you talking to?” Then listen to which answer you get. The rest of this lesson will help you to understand it.',
       ],
       references: ['Deuteronomy 6:4', '1 Corinthians 8:4-6'],
@@ -25,14 +25,15 @@ export const oneGodOrMany: Topic = {
         'Shankara lived in the eighth century. He taught that Brahman alone is truly real, and that your deepest self is Brahman, with no difference at all. We think that we are separate because of ignorance. In a dim light a man may take a rope for a snake. When the lamp comes, there never was a snake. This view is called Advaita, “not two.” Many Hindu books that are sold in the West teach it.',
         'Ramanuja, about three hundred years later, disagreed strongly. God is a real person, full of love and goodness, whose name is Vishnu. Souls and the world are real too. They are to God as your body is to you. They depend on him completely, but they aren’t the same as he is.',
         'Madhva, in the thirteenth century, went further still. God, souls and things are different, and they always will be. We are saved only by God’s grace. So when a Hindu friend tells you that “we are all God,” remember that some of the greatest Hindu teachers said no. You could ask, “Which of them do you think was right?”',
+        'These aren’t the only answers. Many Hindus worship Shiva as the highest Lord, and many others call God their Mother, under names such as Durga. They have great teachers of their own.',
       ],
     },
     {
       heading: 'The Maker who is not the world',
       keyLine: 'The Bible says that God made everything, that he is not a part of it, and that he is closer to us than we know.',
       body: [
-        'The Bible begins with a sentence that settles a great deal: “In the beginning God created the heavens and the earth” (Genesis 1:1). God is on one side, and everything else is on the other. The sun isn’t God, and neither is the river, the cow or your own soul. God made them.',
-        'And he called them good. The world isn’t a dream to wake up from, or a trap for the soul. Food, friendship, bodies and music are real gifts from someone real. That is why Christians have cared about medicine and farming as well as prayer.',
+        'The Bible begins with a sentence that settles a great deal: “In the beginning God created the heavens and the earth” (Genesis 1:1). God is on one side, and everything else is on the other. The sun isn’t God, and neither is the river, the mountain or your own soul. God made them.',
+        'And he called them good. The world isn’t a dream to wake up from, or a trap for the soul. Food, friendship, bodies and music are real gifts from someone real. That is why we can enjoy the world, give thanks for it and take care of it.',
         'But the Maker isn’t far away. Paul told the Greeks that God “gives everyone life and breath and everything else,” and he agreed with one of their poets: “in Him we live and move and have our being” (Acts 17:25, 28). So your Hindu friend is right to feel that God is near, and that nothing could exist without him for a second. God holds you up every moment. That isn’t the same as being you.',
         'You matter for the same reason. You aren’t a drop that will be lost in the sea. You are someone God made “in His own image” (Genesis 1:27), and he knows your name. He can love you, because you are really there to be loved.',
       ],
@@ -42,7 +43,7 @@ export const oneGodOrMany: Topic = {
       heading: 'A God who can love',
       keyLine: 'If the last reality is beyond all persons, nobody is there to love you, but the Bible says that God is love, and always was.',
       body: [
-        'Some Hindus say that worship of a personal God is good for beginners. Beyond it lies something higher, Brahman without qualities, who can’t be called he or she, or loving, or anything at all. Think about what that means. Then love would belong only to the lower level. At the very top there would be nobody who knows you.',
+        'Some Hindus say that worship of a personal God is good for beginners. Beyond it lies something higher, Brahman without qualities, who can’t be called he or she, or loving, or be known as one person knows another. Think about what that means. Then love would belong only to the lower level. At the very top there would be nobody who knows you.',
         'Many Hindus feel this problem too. Ramanuja did. So did the poets who sang to Krishna and Vishnu with tears. They wanted someone to love, and to be loved by. I think that they were right to want that.',
         'The Bible says something that none of us would have guessed: “God is love” (1 John 4:8). He didn’t become loving when he made the world. Before there was a world the Father loved the Son. Jesus prayed, “You loved Me before the foundation of the world” (John 17:24). There has always been love in God, because the one God is Father, Son and Holy Spirit.',
         'So the Trinity isn’t a puzzle to be ashamed of. It tells us that love is the oldest thing there is. God didn’t need us so that he could have someone to love. He made us because he is love, and he wanted to share it.',
@@ -54,9 +55,9 @@ export const oneGodOrMany: Topic = {
       keyLine: 'If all is God and nothing else is real, it is very hard to say who is ignorant, who suffers and why anything is wrong.',
       body: [
         'Take the first of the three answers, the one that says you are Brahman and have forgotten it. It is a great idea, and clever people have held it. But ask one question kindly: “Who has forgotten?”',
-        'This isn’t a Christian trick. Ramanuja asked it nine hundred years ago. If the individual soul is the one who is ignorant, that won’t do, because on this view the separate soul only seems to exist because of ignorance. If Brahman is ignorant, that won’t do either, because Brahman is perfect knowledge. Vivekananda was asked how the perfect soul could think itself imperfect, and he answered honestly: “I do not know.”',
-        'It touches right and wrong as well. If everything is God in just the same way, then the cruel man and the child he hurts are both God, and so is the hurting. Most Hindus would never talk like that. They are angry at cruelty, as they should be. But that anger makes more sense if the world is real, if people are really different from one another and if God is good and not evil.',
-        'A follower of Shankara has an answer. Ignorance, he’ll say, is neither quite real nor quite unreal, and when you wake up you won’t ask where the dream came from. That is worth thinking about. But it asks us to stop asking the question, and doesn’t answer it.',
+        'This isn’t a Christian trick. Ramanuja asked it nine hundred years ago. If the individual soul is the one who is ignorant, that won’t do, because on this view the separate soul only seems to exist because of ignorance. If Brahman is ignorant, that won’t do either, because Brahman is perfect knowledge. Vivekananda raised the same question himself in Chicago. How can the perfect soul think that it is imperfect? The Hindu’s honest answer, he said, is “I do not know.”',
+        'A follower of Shankara has answers. Ignorance, he’ll say, is neither quite real nor quite unreal, and when you wake up you won’t ask where the dream came from. If you still ask who is ignorant, Shankara himself replies, “You yourself who ask this question!” That’s clever, and it’s worth thinking about. But it asks us to stop asking the question, and doesn’t answer it.',
+        'It touches right and wrong as well. Shankara says that until you wake up, this world counts, and so do right and wrong. Hindus are angry at cruelty, as they should be. But if the difference between the cruel man and the child he hurts is gone once you wake up, was it ever really wrong? The anger makes more sense if people are really different from one another, and if God is good and not evil.',
       ],
       argument: [
         'On this view only Brahman is real, and Brahman is perfect knowledge.',
@@ -71,18 +72,18 @@ export const oneGodOrMany: Topic = {
       heading: 'Images',
       keyLine: 'Hindus say that they worship God through the image and not the stone itself, so don’t accuse them of what they deny.',
       body: [
-        'Nobody likes being told that they pray to a rock. The Hindu monks we quoted say, “Hindus do not worship a stone or metal ‘idol’ as God. We worship God through the image.” They ask God to be present in it, so that they can meet him there. Vivekananda said of the ordinary worshiper, “He knows as well as you do that the image is not God.” Take them at their word.',
-        'So why does the Bible forbid it? “You shall not make for yourself an idol,” says the second commandment, and it goes on, “You shall not bow down to them or worship them” (Exodus 20:4-5). Israel, too, had said that a golden calf was a way to worship the LORD (Exodus 32:4-5). God didn’t accept that. The trouble with an image isn’t only that it’s made of stone. It’s that it tells us something untrue about God, because he isn’t like that.',
+        'Nobody likes being told that they pray to a rock. The Hindu monks we quoted say, “Hindus do not worship a stone or metal ‘idol’ as God. We worship God through the image.” To many it’s more than a reminder. They ask God to be present in it, and they believe that he is really there to meet them. Vivekananda said of the ordinary worshiper, “He knows as well as you do that the image is not God.” Take them at their word.',
+        'So why does the Bible forbid it? “You shall not make for yourself an idol,” God said at Sinai. “You shall not bow down to them or worship them” (Exodus 20:4-5). Moses gave Israel the reason: “you saw no form of any kind on the day the LORD spoke to you” (Deuteronomy 4:15). Even when Aaron called the feast of the golden calf “a feast to the LORD” (Exodus 32:5), God didn’t accept it. The trouble with an image isn’t only that it’s made of stone. It’s that it tells us something untrue about God, because he isn’t like that.',
         'Paul put it gently in Athens. Since we are God’s children, “we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination” (Acts 17:29). We made the image. God made us. It’s the wrong way around.',
         'And here is the good news about images. God has already given us one. The Son “is the image of the invisible God” (Colossians 1:15). If you want to see what God is like, you don’t have to carve anything. Look at Jesus, as he washes feet, touches lepers and forgives the men who nail him to a cross.',
       ],
-      references: ['Exodus 20:3-5', 'Exodus 32:4-5', 'Acts 17:29', 'Colossians 1:15'],
+      references: ['Exodus 20:3-5', 'Deuteronomy 4:15-16', 'Acts 17:29', 'Colossians 1:15'],
     },
     {
       heading: 'The God who comes near',
       keyLine: 'No one has ever seen God, but the Son has made him known, and that is where your conversation should end up.',
       body: [
-        'People may tell you that the Christian Trinity is the same as Brahma, Vishnu and Shiva, the creator, the keeper and the destroyer. It isn’t. Those are three gods, or three jobs, and most Hindus who worship one of them say that he is above the other two. Christians don’t believe in three gods, or in one God with three jobs. The Father, the Son and the Spirit are the one God, and each does everything that God does.',
+        'People may tell you that the Christian Trinity is the same as Brahma, Vishnu and Shiva, the creator, the keeper and the destroyer. It isn’t. Those are three gods, or three jobs, and many Hindus who worship one of them say that he is above the other two. Christians don’t believe in three gods, or in one God with three jobs. The Father, the Son and the Spirit are the one God, and they do everything together.',
         'We should also admit that God is greater than our words. Hindus are right about that. “No one has ever seen God,” says John. But he doesn’t stop there: “but the one and only Son, who is Himself God and is at the Father’s side, has made Him known” (John 1:18). If God had stayed silent, every picture of him would be a guess. He didn’t stay silent.',
         'When Philip said to Jesus, “Lord, show us the Father,” Jesus told him, “Anyone who has seen Me has seen the Father” (John 14:8-9). For a Hindu who longs for darshan, the moment of seeing God and being seen by him, there is no better sentence in the Bible.',
         'So let the philosophy go when you can, and tell a story about Jesus. Then ask, “If God is like this, would you want to know him?”',
@@ -155,7 +156,7 @@ export const oneGodOrMany: Topic = {
       id: 'hng-4',
       objection: 'A personal God is for beginners. The highest truth is beyond any person. God has no form, no qualities and no name.',
       response:
-        'I know that Shankara’s school says that, and I agree with a part of it. God is greater than any words of mine, and he isn’t a man in the sky. But I don’t see why being a person is something low. When I think of the best things I know, love and wisdom and mercy, they all belong to persons. A stone isn’t beyond being a person. It’s less. So if you tell me that God doesn’t know or love, I’m not sure that you’ve made him higher. And many great Hindu teachers said the same. Ramanuja thought that the God who loves is the highest there is. Why do you think that he was wrong?',
+        'I know that Shankara’s school says that, and I agree with a part of it. God is greater than any words of mine, and he isn’t a man in the sky. But I don’t see why being a person is something low. When I think of the best things I know, love and wisdom and mercy, they all belong to persons. I know that you don’t mean that God is less than a person. You’d say that he’s pure awareness. But if that awareness knows nobody and loves nobody, I’m not sure that we’ve made him higher. And many great Hindu teachers said the same. Ramanuja thought that the God who loves is the highest there is. Why do you think that he was wrong?',
       keyPoints: ['Agree that God is greater than our words.', 'Knowing and loving are higher than not knowing and not loving.', 'Ramanuja and others said that the personal God is the highest.'],
       references: ['1 John 4:8', 'Exodus 3:14', 'Isaiah 40:25-28'],
       followUps: [
@@ -175,8 +176,8 @@ export const oneGodOrMany: Topic = {
       id: 'hng-5',
       objection: 'We don’t worship stones. The image helps us to think of God. You have crosses and pictures of Jesus. What’s the difference?',
       response:
-        'You’re right that Christians use pictures, and we’ve argued with each other about it too. Some of us won’t have them at all. And I believe you when you say that you don’t think that the stone is God. But I see a difference between something that reminds me of a person, and something that I wash and feed and bow to because I’ve asked God to be in it. God told his people not to bow down to any image, even one that was meant for him. I think he said it because every image that we make tells us something about him that isn’t so. He’s alive and he speaks, and it can’t.',
-      keyPoints: ['Believe them: they don’t think that the stone is God.', 'Admit that Christians have disagreed over pictures.', 'God forbade bowing to images, even ones that were meant for him.'],
+        'You’re right that Christians use pictures, and we’ve argued with each other about it too. Some of us won’t have them at all. And I believe you when you say that you don’t think that the stone is God. But I see a difference between something that reminds me of a person, and something that I wash and feed and bow to because I’ve asked God to be in it. God told his people not to bow down to any image. Moses reminded them that they “saw no form of any kind” when God spoke to them (Deuteronomy 4:15). I think he said it because every image that we make tells us something about him that isn’t so. He’s alive and he speaks, and it can’t.',
+      keyPoints: ['Believe them: they don’t think that the stone is God.', 'Admit that Christians have disagreed over pictures.', 'God showed Israel no form when he spoke, and told them not to make one.'],
       references: ['Exodus 20:4-5', 'Exodus 32:4-6', 'Psalm 115:4-8'],
       followUps: [
         {
@@ -201,7 +202,7 @@ export const oneGodOrMany: Topic = {
       followUps: [
         {
           reply: 'God is not a husband. God is like the ocean. He has no need of anything from me.',
-          answer: 'You’re right that he needs nothing. Paul says that God isn’t served by human hands, “as if He needed anything” (Acts 17:25). So when he asks for all of my heart, it isn’t because he lacks something. It’s because I do. But an ocean doesn’t know me. If I fall into it, it won’t notice. The Bible’s picture is braver than that. It says that the one who needs nothing chose to care about what I do, and to be hurt by it. I’d never have dared to make that up. Has anyone ever told you that God could be grieved over you?',
+          answer: 'You’re right that he needs nothing. Paul says that God isn’t served by human hands, “as if He needed anything” (Acts 17:25). So when he asks for all of my heart, it isn’t because he lacks something. It’s because I do. But an ocean doesn’t know me. If I fall into it, it won’t notice. The Bible’s picture is braver than that. It says that the one who needs nothing cares about what I do, and that I can grieve him (Ephesians 4:30). I’d never have dared to make that up. Has anyone ever told you that God could be grieved over you?',
           followUps: [
             {
               reply: 'No. We are told to be detached, and that God is beyond being hurt.',
@@ -419,15 +420,15 @@ export const oneGodOrMany: Topic = {
     },
     {
       id: 'hng-q18',
-      question: 'How did Vivekananda explain why the perfect soul thinks that it is imperfect?',
+      question: 'How can the perfect soul think that it is imperfect? What did Vivekananda say?',
       options: [
         'He said that God had willed it',
-        'He said, “I do not know”',
+        'The honest answer is, “I do not know”',
         'He said that demons had caused it',
         'He said that it was Adam’s fault',
       ],
       answer: 1,
-      explanation: 'It was an honest answer to a hard question.',
+      explanation: 'He raised the question himself, in Chicago in 1893.',
     },
     {
       id: 'hng-q19',
@@ -439,7 +440,7 @@ export const oneGodOrMany: Topic = {
         'It will be explained in the next life',
       ],
       answer: 2,
-      explanation: 'When you wake up, he will say, you won’t ask where the dream came from.',
+      explanation: 'If you ask who is ignorant, Shankara replies, “You yourself who ask this question!”',
     },
     {
       id: 'hng-q20',
@@ -475,7 +476,7 @@ export const oneGodOrMany: Topic = {
         'The gods of Egypt',
       ],
       answer: 2,
-      explanation: 'God didn’t accept it, even though it was meant for him (Exodus 32:4-6).',
+      explanation: 'God didn’t accept it, even so (Exodus 32:5-8). Israel had just promised him not to make an idol.',
     },
     {
       id: 'hng-q23',
@@ -607,7 +608,7 @@ export const oneGodOrMany: Topic = {
         'Nobody in India has ever believed that God could be a person',
       ],
       answer: 0,
-      explanation: 'A stone isn’t beyond being a person. It’s less. Ramanuja also held that the God who loves is the highest.',
+      explanation: 'Ramanuja, a great Hindu teacher, also held that the God who loves is the highest.',
     },
     {
       id: 'hng-q34',
@@ -683,15 +684,15 @@ export const oneGodOrMany: Topic = {
     },
     {
       id: 'hng-q40',
-      question: 'How did Isaiah and Moses describe God, against the idea that all is one?',
+      question: 'Why did Moses say that Israel must not make an image of God?',
       options: [
-        'He is one of many gods who rule over the nations',
-        'He is a part of the world, and it’s a part of him',
-        'He is God, and there is no other beside him',
-        'He is a light that everyone will find in themselves',
+        'They were not yet skilled enough to make it well',
+        'They had no gold or silver left to make one with',
+        'They had seen no form when God spoke to them',
+        'They had to wait until they had built a temple',
       ],
       answer: 2,
-      explanation: '“The LORD our God, the LORD is One” (Deuteronomy 6:4). He made everything else.',
+      explanation: '“You saw no form of any kind on the day the LORD spoke to you” (Deuteronomy 4:15).',
     },
   ],
   furtherReading: [
@@ -700,7 +701,7 @@ export const oneGodOrMany: Topic = {
     'Neil Dalal, Śaṅkara, Stanford Encyclopedia of Philosophy, on plato.stanford.edu',
     'Shyam Ranganathan, Rāmānuja, Internet Encyclopedia of Philosophy; Valerie Stoker, Madhva, Internet Encyclopedia of Philosophy, on iep.utm.edu',
     'The Vedanta-Sutras with the Commentary of Ramanuja, translated by George Thibaut (Sacred Books of the East, volume 48), on 1.1.1',
-    'Hindu American Foundation, Hinduism Basics, on hinduamerican.org',
+    'Hindu American Foundation, Short Answers to Real Questions About Hinduism, on hinduamerican.org',
     'Michael Reeves, Delighting in the Trinity (InterVarsity Press, 2012)',
   ],
 };

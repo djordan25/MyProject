@@ -942,9 +942,9 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'His hearers didn’t understand him, and so they went home and never spoke of it again.', why: 'They picked up stones, and at his trial it was the charge against him.' },
       ],
       [
-        { text: 'He corrected them at once, and told them that he was only a man like everybody else.', why: 'He never did that, though it would have saved his life.' },
-        { text: 'He didn’t correct them, but he refused to let anyone worship him or call him Lord.', why: 'He let them. Thomas called him “My Lord and my God!”' },
-        { text: 'He didn’t correct them, because he had come to teach a secret that only a few could know.', why: 'He told the high priest openly, “I am.”' },
+        { text: 'He took it back at once, and told them that he was only a man like everybody else.', why: 'He never did that, though it would have saved his life.' },
+        { text: 'He didn’t take it back, but he refused to let anyone worship him or call him Lord.', why: 'He let them. Thomas called him “My Lord and my God!”' },
+        { text: 'He didn’t take it back, because he had come to teach a secret that only a few could know.', why: 'He told the high priest openly, “I am.”' },
       ],
       [
         { text: 'So he claimed to be one avatar among many, and his Jewish hearers simply didn’t know the word.', why: 'They knew nothing of many comings down. He claimed to be the one God’s only Son.' },

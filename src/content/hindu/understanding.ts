@@ -147,7 +147,7 @@ export const understandingHindus: Topic = {
           followUps: [
             {
               reply: 'If it is Indian, then why did Tilak’s own family turn against him?',
-              answer: 'They did at first, and it hurt him terribly. His wife was so distressed that people feared for her life. They saw his baptism as leaving them. I won’t pretend that following Jesus never costs anything. But the story doesn’t end there. He promised to be true to her, and he waited. After about five years she came back to him. She came to believe for herself and was baptized with their son. She became a well-loved writer. Would you like to hear why he thought it was worth it?',
+              answer: 'They did at first, and it hurt him terribly. His wife was so distressed that people feared for her life. They saw his baptism as leaving them. I won’t pretend that following Jesus never costs anything. But the story doesn’t end there. He promised to be true to her, and he wrote to her almost every day. After about five years she came to him. She came to believe for herself and was baptized with their son. She became a well-loved writer. Would you like to hear why he thought it was worth it?',
             },
           ],
         },

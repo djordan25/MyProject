@@ -125,7 +125,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Do you see why I need to be able to say that I’m sorry?',
   },
   'hng-4': {
-    short: 'The best things I know are love, wisdom and mercy, and they all belong to persons. A stone isn’t higher than a person. Ramanuja said that the God who loves is the highest.',
+    short: 'The best things I know are love, wisdom and mercy, and they all belong to persons. Ramanuja, one of your great teachers, said that the God who loves is the highest there is.',
     ask: 'Why would a God who can’t love be greater than one who can?',
   },
   'hng-4.0': {
@@ -133,7 +133,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'What if he has told us who he is?',
   },
   'hng-5': {
-    short: 'I believe you that it isn’t about the stone. But God told his people not to bow to any image, even one meant for him, because no image can show who he is.',
+    short: 'I believe you that it isn’t about the stone. But when God spoke to his people they saw no form, and he told them not to make one. No image can show who he is.',
     ask: 'What do you think that an image can’t tell us about God?',
   },
   'hng-5.0': {
@@ -145,7 +145,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Would a God who didn’t mind really love you?',
   },
   'hng-6.0': {
-    short: 'You’re right that he needs nothing. But an ocean doesn’t know me. The Bible says that the one who needs nothing chose to care about what I do.',
+    short: 'You’re right that he needs nothing. But an ocean doesn’t know me. The Bible says that the one who needs nothing still cares about what I do.',
     ask: 'Has anyone ever told you that God could be grieved over you?',
   },
   // Karma and rebirth
@@ -154,7 +154,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Which of those would you rather say to the child?',
   },
   'hnk-1.0': {
-    short: 'I know that nobody means it cruelly. But if I punished my son and couldn’t tell him what for, he couldn’t even say that he was sorry. That isn’t justice.',
+    short: 'I know that nobody means it cruelly. But if I punished my son and nobody could tell him what for, he couldn’t even say that he was sorry. That isn’t justice.',
     ask: 'Has anybody ever told you what you did in your last life?',
   },
   'hnk-2': {
@@ -170,7 +170,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Did you hear of any other verse where Jesus is said to teach it?',
   },
   'hnk-3.0': {
-    short: 'Origen did write about it. He said that the idea was foreign to the church of God. And we have Gospels older than that council, with nothing about rebirth missing.',
+    short: 'Origen wrote about this very question. He said that the idea is foreign to the church of God. And we have Gospels older than that council, with nothing about rebirth missing.',
     ask: 'Would you like to see what Origen wrote about it?',
   },
   'hnk-4': {
@@ -186,12 +186,12 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Does that sound easy to you?',
   },
   'hnk-5.0': {
-    short: 'If karma is only a law, then nobody can step in. But if God is a person, and he’s the one I’ve wronged, then he can choose to take it on himself.',
+    short: 'I know that many Hindus pray for mercy. But if karma is only a law, nobody can step in. If God is a person, and he’s the one I’ve wronged, then he can choose to take it on himself.',
     ask: 'Would you want him to?',
   },
   'hnk-6': {
     short: 'It’s hard, and I won’t pretend that it isn’t. But nobody had to teach me to be selfish. And just as the trouble came through one man, the rescue has come through one man too.',
-    ask: 'Does karma ever let someone else rescue you?',
+    ask: 'Do you believe that anyone can rescue you from your karma?',
   },
   'hnk-6.0': {
     short: 'If a father drinks, his children suffer, and they did nothing wrong. The Bible says that it’s terrible, and that God means to put it right. It doesn’t say that they earned it.',
@@ -203,7 +203,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'If the stories are so different, could it be that they’re not the same person?',
   },
   'hnp-1.0': {
-    short: 'The deeper I go, the more different they look. At one center I find, “You are God.” At another I find a cross, because I’m not God and I need to be forgiven.',
+    short: 'The deeper I go, the more different they look. At one center I find, “Your true self is God.” At another I find a cross, because I’m not God and I need to be forgiven.',
     ask: 'What would you say is at the very center of yours?',
   },
   'hnp-2': {
@@ -219,7 +219,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'How would we find out whether it’s really one mountain?',
   },
   'hnp-3.0': {
-    short: 'I’m glad that we agree that God comes down. But a guide points up the hill. Jesus came to where I was lying, and he picked me up.',
+    short: 'I’m glad that we both hope for a God who comes down and saves. Jesus came to where I was lying, before I’d ever thought of him, and he picked me up.',
     ask: 'Do you think that we’re lost, or that we’re hurt worse than that?',
   },
   'hnp-4': {
@@ -256,19 +256,19 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'If the root is in us, would knocking down one more wicked king be enough?',
   },
   'hna-2': {
-    short: 'He was speaking to Jews, who knew one Maker, apart from everything he made. They heard a man taking God’s place, and he didn’t tell them that they had it wrong.',
-    ask: 'If he only meant that everyone is God, why didn’t he say so?',
+    short: 'He was speaking to Jews, who knew one Maker, apart from everything he made. They heard a man taking God’s place, and they picked up stones. He didn’t take it back.',
+    ask: 'If he only meant that everyone is God, why were they so angry?',
   },
   'hna-2.0': {
-    short: 'He said that to men who were against him, and it can mean “among you.” With his friends he was plainer. Thomas called him “My Lord and my God,” and he accepted it.',
-    ask: 'Why do you think he didn’t tell Thomas, “You are too”?',
+    short: 'He was quoting a psalm. In it God says “You are gods” to unjust rulers, and tells them that they’ll die like anyone else. It’s a warning to them, and not a secret about us.',
+    ask: 'When Thomas called him “My Lord and my God,” why didn’t he say, “So are you”?',
   },
   'hna-3': {
     short: 'He forgave sins, and he said that he would judge the world. If I said that, you wouldn’t call me a great teacher. And his first followers were Jews, who’d never worship a man.',
     ask: 'What do you do with the things that he said about himself?',
   },
   'hna-3.0': {
-    short: 'Paul’s letters come from about twenty years after the cross, and they already say that he was “existing in the form of God.” That’s too soon for a legend to grow.',
+    short: 'Within about thirty years of the cross, Paul wrote that he was “existing in the form of God.” People who had known Jesus were still alive. That’s very soon for a legend.',
     ask: 'What do you think made them believe it so early?',
   },
   'hna-4': {
@@ -292,8 +292,8 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Doesn’t that take more strength than killing an enemy?',
   },
   'hna-6.0': {
-    short: 'I’ve read that, and it’s a moving story. But there the enemy dies by Krishna’s hand. In the Gospel it’s God who dies by ours, and he forgives us.',
-    ask: 'Have you found anything like that anywhere else?',
+    short: 'I’ve read that, and it’s a moving story. But there the enemy dies by Krishna’s hand. In the Gospel it’s God who dies by ours, and he prays, “Father, forgive them.”',
+    ask: 'What do you make of that?',
   },
   // Grace, family, and sharing the gospel
   'hnw-1': {
@@ -309,7 +309,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Couldn’t that be real faith?',
   },
   'hnw-2.0': {
-    short: 'People have always said that about the poor, and it’s a way of not listening to them. Many Dalits lose something when they become Christians. They know what they’re choosing.',
+    short: 'People have always said that about the poor, and it’s a way of not listening to them. Dalits who become Christians lose jobs that are kept for them. They know what they’re choosing.',
     ask: 'Could they have seen something that the rest of us have missed?',
   },
   'hnw-3': {
@@ -317,7 +317,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Would it be all right to tell him about your mother?',
   },
   'hnw-3.0': {
-    short: 'I’d like to understand it better. Tilak’s wife left him when he was baptized, and years later she met Jesus herself. I can’t promise that, but others have stood where you are.',
+    short: 'I’d like to understand it better. Tilak’s wife was heartbroken when he was baptized, and years later she met Jesus herself. I can’t promise that, but others have stood where you are.',
     ask: 'Do you think that God could take care of your mother’s heart, and of yours?',
   },
   'hnw-4': {
@@ -341,7 +341,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Would Tukaram have been glad to hear that, do you think?',
   },
   'hnw-6.0': {
-    short: 'I won’t make light of it. But I measure love by what it cost. Jesus was hurt in my place, and he still has the marks on his hands.',
+    short: 'I won’t make light of it. But I measure love by what it cost. Jesus was hurt in my place, and he still has the marks on his hands. That’s why I trust him.',
     ask: 'Is there a story about Krishna that you’d put next to that?',
   },
 };

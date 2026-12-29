@@ -12,8 +12,8 @@ export const karmaAndRebirth: Topic = {
       body: [
         'People in the West use the word as a joke. Someone cuts in line, drops their coffee, and a friend says, “Karma!” To a Hindu it means much more. The Hindu American Foundation calls it a “universal law of cause and effect.” As surely as a seed grows into its own kind of tree, a deed grows into its own kind of result.',
         'The idea is very old. One of the oldest Upanishads says, “a man of good acts will become good, a man of bad acts, bad” (Brihadaranyaka 4.4.5). Since many people die before their deeds have caught up with them, karma goes along with rebirth. The soul comes back in a new body and meets there what it has earned.',
-        'Hindu teachers often speak of three kinds. There is the karma stored up from all your past lives. There is the part of it that has ripened, which you are living through now. And there is the karma that you are making today. So karma isn’t the same as fate. You can’t change what is already ripe, but what you do next is up to you.',
-        'Heaven and hell, on this view, are real but don’t last. Even good karma keeps a person coming back, because its reward has to be enjoyed. The final goal is to leave the whole round behind.',
+        'Hindu teachers often speak of three kinds. There is the karma stored up from all your past lives. There is the part of it that has ripened, which you are living through now. And there is the karma that you are making today. So karma isn’t the same as fate. Most say that you can’t change what is already ripe, but what you do next is up to you.',
+        'Heaven and hell, on this view, don’t last. Even good karma keeps a person coming back, because its reward has to be enjoyed. The final goal is to leave the whole round behind.',
       ],
     },
     {
@@ -33,17 +33,17 @@ export const karmaAndRebirth: Topic = {
       body: [
         'Here is the hard side. If karma explains everything, then it explains the blind child too. An Upanishad says that people whose conduct was good will soon attain a good birth, as a priest, a ruler or a merchant. But those whose conduct was evil will attain an evil birth, “the birth of a dog, or a hog, or a Kandala” (Chandogya 5.10.7). A Kandala was a person of the lowest and most despised kind.',
         'Most Hindus don’t look at a sick child and think, “You deserve it.” They bring food and pay the doctor. Many say that helping is their own dharma, and that nobody should judge another person’s karma. Be glad of that, and never suggest that Hindus don’t care.',
-        'But hear what the idea itself says. The monks we quoted earlier put it like this: when something unfair happens to us, “it is not God punishing us. It is the result of our own past actions.” Think of saying that to someone whose child has died.',
-        'Jesus was once asked this very question. His disciples saw a man who had been blind from birth, and they said, “Rabbi, who sinned, this man or his parents, that he was born blind?” He answered, “Neither this man nor his parents sinned” (John 9:2-3). Then he healed him. He said the same when a tower fell and killed eighteen people. They weren’t worse than anyone else (Luke 13:4-5). There is suffering in this world that nobody earned.',
+        'But hear what the idea itself says. A group of Hindu monks in Hawaii, who wrote a booklet to answer common questions, put it like this. When something unfair happens to us, “it is not God punishing us. It is the result of our own past actions.” Think of saying that to someone whose child has died.',
+        'Jesus was once asked this very question. His disciples saw a man who had been blind from birth, and they said, “Rabbi, who sinned, this man or his parents, that he was born blind?” He answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him” (John 9:2-3). That’s a hard saying too, but he showed at once what he meant by it. He healed the man. When a tower fell and killed eighteen people, he said that they weren’t worse sinners than anyone else, and he told everybody to turn to God (Luke 13:4-5). So we can’t look at someone’s pain and work out what they did.',
       ],
       references: ['John 9:1-7', 'Luke 13:1-5', 'Job 42:7'],
     },
     {
       heading: 'Questions that karma leaves open',
-      keyLine: 'Nobody remembers what they are paying for, and pointing to a past life only moves the question of suffering further back.',
+      keyLine: 'Hardly anyone remembers what they are paying for, and pointing to a past life only moves the question of suffering further back.',
       body: [
         'Philosophers in India and in the West have asked careful questions about karma. Here are two of them. The first is about memory. If I’m punished for something, I should know what it was. A judge who sent someone to prison and wouldn’t say why would be a bad judge. But hardly anyone remembers a past life. So how can we learn from it?',
-        'A Hindu may answer that we don’t remember being babies either, and yet those years shaped us. That’s true. But nobody punishes a grown man for what he did in his crib.',
+        'A Hindu may answer that we don’t remember being babies either, and yet those years shaped us. That’s true. But nobody punishes a grown man for what he did in his crib. Or your friend may say that a drunk driver who can’t remember the crash is still guilty. That’s a better answer. But a court can show him what he did, and nobody can show us. Others say that karma isn’t a punishment at all, but a teacher. Then ask what we can learn if nobody ever tells us what the lesson was for.',
         'The second question goes deeper. Why do people suffer at all? Because of what they did in an earlier life. And why did they suffer in that one? Because of the life before it. And so on, back and back. Shankara saw this, and he gave the usual answer: the round of lives has no beginning, so there never was a first one.',
         'That is an honest answer. But notice what it does. It doesn’t tell us why there is suffering. It says that there always has been, and always for a reason that lies one step further back. The Bible says something quite different. The world was made good. Suffering came into it, and it doesn’t belong here. And one day it will be gone.',
       ],
@@ -61,11 +61,11 @@ export const karmaAndRebirth: Topic = {
       keyLine: 'No, the Bible teaches one life, then judgment and resurrection, and the early church said so when people asked.',
       body: [
         'Many Hindus have heard that the first Christians believed in rebirth, and that the church cut it out later. One popular booklet says that Christianity taught it until the twelfth century. It isn’t so, and you can show why without being sharp about it.',
-        'The usual proof is Elijah. Jesus said that John the Baptist “is the Elijah who was to come” (Matthew 11:14). But when people asked John himself, “Are you Elijah?” he said, “I am not” (John 1:21). An angel had explained it before he was born. John would come “in the spirit and power of Elijah” (Luke 1:17). We say the same when we call someone a second Einstein. And Elijah couldn’t have been reborn as John, because he appeared with Moses, as himself, after John was dead (Matthew 17:3).',
+        'The usual proof is Elijah. Jesus said that John the Baptist “is the Elijah who was to come” (Matthew 11:14). But when people asked John himself, “Are you Elijah?” he said, “I am not” (John 1:21). An angel had explained it before he was born. John would come “in the spirit and power of Elijah” (Luke 1:17). We say the same when we call someone a second Einstein. And the Bible says that Elijah never died (2 Kings 2:11), so there was no death for him to be reborn from. After John was dead, he appeared with Moses, as himself (Matthew 17:3).',
         'The other proof is the blind man. The disciples did ask whether he might have sinned before he was born. But Jesus said no.',
-        'Hebrews says it straight out: “man is appointed to die once, and after that to face judgment” (Hebrews 9:27). And about the year 250 Origen, a teacher who is often named as a believer in rebirth, wrote that the idea of souls passing from body to body “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” He did have some strange ideas about souls living before birth, and the church later rejected those. But he rejected this one himself.',
+        'Hebrews says it straight out: “man is appointed to die once, and after that to face judgment” (Hebrews 9:27). And about the year 250 Origen, a teacher who is often named as a believer in rebirth, wrote that the idea of souls passing from body to body “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” He did have some strange ideas about souls living before birth, and the church later rejected those. Jerome says that he once played with the idea of rebirth too, as a guess. But when he wrote about John and Elijah he turned it down flatly.',
       ],
-      references: ['Hebrews 9:27', 'Matthew 11:14', 'Luke 1:17', 'John 1:21', 'Matthew 17:1-3'],
+      references: ['Hebrews 9:27', 'Matthew 11:14', 'Luke 1:17', 'John 1:21', 'Matthew 17:1-13'],
     },
     {
       heading: 'What about people who remember past lives?',
@@ -73,16 +73,16 @@ export const karmaAndRebirth: Topic = {
       body: [
         'Your friend may tell you about children who describe another family, another village and how they died. This isn’t only a rumor. Ian Stevenson, a doctor at the University of Virginia, spent decades on such reports, and his successors there say that they have more than 2,500 cases. Don’t laugh.',
         'But look at what we have. Most of the cases were found outside the United States, many of them in places where people already believe in rebirth and look for its signs. And it’s rare for anyone to have written down what the child said before the facts were looked up, so in most cases we depend on what people remember. Stevenson thought that rebirth was the best explanation of his strongest cases. But he was careful never to call them proof.',
-        'Even if a child knew something that we couldn’t explain, that wouldn’t tell us how the child knew it. There are other possible explanations, and some of them aren’t good ones. The Bible warns us not to trust every spirit.',
-        'So say what is true: “I don’t know what to make of every one of those stories.” Then set beside them something that was seen in the open, by many people, over many weeks. A man who had been killed stood in front of his friends in his own body and ate with them. He didn’t come back as someone else.',
+        'Even if a child knew something that we couldn’t explain, that wouldn’t tell us how the child knew it. Being that person once is only one of the possible explanations.',
+        'So say what is true: “I don’t know what to make of every one of those stories.” Then set beside them something that many people saw, alone and together, over forty days. A man who had been killed stood in front of his friends in his own body and ate with them. He didn’t come back as someone else.',
       ],
-      references: ['1 John 4:1', 'Luke 24:36-43', 'Acts 1:3'],
+      references: ['Luke 24:36-43', 'Acts 1:3', '1 Corinthians 15:3-7'],
     },
     {
       heading: 'A better hope: resurrection',
       keyLine: 'The Bible’s hope isn’t to escape from the body but to be raised, the same person made new, and to live with God.',
       body: [
-        'In the Gita the body is like a worn-out shirt. The soul drops it and puts on another. Many Hindus find this comforting. But think of what it means for love. The mother you lost isn’t your mother now. She is someone else’s child, somewhere, and she doesn’t know you.',
+        'In the Gita the body is like a worn-out shirt. The soul drops it and puts on another. Many Hindus find this comforting. But think of what it means for love. If your mother has been born again, then she is someone else’s child now, and she doesn’t know you. Many Hindus feel that sorrow too. They make offerings for their dead, and some hope that the person has gone to be with God. So ask gently, “What do you hope for her?”',
         'The Bible’s hope is different. Your body isn’t a costume. God made it, and he means to raise it. “What is sown is perishable; it is raised imperishable” (1 Corinthians 15:42). What is planted and what comes up are the same life, as with a seed and its flower. You will still be you, and those you love will still be themselves.',
         'We don’t say this because it’s a nice idea. We say it because it has happened once. Christ has been raised, “the firstfruits of those who have fallen asleep” (1 Corinthians 15:20). The first ripe fruit tells the farmer that the rest is coming.',
         'And look at the end of the two stories. In one the best that can happen, after a great many lives, is not to come back to this world. Those who love Krishna or Vishnu hope to be with him forever, and you can say how close that is to your own hope. But the Bible promises more: not a way out of the world, but the world made new. “There will be no more death or mourning or crying or pain” (Revelation 21:4), and God himself will live here with his people.',
@@ -91,9 +91,9 @@ export const karmaAndRebirth: Topic = {
     },
     {
       heading: 'The debt that was paid',
-      keyLine: 'Karma can only say, “You must pay,” but the gospel says that someone else has paid, so you can be forgiven today.',
+      keyLine: 'As a law, karma can only say, “You must pay,” but the gospel says that someone else has paid, so you can be forgiven today.',
       body: [
-        'Here is where to go in the end. Karma has no mercy in it. It doesn’t hate you, but it can’t forgive you either, any more than gravity can. Someone who has done something terrible, and knows it, can only be told, “You will pay for it, in this life or in another.”',
+        'Here is where to go in the end. As a bare law, karma can’t forgive you, any more than gravity can. Many Hindus feel this, and they turn to God for mercy. Krishna says, “I will liberate thee from all sins” (Gita 18.66). So never tell your friend that Hindus know nothing of mercy. Ask how it works. If every deed must bear its fruit, what happens to mine when I’m forgiven? Who carries it?',
         'The Bible takes the debt just as seriously. It never says that sin doesn’t matter. But it says that God has “canceled the debt ascribed to us,” and “He took it away, nailing it to the cross” (Colossians 2:14). Somebody did reap what we had sown. It was Jesus.',
         'Think of the criminal who was dying beside him. He said that he was getting what his actions deserved, and that was karma, plain and simple. He had no time left to work anything off. He could only say, “Jesus, remember me.” And Jesus said to him, “today you will be with Me in Paradise” (Luke 23:41-43). He didn’t say after a thousand lives. He said today.',
         'So when you talk about karma, don’t stop at the problems. Ask, “Is there anything that you wish could be forgiven, and not only paid for?” Nearly everybody has an answer to that, though it may take them a while to say it.',
@@ -106,13 +106,13 @@ export const karmaAndRebirth: Topic = {
       id: 'hnk-1',
       objection: 'One child is born rich and healthy, and another is born blind. If there’s no karma, then your God is just unfair.',
       response:
-        'That’s a real question, and I feel it too. I don’t have a neat answer that explains each child. But I’m not sure that karma makes it better. It tells the blind child, “You did something to deserve this, and nobody can tell you what.” When Jesus’ friends asked him about a man who was born blind, they said, “who sinned, this man or his parents, that he was born blind?” Jesus said, “Neither” (John 9:2-3), and then he healed him. I believe that the world is broken, and that God hates what is wrong with it more than we do. He came into it and suffered himself. Which of those would you rather say to that child?',
+        'That’s a real question, and I feel it too. I don’t have a neat answer that explains each child. But I’m not sure that karma makes it better. It tells the blind child, “You did something to deserve this, and nobody can tell you what.” When Jesus’ friends asked him about a man who was born blind, they said, “who sinned, this man or his parents, that he was born blind?” Jesus said, “Neither,” and that God’s work would be seen in him (John 9:2-3). Then he healed him. I believe that the world is broken, and that God hates what is wrong with it more than we do. He came into it and suffered himself. Which of those would you rather say to that child?',
       keyPoints: ['Admit that you can’t explain each case.', 'Karma has to say that the child deserved it.', 'Jesus said, “Neither,” and then he healed the man.'],
       references: ['John 9:1-7', 'Romans 8:20-22', 'Luke 13:1-5'],
       followUps: [
         {
           reply: 'We don’t say it to hurt anyone. We say that God is just, and that the child’s next life can be better.',
-          answer: 'I know that you don’t mean it cruelly, and I’ve seen how kind Hindus are to people who suffer. But I’d like to understand how it’s just. If I punished my son and he asked me what he had done, and I said, “You’ve forgotten, but it was bad,” that wouldn’t be justice. He couldn’t say sorry, and he couldn’t learn from it. For a punishment to be fair, the person has to know what it’s for. Has anybody ever told you what you did in your last life?',
+          answer: 'I know that you don’t mean it cruelly, and I’ve seen how kind Hindus are to people who suffer. But I’d like to understand how it’s just. If I punished my son and he asked me what he had done, and I said, “You’ve forgotten, but it was bad,” that wouldn’t be justice. He couldn’t say sorry, and he couldn’t learn from it. For a punishment to be fair, somebody has to be able to tell me what it’s for. Has anybody ever told you what you did in your last life?',
           followUps: [
             {
               reply: 'No. But we don’t remember being babies either, and what happened to us then still shapes us.',
@@ -146,17 +146,17 @@ export const karmaAndRebirth: Topic = {
       id: 'hnk-3',
       objection: 'Jesus himself taught reincarnation. He said that John the Baptist was Elijah. The church took it out of the Bible later.',
       response:
-        'I’ve heard that too, and I looked into it. Jesus did say that John was “the Elijah who was to come” (Matthew 11:14). But when people asked John, “Are you Elijah?” he told them, “I am not” (John 1:21). The angel who announced his birth explained what was meant. He would come “in the spirit and power of Elijah” (Luke 1:17). It’s like calling a girl who’s good at science “another Marie Curie.” And later, when John was already dead, three of the disciples saw Elijah standing with Moses. He was still Elijah. So I don’t think that Jesus meant rebirth. Did you hear of any other verse?',
+        'I’ve heard that too, and I looked into it. Jesus did say that John was “the Elijah who was to come” (Matthew 11:14). But when people asked John, “Are you Elijah?” he told them, “I am not” (John 1:21). The angel who announced his birth explained what was meant. He would come “in the spirit and power of Elijah” (Luke 1:17). It’s like calling a girl who’s good at science “another Marie Curie.” The Bible says that Elijah never died, so he had no death to be reborn from. And later, when John was already dead, three of the disciples saw Elijah standing with Moses. He was still Elijah. So I don’t think that Jesus meant rebirth. Did you hear of any other verse?',
       keyPoints: ['John himself said that he wasn’t Elijah.', 'He came “in the spirit and power of Elijah.”', 'Elijah later appeared as himself, not as John.'],
-      references: ['Matthew 11:14', 'John 1:21', 'Luke 1:17', 'Matthew 17:1-3'],
+      references: ['Matthew 11:14', 'John 1:21', 'Luke 1:17', 'Matthew 17:1-13', '2 Kings 2:11'],
       followUps: [
         {
           reply: 'The church fathers believed in it. Origen did. Then a council in the sixth century banned it and burned the books.',
-          answer: 'People often mention Origen, so it’s worth seeing what he wrote. He took up this very question, whether John was Elijah come back in another body. He said that the idea “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” He did think that souls might have existed before they were born, and that’s what was condemned in the sixth century. But that’s another question. And we have copies of the Gospels that are older than that council, and nothing about rebirth is missing from them.',
+          answer: 'People often mention Origen, so it’s worth seeing what he wrote. He took up this very question, whether John was Elijah come back in another body. He said that the idea “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” One church father, Jerome, says that Origen had once played with the idea as a guess. But here he turned it down. He did think that souls might have existed before they were born, and that’s what was condemned in the sixth century. But that’s another question. And we have copies of the Gospels that are older than that council, and nothing about rebirth is missing from them.',
           followUps: [
             {
               reply: 'Then why did the disciples ask whether the blind man had sinned before he was born?',
-              answer: 'It’s a good point, and it shows that people wondered about such things. Some Jewish teachers thought that a child could sin in the womb. But see what Jesus does with the question. He could have said, “Yes, he sinned in an earlier life.” It would have been the perfect time to teach karma, if that’s what he believed. Instead he said that neither the man nor his parents had sinned. Then he made mud, put it on the man’s eyes and gave him his sight. What does that tell you about him?',
+              answer: 'It’s a good point, and it shows that people wondered about such things. But see what Jesus does with the question. He could have said, “Yes, he sinned in an earlier life.” It would have been the perfect time to teach karma, if that’s what he believed. Instead he said that neither the man nor his parents had sinned. Then he made mud, put it on the man’s eyes and gave him his sight. What does that tell you about him?',
             },
           ],
         },
@@ -168,11 +168,11 @@ export const karmaAndRebirth: Topic = {
       response:
         'I’ve read a little about it, and I don’t want to brush it aside. A doctor named Ian Stevenson at the University of Virginia collected such cases for many years, and his team says that they have more than 2,500. Some of them are very strange, and I can’t explain every one. But I know that many of them come from places where people expect it, and that it’s rare for the child’s words to have been written down before the facts were checked. Stevenson himself leaned toward rebirth for his strongest cases, but he wouldn’t call any of it proof. So I hold them with an open hand. Have you known someone who had a memory like that?',
       keyPoints: ['Don’t laugh, and admit what you can’t explain.', 'Few of the children’s words were written down before the facts were checked.', 'Stevenson leaned toward rebirth, but he wouldn’t call it proof.'],
-      references: ['1 John 4:1', 'Deuteronomy 18:10-12', 'Hebrews 9:27'],
+      references: ['Hebrews 9:27', '1 Corinthians 15:3-7', 'Acts 1:3'],
       followUps: [
         {
           reply: 'Even if most are mistakes, one true case would be enough. You are just protecting your religion.',
-          answer: 'That’s a fair thing to be suspicious of, and I try to watch for it. You’re right that one certain case would matter. But suppose that a child did know something she couldn’t have learned. All that we’d know is that she knew it. We wouldn’t know how. She might have heard it somewhere. Or something might have told her. The Bible does say that there are spirits that deceive people, and Hindus believe in spirits too. Being that person once is only one of the answers. How would we find out which one is right?',
+          answer: 'That’s a fair thing to be suspicious of, and I try to watch for it. You’re right that one certain case would matter. But suppose that a child did know something she couldn’t have learned. All that we’d know is that she knew it. We wouldn’t know how. She might have heard it somewhere, or people might have filled in the gaps afterward. Or there may be something here that neither of us understands. Being that person once is only one of the answers. How would we find out which one is right?',
           followUps: [
             {
               reply: 'And how do you know that the people who saw Jesus weren’t deceived in the same way?',
@@ -192,7 +192,7 @@ export const karmaAndRebirth: Topic = {
       followUps: [
         {
           reply: 'But one person can’t carry another person’s karma. Each of us has to eat the fruit of our own actions.',
-          answer: 'By the law of karma, that’s right. It’s the very thing that I couldn’t get past. If it’s only a law, then nobody can step in, just as nobody can fall for me when I trip. But if God is a person, and he’s the one that I’ve wronged, then he can do what a law can’t. He can choose to take it on himself. Isaiah said it hundreds of years before Jesus: “the LORD has laid upon Him the iniquity of us all” (Isaiah 53:6). Your own poets came near to this. Tukaram begged God to take him as he was and to carry his load for him.',
+          answer: 'By the law of karma, that’s right. I know that many Hindus pray for mercy all the same, and I’m glad. But the law itself is the very thing that I couldn’t get past. If it’s only a law, then nobody can step in, just as nobody can fall for me when I trip. But if God is a person, and he’s the one that I’ve wronged, then he can do what a law can’t. He can choose to take it on himself. Isaiah said it hundreds of years before Jesus: “the LORD has laid upon Him the iniquity of us all” (Isaiah 53:6). Your own poets came near to this. Tukaram begged God to take him as he was and to carry his load for him.',
           followUps: [
             {
               reply: 'If someone else has paid, then people will go on doing evil. Why would they stop?',
@@ -206,13 +206,13 @@ export const karmaAndRebirth: Topic = {
       id: 'hnk-6',
       objection: 'You say that karma is unfair. But you believe that every baby is guilty because Adam ate a fruit. How is that any better?',
       response:
-        'You’ve put your finger on something hard, and I won’t pretend that it’s simple. Christians believe that something went wrong at the very beginning, and that all of us are born into it, the way a child is born into a family that’s in trouble. We don’t all explain it in the same way. But two things make it different for me. First, nobody has to teach me to be selfish. I join in with it myself, every day. Second, it doesn’t end there. The Bible says that just as the trouble came to all of us through one man, the rescue has come through one man too. Does karma ever let someone else rescue you?',
+        'You’ve put your finger on something hard, and I won’t pretend that it’s simple. Christians believe that something went wrong at the very beginning, and that all of us are born into it, the way a child is born into a family that’s in trouble. We don’t all explain it in the same way. But two things make it different for me. First, nobody has to teach me to be selfish. I join in with it myself, every day. Second, it doesn’t end there. The Bible says that just as the trouble came to all of us through one man, the rescue has come through one man too. Do you believe that anyone can rescue you from your karma?',
       keyPoints: ['Admit that this is a hard teaching and that Christians explain it in different ways.', 'We join in with it ourselves.', 'One man brought the trouble, and one man brings the rescue.'],
       references: ['Romans 5:12, 18-19', '1 Corinthians 15:21-22', 'Ezekiel 18:20'],
       followUps: [
         {
           reply: 'But I didn’t choose Adam. Why should I suffer for what somebody else did?',
-          answer: 'I’ve asked that as well. It does seem that people are more tied together than we like to think. If a father drinks, his children suffer, and they did nothing wrong. We see it every day. Karma says that this can’t really happen, and that the children must have earned it somehow. The Bible says that it does happen, and that it’s terrible, and that God means to put it right. It also says that God won’t condemn me for someone else’s sin: “A son will not bear the iniquity of his father” (Ezekiel 18:20). I have enough of my own to answer for.',
+          answer: 'I’ve asked that as well. It does seem that people are more tied together than we like to think. If a father drinks, his children suffer, and they did nothing wrong. We see it every day. If karma always pays each person for their own deeds, then the children must have earned it somehow. The Bible says that it does happen, and that it’s terrible, and that God means to put it right. Christians don’t all agree about how Adam’s sin reaches us. But God says through Ezekiel, “A son will not bear the iniquity of his father” (Ezekiel 18:20). And I have enough of my own to answer for.',
           followUps: [
             {
               reply: 'Then we are both saying that we suffer because of the past. I still prefer mine. At least it’s my own past.',
@@ -286,9 +286,9 @@ export const karmaAndRebirth: Topic = {
     },
     {
       id: 'hnk-q6',
-      question: 'What do Hindus usually believe about heaven and hell?',
+      question: 'What do many Hindus believe about heaven and hell?',
       options: [
-        'They are real, but nobody stays there forever',
+        'People may go there, but nobody stays forever',
         'They are only stories to frighten children',
         'They are places here on earth, far to the north',
         'They are forever, and there is no way out',
@@ -366,7 +366,7 @@ export const karmaAndRebirth: Topic = {
         'The man had, in an earlier life',
       ],
       answer: 1,
-      explanation: 'Then he healed him (John 9:3-7).',
+      explanation: 'He said that God’s work would be seen in him, and then he healed him (John 9:3-7).',
     },
     {
       id: 'hnk-q13',
@@ -378,7 +378,7 @@ export const karmaAndRebirth: Topic = {
         'They had been warned by a prophet',
       ],
       answer: 2,
-      explanation: 'There is suffering in this world that nobody earned (Luke 13:4-5).',
+      explanation: 'We can’t look at someone’s pain and work out what they did (Luke 13:4-5).',
     },
     {
       id: 'hnk-q14',
@@ -510,7 +510,7 @@ export const karmaAndRebirth: Topic = {
         'That Jesus was born in Bethlehem of Judea',
       ],
       answer: 1,
-      explanation: 'That’s a different question from rebirth, which Origen had rejected himself.',
+      explanation: 'That’s a different question from rebirth, which Origen turned down when he wrote about John and Elijah.',
     },
     {
       id: 'hnk-q25',
@@ -538,15 +538,15 @@ export const karmaAndRebirth: Topic = {
     },
     {
       id: 'hnk-q27',
-      question: 'What did Stevenson himself say about his cases?',
+      question: 'A Hindu says, “A drunk driver who can’t remember the crash is still guilty.” What is a fair reply?',
       options: [
-        'They proved that rebirth is true, beyond any doubt at all',
-        'They showed that Christians had been right',
-        'Rebirth explained the best ones, but they weren’t proof',
-        'They were all mistakes, and he was sorry',
+        'Nobody should ever be punished for something he has done',
+        'It only shows that people should never learn how to drive',
+        'A court can show him what he did, but nobody can show us',
+        'He isn’t guilty, because he really can’t remember the crash',
       ],
       answer: 2,
-      explanation: 'You can say honestly that you don’t know what to make of every story.',
+      explanation: 'It’s a better answer than most, so say so. Then ask who could tell us what we did.',
     },
     {
       id: 'hnk-q28',
@@ -586,7 +586,7 @@ export const karmaAndRebirth: Topic = {
     },
     {
       id: 'hnk-q31',
-      question: 'What may rebirth mean for someone you have lost?',
+      question: 'If someone you have lost has been born again, what does that mean?',
       options: [
         'They are waiting for you, just as they were',
         'They will be raised with the body they had',
@@ -594,7 +594,7 @@ export const karmaAndRebirth: Topic = {
         'They are someone else now, and don’t know you',
       ],
       answer: 3,
-      explanation: 'The Bible’s hope is that those you love will still be themselves.',
+      explanation: 'Many Hindus feel that sorrow, and some hope that the person is with God. So ask gently.',
     },
     {
       id: 'hnk-q32',
@@ -603,14 +603,14 @@ export const karmaAndRebirth: Topic = {
         'Both of them end when nobody is left to be reborn',
         'Both of them end with another birth on this same earth',
         'One ends with a new king, and the other with a new temple',
-        'One leaves life behind, and the other has it in full',
+        'One leaves this world for good, and in the other it’s made new',
       ],
       answer: 3,
-      explanation: 'God himself will live with his people, and death will be gone (Revelation 21:3-4).',
+      explanation: 'Many hope to be with Krishna or Vishnu forever. The Bible says that God will live here with us (Revelation 21:3-4).',
     },
     {
       id: 'hnk-q33',
-      question: 'Why can’t karma forgive?',
+      question: 'Why can’t karma, as a law, forgive?',
       options: [
         'It’s a priest, and priests may not forgive sins',
         'It’s a god, and this god is always angry',
@@ -618,7 +618,7 @@ export const karmaAndRebirth: Topic = {
         'It’s a law, and a law can’t choose to be kind',
       ],
       answer: 3,
-      explanation: 'It doesn’t hate you, but it can’t forgive you, any more than gravity can.',
+      explanation: 'Many Hindus look to God for mercy. The question to ask is who pays.',
     },
     {
       id: 'hnk-q34',
@@ -718,7 +718,7 @@ export const karmaAndRebirth: Topic = {
     },
   ],
   furtherReading: [
-    'Hindu American Foundation, 5 Things to Know About Karma and Reincarnation, on hinduamerican.org',
+    'Hindu American Foundation, Short Answers to Real Questions About Hinduism, and 5 Things to Know About Karma and Reincarnation, on hinduamerican.org',
     'The Upanishads, translated by F. Max Müller (Sacred Books of the East, volumes 1 and 15), Chandogya 5.10.7 and Brihadaranyaka 4.4.5',
     'The Vedanta-Sutras with the Commentary of Sankaracharya, translated by George Thibaut, on 2.1.34-36',
     'Whitley R. P. Kaufman, Karma, Rebirth, and the Problem of Evil, Philosophy East and West 55 (2005)',

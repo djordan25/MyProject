@@ -11,7 +11,7 @@ export const allPathsOneGod: Topic = {
       keyLine: 'Many Hindus believe that every sincere path leads to God, and they mean it as a gift to you, so receive it kindly.',
       body: [
         'Tell a Hindu friend that you follow Jesus and you may hear, “Wonderful! All paths lead to God.” They aren’t brushing you off. They’re making room for you.',
-        'The words behind it are old. A verse of the Rig Veda names several gods and says that the wise “call one by many names” (1.164.46). People often quote it as, “Truth is one, the wise call it by many names.” In Chicago in 1893 Vivekananda recited a hymn that he had known since he was a boy. Different streams, it says, rise in different places and all mingle in the sea. So, O Lord, the different paths that people take, crooked or straight, “all lead to Thee.” He told the crowd, “we accept all religions as true.” That speech made him famous.',
+        'The words behind it are old. A verse of the Rig Veda names several gods and says that the wise “call one by many names” (1.164.46). People often quote it as, “Truth is one, the wise call it by many names.” In Chicago in 1893 Vivekananda recited a hymn that he had known since he was a boy. Different streams, it says, rise in different places and all mingle in the sea. So, O Lord, the different paths that people take, crooked or straight, “all lead to Thee.” He told the crowd, “we accept all religions as true.” His own teacher, Ramakrishna, said that he had practiced the Hindu, Muslim and Christian ways, and had found “the same God” in each.',
         'There is something fine in this. India gave shelter to Jews and Zoroastrians who had fled from other lands. A Hindu grandmother may light a candle in a church and leave flowers at a Muslim shrine. She isn’t confused. She is being respectful.',
         'So thank your friend before you disagree. Christians have too often done the opposite, and have treated people of other faiths as enemies. Jesus told us to love our neighbors, and his best-known story about it has a hero from the wrong religion (Luke 10:30-37).',
       ],
@@ -22,8 +22,8 @@ export const allPathsOneGod: Topic = {
       keyLine: 'The famous story only works because the one who tells it can see the whole elephant, and that is a very large claim.',
       body: [
         'You will hear this story sooner or later. Some blind men touch an elephant. The one who holds the leg says, “It’s like a pillar.” The one who holds the tail says, “It’s like a broom.” They quarrel, and each is partly right. So it is, people say, with the religions. Each has touched one part of God.',
-        'The story is Indian and very old. The Buddhists tell it in their scriptures. The Buddha used it to describe teachers who fought over questions that they couldn’t answer.',
-        'It’s a good story, and it has something to teach us. We’re proud, and we do quarrel over the little that we know. But look at who is telling it. The king isn’t blind. He sees the men, and he sees the whole elephant. That’s how he knows that they are all partly wrong. So the person who says, “Every religion has only a part of the truth,” is standing where the king stands. How did they come to see what everyone else has missed?',
+        'The story is Indian and very old. The Buddhists tell it in their scriptures. In their version a king has the blind men brought in, and he watches while they quarrel. The Buddha said that teachers who fight over their opinions are blind like that. He didn’t think that he was blind himself.',
+        'It’s a good story, and it has something to teach us. We’re proud, and we do quarrel over the little that we know. But look at who is telling it. The king isn’t blind. He sees the men, and he sees the whole elephant. That’s how he knows that they are all partly wrong. So the person who says, “Every religion has only a part of the truth,” is standing where the king stands. How did they come to see what everyone else has missed? A Hindu may answer that Ramakrishna had tried the paths and seen for himself. Take that seriously. But it’s his claim about what he saw, and we have to weigh it like any other.',
         'There’s one more thing to ask. What if the elephant could speak? Suppose that it said, “I’m an elephant, and here I am.” Then it wouldn’t be humble to go on guessing. Christians believe that this is what happened. We were all blind, and God spoke.',
       ],
       references: ['John 1:18', 'John 9:39', 'Hebrews 1:1-2'],
@@ -33,9 +33,10 @@ export const allPathsOneGod: Topic = {
       keyLine: 'The great religions agree about much that is good, but about God, our trouble and the cure they say things that can’t all be true.',
       body: [
         'From far away the religions look alike. All of them tell us to be honest, to be kind and to care for the poor. That isn’t surprising. The Bible says that God’s law is written on every human heart (Romans 2:15).',
-        'Come closer, and they part ways. Ask, “Who is God?” A Muslim says that he is one and could never have a Son. A Christian says that he has always had a Son. A Buddhist teacher may say that there is no Creator at all. A follower of Shankara says that you are God already.',
+        'Come closer, and they part ways. Ask, “Who is God?” A Muslim says that he is one and could never have a Son. A Christian says that he has always had a Son. A Buddhist teacher may say that there is no Creator at all. A follower of Shankara says that your deepest self is already one with God.',
         'Ask, “What’s wrong with us?” One says that we’re ignorant, another that we want too much, and another that we have rebelled against someone who loves us. Ask, “What’s the cure?” Wake up, or let go, or obey, or be forgiven. Those are different medicines for different illnesses. A doctor who told you that all medicines were the same wouldn’t be kind.',
         'And they can’t agree about Jesus. The Quran says that he didn’t die on a cross. The New Testament says that he did, and that everything depends on it. Either he died or he didn’t. If we say that both are true, we haven’t shown respect to either. We’ve stopped listening to them.',
+        'Many thoughtful Hindus know this. A group of Hindu monks in Hawaii, who wrote a booklet to answer common questions, say, “In reality, all religions are not the same.” They would rather say that all religions are good. And since they believe in many lives, they think that people on every path have time to arrive.',
       ],
       references: ['Romans 2:14-15', '1 Corinthians 15:3-4, 14', 'Isaiah 45:21-22'],
     },
@@ -43,9 +44,9 @@ export const allPathsOneGod: Topic = {
       heading: 'Does the Gita say that all paths are equal?',
       keyLine: 'Krishna says that he meets people in whatever way they come, but he also says that worshipers of other gods do it by the wrong method.',
       body: [
-        'People often quote one verse of the Gita for this idea: “In whatever way men worship Me, in the same way do I fulfil their desires” (4.11). It’s a warm verse, and some Hindu teachers do take it to mean that every road is a good one.',
-        'But read on a little. Krishna says that some people, “of little understanding,” worship other gods, and the fruit they get is limited. “The worshippers of Devas go to the Devas; My devotees too come to Me” (7.23). Later he says that people who worship other gods are really worshiping him, “but by the wrong method” (9.23). The Hindu monk who made this translation explains the last phrase. They do it “ignorantly, not in the way by which they can get Moksha.”',
-        'And the most loved verse of all doesn’t say, “Take any path.” It says, “take refuge in Me alone” (18.66).',
+        'People often quote one verse of the Gita for this idea: “In whatever way men worship Me, in the same way do I fulfil their desires.” It goes on to say that it is his path that people tread, “in all ways” (4.11). It’s a warm verse. The Hindu monk who made this translation says, “All paths are His,” and many Hindus agree with him.',
+        'But read on a little. Krishna says that some people, “of little understanding,” worship other gods, and the fruit they get is limited. “The worshippers of Devas go to the Devas; My devotees too come to Me” (7.23). Later he says that people who worship other gods are really worshiping him, “but by the wrong method” (9.23). The same monk explains the last phrase. They do it “ignorantly, not in the way by which they can get Moksha.”',
+        'And near the end comes a verse that many Hindus love best: “take refuge in Me alone; I will liberate thee from all sins; grieve not” (18.66). They don’t all read it in the same way. Followers of Krishna say that “Me” is Krishna and nobody else. The monk says that it’s “the Self of all.” But neither of them reads it as, “Take any path you like.”',
         'So the Gita is generous, but it isn’t saying that it makes no difference. It says that there is one Lord, that he is kind to people who are mistaken about him, and that it’s far better to know him as he is. A Christian can understand that very well. We only differ about who the Lord is. You could put it to your friend like this: “Krishna and Jesus both say, ‘Come to me.’ So we have to ask who can truly say it.”',
       ],
       references: ['John 14:6', 'Matthew 11:27-28'],
@@ -56,7 +57,7 @@ export const allPathsOneGod: Topic = {
       body: [
         '“All religions are true” sounds as if it left nobody out. But think it through. Many religions say that they aren’t all true. Jews, Christians and Muslims have said so from the start. Many Buddhists would say so too, and so did Madhva. So the person who says that all paths are equal has to tell all of these people that they’ve misunderstood their own faith.',
         'The Hindu American Foundation says that it is “not only harmful, but inherently flawed to insist that one’s own path towards God is the only true and meaningful path.” I understand why they say it. But notice that they’re saying someone is wrong. They’re saying that I am. That’s all right. They believe it, and they should say so. It only shows that they draw a line, just as I do.',
-        'The monks whose booklet we’ve quoted are honest about it. They say that all faiths do good, and then that they hold their own to be “the fullest expression of religion.”',
+        'The monks who wrote the booklet are honest about it. They say that all faiths do good, and then that they hold their own to be “the fullest expression of religion.”',
         'So nobody is being more open-minded than anybody else. We all think that some things about God are true and others aren’t. That isn’t hatred. It’s what it means to believe something. The real questions are which of them is true, and whether we can say so with love.',
       ],
       argument: [
@@ -75,7 +76,7 @@ export const allPathsOneGod: Topic = {
         'This is where many Christians go quiet. Jesus said, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). It sounds hard. So remember who said it. We didn’t make it up in order to feel important. He said it on the night before he died, to friends who were frightened, and he said it to comfort them.',
         'It would be arrogant if we thought that we were better, wiser or more loved than Hindus. We aren’t. A Christian is someone who has admitted that they couldn’t save themselves. If a beggar tells another beggar where there’s bread, nobody calls him proud.',
         'Think also about why there is one way. If Jesus were only a teacher, it would be silly to say that nobody else will do, because there are many good teachers. But if our trouble is that we have sinned against God and have to be forgiven, then somebody had to bear that. “There is one mediator between God and men, the man Christ Jesus, who gave Himself as a ransom for all” (1 Timothy 2:5-6). There is one way because only one person did that.',
-        'And look at the last two words: “for all.” It’s the narrowest claim in the world, because it’s about one man. It’s also the widest, because he opened the door to everyone. No caste is shut out, and no nation. Nobody has to climb first.',
+        'And look at the last two words: “for all.” It’s the narrowest claim in the world, because it’s about one man. It’s also the widest, because he opened the door to everyone. No caste is shut out, and no nation, though Christians haven’t always lived like it. Nobody has to climb first.',
       ],
       references: ['John 14:1-6', 'Acts 4:12', '1 Timothy 2:5-6'],
     },
@@ -96,13 +97,13 @@ export const allPathsOneGod: Topic = {
       id: 'hnp-1',
       objection: 'Truth is one, and the wise call it by many names. You say Jesus, I say Krishna. It’s the same God.',
       response:
-        'I love how you make room for me, and I don’t take it lightly. And I agree that truth is one. That’s just why I have to ask. If it’s the same God, then it ought to be the same story, and I don’t think it is. Krishna tells Arjuna that he comes again in every age. Jesus says that he has come once, to give his life, and that it’s finished. Krishna says that he comes to protect the good and to destroy the wicked. Jesus said that he came to save the wicked. Those aren’t two names for one thing. If I called you by your sister’s name and told people what she had done, you’d tell me that I had mixed you up. Couldn’t we be doing that with God?',
+        'I love how you make room for me, and I don’t take it lightly. And I agree that truth is one. That’s just why I have to ask. If it’s the same God, then it ought to be the same story, and I don’t think it is. Krishna tells Arjuna that he comes again in every age. The New Testament says that Jesus came “once for all,” to give his life. Krishna says that he comes to protect the good and to destroy the wicked, and I know that many Hindus call even that a mercy. Jesus let the wicked kill him, so that he could save them. Those aren’t two names for one thing. If I called you by your sister’s name and told people what she had done, you’d tell me that I had mixed you up. Couldn’t we be doing that with God?',
       keyPoints: ['Thank them for making room.', 'If truth is one, then opposite stories can’t both be true.', 'Different names are fine. Different stories are the trouble.'],
       references: ['John 14:6', 'Hebrews 9:26-28', '1 Timothy 1:15'],
       followUps: [
         {
           reply: 'You are looking at the outside. Go deep enough into any religion and you’ll find the same thing at the center.',
-          answer: 'I’ve heard that, and I wanted to see if it was so. But the deeper I go, the more different they look. At the center of Shankara’s teaching is the thought that I am God and need nothing. At the center of the gospel is a cross, because I’m not God and I need to be forgiven. The Buddha wouldn’t agree with either of them. I think that people are most alike on the outside. We all want peace, and we love our children. It’s at the center that we have to choose. What would you say is at the very center of yours?',
+          answer: 'I’ve heard that, and I wanted to see if it was so. But the deeper I go, the more different they look. At the center of Shankara’s teaching is the thought that my true self is God and needs nothing. At the center of the gospel is a cross, because I’m not God and I need to be forgiven. The Buddha wouldn’t agree with either of them. I think that people are most alike on the outside. We all want peace, and we love our children. It’s at the center that we have to choose. What would you say is at the very center of yours?',
           followUps: [
             {
               reply: 'Love is at the center. That’s true of every religion.',
@@ -116,7 +117,7 @@ export const allPathsOneGod: Topic = {
       id: 'hnp-2',
       objection: 'It’s arrogant to say that your way is the only way. Who are you to tell a billion people that they’re wrong?',
       response:
-        'Nobody at all. If this were about me, you’d be right, and some Christians do say it in an ugly way. I’m sorry if you’ve met that. But I didn’t think of it. Jesus said it about himself, and I have to decide whether I believe him. And I wonder if we aren’t in the same boat. When you tell me that all ways lead to God, you’re telling me and a billion Muslims and a great many Jews that we’re wrong about our own faith. I don’t think that you’re arrogant for saying it. You believe it’s true. That’s how it is with me. So instead of asking who’s proud, could we ask what’s true?',
+        'Nobody at all. If this were about me, you’d be right, and some Christians do say it in an ugly way. I’m sorry if you’ve met that. But I didn’t think of it. Jesus said it about himself, and I have to decide whether I believe him. And I wonder if we aren’t in the same boat. When you tell me that all ways lead to God, you’re telling me and nearly two billion Muslims that we’re wrong about our own faith. I don’t think that you’re arrogant for saying it. You believe it’s true. That’s how it is with me. So instead of asking who’s proud, could we ask what’s true?',
       keyPoints: ['Admit that some Christians say it proudly.', 'Jesus said it about himself, and we didn’t invent it.', '“All ways are true” also tells a great many people that they’re wrong.'],
       references: ['John 14:6', '1 Corinthians 4:7', 'Ephesians 2:8-9'],
       followUps: [
@@ -136,13 +137,13 @@ export const allPathsOneGod: Topic = {
       id: 'hnp-3',
       objection: 'All rivers run to the sea. All paths go up the same mountain. In the end we’ll all meet at the top.',
       response:
-        'It’s a beautiful picture, and I hope that you and I do end up in the same place. But I’ve wondered about it. Not every river reaches the sea. Some of them dry up in the desert. And how would anyone know that all the paths go up the same mountain unless they had seen it from above? When I listen to the religions, I don’t hear them say that they are going to the same place. One wants to be set free from being anyone at all. One wants a garden. I want to live with God, face to face. Those sound like different mountains to me. And I believe that God didn’t wait at the top. He came down. Would that change the picture?',
+        'It’s a beautiful picture, and I hope that you and I do end up in the same place. But I’ve wondered about it. Not every river reaches the sea. Some of them dry up in the desert. And how would anyone know that all the paths go up the same mountain unless they had seen it from above? When I listen to the religions, I don’t hear them say that they are going to the same place. One wants to wake up and find that there never was a separate “me.” One wants to stop craving, and be still. I want to live with God, face to face, and still be myself. Those sound like different mountains to me. And I believe that God didn’t wait at the top. He came down. Would that change the picture?',
       keyPoints: ['Enjoy the picture, and then question it gently.', 'Someone would have to see the whole mountain to know.', 'The religions describe different goals, and in the gospel God comes down.'],
       references: ['John 6:38-40', 'John 3:13', 'Luke 15:20'],
       followUps: [
         {
           reply: 'We also say that God comes down. That is what an avatar is.',
-          answer: 'Yes, and I’m glad of it, because it means that we agree about something big. Neither of us thinks that God just sits up there and waits. So then it matters what he came to do. As I read it, Krishna came down to set the world right and to show people the path. Then they have to walk it. Jesus came down to the bottom, where I was lying. He didn’t point up the hill. He picked me up. If I’d only been lost, a guide would have been enough. Do you think that we’re lost, or that we’re hurt worse than that?',
+          answer: 'Yes, and I’m glad of it, because it means that we agree about something big. Neither of us thinks that God just sits up there and waits. So then it matters what he came to do. I know that Krishna promises to rescue the people who fix their minds on him. So we both hope for a God who saves. What I’d ask is whom he comes for, and what it costs him. Jesus came down to the bottom, where I was lying, before I’d ever thought of him. He didn’t point up the hill. He picked me up, and it cost him his life. If I’d only been lost, a guide would have been enough. Do you think that we’re lost, or that we’re hurt worse than that?',
           followUps: [
             {
               reply: 'We’re only asleep. When we wake up, we’ll see that we were at the top all along.',
@@ -186,7 +187,7 @@ export const allPathsOneGod: Topic = {
           followUps: [
             {
               reply: 'If there’s a chance that she is lost, I’d rather be with her than in heaven without her.',
-              answer: 'That shows how much you love her, and I wouldn’t want you to love her any less. I don’t think that it would help her, though, if you turned away from God because of her. If she could speak to you now, knowing what she knows, I think she’d want you to have every good thing that God has. Jesus told a story about a man who had died and wanted one thing only: that someone would go and warn his brothers. You don’t have to settle her story today. That’s in God’s hands. But he’s asking about yours. What would you say to him?',
+              answer: 'That shows how much you love her, and I wouldn’t want you to love her any less. You don’t have to stop loving her to listen to Jesus. I can’t tell you how her story ends, and I won’t guess. It’s in God’s hands, and I trust those hands. They have the marks of nails in them. But he’s asking about your story now, and not hers. What would you say to him?',
             },
           ],
         },
@@ -202,11 +203,11 @@ export const allPathsOneGod: Topic = {
       followUps: [
         {
           reply: 'But we never had crusades or an Inquisition. We never forced our religion on anyone.',
-          answer: 'I’m thankful for the many places where Hindus have lived in peace with others. It’s a real gift to the world. I don’t think, though, that any of our histories is quite clean. There have been riots, and mobs in India have burned churches and mosques, and I know that most Hindus were horrified by it. You’d tell me that those people weren’t acting as Hindus should. I’d say the same about the Inquisition. So perhaps we both know that people can do terrible things under any banner. It doesn’t tell us which banner is true. How would you find that out?',
+          answer: 'I’m thankful for the many places where Hindus have lived in peace with others. It’s a real gift to the world. I don’t think, though, that any of our histories is quite clean. There have been riots, and mobs in India have attacked churches and mosques. I know that many Hindus were ashamed of it. You’d tell me that those people weren’t acting as Hindus should. I’d say the same about the Inquisition, and one of those was in India, at Goa. So perhaps we both know that people can do terrible things under any banner. It doesn’t tell us which banner is true. How would you find that out?',
           followUps: [
             {
               reply: 'I wouldn’t try. If people stopped trying to find out who’s right, there’d be nothing to fight about.',
-              answer: 'I’d love to live in a world without the fighting. But I don’t think that not asking would get us there. If nobody can say what’s true, then nobody can say that burning a church is really wrong, either. You and I both think that it is. Peace needs something solid under it. For me it’s that every person is made in God’s image, and that God loved us while we were his enemies. That’s why I may not hate you, even if you think that I’m completely wrong. Doesn’t that sound like a good place to stand?',
+              answer: 'I’d love to live in a world without the fighting. But I don’t think that not asking would get us there. You and I both think that burning a church or a temple is really wrong. So there’s at least one thing that we can’t leave as a matter of opinion. Peace needs something solid under it. For me it’s that every person is made in God’s image, and that God loved us while we were his enemies. That’s why I may not hate you, even if you think that I’m completely wrong. Doesn’t that sound like a good place to stand?',
             },
           ],
         },
@@ -296,7 +297,7 @@ export const allPathsOneGod: Topic = {
         'To be more blind than the men in the story',
       ],
       answer: 0,
-      explanation: 'The king in the story isn’t blind. That’s how he knows that the men are partly wrong.',
+      explanation: 'The king in the story isn’t blind. That’s how he knows that the men are only partly right.',
     },
     {
       id: 'hnp-q8',
@@ -338,10 +339,10 @@ export const allPathsOneGod: Topic = {
       id: 'hnp-q11',
       question: 'How does a follower of Shankara answer the question, “Who is God?”',
       options: [
-        'He is a judge',
-        'He has a Son',
-        'You are, already',
-        'There isn’t one',
+        'A judge who lives far away',
+        'A Father who has a Son',
+        'Your deepest self is',
+        'There isn’t any God',
       ],
       answer: 2,
       explanation: 'A Muslim, a Buddhist and a Christian would each say something else.',
@@ -386,13 +387,13 @@ export const allPathsOneGod: Topic = {
       id: 'hnp-q15',
       question: 'Where does Bhagavad Gita 18.66 tell people to take refuge?',
       options: [
-        'In any god they like',
-        'In Krishna alone',
-        'In their own true self',
-        'In the four Vedas',
+        '“In any god you like”',
+        '“In Me alone”',
+        '“In your own army”',
+        '“In the four Vedas”',
       ],
       answer: 1,
-      explanation: 'So the Gita is generous, but it doesn’t say that it makes no difference.',
+      explanation: 'Followers of Krishna say that this is Krishna himself. Others say that it’s “the Self of all.”',
     },
     {
       id: 'hnp-q16',
@@ -432,7 +433,7 @@ export const allPathsOneGod: Topic = {
     },
     {
       id: 'hnp-q19',
-      question: 'How do the monks who wrote the booklet for young Hindus see their own faith?',
+      question: 'How do the Hindu monks in Hawaii, who wrote a booklet of answers, see their own faith?',
       options: [
         'As “the fullest expression of religion”',
         'As “no better and no worse than another”',
@@ -440,7 +441,7 @@ export const allPathsOneGod: Topic = {
         'As “the only faith that does any good”',
       ],
       answer: 0,
-      explanation: 'They say that all faiths do good, and they’re honest that they think theirs is the fullest.',
+      explanation: 'They say that all faiths do good, but that “in reality, all religions are not the same.”',
     },
     {
       id: 'hnp-q20',
@@ -548,7 +549,7 @@ export const allPathsOneGod: Topic = {
         'Names are never important, and neither is God',
       ],
       answer: 2,
-      explanation: 'Krishna comes in every age to destroy the wicked. Jesus came once to save them.',
+      explanation: 'Krishna says that he comes in every age. Jesus came once, and gave his life for people who were against him.',
     },
     {
       id: 'hnp-q29',
@@ -560,7 +561,7 @@ export const allPathsOneGod: Topic = {
         'They’re most alike on the outside, and differ at the center',
       ],
       answer: 3,
-      explanation: 'At the center of the gospel is a cross. At the center of Shankara’s teaching is, “You are God.”',
+      explanation: 'At the center of the gospel is a cross. At the center of Shankara’s teaching is, “Your true self is God.”',
     },
     {
       id: 'hnp-q30',
@@ -663,7 +664,7 @@ export const allPathsOneGod: Topic = {
       question: 'Why won’t it bring peace if nobody asks what is true?',
       options: [
         'Then the priests would have no work and would start a war',
-        'Then nobody could say that burning a church is really wrong',
+        'We’d still need to say that burning a church is really wrong',
         'Then people would forget the names of all their own ancestors',
         'Then everyone would have to follow the oldest religion there is',
       ],
@@ -711,6 +712,7 @@ export const allPathsOneGod: Topic = {
     'Swami Vivekananda, Response to Welcome, Chicago, September 11, 1893, Complete Works, volume 1',
     'Srimad-Bhagavad-Gita, translated with notes by Swami Swarupananda (Advaita Ashrama, 1909), on 4.11, 7.23, 9.23 and 18.66',
     'Hindu American Foundation, Hinduism Basics, on hinduamerican.org',
+    'Swami Nikhilananda, introduction to The Gospel of Sri Ramakrishna (Ramakrishna-Vivekananda Center, 1942)',
     'Hinduism Today, Fourteen Questions People Ask About Hinduism (Himalayan Academy), on himalayanacademy.com',
     'Rig-Veda-Sanhita, translated by H. H. Wilson, volume 2, on 1.164.46',
     'Tittha Sutta, Udana 6.4, translated by Thanissaro Bhikkhu, on accesstoinsight.org',

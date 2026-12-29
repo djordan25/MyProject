@@ -10,9 +10,9 @@ export const sharingWithHindus: Topic = {
       heading: 'The longing for grace',
       keyLine: 'Hindus have sung about grace for many centuries, so you are not bringing a new longing but good news about an old one.',
       body: [
-        'Some Christians think that Hinduism is all about earning. That isn’t so. Listen to Tukaram, a poet of the seventeenth century whose songs are still sung by millions of people on the road to Pandharpur. “I am a mass of sin; Thou art all purity; Yet thou must take me as I am And bear my load for me.”',
-        'A Christian could pray that, word for word. The followers of Ramanuja have thought hard about grace too. They divided over it. One school said that we have to do something before God will help us. The other said that he gives his grace freely. Christians have had the very same debate.',
-        'And in the Gita Krishna says, “Even if the very wicked worship Me, with devotion to none else, he should be regarded as good” (9.30).',
+        'Some Christians think that Hinduism is all about earning. That isn’t so. Listen to Tukaram, a poet of the seventeenth century whose songs are still sung by great crowds on the road to Pandharpur. He prayed to Vithoba, a form of Vishnu. “I am a mass of sin; Thou art all purity; Yet thou must take me as I am And bear my load for me.”',
+        'A Christian could pray those words to Jesus. The followers of Ramanuja have thought hard about grace too. They all said that only God’s grace can save us. But one school said that we have a part to do, and the other said that he does it all. Christians have had a debate much like it.',
+        'And in the Gita Krishna says, “Even if the very wicked worship Me, with devotion to none else, he should be regarded as good” (9.30). Soon, he says, that person becomes righteous.',
         'So don’t tell your friend, “You don’t have any grace.” Ask, “Have you ever felt that you needed it?” Many of them have prayed as Tukaram did. God put that longing in their hearts, and you know who can satisfy it.',
       ],
       references: ['Luke 18:9-14', 'Ecclesiastes 3:11', 'John 4:13-14'],
@@ -39,20 +39,20 @@ export const sharingWithHindus: Topic = {
       heading: 'Pandita Ramabai',
       keyLine: 'A Brahmin woman who was famous for her knowledge of the Sanskrit books found in Jesus a God who had come for women, for outcasts and for her.',
       body: [
-        'Ramabai was born in 1858. Her father did something that shocked the other Brahmins: he taught his wife, and then his daughter, Sanskrit. The family walked from shrine to shrine all over India, reciting the sacred books. Then came a famine. Her father, her mother and her sister died in it. She and her brother walked on, more than four thousand miles, still looking for God.',
-        'In Calcutta the scholars were so amazed by her learning that they gave her the title Pandita. But she was troubled by what she’d read. The books disagreed about many things, she said, but they agreed that women were “very bad, worse than demons.” She married a man of a lower caste, and he died within two years. She was left with a baby girl.',
+        'Ramabai was born in 1858. Her father did something that shocked the other Brahmins: he taught his wife Sanskrit, and she taught their daughter. The family walked from shrine to shrine all over India, reciting the sacred books. Then came a famine. Her father, her mother and her sister died in it. She and her brother walked on from shrine to shrine, more than four thousand miles in all. They kept every rule, but they were losing their faith in the gods.',
+        'In Calcutta the scholars were so amazed by her learning that they gave her the title Pandita. But she was troubled by what she’d read. The books disagreed about many things, she said, but they agreed that women were “very bad, worse than demons.” Some Hindu reformers thought so too, and they were kind to her. She married a man of a lower caste, and he died within two years. She was left with a baby girl.',
         'In England some Christian sisters took her to see their work with women whom others called “fallen.” She asked why they cared for such people. One of them read her the story of Jesus and the woman at the well. “He did not despise them but came to save them,” Ramabai wrote. “I had never read or heard anything like this in the religious books of the Hindus.” She was baptized in 1883.',
-        'But she says that at first she had found the Christian religion, and not Christ himself. That came some years later. “God does not wait for me to merit His love,” she wrote, “but heaps it upon me without my deserving it.” She went home and opened her doors to widows and to girls who were starving. Thousands of them lived because of her.',
+        'She went home and opened a house for widows. But she says that so far she had found the Christian religion, and not Christ himself. That came about eight years after she was baptized. “God does not wait for me to merit His love,” she wrote, “but heaps it upon me without my deserving it.” Later she opened her doors to girls who were starving. Thousands of them lived because of her.',
       ],
       references: ['John 4:7-26', 'Luke 7:36-50', 'Galatians 3:28'],
     },
     {
       heading: 'Narayan Vaman Tilak',
-      keyLine: 'A Brahmin poet met Jesus in the Sermon on the Mount, lost almost everything, and gave India’s church songs of its own.',
+      keyLine: 'A Brahmin poet met Jesus in the Sermon on the Mount, lost almost everything, and gave the Marathi churches songs of their own.',
       body: [
-        'Tilak was a Brahmin, a teacher and a poet in Marathi, the language of Tukaram. One day, on a train, he fell into talk with a stranger, a European, who treated him with courtesy and gave him a New Testament. Tilak promised to read it. When he came to the Sermon on the Mount, he says, “I could not tear myself away from those burning words of love and tenderness and truth.”',
-        'He studied for months, he prayed, and he argued with himself. He was baptized in Bombay on February 10, 1895. It cost him his friends and his work. He was given a parcel of sweets that turned out to be poisoned, and he lived only because a cat got to them first.',
-        'Hardest of all, he lost his wife. Lakshmibai was so overcome with grief that people feared for her life, and her family took her home. For more than four years they lived apart. When at last she came back to him, she still kept the rules of her caste. Then one day, she said, it simply fell away from her. She took in two children from the lowest castes as her own, and was baptized too. She became a well-known writer, and she told their story with a lot of humor.',
+        'Tilak was a Brahmin, a teacher and a poet in Marathi, the language of Tukaram. One day, on a train, he got to talking with a stranger, a European, who treated him with courtesy and gave him a New Testament. Tilak promised to read it. When he came to the Sermon on the Mount, he says, “I could not tear myself away from those burning words of love and tenderness and truth.”',
+        'He studied for a long time, he prayed, and he argued with himself. He was baptized in Bombay on February 10, 1895. Someone sent him a parcel of sweets that turned out to be poisoned, and he lived only because a cat got to them first. But he didn’t like to talk about his troubles. He blamed them on a few fanatics, and said that many of his Hindu friends still loved him.',
+        'Hardest of all was what it did to his wife. He had gone to Bombay without telling Lakshmibai why. She was so overcome with grief that people feared for her life, and her family took care of her. For more than four years they lived apart, though he wrote to her almost every day. When at last she came to him, she still kept the rules of her caste. Then one day, she said, they were simply gone. She took in two children from the lowest castes as her own, and was baptized too. She became a well-known writer, and she told their story with a lot of humor.',
         'Tilak wrote hundreds of hymns. They were set to Indian tunes, and they sounded like the songs that he had loved as a boy. He said that he had come to Christ “over the bridge of Tukaram’s verse.” He called Jesus his guru, and he never stopped being an Indian.',
       ],
       references: ['Matthew 5:1-12', 'Philippians 3:7-8', 'Mark 10:28-30'],
@@ -62,8 +62,8 @@ export const sharingWithHindus: Topic = {
       keyLine: 'For many Hindus to follow Jesus is to risk their family, so walk beside them and never treat it as a small thing.',
       body: [
         'In the West people often think of faith as a private choice. In a Hindu family it touches everyone. Who will light the funeral fire for the father? Who will marry the younger sister? What will the neighbors say? When a son or daughter is baptized, the parents may feel that they’ve lost a child.',
-        'In parts of India there are other dangers. Thirteen of the 28 states had laws against some kinds of conversion as of June 2026. The laws speak of force, fraud and money, and nobody should defend those. But pastors and ordinary believers have been arrested under them, and mobs have used them as an excuse.',
-        'So don’t push. Don’t set a date for someone. Don’t put a person’s name or picture on the internet. Jesus himself told people to count the cost (Luke 14:28). And he made them a promise: whoever loses a home or a family for him will receive “a hundredfold,” brothers, sisters and mothers (Mark 10:30).',
+        'In parts of India there are other dangers. Thirteen of the 28 states had anti-conversion laws as of June 2026, according to a U.S. government commission. The laws speak of force, fraud and money, and nobody should defend those. But some go much further. In one state people must ask for approval sixty days before they change their religion. Pastors have been arrested, and mobs have attacked Christians whom they accused of converting people.',
+        'So don’t push. Don’t set a date for someone. Don’t put a person’s name or picture on the internet. Jesus himself told people to count the cost (Luke 14:28). And he made them a promise: whoever loses a home or a family for him will receive “a hundredfold,” brothers, sisters and mothers, “along with persecutions” (Mark 10:30).',
         'We’re the ones through whom that promise is kept. If somebody loses a family because they follow Jesus, then your church has to be the family. That means meals, festivals, a spare room and a phone that’s answered at midnight. If we aren’t ready for that, we aren’t ready to ask them to come.',
       ],
       references: ['Mark 10:28-30', 'Luke 14:27-28', 'Ephesians 2:19'],
@@ -74,7 +74,7 @@ export const sharingWithHindus: Topic = {
       body: [
         'The first Christians had to answer this question. Did a Greek have to become a Jew in order to belong to Jesus? The apostles met, and they said no (Acts 15:19). So an Indian doesn’t have to become an American either.',
         'Keep the language, the food, the music, the saris and the respect for older people. Keep a name that your grandparents chose. Sit on the floor and sing with drums. The Bible’s last book sees people “from every nation and tribe and people and tongue” in front of God’s throne (Revelation 7:9). They haven’t all turned into one another.',
-        'Some things do have to go. The worship of other gods is one. So is caste, because in Christ there is no high and low. To our shame, some churches in India have kept caste alive, and the Catholic bishops there have confessed that it’s so.',
+        'Some things do have to go. The worship of other gods is one. The apostles asked those same Greeks to stay away from “food polluted by idols” (Acts 15:20). Caste is another, because in Christ there is no high and low. To our shame, some churches in India have kept caste alive, and in 2016 the Catholic bishops there admitted it. Tilak once found the “untouchable” Christians sitting outside a church. He sat down with them and began to preach from there, until the others were ashamed and came out.',
         'In between there are harder questions. Can a new believer light lamps at Diwali? May she wear a bindi or touch her grandfather’s feet? Indian Christians don’t all answer these in the same way. So don’t make rules for them. Read the Bible together, ask older Indian believers and leave room for conscience.',
       ],
       references: ['Acts 15:10-20', 'Revelation 7:9', 'Romans 14:3-5', 'Galatians 3:28'],
@@ -85,7 +85,7 @@ export const sharingWithHindus: Topic = {
       body: [
         'Hindu hospitality is wonderful. If you’re asked to a wedding, a Diwali supper or a family’s home, go if you can. Bring sweets or fruit. Take off your shoes at the door. Many Hindus don’t eat meat, and most of the others don’t eat beef, so don’t bring any and don’t joke about it.',
         'What about a temple? You may be asked to come and look. Christians differ about this. Some go as quiet guests, and others feel that they can’t. If you go, dress modestly and ask questions, and don’t bow or make an offering.',
-        'Then there’s prasad, food that has been offered to a god and is shared as a blessing. Paul wrote about something like it. He says that an idol is nothing, and that we may eat what a friend puts before us without asking. But if someone tells us that it was offered to an idol, he says, we should leave it, for that person’s sake (1 Corinthians 10:27-28). He also says that we can’t share in the worship itself.',
+        'Then there’s prasad, food that has been offered to a god and is shared as a blessing. Paul wrote about something like it. He says that an idol is nothing, and that we may eat what a friend puts before us at a meal without asking. But if someone tells us that it was offered to an idol, he says, we should leave it, for that person’s sake (1 Corinthians 10:27-28). With prasad you usually know, because that’s the whole point of it. Paul also says that we can’t share in the worship itself, because there are dark powers behind it (1 Corinthians 10:20). Take that seriously, but don’t say it to your host.',
         'So you might put your hands together and say, “Thank you. You’re so kind to share this with me. I worship only Jesus, so I can’t take part in this, but I’m honored to be here.” Say it with a smile. Most Hindus understand rules about food very well. They respect a person who has some.',
       ],
       references: ['1 Corinthians 10:19-29', '1 Corinthians 8:4-9', 'Romans 12:18'],
@@ -94,9 +94,9 @@ export const sharingWithHindus: Topic = {
       heading: 'How to share the good news',
       keyLine: 'Be a real friend for a long time, pray for them in front of them, tell the stories of Jesus, and never offer anything but Jesus.',
       body: [
-        'Be a friend first, and mean it. Many Hindus in the West have never been inside a Christian’s home. Invite them. Don’t drop them if they aren’t interested.',
-        'Offer to pray. “Would you mind if I prayed for your mother, in the name of Jesus?” Hardly any Hindu will say no. Pray simply, and out loud. Many have come to know him because they saw him answer.',
-        'Tell stories before you argue. Tell the one about the woman at the well, the one about the son who came home, and the one about the thief on the cross. Then tell your own. Hindus set great store by what a person has experienced. So say what Jesus has done in you, and be honest about what he’s still working on.',
+        'Be a friend first, and mean it. Some Hindus in the West have never been inside a Christian’s home. Invite them. Don’t drop them if they aren’t interested.',
+        'Offer to pray. “Would you mind if I prayed for your mother, in the name of Jesus?” Many Hindu friends will be glad. If they’d rather not, that’s fine too. Pray simply, and out loud, and leave the answer to God.',
+        'Tell stories before you argue. Tell the one about the woman at the well, the one about the son who came home, and the one about the thief on the cross. Then tell your own. Many Hindus care a lot about what a person has experienced. So say what Jesus has done in you, and be honest about what he’s still working on.',
         'Never use money, a job or a visa to draw anyone. Peter was horrified when a man tried to buy the gift of God (Acts 8:20), and we mustn’t try to sell it. Help people because they need help, and go on helping them if they say no.',
         'Don’t laugh at their gods. Don’t hurry. Expect it to take years. And when you’re discouraged, remember who it was that sat down at the well in Samaria, tired and thirsty, to talk to one woman from the wrong religion. He’s still doing it.',
       ],
@@ -134,11 +134,11 @@ export const sharingWithHindus: Topic = {
       followUps: [
         {
           reply: 'They were simple people. They didn’t know what they were choosing.',
-          answer: 'I’d be careful about saying that. I know that you don’t mean it unkindly. But for a very long time people have said that about the poor, and it has always been a way of not listening to them. Many of them gave up a lot when they were baptized. In India today, Dalits who become Christians lose the places that are kept for them in government jobs and colleges. So for many of them it costs money to believe. Would you say that they don’t know what they’re doing? Maybe they’ve seen something that the rest of us have missed.',
+          answer: 'I’d be careful about saying that. I know that you don’t mean it unkindly. But for a very long time people have said that about the poor, and it has always been a way of not listening to them. Many of them gave up a lot when they were baptized. In India today, Dalits who become Christians lose the places that are kept for them in government jobs and colleges. The Supreme Court said so again in 2026. So for many of them it costs money to believe. Would you say that they don’t know what they’re doing? Maybe they’ve seen something that the rest of us have missed.',
           followUps: [
             {
               reply: 'Then help them and don’t say a word about Jesus. That would be true charity.',
-              answer: 'I think that we should help people whether they want to hear about Jesus or not, and never make the one hang on the other. On that you and I agree completely. But if someone asks me why I’m doing it, I can’t hide the reason. Mother Teresa didn’t hide it, and people of every religion loved her. She said that she saw Jesus in the people who were dying in the street. If I gave someone bread and kept quiet about the best thing I have, would that be more loving, or less?',
+              answer: 'I think that we should help people whether they want to hear about Jesus or not, and never make the one hang on the other. On that you and I agree completely. But if someone asks me why I’m doing it, I can’t hide the reason. Mother Teresa didn’t hide it. Some people criticized her for that, but a great many Hindus loved her. She said that she saw Jesus in the people who were dying in the street. If I gave someone bread and kept quiet about the best thing I have, would that be more loving, or less?',
             },
           ],
         },
@@ -154,7 +154,7 @@ export const sharingWithHindus: Topic = {
       followUps: [
         {
           reply: 'You don’t understand. For you it’s a personal choice. For us it is the whole family’s honor.',
-          answer: 'You’re right that I don’t fully understand it. I’d like to, so please tell me more. In some ways I think that you’ve kept something good, which we in the West have lost. We often act as though nobody else mattered. I know that others have stood where you’re standing. Tilak was a Brahmin poet, and when he was baptized his wife left him, nearly mad with grief. It was more than four years before she came back to him. Later on she met Jesus herself, and wrote their story. I can’t promise you that it will go that way. But do you think that God could take care of your mother’s heart, and of yours?',
+          answer: 'You’re right that I don’t fully understand it. I’d like to, so please tell me more. In some ways I think that you’ve kept something good, which we in the West have lost. We often act as though nobody else mattered. I know that others have stood where you’re standing. Tilak was a Brahmin poet. He was baptized without telling his wife first, and she was nearly mad with grief. I wish that he had told her himself. They lived apart for more than four years. Later on she met Jesus too, and wrote their story. I can’t promise you that it will go that way. But do you think that God could take care of your mother’s heart, and of yours?',
           followUps: [
             {
               reply: 'Could I follow him secretly, and never tell them?',
@@ -168,7 +168,7 @@ export const sharingWithHindus: Topic = {
       id: 'hnw-4',
       objection: 'You Christians are always calling people sinners. Vivekananda said that it’s a sin to call a man that. We are children of God, divine and pure.',
       response:
-        'I can hear why he said it. He’d met Christians who seemed to enjoy telling people how bad they were, and that isn’t how Jesus did it. And I agree that people are worth more than we can imagine, because God made us in his image. But I wouldn’t be telling you the truth if I left it there. When I look at myself, I don’t find something pure. I’ve hurt people that I love, and I did it on purpose. If you tell me that I’m divine, I don’t know what to do with that. If you tell me that I’m sick and that there’s a doctor, I can breathe again. Do you ever feel that something in you needs to be put right?',
+        'I can hear why he said it. Some Christians do seem to enjoy telling people how bad they are, and that isn’t how Jesus did it. And I agree that people are worth more than we can imagine, because God made us in his image. But I wouldn’t be telling you the truth if I left it there. When I look at myself, I don’t find something pure. I’ve hurt people that I love, and I did it on purpose. If you tell me that I’m divine, I don’t know what to do with that. If you tell me that I’m sick and that there’s a doctor, I can breathe again. Do you ever feel that something in you needs to be put right?',
       keyPoints: ['Agree that people have great worth, made in God’s image.', 'Start with your own sin, and not theirs.', 'A doctor who names the illness isn’t insulting you.'],
       references: ['Genesis 1:27', '1 John 1:8-9', 'Mark 2:17'],
       followUps: [
@@ -214,11 +214,11 @@ export const sharingWithHindus: Topic = {
       followUps: [
         {
           reply: 'Krishna’s love for his devotees is just as real as that.',
-          answer: 'I know that it’s real to you, and I’m not going to make light of it. Could I ask how you’d describe what it has cost him? I’m asking because that’s how I measure love. My mother says that she loves me, and I believe her, because I know what she went without. When I read the stories about Krishna I see that he’s kind, and playful, and that he rescues people. I don’t find a place where he’s hurt in my place. With Jesus I do. He still has the marks on his hands. Is there a story about Krishna that you’d put next to that?',
+          answer: 'I know that it’s real to you, and I’m not going to make light of it. Could I ask how you’d describe what it has cost him? I’m asking because that’s how I measure love. My mother says that she loves me, and I believe her, because I know what she went without. When I read the stories about Krishna I see that he’s kind, and playful, and that he rescues people. I don’t find him being hurt in my place. I know that some tell how Shiva drank poison to save the world, and that comes close. With Jesus it happened among people who wrote down what they saw. He still has the marks on his hands. Is there a story about Krishna that you’d put next to that?',
           followUps: [
             {
               reply: 'God doesn’t need to suffer in order to love us.',
-              answer: 'No, he doesn’t need to. Nobody could have made him do it. That’s what stops me in my tracks. He could have loved us from far away, and he’d still have been God. But we were in the mud, and he got down into it. Paul said of him, “the Son of God, who loved me and gave Himself up for me” (Galatians 2:20). He didn’t say, “for the world,” though that’s true too. He said, “for me.” I’ve tried saying it myself, and I’ve never got used to it. Would you try saying it, just once, and see what it’s like if it’s true?',
+              answer: 'No, he doesn’t need to. Nobody could have made him do it. That’s what stops me in my tracks. He could have loved us from far away, and he’d still have been God. But we were in the mud, and he got down into it. Paul said of him, “the Son of God, who loved me and gave Himself up for me” (Galatians 2:20). He didn’t say, “for the world,” though that’s true too. He said, “for me.” I’ve tried saying it myself, and I’ve never gotten used to it. Would you try saying it, just once, and see what it’s like if it’s true?',
             },
           ],
         },
@@ -236,7 +236,7 @@ export const sharingWithHindus: Topic = {
         'To let him be born next time as a king',
       ],
       answer: 1,
-      explanation: '“Yet thou must take me as I am And bear my load for me.” A Christian could pray that.',
+      explanation: 'He sang it to Vithoba, a form of Vishnu. A Christian could pray those words to Jesus.',
     },
     {
       id: 'hnw-q2',
@@ -245,10 +245,10 @@ export const sharingWithHindus: Topic = {
         'Whether God has ever shown grace to a single person',
         'Whether there is one God, or whether there are millions',
         'Whether songs should be sung in Tamil or in English',
-        'Whether God’s grace waits for us to do something first',
+        'Whether we have a part to do, or God’s grace does it all',
       ],
       answer: 3,
-      explanation: 'Christians have had the very same debate.',
+      explanation: 'Both sides said that only God’s grace can save us. Christians have had a debate much like it.',
     },
     {
       id: 'hnw-q3',
@@ -326,13 +326,13 @@ export const sharingWithHindus: Topic = {
       id: 'hnw-q9',
       question: 'What did Pandita Ramabai’s father do that shocked other Brahmins?',
       options: [
-        'He taught his wife and daughter Sanskrit',
+        'He taught his wife to read Sanskrit',
         'He refused to go on any more pilgrimages',
         'He gave away all of the family’s cattle',
         'He sent his daughter to school in England',
       ],
       answer: 0,
-      explanation: 'She grew up knowing the sacred books, which few women were ever taught.',
+      explanation: 'Her mother then taught Ramabai the sacred books, which few women ever learned.',
     },
     {
       id: 'hnw-q10',
@@ -344,7 +344,7 @@ export const sharingWithHindus: Topic = {
         'In an earthquake',
       ],
       answer: 1,
-      explanation: 'She and her brother walked on, more than four thousand miles, still looking for God.',
+      explanation: 'She and her brother walked on from shrine to shrine, more than four thousand miles in all.',
     },
     {
       id: 'hnw-q11',
@@ -428,7 +428,7 @@ export const sharingWithHindus: Topic = {
         'His wife was baptized beside him, and her family was delighted',
       ],
       answer: 2,
-      explanation: 'Lakshmibai came back to him after more than four years, and later she was baptized too.',
+      explanation: 'He hadn’t told her why he was going to Bombay. She came to him after more than four years, and later she was baptized too.',
     },
     {
       id: 'hnw-q18',
@@ -468,7 +468,7 @@ export const sharingWithHindus: Topic = {
     },
     {
       id: 'hnw-q21',
-      question: 'How many of India’s 28 states had laws against some kinds of conversion as of June 2026?',
+      question: 'How many of India’s 28 states had anti-conversion laws as of June 2026?',
       options: [
         'None',
         'Thirteen',
@@ -476,7 +476,7 @@ export const sharingWithHindus: Topic = {
         'Twenty-eight',
       ],
       answer: 1,
-      explanation: 'They speak of force, fraud and money, but ordinary believers have been arrested under them.',
+      explanation: 'They speak of force, fraud and money, but some go much further, and pastors have been arrested.',
     },
     {
       id: 'hnw-q22',
@@ -536,7 +536,7 @@ export const sharingWithHindus: Topic = {
         'That it was wrong to preach to anyone',
       ],
       answer: 2,
-      explanation: 'It’s to our shame, and we should say so.',
+      explanation: 'That was in 2016. It’s to our shame, and we should say so.',
     },
     {
       id: 'hnw-q27',
@@ -600,7 +600,7 @@ export const sharingWithHindus: Topic = {
     },
     {
       id: 'hnw-q32',
-      question: 'What offer will hardly any Hindu refuse?',
+      question: 'What is a kind thing to offer a Hindu friend?',
       options: [
         'To take away the pictures of the gods in their home',
         'To pray for someone they love, in Jesus’ name',
@@ -608,13 +608,13 @@ export const sharingWithHindus: Topic = {
         'To pay for their dinner if they’ll come to church',
       ],
       answer: 1,
-      explanation: 'Pray simply, and out loud. Many have come to know him because they saw him answer.',
+      explanation: 'Many will be glad. If they’d rather not, that’s fine too.',
     },
     {
       id: 'hnw-q33',
       question: 'Why is your own story worth telling?',
       options: [
-        'Hindus set great store by what a person has experienced',
+        'Many Hindus care a lot about what a person has experienced',
         'Hindus don’t like to hear anything that is in the Bible',
         'Your story is more important than the story of the cross',
         'It will prove that you’re a better person than they are',
@@ -724,7 +724,7 @@ export const sharingWithHindus: Topic = {
     'J. C. Winslow, Narayan Vaman Tilak: The Christian Poet of Maharashtra (Association Press, 1923)',
     'Lakshmibai Tilak, I Follow After, translated by E. Josephine Inkster (Oxford University Press, 1950)',
     'Nicol Macnicol, Psalms of Maratha Saints (Association Press, 1919)',
-    'U.S. Commission on International Religious Freedom, report on India’s state anti-conversion laws (June 2026)',
+    'U.S. Commission on International Religious Freedom, Country Brief: India (August 2026)',
     'H. L. Richard, Following Jesus in the Hindu Context: The Intriguing Implications of N. V. Tilak’s Life and Thought (William Carey Library, 1998)',
     'Timothy Shultz, Disciple Making Among Hindus: Making Authentic Relationships Grow (William Carey Library, 2016)',
   ],

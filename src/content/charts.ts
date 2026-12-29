@@ -416,7 +416,7 @@ export const CHARTS: Chart[] = [
       { label: 'How many lives?', left: 'One body after another', right: '“appointed to die once”', topicId: 'hin-karma', quote: 'The soul drops it and puts on another.', also: '“man is appointed to die once, and after that to face judgment” (Hebrews 9:27)' },
       { label: 'What becomes of the body?', left: '“a worn-out shirt”', right: '“raised imperishable”', topicId: 'hin-karma', quote: 'In the Gita the body is like a worn-out shirt.', also: '“What is sown is perishable; it is raised imperishable” (1 Corinthians 15:42)' },
       { label: 'Who bears the cost of what I did?', left: '“the one who acted”', right: '“someone else has paid”', topicId: 'hin-karma', quote: 'the fruit always comes back to the one who acted', also: 'the gospel says that someone else has paid' },
-      { label: 'When is it settled?', left: '“in this life or in another”', right: '“today”', topicId: 'hin-karma', quote: '“You will pay for it, in this life or in another.”', also: '“today you will be with Me in Paradise” (Luke 23:41-43)' },
+      { label: 'When is it settled?', left: 'After “a great many lives”', right: '“today”', topicId: 'hin-karma', quote: 'In one the best that can happen, after a great many lives, is not to come back to this world.', also: '“today you will be with Me in Paradise” (Luke 23:41-43)' },
     ],
   },
   {
@@ -429,9 +429,9 @@ export const CHARTS: Chart[] = [
     right: 'Jesus',
     rows: [
       { label: 'How often?', left: '“in every age”', right: '“once for all”', topicId: 'hin-jesus', quote: 'I come into being in every age” (4.7-8)', also: '“has appeared once for all at the end of the ages' },
-      { label: 'What for?', left: '“the destruction of the wicked”', right: '“died for the ungodly”', topicId: 'hin-jesus', quote: 'for the destruction of the wicked', also: '“Christ died for the ungodly” (Romans 5:6)' },
+      { label: 'What for?', left: '“the protection of the good” and “the destruction of the wicked”', right: '“died for the ungodly”', topicId: 'hin-jesus', quote: 'For the protection of the good, for the destruction of the wicked', also: '“Christ died for the ungodly” (Romans 5:6)' },
       { label: 'How does he die?', left: 'By a hunter’s mistake, when his work is over', right: '“of My own accord”', topicId: 'hin-jesus', quote: 'A hunter named Jara takes his foot for a deer and shoots him with an arrow.', also: '“I lay it down of My own accord” (John 10:18)' },
-      { label: 'How does he call us?', left: '“take refuge in Me alone”', right: '“the one who comes to Me I will never drive away”', topicId: 'hin-all-paths', quote: '“take refuge in Me alone” (18.66)', also: '“the one who comes to Me I will never drive away” (John 6:37)' },
+      { label: 'How does he call us?', left: '“take refuge in Me alone; I will liberate thee from all sins”', right: '“the one who comes to Me I will never drive away”', topicId: 'hin-all-paths', quote: '“take refuge in Me alone; I will liberate thee from all sins; grieve not” (18.66)', also: '“the one who comes to Me I will never drive away” (John 6:37)' },
     ],
   },
 ];
