@@ -1,0 +1,702 @@
+import type { Topic } from '../types';
+
+export const trinityAndSpirit: Topic = {
+  id: 'jw-trinity-spirit',
+  title: 'The Trinity and the Holy Spirit',
+  icon: '🕊️',
+  summary: 'What Christians mean by one God in three persons, why Witnesses reject it, and how the Bible shows that the Holy Spirit is someone and not something.',
+  lesson: [
+    {
+      heading: 'Say what you mean first',
+      keyLine: 'Christians do not believe in three gods, or in one person who plays three parts. We believe in one God, who is Father, Son and Holy Spirit.',
+      body: [
+        'A Witness has been told what you believe before you open the door, and it is often not what you believe. You may hear that Christians have three gods, or that Jesus must have been praying to himself, or that nobody in the churches can explain it. So begin by saying plainly what you mean.',
+        'An old creed puts it this way: “So the Father is God, the Son is God, and the Holy Ghost is God. And yet they are not three Gods, but one God.” The Father is not the Son, and the Son is not the Spirit. They are three persons. But there is only one God, one divine being, and each of the three is that one God.',
+        'It helps to keep two questions apart. “What is it?” is one question, and “Who is it?” is another. Ask of God, “What is he?” and there is one answer: God. Ask, “Who is he?” and there are three: the Father, the Son and the Holy Spirit. So we do not say that one equals three. We say one “what” and three “whos.”',
+        'Grant freely that the word “Trinity” is not in the Bible. It is a short name for something that the Bible teaches in many places, as “Governing Body” is a name for something Witnesses believe they find there. The question is never whether a word is in the Bible. The question is whether the thing is.',
+      ],
+    },
+    {
+      heading: 'What the Bible says, piece by piece',
+      keyLine: 'There is one God. The Father is God, the Son is God, the Spirit is God, and they are not the same person. The Trinity holds all of this together.',
+      body: [
+        'Nobody invented the Trinity because they liked puzzles. Christians came to it because they would not throw away any part of what the Bible says. Lay the pieces on the table one by one, and let your friend say which of them is not true.',
+        'There is one God. “Hear, O Israel: The LORD our God, the LORD is One” (Deuteronomy 6:4). On this Christians and Witnesses agree, and it is where we start.',
+        'The Father is God. No one doubts it. The Son is God. The last two lessons looked at this: “the Word was God,” “My Lord and my God,” the First and the Last. The Spirit is God, and the rest of this lesson will look at it.',
+        'And they are not one another. When Jesus was baptized, the Son stood in the water, the Spirit came down like a dove, and the Father spoke from heaven (Matthew 3:16-17). Jesus was not throwing his voice, and he was not praying to himself in the garden.',
+        'If you drop the first piece, you have three gods. If you drop the last, you have one person with three masks. If you drop the ones between, you have what Witnesses teach. Only the Trinity keeps every piece.',
+      ],
+      argument: [
+        'The Bible teaches that there is only one God (Deuteronomy 6:4).',
+        'It teaches that the Father is God, that the Son is God and that the Holy Spirit is God.',
+        'It teaches that the Father, the Son and the Spirit are not the same person.',
+        'So the one God is three persons.',
+      ],
+      references: ['Deuteronomy 6:4', 'Matthew 3:16-17', 'John 1:1', 'Acts 5:3-4'],
+    },
+    {
+      heading: 'What they teach about the holy spirit',
+      keyLine: 'To a Witness the holy spirit is not a someone. It is God’s power at work, something like electricity.',
+      body: [
+        'On jw.org the holy spirit is “God’s power in action, his active force.” God “sends out his spirit by projecting his energy to any place to accomplish his will.” At the start of the Bible, where other versions say that the Spirit of God was hovering over the waters, the New World Translation has “God’s active force was moving about.”',
+        'They give reasons, and you should know them. The Bible calls the spirit God’s “finger” (Luke 11:20 with Matthew 12:28). It is poured out, and people are filled with it, which is not how we speak of a person. It is named together with things such as faith, water and fire. It has no name of its own. And when Stephen looked into heaven, he saw God and Jesus, and no third person (Acts 7:55-56).',
+        'They also say that where the spirit seems to speak or feel, it is only a way of talking, as when wisdom has “children” or sin “deceives.” That is a fair point to raise, and it deserves an answer. Sometimes the Bible does speak of a thing as if it were a person. How can we tell when it does not?',
+        'Some of this is common ground. The Spirit is God’s power at work in the world, and he does fill people. The word “spirit” also means wind or breath. The question is whether he is only a power. Can you lie to a power? Can you grieve one?',
+      ],
+      references: ['Genesis 1:2', 'Luke 11:20', 'Acts 7:55-56'],
+    },
+    {
+      heading: 'He speaks, he chooses, he grieves',
+      keyLine: 'In plain accounts of what happened, the Spirit says “I” and “me,” gives orders, makes choices and can be hurt.',
+      body: [
+        'Turn to Acts, a book of history and not of poetry. In Antioch, “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul for the work to which I have called them’” (Acts 13:2). It is the same in the New World Translation: “for me,” and, “I have called.” A force does not say “I.” To Peter the Spirit says, “accompany them without hesitation, because I have sent them” (Acts 10:20).',
+        'He chooses. Paul lists the gifts of God’s people and says that they are the work of one Spirit, “who apportions them to each one as He determines” (1 Corinthians 12:11). Their Bible has “just as it wills.” What kind of thing has a will?',
+        'He knows. “No one knows the thoughts of God except the Spirit of God” (1 Corinthians 2:11). He prays for us (Romans 8:26-27). He can be grieved (Ephesians 4:30). People can speak against him, and Jesus calls it a sin that will not be forgiven (Mark 3:29). Can you insult a force?',
+        'And he is God. Peter asked Ananias why he had lied “to the Holy Spirit,” and in the next breath he said, “You have not lied to men, but to God!” (Acts 5:3-4). First, notice that you can lie only to a person. Then notice which person Peter says it was.',
+      ],
+      references: ['Acts 13:2', 'Acts 10:19-20', '1 Corinthians 12:11', '1 Corinthians 2:10-11', 'Romans 8:26-27', 'Ephesians 4:30', 'Mark 3:29', 'Acts 5:3-4'],
+    },
+    {
+      heading: '“Another Advocate”',
+      keyLine: 'On the night before he died, Jesus promised that someone would come to take his place, and not something.',
+      body: [
+        'The disciples were losing him. What could make up for that? Jesus said, “And I will ask the Father, and He will give you another Advocate to be with you forever” (John 14:16). The word means someone called to your side: a helper, a counselor, one who speaks for you. “Another” means that they already had one. That was Jesus.',
+        'Think what it would mean if the other Advocate were only a force. A child whose mother is leaving is told, “I will send you someone else.” It would be a poor joke to send a supply of power. But Jesus says that this other one will teach them, remind them, testify, guide them, speak what he hears, and glorify Jesus (John 14:26, 15:26 and 16:13-14). He even says that it is better for them that he himself should go.',
+        'Do not rest your case on the Greek pronouns, though some people do. A Witness may know that the word for “advocate” is masculine in Greek and that “he” may only follow the grammar. That is right. You do not need it. Rest on what he does. He does everything that Jesus had done for them.',
+      ],
+      references: ['John 14:16-17', 'John 14:26', 'John 15:26', 'John 16:7', 'John 16:13-14', '1 John 2:1'],
+    },
+    {
+      heading: 'One name for three',
+      keyLine: 'Jesus told his disciples to baptize in one name, and it is the name of the Father, and of the Son, and of the Holy Spirit.',
+      body: [
+        'Every Christian is baptized with these words: “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19). Witnesses believe that Jesus said this too. Look at how it is built. It says “the name,” and not “the names.” And it puts three side by side. Suppose that it said, “in the name of Jehovah, and of his archangel, and of his energy.” That would be a strange name to give your life to. But this is what it comes to if the Son is an angel and the Spirit is a force.',
+        'Paul ends a letter in the same way: “The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you” (2 Corinthians 13:14). You can have fellowship with someone. And see where he puts them, all three together, as the one source of every blessing.',
+        'This is not a riddle to be solved. It is the way in which we are saved. “For through Him we both have access to the Father by one Spirit” (Ephesians 2:18). The Father loved us and sent the Son. The Son died for us. The Spirit brings us home, and lives in us. From first to last it is God who does it, and he did not hand the work to anyone else.',
+      ],
+      references: ['Matthew 28:19', '2 Corinthians 13:14', 'Ephesians 2:18'],
+    },
+    {
+      heading: 'Was it invented later?',
+      keyLine: 'Christians called Jesus God, and named the three together, long before the Council of Nicaea in 325.',
+      body: [
+        'Witnesses are taught that the first Christians knew nothing of the Trinity, and that it came in with the emperor Constantine and the bishops, out of Greek philosophy and pagan religion. It is true that the careful wording was worked out over several centuries. Words such as “of one being” were chosen at Nicaea in 325, because people had begun to teach that the Son was made. But a word for a belief usually comes after the belief.',
+        'You can read the earlier Christians for yourself. Ignatius, bishop of Antioch, was taken to Rome to die about AD 110. On the way he wrote to the church in Ephesus of “our God, Jesus Christ,” who was conceived by Mary. That was some two hundred years before Constantine.',
+        'About 177 Athenagoras of Athens wrote to the emperor to defend the Christians. They speak, he said, “of God the Father, and of God the Son, and of the Holy Spirit,” and declare “both their power in union and their distinction in order.” About 180 Theophilus of Antioch wrote of “the Trinity, of God, and His Word, and His wisdom.” These people were being hunted by the empire. They were not trying to please it.',
+        'Not every early writer puts the matter as a later one would. Some say things about the Son that sound clumsy to us, and a Witness may have a list of them. So do not claim that they had it all worked out. Claim what is true: they worshiped Jesus as God, and they baptized in the threefold name.',
+      ],
+    },
+  ],
+  objections: [
+    {
+      id: 'jwt-1',
+      objection: 'The word “Trinity” is nowhere in the Bible. Even the encyclopedias admit that the doctrine developed over centuries. Jesus and the apostles never taught it.',
+      response:
+        'You’re right about the word, and I’ll admit that the careful wording took time. But the word “Bible” isn’t in the Bible either, and neither is “Governing Body.” A short name often comes after the thing it names. So let’s ask about the thing. Does the Bible say that there is one God? Yes. Does it call the Father God? Yes. Does it call Jesus God? Thomas did, and Jesus blessed him for it. Does it treat the Spirit as God? Peter said that lying to him was lying to God. Are they different persons? They stand together at the river Jordan. If you believe all of those sentences, you believe what I mean by “Trinity.” Which of them would you like to look at?',
+      keyPoints: ['A name for a belief may be later than the belief.', 'Put the pieces on the table, one by one.', 'Ask which of them your friend would deny, and look at that one.'],
+      references: ['Deuteronomy 6:4', 'John 20:28', 'Acts 5:3-4', 'Matthew 3:16-17'],
+      followUps: [
+        {
+          reply: 'If it is the most important teaching about God, why isn’t it stated clearly anywhere? God is not a God of confusion.',
+          answer: 'It isn’t given as a definition, that’s true. The Bible rarely gives definitions. It tells us what God did. At the end of the story, though, Jesus sends his followers to all nations with a name to baptize them in: “of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19). That’s the first thing a new Christian hears. I can’t think of a clearer place to put it. As for confusion, that verse is about disorder in the meetings at Corinth. It doesn’t promise that God will be easy to grasp.',
+          followUps: [
+            {
+              reply: 'That verse mentions three, but it doesn’t say that they are one God or that they are equal. I can say, “Abraham, Isaac and Jacob,” and it doesn’t make them one.',
+              answer: 'You’re right, that verse alone doesn’t say everything. It’s one piece. But we are never baptized into the name of Abraham, Isaac and Jacob. To be baptized into someone’s name is to belong to them and to trust them. Would God tell us to give ourselves, in one act and one name, to himself, to one of his creatures and to a force? He’s the one who said that he gives his glory to no other. It only makes sense if the three are God.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'jwt-2',
+      objection: 'Jesus prayed to the Father and called him “the only true God.” That is John 17:3. If the Father is the only true God, then Jesus is not.',
+      response:
+        'I love that verse, and I believe every word of it. There is only one true God, and the Father is that God. But see what it doesn’t say. It doesn’t say, “Only the Father is the true God.” Jesus isn’t setting himself against the Father. He’s setting the true God against all the false ones. And look at what he puts together: eternal life is to know the Father and Jesus Christ. Would you ever say, “Eternal life is to know Jehovah and Michael”? Two verses on he asks for the glory that he shared with the Father before the world existed (John 17:5). And God says that he won’t give his glory to another.',
+      keyPoints: ['The Father is the only true God, as against idols.', 'Jesus puts knowing himself beside knowing the Father.', 'In John 17:5 he shares the Father’s glory from before the world.'],
+      references: ['John 17:3', 'John 17:5', 'Isaiah 42:8', 'Jude 1:4', '1 John 5:20'],
+      followUps: [
+        {
+          reply: '“Only” means only. If I say that you are the only owner of this house, then nobody else owns it.',
+          answer: 'Let’s try that rule on another verse. Jude calls Jesus “our only Master and Lord” (Jude 1:4). Your Bible has “our only owner and Lord.” If “only” shuts out everyone else, then the Father isn’t our Lord. You don’t believe that, and neither do I. The Bible can call the Father the only God and call Jesus the only Lord, and not be setting one against the other, because the Father and the Son aren’t two rivals. They are one God.',
+          followUps: [
+            {
+              reply: 'But John never calls Jesus “the true God.” He keeps that for the Father.',
+              answer: 'Would you look at the end of his first letter? “And we are in Him who is true—in His Son Jesus Christ. He is the true God and eternal life” (1 John 5:20). I know that some readers think that “He” goes back to the Father, and I won’t press it too hard. But it is Jesus whom John has just named, and at the start of the letter it’s Jesus whom he calls “the eternal life.” At the very least it doesn’t sound like someone who is careful to keep the two apart.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'jwt-3',
+      objection: 'God’s spirit is poured out. People are filled with it and baptized with it, the way they are with water. You can’t pour out a person.',
+      response:
+        'That’s a fair question. But the Bible does talk about people in just that way. David says, “I am poured out like water” (Psalm 22:14). Paul says, “I am already being poured out like a drink offering” (2 Timothy 4:6). He tells us to “clothe yourselves with the Lord Jesus Christ” (Romans 13:14), and says that Christ fills all things. Nobody thinks that Christ is a coat. These are pictures of how a person gives himself or comes near to us. So pouring and filling don’t settle it. What does settle it is that he speaks, sends, chooses, prays and grieves. Water does none of those.',
+      keyPoints: ['Scripture says that David and Paul were poured out.', 'We are told to put on Christ like clothing.', 'Pictures do not settle it. What the Spirit does, settles it.'],
+      references: ['Psalms 22:14', '2 Timothy 4:6', 'Romans 13:14', 'Ephesians 4:10', 'Acts 13:2'],
+      followUps: [
+        {
+          reply: 'Jesus calls the spirit “the finger of God.” A finger isn’t another person. It’s how a person does something.',
+          answer: 'It’s a good picture, and I believe it: God does his work by his Spirit. But when Isaiah begins to tell of the suffering servant, he asks to whom “the arm of the LORD” has been revealed, and you don’t think that the servant is only a power. A picture tells us one thing about someone. It doesn’t tell us everything. If you want to know whether the Spirit is a person, don’t ask what he’s compared to. Ask what he says. In Acts 13 he says, “for the work to which I have called them.” Who is “I” in that sentence?',
+          followUps: [
+            {
+              reply: 'Jehovah is. God was speaking to them by means of his spirit, the way you speak through a telephone.',
+              answer: 'It could be put like that, if it were only once. But a telephone doesn’t pray to the person who is holding it. Paul says that the Spirit “intercedes for the saints according to the will of God” (Romans 8:27). He prays to God for us. Jesus says that the Spirit “will speak what He hears” (John 16:13). A telephone doesn’t hear. So the Spirit listens to the Father, and speaks to him, and speaks to us. That’s someone.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'jwt-4',
+      objection: 'The Bible speaks of many things as though they were persons. Wisdom calls in the streets and has children. Sin deceives and kills. It is a way of speaking, and it’s the same with the holy spirit.',
+      response:
+        'You’re right that the Bible does this, and it’s good to ask how we can tell. I look at two things. First, what sort of writing is it? Wisdom calls out in a poem, and Paul is painting a picture when sin “deceives” him. But “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul’” is in a history (Acts 13:2). It’s a report of what happened on a certain day, and two men packed their bags because of it. Secondly, is there someone standing behind the picture? When wisdom speaks, I can say what is meant: it’s wise to listen. What’s meant by “the Spirit forbade them to go to Asia,” except that he did?',
+      keyPoints: ['Ask what sort of writing it is.', 'Poems personify. Acts is a report of events.', 'The Spirit gives a real order, and real people act on it.'],
+      references: ['Acts 13:2', 'Acts 16:6-7', 'Acts 15:28', 'Proverbs 8:1', 'Romans 7:11'],
+      followUps: [
+        {
+          reply: 'In First John, “the spirit, the water and the blood” all testify. Water and blood aren’t persons, so testifying doesn’t make the spirit a person.',
+          answer: 'That’s a good example, and you’re right about that verse. Testifying alone wouldn’t prove it. If all that we had were 1 John 5:8, I’d agree with you. But one figure of speech doesn’t turn every other verse into one. Water never said, “I have sent them.” Blood was never lied to. Nobody was ever told not to grieve the water. When the same one speaks, sends, knows, wills, prays, teaches and can be sinned against, in book after book, the simplest reading is that he is someone.',
+          followUps: [
+            {
+              reply: 'Then why does the Greek call the spirit “it”? The word is neuter. Your Bibles changed it to “he.”',
+              answer: 'The word “spirit” is neuter in Greek, you’re right, and so “it” follows the grammar. But grammar isn’t biology. The Greek word for “child” is neuter too, and nobody thinks that a child is a thing. For the same reason I wouldn’t rest my case on the places where the Greek has “he.” I’d rather ask what Jesus was promising to frightened friends. He said, “another Advocate” (John 14:16). Another like whom?',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'jwt-5',
+      objection: 'The Father has a name, Jehovah. The Son has a name, Jesus. The holy spirit has none. And Stephen saw only two in heaven, God and Jesus. Where was the third?',
+      response:
+        'Read the verse once more, because it does tell us where he was: “But Stephen, full of the Holy Spirit, looked intently into heaven” (Acts 7:55). He was in Stephen. That is just what Jesus had promised: “He abides with you and will be in you” (John 14:17). All three are in that verse. As for a name, plenty of persons in the Bible don’t have one. We aren’t told the names of most of the angels, or of Noah’s wife. Not being told a name doesn’t make someone a thing. And in Matthew 28 the Spirit shares in the one name with the Father and the Son.',
+      keyPoints: ['The Spirit is in the verse: he was filling Stephen.', 'Many persons in the Bible are not named.', 'In Matthew 28:19 he shares one name with the Father and the Son.'],
+      references: ['Acts 7:55-56', 'John 14:17', 'Matthew 28:19'],
+      followUps: [
+        {
+          reply: 'Revelation shows God’s throne and the Lamb. There is no third throne. If he were equal, he would be there.',
+          answer: 'He is there, in the book’s own way. John opens with a greeting from the one “who is and was and is to come,” from “the seven Spirits before His throne,” and from Jesus Christ (Revelation 1:4-5). Seven is the number of fullness in that book. And at the end of each letter to the churches, it’s Christ who has been speaking, and yet we read, “let him hear what the Spirit says” (Revelation 2:7). But it’s true that the Spirit doesn’t put himself forward. Jesus said that he wouldn’t: “He will glorify Me” (John 16:14).',
+          followUps: [
+            {
+              reply: 'But nobody in the Bible prays to the holy spirit or worships it. That’s strange, if it’s God.',
+              answer: 'It’s a good observation. The usual way in the Bible is to pray to the Father, through the Son, in the Spirit. He’s the one who helps us pray, so he’s mostly behind us and not in front of us. But he’s not left out. We’re baptized in his name, which is an act of worship. We’re told that we are his temple, and a temple is where God lives: “your body is a temple of the Holy Spirit who is in you” (1 Corinthians 6:19). Whose temple would you be, if he were only a force?',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'jwt-6',
+      objection: 'Three gods in one makes no sense. One plus one plus one is three. God gave us minds, and he wants us to know him, so he wouldn’t ask us to believe a contradiction.',
+      response:
+        'If I said that there are three gods and only one god, you’d be right, and I would give it up. But I say that there’s one God, who is three persons. A contradiction would be to say that God is one and three in the same way. It’s one being and three persons, and those aren’t the same thing. A stone is a being but no person. You’re one being and one person. God is one being and three persons. I can’t picture it, and I’ll tell you so. But I can’t picture a God who never began either, and you believe that. When we get to God, we ought to expect more than we can picture.',
+      keyPoints: ['A contradiction would be one and three in the same sense.', 'God is one in being and three in person.', 'Witnesses too believe things about God that no one can picture.'],
+      references: ['Isaiah 55:8-9', 'Romans 11:33-34'],
+      followUps: [
+        {
+          reply: 'When I don’t understand something about God, I wait for an explanation. You’ve simply given a mystery a name.',
+          answer: 'I didn’t start with the mystery. I started with the Bible’s own sentences, and I found that I couldn’t cross any of them out. There’s only one God. The Word was God. The Word was with God. You lied to the Holy Spirit, and you lied to God. If I make it simple by saying that Jesus is a lesser god, then I have more than one god, and that’s harder to fit with Isaiah than the Trinity is. Which of the sentences would you cross out to make it simple?',
+          followUps: [
+            {
+              reply: 'I wouldn’t cross any out. I would say that Jesus is a god in a lesser sense, as angels are, and that keeps God one.',
+              answer: 'Then tell me what I should do with him. May I pray to him, as Stephen did? May I worship him, as the angels are told to? May I trust him with my eternal life, and love him with all my heart? If I may, then he’s God to me in every way that counts. And if I may not, then I’ve lost the Jesus of the New Testament. This is why it matters. The Trinity isn’t a sum. It’s the reason why I can give myself to Jesus and not be an idolater.',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+  quiz: [
+    {
+      id: 'jwt-q1',
+      question: 'What do Christians believe about God?',
+      options: [
+        'There is one God, who is three persons',
+        'There is one God, who made two lesser gods',
+        'There is one person, who plays three parts',
+        'There are three gods, who work together',
+      ],
+      answer: 0,
+      explanation: 'Say this plainly at the start. A Witness has often been told that you believe something else.',
+    },
+    {
+      id: 'jwt-q2',
+      question: 'Which two questions does this lesson keep apart when we speak of God?',
+      options: [
+        'How old is he, and how strong is he?',
+        'What is he, and who is he?',
+        'Where is he, and when did he begin?',
+        'What does he want, and how does he feel?',
+      ],
+      answer: 1,
+      explanation: 'One “what” and three “whos.” So we do not say that one equals three.',
+    },
+    {
+      id: 'jwt-q3',
+      question: 'A Witness says that the word “Trinity” is not in the Bible. What is the best first reply?',
+      options: [
+        'Say that the Bible is not the place to learn about God',
+        'Agree, and ask whether what it stands for is there',
+        'Say that the word was taken out by later copyists',
+        'Deny it, and look for the word in an old translation',
+      ],
+      answer: 1,
+      explanation: '“Governing Body” is not in the Bible either. The question is whether the thing is there.',
+    },
+    {
+      id: 'jwt-q4',
+      question: 'What do you get if you drop “there is only one God” from what the Bible says?',
+      options: [
+        'One person with three masks',
+        'What Witnesses teach about Jesus',
+        'No god at all',
+        'Three gods',
+      ],
+      answer: 3,
+      explanation: 'Only the Trinity keeps every piece.',
+    },
+    {
+      id: 'jwt-q5',
+      question: 'What do you get if you say that Father, Son and Spirit are the same person?',
+      options: [
+        'Three gods who agree',
+        'One God and two angels',
+        'One person with three masks',
+        'What the Nicene Creed teaches',
+      ],
+      answer: 2,
+      explanation: 'But at the river Jordan the three are there together, and they are not one another.',
+    },
+    {
+      id: 'jwt-q6',
+      question: 'What happened when Jesus was baptized?',
+      options: [
+        'The Spirit came down on him and the Father spoke from heaven',
+        'The Spirit spoke from heaven and the Son was silent',
+        'The Father came down to the river and stood beside him',
+        'The Father, the Son and the Spirit became one person',
+      ],
+      answer: 0,
+      explanation: 'Jesus was not throwing his voice. All three are there (Matthew 3:16-17).',
+    },
+    {
+      id: 'jwt-q7',
+      question: 'How does the New World Translation put “the Spirit of God” in Genesis 1:2?',
+      options: [
+        '“God’s only Son”',
+        '“God’s active force”',
+        '“God’s archangel”',
+        '“God’s breath of life”',
+      ],
+      answer: 1,
+      explanation: 'It fits their belief that the holy spirit is a power and not a person.',
+    },
+    {
+      id: 'jwt-q8',
+      question: 'Which of these reasons do Witnesses give for thinking that the spirit is not a person?',
+      options: [
+        'It is called an angel in the book of Daniel',
+        'It is poured out, and people are filled with it',
+        'It is said to have been created on the first day',
+        'It is never mentioned in the New Testament',
+      ],
+      answer: 1,
+      explanation: 'It is a fair point. But David and Paul also say that they were poured out.',
+    },
+    {
+      id: 'jwt-q9',
+      question: 'What do Witnesses point out about Stephen’s vision in Acts 7?',
+      options: [
+        'He saw nothing, because he had been blinded',
+        'He saw an angel who called himself the spirit',
+        'He saw God and Jesus, but no third person',
+        'He saw three thrones, and one was empty',
+      ],
+      answer: 2,
+      explanation: 'The same verse says where the Spirit was: Stephen was “full of the Holy Spirit.”',
+    },
+    {
+      id: 'jwt-q10',
+      question: 'What does the Holy Spirit say in Acts 13:2?',
+      options: [
+        '“Set out at once for Rome, for the emperor has called for both of you to come”',
+        '“Set the captives free, for the day of the Lord has come”',
+        '“Set apart for Me Barnabas and Saul for the work to which I have called them”',
+        '“Set your minds on things above, for the end of the world is near”',
+      ],
+      answer: 2,
+      explanation: 'It has “for me” and “I have called” in their Bible too. A force does not say “I.”',
+    },
+    {
+      id: 'jwt-q11',
+      question: 'How does the Spirit give gifts to God’s people, according to 1 Corinthians 12:11?',
+      options: [
+        'As he himself decides',
+        'As each person asks for them',
+        'In the order of their baptism',
+        'As the elders think best',
+      ],
+      answer: 0,
+      explanation: 'Their Bible has “just as it wills.” What kind of thing has a will?',
+    },
+    {
+      id: 'jwt-q12',
+      question: 'What did Peter say about the lie that Ananias told to the Holy Spirit?',
+      options: [
+        'He had lied to God',
+        'He had lied to an angel',
+        'He had lied to Moses',
+        'He had lied to nobody',
+      ],
+      answer: 0,
+      explanation: 'You can lie only to a person, and Peter says which person it was (Acts 5:3-4).',
+    },
+    {
+      id: 'jwt-q13',
+      question: 'What does Paul tell us not to do to the Holy Spirit in Ephesians 4:30?',
+      options: [
+        'Grieve him',
+        'Send him away',
+        'Name him',
+        'Speak to him',
+      ],
+      answer: 0,
+      explanation: 'You cannot hurt the feelings of a force.',
+    },
+    {
+      id: 'jwt-q14',
+      question: 'What does the Spirit do for us when we do not know how to pray?',
+      options: [
+        'He asks an angel to help',
+        'He writes the prayer down',
+        'He waits until we know',
+        'He prays for us',
+      ],
+      answer: 3,
+      explanation: '“The Spirit Himself intercedes for us” (Romans 8:26).',
+    },
+    {
+      id: 'jwt-q15',
+      question: 'What does it tell us that people can blaspheme against the Holy Spirit?',
+      options: [
+        'He is a name for the whole people of Israel',
+        'He is someone who can be sinned against',
+        'He is a power that wears out with time',
+        'He is another word for the Scriptures',
+      ],
+      answer: 1,
+      explanation: 'Jesus speaks of it in Mark 3:29. It makes no sense to insult a force.',
+    },
+    {
+      id: 'jwt-q16',
+      question: 'Why does the book of Acts matter in this question?',
+      options: [
+        'It was written by one of the Twelve',
+        'It tells what happened, and it is not a poem',
+        'It was the first book of the Bible to be written',
+        'It is the only book that mentions the Spirit',
+      ],
+      answer: 1,
+      explanation: 'Poems speak of things as persons. Acts reports an order that the Spirit gave, and two men who obeyed it.',
+    },
+    {
+      id: 'jwt-q17',
+      question: 'When Jesus promised “another Advocate,” who was the first one?',
+      options: [
+        'Moses',
+        'Jesus himself',
+        'John the Baptist',
+        'The archangel Michael',
+      ],
+      answer: 1,
+      explanation: '“Another” means that they already had one. The same word is used of Jesus in 1 John 2:1.',
+    },
+    {
+      id: 'jwt-q18',
+      question: 'What does the word “Advocate” in John 14 mean?',
+      options: [
+        'Someone called to your side to help and speak for you',
+        'Someone who keeps the records of what you have done',
+        'A judge who decides between two sides',
+        'A power that makes a person stronger than others',
+      ],
+      answer: 0,
+      explanation: 'The Spirit would teach them, remind them, guide them and speak to them, as Jesus had done.',
+    },
+    {
+      id: 'jwt-q19',
+      question: 'Which of these will the Advocate do, according to John 16:14?',
+      options: [
+        'Take Jesus’ place on the throne',
+        'Write a new law',
+        'Announce the year of the end',
+        'Glorify Jesus',
+      ],
+      answer: 3,
+      explanation: '“He will glorify Me by taking from what is Mine and disclosing it to you.”',
+    },
+    {
+      id: 'jwt-q20',
+      question: 'Why does this lesson advise you not to rest your case on the Greek pronouns?',
+      options: [
+        'Nobody today is able to read Greek pronouns with any certainty',
+        'Witnesses are not allowed to talk about Greek grammar',
+        '“He” may only follow the grammar of the word for “advocate”',
+        'The oldest manuscripts have left out all of the pronouns',
+      ],
+      answer: 2,
+      explanation: 'Rest on what the Spirit does. He does everything that Jesus had done for them.',
+    },
+    {
+      id: 'jwt-q21',
+      question: 'What is striking about the words of baptism in Matthew 28:19?',
+      options: [
+        'There are three “names,” each with a different baptism of its own',
+        'There is a warning not to use the name of the Holy Spirit',
+        'There is one “name” for the Father, the Son and the Holy Spirit',
+        'There is no mention of the Son, because he is the one speaking',
+      ],
+      answer: 2,
+      explanation: 'It would be a strange name to give your life to, if it were God, an angel and a force.',
+    },
+    {
+      id: 'jwt-q22',
+      question: 'What does Paul wish the Corinthians from the Holy Spirit in 2 Corinthians 13:14?',
+      options: [
+        'Victory',
+        'Rest',
+        'Fellowship',
+        'Riches',
+      ],
+      answer: 2,
+      explanation: 'He puts the Lord Jesus, God and the Holy Spirit side by side, as the one source of every blessing.',
+    },
+    {
+      id: 'jwt-q23',
+      question: 'How does Ephesians 2:18 show the Trinity at work in our salvation?',
+      options: [
+        'Through Moses, by the law, we come to the Son',
+        'Through Christ, by one Spirit, we come to the Father',
+        'Through the angels, by prayer, we come to the Spirit',
+        'Through the church, by works, we come to the Father',
+      ],
+      answer: 1,
+      explanation: 'From first to last it is God who saves us. He did not hand the work to anyone else.',
+    },
+    {
+      id: 'jwt-q24',
+      question: 'What did the bishop Ignatius call Jesus, on his way to die about AD 110?',
+      options: [
+        '“Our archangel”',
+        '“Our great prophet”',
+        '“Our God”',
+        '“Our second king”',
+      ],
+      answer: 2,
+      explanation: 'That was some two hundred years before Constantine.',
+    },
+    {
+      id: 'jwt-q25',
+      question: 'What did Athenagoras tell the emperor about Christians, about AD 177?',
+      options: [
+        'They would take up the emperor’s religion if he spared them',
+        'They believe that Jesus was the first of the angels to be made',
+        'They worship one person who has gone by three different names',
+        'They speak of God the Father, God the Son and the Holy Spirit',
+      ],
+      answer: 3,
+      explanation: 'He said that they declare “both their power in union and their distinction in order.”',
+    },
+    {
+      id: 'jwt-q26',
+      question: 'Who wrote of “the Trinity, of God, and His Word, and His wisdom” about AD 180?',
+      options: [
+        'Charles Taze Russell',
+        'Arius of Alexandria',
+        'The emperor Constantine',
+        'Theophilus of Antioch',
+      ],
+      answer: 3,
+      explanation: 'The word was in use long before the Council of Nicaea.',
+    },
+    {
+      id: 'jwt-q27',
+      question: 'What did the Council of Nicaea do in 325?',
+      options: [
+        'It decided which books would be put into the Bible',
+        'It took the idea of three gods from the religion of Egypt',
+        'It voted for the first time to worship Jesus as God',
+        'It chose careful words, because some taught that the Son was made',
+      ],
+      answer: 3,
+      explanation: 'A word for a belief usually comes after the belief.',
+    },
+    {
+      id: 'jwt-q28',
+      question: 'What should you not claim about the earliest Christian writers?',
+      options: [
+        'That they baptized in the threefold name',
+        'That they worshiped Jesus as God',
+        'That they lived before Constantine',
+        'That they had every detail worked out',
+      ],
+      answer: 3,
+      explanation: 'Some of them say things that sound clumsy to us, and a Witness may have a list. Claim what is true.',
+    },
+    {
+      id: 'jwt-q29',
+      question: 'A Witness says that John 17:3 calls the Father “the only true God.” What does Jesus set him against?',
+      options: [
+        'Moses',
+        'The Son',
+        'The Holy Spirit',
+        'False gods',
+      ],
+      answer: 3,
+      explanation: 'He does not say that only the Father is the true God. And he puts knowing himself beside knowing the Father.',
+    },
+    {
+      id: 'jwt-q30',
+      question: 'What does Jesus ask for two verses later, in John 17:5?',
+      options: [
+        'The glory that belongs to the greatest of the angels',
+        'The glory that Moses had when he came down the mountain',
+        'The glory he had with the Father before the world existed',
+        'The glory he would be given for the first time in 1914',
+      ],
+      answer: 2,
+      explanation: 'God says that he will not yield his glory to another (Isaiah 42:8).',
+    },
+    {
+      id: 'jwt-q31',
+      question: 'How does Jude 4 help with the word “only” in John 17:3?',
+      options: [
+        'It says that the word “only” was added by a copyist',
+        'It calls Michael the only one who may rebuke the devil',
+        'It says that only the Spirit knows who the true God is',
+        'It calls Jesus “our only Lord,” yet the Father is Lord too',
+      ],
+      answer: 3,
+      explanation: 'The Father and the Son are not two rivals. They are one God.',
+    },
+    {
+      id: 'jwt-q32',
+      question: 'Who else in the Bible is said to be “poured out”?',
+      options: [
+        'David and Paul',
+        'Adam and Eve',
+        'Moses and Aaron',
+        'Mary and Martha',
+      ],
+      answer: 0,
+      explanation: 'Pictures like this do not settle whether someone is a person.',
+    },
+    {
+      id: 'jwt-q33',
+      question: '“God speaks through his spirit as you speak through a telephone.” What is wrong with the picture?',
+      options: [
+        'A telephone does not hear, or pray to the one who holds it',
+        'The Spirit speaks only in the Old Testament and not the New',
+        'God never speaks to people who live far away from him',
+        'A telephone can be used by only one person at a time',
+      ],
+      answer: 0,
+      explanation: 'The Spirit speaks what he hears (John 16:13), and he prays to God for us (Romans 8:27).',
+    },
+    {
+      id: 'jwt-q34',
+      question: 'Where was the Holy Spirit when Stephen looked into heaven?',
+      options: [
+        'He is not in the story',
+        'In the temple',
+        'On an empty throne',
+        'In Stephen',
+      ],
+      answer: 3,
+      explanation: '“But Stephen, full of the Holy Spirit, looked intently into heaven.” All three are in the verse.',
+    },
+    {
+      id: 'jwt-q35',
+      question: 'What does it show that the Spirit is not given a personal name?',
+      options: [
+        'He is a thing, for every person in the Bible has a name',
+        'He did not exist until after the resurrection of Jesus',
+        'Very little, for many persons in the Bible are not named',
+        'His name was lost when the first copies wore out',
+      ],
+      answer: 2,
+      explanation: 'We do not know the names of most angels, or of Noah’s wife. And in Matthew 28 he shares the one name.',
+    },
+    {
+      id: 'jwt-q36',
+      question: 'What does 1 Corinthians 6:19 call the body of a believer?',
+      options: [
+        'A tent for the angels',
+        'A house without a door',
+        'A temple of the Holy Spirit',
+        'A gift from Moses',
+      ],
+      answer: 2,
+      explanation: 'A temple is where God lives.',
+    },
+    {
+      id: 'jwt-q37',
+      question: 'Why is “one God in three persons” not a contradiction?',
+      options: [
+        'He is one in heaven and becomes three when he comes down to earth',
+        'He is one in being and three in person, not one and three in the same way',
+        'He is three gods who agree so well that they can be counted as one',
+        'He is sometimes one and sometimes three, as he chooses to show himself to us',
+      ],
+      answer: 1,
+      explanation: 'A stone is a being but no person. You are one being and one person. God is one being and three persons.',
+    },
+    {
+      id: 'jwt-q38',
+      question: 'A Witness says that Jesus is “a god in a lesser sense.” What problem does this bring?',
+      options: [
+        'It makes the Father less than the Son',
+        'It leaves more than one god, which Isaiah rules out',
+        'It makes the angels equal to the Father',
+        'It leaves no god at all, which the psalms rule out',
+      ],
+      answer: 1,
+      explanation: 'Ask which of the Bible’s sentences they would cross out to make it simple.',
+    },
+    {
+      id: 'jwt-q39',
+      question: 'Why does the Trinity matter for the way you treat Jesus?',
+      options: [
+        'You can worship him and trust him fully without being an idolater',
+        'You can wait to trust him until you understand everything',
+        'You can admire him as a teacher without having to follow him',
+        'You can pray to the angels as well, because he is one of them',
+      ],
+      answer: 0,
+      explanation: 'It is not a sum. It is the reason why you can give yourself to him.',
+    },
+    {
+      id: 'jwt-q40',
+      question: 'Peter tells Ananias, “You have not lied to men.” What had he just said that Ananias had lied to?',
+      options: [
+        'The Holy Spirit',
+        'The twelve apostles',
+        'The church treasurer',
+        'The high priest',
+      ],
+      answer: 0,
+      explanation: 'In the next breath he says that it was God. To lie to the Spirit is to lie to God.',
+    },
+  ],
+  furtherReading: [
+    'What Is the Holy Spirit? and Is the Trinity Doctrine in the Bible?, on jw.org',
+    'The Athanasian Creed, in the Book of Common Prayer',
+    'Ignatius of Antioch, To the Ephesians, chapters 7 and 18; Athenagoras, A Plea for the Christians, chapter 10; Theophilus of Antioch, To Autolycus, book 2, chapter 15 (translations at newadvent.org)',
+    'Fred Sanders, The Triune God (Zondervan, 2016)',
+    'Gordon D. Fee, God’s Empowering Presence: The Holy Spirit in the Letters of Paul (Hendrickson, 1994)',
+    'Robert Letham, The Holy Trinity (rev. ed., P&R, 2019)',
+  ],
+};
