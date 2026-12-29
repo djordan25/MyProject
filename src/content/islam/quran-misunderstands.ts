@@ -4,7 +4,7 @@ export const quranMisunderstands: Topic = {
   id: 'islam-misunderstands-christianity',
   title: 'The Quran Misunderstands Christianity',
   icon: '?',
-  summary: 'An all-knowing author would know what Christians believe. The Quran repeatedly gets it wrong.',
+  summary: 'An all-knowing author would know what Christians believe. Where does the Quran describe something else?',
   lesson: [
     {
       heading: 'The test',
@@ -32,7 +32,7 @@ export const quranMisunderstands: Topic = {
       references: ['Quran 6:101', 'Quran 112:3', 'John 1:1-14', 'Luke 1:35', 'Hebrews 1:1-3'],
     },
     {
-      heading: 'Mistake 3: Mary, sister of Aaron, daughter of Imran',
+      heading: 'A question: Mary, sister of Aaron, daughter of Imran',
       keyLine: 'The Quran’s names for Mary match those of Moses’ sister, but raise this as a question, not as a proven error.',
       body: [
         'The Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12). In the Bible, Amram (Imran) was the father of Aaron, Moses and their sister Miriam (Numbers 26:59) — well over a thousand years before Jesus. In Arabic, Mary and Miriam are the same name (Maryam).',
@@ -42,7 +42,7 @@ export const quranMisunderstands: Topic = {
       references: ['Quran 19:28', 'Quran 66:12', 'Numbers 26:59', 'Exodus 15:20', 'Sahih Muslim 2135'],
     },
     {
-      heading: 'Mistake 4: The Gospel as a book given to Jesus',
+      heading: 'Mistake 3: The Gospel as a book given to Jesus',
       keyLine: 'The Quran treats the Gospel as a book given to Jesus, but the gospel is the good news about him proclaimed by his apostles.',
       body: [
         'The Quran presents the Injil as a book God “gave” to Jesus, as the Torah was given to Moses (Quran 5:46, 57:27). But Jesus did not bring a book. The gospel is the good news about Jesus — his life, death and resurrection — proclaimed by his apostles (Mark 1:1; 1 Corinthians 15:1-4).',
@@ -50,7 +50,7 @@ export const quranMisunderstands: Topic = {
       references: ['Quran 5:46', 'Quran 57:27', 'Mark 1:1', '1 Corinthians 15:1-4'],
     },
     {
-      heading: 'Mistake 5: Stories from later legends',
+      heading: 'Mistake 4: Stories from later legends',
       keyLine: 'The Quran’s stories of Jesus that match later legends are most naturally explained by an author absorbing what was around him.',
       body: [
         'The Quran includes stories about Jesus that appear nowhere in the Bible: Jesus speaking from the cradle (Quran 19:29-30) and making clay birds come to life (Quran 3:49; 5:110). The clay birds match a legend in the second-century Infancy Gospel of Thomas, and the cradle speech has a parallel in the Arabic Infancy Gospel, which in its present form may be later than the Quran. Neither is in the first-century Gospels, which appeal to eyewitness testimony.',

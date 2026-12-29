@@ -120,7 +120,7 @@ export const islam: Record<string, OtherWays> = {
   },
   'cd-2': {
     short: 'Then God fooled Jesus’ own mother and friends, and let the mistake spread for 600 years. Every eyewitness source says it was Jesus.',
-    ask: 'Would God trick Jesus’ mother into thinking she saw her son die? And why didn’t the other man say who he was?',
+    ask: 'Would God trick Jesus’ mother into thinking she saw her son die? And why does no early account speak of a mix-up?',
   },
   'cd-2.0': {
     short: 'I’m not asking what God can do, but what he did. A God who doesn’t lie wouldn’t trick Jesus’ mother and friends.',
@@ -197,7 +197,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'Was that a command for all believers in every age, or for one people at one time? What did Jesus tell his followers to do?',
   },
   'mw-2.0': {
-    short: 'For one people, once, as a judgment. The Bible has no standing order to fight unbelievers.',
+    short: 'Israel had laws of war, and some are hard to read. They were for one nation, long ago. Jesus gave his church no such order.',
     ask: 'Where does the Bible tell believers today to fight unbelievers until they submit?',
   },
   'mw-3': {
@@ -210,10 +210,10 @@ export const islam: Record<string, OtherWays> = {
   },
   'mw-4': {
     short: 'He did, and that’s to his credit. But the same hadith tells his armies to fight people who refuse Islam and the tax.',
-    ask: 'That’s true. But rules for fighting well don’t tell us whether a prophet should spread his message by fighting. What do you think?',
+    ask: 'That’s true. But rules for fighting well don’t tell us whether a prophet should extend his rule by war. What do you think?',
   },
   'mw-4.0': {
-    short: 'Perhaps they were. But my question is whether a prophet should spread his message by fighting at all.',
+    short: 'Perhaps they were. But my question is whether a prophet should extend his rule by war at all.',
     ask: 'Is the question how gently he fought, or whether God’s message should be spread by fighting?',
   },
   // From Recitation to Book

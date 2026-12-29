@@ -31,7 +31,7 @@ export const crucifixionDenial: Topic = {
       heading: 'The Quran’s own problems',
       keyLine: 'If someone else was made to look like Jesus, God deceived the disciples whom the Quran itself praises as true believers.',
       body: [
-        'Divine deception: if God made someone else look like Jesus, then God deceived Jesus’ mother, his disciples and the watching crowd. That deception produced the entire Christian faith. Quran 3:54 calls Allah “the best of schemers.” (ClearQuran has “the Best of planners.” The Arabic word, makr, means plotting or scheming; where God is its subject, the Quran uses it of his counter-plot against plotters.) Would a God of truth found a worldwide false religion by trickery?',
+        'Divine deception: if God made someone else look like Jesus, then God deceived Jesus’ mother, his disciples and the watching crowd. That deception produced the entire Christian faith. Quran 3:54 calls Allah “the best of schemers.” (ClearQuran has “the Best of planners.” The Arabic word, makr, means plotting or scheming; where God is its subject, the Quran uses it of his counter-plot against plotters.) Is that how a God of truth would act?',
         'The disciples: the Quran calls Jesus’ disciples Allah’s helpers and says that Allah strengthened those who believed until “they became the uppermost” (Quran 61:14; see also 3:52-55). Yet those very disciples proclaimed the death and resurrection of Jesus (Acts 2:23-24, 32). If God supported them, he supported their message.',
         'Quran 19:33: Jesus says “Peace on me the day I was born, and the day I die, and the day I shall be raised alive.” Nothing in the verse hints that his death is still to come, though “raised alive” is usually taken to mean the general resurrection.',
         'In Quran 3:55 Allah tells Jesus, “I am gathering thee and causing thee to ascend unto Me.” ClearQuran translates the first part “I am terminating your life.” The Arabic word is mutawaffika, from the verb the Quran most often uses for God taking people in death, though it also uses it of sleep (Quran 39:42).',
@@ -130,7 +130,7 @@ export const crucifixionDenial: Topic = {
       ],
       objection: 'Someone else — maybe Judas — was made to look like Jesus and crucified instead.',
       response:
-        'Think about what that means. God would have deceived Mary, the apostles and everyone present, and then let the deception spread into the world’s largest religion for 600 years before correcting it. And the substitute presumably let himself be crucified without ever saying, “I’m not Jesus!” Every eyewitness source says it was Jesus. One verse written six centuries later can’t overturn that.',
+        'Think about what that means. God would have deceived Mary, the apostles and everyone present, and then let the deception spread into the world’s largest religion for 600 years before correcting it. One later report says that the substitute protested, yet none of the early accounts of the crucifixion mentions it. Every eyewitness source says it was Jesus. One verse written six centuries later can’t overturn that.',
       keyPoints: ['Makes God the author of Christianity’s “error.”', 'No first-century source supports it.', 'Quran 4:157 itself mentions no substitute.'],
       references: ['Quran 4:157', 'Quran 3:54', 'John 19:25-27', 'John 19:35'],
     },

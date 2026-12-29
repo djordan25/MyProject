@@ -4,7 +4,7 @@ export const shiaSources: Topic = {
   id: 'shia-sources',
   title: 'The Shia, the Companions and the Quran',
   icon: '📜',
-  summary: 'If most of Muhammad’s leading companions wronged Ali, what becomes of the Quran they collected? The dilemma, the early Shia reports of alteration, Shia hadith, taqiyya and temporary marriage, stated accurately and fairly.',
+  summary: 'If most of Muhammad’s leading companions wronged Ali, what becomes of the Quran they collected? The dilemma, the early Shia reports of alteration, Shia hadith, taqiyya and temporary marriage.',
   lesson: [
     {
       heading: 'How the Shia see the companions',

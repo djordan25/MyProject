@@ -285,7 +285,7 @@ export const sunniSalafiSufi: Topic = {
           followUps: [
             {
               reply: 'In our law a person who leaves Islam deserves death. You are asking me to risk that.',
-              answer: 'I know. Bukhari records the command to kill whoever changes his religion (Sahih al-Bukhari 6922). It is one reason to ask whether a faith that holds people by that threat is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
+              answer: 'I know. Bukhari records the command to kill whoever changes his religion (Sahih al-Bukhari 6922). It is one reason to ask whether a law that threatens those who leave is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
             },
           ],
         },

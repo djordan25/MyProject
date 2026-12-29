@@ -117,7 +117,7 @@ export const quranSources: Topic = {
           followUps: [
             {
               reply: 'Then Allah revealed the true account, and the Protoevangelium happens to preserve part of it. Agreement with an older book does not prove dependence on it.',
-              answer: 'Agreement in one place would not. The pattern does. Again and again, where the Quran adds to the Bible’s account, the addition matches a story first found in later legend and never in the earliest sources: the clay birds, Mary in the temple, Abraham’s furnace. In Quran 5:32 it gives as God’s decree a sentence from the rabbis’ own argument in the Mishnah. If the Quran had independent access to the facts, we would expect it sometimes to side with the first-century witnesses against the later legends. It never does.',
+              answer: 'Agreement in one place would not. The pattern does. Again and again, where the Quran adds to the Bible’s account, the addition matches a story first found in later legend and never in the earliest sources: the clay birds, Mary in the temple, Abraham’s furnace. In Quran 5:32 it gives as God’s decree a sentence from the rabbis’ own argument in the Mishnah. If the Quran had independent access to the facts, we would expect it sometimes to side with the first-century witnesses against the later legends. I know of no clear case where it does.',
             },
           ],
         },
@@ -895,7 +895,7 @@ export const quranSources: Topic = {
         'That it would sometimes side with the first-century witnesses',
       ],
       answer: 3,
-      explanation: 'We would expect it sometimes to side with the first-century witnesses against the later legends. It never does.',
+      explanation: 'We would expect it sometimes to side with the first-century witnesses against the later legends. The lesson knows of no clear case where it does.',
     },
   ],
 };

@@ -56,7 +56,7 @@ export const sunniOverview: Topic = {
       argument: [
         'Sunni Islam holds that Muhammad’s example, as recorded in the sound hadith, binds every Muslim (Quran 33:21).',
         'The hadith Sunnis count most sound record that he commanded death for those who leave Islam (Sahih al-Bukhari 6922).',
-        'Therefore a Sunni must either defend that command as God’s will for all time, or give up the claim that these books and this example are binding.',
+        'Therefore a Sunni has to say how that command applies: as God’s law for all time, as the classical schools held, or as a rule for treason in its own day, as some scholars now argue.',
       ],
       references: ['Quran 33:21', 'Quran 33:36', 'Sunan Abi Dawud 4604', 'Sahih al-Bukhari 6922', 'Sahih al-Bukhari 6878', 'Sahih al-Bukhari 6923', 'Sahih al-Bukhari 6830', 'Sahih al-Bukhari 5133', 'Sahih al-Bukhari 25', '1 Peter 2:21-23'],
     },
@@ -750,11 +750,11 @@ export const sunniOverview: Topic = {
       options: [
         'Admit that the four schools never ruled on apostasy at all',
         'Accept that the apostasy reports in Bukhari are weak and set them aside',
-        'Hold that the command applied only to traitors in time of war',
-        'Defend it as God’s will for all time, or give up that the example binds',
+        'Give up Islam, since nothing can be said in defense of the command',
+        'Say how it applies: as law for all time, or as a rule for its own day',
       ],
       answer: 3,
-      explanation: 'If the example binds and the sound hadith record the command, a Sunni must defend it or give up the claim that these books and this example bind.',
+      explanation: 'If the example binds and the sound hadith record the command, it cannot just be passed over. The classical schools held it to be law for all time, and some scholars now argue that it was about treason in its own day.',
     },
     {
       id: 'sno-q42',

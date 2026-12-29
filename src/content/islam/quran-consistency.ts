@@ -21,7 +21,7 @@ export const quranConsistency: Topic = {
       body: [
         'The Quran says the heavens and earth were created in six days (Quran 7:54; 50:38).',
         'But Quran 41:9-12 gives a breakdown: the earth in two days (41:9), then mountains and sustenance in four days (41:10), then the seven heavens in two days (41:12). That totals eight.',
-        'Muslim commentators reconcile this by saying the “four days” include the first two. Expect that answer, and grant that harmonizing is legitimate: Christians do the same with the Gospels. The point is the standard. Quran 4:82 stakes the Quran’s divine origin on the absence of contradiction, so every passage that needs rescuing counts against its own test.',
+        'Muslim commentators reconcile this by saying the “four days” include the first two. Expect that answer, and grant that harmonizing is legitimate: Christians do the same with the Gospels. The point is the standard. Quran 4:82 stakes the Quran’s divine origin on the absence of contradiction, so ask of each explanation whether it comes from the text or has to be added to it. Expect to be asked the same about the Gospels.',
       ],
       references: ['Quran 7:54', 'Quran 50:38', 'Quran 41:9-12'],
     },

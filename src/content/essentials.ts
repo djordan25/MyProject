@@ -194,7 +194,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
   'islam-crucifixion': [
     ['0-1 They slew him…so to them.', '2-4 The Arabic for…no other man.', '6 It was recited…miles from Jerusalem.'],
     ['0 The Old Testament…53:5-12; Zechariah 12:10).', 'v Isaiah 53:5-12 #53:5', '1-2 Jesus repeatedly predicted…on this point.', '4-5 Paul passes on…2:2; Galatians 6:14).'],
-    ['0-1 Divine deception: if…entire Christian faith.', '5 Would a God…religion by trickery?', '6-8 The disciples: the…supported their message.'],
+    ['0-1 Divine deception: if…entire Christian faith.', '5 Is that how…truth would act?', '6-8 The disciples: the…supported their message.'],
     ['1 Al-Tabari records several…which it was.', '2-4 Al-Tabari himself prefers…cast Jesus’ likeness.', '5-7 None of these…commentators’ own position.', '8-9 Use this when…do you know?'],
   ],
   'islam-muhammad-tested': [
@@ -207,8 +207,8 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['0 Quran 33:37 records…(rest of) believers.”', '1-2 When Quran 33:51…fulfilling your wishes', '3-6 Sahih al-Bukhari 5133…for all time?', '7-8 Contrast Jesus, who…ransom for many'],
   ],
   'islam-muhammad-warfare': [
-    ['v Quran 33:21 #33:21', '1-2 Calling him a…in Islam’s name.'],
-    ['2-3 The Quran’s commands…being brought low', '4-5 Muhammad said, “I…safe from him.', '6 His companion Zaid…(Sahih al-Bukhari 3949).'],
+    ['v Quran 33:21 #33:21', '1-3 Calling him a…friend is like.'],
+    ['2-3 The Quran’s commands…being brought low', '4-6 Muhammad said, “I…tribute (Quran 9:29).', '7 His companion Zaid…(Sahih al-Bukhari 3949).'],
     ['0-1 The Quran regulates…for the messenger…', '2-4 Muhammad raided Bani…gathering against him.', '5-6 Captive women became…(Sahih Muslim 1456).'],
     ['0-1 After the Jewish…(Sahih al-Bukhari 3043).', '3 One of the…says four hundred.', '4-6 Muhammad asked who…(Sahih al-Bukhari 4037).', '7 The biographies add…Muhammad after Badr.'],
     ['0-1 Jesus had the…by the sword', '3-4 When his disciples…them” (Luke 23:34).', 'v Romans 5:10 #5:10'],
@@ -246,7 +246,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
   ],
   'islam-quran-consistency': [
     ['0 Will they not…therein much incongruity', '1-4 ClearQuran has “much…Quran has none.', '5-6 Handle this fairly.…should know them.'],
-    ['0-2 The Quran says…That totals eight.', '3-4 Muslim commentators reconcile…with the Gospels.', '5-6 The point is…its own test.'],
+    ['0-2 The Quran says…That totals eight.', '3-4 Muslim commentators reconcile…with the Gospels.', '5-7 The point is…about the Gospels.'],
     ['0-3 “There is no…is the jizyah.', '4-5 Muhammad said he…(Sahih al-Bukhari 6922).', '6-7 Some classical commentators…not to convert.'],
     ['0 Quran 2:62 and…with their Lord.”', '1-3 But the Quran…three,” have disbelieved.', '4-5 Muslims reconcile these…in opposite directions.', '6-7 One thing should…confess about Jesus.'],
     ['0-1 The Quran’s penalty…married or single.', '2-3 But Umar said…missing a verse.'],

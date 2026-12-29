@@ -187,7 +187,7 @@ export const hadithReliability: Topic = {
           followUps: [
             {
               reply: 'A sound chain is not the only test. Scholars also examine the content. A report that contradicts the Quran or sound reason is rejected, however good its chain.',
-              answer: 'That principle exists, but look at what it does. It makes your present judgment the test of what Muhammad said, when the hadith were supposed to tell you what he said. And who decides what contradicts the Quran? The classical Sunni scholars knew the Quran by heart, and they accepted the report of the spell (Sahih al-Bukhari 5763) and of Aisha’s age at marriage (Sahih al-Bukhari 5134). They saw no contradiction. The Mutazilites did reject the spell report, but Sunni scholarship as a whole did not follow them, and the objection to Aisha’s age arrived only with modern discomfort, not with new evidence.',
+              answer: 'That principle exists, but look at what it does. It makes your present judgment the test of what Muhammad said, when the hadith were supposed to tell you what he said. And who decides what contradicts the Quran? The classical Sunni scholars knew the Quran by heart, and they accepted the report of the spell (Sahih al-Bukhari 5763) and of Aisha’s age at marriage (Sahih al-Bukhari 5134). They saw no contradiction. The Mutazilites did reject the spell report, but Sunni scholarship as a whole did not follow them, and the objection to Aisha’s age is modern. The classical scholars, who knew the reports well, did not raise it.',
               followUps: [
                 {
                   reply: 'Not only modern Muslims. Some scholars in every age have questioned particular reports in the Sahih collections.',

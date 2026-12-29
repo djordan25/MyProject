@@ -194,7 +194,7 @@ export const noiAnswering: Topic = {
                     {
                       reply: 'The Old Testament told Israel to buy slaves from the nations and keep them for life. That is your God speaking, not a slave-master.',
                       answer:
-                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation, under a law that also punished kidnapping with death and forbade returning a runaway (Deuteronomy 23:15-16), which would have outlawed both the Atlantic trade and the fugitive slave laws. Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those whom your right hands possess” (Quran 4:24), meaning slaves and captives.',
+                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation, under a law that also punished kidnapping with death and forbade returning a runaway (Deuteronomy 23:15-16), which would have outlawed both the Atlantic trade and the fugitive slave laws. Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those whom your right hands possess” (Quran 4:24), meaning slaves and captives. Muslims today say that slavery is over and must not return, and I am glad of it. I am only comparing what the two books say.',
                     },
                   ],
                 },

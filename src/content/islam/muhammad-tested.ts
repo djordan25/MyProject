@@ -24,7 +24,7 @@ export const muhammadTested: Topic = {
       references: ['1 John 4:1', 'Deuteronomy 13:1-5', 'Galatians 1:8', '1 John 2:22-23', 'Quran 19:88-92', 'Quran 4:157'],
     },
     {
-      heading: 'Muhammad’s own doubts about the source',
+      heading: 'Muhammad’s fear after the first revelation',
       keyLine: 'In Bukhari’s account of the first revelation, Muhammad’s assurance came from his wife and her cousin.',
       body: [
         'After the first revelation in the cave of Hira, Muhammad returned home trembling, saying “Cover me!” and telling Khadija that he was afraid for himself. It was Khadija who reassured him, and her Christian cousin Waraqa who told him that this was the Namus sent to Moses, a word Muslims understand as the angel Gabriel (Sahih al-Bukhari 3).',
@@ -75,7 +75,7 @@ export const muhammadTested: Topic = {
       references: ['Quran 47:19', 'Quran 48:2', 'Quran 46:9', 'Sahih al-Bukhari 6307', 'Sahih al-Bukhari 1243', 'Sahih al-Bukhari 3431', 'John 8:46', 'Hebrews 4:15'],
     },
     {
-      heading: 'Revelations that served the messenger',
+      heading: 'Revelations about Muhammad’s own marriages',
       keyLine: 'The Quran grants Muhammad marriage privileges for him alone, and Aisha remarked that his Lord hastened to fulfill his wishes.',
       body: [
         'Quran 33:37 records that Muhammad married Zaynab, the former wife of his adopted son Zayd (the verse gives the reason: so that believers may marry the former wives of their adopted sons), and Quran 33:50 grants Muhammad marriage privileges “for thee only, not for the (rest of) believers.”',
@@ -142,7 +142,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'She had reached puberty, and that was the mark of adulthood everywhere at that time. Nobody objected, not even his enemies.',
-              answer: 'I grant that it did not shock seventh-century Arabia. But the hadith do not say she had reached puberty. A note in the printed English translation of the dolls report (Sahih al-Bukhari 6130), citing the commentary Fath al-Bari, says the opposite: dolls were allowed her because she was a young girl who had not reached puberty. And the Quran makes this a matter of law, not only of history. It sets a waiting period after divorce for wives “who have not menstruated” (Quran 65:4), which the Tafsir al-Jalalayn explains as those who are too young.',
+              answer: 'I grant that it did not shock seventh-century Arabia. But the hadith do not say she had reached puberty. A note in the printed English translation of the dolls report (Sahih al-Bukhari 6130), citing the commentary Fath al-Bari, says that dolls were allowed her because she had not. The commentary is more careful: it gives that as the view of an earlier scholar, al-Khattabi, and its author, Ibn Hajar, adds that it may be so but is not certain. And the Quran makes this a matter of law, not only of history. It sets a waiting period after divorce for wives “who have not menstruated” (Quran 65:4), which the Tafsir al-Jalalayn explains as those who are too young.',
               followUps: [
                 {
                   reply: 'You are judging the seventh century by the standards of the twenty-first. Until quite recently the age of consent in Christian countries was ten or twelve.',
@@ -204,11 +204,11 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'It was like an illness. It touched his body and his dealings with his wives, and nothing more. Prophets fall ill. The revelation itself was guarded.',
-              answer: 'One report does speak of his wives: it seemed to him that he had been with them when he had not (Sahih al-Bukhari 5765). But that is a false belief about his own actions, and no fever gives a man that. The Quran treats this very charge as a slander. The wrongdoers say, “You only follow a man bewitched” (Quran 17:47; see 25:8). On Bukhari’s account they were, for a time, describing him correctly.',
+              answer: 'One report does speak of his wives: it seemed to him that he had been with them when he had not (Sahih al-Bukhari 5765). So it describes a false belief about what he had done, not only a sick body. And the Quran treats the charge of being bewitched as a slander: the wrongdoers say, “You only follow a man bewitched” (Quran 17:47; see 25:8). Those verses are usually dated earlier, to Mecca, so they are not about this event. Still, they make it hard to see how such a report fits.',
               followUps: [
                 {
                   reply: 'Then that hadith cannot be authentic. It contradicts the Quran, so I reject it.',
-                  answer: 'You may, and you would not be the first Muslim to do so. But it is in both Sahih collections, from Aisha (Sahih al-Bukhari 3268, 5763; Sahih Muslim 2189). If the two most trusted books can carry a false report about the Prophet’s own mind, the standard has changed: a hadith is now sound when it agrees with what you already believe. The reports of how to pray, and of how the Quran was collected, come through the same kind of chains.',
+                  answer: 'You may, and you would not be the first Muslim to do so. Checking a report against the Quran is an old rule. But this one is in both Sahih collections, from Aisha (Sahih al-Bukhari 3268, 5763; Sahih Muslim 2189), and the scholars who knew that rule kept it. If you set it aside, on what ground do you keep others? The reports of how to pray, and of how the Quran was collected, come through the same kind of chains.',
                   followUps: [
                     {
                       reply: 'Satan carried Jesus to the top of the temple and to a high mountain. So Satan had power over your Lord too.',
@@ -252,7 +252,7 @@ export const muhammadTested: Topic = {
         },
         {
           reply: 'Those girls were kept for the soldiers’ use. That is worse than anything in Islam.',
-          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterward (Deuteronomy 21:10-14). It is still a hard passage, as I said. But compare the law that stands in Islam. The Quran permits men their wives and also the slaves “that their right hands possess” (Quran 23:5-6). Sahih Muslim reports that when Muhammad’s men held back from captive women who had polytheist husbands, Quran 4:24 was sent down and made the women lawful to them once their waiting period had ended (Sahih Muslim 1456). Numbers 31 records one judgment in one war. It gives no rule for anyone now.',
+          answer: 'The text says the girls were spared and shared out among Israel with the rest of the plunder. It does not say what you describe. Where the law of Moses deals with a captive woman, it requires a month of mourning and then marriage, and it forbids selling her afterward (Deuteronomy 21:10-14). It is still a hard passage, as I said. Numbers 31 records one judgment in one war, and gives no rule for anyone now. The Quran, too, permits men their wives and also the slaves “that their right hands possess” (Quran 23:5-6). Sahih Muslim reports that when Muhammad’s men held back from captive women who had polytheist husbands, Quran 4:24 was sent down and made the women lawful to them once their waiting period had ended (Sahih Muslim 1456). Muslims today say that slavery is over and must not return, and in 2014 more than 120 Muslim scholars told ISIS so. My question is about the example Muhammad set, because the Quran calls it a good one (Quran 33:21).',
         },
       ],
       objection: 'The Bible is worse. Moses told his soldiers to keep the young girls for themselves (Numbers 31:17-18).',
@@ -321,7 +321,7 @@ export const muhammadTested: Topic = {
         'That the verse had come down before its proper time',
       ],
       answer: 1,
-      explanation: 'She said it to Muhammad himself, after the verse gave him freedom over his wives’ turns. Revelations that serve the messenger raise a question about their source.',
+      explanation: 'She said it to Muhammad himself, after the verse gave him freedom over his wives’ turns. The lesson asks where revelations about his own marriages come from.',
     },
     {
       id: 'mt-q6',
@@ -448,7 +448,7 @@ export const muhammadTested: Topic = {
         'They are only for him, not for the other believers',
       ],
       answer: 3,
-      explanation: 'The verse says “for thee only, not for the (rest of) believers” (Quran 33:50). Revelations that serve the messenger raise a question about their source.',
+      explanation: 'The verse says “for thee only, not for the (rest of) believers” (Quran 33:50). The lesson asks where revelations about his own marriages come from.',
     },
     {
       id: 'mt-q17',
@@ -728,7 +728,7 @@ export const muhammadTested: Topic = {
     },
     {
       id: 'mt-q40',
-      question: 'Which saying of Jesus does the lesson set against revelations that served the messenger?',
+      question: 'Which saying of Jesus does the lesson set against revelations about Muhammad’s own marriages?',
       options: [
         'That he came not to be served, but to serve',
         'That Peter should put his sword back in its place',
@@ -832,7 +832,7 @@ export const muhammadTested: Topic = {
         'It changed the words of the Quran he recited',
       ],
       answer: 0,
-      explanation: 'The report speaks of a false belief about his own actions, and no fever gives a man that.',
+      explanation: 'The report speaks of a false belief about his own actions, and not only of a sick body.',
     },
     {
       id: 'mt-q49',
@@ -840,11 +840,11 @@ export const muhammadTested: Topic = {
       options: [
         'The Quran would then have to be rejected along with it',
         'Every hadith in Bukhari must then be rejected too',
-        'A hadith becomes sound when it agrees with what you already believe',
+        'There must be a reason for keeping others with the same kind of chain',
         'Nothing follows, since the report is not in either Sahih collection',
       ],
       answer: 2,
-      explanation: 'It is in both Sahih collections, from Aisha. If they can carry a false report, a hadith is now sound when it agrees with what you already believe.',
+      explanation: 'It is in both Sahih collections, from Aisha, and scholars who checked reports against the Quran kept it. Other reports, such as how to pray, come through the same kind of chains.',
     },
     {
       id: 'mt-q50',

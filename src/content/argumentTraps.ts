@@ -335,8 +335,8 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'The four schools of law differed over what should be done to a woman who leaves Islam.', why: 'This is about the jurists. The argument needs what the sound hadith record Muhammad himself commanding.' },
       ],
       [
-        { text: 'Therefore a Sunni must defend that command as God’s will for all time, since these books and this example are binding.', why: 'The premises leave two ways open. This takes the binding claim as fixed, which is the very thing in question.' },
-        { text: 'Therefore a Sunni must either defend that command as God’s will for all time, or give up Islam altogether.', why: 'The second half goes too far: what the premises put in question is the binding force of these books, not all of Islam.' },
+        { text: 'Therefore a Sunni must want those who leave Islam to be put to death today, since these books and this example are binding on every Muslim.', why: 'Too strong. The premises bind a Sunni to the example. How the command applies is still open, and some scholars now limit it to treason in its own day.' },
+        { text: 'Therefore a Sunni must either defend that command as God’s will for all time, or give up Islam altogether.', why: 'These are not the only ways open. Some scholars keep the hadith and read it as a rule for treason in its own day.' },
         { text: 'Therefore a Sunni may keep the kind sayings as binding and set that command aside.', why: 'The first step makes the whole recorded example binding, so the premises do not allow picking and choosing.' },
       ],
     ],
