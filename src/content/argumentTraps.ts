@@ -669,7 +669,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'So nobody who is a Witness can ever be born of God, whatever they believe.', why: 'The verse says the opposite. Whoever believes has been born of God.' },
-        { text: 'So John was writing only about a small number of people, and not about believers in general.', why: 'He writes “everyone who believes.” That is what the argument rests on.' },
+        { text: 'So John was writing only about a small number of people, and not about believers in general.', why: 'He writes “everyone who believes,” and he gives no hint of a second group.' },
         { text: 'So being born again is not important, because Witnesses serve God faithfully without it.', why: 'Jesus says that no one can see the kingdom without it.' },
       ],
     ],

@@ -289,7 +289,7 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'Jesus says “Truly I tell you” some seventy-five times. Can you find another where he adds the day?',
   },
   'jwh-5.0': {
-    short: 'That’s your best argument. But it’s how Moses spoke. In Mark 14:30 Jesus uses nearly the same words, and in your Bible “today” is about what will happen.',
+    short: 'That’s your best argument. But it’s how Moses spoke. In Mark 14:30 Jesus says something very like it, and in your Bible “today” is about what will happen.',
     ask: 'Would you read Mark 14:30 from your Bible? What does “today” belong to there?',
   },
   'jwh-6': {

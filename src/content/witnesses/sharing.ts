@@ -4,16 +4,16 @@ export const sharingWithWitnesses: Topic = {
   id: 'jw-sharing',
   title: 'Grace, and Sharing the Gospel',
   icon: '🎁',
-  summary: 'What Witnesses are taught about being saved, what the gospel gives that they do not yet have, and how to share it at the door and over the years.',
+  summary: 'What Witnesses are taught about being saved, what the gospel promises to everyone who believes, and how to share it at the door and over the years.',
   lesson: [
     {
       heading: 'What must a Witness do to be saved?',
       keyLine: 'Witnesses speak of grace, but they are taught that everlasting life also depends on belonging to God’s organization and serving in it.',
       body: [
-        'Be fair about this. If you tell a Witness, “You think that you can earn salvation,” they will say no, and they will be right about their own teaching. Their website says that you must have works to prove that your faith is alive, but that “this does not mean that you can earn salvation. It is ‘God’s gift.’”',
-        'Then listen to what else is required. On February 15, 1983, The Watchtower listed four things that God asks of those who want to live forever on earth: to learn about God, to obey his laws, to “be associated with God’s channel, his organization,” and to support his kingdom by telling others about it. It said, “To receive everlasting life in the earthly Paradise we must identify that organization and serve God as part of it.” Works like these do not earn life, a Witness will say. But without them there is no life.',
-        'And you can always fall short. Has a person preached enough, studied enough, been loyal enough? Their website says that salvation can be lost. If you ask a Witness, “If Armageddon came tonight, are you sure that you would live?” many will answer, “I hope so.” To them this is humility. To say, “I know,” would sound proud.',
-        'Here is the heart of it. Paul says that God’s righteousness is given “to the one who does not work, but believes in Him who justifies the wicked” (Romans 4:5). A gift that you can keep only by serving well enough is more like a wage.',
+        'Be fair about this. If you tell a Witness, “You think that you can earn salvation,” they will say no, and they will be right about their own teaching. Their website says that you must have works to prove that your faith is alive, but that “this does not mean that you can earn salvation. It is ‘God’s gift’ based on his ‘undeserved kindness,’ or ‘grace.’”',
+        'Then listen to what else is required. On February 15, 1983, The Watchtower listed four things that God asks of those who want to live forever on earth: to learn about God, to obey his laws, to “be associated with God’s channel, his organization,” and to support his kingdom by telling others about it. It said, “To receive everlasting life in the earthly Paradise we must identify that organization and serve God as part of it.” A Witness will say that they do not judge who will be saved, and that works like these do not earn life. But without them there is no promise of it.',
+        'So a question is always there. Has a person preached enough, studied enough, been loyal enough? Their website says that salvation can be lost. Many Christians also believe that a person can turn away from Christ, so that is not the difference. The difference is what you rest on in the meantime. If you ask a Witness, “If Armageddon came tonight, are you sure that you would live?” some may answer, “I hope so.” To them this is humility. To say, “I know,” would sound proud.',
+        'Here is the heart of it. Paul says that God’s righteousness is given “to the one who does not work, but believes in Him who justifies the wicked” (Romans 4:5). Witnesses answer that to follow a giver’s instructions is not to earn the gift. That is true. But if I can keep it only by serving well enough, it begins to look like a wage.',
       ],
       references: ['Romans 4:4-5', 'Ephesians 2:8-10'],
     },
@@ -21,9 +21,9 @@ export const sharingWithWitnesses: Topic = {
       heading: 'A mediator for whom?',
       keyLine: 'The Bible says that Christ is the mediator between God and mankind. Witnesses are taught that he is mediator only for the 144,000.',
       body: [
-        'Few Witnesses have looked closely at this, and it may surprise your friend. Read 1 Timothy 2:5 together: “For there is one God, and there is one mediator between God and men, the man Christ Jesus.” A mediator stands between two sides that are at odds and makes peace. Then ask, “Is Jesus your mediator?”',
-        'Their books say that he is not, unless they are among the anointed. A book of 1986, Worldwide Security Under the “Prince of Peace,” said that Jesus Christ “is not the Mediator between Jehovah God and all mankind.” He is the mediator, it said, between God and a nation “which is limited to only 144,000 members.” The note on this verse in their study Bible today says that the new covenant is “between God and the 144,000 spirit-anointed Christians.”',
-        'They do believe that the rest have the benefit of his ransom, and you should say so. But they stand one step farther off. They come near to God by way of a group of men, who are near to God by way of Christ. Paul knows nothing of that step. In the very next verse he says that Christ gave himself “as a ransom for all” (1 Timothy 2:6).',
+        'Your friend may know this teaching well, or may be surprised by it. Read 1 Timothy 2:5 together: “For there is one God, and there is one mediator between God and men, the man Christ Jesus.” A mediator stands between two sides that are at odds and makes peace. Then ask, “Is Jesus your mediator?”',
+        'Their books say that he is not, unless they are among the anointed. A 1986 book, Worldwide Security Under the “Prince of Peace,” said that Jesus Christ “is not the Mediator between Jehovah God and all mankind.” He is the mediator, it said, between God and a nation “which is limited to only 144,000 members.” The note on this verse in their study Bible today says that the new covenant is “between God and the 144,000 spirit-anointed Christians.”',
+        'They do believe that the rest have the benefit of his ransom, and you should say so. They pray to God through Jesus, and they call him their High Priest. But they are taught that the new covenant is not made with them. And on March 15, 2012, The Watchtower said that “their salvation depends on their active support of Christ’s anointed ‘brothers’ still on earth.” Paul puts no such step in between. In the very next verse he says that Christ gave himself “as a ransom for all” (1 Timothy 2:6).',
         'Whoever you are, you may come to God through Jesus himself, today, and with nobody in between. “Therefore He is able to save completely those who draw near to God through Him, since He always lives to intercede for them” (Hebrews 7:25).',
       ],
       references: ['1 Timothy 2:5-6', 'Hebrews 7:25'],
@@ -32,7 +32,7 @@ export const sharingWithWitnesses: Topic = {
       heading: 'The good news in full',
       keyLine: 'God declares the sinner righteous now, freely, because of what Christ has done, and gives eternal life now, and tells us so that we may know it.',
       body: [
-        'Say it simply, and say it as news. All of us have sinned, and we cannot put it right. God did not wait for us to do so. He came himself, in his Son, and died in our place. We “are justified freely by His grace through the redemption that is in Christ Jesus” (Romans 3:24). “Justified” means that the judge has given his verdict, and it is “righteous.” It does not wait for the last day.',
+        'Say it simply, and say it as news. All of us have sinned, and we cannot put it right. God did not wait for us to do so. He came himself, in his Son, and died in our place. We “are justified freely by His grace through the redemption that is in Christ Jesus” (Romans 3:24). “Justified” means that the judge has given his verdict, and it is “righteous.” It does not wait for the last day. Witnesses with the earthly hope are told that God counts them righteous as his friends and forgives their sins, though they are not yet his children. Be glad of that with them, and show them how much more there is.',
         'It is a gift. “For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast” (Ephesians 2:8-9). Then come the good works, in the next verse, as fruit comes to a tree that is alive.',
         'It is now. Jesus says that whoever hears his word and believes “has eternal life and will not come under judgment. Indeed, he has crossed over from death to life” (John 5:24). Has, not may have. Has crossed, not will cross if all goes well.',
         'And you can know it. John tells us why he wrote his letter: “so that you may know that you have eternal life” (1 John 5:13). Their Bible says the same, “so that you may know that you have life everlasting.” Ask your friend, “Do you know it? John wrote this so that you would.”',
@@ -44,7 +44,7 @@ export const sharingWithWitnesses: Topic = {
       heading: 'What it may cost them',
       keyLine: 'A Witness who leaves may lose their friends and most of their family. Never speak as if it were easy.',
       body: [
-        'A Witness who is baptized and later rejects the teaching may be “removed from the congregation.” Until 2024 the word was “disfellowshipped.” Other Witnesses are told not to socialize with such a person. The rules were softened in 2024: one may greet the person at a meeting, though not have a long talk. Those who speak against the teaching are treated more strictly. Family members who live in the same house go on as before. But of a relative who lives elsewhere the book “Keep Yourselves in God’s Love” (2008) said that contact “should be kept to a minimum.” A parent or a grown child may hear from them seldom, or never.',
+        'A Witness who is baptized and later rejects the teaching may be “removed from the congregation.” Until 2024 the word was “disfellowshipped.” Other Witnesses are told not to socialize with such a person. The rules were softened in 2024: one may greet the person at a meeting, though not have a long talk. Those who speak against the teaching are treated more strictly. In the same house ordinary family life goes on, though they no longer worship together. Of a relative who lives elsewhere the book “Keep Yourselves in God’s Love” (2008) said that contact “should be kept to a minimum.” That was before the change in 2024, which lets a Witness invite such a person to a meeting. Even so, a parent or a grown child may hear from them seldom, or never. Someone who only stops attending is not usually treated in this way.',
         'So think of what you are asking. For many this is every friend they have. Some were born into it and have never known anyone well outside. They have also been taught that to leave the organization is to leave God.',
         'John 9 is a chapter for them. A man whom Jesus has healed tells the truth about it, and he is thrown out of the synagogue. “When Jesus heard that they had thrown him out, He found the man” (John 9:35). Jesus went looking for him. The man had lost his place among his people, and he met the one who had healed him, and he worshiped him.',
         'Jesus did not hide the price. But he promised that whoever leaves home or family for him will receive “a hundredfold in the present age” (Mark 10:30). He meant his church. That is us. Before you ask someone to walk away from every friend they have, be the friend who will be there. Give them a chair at your table, and not only a verse.',
@@ -57,9 +57,9 @@ export const sharingWithWitnesses: Topic = {
       body: [
         'Welcome them. It is cold, or it is hot, and they have been walking. Learn their names and use them. If you have only five minutes, say so kindly and set a time. They will come back.',
         'They have a plan for the visit. You may say, “I’d be glad to hear it. May we also take turns, so that I can ask you about something?” Then keep to one subject. A good first one is, “Who is Jesus to you, and what has he done for you?”',
-        'Let them read the verses aloud, from their own Bible. People believe what their own eyes see. Good places to open are John 1:1-3, John 20:28, Hebrews 1, 1 John 5:1 and 1 John 5:13. One is enough for one visit. Ask, “What do you think it means?” and wait. Silence is not a failure. It may be the first time that they have looked.',
+        'Let them read the verses aloud, from their own Bible. People believe what their own eyes see. Good places to open are John 1:1-3, John 20:28, Hebrews 1, 1 John 5:1 and 1 John 5:13. One is enough for one visit. Ask, “What do you think it means?” and wait. Silence is not a failure. They may be thinking.',
         'Do not try to win. Someone who loses an argument in front of a partner will only defend themselves. If you do not know something, say so, and look it up before next time. It is good for them to see a Christian who can say, “I don’t know.”',
-        'Tell your own story in two minutes: who you were, what Christ did, and what it is like to know that you are forgiven. And if they will let you, pray before they go. Pray to the Father, and to the Lord Jesus, and thank him by name for each of them.',
+        'Tell your own story in two minutes: who you were, what Christ did, and what it is like to know that you are forgiven. They will probably not pray with you, because they do not join in worship with people of other beliefs. So tell them that you will pray for them by name, and then do it.',
       ],
       references: ['Colossians 4:5-6', '2 Timothy 2:24-26', 'John 1:46'],
     },
@@ -68,9 +68,9 @@ export const sharingWithWitnesses: Topic = {
       keyLine: 'The first Christians were known as people who call on the name of Jesus. Invite a Witness to speak to him.',
       body: [
         'Witnesses pray only to Jehovah, in Jesus’ name. They have been taught that to pray to Jesus would be wrong. But the first Christians did it. As they stoned him, Stephen said, “Lord Jesus, receive my spirit” (Acts 7:59). Paul asked the Lord three times to take his trouble away, and the answer shows who it was: “My grace is sufficient for you” (2 Corinthians 12:9). Paul says that he will boast in his weakness, “so that the power of Christ may rest on me.”',
-        'It was even a name for them. Paul writes to “all those everywhere who call on the name of our Lord Jesus Christ” (1 Corinthians 1:2). To call on someone’s name, in the Bible, is to pray. And the last prayer in the Bible is, “Come, Lord Jesus!” (Revelation 22:20).',
+        'It was even a name for them. Paul writes to “all those everywhere who call on the name of our Lord Jesus Christ” (1 Corinthians 1:2). To call on the Lord’s name, in the Bible, usually means to pray. Witnesses answer that here it may only mean to confess Jesus as Lord. But Luke uses the same word when Stephen prays. And the last prayer in the Bible is, “Come, Lord Jesus!” (Revelation 22:20).',
         'So here is something that a Witness can do at home, with no one watching. They need not say that they have settled every question. They can say, “Lord Jesus, if you hear me, show me who you are.” An angel or a dead man could not answer that prayer. He can.',
-        'You cannot open anyone’s eyes, and it does not depend on how clever you are. Paul says that the Lord’s servant should teach gently, in the hope that “God may grant them repentance leading to a knowledge of the truth” (2 Timothy 2:25). Many who were once Witnesses have come to know Christ. Often it began with one kind person and one verse, and it took years. Pray, stay a friend, and leave the rest with him.',
+        'You cannot open anyone’s eyes, and it does not depend on how clever you are. Paul says that the Lord’s servant should teach gently, in the hope that “God may grant them repentance leading to a knowledge of the truth” (2 Timothy 2:25). Some who were once Witnesses have come to know Christ, and it can take years. Pray, stay a friend, and leave the rest with him.',
       ],
       references: ['Acts 7:59', '2 Corinthians 12:8-9', '1 Corinthians 1:2', 'Revelation 22:20', '2 Timothy 2:24-26'],
     },
@@ -80,7 +80,7 @@ export const sharingWithWitnesses: Topic = {
       id: 'jws-1',
       objection: 'James says that faith without works is dead, and that a man is not declared righteous by faith alone. You think that you can believe and then live as you please.',
       response:
-        'I don’t think that at all, and I’m glad that you quote James, because he’s right. A faith that changes nothing isn’t faith. But James and Paul are answering different questions. James asks how you can tell whether someone’s faith is real, and he says, “by what they do.” Paul asks how a sinner is put right with God, and he says, “by faith apart from works of the law” (Romans 3:28). A tree isn’t alive because it bears fruit. It bears fruit because it’s alive. I do try to serve God. But I don’t do it so that he’ll accept me. I do it because he already has. May I ask how it is with you?',
+        'I don’t think that at all, and I’m glad that you quote James, because he’s right. A faith that changes nothing isn’t faith. But James and Paul are answering different questions. James asks how you can tell whether someone’s faith is real, and he says that you see it in what they do. Paul asks how a sinner is put right with God, and he says, “by faith apart from works of the law” (Romans 3:28). A tree isn’t alive because it bears fruit. It bears fruit because it’s alive. I do try to serve God. But I don’t do it so that he’ll accept me. I do it because he already has. May I ask how it is with you?',
       keyPoints: ['Agree with James: a faith that changes nothing is dead.', 'James asks what real faith looks like. Paul asks how sinners are put right with God.', 'We serve because we are accepted, not in order to be.'],
       references: ['James 2:14-26', 'Romans 3:28', 'Ephesians 2:8-10'],
       followUps: [
@@ -100,9 +100,9 @@ export const sharingWithWitnesses: Topic = {
       id: 'jws-2',
       objection: 'You say that you know you are saved. That is presumption. Jesus said that the one who endures to the end will be saved. Even Paul was not sure until his life was nearly over.',
       response:
-        'If I meant, “I know because I’m doing so well,” it would be the worst kind of pride. But that isn’t what I’m leaning on. John says that he wrote “so that you may know that you have eternal life” (1 John 5:13). Either God wants us to know it, or John should have written something else. And Paul didn’t wait until his last days. In the middle of his work he wrote, “I am convinced that neither death nor life… will be able to separate us from the love of God that is in Christ Jesus our Lord” (Romans 8:38-39). I’ll have to endure, yes. But he’s the one who holds me while I do.',
+        'If I meant, “I know because I’m doing so well,” it would be the worst kind of pride. But that isn’t what I’m leaning on. John says that he wrote “so that you may know that you have eternal life” (1 John 5:13). Either God wants us to know it, or John should have written something else. Paul did discipline himself so that he wouldn’t be “disqualified” (1 Corinthians 9:27), and I take that seriously. But he didn’t wait until his last days to be sure. In the middle of his work he wrote, “I am convinced that neither death nor life… will be able to separate us from the love of God that is in Christ Jesus our Lord” (Romans 8:38-39). I’ll have to endure, yes. But he’s the one who holds me while I do.',
       keyPoints: ['Our confidence rests on Christ and not on how well we do.', 'John wrote so that believers may know.', 'Paul was sure long before the end of his life.'],
-      references: ['1 John 5:13', 'Romans 8:38-39', 'Matthew 24:13', 'John 10:27-29', 'Philippians 1:6'],
+      references: ['1 John 5:13', 'Romans 8:38-39', 'Matthew 24:13', 'John 10:27-29', '1 Corinthians 9:27'],
       followUps: [
         {
           reply: 'Then why does Paul say, “Work out your salvation with fear and trembling”? Why are there so many warnings against falling away?',
@@ -126,7 +126,7 @@ export const sharingWithWitnesses: Topic = {
       followUps: [
         {
           reply: 'Stephen saw Jesus in a vision, so he spoke to him. That is talking to someone in front of you, not prayer.',
-          answer: 'He did see him. But look at what he asks. He puts his spirit into the hands of Jesus, just as Jesus had said, “Father, into Your hands I commit My Spirit” (Luke 23:46). Whom do you trust with that? And Paul had no vision when he “pleaded with the Lord three times” about the thorn in his flesh. The answer he got was about “the power of Christ.” In Corinth and everywhere else they called on Jesus’ name, and they couldn’t see him.',
+          answer: 'He did see him. But look at what he asks. He puts his spirit into the hands of Jesus, just as Jesus had said, “Father, into Your hands I commit My Spirit” (Luke 23:46). Whom do you trust with that? And Paul says nothing of seeing anyone when he three times “pleaded with the Lord” about the thorn in his flesh. The answer he got was about “the power of Christ.” In Corinth and everywhere else they called on Jesus’ name, and they couldn’t see him.',
           followUps: [
             {
               reply: 'I would be afraid to do it. If you’re wrong, I’d be giving to someone else what belongs to Jehovah.',
@@ -145,11 +145,11 @@ export const sharingWithWitnesses: Topic = {
       references: ['John 13:34-35', 'John 6:68'],
       followUps: [
         {
-          reply: 'If I asked questions like these at the meeting, I could lose my friends. My mother is a Witness. She might not speak to me.',
+          reply: 'If I said openly that I no longer believed this, I could lose my friends. My mother is a Witness. She might not speak to me.',
           answer: 'I can’t tell you that it won’t happen. It would be wrong to make it sound small. Jesus never did. But he promised that nobody loses family for him without receiving “a hundredfold in the present age” (Mark 10:30). And there’s a man in John 9 who was put out for telling the truth about Jesus, and it says that Jesus went and found him. You don’t have to do anything today. But whatever happens, you’ll have a place at our table. I mean that.',
           followUps: [
             {
-              reply: 'Would a family that God had made really turn its back on someone for asking a question?',
+              reply: 'Would a family that God had made really turn its back on someone for no longer believing what it teaches?',
               answer: 'That’s your question, and I think that you should let yourself ask it. The people who love you are doing what they’ve been taught to do, and it hurts them too, so don’t stop loving them. But think of the father in Jesus’ story, whose son had gone away. He didn’t wait in the house. He ran down the road. That’s what God is like. If you ever find that you’re outside, look up, because someone will be running toward you.',
             },
           ],
@@ -190,7 +190,7 @@ export const sharingWithWitnesses: Topic = {
           followUps: [
             {
               reply: 'Why do you care so much? Most people just close the door.',
-              answer: 'Because somebody cared about me. I didn’t find God. He came looking for me, when I had nothing to bring him, and he paid for everything himself. I know now that I’m his, and it’s the best thing that I have. You’ve been out in all weathers telling people what you believe to be true, and I respect that. I couldn’t let you go by without telling you about him. He loves you, and he isn’t tired of you. You can come to him just as you are.',
+              answer: 'Because somebody cared about me. I didn’t find God. He came looking for me, when I had nothing to bring him, and he paid for everything himself. I know now that I’m his, and it’s the best thing that I have. You’ve been out in all kinds of weather telling people what you believe to be true, and I respect that. I couldn’t let you go by without telling you about him. He loves you, and he isn’t tired of you. You can come to him just as you are.',
             },
           ],
         },
@@ -224,15 +224,15 @@ export const sharingWithWitnesses: Topic = {
     },
     {
       id: 'jws-q3',
-      question: 'What do many Witnesses answer if you ask whether they would live through Armageddon tonight?',
+      question: 'Why might a Witness say “I hope so,” and not “I know,” about living through Armageddon?',
       options: [
-        '“I know so”',
-        '“It does not matter”',
-        '“That will never happen”',
-        '“I hope so”',
+        'They have never been told what it is',
+        'They are not allowed to talk about it',
+        'They believe that it is already over',
+        'To say “I know” would sound proud',
       ],
       answer: 3,
-      explanation: 'To them this is humility. To say “I know” would sound proud.',
+      explanation: 'To them it is humility. But John wrote so that we may know.',
     },
     {
       id: 'jws-q4',
@@ -244,7 +244,7 @@ export const sharingWithWitnesses: Topic = {
         'It is too small to be worth having',
       ],
       answer: 2,
-      explanation: 'God gives righteousness “to the one who does not work, but believes” (Romans 4:5).',
+      explanation: 'Witnesses answer that to follow a giver’s instructions is not to earn the gift. But God gives righteousness “to the one who does not work, but believes” (Romans 4:5).',
     },
     {
       id: 'jws-q5',
@@ -268,7 +268,7 @@ export const sharingWithWitnesses: Topic = {
         'Only the 144,000',
       ],
       answer: 3,
-      explanation: 'A book of 1986 says that he “is not the Mediator between Jehovah God and all mankind.”',
+      explanation: 'A 1986 book says that he “is not the Mediator between Jehovah God and all mankind.”',
     },
     {
       id: 'jws-q7',
@@ -280,7 +280,7 @@ export const sharingWithWitnesses: Topic = {
         'He writes down what has been decided by a judge',
       ],
       answer: 2,
-      explanation: '“Is Jesus your mediator?” is a question that few Witnesses have looked at closely.',
+      explanation: '“Is Jesus your mediator?” is a good question to ask a Witness.',
     },
     {
       id: 'jws-q8',
@@ -380,7 +380,7 @@ export const sharingWithWitnesses: Topic = {
     },
     {
       id: 'jws-q16',
-      question: 'What word did Witnesses begin to use in 2024 in place of “disfellowshipped”?',
+      question: 'What words did Witnesses begin to use in 2024 in place of “disfellowshipped”?',
       options: [
         'Removed from the congregation',
         'Moved to the great crowd',
@@ -460,7 +460,7 @@ export const sharingWithWitnesses: Topic = {
         'Answer the question yourself',
       ],
       answer: 2,
-      explanation: 'Silence is not a failure. It may be the first time that they have looked.',
+      explanation: 'Silence is not a failure. They may be thinking.',
     },
     {
       id: 'jws-q23',
@@ -508,7 +508,7 @@ export const sharingWithWitnesses: Topic = {
         'They wait for the day when Jesus will begin to rule',
       ],
       answer: 2,
-      explanation: 'To call on someone’s name, in the Bible, is to pray.',
+      explanation: 'To call on the Lord’s name, in the Bible, usually means to pray. Luke uses the same word when Stephen prays.',
     },
     {
       id: 'jws-q27',
@@ -688,7 +688,7 @@ export const sharingWithWitnesses: Topic = {
         'Because Christ came looking for me, and he loves you too',
       ],
       answer: 3,
-      explanation: 'Tell your own story simply. It is something that few of them ever hear.',
+      explanation: 'Tell your own story simply: who you were, what Christ did, and what it is like to be forgiven.',
     },
   ],
   furtherReading: [
