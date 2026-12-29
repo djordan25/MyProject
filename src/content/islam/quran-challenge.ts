@@ -21,7 +21,7 @@ export const quranChallenge: Topic = {
         'No criteria: what counts as “like it”? Rhyme? Length? Rhetoric? Without objective criteria, the challenge can never be met, because the judge — a believing Muslim — decides. A test that cannot fail is not a test.',
         'Uniqueness is not divinity: every great author is unique. No one can produce another Shakespeare play “like it.” That shows genius, not revelation.',
         'Eloquence is not truth: a beautifully written statement can still be false. The real test is whether the Quran’s claims are true — about Jesus, about the Bible, about history.',
-        'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and they describe verses once recited that are no longer in the text (see Uthman’s Burning and the Lost Verses). Which form is the inimitable one?',
+        'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and they describe verses once recited that are no longer in the text (see Uthman’s Standard Text and the Missing Verses). Which form is the inimitable one?',
       ],
       references: ['Sahih al-Bukhari 4992'],
     },
@@ -84,7 +84,7 @@ export const quranChallenge: Topic = {
     {
       id: 'qc-2',
       followUps: [
-        { reply: 'No unlettered man could know so much about the earlier prophets.', answer: 'He had contact with Jews and Christians, and their stories circulated by word of mouth. The Quran records, and rejects, his critics’ charge that a man was teaching him (Quran 16:103). And what it tells of earlier prophets often matches later legends, not the Bible (see Borrowed Stories).',
+        { reply: 'No unlettered man could know so much about the earlier prophets.', answer: 'He had contact with Jews and Christians, and their stories circulated by word of mouth. The Quran records, and rejects, his critics’ charge that a man was teaching him (Quran 16:103). And what it tells of earlier prophets often matches later legends, not the Bible (see Stories the Quran Shares with Older Writings).',
           followUps: [
             {
               reply: 'For forty years he composed nothing, not one line of verse. Then came a book of law, worship, history and warning unlike anything the poets made. A man does not turn into that overnight.',

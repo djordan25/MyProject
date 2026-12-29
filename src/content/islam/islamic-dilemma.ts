@@ -4,7 +4,7 @@ export const islamicDilemma: Topic = {
   id: 'islam-dilemma',
   title: 'The Islamic Dilemma',
   icon: '⚔',
-  summary: 'The Quran affirms the Torah and Gospel in the hands of Jews and Christians — but contradicts them. Either way, the Quran is in trouble.',
+  summary: 'The Quran affirms the Torah and Gospel in the hands of Jews and Christians, yet contradicts them. What follows if they are reliable, and if they are not?',
   lesson: [
     {
       heading: 'What the Quran says about the earlier scriptures',

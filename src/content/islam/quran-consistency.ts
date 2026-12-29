@@ -2,9 +2,9 @@ import type { Topic } from '../types';
 
 export const quranConsistency: Topic = {
   id: 'islam-quran-consistency',
-  title: 'Internal Contradictions in the Quran',
+  title: 'Does the Quran Contradict Itself?',
   icon: '⇄',
-  summary: 'The Quran says a book from anyone but God would contain much contradiction. By its own test, it has a problem.',
+  summary: 'The Quran says a book from anyone but God would contain much contradiction. How does it do by its own test?',
   lesson: [
     {
       heading: 'The Quran’s own test',

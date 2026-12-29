@@ -13,7 +13,7 @@ export const muhammadTested: Topic = {
         'Scripture tells us to test, not simply accept, those who claim to speak for God (1 John 4:1).',
         'A prophet who leads people away from the God who has revealed himself is false, even if he performs signs (Deuteronomy 13:1-5).',
         'A message that contradicts the apostolic gospel is to be rejected, “even if we or an angel from heaven” should preach it (Galatians 1:8).',
-        'Whoever denies that Jesus is the Christ, and denies the Father and the Son, is described as antichrist (1 John 2:22-23).',
+        'John writes that whoever denies the Son does not have the Father (1 John 2:23).',
         'The Quran denies that God has a Son (Quran 19:88-92; 112:3) and denies the crucifixion at the heart of the gospel (Quran 4:157). By the Bible’s own tests — and the Quran says the Torah and the Gospel came from God — Muhammad’s message fails.',
       ],
       argument: [
@@ -21,7 +21,7 @@ export const muhammadTested: Topic = {
         'Muhammad’s message denies the Father and the Son and the death of Christ, which are central to the earlier revelation.',
         'Therefore, Muhammad’s message is not from the God of the Bible.',
       ],
-      references: ['1 John 4:1', 'Deuteronomy 13:1-5', 'Galatians 1:8', '1 John 2:22-23', 'Quran 19:88-92', 'Quran 4:157'],
+      references: ['1 John 4:1', 'Deuteronomy 13:1-5', 'Galatians 1:8', '1 John 2:23', 'Quran 19:88-92', 'Quran 4:157'],
     },
     {
       heading: 'Muhammad’s fear after the first revelation',
@@ -100,7 +100,7 @@ export const muhammadTested: Topic = {
               followUps: [
                 {
                   reply: 'Those wars were defensive. The Quran says there is no compulsion in religion, and Quran 9:29 was revealed about the Byzantines, who were preparing to attack.',
-                  answer: 'Read the reason the verse itself gives. It commands fighting those People of the Scripture who “believe not in Allah nor the Last Day” and “follow not the Religion of Truth,” until they pay the tribute, the jizya (Quran 9:29). The ground is their unbelief. No attack is mentioned. Muhammad’s standing orders to his commanders were the same: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad: Prophet or Warlord? covers this.',
+                  answer: 'Read the reason the verse itself gives. It commands fighting those People of the Scripture who “believe not in Allah nor the Last Day” and “follow not the Religion of Truth,” until they pay the tribute, the jizya (Quran 9:29). The ground is their unbelief. No attack is mentioned. Muhammad’s standing orders to his commanders were the same: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad as a Military Leader covers this.',
                 },
               ],
             },
@@ -306,7 +306,7 @@ export const muhammadTested: Topic = {
         'Galatians 1:8',
         'Deuteronomy 18:20',
         '1 John 4:1',
-        '1 John 2:22-23',
+        '1 John 2:23',
       ],
       answer: 0,
       explanation: 'Relevant because Islam claims an angel brought the revelation.',
@@ -451,18 +451,6 @@ export const muhammadTested: Topic = {
       explanation: 'The verse says “for thee only, not for the (rest of) believers” (Quran 33:50). The lesson asks where revelations about his own marriages come from.',
     },
     {
-      id: 'mt-q17',
-      question: 'According to 1 John 2:22-23, who is “the antichrist”?',
-      options: [
-        'The one who denies the Father and the Son',
-        'The one who leads people after other gods',
-        'The one who speaks what God did not command',
-        'The one who preaches a different gospel',
-      ],
-      answer: 0,
-      explanation: 'The Quran denies that God has a Son (Quran 19:88-92). By the Bible’s own test, that message fails.',
-    },
-    {
       id: 'mt-q18',
       question: 'A Muslim says Muhammad’s success proves Allah was with him. What is the weakness of that argument?',
       options: [
@@ -505,7 +493,7 @@ export const muhammadTested: Topic = {
         '1 John 4:1',
         'Galatians 1:8',
         'Deuteronomy 18:20',
-        '1 John 2:22-23',
+        '1 John 2:23',
       ],
       answer: 0,
       explanation: 'Scripture tells us to test, not simply accept, those who claim to speak for God (1 John 4:1).',

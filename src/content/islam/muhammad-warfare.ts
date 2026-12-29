@@ -2,7 +2,7 @@ import type { Topic } from '../types';
 
 export const muhammadWarfare: Topic = {
   id: 'islam-muhammad-warfare',
-  title: 'Muhammad: Prophet or Warlord?',
+  title: 'Muhammad as a Military Leader',
   icon: '⚔',
   summary: 'Islam’s own sources describe Muhammad leading military campaigns, taking booty and captives, and ordering killings. Compare the Prince of Peace.',
   lesson: [
@@ -10,7 +10,7 @@ export const muhammadWarfare: Topic = {
       heading: 'Why this matters',
       keyLine: 'The Quran calls Muhammad “a good example” for believers, so his conduct is the standard Islam itself sets.',
       body: [
-        'The Quran calls Muhammad “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Calling him a warlord is not an insult: it is what Islam’s most trusted sources describe. This lesson is about that example, not about Muslims today. The great majority live peacefully with their neighbors, and nothing here tells you what your Muslim friend is like.',
+        'The Quran calls Muhammad “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Muslims honor him as a prophet and a statesman, and they may hear this subject as an attack. So quote the sources exactly, give the background they give, and leave labels out. This lesson is about that example, not about Muslims today. The great majority live peacefully with their neighbors, and nothing here tells you what your Muslim friend is like.',
       ],
       references: ['Quran 33:21', '1 Peter 3:15'],
     },
@@ -419,15 +419,15 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q19',
-      question: 'Why does the lesson say that calling Muhammad a warlord is not an insult?',
+      question: 'How does the lesson say to bring up this subject?',
       options: [
-        'Muslim scholars today agree he was mainly a soldier',
-        'It is what Islam’s most trusted sources describe',
-        'Every leader in Arabia at that time was a warlord',
-        'The word is a neutral title in modern history books',
+        'Use the strongest labels you can find, so that nobody can miss the point',
+        'Quote the sources exactly, give their background, and leave labels out',
+        'Leave Islam’s own sources aside, and quote what modern critics say',
+        'Raise it before anything else, so that the hardest part is done first',
       ],
       answer: 1,
-      explanation: 'The description comes from Islam’s own most trusted sources, not from critics.',
+      explanation: 'Muslims honor him as a prophet and a statesman, and may hear the subject as an attack. The sources can speak for themselves.',
     },
     {
       id: 'mw-q20',

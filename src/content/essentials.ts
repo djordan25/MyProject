@@ -198,7 +198,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['1 Al-Tabari records several…which it was.', '2-4 Al-Tabari himself prefers…cast Jesus’ likeness.', '5-7 None of these…commentators’ own position.', '8-9 Use this when…do you know?'],
   ],
   'islam-muhammad-tested': [
-    ['1 A prophet who…signs (Deuteronomy 13:1-5).', '2 A message that…it (Galatians 1:8).', '3-4 Whoever denies that…gospel (Quran 4:157).'],
+    ['1 A prophet who…signs (Deuteronomy 13:1-5).', '2 A message that…it (Galatians 1:8).', '3-4 John writes that…gospel (Quran 4:157).'],
     ['0 After the first…afraid for himself.', '1 It was Khadija…(Sahih al-Bukhari 3).', '2-4 Fear at a…1:11-13; Luke 1:28-30).'],
     ['0 Early Muslim historians,…with the Muslims.', '1 Afterward, they say,…words were withdrawn.', '2 Bukhari confirms the…(Sahih al-Bukhari 4862).', '7 Muslims today almost…almost universally accepted.'],
     ['1 If a prophet…came from God?', '2 Jesus, by contrast,…1:27; Luke 11:20).', 'v Mark 1:27 #1:27'],
@@ -207,7 +207,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['0 Quran 33:37 records…(rest of) believers.”', '1-2 When Quran 33:51…fulfilling your wishes', '3-6 Sahih al-Bukhari 5133…for all time?', '7-8 Contrast Jesus, who…ransom for many'],
   ],
   'islam-muhammad-warfare': [
-    ['v Quran 33:21 #33:21', '1-3 Calling him a…friend is like.'],
+    ['v Quran 33:21 #33:21', '1-4 Muslims honor him…friend is like.'],
     ['2-3 The Quran’s commands…being brought low', '4-6 Muhammad said, “I…tribute (Quran 9:29).', '7 His companion Zaid…(Sahih al-Bukhari 3949).'],
     ['0-1 The Quran regulates…for the messenger…', '2-4 Muhammad raided Bani…gathering against him.', '5-6 Captive women became…(Sahih Muslim 1456).'],
     ['0-1 After the Jewish…(Sahih al-Bukhari 3043).', '3 One of the…says four hundred.', '4-6 Muhammad asked who…(Sahih al-Bukhari 4037).', '7 The biographies add…Muhammad after Badr.'],
@@ -232,7 +232,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['0-1 Famous manuscripts in…eighth or ninth.', '2 The Muslim scholar…Uthman sent out.', '3-4 The Birmingham leaves…the standard one.', '5-6 That shows the…ink was applied.'],
     ['0-1 Early Quran manuscripts…many of these.', '2-3 Often the change…any hand-copied book.', '4-5 Brubaker argues that…simple copying errors.'],
     ['0-1 Most Qurans printed…used almost everywhere.', '3-4 Other readings are…in two transmissions.', '6-7 The readings differ…reads maliki, “king.”', '11-12 Muslims hold that…the twentieth century.'],
-    ['0-2 Do not overclaim.…other ancient books.', '4-5 Muslims are taught…the Lost Verses).', '6-8 Specialists such as…give them time.'],
+    ['0-2 Do not overclaim.…other ancient books.', '4-5 Muslims are taught…the Missing Verses).', '6-8 Specialists such as…give them time.'],
   ],
   'islam-quran-readings': [
     ['0 Many Muslims grow…the last letter.', '3 The sameness of…many conflicting versions.', '4-5 There is real…same printed text.', '7-9 But the simple…in use today.'],
@@ -417,7 +417,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['5-6 The most senior…yearly surplus income.', '9-10 This emulation covers…anyone in them.', '12-16 Iran is a…government of Iran.', '18-19 Each year on…shrine at Karbala.'],
     ['2-3 Zaydis followed Zayd,…sinless or hidden.', '6-7 Ismailis parted after…through Musa al-Kazim.', '9-11 In 1094 the…the 50th Imam.'],
     ['0 The Pew study…Muslims are Shia.', '3-5 All such figures…suburbs of Beirut.', '6-8 Two parties speak…supports either party.', '10-14 Dearborn, Michigan, has…before you assume.'],
-    ['0-1 Everything argued from…in the Quran.', '5-6 Twelver teaching holds…same report himself.', '11 The gospel itself…(1 Corinthians 15:3-4).', 'v 1 Corinthians 15:3-4 #15:3,15:4'],
+    ['0-1 Everything argued from…with Older Writings.', '5-6 Twelver teaching holds…same report himself.', '11 The gospel itself…(1 Corinthians 15:3-4).', 'v 1 Corinthians 15:3-4 #15:3,15:4'],
   ],
   'shia-imamate': [
     ['0-2 He appointed one.…roots of religion.', '3-5 Sunnis reply that…Umar or Uthman.', '7-9 Your place is…teachers use them.'],

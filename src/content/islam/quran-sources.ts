@@ -2,7 +2,7 @@ import type { Topic } from '../types';
 
 export const quranSources: Topic = {
   id: 'islam-quran-sources',
-  title: 'Borrowed Stories: Legends in the Quran',
+  title: 'Stories the Quran Shares with Older Writings',
   icon: '📜',
   summary: 'Many Quranic stories match apocryphal gospels and Jewish legends, most of them in circulation long before Muhammad, and not the eyewitness Gospels.',
   lesson: [

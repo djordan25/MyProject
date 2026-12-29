@@ -2,9 +2,9 @@ import type { Topic } from '../types';
 
 export const quranPreservation: Topic = {
   id: 'islam-quran-preservation',
-  title: 'Uthman’s Burning and the Lost Verses',
+  title: 'Uthman’s Standard Text and the Missing Verses',
   icon: '🔥',
-  summary: 'One official text was imposed and the rest ordered burned — and Islam’s most trusted hadith describe verses that never made it in.',
+  summary: 'One official text was sent out and the rest ordered burned, and Islam’s most trusted hadith describe verses that are not in it.',
   lesson: [
     {
       heading: 'The claim',
