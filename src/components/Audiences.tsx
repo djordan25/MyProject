@@ -37,6 +37,8 @@ const FIRST: Row[] = AUDIENCES.flatMap((a) => {
 export default function Audiences({ asked, chosen = null, onChoose }: Props) {
   const [faiths, setFaiths] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+  // The shorter list keeps the height of the longer one, so that the question above stays where it is.
+  const [height, setHeight] = useState<number>();
   // The answers change under the finger that tapped one, so whoever uses a keyboard or a screen reader goes with them.
   const turned = useRef(0);
   useEffect(() => {
@@ -44,6 +46,7 @@ export default function Audiences({ asked, chosen = null, onChoose }: Props) {
   }, [faiths]);
   const turn = (to: boolean) => {
     turned.current = performance.now();
+    setHeight(box.current?.offsetHeight);
     setFaiths(to);
   };
   // The second tap of a double tap would land on an answer that was not there for the first.
@@ -54,7 +57,7 @@ export default function Audiences({ asked, chosen = null, onChoose }: Props) {
   };
   const isFaith = FAITHS.some((a) => a.id === chosen);
   return (
-    <div ref={box} key={String(faiths)} className={`audience-set${turned.current ? ' turned' : ''}`}>
+    <div ref={box} key={String(faiths)} className={`audience-set${turned.current ? ' turned' : ''}`} style={{ minHeight: height }}>
       <EdAnswerGroup aria-labelledby={asked} className="audiences">
         {(faiths ? FAITHS.map(row) : FIRST).map((a) => {
           const right = chosen === a.id || (a.id === 'faith' && isFaith);

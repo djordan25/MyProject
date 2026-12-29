@@ -153,6 +153,7 @@ button.list-row { width: 100%; grid-template-columns: 1fr auto auto; font: inher
 .onboarding h2 { margin: 0 0 var(--ed-space-1); }
 .onboarding > p { color: var(--ed-color-text-secondary); margin: 0 0 var(--ed-space-4); }
 .audience { display: flex; align-items: center; gap: var(--ed-space-3); }
+.audiences > button > :has(.audience) { flex: 1; }
 .audience > i { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--ed-color-surface-3); color: var(--ed-color-brand); transition: background-color var(--ed-transition-slow); }
 .audience > span { flex: 1; min-width: 0; }
 .audience > svg { flex: none; opacity: 0.7; }

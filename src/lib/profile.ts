@@ -9,7 +9,7 @@ export type Audience = 'skeptic' | 'muslim' | 'witness' | 'doubts' | 'all';
 export const AUDIENCES: { id: Audience; label: string; detail: string; focus: string; track?: string }[] = [
   { id: 'skeptic', label: 'A skeptical friend', detail: 'Starts with truth, God and the Bible.', focus: 'a skeptical friend' },
   { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'Starts with Islam, then the foundations.', focus: 'a Muslim friend or coworker', track: 'islam' },
-  { id: 'witness', label: 'A Jehovah’s Witness', detail: 'Starts with what Witnesses believe, then the foundations.', focus: 'a Jehovah’s Witness', track: 'witnesses' },
+  { id: 'witness', label: 'A Jehovah’s Witness', detail: 'Starts with the people at your door.', focus: 'a Jehovah’s Witness', track: 'witnesses' },
   { id: 'doubts', label: 'My own questions and doubts', detail: 'Starts with suffering and hard passages.', focus: 'your own questions and doubts' },
   { id: 'all', label: 'Anyone who asks', detail: 'Not sure yet? Every lesson, in order.', focus: 'anyone who asks' },
 ];
