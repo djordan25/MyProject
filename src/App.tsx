@@ -1,10 +1,11 @@
 import { useEffect, useRef } from 'react';
-import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
 import { useAboveKeyboard } from './lib/keyboard';
 import { isNative } from './lib/native';
 import { useScrollPlace } from './lib/scroll';
 import { takeUpdate } from './lib/update';
+import { onVisit } from './lib/visit';
 import Home from './pages/Home';
 import IntroPage from './pages/IntroPage';
 import LessonRound from './pages/LessonRound';
@@ -67,6 +68,8 @@ export default function App() {
   useAboveKeyboard(app, feeding);
   useScrollPlace(feeding);
   useEffect(takeUpdate, [path]);
+  const navigate = useNavigate();
+  useEffect(() => onVisit((to) => void (to !== path && navigate(to))), [path, navigate]);
   return (
     <PassageProvider>
       <div ref={app} className={`app${feeding ? ' feeding' : ''}${playing ? ' playing' : ''}`}>

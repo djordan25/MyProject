@@ -996,6 +996,11 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .award-moment .award-seal { width: min(56vw, 230px); height: auto; margin: 0; animation: award-stamp 0.5s cubic-bezier(0.2, 0.9, 0.25, 1.15); }
 .award-moment .award-seal.on .award-wax { fill: #7d1f14; }
 .award-moment { animation: fade-in 0.28s ease-out; }
+/* Several earned together: one line for each. */
+.award-moment ul { display: grid; gap: 18px; width: 100%; max-width: 360px; margin: 8px 0 0; padding: 0; list-style: none; text-align: left; }
+.award-moment li { display: flex; align-items: center; gap: 16px; font-size: 16px; line-height: 1.35; }
+.award-moment li .award-seal { flex: none; width: 72px; }
+.award-moment li strong { display: block; font-size: 19px; }
 .award-moment > :not(.award-seal) { animation: reveal-in var(--at-enter) 0.24s backwards; }
 .award-moment > :nth-child(3) { animation-delay: 0.32s; }
 .award-moment > :nth-child(4) { animation-delay: 0.4s; }
