@@ -2,9 +2,9 @@ import type { Topic } from '../types';
 
 export const quranPreservation: Topic = {
   id: 'islam-quran-preservation',
-  title: 'Uthman’s Burning and the Lost Verses',
+  title: 'Uthman’s Standard Text and the Missing Verses',
   icon: '🔥',
-  summary: 'One official text was imposed and the rest ordered burned — and Islam’s most trusted hadith describe verses that never made it in.',
+  summary: 'One official text was sent out and the rest ordered burned, and Islam’s most trusted hadith describe verses that are not in it.',
   lesson: [
     {
       heading: 'The claim',
@@ -112,7 +112,7 @@ export const quranPreservation: Topic = {
         },
         {
           reply: 'All the companions agreed with what Uthman did. A consensus like that cannot be wrong.',
-          answer: 'Not all. Ibn Mas’ud objected to Zaid being given the work, and told the people of Iraq to hide the copies they had and keep them (Jami at-Tirmidhi 3104). In Sahih Muslim 2462 he asks whose recitation he is being told to follow. He says the companions know that he understands Allah’s Book best, and the narrator adds that he never heard a companion dispute it. He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list.',
+          answer: 'Not all. Ibn Mas’ud objected to Zaid being given the work, and told the people of Iraq to hide the copies they had and keep them (Jami at-Tirmidhi 3104). In Sahih Muslim 2462 he asks whose recitation he is being told to follow. He says the companions know that he understands Allah’s Book best, and the narrator adds that he never heard a companion dispute it. He had learned more than seventy surahs from the Prophet’s own mouth (Sahih al-Bukhari 5000), and the Prophet named him first of four men to learn the Quran from (Sahih al-Bukhari 4999). Zaid is not on that list, though Anas names him among the four who had collected the Quran in the Prophet’s lifetime (Sahih al-Bukhari 5003).',
           followUps: [
             {
               reply: 'Ibn Mas’ud came around in the end. And that same hadith says some of the best companions disliked his stand.',

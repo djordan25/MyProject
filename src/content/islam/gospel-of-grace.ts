@@ -4,7 +4,7 @@ export const gospelOfGrace: Topic = {
   id: 'islam-gospel-of-grace',
   title: 'Salvation: Scales or Grace?',
   icon: '♥',
-  summary: 'Islam offers scales and uncertainty; the gospel offers a Savior and assurance. This is often where hearts open.',
+  summary: 'Islam teaches that deeds are weighed and that no one is saved without God’s mercy. What the gospel says about guilt, mercy and assurance.',
   lesson: [
     {
       heading: 'Salvation in Islam',

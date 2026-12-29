@@ -109,4 +109,12 @@ describe('reading aloud from recordings', () => {
     expect(said).toEqual(['One.', 'Two.', 'Three.']);
     expect(ask).toHaveBeenCalledTimes(1);
   });
+
+  it('does not wait again at every line for downloads that stop halfway', async () => {
+    const ask = vi.fn(async () => Object.assign(found(), { arrayBuffer: async () => { throw new DOMException('Too slow', 'TimeoutError'); } }));
+    vi.stubGlobal('fetch', ask);
+    await read(['One.', 'Two.', 'Three.']);
+    expect(said).toEqual(['One.', 'Two.', 'Three.']);
+    expect(ask).toHaveBeenCalledTimes(1);
+  });
 });

@@ -1,17 +1,13 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
 import { useLocation, useNavigationType } from 'react-router-dom';
 
-/** A topic's tabs share one page, so moving between them leaves the page where it is. */
-const pageOf = (path: string) => path.replace(/^(\/topic\/[^/]+)\/.*/, '$1');
-
 /**
  * Opens each page at its top, and returns to where the learner was when they go back. While cards fill the screen
  * (`feeding`) the page behind them has no length to scroll, so on closing a round its place waits until they are gone.
  */
 export function useScrollPlace(feeding: boolean): void {
-  const { pathname, key } = useLocation();
+  const { pathname: page, key } = useLocation();
   const kind = useNavigationType();
-  const page = pageOf(pathname);
   const spots = useRef(new Map<string, number>());
   const here = useRef('');
   const last = useRef(page);

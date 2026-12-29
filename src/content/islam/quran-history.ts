@@ -2,9 +2,9 @@ import type { Topic } from '../types';
 
 export const quranHistory: Topic = {
   id: 'islam-quran-history',
-  title: 'Historical Errors in the Quran',
+  title: 'History in the Quran: Hard Questions',
   icon: '🏛',
-  summary: 'External consistency: people in the wrong century, beliefs no one held, and promises the earlier scriptures never made.',
+  summary: 'People who seem to be in the wrong century, beliefs no one is known to have held, and promises the earlier scriptures do not make.',
   lesson: [
     {
       heading: 'Why external consistency matters',

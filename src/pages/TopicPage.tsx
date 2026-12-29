@@ -14,6 +14,7 @@ import RefText from '../components/RefText';
 import Seal from '../components/Seal';
 import StartCard from '../components/StartCard';
 import { coverOf } from '../lib/feed';
+import { settle } from '../lib/feedState';
 import { buzz } from '../lib/haptics';
 import { placeVisuals } from '../lib/lessonSteps';
 import { isNative } from '../lib/native';
@@ -160,7 +161,9 @@ function SealStatus({ topic }: { topic: Topic }) {
     ) : <p className="seal-done"><Seal size={24} /> Sealed</p>;
   }
   const solid = ids.filter((id) => objectionScore(p, id) === 1).length;
-  return <p className="seal-done muted">It earns its seal once every objection is Solid. {solid} of {ids.length} so far.</p>;
+  const toRead = !p.lessonsRead[topic.id];
+  if (toRead && solid === ids.length) return <p className="seal-done muted">Read the rest of it to earn its seal.</p>;
+  return <p className="seal-done muted">It earns its seal once {toRead ? 'you have read it all and ' : ''}every objection is Solid. {solid} of {ids.length} so far.</p>;
 }
 
 /** All of the lesson on one page, to read through or to look something up in. */
@@ -187,7 +190,7 @@ function Text({ topic }: { topic: Topic }) {
         {read ? (
           <span className={`lesson-done${finished ? ' now' : ''}`} role="status"><AwardSeal id="done" on /> Lesson read</span>
         ) : (
-          <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => { progress.markLessonRead(topic.id); setFinished(true); buzz('success'); }}>Mark it as read</EdButton>
+          <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => { progress.markLessonRead(topic.id); settle(topic.id); setFinished(true); buzz('success'); }}>Mark it as read</EdButton>
         )}
         <EdButton asChild variant="primary"><Link to={`/practice?topic=${topic.id}`}>Practice the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
       </div>

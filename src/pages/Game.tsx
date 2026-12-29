@@ -37,7 +37,8 @@ function scoreOf(game: GameRules, turns: Turn[]): { got: number; of: number; bes
 }
 
 export default function Game() {
-  const game = GAMES[useParams().game ?? ''];
+  const name = useParams().game ?? '';
+  const game = Object.keys(GAMES).includes(name) && GAMES[name];
   return game ? <GameRound key={game.key} game={game} /> : <NotFound />;
 }
 

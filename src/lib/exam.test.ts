@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { getTrack, tracks } from '../content';
-import { drawExam, examLength, examLessons, examNote, examStatus } from './exam';
+import { clearAttempts, drawExam, examLength, examLessons, examNote, examStatus, loadAttempt, saveAttempt } from './exam';
 import { bossNote, trackPath, type BossStep } from './path';
 import { emptyProgress, progress, XP, type Progress } from './progress';
 
@@ -46,6 +46,20 @@ describe('track exams', () => {
     expect(examStatus(done, track).state).toBe('open');
     expect(examStatus({ ...empty, exams: { [track.id]: 0 } }, track).state).toBe('open');
     expect(examStatus({ ...done, exams: { [track.id]: 0.8 } }, track).state).toBe('cleared');
+  });
+
+  it('forgets every exam under way when progress is reset, and nothing else', () => {
+    // As in a browser, what is saved shows as the store's own properties and its methods do not.
+    const saved: Record<string, string> = Object.create({
+      getItem: (k: string) => saved[k] ?? null, setItem: (k: string, v: string) => void (saved[k] = v), removeItem: (k: string) => void delete saved[k],
+    });
+    vi.stubGlobal('localStorage', saved);
+    saved['apologetics-voice'] = 'f';
+    for (const id of ['foundations', 'islam']) saveAttempt(id, { items: drawExam(examLessons(getTrack(id)!)), answers: [] });
+    expect(loadAttempt('islam')?.answers).toEqual([]);
+    clearAttempts();
+    expect(Object.keys(saved)).toEqual(['apologetics-voice']);
+    vi.unstubAllGlobals();
   });
 
   it('pays the pass bonus in full once, and keeps the best score', () => {

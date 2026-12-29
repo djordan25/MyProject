@@ -99,6 +99,7 @@ function Paper({ track, attempt, onChange, onAgain, onReview }: { track: Track; 
     const given = examAnswer(card, a);
     const next = { items, answers: [...answers, given] };
     progress.recordAnswer(items[at].id, given.right);
+    progress.recordPractice(); // the exam itself may not be finished until another day
     if (next.answers.length < items.length) saveAttempt(track.id, next);
     else {
       const correct = rightIn(next.answers);

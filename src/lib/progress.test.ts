@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayStart, daysPracticed, daysTo, daysUntilReview, emptyProgress, isDue, localDate, nextReview, progress, topicCompletion, topicSealed, type Progress } from './progress';
+import { dayStart, daysPracticed, daysTo, emptyProgress, isDue, localDate, nextReview, progress, questionDue, reviewAfter, topicCompletion, topicSealed, type Progress } from './progress';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -54,6 +54,48 @@ describe('spaced repetition', () => {
   });
 });
 
+describe('going over an objection again before its date', () => {
+  const rated = (...levels: ('again' | 'shaky' | 'solid' | 'teach')[]) => {
+    progress.reset();
+    for (const l of levels) progress.rateDrill('a', l);
+    const p = JSON.parse(progress.exportJson()) as Progress;
+    progress.reset();
+    return daysTo(p.review.a.due);
+  };
+  it('does not rush it', () => {
+    expect(rated('solid', 'solid', 'solid', 'solid', 'solid')).toBe(1);
+    expect(rated('teach', 'teach', 'solid')).toBe(14);
+  });
+  it('still takes a new judgment of it', () => {
+    expect(rated('solid', 'teach')).toBe(14);
+    expect(rated('teach', 'shaky')).toBe(1);
+    expect(rated('shaky', 'solid')).toBe(1);
+    expect(rated('teach', 'again')).toBe(0);
+  });
+});
+
+describe('a record that cannot be quite right', () => {
+  it('brings back at once what was practiced while the clock was ahead', () => {
+    const p: Progress = { ...emptyProgress(), drills: { a: 'got' }, review: { a: { due: Date.now() + 700 * DAY, streak: 1 } }, quizLog: { q: 1 }, quizDue: { q: { due: Date.now() + 700 * DAY, streak: 1 } } };
+    expect(isDue(p, 'a')).toBe(true);
+    expect(questionDue(p, 'q')).toBe(true);
+    expect(daysTo(reviewAfter(p, 'a', 'solid').due)).toBe(3);
+  });
+
+  it('loses only its damaged entries', () => {
+    const data = {
+      ...emptyProgress(), xp: 1e400, confidence: { a: 'solid', b: 'very' }, drills: { a: 'got', b: 5 }, xpDays: { '2026-12-01': '5', '2026-12-02': 7 },
+      review: { a: { due: 'never', streak: 1 }, b: { due: 5, streak: 1 }, c: null }, days: ['2026-12-01', 4], conversations: [{ date: '2026-12-01', who: 'Sam', notes: 'Long talk' }, 'x'],
+    };
+    expect(progress.importJson(JSON.stringify(data).replace('"xp":null', '"xp":1e400'))).toBe(true);
+    const p = JSON.parse(progress.exportJson()) as Progress;
+    progress.reset();
+    expect(p).toMatchObject({ xp: 0, confidence: { a: 'solid' }, drills: { a: 'got' }, xpDays: { '2026-12-02': 7 }, review: { b: { due: 5, streak: 1 } }, days: ['2026-12-01'] });
+    expect([Object.keys(p.confidence), Object.keys(p.drills), Object.keys(p.xpDays), Object.keys(p.review)]).toEqual([['a'], ['a'], ['2026-12-02'], ['b']]);
+    expect(p.conversations).toEqual([{ id: 'mended-0', date: '2026-12-01', who: 'Sam', notes: 'Long talk', next: '', objectionIds: [] }]);
+  });
+});
+
 describe('confidence ratings', () => {
   it('schedules each level differently', () => {
     expect(nextReview(undefined, 'again', 5)).toEqual({ due: 5, streak: 0 });
@@ -61,7 +103,7 @@ describe('confidence ratings', () => {
     expect(nextReview({ due: 0, streak: 1 }, 'solid', 0)).toEqual({ due: dayStart(0, 3), streak: 2 });
     expect(nextReview(undefined, 'teach', 0)).toEqual({ due: dayStart(0, 14), streak: 4 });
     expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 30), streak: 6 });
-    expect(daysUntilReview(undefined, 'solid')).toBe(1);
+    expect(daysTo(reviewAfter(emptyProgress(), 'a', 'solid').due)).toBe(1);
   });
 
   it('maps levels onto mastery and records the practice day', () => {

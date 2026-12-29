@@ -50,13 +50,13 @@ export const sunniOverview: Topic = {
       body: [
         'The Sunni name carries a doctrine with it. The Quran says: “Verily in the messenger of Allah ye have a good example” (Quran 33:21). Sunni scholars take the Sunna to be revelation alongside the Quran. Muhammad is reported to have said that he was given the Book and, along with it, something like it (Sunan Abi Dawud 4604). So the believer has no choice once Allah and his Messenger have decided a matter (Quran 33:36).',
         'It follows that a Sunni cannot wave away a hard hadith in the two Sahihs. Take apostasy. Muhammad said that whoever changes his religion is to be killed (Sahih al-Bukhari 6922). The Arabic says only “his religion,” and the jurists took it to mean a Muslim who leaves Islam. He also listed the man who leaves the religion and abandons the community among the three whose blood may be shed (Sahih al-Bukhari 6878). When Mu‘adh found a man in Yemen who had become a Muslim and then gone back to Judaism, he refused to take a seat until the man was put to death. He called it “the judgment of Allah and His Messenger,” and it was done (Sahih al-Bukhari 6923). The four schools drew the same ruling from these reports: the man who leaves Islam and does not return is to be killed. The twelfth-century jurist Ibn Rushd records that the jurists agreed on this, even where the man had not taken up arms. They differed over a woman. Most would kill her too, and the Hanafis imprisoned her until she returned.',
-        'Other examples are treated in the main track. Umar said that a verse commanding stoning was revealed and that Muhammad carried it out (Sahih al-Bukhari 6830). Aisha said Muhammad married her at six and that she was brought to him as his wife at nine, which is understood as the consummation (Sahih al-Bukhari 5133). Muhammad said he was commanded to fight people until they confess Islam, pray and give alms, and that their lives and goods are then safe (Sahih al-Bukhari 25). See Testing Muhammad’s Prophethood and Muhammad: Prophet or Warlord?',
+        'Other examples are treated in the main track. Umar said that a verse commanding stoning was revealed and that Muhammad carried it out (Sahih al-Bukhari 6830). Aisha said Muhammad married her at six and that she was brought to him as his wife at nine, which is understood as the consummation (Sahih al-Bukhari 5133). Muhammad said he was commanded to fight people until they confess Islam, pray and give alms, and that their lives and goods are then safe (Sahih al-Bukhari 25). See Testing Muhammad’s Prophethood and Muhammad as a Military Leader.',
         'The point is not that every Sunni wants these things. Many are troubled by them. The point is that Sunni doctrine ties the believer to one man’s recorded life as the pattern for all time, and the record includes these things. Christians are also called to follow an example: Christ “suffered for you, leaving you an example, that you should follow in His footsteps” (1 Peter 2:21-23). Put the two examples side by side.',
       ],
       argument: [
         'Sunni Islam holds that Muhammad’s example, as recorded in the sound hadith, binds every Muslim (Quran 33:21).',
         'The hadith Sunnis count most sound record that he commanded death for those who leave Islam (Sahih al-Bukhari 6922).',
-        'Therefore a Sunni must either defend that command as God’s will for all time, or give up the claim that these books and this example are binding.',
+        'Therefore a Sunni has to say how that command applies: as God’s law for all time, as the classical schools held, or as a rule for treason in its own day, as some scholars now argue.',
       ],
       references: ['Quran 33:21', 'Quran 33:36', 'Sunan Abi Dawud 4604', 'Sahih al-Bukhari 6922', 'Sahih al-Bukhari 6878', 'Sahih al-Bukhari 6923', 'Sahih al-Bukhari 6830', 'Sahih al-Bukhari 5133', 'Sahih al-Bukhari 25', '1 Peter 2:21-23'],
     },
@@ -64,7 +64,7 @@ export const sunniOverview: Topic = {
       heading: 'Three Sunni claims to answer',
       keyLine: 'Hold a Sunni to his claim for Bukhari, and test the claims about consensus and original Islam by the evidence.',
       body: [
-        'First: “Sahih al-Bukhari is the most authentic book after the Book of Allah.” Accept this as the Sunni position and hold your friend to it. If the book is that sound, its contents stand: the collection of the Quran under threat of loss and the burning of other copies (Sahih al-Bukhari 4986, 4987), the spell on Muhammad (Sahih al-Bukhari 5763), the apostasy ruling. Be accurate about its standing too. Early hadith critics did question some of its reports. Al-Daraqutni, who died in 995, criticized about two hundred narrations in the two Sahihs, almost all on technical points about their chains and not about their content, and al-Nawawi says that all or most of his criticisms were answered. The lessons Can the Hadith Be Trusted? and Uthman’s Burning and the Lost Verses give the detail.',
+        'First: “Sahih al-Bukhari is the most authentic book after the Book of Allah.” Accept this as the Sunni position and hold your friend to it. If the book is that sound, its contents stand: the collection of the Quran under threat of loss and the burning of other copies (Sahih al-Bukhari 4986, 4987), the spell on Muhammad (Sahih al-Bukhari 5763), the apostasy ruling. Be accurate about its standing too. Early hadith critics did question some of its reports. Al-Daraqutni, who died in 995, criticized about two hundred narrations in the two Sahihs, almost all on technical points about their chains and not about their content, and al-Nawawi says that all or most of his criticisms were answered. The lessons Can the Hadith Be Trusted? and Uthman’s Standard Text and the Missing Verses give the detail.',
         'Second: “The community will never agree on an error.” Look at the proof. The saying as it stands in Sunan Ibn Majah 3950 and Jami at-Tirmidhi 2167 is graded weak. Sunni scholars reply that its many chains support one another, and al-Albani grades the sentence about misguidance sound in both places. Then ask whose agreement counts. In practice it is the agreement of Sunni scholars, with the Shia and others left out, so the rule proves Sunni Islam only to those who are already Sunni. And the classical consensus includes the death penalty for apostasy, which many Sunnis today want to leave behind. A community can agree and be wrong. Sunni scholars agree that Jesus was not crucified (Quran 4:157), against every first-century source that speaks of his death.',
         'Third: “Sunni Islam is simply the original Islam, preserved.” Sunnis do stand in line with the majority of the early community, and their scholars took great care. But the things that mark Sunni Islam took shape over centuries. The jurists behind the four schools died between 767 and 855. The six books were compiled in the ninth century and the first years of the tenth. The creeds took shape in the tenth. The first generation itself was torn by civil war. And Shia and Ibadi Muslims each say the same thing about themselves. The claim has to be tested by the earliest evidence, not assumed.',
       ],
@@ -202,7 +202,7 @@ export const sunniOverview: Topic = {
               followUps: [
                 {
                   reply: 'A verse whose recitation is abrogated while its ruling remains is a recognized category. The scholars explained this long ago.',
-                  answer: 'I know the category. It names the difficulty without removing it. God reveals a verse, the community recites it, its ruling binds forever, and its words are no longer in the Quran. That sits badly with the promise that Allah guards the Reminder (Quran 15:9). The lesson Uthman’s Burning and the Lost Verses goes into it.',
+                  answer: 'I know the category. It names the difficulty without removing it. God reveals a verse, the community recites it, its ruling binds forever, and its words are no longer in the Quran. That sits badly with the promise that Allah guards the Reminder (Quran 15:9). The lesson Uthman’s Standard Text and the Missing Verses goes into it.',
                 },
               ],
             },
@@ -750,11 +750,11 @@ export const sunniOverview: Topic = {
       options: [
         'Admit that the four schools never ruled on apostasy at all',
         'Accept that the apostasy reports in Bukhari are weak and set them aside',
-        'Hold that the command applied only to traitors in time of war',
-        'Defend it as God’s will for all time, or give up that the example binds',
+        'Give up Islam, since nothing can be said in defense of the command',
+        'Say how it applies: as law for all time, or as a rule for its own day',
       ],
       answer: 3,
-      explanation: 'If the example binds and the sound hadith record the command, a Sunni must defend it or give up the claim that these books and this example bind.',
+      explanation: 'If the example binds and the sound hadith record the command, it cannot just be passed over. The classical schools held it to be law for all time, and some scholars now argue that it was about treason in its own day.',
     },
     {
       id: 'sno-q42',

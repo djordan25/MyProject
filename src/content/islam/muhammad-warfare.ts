@@ -2,7 +2,7 @@ import type { Topic } from '../types';
 
 export const muhammadWarfare: Topic = {
   id: 'islam-muhammad-warfare',
-  title: 'Muhammad: Prophet or Warlord?',
+  title: 'Muhammad as a Military Leader',
   icon: '⚔',
   summary: 'Islam’s own sources describe Muhammad leading military campaigns, taking booty and captives, and ordering killings. Compare the Prince of Peace.',
   lesson: [
@@ -10,7 +10,7 @@ export const muhammadWarfare: Topic = {
       heading: 'Why this matters',
       keyLine: 'The Quran calls Muhammad “a good example” for believers, so his conduct is the standard Islam itself sets.',
       body: [
-        'The Quran calls Muhammad “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Calling him a warlord is not an insult: it is what Islam’s most trusted sources describe. This lesson is about that example, not about ordinary Muslims, many of whom are peaceful people troubled by violence done in Islam’s name.',
+        'The Quran calls Muhammad “a good example” for believers (Quran 33:21), so his conduct is the standard Islam itself sets. Muslims honor him as a prophet and a statesman, and they may hear this subject as an attack. So quote the sources exactly, give the background they give, and leave labels out. This lesson is about that example, not about Muslims today. The great majority live peacefully with their neighbors, and nothing here tells you what your Muslim friend is like.',
       ],
       references: ['Quran 33:21', '1 Peter 3:15'],
     },
@@ -19,7 +19,7 @@ export const muhammadWarfare: Topic = {
       keyLine: 'After moving to Medina, Muhammad became a political and military leader, and the Quran’s commands on fighting develop accordingly.',
       body: [
         'In Mecca, Muhammad preached for about thirteen years. After moving to Medina he became a political and military leader. The Quran’s commands develop accordingly: first permission to fight those who wronged the believers (Quran 22:39-40), then fighting is “ordained for you” (Quran 2:216), and finally commands to fight the polytheists (Quran 9:5) and the People of the Scripture “until they pay the tribute readily, being brought low” (Quran 9:29).',
-        'Muhammad said, “I have been ordered to fight against the people until they testify” (Sahih al-Bukhari 25): testify, that is, that there is no god but Allah and that Muhammad is his messenger, and also pray and give the zakat. After that, he said, their lives and property are safe from him.',
+        'Muhammad said, “I have been ordered to fight against the people until they testify” (Sahih al-Bukhari 25): testify, that is, that there is no god but Allah and that Muhammad is his messenger, and also pray and give the zakat. After that, he said, their lives and property are safe from him. Muslim scholars take “the people” to mean idolaters, since Jews and Christians could pay the tribute (Quran 9:29).',
         'His companion Zaid bin Al-Arqam said Muhammad undertook nineteen military expeditions (ghazwat) (Sahih al-Bukhari 3949).',
       ],
       references: ['Quran 22:39-40', 'Quran 2:216', 'Quran 9:5', 'Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 3949'],
@@ -69,7 +69,7 @@ export const muhammadWarfare: Topic = {
               followUps: [
                 {
                   reply: 'The jurists who made that a standing rule lived in an age of empires at war. Many scholars today, at al-Azhar and elsewhere, teach that jihad is defensive. You are choosing the extremists’ reading.',
-                  answer: 'I am glad that many Muslims read it that way, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and, if that was refused too, to fight (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death: either they misunderstood him, or that is what he taught.',
+                  answer: 'I am glad that many Muslims read it that way, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and, if that was refused too, to fight (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death. It is fair to ask how they understood him.',
                   followUps: [
                     {
                       reply: 'Those conquests freed people from Byzantine and Persian tyranny. Many Christians in Syria and Egypt welcomed the Muslims.',
@@ -101,7 +101,7 @@ export const muhammadWarfare: Topic = {
     {
       id: 'mw-2',
       followUps: [
-        { reply: 'So God commanded violence in your book too.', answer: 'For one people, place and time, as a judgment, and Scripture says so (Deuteronomy 9:5). The Bible has no standing command to fight unbelievers until they submit. Quran 9:29 names no single nation or moment, and classical Islamic law treated it as a standing rule.',
+        { reply: 'So God commanded violence in your book too.', answer: 'For one people, place and time, as a judgment, and Scripture says so (Deuteronomy 9:5). Deuteronomy 20:10-15 did give Israel a rule for its wars with distant cities, and it is a hard passage. But it was law for one nation under the old covenant, and the New Testament gives the church no such command. Quran 9:29 names no single nation or moment, and classical Islamic law treated it as a standing rule.',
           followUps: [
             {
               reply: 'A command of God is a command of God. If wiping out the Canaanites was moral, you cannot call the Prophet’s far more restrained wars immoral. He offered Islam or the jizya. Joshua offered nothing, and Saul was told to kill even infants (1 Samuel 15:3).',
@@ -169,7 +169,7 @@ export const muhammadWarfare: Topic = {
     {
       id: 'mw-4',
       followUps: [
-        { reply: 'Those rules show that Islamic warfare was more humane than others.', answer: 'Perhaps it was, by the standards of the time. But the question is not whether Muhammad fought more gently than his neighbors. It is whether a prophet of God spreads his message by fighting at all. The same hadith that forbids mutilation tells his commanders to fight those who disbelieve (Sahih Muslim 1731). Jesus sent his followers out to teach (Matthew 28:19-20).',
+        { reply: 'Those rules show that Islamic warfare was more humane than others.', answer: 'Perhaps it was, by the standards of the time. But the question is not whether Muhammad fought more gently than his neighbors. It is whether a prophet of God should extend his rule by war at all. The same hadith that forbids mutilation tells his commanders to fight those who disbelieve (Sahih Muslim 1731). Jesus sent his followers out to teach (Matthew 28:19-20).',
           followUps: [
             {
               reply: 'He did not spread the faith by fighting. “There is no compulsion in religion” (Quran 2:256). The jizya was a tax for protection, in place of the zakat and the military service that Muslims owed. Conquered peoples kept their religion for centuries.',
@@ -419,15 +419,15 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q19',
-      question: 'Why does the lesson say that calling Muhammad a warlord is not an insult?',
+      question: 'How does the lesson say to bring up this subject?',
       options: [
-        'Muslim scholars today agree he was mainly a soldier',
-        'It is what Islam’s most trusted sources describe',
-        'Every leader in Arabia at that time was a warlord',
-        'The word is a neutral title in modern history books',
+        'Use the strongest labels you can find, so that nobody can miss the point',
+        'Quote the sources exactly, give their background, and leave labels out',
+        'Leave Islam’s own sources aside, and quote what modern critics say',
+        'Raise it before anything else, so that the hardest part is done first',
       ],
       answer: 1,
-      explanation: 'The description comes from Islam’s own most trusted sources, not from critics.',
+      explanation: 'Muslims honor him as a prophet and a statesman, and may hear the subject as an attack. The sources can speak for themselves.',
     },
     {
       id: 'mw-q20',
@@ -439,7 +439,7 @@ export const muhammadWarfare: Topic = {
         'Groups who commit violence in Islam’s name',
       ],
       answer: 2,
-      explanation: 'It is about Muhammad’s example. Many ordinary Muslims are peaceful people troubled by violence done in Islam’s name.',
+      explanation: 'It is about Muhammad’s example. The great majority of Muslims live peacefully with their neighbors, and nothing in the lesson tells you what your Muslim friend is like.',
     },
     {
       id: 'mw-q21',

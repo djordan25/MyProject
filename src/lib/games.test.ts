@@ -117,6 +117,14 @@ describe('near misses for build the argument', () => {
     }
   });
 
+  it('do not leave the right step to be found by its length', () => {
+    const steps = TRAPS.flatMap((t) => {
+      const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading)!;
+      return t.traps.map((list, i) => list.every((x) => x.text.length < arg.steps[i].length));
+    });
+    expect(steps.filter(Boolean).length / steps.length).toBeLessThanOrEqual(0.25);
+  });
+
   it('are offered as the wrong options, each with its reason', () => {
     for (const t of TRAPS) {
       const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading)!;

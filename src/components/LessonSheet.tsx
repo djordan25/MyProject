@@ -15,12 +15,14 @@ export default function LessonSheet({ topic, section, onClose }: { topic: Topic;
   const visuals = placeVisuals(topic);
   // The parts before this one come in above it. It stays where the reader is.
   useLayoutEffect(() => {
-    if (whole) here.current?.scrollIntoView({ block: 'start' });
+    if (!whole) return;
+    here.current?.focus({ preventScroll: true }); // from the button, which is gone
+    here.current?.scrollIntoView({ block: 'start' });
   }, [whole]);
   return (
     <Sheet label={topic.lesson[section].heading} title={topic.title} onClose={onClose}>
       {topic.lesson.map((s, i) => (whole || i === section) && (
-        <section key={s.heading} ref={i === section ? here : undefined} className="sheet-part">
+        <section key={s.heading} ref={i === section ? here : undefined} tabIndex={-1} className="sheet-part">
           {whole && <p className="eyebrow">Part {i + 1} of {topic.lesson.length}</p>}
           <h2>{s.heading}</h2>
           <LessonBody topic={topic} section={s} index={i} visuals={visuals} />

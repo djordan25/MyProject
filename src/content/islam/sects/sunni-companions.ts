@@ -273,7 +273,7 @@ export const sunniCompanions: Topic = {
       followUps: [
         {
           reply: 'The Quran is mass-transmitted. It does not depend on the character of any one companion.',
-          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that much of the Quran would be lost, and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burned (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Burning and the Lost Verses.',
+          answer: 'As Bukhari tells it, the gathering of the Quran depended on very few. After many reciters died in battle, Umar feared that much of the Quran would be lost, and one man, Zayd, was set to collect it (Sahih al-Bukhari 4986). Later one committee made the standard copy and one caliph ordered the rest burned (Sahih al-Bukhari 4987). Many did know the Quran by heart, and I grant that. But the written text that every later generation received came through that one channel. See From Recitation to Book and Uthman’s Standard Text and the Missing Verses.',
           followUps: [
             {
               reply: 'All the companions accepted Uthman’s copy. Their agreement is the guarantee.',

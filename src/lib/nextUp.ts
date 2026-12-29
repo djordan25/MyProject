@@ -1,7 +1,7 @@
 import { getTopic, trackForTopic, type Topic, type Track } from '../content';
 import { examStatus } from './exam';
 import { nextStep, stepLink, topicCleared, trackPath, type BossStep } from './path';
-import { DOUBTS_FIRST, orderedTracks, type Audience } from './profile';
+import { DOUBTS_FIRST, pathTracks, type Audience } from './profile';
 import type { Progress } from './progress';
 
 /** Where the learner has got to: a lesson, a section challenge or a track's final exam. */
@@ -22,7 +22,7 @@ export function nextIn(track: Track, p: Progress, audience: Audience | null): Ne
 
 /** The next thing on the learner's path, in the first track with something left to do, or null when every track is finished. */
 export function nextUp(p: Progress, audience: Audience | null): NextUp | null {
-  for (const track of orderedTracks(audience)) {
+  for (const track of pathTracks(audience)) {
     const next = nextIn(track, p, audience);
     if (next) return next;
   }

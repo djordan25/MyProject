@@ -6,6 +6,7 @@ import ListenButton from '../components/ListenButton';
 import { autoplay } from '../lib/cardSpeech';
 import ReminderCard from '../components/ReminderCard';
 import { CARDS_RECORDED, getReader, READERS, setReader, type Reader } from '../lib/clips';
+import { clearAttempts } from '../lib/exam';
 import { clearFeed } from '../lib/feedState';
 import { buzz, setVibrates, vibrates } from '../lib/haptics';
 import { bridge, isNative } from '../lib/native';
@@ -128,15 +129,20 @@ function Backup() {
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 60_000); // a phone may still be asking where to save it
   };
+  /** What was under way belongs to the progress that is gone. */
+  const forget = () => {
+    clearFeed();
+    clearAttempts();
+  };
   const restore = async (file: File) => {
     if (!confirm('Replace the progress on this device with the backup?')) return;
-    if (progress.importJson(await file.text())) clearFeed();
+    if (progress.importJson(await file.text())) forget();
     else alert('That file is not a valid progress backup.');
   };
   const reset = () => {
     if (!confirm('Reset all progress?')) return;
     progress.reset();
-    clearFeed();
+    forget();
   };
   return (
     <section className="setting">

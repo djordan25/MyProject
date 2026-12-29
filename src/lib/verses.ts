@@ -27,7 +27,7 @@ export function firstLetters(text: string): string {
 const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
 export interface Recall {
-  /** The verse's words in order; `hit` is false for words the learner missed. */
+  /** The verse's words in order, each with the dash or space after it; `hit` is false for words the learner missed. */
   words: { text: string; hit: boolean }[];
   correct: number;
   total: number;
@@ -35,9 +35,10 @@ export interface Recall {
 
 /** Compares a typed attempt with the verse word by word (longest common subsequence), ignoring case and punctuation. */
 export function compareRecall(typed: string, actual: string): Recall {
-  const words = actual.split(/\s+/).filter(Boolean);
+  // A dash parts two words, with or without spaces around it.
+  const words = actual.trim().match(/[^\s–—]+[\s–—]*|[\s–—]+/g) ?? [];
   const a = words.map(norm);
-  const t = typed.split(/\s+/).map(norm).filter(Boolean);
+  const t = typed.split(/[\s–—]+|--+/).map(norm).filter(Boolean);
   const n = a.length;
   const m = t.length;
   const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));

@@ -53,7 +53,7 @@ export const tracks: Track[] = [
     id: 'islam',
     title: 'Islam Specialization',
     icon: '☪',
-    summary: 'An in-depth course on engaging Muslims: why Islam’s claims fail, why the arguments for it don’t hold, and why Christianity is true.',
+    summary: 'An in-depth course on talking with Muslims: what Islam teaches, how its claims hold up when tested, and why Christianity is true.',
     intro: [
       'The backbone of this specialization is three sources: the Bible, the Quran, and the two hadith collections Sunni Muslims regard as most authentic, Sahih al-Bukhari and Sahih Muslim. These are sources a Muslim cannot simply dismiss. Some lessons also draw on other hadith collections (with their grading shown), classical Muslim commentaries and biographies, and manuscript scholarship. Each is named for what it is, so you know how much weight it carries.',
       'Quran quotations follow Marmaduke Pickthall’s 1930 translation, and words in (parentheses) are his additions. Where his English is hard to follow, a lesson may quote Talal Itani’s ClearQuran instead. Hadith numbers follow sunnah.com. Bible quotations follow the Berean Standard Bible. Tap a Bible or Quran citation to read the passage, or a hadith citation to read our summary with a link to the full text.',
@@ -66,13 +66,13 @@ export const tracks: Track[] = [
         topicIds: ['islam-understanding', 'islam-branches'],
       },
       {
-        title: 'Why Islam is false',
-        description: 'Problems in the Quran and the life of Muhammad, from Islam’s own sources.',
+        title: 'Testing Islam’s claims',
+        description: 'Hard questions about the Quran and the life of Muhammad, from Islam’s own sources.',
         topicIds: ['islam-dilemma', 'islam-misunderstands-christianity', 'islam-crucifixion', 'islam-muhammad-tested', 'islam-muhammad-warfare'],
       },
       {
         title: 'Reliability of the Quran and hadith',
-        description: 'How the Quran was collected and standardized, the readings in print today, its internal and historical problems, the legends it borrowed, and why the hadith are on shaky ground.',
+        description: 'How the Quran was collected and standardized, the readings in print today, hard questions about its consistency, its history and its stories, and how far the hadith can be trusted.',
         topicIds: ['islam-quran-oral', 'islam-quran-preservation', 'islam-quran-manuscripts', 'islam-quran-readings', 'islam-quran-consistency', 'islam-quran-history', 'islam-quran-sources', 'islam-hadith-reliability'],
       },
       {
@@ -87,7 +87,7 @@ export const tracks: Track[] = [
       },
       {
         title: 'Answering the arguments for Islam',
-        description: 'The most common proofs offered for Islam — and why they fail.',
+        description: 'The most common proofs offered for Islam, and how to answer them.',
         topicIds: ['islam-muhammad-in-bible', 'islam-quran-challenge', 'islam-scientific-miracles'],
       },
       {

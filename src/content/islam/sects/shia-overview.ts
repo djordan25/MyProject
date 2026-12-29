@@ -70,8 +70,8 @@ export const shiaOverview: Topic = {
       heading: 'Which lessons in this course apply',
       keyLine: 'Everything argued from the Quran applies to a Shia in full, but lessons built on Sunni hadith carry less weight.',
       body: [
-        'Everything argued from the Quran applies to a Shia in full. That includes The Islamic Dilemma, The Quran Misunderstands Christianity, Denying the Crucifixion, Internal Contradictions in the Quran, Historical Errors in the Quran and Borrowed Stories: Legends in the Quran. It includes the answers on the Trinity, the deity of Christ, the atonement and the reliability of the Bible. And it includes the positive case in Jesus: More Than a Prophet, The Cross and Resurrection and Salvation: Scales or Grace?',
-        'Lessons that lean on Sahih al-Bukhari and Sahih Muslim carry less weight: Testing Muhammad’s Prophethood, Muhammad: Prophet or Warlord?, Can the Hadith Be Trusted? and the hadith evidence in Uthman’s Burning and the Lost Verses. Twelver teaching holds that prophets are protected from sin and error, so a Shia will often reject a Sunni report that reflects badly on Muhammad. You can still use such reports in two ways: as evidence of what the great majority of Muslims have believed, or where a Shia teacher appeals to the same report himself.',
+        'Everything argued from the Quran applies to a Shia in full. That includes The Islamic Dilemma, The Quran Misunderstands Christianity, Denying the Crucifixion, Does the Quran Contradict Itself?, History in the Quran: Hard Questions and Stories the Quran Shares with Older Writings. It includes the answers on the Trinity, the deity of Christ, the atonement and the reliability of the Bible. And it includes the positive case in Jesus: More Than a Prophet, The Cross and Resurrection and Salvation: Scales or Grace?',
+        'Lessons that lean on Sahih al-Bukhari and Sahih Muslim carry less weight: Testing Muhammad’s Prophethood, Muhammad as a Military Leader, Can the Hadith Be Trusted? and the hadith evidence in Uthman’s Standard Text and the Missing Verses. Twelver teaching holds that prophets are protected from sin and error, so a Shia will often reject a Sunni report that reflects badly on Muhammad. You can still use such reports in two ways: as evidence of what the great majority of Muslims have believed, or where a Shia teacher appeals to the same report himself.',
         'Three lessons follow. Ali, Ghadir Khumm and the Imamate weighs the central Shia claim. The Shia, the Companions and the Quran asks what the Shia account of the companions means for Islam’s sources. Karbala and the Cross shows how to speak of Christ to people whose faith is shaped by an innocent death. The gospel itself does not change with the audience (1 Corinthians 15:3-4).',
       ],
       references: ['Quran 5:47', 'Quran 4:157', '1 Corinthians 15:3-4'],
@@ -816,11 +816,11 @@ export const shiaOverview: Topic = {
       options: [
         'Denying the Crucifixion',
         'The Islamic Dilemma',
-        'Muhammad: Prophet or Warlord?',
+        'Muhammad as a Military Leader',
         'Salvation: Scales or Grace?',
       ],
       answer: 2,
-      explanation: 'Lessons that lean on Sahih al-Bukhari and Sahih Muslim carry less weight, including Muhammad: Prophet or Warlord? Arguments from the Quran apply in full.',
+      explanation: 'Lessons that lean on Sahih al-Bukhari and Sahih Muslim carry less weight, including Muhammad as a Military Leader. Arguments from the Quran apply in full.',
     },
     {
       id: 'sho-q50',

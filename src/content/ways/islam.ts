@@ -120,7 +120,7 @@ export const islam: Record<string, OtherWays> = {
   },
   'cd-2': {
     short: 'Then God fooled Jesus’ own mother and friends, and let the mistake spread for 600 years. Every eyewitness source says it was Jesus.',
-    ask: 'Would God trick Jesus’ mother into thinking she saw her son die? And why didn’t the other man say who he was?',
+    ask: 'Would God trick Jesus’ mother into thinking she saw her son die? And why does no early account speak of a mix-up?',
   },
   'cd-2.0': {
     short: 'I’m not asking what God can do, but what he did. A God who doesn’t lie wouldn’t trick Jesus’ mother and friends.',
@@ -183,7 +183,7 @@ export const islam: Record<string, OtherWays> = {
     short: 'God has the right to judge, and in the Old Testament he did. But he hasn’t told the church to. Jesus sent us to teach.',
     ask: 'What did Jesus send his followers out to do: fight, or teach?',
   },
-  // Muhammad: Prophet or Warlord?
+  // Muhammad as a Military Leader
   'mw-1': {
     short: 'Some early ones were. But Quran 9:29 says to fight People of the Book for what they believe, until they pay the tribute.',
     ask: 'Does Quran 9:29 say to fight People of the Book because they attacked, or because they don’t believe?',
@@ -197,7 +197,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'Was that a command for all believers in every age, or for one people at one time? What did Jesus tell his followers to do?',
   },
   'mw-2.0': {
-    short: 'For one people, once, as a judgment. The Bible has no standing order to fight unbelievers.',
+    short: 'Israel had laws of war, and some are hard to read. They were for one nation, long ago. Jesus gave his church no such order.',
     ask: 'Where does the Bible tell believers today to fight unbelievers until they submit?',
   },
   'mw-3': {
@@ -210,10 +210,10 @@ export const islam: Record<string, OtherWays> = {
   },
   'mw-4': {
     short: 'He did, and that’s to his credit. But the same hadith tells his armies to fight people who refuse Islam and the tax.',
-    ask: 'That’s true. But rules for fighting well don’t tell us whether a prophet should spread his message by fighting. What do you think?',
+    ask: 'That’s true. But rules for fighting well don’t tell us whether a prophet should extend his rule by war. What do you think?',
   },
   'mw-4.0': {
-    short: 'Perhaps they were. But my question is whether a prophet should spread his message by fighting at all.',
+    short: 'Perhaps they were. But my question is whether a prophet should extend his rule by war at all.',
     ask: 'Is the question how gently he fought, or whether God’s message should be spread by fighting?',
   },
   // From Recitation to Book
@@ -241,7 +241,7 @@ export const islam: Record<string, OtherWays> = {
     short: 'Then it didn’t begin with one fixed wording. And if the other ways were from God, why were they burned?',
     ask: 'If the other ways were a mercy from God, why did Uthman burn them?',
   },
-  // Uthman’s Burning and the Lost Verses
+  // Uthman’s Standard Text and the Missing Verses
   'qp-2': {
     short: 'Aisha says one was still being recited when Muhammad died. After that, no new revelation could cancel it.',
     ask: 'If that verse was still being recited when Muhammad died, who had the right to take it out afterward?',
@@ -340,7 +340,7 @@ export const islam: Record<string, OtherWays> = {
     short: 'I agree that it invented nothing. But it put one reading in most people’s hands, so it looks as if there had only ever been one.',
     ask: 'How would most Muslims have known which reading was theirs before print? Didn’t it depend on where they lived?',
   },
-  // Internal Contradictions in the Quran
+  // Does the Quran Contradict Itself?
   'qcn-1': {
     short: 'That may be so for some. But six days or eight isn’t a question of hard Arabic. If you have to add words, is the book plain?',
     ask: 'Would you walk me through one? How many days do you get if you add up Quran 41:9-12?',
@@ -365,7 +365,7 @@ export const islam: Record<string, OtherWays> = {
     short: 'Only one of them set that test. The gospel rests on whether Christ rose. Test each by its own claim.',
     ask: 'What does each book say it should be tested by? Shall we test the gospel by the resurrection, as Paul says?',
   },
-  // Historical Errors in the Quran
+  // History in the Quran: Hard Questions
   'qh-1': {
     short: 'That’s disputed. And the Bible already has a Haman, in Esther, and a tower to heaven, in Genesis. This looks like stories mixed together.',
     ask: 'Where else have you read of a man named Haman, or of a tower to reach heaven? Could the stories have been joined?',
@@ -398,7 +398,7 @@ export const islam: Record<string, OtherWays> = {
     short: 'Ishmael was born first, but he’d been sent away by then. Isaac was the son God had promised, and the only one still at home.',
     ask: 'Where was Ishmael by then? Which son had God said the promise would come through?',
   },
-  // Borrowed Stories: Legends in the Quran
+  // Stories the Quran Shares with Older Writings
   'qs-1': {
     short: 'One of those books also has the boy Jesus cursing children so that they die. They’re late legends, with no link to eyewitnesses.',
     ask: 'One of those books says that the boy Jesus cursed children and they died. Would you accept that as true too?',

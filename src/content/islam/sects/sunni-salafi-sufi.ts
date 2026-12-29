@@ -61,7 +61,7 @@ export const sunniSalafiSufi: Topic = {
       heading: 'Talking with a Salafi: texts and consistency',
       keyLine: 'A Salafi respects evidence from the texts and prizes consistency, so commend his principle and then apply it.',
       body: [
-        'A Salafi respects evidence from the texts and prizes consistency. That makes him, in one way, the easiest Muslim to reason with. Bring the Quran and the two Sahihs, cite exactly, and expect to be asked for your proof. The arguments of the main track apply at full strength: The Islamic Dilemma, Uthman’s Burning and the Lost Verses, Testing Muhammad’s Prophethood.',
+        'A Salafi respects evidence from the texts and prizes consistency. That makes him, in one way, the easiest Muslim to reason with. Bring the Quran and the two Sahihs, cite exactly, and expect to be asked for your proof. The arguments of the main track apply at full strength: The Islamic Dilemma, Uthman’s Standard Text and the Missing Verses, Testing Muhammad’s Prophethood.',
         'Commend his principle and then apply it. He refuses to follow tradition blindly, so ask whether he examined Islam itself or inherited it. He wants to go back to the earliest generation, so go there with him. For Islam, that generation is the companions, and the lesson The Companions and the First Caliphs sets out what the sound hadith say about them. For Jesus, the earliest sources are the first-century writings of the New Testament, more than five centuries nearer to him than the Quran.',
         'Test the rule about innovation as well. When Umar gathered the people for night prayers in Ramadan behind one reciter, he himself called it an excellent innovation (Sahih al-Bukhari 2010). When Abu Bakr asked Zayd to collect the Quran, Zayd objected that this was something the Messenger of Allah had not done. Abu Bakr answered that it was good (Sahih al-Bukhari 4986). So who decides what counts as innovation? Each stream draws the line in a different place.',
         'Expect a Salafi to press the oneness of God hard and to call the Trinity shirk. See Answering: “The Trinity Is Polytheism.” And do not leave the conversation at the level of texts. He too has heard Muhammad say that no one’s deeds will save him (Sahih al-Bukhari 6463).',
@@ -285,7 +285,7 @@ export const sunniSalafiSufi: Topic = {
           followUps: [
             {
               reply: 'In our law a person who leaves Islam deserves death. You are asking me to risk that.',
-              answer: 'I know. Bukhari records the command to kill whoever changes his religion (Sahih al-Bukhari 6922). It is one reason to ask whether a faith that holds people by that threat is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
+              answer: 'I know. Bukhari records the command to kill whoever changes his religion (Sahih al-Bukhari 6922). It is one reason to ask whether a law that threatens those who leave is from God. Jesus let people walk away, and asked his friends, “Do you want to leave too?” (John 6:66-68). I am not asking you for a decision today, only to look at him. See Sharing the Gospel with a Muslim.',
             },
           ],
         },

@@ -378,7 +378,7 @@ export const branches: Record<string, OtherWays> = {
     ask: 'Which Gospel did Christians have in Muhammad’s day? Isn’t that the one the verse sends them to?',
   },
   'qro-6': {
-    short: 'Fair, I won’t hold you to those. But the Quran alone still says to strike some wives and to fight Christians and Jews until they pay.',
+    short: 'Fair, I won’t hold you to those. But the Quran alone still lets a husband strike his wife in the end, and still says to fight Christians and Jews until they pay.',
     ask: 'What do you do with Quran 4:34 and 9:29? Those aren’t from the hadith.',
   },
   'qro-6.0': {

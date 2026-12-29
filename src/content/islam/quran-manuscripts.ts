@@ -57,7 +57,7 @@ export const quranManuscripts: Topic = {
       keyLine: 'Show that the Quran has a human history like other ancient books, without overclaiming, and then ask for one standard.',
       body: [
         'Do not overclaim. You are not arguing that the Quran is wildly corrupt. You are showing that it has a human history of variants, editing and standardization, like other ancient books.',
-        'Then ask for one standard. Muslims are taught that variants disqualify the Bible. If erased texts, corrected manuscripts and multiple readings do not disqualify the Quran, the Bible’s openly documented variants cannot disqualify it either (see Uthman’s Burning and the Lost Verses).',
+        'Then ask for one standard. Muslims are taught that variants disqualify the Bible. If erased texts, corrected manuscripts and multiple readings do not disqualify the Quran, the Bible’s openly documented variants cannot disqualify it either (see Uthman’s Standard Text and the Missing Verses).',
         'Specialists such as Yasin Dutton note that the state of the text before Uthman is less well known to most Muslims. Your Muslim friend may never have heard it. Share it as information, with the sources, and give them time.',
       ],
     },

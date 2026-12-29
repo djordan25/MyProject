@@ -67,15 +67,16 @@ async function find(path: string): Promise<Blob | null> {
   const old = await kept(path).catch(() => undefined);
   if (old) return new Blob([old], { type: 'audio/mpeg' });
   if (performance.now() - lost < REST) throw new Error('Out of reach');
-  const r = await fetch(`${PLACE}/${path}.mp3`, { signal: AbortSignal.timeout(WAIT) }).catch((e: Error) => {
+  const gone = (e: Error): never => {
     lost = performance.now();
     throw e;
-  });
+  };
+  const r = await fetch(`${PLACE}/${path}.mp3`, { signal: AbortSignal.timeout(WAIT) }).catch(gone);
   // Too busy just now, which says nothing about whether there is one.
   if (r.status >= 500 || r.status === 429) throw new Error(`Answered ${r.status}`);
   // A server that has no such file may answer with a page.
   if (!r.ok || /text\/html/.test(r.headers.get('content-type') ?? '')) return null;
-  const bytes = await r.arrayBuffer();
+  const bytes = await r.arrayBuffer().catch(gone); // it may also stop halfway
   void keep(path, bytes).catch(() => undefined); // it plays all the same if there is no room to keep it
   return new Blob([bytes], { type: 'audio/mpeg' });
 }

@@ -25,7 +25,7 @@ export default function SupportAsk({ seen, days }: { seen: boolean; days: number
   return (
     <section className="card reminder">
       <h2><EdIcon name="Heart" size="sm" aria-hidden /> This app is free, and stays free</h2>
-      <p className="muted">If it has helped you, you can help pay for the work. Nothing is locked either way.</p>
+      <p className="muted">If it has helped you, you can help pay for the work. Every lesson is free either way.</p>
       <div className="row">
         <EdButton variant="primary" asChild><Link to="/support">See how</Link></EdButton>
         <EdButton variant="ghost" onClick={() => { saveSupport({ never: true }); setGone(true); }}>Don’t show this again</EdButton>

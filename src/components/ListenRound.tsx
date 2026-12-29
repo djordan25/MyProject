@@ -60,6 +60,10 @@ export default function ListenRound({ label, parent, deck, options }: { label: s
           setOver(true);
         }
       },
+      onCut: () => {
+        setPlaying(false);
+        setPhase('idle');
+      },
     }, rate);
     return () => stop.current?.();
   }, [playing, i, deck, think, rate]);
