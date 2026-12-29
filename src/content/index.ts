@@ -72,6 +72,13 @@ import { jesusAndMichael } from './witnesses/jesus-and-michael';
 import { trinityAndSpirit } from './witnesses/trinity-and-spirit';
 import { hopeAndDeath } from './witnesses/hope-and-death';
 import { sharingWithWitnesses } from './witnesses/sharing';
+import { understandingSaints } from './saints/understanding';
+import { firstVision } from './saints/first-vision';
+import { bookOfMormon } from './saints/book-of-mormon';
+import { bookOfAbraham } from './saints/book-of-abraham';
+import { godOnceAMan } from './saints/god-once-a-man';
+import { graceAndTemple } from './saints/grace-and-temple';
+import { sharingWithSaints } from './saints/sharing';
 
 export const topics: Topic[] = [
   truthAndRelativism, existenceOfGod, scienceAndFaith, identityOfJesus, fulfilledProphecy, reliabilityOfScripture, howWeGotTheBible, disputedTranslations, canonsCompared, oldTestamentApocrypha, otherGospels, edgesOfTheCanon, ancientWriters, archaeologyAndTheBible, resurrection, jesusOnlyWay, problemOfEvil, hardPassages, havingTheConversation,
@@ -84,6 +91,7 @@ export const topics: Topic[] = [
   sunniOverview, sunniCompanions, sunniSalafiSufi, shiaOverview, shiaImamate, shiaSources, shiaKarbalaGospel,
   quranistOverview, quranistAnswering, ahmadiyyaOverview, ahmadiyyaJesusInIndia, noiOverview, noiAnswering, druze, alawites, alevis,
   understandingWitnesses, governingBody, newWorldTranslation, jesusAndMichael, trinityAndSpirit, hopeAndDeath, sharingWithWitnesses,
+  understandingSaints, firstVision, bookOfMormon, bookOfAbraham, godOnceAMan, graceAndTemple, sharingWithSaints,
 ];
 
 export { tracks };

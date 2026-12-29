@@ -77,7 +77,7 @@ export const bookOfMormon: Topic = {
         'The Bible’s way is to pray and to test. When Paul came to Berea, the people “examined the Scriptures every day to see if these teachings were true” (Acts 17:11). They were praised for checking an apostle. John says, “do not believe every spirit, but test the spirits to see whether they are from God” (1 John 4:1). And when God has already spoken plainly, as he has about there being no other god, we don’t need to ask him again whether he meant it.',
         'So how do you answer? You can say, “I’ve read some of it, and I pray for wisdom every day. Will you read something with me too?” Then open Isaiah, John or Romans.',
       ],
-      references: ['Moroni 10:4', 'Jeremiah 17:9', 'Acts 17:11', '1 John 4:1', 'James 1:5'],
+      references: ['Jeremiah 17:9', 'Acts 17:11', '1 John 4:1', 'James 1:5'],
     },
     {
       heading: 'How to talk about the book',
@@ -642,7 +642,7 @@ export const bookOfMormon: Topic = {
         'Sending Paul away until he had proved himself',
       ],
       answer: 0,
-      explanation: '“They examined the Scriptures every day to see if these teachings were true” (Acts 17:11).',
+      explanation: 'They “examined the Scriptures every day to see if these teachings were true” (Acts 17:11).',
     },
     {
       id: 'ldb-q37',

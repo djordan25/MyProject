@@ -210,4 +210,38 @@ export const tracks: Track[] = [
       },
     ],
   },
+  {
+    id: 'saints',
+    title: 'Latter-day Saints',
+    icon: '🏔',
+    summary: 'How to talk with the friends many people call Mormons: who they are, how their church began, what their scriptures say about God, and the good news of grace.',
+    intro: [
+      'What Latter-day Saints believe is taken here from their own church: its scriptures, its essays, its handbook, talks by its leaders and the Joseph Smith Papers, which it publishes. Where history or the Egyptian papyri come in, the lessons use scholars’ work and say whose it is. The lessons give things as they stood at the end of 2026.',
+      'The church asks people not to call its members Mormons, so these lessons say Latter-day Saints. You may hear both.',
+      'Bible quotations follow the Berean Standard Bible. Your friend will probably use the King James Bible, and it says the same things.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who Latter-day Saints are, what they have been through, and what they believe.',
+        topicIds: ['lds-understanding'],
+      },
+      {
+        title: 'Joseph Smith and his books',
+        description: 'The First Vision, the Book of Mormon, and the book of Abraham.',
+        topicIds: ['lds-first-vision', 'lds-book-of-mormon', 'lds-abraham'],
+      },
+      {
+        title: 'Who is God?',
+        description: 'Whether God was once a man, and whether we can become gods.',
+        topicIds: ['lds-god'],
+      },
+      {
+        title: 'Grace and rest',
+        description: 'What it takes to live with the Father, and how to share good news with a friend.',
+        topicIds: ['lds-grace', 'lds-sharing'],
+      },
+    ],
+  },
 ];

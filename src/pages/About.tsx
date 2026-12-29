@@ -29,7 +29,7 @@ export default function About() {
         <p>
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,
           Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis. Jehovah’s Witnesses
-          have a track of their own.
+          and Latter-day Saints each have a track of their own.
         </p>
       </section>
       <section className="card lesson">
@@ -69,6 +69,11 @@ export default function About() {
           What the lessons say Jehovah’s Witnesses believe is taken from their own website, magazines, books and Bible, and
           each is named with its date. Their New World Translation is under copyright, so lessons quote only the few words
           whose wording matters. Websites run by former members or by critics are not used as a source.
+        </p>
+        <p>
+          What the lessons say Latter-day Saints believe is taken from their church’s own scriptures, essays, handbook and
+          talks, and from the Joseph Smith Papers, which it publishes. The Egyptian papyri are described from the church’s
+          own essay and from the work of Egyptologists. Here too, websites run by critics are not used as a source.
         </p>
       </section>
       <section className="card lesson">

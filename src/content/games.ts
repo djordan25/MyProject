@@ -257,6 +257,24 @@ export const ARGUMENTS: Argument[] = [
   { id: 'arg-jw-ignatius', topicId: 'jw-trinity-spirit', verdict: 'sound', claim: 'Christians were calling Jesus God some two hundred years before the Council of Nicaea.', why: 'Ignatius of Antioch, on his way to die about AD 110, wrote of “our God, Jesus Christ.”' },
   { id: 'arg-jw-born-again', topicId: 'jw-hope-death', verdict: 'sound', claim: 'In the Witnesses’ own Bible, 1 John 5:1 says that everyone who believes that Jesus is the Christ has been born from God.', why: 'Most Witnesses are taught that they are not born again. Ask them kindly what the verse says about them.' },
   { id: 'arg-jw-hell-first', topicId: 'jw-hope-death', verdict: 'avoid', claim: 'Begin at the door with hell, because it is what a Witness most needs to hear about.', why: 'The lesson says that it is not the place to begin. Speak of it soberly, and begin with who Jesus is.' },
+
+  // Latter-day Saints
+  { id: 'arg-lds-alma', topicId: 'lds-book-of-mormon', verdict: 'sound', claim: 'In the Book of Mormon a prophet is asked whether there is more than one God, and he answers, “No.”', why: 'It is in Alma 11. Start there with a friend who loves the book, and ask how it fits with what came later.' },
+  { id: 'arg-lds-spalding', topicId: 'lds-book-of-mormon', verdict: 'avoid', claim: 'Joseph Smith copied the Book of Mormon from a lost novel by Solomon Spalding.', why: 'The novel was found long ago, and it has almost nothing in common with the Book of Mormon.' },
+  { id: 'arg-lds-denied', topicId: 'lds-book-of-mormon', verdict: 'avoid', claim: 'The men who signed that they had seen the plates all took it back later.', why: 'None is known to have done so, even among those who left the church. Ask instead what the message says.' },
+  { id: 'arg-lds-archaeology', topicId: 'lds-book-of-mormon', verdict: 'overstated', claim: 'Archaeology has proved that the Book of Mormon is false.', why: 'Nothing has been confirmed as Nephite or Lamanite. But a lack of evidence is not proof, and what the book teaches matters more.' },
+  { id: 'arg-lds-vision-1832', topicId: 'lds-first-vision', verdict: 'sound', claim: 'The earliest account of the First Vision, from 1832, mentions only “the Lord.”', why: 'The church prints it on its website. The later accounts have two personages.' },
+  { id: 'arg-lds-lied', topicId: 'lds-first-vision', verdict: 'overstated', claim: 'Joseph Smith told the story in different ways, so he lied.', why: 'Honest people tell one event in different ways. What you can show is that the first account does not teach what the later one is used to prove.' },
+  { id: 'arg-lds-revival', topicId: 'lds-first-vision', verdict: 'avoid', claim: 'There was no revival near Joseph Smith’s home in 1820, so the whole story falls.', why: 'There is evidence of Methodist meetings in the area between 1818 and 1820.' },
+  { id: 'arg-lds-missouri', topicId: 'lds-first-vision', verdict: 'overstated', claim: 'The Missouri temple that was never built proves by itself that Joseph Smith was a false prophet.', why: 'It is a fair question, but Latter-day Saints have an answer from a later revelation. Who God is matters more, and it is firmer ground.' },
+  { id: 'arg-lds-isis', topicId: 'lds-abraham', verdict: 'sound', claim: 'The writing above one figure in the book of Abraham’s third picture names the goddess Isis, not King Pharaoh.', why: 'Joseph Smith said that the characters gave Pharaoh’s name. They were printed, so they can still be read.' },
+  { id: 'arg-lds-knew', topicId: 'lds-abraham', verdict: 'overstated', claim: 'The papyri prove that Joseph Smith knew that his translation was false.', why: 'They show that the translation does not match. They cannot show what was in his heart.' },
+  { id: 'arg-lds-isaiah', topicId: 'lds-god', verdict: 'sound', claim: 'In Isaiah 43:10 God says that no god was formed before him and that none will come after him.', why: 'If God had once been a man with a God of his own, then a god came before him.' },
+  { id: 'arg-lds-fathers', topicId: 'lds-god', verdict: 'overstated', claim: 'No early Christian ever spoke of people becoming gods.', why: 'Irenaeus and Athanasius did. But they meant a gift to creatures, and none of them said that the Father was once a man.' },
+  { id: 'arg-lds-no-grace', topicId: 'lds-grace', verdict: 'overstated', claim: 'Latter-day Saints do not believe in grace.', why: 'They do, and they thank God for it. The question is whether anything else is needed to live with the Father.' },
+  { id: 'arg-lds-those', topicId: 'lds-grace', verdict: 'sound', claim: 'Paul mentions baptism for the dead, but he never tells the church to do it.', why: 'In 1 Corinthians 15:29 he says “those,” not “we.” He is arguing that the dead will be raised.' },
+  { id: 'arg-lds-planets', topicId: 'lds-sharing', verdict: 'avoid', claim: 'You believe that you will get your own planet one day.', why: 'The church calls that a caricature. Ask what your friend believes about becoming like God.' },
+  { id: 'arg-lds-cult', topicId: 'lds-sharing', verdict: 'avoid', claim: 'You are in a cult, and you need to get out.', why: 'It informs nobody. It only tells your friend that you have stopped listening.' },
 ];
 
 export interface TimelineEvent {
@@ -460,4 +478,15 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-jw-calling', topicId: 'jw-hope-death', label: 'The Watchtower no longer sets a date for the end of the calling to heaven', year: 2007, when: 'May 1, 2007' },
   { id: 'tl-jw-generation', topicId: 'jw-governing-body', label: 'God’s Kingdom Rules! explains “this generation” as two overlapping groups', year: 2014, when: '2014' },
   { id: 'tl-jw-blood', topicId: 'jw-understanding', label: 'Witnesses may decide for themselves about the main parts of blood', year: 2026, when: '2026' },
+  // Latter-day Saints
+  { id: 'tl-lds-vision', topicId: 'lds-first-vision', label: 'The year in which Joseph Smith said that God appeared to him in the woods', year: 1820, when: 'early spring of 1820' },
+  { id: 'tl-lds-first-account', topicId: 'lds-first-vision', label: 'Joseph Smith first writes down the story of his vision', year: 1832, when: '1832' },
+  { id: 'tl-lds-commandments', topicId: 'lds-abraham', label: 'Joseph Smith’s early revelations are printed as the Book of Commandments', year: 1833, when: '1833' },
+  { id: 'tl-lds-mummies', topicId: 'lds-abraham', label: 'Latter-day Saints buy four mummies and some rolls of papyrus in Ohio', year: 1835, when: 'summer of 1835' },
+  { id: 'tl-lds-missouri', topicId: 'lds-understanding', label: 'The governor of Missouri orders that the Latter-day Saints be driven out', year: 1838, when: 'October 27, 1838' },
+  { id: 'tl-lds-abraham', topicId: 'lds-abraham', label: 'The book of Abraham is published in the church’s newspaper', year: 1842, when: '1842' },
+  { id: 'tl-lds-utah', topicId: 'lds-understanding', label: 'The first Latter-day Saints reach the valley of the Great Salt Lake', year: 1847, when: '1847' },
+  { id: 'tl-lds-lectures', topicId: 'lds-abraham', label: 'The Lectures on Faith are taken out of the Doctrine and Covenants', year: 1921, when: '1921' },
+  { id: 'tl-lds-uchtdorf', topicId: 'lds-grace', label: 'Dieter F. Uchtdorf tells Latter-day Saints, “We cannot earn our way into heaven”', year: 2015, when: 'April 2015' },
+  { id: 'tl-lds-name', topicId: 'lds-understanding', label: 'Russell M. Nelson asks people to stop saying “Mormon”', year: 2018, when: 'October 2018' },
 ];

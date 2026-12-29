@@ -79,11 +79,11 @@ export const bookOfAbraham: Topic = {
       keyLine: 'God has spoken his great word in his Son, so we test every later claim by the message his apostles left us.',
       body: [
         'Your friend may ask, “Why would God stop?” Don’t answer with Revelation 22:18, as if it closed the whole Bible. John is speaking there of “this book,” the book of Revelation. Latter-day Saints know this, and they will point out that Moses said something similar in Deuteronomy.',
-        'Go instead to Hebrews: “God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son” (Hebrews 1:1-2). God’s speaking came to its high point in Jesus. The apostles saw him and passed on what he said and did. Jude calls this “the faith entrusted once for all to the saints” (Jude 3).',
+        'Go instead to Hebrews: “God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son” (Hebrews 1:1-2). God’s speaking came to its high point in Jesus. The apostles saw him and passed on what he said and did. Jude calls this “the faith entrusted once for all to the saints” (Jude 1:3).',
         'Paul told Timothy that the Scriptures make us “complete, fully equipped for every good work” (2 Timothy 3:17). So we aren’t left short. God guides, comforts and speaks to his people every day through what he has said. What we don’t need is another gospel.',
         'If you want to show this rather than argue it, read a Gospel with your friend. Most people who read John slowly don’t come to the end feeling that something is missing.',
       ],
-      references: ['Hebrews 1:1-2', 'Jude 3', '2 Timothy 3:16-17'],
+      references: ['Hebrews 1:1-2', 'Jude 1:3', '2 Timothy 3:16-17'],
     },
     {
       heading: 'How to talk about this',

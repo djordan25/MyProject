@@ -683,7 +683,7 @@ export const godOnceAMan: Topic = {
         'That we’ll “see the place where God was a man”',
         'That we’ll “become partakers of the divine nature”',
         'That we’ll “be married for time and all eternity”',
-        'That we’ll “be Gods and have no end for ever”',
+        'That we’ll “be Gods, who have no beginning and no end”',
       ],
       answer: 1,
       explanation: 'God shares his life and holiness with us. We never become what he is.',

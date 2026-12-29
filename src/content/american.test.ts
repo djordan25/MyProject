@@ -16,6 +16,7 @@ const KEPT = [
   'An Historical Enquiry',
   'Reliance of the Traveller',
   'arg-every-fulfilment',
+  'the power, and the glory, for ever', // King James wording of Matthew 6:13
 ];
 
 const BRITISH = new RegExp(

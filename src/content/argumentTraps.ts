@@ -674,4 +674,128 @@ export const TRAPS: ArgumentTraps[] = [
       ],
     ],
   },
+  {
+    topicId: 'lds-first-vision',
+    heading: 'How the Bible tests a prophet',
+    traps: [
+      [
+        { text: 'So far God has told nobody who he is, and that is why a prophet is needed to tell us.', why: 'This would throw away the Bible. The argument begins from what God has already said.' },
+        { text: 'God told Moses who he is, but what he said was forgotten by the time of the apostles.', why: 'The apostles quote Moses again and again. Nothing had been forgotten.' },
+        { text: 'God has told us who he is, but only through what each of us feels when we pray.', why: 'The step is about what God said openly, through people whose words we can still read.' },
+      ],
+      [
+        { text: 'A later prophet must be tested by whether a great number of sincere people believe in him.', why: 'Many prophets in many faiths have had sincere followers. Moses gives another test.' },
+        { text: 'A later prophet must be tested by whether he can show us a sign or tell of a vision.', why: 'Deuteronomy 13 says that even if the sign comes about, we must not follow him to another god.' },
+        { text: 'A later prophet can’t be tested, because he alone knows what God has said to him.', why: 'God told his people to test prophets, and he told them how.' },
+      ],
+      [
+        { text: 'The Bible says that God became God before the mountains were made and the earth was formed.', why: 'Psalm 90 says that he was God already, “from everlasting to everlasting.”' },
+        { text: 'The Bible says that God is the greatest of many gods who have lived in many different worlds.', why: 'Isaiah says that there is no other. God says that he knows of none.' },
+        { text: 'The Bible doesn’t tell us whether God had a beginning, so that we have to wait and see.', why: 'It does tell us, more than once, and in plain words.' },
+      ],
+      [
+        { text: 'Joseph Smith taught that God is a spirit and that nobody has ever been able to see him.', why: 'He said that he had seen the Father, and later that the Father has a body.' },
+        { text: 'Joseph Smith taught that there is no God, and that people have to be their own gods.', why: 'He never taught that. He believed in God and prayed to him.' },
+        { text: 'Joseph Smith taught that God has always been God, but that Jesus was once only a man.', why: 'It was of the Father that he said this, in the sermon of April 1844.' },
+      ],
+      [
+        { text: 'So Joseph Smith never prayed in the woods and made up the whole story to become rich.', why: 'The argument says nothing about what he did or why. It is about what he taught.' },
+        { text: 'So nothing that Joseph Smith ever said or wrote about any subject could possibly be true.', why: 'Too much. The argument is about one question, though it is the most important one.' },
+        { text: 'So Latter-day Saints don’t love God, and it is of no use to talk with them about him.', why: 'It does not follow, and it is unkind. The test is for the prophet and not for your friend.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-abraham',
+    heading: 'How Latter-day Saints answer',
+    traps: [
+      [
+        { text: 'Joseph Smith said that he dreamed the book of Abraham and never told anyone about any papyri.', why: 'He pointed to the papyri, and the book’s heading calls it a translation of them.' },
+        { text: 'Joseph Smith said that a scholar from Egypt had read the papyri to him and explained the pictures.', why: 'He never said this. Hardly anyone in America could read Egyptian at that time.' },
+        { text: 'Joseph Smith said that he had copied the book of Abraham out of an old Hebrew Bible he had bought.', why: 'He said that it came from the Egyptian papyri that the Saints bought in Ohio.' },
+      ],
+      [
+        { text: 'All of the papyri were burned in the Chicago fire, so none of them can be read today by anyone.', why: 'People thought so for a long time. But some had survived, and the church has had them since 1967.' },
+        { text: 'All of the papyri that he had can be read today, and not one piece of them is missing.', why: 'Part of the collection is certainly missing. It is fair to say so.' },
+        { text: 'Some of those papyri still exist, but nobody has ever learned to read the language on them.', why: 'Egyptian has been read since the 1820s, and these have been translated and published.' },
+      ],
+      [
+        { text: 'Egyptologists cannot agree about anything that is written on the papyri that we have.', why: 'They debate details of the pictures. But they agree that the text doesn’t match the book of Abraham.' },
+        { text: 'Only people who have left the church say that the papyri don’t match what he said.', why: 'The church’s own essay says it, and it names Latter-day Saint Egyptologists too.' },
+        { text: 'Egyptologists agree that the papyri tell the story of Abraham, but in other words.', why: 'None of the characters mentions Abraham or anything that happens in the book.' },
+      ],
+      [
+        { text: 'So everything in the book of Abraham was copied by him from another book that he owned.', why: 'The argument doesn’t show where the book came from. It shows only that the papyri don’t say it.' },
+        { text: 'So he knew the whole time that the papyri said something else, and he hid it from the Saints.', why: 'The papyri can’t show what he knew. A sincere person can be mistaken.' },
+        { text: 'So there is no way of telling whether he could translate, because nothing of his can be checked.', why: 'This is the one place where something can be checked.' },
+      ],
+      [
+        { text: 'That proves that the gold plates never existed and that every one of the witnesses was lying.', why: 'The argument can’t reach that far. It gives a reason for caution, and not a proof.' },
+        { text: 'That is a good reason to give up on God, because no one who speaks of him can be trusted.', why: 'It is about one man’s translating. Jesus doesn’t stand or fall with it.' },
+        { text: 'That makes no difference, because each of his translations has to be judged by itself alone.', why: 'If a man’s reading fails where we can check it, that does bear on the places where we can’t.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-god',
+    heading: 'What their own scriptures say',
+    traps: [
+      [
+        { text: 'The Bible says that God was the first of the gods, and that other gods were formed after him.', why: 'Isaiah 43:10 rules out both: none before him, and none after him.' },
+        { text: 'The Bible says that God has been God since the day on which he made the heavens and the earth.', why: 'That gives him a beginning. The psalm says that he was God before the world was made.' },
+        { text: 'The Bible says that no one can know whether there was ever a time before God was God.', why: 'It says so plainly: “from everlasting to everlasting You are God.”' },
+      ],
+      [
+        { text: 'The Book of Mormon and the revelation of 1830 say that God was once a man who lived on an earth.', why: 'That comes from the sermon of 1844. These earlier books say the opposite.' },
+        { text: 'The Book of Mormon and the revelation of 1830 say nothing at all about what God is like.', why: 'They say a good deal, and that is why they are so useful with a friend who trusts them.' },
+        { text: 'The Book of Mormon says that God never changes, but the revelation of 1830 says that he does.', why: 'Both say the same. The revelation calls him “the same unchangeable God.”' },
+      ],
+      [
+        { text: 'In 1844 Joseph Smith taught that God is a spirit, who has no body and has never been a man.', why: 'That is closer to what his church printed in 1835. The sermon says something else.' },
+        { text: 'In 1844 Joseph Smith taught that people can never become like God, whatever they may do.', why: 'He told his hearers that they must learn to be gods themselves.' },
+        { text: 'In 1844 Joseph Smith taught that the Book of Mormon had been wrong, and he took it back.', why: 'He never said that. This is why the two are left standing side by side.' },
+      ],
+      [
+        { text: 'Both can be true, because God may have changed a great deal and still be called unchangeable.', why: 'Then the word would mean nothing. Becoming God is the greatest change that there could be.' },
+        { text: 'Both can be true, because each book is true for the people to whom it was first given.', why: 'The question is what God is, and that doesn’t depend on who is reading.' },
+        { text: 'Neither can be true, because nobody is able to say anything about God that is certain.', why: 'That would undo the first two steps, where God himself has spoken.' },
+      ],
+      [
+        { text: 'So every Latter-day Saint believes the sermon and doesn’t care what the Bible has to say.', why: 'Many have never thought about it, and some would say no. That is why you ask.' },
+        { text: 'So the Book of Mormon must be the word of God, since it agrees with the Bible on this point.', why: 'A book can be right about one thing without being from God. The argument doesn’t go there.' },
+        { text: 'So Latter-day Saints have never believed anything true about God in all of their history.', why: 'Too much. Their own earlier books say true things about him, and that’s the bridge.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-grace',
+    heading: 'What the gospel says',
+    traps: [
+      [
+        { text: 'Wages are owed for work, and a gift is owed to those who have worked harder than all the rest.', why: 'A gift is never owed. If it were, it would be wages.' },
+        { text: 'Wages and gifts are the same thing, because both of them come to us from someone else’s hand.', why: 'Paul sets them against each other: one is an obligation, and the other isn’t.' },
+        { text: 'Wages are given by people, but a gift can come only from God, and never from anyone else.', why: 'People give gifts too. The point is that a gift isn’t earned.' },
+      ],
+      [
+        { text: 'If I must do something first to deserve grace, then it is worth more to me when I receive it.', why: 'It may feel so. But what I’ve deserved is pay, and no longer a gift.' },
+        { text: 'If I must do something first to deserve grace, then God helps me to do it, and it is still a gift.', why: 'Help to earn something is kind. But a thing that’s earned, even with help, is owed.' },
+        { text: 'If I do nothing first to deserve grace, then God has no reason to care about how I live.', why: 'He cares very much. The good works come after, as the fruit.' },
+      ],
+      [
+        { text: 'Paul says that we are saved by grace after we have done all that we can do for ourselves.', why: 'Those words are from 2 Nephi. Paul says, “not by works, so that no one can boast.”' },
+        { text: 'Paul says that we are saved by works, and that grace is only for those who have fallen behind.', why: 'He says the reverse: by grace, through faith, and not by works.' },
+        { text: 'Paul says that we are raised by grace, but that we must earn our place with the Father ourselves.', why: 'He says that we are saved by grace, and he keeps back nothing for us to earn.' },
+      ],
+      [
+        { text: 'So nothing that I do matters to God, and I can live in any way that seems good to me.', why: 'Paul says, “Certainly not!” We’re created in Christ Jesus to do good works.' },
+        { text: 'So I must do more than other people do if I want to be sure of my place with the Father.', why: 'Then it would rest on me again, and I could never be sure.' },
+        { text: 'So nobody can ever know whether he will have a place with the Father until the last day.', why: 'John wrote so that those who believe “may know” that they have eternal life.' },
+      ],
+      [
+        { text: 'Good works are of no use to anybody, and a person who has been saved has no need of them.', why: 'They are of great use, and God prepared them for us. They just aren’t the price.' },
+        { text: 'Good works are the price of being saved, but God is so kind that he asks for only a small one.', why: 'A small price is still a price. Paul calls it a gift.' },
+        { text: 'Good works are what keep a person saved, and one who stops doing them is lost once again.', why: 'Christians differ over falling away. But the argument is that works are fruit and not payment.' },
+      ],
+    ],
+  },
 ];

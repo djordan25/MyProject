@@ -44,9 +44,9 @@ export const firstVision: Topic = {
         'The whole message rests on this. If Christ’s church was never lost, it never had to be restored. Latter-day Saints teach that after the apostles were killed, “the Lord withdrew the authority of the priesthood from the earth.” They point to verses that foretell a falling away.',
         'Those verses are real. Paul warned the elders of Ephesus that wolves would come in among the flock (Acts 20:29-30). He wrote that “some will abandon the faith” (1 Timothy 4:1). There have been dark times in the church’s history, and Christians should admit it.',
         'But some is not all. Jesus said, “on this rock I will build My church, and the gates of Hades will not prevail against it” (Matthew 16:18). He said, “surely I am with you always, even to the end of the age” (Matthew 28:20). Paul prayed that God would have glory in the church “throughout all generations, forever and ever” (Ephesians 3:21). There is no room in those words for a gap of seventeen hundred years.',
-        'And the apostles did make plans for what came after them. They didn’t hand on a priesthood that could be lost. They handed on a message. Paul told Timothy to entrust what he had heard to “faithful men who will be qualified to teach others as well” (2 Timothy 2:2). Jude calls it “the faith entrusted once for all to the saints” (Jude 3). We still have that message, in the very letters the apostles wrote.',
+        'And the apostles did make plans for what came after them. They didn’t hand on a priesthood that could be lost. They handed on a message. Paul told Timothy to entrust what he had heard to “faithful men who will be qualified to teach others as well” (2 Timothy 2:2). Jude calls it “the faith entrusted once for all to the saints” (Jude 1:3). We still have that message, in the very letters the apostles wrote.',
       ],
-      references: ['Matthew 16:18', 'Matthew 28:20', 'Ephesians 3:21', 'Jude 3'],
+      references: ['Matthew 16:18', 'Matthew 28:20', 'Ephesians 3:21', 'Jude 1:3'],
     },
     {
       heading: 'How the Bible tests a prophet',
