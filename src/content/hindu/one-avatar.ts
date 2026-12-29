@@ -13,7 +13,7 @@ export const oneAvatarAmongMany: Topic = {
         'Few people in the world speak as warmly of Jesus as Hindus do. You will seldom have to defend his goodness. The question is who he is.',
         'Vivekananda said that God is to be found “not only in Jesus of Nazareth, but in all the great Ones that have preceded him, in all that came after him, and all that are yet to come.” He also said something that many Christians would like to hear: “If I, as an Oriental, have to worship Jesus of Nazareth, there is only one way left to me, that is, to worship him as God and nothing else.”',
         'Gandhi wouldn’t go so far. “I regard Jesus as a great teacher of humanity, but I do not regard him as the only begotten son of God,” he wrote. Swami Prabhupada, who founded the Hare Krishna movement, liked to say of Jesus, “He’s our guru.” In his view Jesus was the son and servant of God, and God is Krishna.',
-        'So your friend may tell you, “I believe in Jesus too.” They mean it. Don’t snap back, “No, you don’t.” Say, “I’m so glad. What do you love about him?” Then ask the question that Jesus himself asked his friends: “who do you say I am?” (Matthew 16:15).',
+        'So your friend may tell you, “I believe in Jesus too.” They mean it. Don’t snap back, “No, you don’t.” Say, “I’m so glad. What do you love about him?” Then ask what Jesus himself asked his friends: “Who do you say I am?”',
       ],
       references: ['Matthew 16:13-16', 'Mark 8:27-29'],
     },
@@ -45,7 +45,7 @@ export const oneAvatarAmongMany: Topic = {
       body: [
         'You’ll often hear that when Jesus said, “I and the Father are one” (John 10:30), he meant what the sages meant. An Upanishad does say, “I am Brahman” (Brihadaranyaka 1.4.10). Vivekananda told people that they too should find in their hearts that “I and my Father are one.”',
         'But words get their meaning from the people who use them. Jesus wasn’t talking to forest sages. He was standing in the temple in Jerusalem, among people who said every day that the LORD is one, and that he made everything and is not to be mixed up with anything that he made. In that place nobody could think that he was saying, “I’m divine, and so are you.” They picked up stones, and they told him why: “because You, who are a man, declare Yourself to be God” (John 10:33).',
-        'He could have said, “You’ve misunderstood me. We’re all God.” He never did. Instead he forgave people’s sins, and they asked, “Who can forgive sins but God alone?” (Mark 2:7). He said that he would judge everyone. He let people worship him, as his own apostles later refused to let anyone worship them.',
+        'He could have said, “You’ve misunderstood me. We’re all God.” He never did. Instead he forgave people’s sins, and some of them asked in their hearts who could do that “but God alone” (Mark 2:7). He said that he would judge everyone. He let people worship him, as his own apostles later refused to let anyone worship them.',
         'And he always kept a difference between himself and us. He said “My Father and your Father” (John 20:17). He told people to pray, “forgive us our debts,” and he never asked for forgiveness himself. We become God’s children through him. He was always the Son.',
       ],
       argument: [
