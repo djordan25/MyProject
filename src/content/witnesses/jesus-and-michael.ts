@@ -10,7 +10,7 @@ export const jesusAndMichael: Topic = {
       heading: 'What they believe about Jesus',
       keyLine: 'To a Witness, Jesus is Michael: the first being God made, who became a man, died, and was raised as a mighty spirit.',
       body: [
-        'Listen first to how high they place him. They say that Jesus was with God before the world began. He is the only one whom God created directly, and that is what they understand by “only-begotten Son.” God then made everything else through him. He gave up his place in heaven to be born of Mary, and he died in our place. He is the King of God’s kingdom and the head of the congregation. A Witness loves and thanks him every day.',
+        'Listen first to how high they place him. They say that Jesus was with God before the world began. He is the only one whom God created directly, and that is what they understand by “only-begotten Son.” God then made everything else through him. He gave up his place in heaven to be born of Mary, and he died in our place. He is the King of God’s kingdom and the head of the congregation. A Witness loves him, and thanks Jehovah for him.',
         'But he is not God. Their website says that Michael “is evidently a name given to Jesus before and after his life on earth.” In this view the archangel’s life was moved to the womb of Mary. For some thirty-three years he was a perfect man and no more. When he died, he ceased to exist. On the third day God raised him as a spirit, and he took up his place in heaven and his name again.',
         'So this is not a side question. If Jesus is Michael, then a creature died for us, and we would have to thank God for sending someone else. If Jesus is God the Son, then God himself came. “For God so loved the world that He gave His one and only Son” (John 3:16).',
       ],
@@ -34,7 +34,7 @@ export const jesusAndMichael: Topic = {
         'If you have time for only one chapter with a Witness, read Hebrews 1. It was written to show how far the Son stands above the angels. “For to which of the angels did God ever say: ‘You are My Son; today I have become Your Father’?” (Hebrews 1:5). “Yet to which of the angels did God ever say: ‘Sit at My right hand’?” (Hebrews 1:13).',
         'Read those questions aloud and stop. Which angel did God ever call his Son in that way? If Jesus is Michael, then the answer is, “Michael.” The writer’s whole argument would fall to the ground. But he expects the answer, “Not one of them.”',
         'He goes on to say what God does speak to the angels: “Let all God’s angels worship Him” (Hebrews 1:6). All of them, and Michael is an angel. And in the next chapter: “For it is not to angels that He has subjected the world to come” (Hebrews 2:5). To whom is it subject? To Jesus. So he is not one of them.',
-        'A Witness may say that Jesus is the archangel and so is above the angels. But an archangel is an angel. It is the chief of the angels, as a head teacher is a teacher. Hebrews does not say that the Son is the first among the angels. It puts him on the other side of the line, with God.',
+        'A Witness may say that Jesus is the archangel and so is above the angels. But an archangel is an angel. It is the chief of the angels, as a head coach is a coach. They may point to verse 4, which says that he “became” far superior to the angels. He did. He had been “made a little lower than the angels” when he became a man, and then he was “crowned with glory and honor” (Hebrews 2:9). But before that the chapter calls him “the exact representation of His nature” (Hebrews 1:3). It puts him on the other side of the line, with God.',
       ],
       argument: [
         'God never spoke to any angel as he speaks to the Son (Hebrews 1:5 and 1:13).',
@@ -42,25 +42,25 @@ export const jesusAndMichael: Topic = {
         'So God never spoke to Michael as he speaks to the Son.',
         'So the Son is not Michael.',
       ],
-      references: ['Hebrews 1:5-6', 'Hebrews 1:13', 'Hebrews 2:5'],
+      references: ['Hebrews 1:3-6', 'Hebrews 1:13', 'Hebrews 2:5', 'Hebrews 2:9'],
     },
     {
       heading: 'Side by side',
       keyLine: 'Michael did not dare to rebuke the devil on his own authority. Jesus rebuked demons in his own name, and they obeyed.',
       body: [
         'Jude tells of Michael disputing with the devil. He “did not presume to bring a slanderous charge against him, but said, ‘The Lord rebuke you!’” (Jude 1:9). The New World Translation says that he “did not dare.” Michael knew that this judgment was not his to give. He left it to the Lord.',
-        'Now watch Jesus. “But Jesus rebuked the demon. ‘Be silent!’ He said. ‘Come out of him!’” (Luke 4:35). The people were amazed: “With authority and power He commands the unclean spirits, and they come out!” (Luke 4:36). He does not say, “The Lord rebuke you.” He is the Lord. And this was while he was a man on earth, lower for a time than the angels. Was he bolder as a man than he had been as the archangel?',
+        'Now watch Jesus. “But Jesus rebuked the demon. ‘Be silent!’ He said. ‘Come out of him!’” (Luke 4:35). The people were amazed: “With authority and power He commands the unclean spirits, and they come out!” (Luke 4:36). He does not say, “The Lord rebuke you.” He is the Lord. And this was while he was a man on earth, lower for a time than the angels. Was he bolder as a man than he had been as the archangel? A Witness may answer that the Father had not yet given him all judgment, or that in Zechariah the LORD himself says, “The LORD rebukes you, Satan!” (Zechariah 3:2). So do not rest everything on this one verse.',
         'There is more. The Father “has assigned all judgment to the Son” (John 5:22). Every one of us will stand before him. The Bible speaks of Michael five times by name, always with respect, and never once says that he will judge the world, forgive sins, hear prayers or save anyone.',
       ],
-      references: ['Jude 1:9', 'Luke 4:35-36', 'John 5:22'],
+      references: ['Jude 1:9', 'Luke 4:35-36', 'Zechariah 3:2', 'John 5:22'],
     },
     {
       heading: '“Firstborn” and “the beginning”',
       keyLine: '“Firstborn over all creation” and “the beginning of God’s creation” speak of his place and his work, not of his being made.',
       body: [
         'Three passages are used to show that the Son was created. The first is Colossians 1:15, “the firstborn over all creation.” The last lesson looked at the verse that follows it: he is over all creation, “For in Him all things were created” (Colossians 1:16). In the Bible the firstborn is the heir. Israel is called God’s firstborn among the nations, and David is made “firstborn” though he was the youngest son.',
-        'The second is Revelation 3:14, which in many Bibles calls Jesus “the beginning of the creation of God.” The Greek word there, archē, can mean a beginning, a source or a ruler. In the same book God says of himself, “I am the Alpha and the Omega, the Beginning and the End” (Revelation 21:6). It is the same word. Nobody concludes that God had a beginning. He is where everything begins. So is the Son.',
-        'The third is Proverbs 8:22, where wisdom says, in some translations, “The LORD created me.” This is a poem in which wisdom speaks as a woman who calls out in the streets. She has a neighbor called Folly. The Hebrew verb usually means “to get” or “to possess,” and some versions have “possessed me.” Christians have seen a picture of Christ here from early times, and it is a lovely one. But no New Testament writer quotes it to say that he was made, and a poem should not overrule John’s plain words that nothing was made without him.',
+        'The second is Revelation 3:14, which in many Bibles calls Jesus “the beginning of the creation of God.” The Greek word there, archē, can mean a beginning, a source or a ruler. It can also mean the first of a series, so other verses have to decide. In the same book God says of himself, “I am the Alpha and the Omega, the Beginning and the End” (Revelation 21:6). It is the same word. Nobody concludes that God had a beginning. He is where everything begins. So is the Son.',
+        'The third is Proverbs 8:22, where wisdom says, in some translations, the Berean among them, “The LORD created me.” This is a poem in which wisdom speaks as a woman who calls out in the streets. She has a neighbor called Folly. The Hebrew verb usually means “to get” or “to possess,” and some versions have “possessed me.” Christians have seen a picture of Christ here from early times, and it is a lovely one. But no New Testament writer quotes it to say that he was made, and a poem should not overrule John’s plain words that nothing was made without him.',
       ],
       references: ['Colossians 1:15-16', 'Revelation 3:14', 'Revelation 21:6', 'Proverbs 8:22', 'Exodus 4:22'],
     },
@@ -69,7 +69,7 @@ export const jesusAndMichael: Topic = {
       keyLine: 'Jesus takes a title that God gives only to himself, and he receives the honor that belongs to God.',
       body: [
         'In Isaiah, God says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). In Revelation John falls down before someone who says, “Do not be afraid. I am the First and the Last, the Living One. I was dead, and behold, now I am alive forever and ever!” (Revelation 1:17-18). There can be no doubt who this is. Only one has been dead and now lives forever. It is in their Bible too. Ask your friend, “How many Firsts and Lasts can there be?”',
-        'Then turn to Revelation 5. John hears every creature in heaven and on earth and under the earth, “and all that is in them,” giving one song of praise to two: “To Him who sits on the throne and to the Lamb be praise and honor and glory and power forever and ever!” (Revelation 5:13). Look where the Lamb is. Every creature is singing, and he is not among the singers. He is on the throne’s side of the song.',
+        'Then turn to Revelation 5. John hears every creature in heaven and on earth and under the earth, “and all that is in them,” giving one song of praise to two: “To Him who sits on the throne and to the Lamb be praise and honor and glory and power forever and ever!” (Revelation 5:13). Look where the Lamb is. Every creature is singing, and he is not among the singers. He is the one they are singing to.',
         'Jesus said that this is what the Father wants: “that all may honor the Son just as they honor the Father” (John 5:23). Twice in Revelation John falls before an angel, and both times the angel stops him: “Worship God!” Jesus is worshiped by the women at the tomb, by the eleven, and by a man born blind, and he never stops anyone. In those places the New World Translation says that they “did obeisance,” but the Greek word is the same one.',
       ],
       references: ['Isaiah 44:6', 'Revelation 1:17-18', 'Revelation 5:13', 'John 5:23', 'Revelation 22:8-9', 'Matthew 28:9'],
@@ -137,7 +137,7 @@ export const jesusAndMichael: Topic = {
       followUps: [
         {
           reply: 'After he went back to heaven he still has a head over him. “The head of Christ is God.” So it is not only about his time on earth.',
-          answer: 'That’s true, and I accept it. The Son is always the Son, and he comes from the Father, not the other way about. But read the whole verse: “the head of the woman is man, and the head of Christ is God” (1 Corinthians 11:3). Is a woman a lower kind of being than a man? You don’t believe that, and neither do I. They have one human nature, and there is an order between them. In the same way the Father and the Son have one divine nature, and there is an order between them.',
+          answer: 'That’s true, and I accept it. The Son is always the Son, and he comes from the Father, not the other way about. But read the whole verse: “the head of the woman is man, and the head of Christ is God” (1 Corinthians 11:3). Is a woman a lower kind of being than a man? You don’t believe that, and neither do I. They have one human nature, and there is an order between them. In the same way the Father and the Son have one divine nature. The order is that the Son is from the Father, not that he is less.',
           followUps: [
             {
               reply: 'You say that he has two natures, so whenever a verse shows that he isn’t God you say, “That was as a man.” Nothing could ever prove you wrong.',
@@ -171,13 +171,13 @@ export const jesusAndMichael: Topic = {
       id: 'jwm-5',
       objection: 'The First and the Last in Revelation 22 is Jehovah, not Jesus. And when it is said of Jesus in chapter 1, it means that he was the first to be raised to immortal life, and the last whom God raised directly.',
       response:
-        'I’m glad that you’ve looked into it. Let’s begin with chapter 1, where we both agree that it’s Jesus. He doesn’t say, “the first and the last to be raised.” He says, “I am the First and the Last” (Revelation 1:17), and stops there. John knew his Isaiah, and there God says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). If a creature took that title, it would be the boldest blasphemy in the Bible. In chapter 22 the one who says, “I am coming soon,” gives his name three verses later: “I, Jesus.” Who else has John been waiting for from the first page of the book?',
-      keyPoints: ['Revelation 1:17 gives the title to Jesus, with nothing added.', 'In Isaiah it belongs to God alone.', 'In Revelation 22 the one who is “coming soon” is Jesus.'],
+        'I’m glad that you’ve looked into it. Let’s begin with chapter 1, where we both agree that it’s Jesus. He does go on to speak of his death and his rising. But he doesn’t say, “the first and the last to be raised.” He says, “I am the First and the Last” (Revelation 1:17). John knew his Isaiah, and there God says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). If a creature took that title, it would be the boldest blasphemy in the Bible. In chapter 22 the one who says, “I am coming soon,” gives his name four verses later: “I, Jesus.” Who else has John been waiting for from the first page of the book?',
+      keyPoints: ['Revelation 1:17 gives Jesus the title itself, and not “the first to be raised.”', 'In Isaiah it belongs to God alone.', 'In Revelation 22 the one who is “coming soon” is Jesus.'],
       references: ['Revelation 1:17-18', 'Isaiah 44:6', 'Revelation 22:12-13', 'Revelation 22:16', 'Revelation 22:20'],
       followUps: [
         {
           reply: 'A title can be used of two people. The Bible calls both God and Jesus “King” and “Savior,” but that doesn’t make them the same.',
-          answer: 'Some titles can be shared, you’re right. There were many kings. But “the first” and “the last” can’t be shared, any more than two runners can both come first. And God himself says so. He doesn’t only say, “I am the first and I am the last.” He says what it means: “there is no God but Me.” Even “Savior” belongs here. “I, yes I, am the LORD, and there is no Savior but Me” (Isaiah 43:11). So when the angels in Bethlehem say that a Savior is born, who has come?',
+          answer: 'Some titles can be shared, you’re right. There were many kings. But “the first” and “the last” can’t be shared, any more than two runners can both come first. And God himself says so. He doesn’t only say, “I am the first and I am the last.” He says what it means: “there is no God but Me.” Even “Savior” belongs here. “I, yes I, am the LORD, and there is no Savior but Me” (Isaiah 43:11). So when the angel tells the shepherds that a Savior has been born, who has come?',
           followUps: [
             {
               reply: 'God saves through Jesus, the way he saved Israel through judges. They’re called saviors too.',
@@ -191,17 +191,17 @@ export const jesusAndMichael: Topic = {
       id: 'jwm-6',
       objection: 'Peter says that Jesus was put to death in the flesh but made alive in the spirit. Paul says that flesh and blood cannot inherit God’s kingdom. And if he took back his body, he took back the ransom.',
       response:
-        'Let’s take the last point first, because it sounds strong. Jesus speaks to it: “I lay down My life in order to take it up again” (John 10:17). He gave his life, and taking it up again did not undo the gift. Paul even says that he “was raised to life for our justification” (Romans 4:25). The rising is how we know that the price was accepted. “Flesh and blood” is a way of saying “weak and mortal,” as we are now. Paul goes on to say that this mortal body will put on immortality. It’s changed, not thrown away. And Jesus himself said to people who thought that they saw a spirit, “a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
+        'Let’s take the last point first, because it sounds strong. Jesus speaks to it: “I lay down My life in order to take it up again” (John 10:17). He gave his life, and taking it up again did not undo the gift. Paul even says that he “was raised to life for our justification” (Romans 4:25). The rising is how we know that the price was accepted. As for Peter, he doesn’t say that Jesus became a spirit. My Bible has “made alive in the Spirit” (1 Peter 3:18), and Paul says that the Spirit will give life to our mortal bodies too (Romans 8:11). “Flesh and blood” is a way of saying “weak and mortal,” as we are now. Paul goes on to say that this mortal body will put on immortality. It’s changed, not thrown away. And Jesus himself said to people who thought that they saw a spirit, “a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
       keyPoints: ['Jesus laid down his life “in order to take it up again.”', '“Flesh and blood” means our weak and mortal state.', 'He told the disciples plainly that he was not a spirit.'],
-      references: ['John 10:17-18', 'Romans 4:25', '1 Corinthians 15:50-53', 'Luke 24:39', '1 Peter 3:18'],
+      references: ['John 10:17-18', 'Romans 4:25', '1 Corinthians 15:50-53', 'Luke 24:39', '1 Peter 3:18', 'Romans 8:11'],
       followUps: [
         {
           reply: 'Angels also took on bodies and ate food with Abraham, and they were still spirits. Jesus did the same. Even his close friends often didn’t recognize him.',
-          answer: 'Angels did do that. But no angel ever said, “Touch me and see that I am not a spirit.” Jesus did. As for the friends on the road, Luke tells us why they didn’t know him: “their eyes were kept from recognizing Him” (Luke 24:16). It was their eyes and not his body. Then their eyes were opened. And he had said what would happen: “Destroy this temple, and in three days I will raise it up again” (John 2:19). What was destroyed on the cross? His body. So what did he raise?',
+          answer: 'Angels did do that. But no angel ever said, “Touch me and see that I am not a spirit.” Jesus did. As for the friends on the road, Luke tells us why they didn’t know him: “their eyes were kept from recognizing Him” (Luke 24:16). On that road it was their eyes and not his body, and then their eyes were opened. Mary, in tears, took him for the gardener, until he said her name (John 20:15-16). And he had said what would happen: “Destroy this temple, and in three days I will raise it up again” (John 2:19). What was destroyed on the cross? His body. So what did he raise?',
           followUps: [
             {
               reply: 'Paul calls him “a life-giving spirit” and says that he was raised with a spiritual body. That isn’t a body of flesh.',
-              answer: 'He does say “spiritual body,” and I notice that he keeps the word “body.” A few verses earlier he says of the same thing, “it is sown… it is raised.” What goes into the ground is what comes up, made new. In the same letter Paul says “the spiritual man” of a living person who is led by God’s Spirit, and that person has flesh and bones. So a spiritual body isn’t one made out of spirit. It’s one filled with the life of the Spirit. And the tomb was empty. Why would God take the body away, if not because he had raised it?',
+              answer: 'He does. He sets Jesus beside Adam, who was “a living being.” Adam only had life. Christ gives it. That tells us what he does, not what he’s made of. And he does say “spiritual body,” but I notice that he keeps the word “body.” A few verses earlier he says of the same thing, “it is sown… it is raised.” What goes into the ground is what comes up, made new. In the same letter Paul says “the spiritual man” of a living person who is led by God’s Spirit, and that person has flesh and bones. So a spiritual body isn’t one made out of spirit. It’s one filled with the life of the Spirit. And the tomb was empty. Why would God take the body away, if not because he had raised it?',
             },
           ],
         },
@@ -315,7 +315,7 @@ export const jesusAndMichael: Topic = {
         'One of the chief princes',
       ],
       answer: 3,
-      explanation: 'Their own Bible has “one of the foremost princes.” He has equals, and Jesus has none.',
+      explanation: 'Their own Bible has “one of the foremost princes.” He is one of several. Nobody in the Bible says that of Jesus.',
     },
     {
       id: 'jwm-q10',
@@ -384,7 +384,7 @@ export const jesusAndMichael: Topic = {
         'An archangel is only a picture, and there is no such being',
         'An archangel is lower than the other angels, as Jude says',
         'An archangel is a man who has been raised to heaven',
-        'An archangel is still an angel, as a head teacher is still a teacher',
+        'An archangel is still an angel, as a head coach is still a coach',
       ],
       answer: 3,
       explanation: 'Hebrews puts the Son on the other side of the line, with God.',
@@ -651,7 +651,7 @@ export const jesusAndMichael: Topic = {
         '“The head of the body is weak”',
       ],
       answer: 1,
-      explanation: 'Men and women share one human nature, with an order between them.',
+      explanation: 'Men and women share one human nature. In the same way the Son is from the Father, but he is not less.',
     },
     {
       id: 'jwm-q38',
@@ -723,7 +723,7 @@ export const jesusAndMichael: Topic = {
         'He had put on the body of another man',
       ],
       answer: 1,
-      explanation: 'Luke 24:16 says so. It was their eyes, and not his body.',
+      explanation: 'Luke 24:16 says so. On that road it was their eyes, and not his body.',
     },
     {
       id: 'jwm-q44',

@@ -23,7 +23,7 @@ export const understandingWitnesses: Topic = {
       body: [
         'In the 1870s a young businessman named Charles Taze Russell began a Bible study group near Pittsburgh, Pennsylvania. He had been troubled by the teaching of eternal torment and had learned from Adventist preachers who were working out dates for Christ’s return. In July 1879 he began a magazine called Zion’s Watch Tower and Herald of Christ’s Presence. It is still published, as The Watchtower.',
         'Its first title tells you something. By then Russell had been persuaded that Christ had already returned, invisibly, in 1874. The Witnesses’ own history, Jehovah’s Witnesses—Proclaimers of God’s Kingdom (1993), says so plainly. They now teach that his invisible presence began in 1914.',
-        'Russell died in 1916. Joseph F. Rutherford became president the next year, and under him the work was drawn together under one direction. Some groups of Bible Students would not follow and went their own way, and a few of these still exist. In July 1931, at a convention in Columbus, Ohio, Rutherford’s followers took the name Jehovah’s witnesses, from Isaiah 43:10, partly to mark themselves off from the others.',
+        'Russell died in 1916. Joseph F. Rutherford became president the next year, and under him the work was drawn together under one direction. Some groups of Bible Students would not follow and went their own way, and a few of these still exist. In July 1931, at a convention in Columbus, Ohio, the Bible Students who had stayed with the Society took the name Jehovah’s witnesses, from Isaiah 43:10, partly to mark themselves off from the others.',
         'On January 1, 1976, the work of the Watch Tower Society and of the congregations came under six committees of a Governing Body. That small group of men at world headquarters, now in Warwick, New York, still directs what Witnesses teach and do.',
         'Witnesses today do not call Russell their founder. Their website says he “was not the founder of a new religion,” and that they look to Jesus as the founder of their organization. It is fair to say that he started the movement, and courteous to know that they would not put it that way.',
       ],
@@ -45,7 +45,7 @@ export const understandingWitnesses: Topic = {
       body: [
         'Begin with what you share. Witnesses believe that God made the world, that the Bible is true, that Adam fell, that Jesus was born of a virgin, lived without sin, worked miracles and gave his life as a ransom. They believe in marriage, honesty and prayer. Many of them know their Bibles better than the Christians they call on.',
         'The same words may carry different meanings, though. When a Witness says “Son of God,” they mean the first and greatest of God’s creatures. “The resurrection of Jesus” means that God raised him as a spirit and did away with his body. “Born again” is something that happens to the 144,000 and not to most believers. “Grace” is called undeserved kindness. So ask, “What do you mean by that?” before you agree or disagree.',
-        'The central question is the one Jesus asked his disciples: “Who do you say I am?” (Matthew 16:15). Christians have always confessed that the one who died for us is himself God the Son, who became a man. If he is a creature, however great, then God sent someone else to do the costly work of saving us. That is a different message, and it is why this disagreement cannot be put down to words.',
+        'The central question is the one Jesus asked his disciples: “Who do you say I am?” (Matthew 16:15). The churches have confessed since early times that the one who died for us is himself God the Son, who became a man. If he is a creature, however great, then God sent someone else to save us. A Witness will answer, and rightly, that it cost the Father dearly to give his Son. But it is still a different message, and this disagreement cannot be put down to words.',
       ],
       references: ['Matthew 16:15', 'Isaiah 43:10'],
     },
@@ -55,8 +55,8 @@ export const understandingWitnesses: Topic = {
       body: [
         'Witnesses do not vote, salute a flag or join an army, because they give their allegiance to God’s kingdom alone. It has cost them. Under the Nazis they refused the Hitler salute and army service. The United States Holocaust Memorial Museum estimates that about 1,000 German Witnesses and 400 from other countries died or were killed in camps and prisons, and that at least 273 more were executed for refusing military service. In the camps they wore a purple triangle. Some were offered a paper to sign that renounced their faith, and few signed it.',
         'They have also won freedoms that everyone enjoys. In 1943 the United States Supreme Court ruled, in West Virginia State Board of Education v. Barnette, that children cannot be forced to salute the flag. The families who brought the case were Jehovah’s Witnesses.',
-        'They do not keep Christmas, Easter or birthdays, because they believe these come from pagan worship or have no support in the Bible. A Witness child may sit out a classroom party. Their one yearly observance is the Memorial of Jesus’ death.',
-        'They hold that a Christian must abstain from blood (Acts 15:20). In 1945 The Watchtower applied this to blood transfusion, and for most of the years since, a Witness was expected to refuse whole blood and its four main parts, red cells, white cells, platelets and plasma, even at the risk of death.',
+        'They do not keep Christmas, Easter or birthdays, because they believe these come from pagan worship or have no support in the Bible. A Witness child may sit out a classroom party. The one religious day that they keep each year is the Memorial of Jesus’ death.',
+        'They hold that a Christian must abstain from blood (Acts 15:20). By 1945 The Watchtower had applied this to blood transfusion, and for most of the years since, a Witness was expected to refuse whole blood and its four main parts, red cells, white cells, platelets and plasma, even at the risk of death.',
         'That changed in 2026. In March the Governing Body said that each Witness may decide about the storing and use of their own blood. On September 18 it said the same about the four main parts of another person’s blood. Whole blood is still refused. A Witness you know may be relieved, or may be grieving someone who obeyed the older rule. This is not a point to score. Listen first.',
       ],
       references: ['Acts 15:20'],
@@ -78,7 +78,7 @@ export const understandingWitnesses: Topic = {
       id: 'jwu-1',
       objection: 'Of course we are Christians. We follow Jesus’ teachings, we believe he died for us, we are baptized as he commanded, and we pray in his name.',
       response:
-        'I don’t doubt that you mean it, and I can see that you try to live by his teaching. I respect that. Where I think we differ is over who he is. You believe he was the first thing God made. I believe he is the one through whom “all things were made,” and that “without Him nothing was made that has been made” (John 1:3). When Thomas saw him alive, he said to him, “My Lord and my God!” (John 20:28). Christians have worshiped Jesus in that way from the beginning. So before we settle who may use the name, could we look at what he said about himself?',
+        'I don’t doubt that you mean it, and I can see that you try to live by his teaching. I respect that. Where I think we differ is over who he is. You believe he was the first of all that God created. I believe he is the one through whom “all things were made,” and that “without Him nothing was made that has been made” (John 1:3). When Thomas saw him alive, he said to him, “My Lord and my God!” (John 20:28). Christians have worshiped Jesus in that way from the beginning. So before we settle who may use the name, could we look at what he said about himself?',
       keyPoints: ['Take their sincerity seriously, and say so.', 'The difference is over who Jesus is, not over whether they admire him.', 'Move from the label to the person: look at Jesus together.'],
       references: ['John 1:3', 'John 20:28', 'John 5:23'],
       followUps: [
@@ -98,17 +98,17 @@ export const understandingWitnesses: Topic = {
       id: 'jwu-2',
       objection: 'Your churches keep Christmas and Easter, which come from pagan worship. God’s people are told to get out from among them and quit touching the unclean thing.',
       response:
-        'If I were worshiping a pagan god in December, you would be right to warn me. I’m not. I am thanking God that his Son was born. The Bible doesn’t command Christmas, and I would never tell you that you must keep it. Paul dealt with this very question: “One person regards a certain day above the others, while someone else considers every day alike. Each one should be fully convinced in his own mind. He who observes a special day does so to the Lord” (Romans 14:5-6). So this is one place where Christians are free to differ. I would be sorry if a holiday kept us from talking about the one it is about.',
+        'If I were worshiping a pagan god in December, you would be right to warn me. I’m not. I am thanking God that his Son was born. When Paul says, “Touch no unclean thing,” he is speaking of a share in the worship of idols (2 Corinthians 6:16-17), and I want no part in that either. The Bible doesn’t command Christmas, and I would never tell you that you must keep it. Paul dealt with a question very like this: “One person regards a certain day above the others, while someone else considers every day alike. Each one should be fully convinced in his own mind. He who observes a special day does so to the Lord” (Romans 14:5-6). So this is one place where Christians are free to differ. I would be sorry if a holiday kept us from talking about the one it is about.',
       keyPoints: ['Christmas and Easter are not commanded, and a Christian is free not to keep them.', 'Romans 14 leaves special days to conscience.', 'What a custom means to those who keep it matters more than where it may have come from.'],
-      references: ['Romans 14:5-6', 'Colossians 2:16'],
+      references: ['2 Corinthians 6:16-17', 'Romans 14:5-6', 'Colossians 2:16'],
       followUps: [
         {
           reply: 'Paul was talking about Jewish holy days, which God had once commanded. He was not talking about days that began with the worship of false gods.',
-          answer: 'He may well have had the Jewish days in mind. But look at how he handles meat that had been offered to idols, which is as close to pagan worship as you can get. He says an idol is nothing, that “the earth is the Lord’s, and the fullness thereof,” and that a believer may eat what is sold in the market with a clear conscience (1 Corinthians 10:25-26). The history of a thing does not make it unclean to someone who uses it to thank God.',
+          answer: 'He may well have had the Jewish days in mind. But look at how he handles meat that had been offered to idols, which is as close to pagan worship as you can get. He won’t let a believer join in the worship itself and share “the table of demons” (1 Corinthians 10:21). But the same meat, once it is sold in the market, may be eaten with a clear conscience, for “the earth is the Lord’s, and the fullness thereof” (1 Corinthians 10:25-26). Where a thing came from does not make it unclean to someone who uses it to thank God.',
           followUps: [
             {
               reply: 'But God hated it when Israel mixed his worship with pagan customs. Think of the golden calf. They called it a festival to Jehovah.',
-              answer: 'They made an idol and bowed to it. That was the sin, and I’d agree with you about any idol. But customs do lose their old meaning. Your own magazine Awake!, on September 22, 2003, said this about the piñata, which once had a religious use: “A main concern is, not what the practice meant hundreds of years ago, but how it is viewed today in your area.” I think that is wise. Could we apply it to a family that reads Luke 2 on December 25?',
+              answer: 'They made an idol and bowed to it. That was the sin, and I’d agree with you about any idol. But customs do lose their old meaning. Your own magazine Awake!, on September 22, 2003, said this about the piñata, which once had a religious use: “A main concern is, not what the practice meant hundreds of years ago, but how it is viewed today in your area.” A piñata isn’t a day of worship, I know. But I think the principle is wise. Could we ask the same about a family that reads Luke 2 on December 25?',
             },
           ],
         },
@@ -138,16 +138,16 @@ export const understandingWitnesses: Topic = {
       id: 'jwu-4',
       objection: 'The apostles commanded Christians to abstain from blood. Your churches ignore a plain command of the Bible. We obey it, even when it is hard.',
       response:
-        'I admire people who will obey God at a cost. Let’s look at the passage together. The council in Jerusalem was asked whether Gentile believers must keep the law of Moses (Acts 15:5). The answer was no, but they were asked to give up four things that would make it hard for Jewish and Gentile Christians to eat together, and one of them was blood (Acts 15:20-21). It is about food and table fellowship. The blood people ate came from an animal killed for food. A transfusion takes no life. It is given by one living person to keep another alive. Jesus said that saving life was right even on the Sabbath (Mark 3:4).',
+        'I admire people who will obey God at a cost. Let’s look at the passage together. The council in Jerusalem was asked whether Gentile believers must keep the law of Moses (Acts 15:5). The answer was no, but there were four things that they had to keep away from. One was sexual immorality. The other three had to do with food: food offered to idols, the meat of strangled animals, and blood (Acts 15:20). That mattered when Jews and Gentiles sat down to eat together. So the command is about eating blood. The blood people ate came from an animal killed for food. A transfusion takes no life. It is given by one living person to keep another alive. Jesus said that saving life was right even on the Sabbath (Mark 3:4).',
       keyPoints: ['Acts 15 answers a question about Gentiles and the law of Moses.', 'The command concerns eating.', 'Giving blood saves a life without taking one.'],
       references: ['Acts 15:5', 'Acts 15:20-21', 'Mark 3:4', 'Leviticus 17:10-11'],
       followUps: [
         {
-          reply: 'If a doctor told you to abstain from alcohol, would you have it put into your veins? Abstain means abstain.',
-          answer: 'That is a fair picture, but the two cases differ. Alcohol put into a vein does the same thing as alcohol you drink. Blood that is eaten is digested as food. Blood that is transfused is not food at all. It goes on doing the work of blood, more like a transplanted kidney than a meal. And the Bible never mentions transfusion, so we have to ask what the command was for. God told Israel why he set blood apart: it was given “to make atonement for your souls upon the altar” (Leviticus 17:11). It pointed to Christ.',
+          reply: 'God gave that command to Noah, long before Moses, because blood stands for life. And if a doctor told you to abstain from alcohol, would you have it put into your veins? Abstain means abstain.',
+          answer: 'He did, and I take it seriously. But what he told Noah was, “you must not eat meat with its lifeblood still in it” (Genesis 9:4). He was speaking of an animal killed for food. He told Israel that “the life of the flesh is in the blood,” and that he had given it “to make atonement for your souls upon the altar” (Leviticus 17:11). It pointed to Christ, who gave his life for ours. As for the doctor, alcohol put into a vein does the same thing as alcohol you drink. But blood in a vein isn’t digested as food. It goes on doing the work of blood, more like a transplanted kidney than a meal. And the person who gave it is still alive.',
           followUps: [
             {
-              reply: 'That is why we respect it. And the Governing Body has now made clear which parts are a matter of conscience.',
+              reply: 'That is why we respect it. And the Governing Body has now made clear which parts are a matter of conscience, because it is not authorized to “go beyond the things that are written.”',
               answer: 'I read that, and I was glad. In June 2000 The Watchtower said that taking any of the four main parts of blood “violates God’s law.” On September 18, 2026, the Governing Body said that each Christian must decide about those same four parts. The Bible did not change between those dates. I don’t say this to wound you, and I know some families lost people. But it does make me ask how sure we can be when a group of men tells us that something is God’s law.',
             },
           ],
@@ -164,10 +164,10 @@ export const understandingWitnesses: Topic = {
       followUps: [
         {
           reply: 'Jesus said all would know his disciples by their love. A true worshiper does not kill his brother. That is how you find the true religion.',
-          answer: 'I agree that love is the mark (John 13:35), and Christians have long differed over whether a believer may ever bear arms. Some churches, such as the Mennonites, have refused for five centuries. If refusing war proves who God’s people are, it would prove the same for them, and they worship Jesus as God. So this test cannot settle our question. Can we ask what Jesus said about himself?',
+          answer: 'I agree that love is the mark (John 13:35), and Christians have long differed over whether a believer may ever bear arms. Many Mennonites, for example, have refused to since the 1500s. If refusing war proves who God’s people are, it would prove the same for them, and they worship Jesus as God. So this test cannot settle our question. Can we ask what Jesus said about himself?',
           followUps: [
             {
-              reply: 'The Mennonites do not carry the good news worldwide or use God’s name. You have to take all the marks together.',
+              reply: 'Mennonites do not carry the good news worldwide or use God’s name. You have to take all the marks together.',
               answer: 'Then it comes down to a list, and I would want to know who drew it up. When Paul speaks of how to recognize what is from God, he puts one thing first: “no one can say, ‘Jesus is Lord,’ except by the Holy Spirit” (1 Corinthians 12:3). And John says that whoever has the Son has life (1 John 5:12). The mark is a person. If we have him, the rest will grow. If we do not, no list will save us.',
             },
           ],
@@ -522,7 +522,7 @@ export const understandingWitnesses: Topic = {
     },
     {
       id: 'jwu-q28',
-      question: 'What is the one yearly observance that Witnesses keep?',
+      question: 'What is the one religious day that Witnesses keep each year?',
       options: [
         'Russell’s birthday',
         'The Memorial of Jesus’ death',
@@ -686,7 +686,7 @@ export const understandingWitnesses: Topic = {
         'Whether Jesus was equal to the Father or was created',
       ],
       answer: 2,
-      explanation: 'The four things they were asked to give up concerned eating and table fellowship.',
+      explanation: 'It answered no. But there were four things to keep away from: three concerned food, and the fourth was sexual immorality.',
     },
     {
       id: 'jwu-q42',
@@ -704,7 +704,7 @@ export const understandingWitnesses: Topic = {
       id: 'jwu-q43',
       question: 'Why can refusing war not prove which group is God’s people?',
       options: [
-        'Others, such as the Mennonites, also refuse, and they worship Jesus as God',
+        'Many Mennonites also refuse, and they worship Jesus as God',
         'No one in history has ever truly refused to fight, whatever they may claim',
         'The Bible never speaks about war or peace',
         'Witnesses have often served in armies',
@@ -726,7 +726,7 @@ export const understandingWitnesses: Topic = {
     },
     {
       id: 'jwu-q45',
-      question: 'What name for God did Jesus teach his disciples to use when they pray?',
+      question: 'What did Jesus teach his disciples to call God when they pray?',
       options: [
         'Lord of Hosts',
         'Father',

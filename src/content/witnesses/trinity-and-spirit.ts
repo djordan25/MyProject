@@ -10,7 +10,7 @@ export const trinityAndSpirit: Topic = {
       heading: 'Say what you mean first',
       keyLine: 'Christians do not believe in three gods, or in one person who plays three parts. We believe in one God, who is Father, Son and Holy Spirit.',
       body: [
-        'A Witness has been told what you believe before you open the door, and it is often not what you believe. You may hear that Christians have three gods, or that Jesus must have been praying to himself, or that nobody in the churches can explain it. So begin by saying plainly what you mean.',
+        'A Witness has been told what you believe before you open the door. Their books do quote the old creeds. Even so, you may hear that Christians have three gods, or that Jesus must have been praying to himself, or that nobody in the churches can explain it. So begin by saying plainly what you mean.',
         'An old creed puts it this way: “So the Father is God, the Son is God, and the Holy Ghost is God. And yet they are not three Gods, but one God.” The Father is not the Son, and the Son is not the Spirit. They are three persons. But there is only one God, one divine being, and each of the three is that one God.',
         'It helps to keep two questions apart. “What is it?” is one question, and “Who is it?” is another. Ask of God, “What is he?” and there is one answer: God. Ask, “Who is he?” and there are three: the Father, the Son and the Holy Spirit. So we do not say that one equals three. We say one “what” and three “whos.”',
         'Grant freely that the word “Trinity” is not in the Bible. It is a short name for something that the Bible teaches in many places, as “Governing Body” is a name for something Witnesses believe they find there. The question is never whether a word is in the Bible. The question is whether the thing is.',
@@ -50,9 +50,9 @@ export const trinityAndSpirit: Topic = {
       keyLine: 'In plain accounts of what happened, the Spirit says “I” and “me,” gives orders, makes choices and can be hurt.',
       body: [
         'Turn to Acts, a book of history and not of poetry. In Antioch, “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul for the work to which I have called them’” (Acts 13:2). It is the same in the New World Translation: “for me,” and, “I have called.” A force does not say “I.” To Peter the Spirit says, “accompany them without hesitation, because I have sent them” (Acts 10:20).',
-        'He chooses. Paul lists the gifts of God’s people and says that they are the work of one Spirit, “who apportions them to each one as He determines” (1 Corinthians 12:11). Their Bible has “just as it wills.” What kind of thing has a will?',
+        'He chooses. Paul lists the gifts of God’s people and says that they are the work of one Spirit, “who apportions them to each one as He determines” (1 Corinthians 12:11). Their Bible has “just as it wills.” He decides who receives which gift.',
         'He knows. “No one knows the thoughts of God except the Spirit of God” (1 Corinthians 2:11). He prays for us (Romans 8:26-27). He can be grieved (Ephesians 4:30). People can speak against him, and Jesus calls it a sin that will not be forgiven (Mark 3:29). Can you insult a force?',
-        'And he is God. Peter asked Ananias why he had lied “to the Holy Spirit,” and in the next breath he said, “You have not lied to men, but to God!” (Acts 5:3-4). First, notice that you can lie only to a person. Then notice which person Peter says it was.',
+        'And he is God. Peter asked Ananias why he had lied “to the Holy Spirit,” and in the next breath he said, “You have not lied to men, but to God!” (Acts 5:3-4). First, notice that you can lie only to a person. Then notice which person Peter says it was. A Witness may answer that a lie to God’s spirit is a lie to the God who sent it. But that would be an odd way to speak of a force, and it stands beside everything else that the Spirit says and does.',
       ],
       references: ['Acts 13:2', 'Acts 10:19-20', '1 Corinthians 12:11', '1 Corinthians 2:10-11', 'Romans 8:26-27', 'Ephesians 4:30', 'Mark 3:29', 'Acts 5:3-4'],
     },
@@ -62,7 +62,7 @@ export const trinityAndSpirit: Topic = {
       body: [
         'The disciples were losing him. What could make up for that? Jesus said, “And I will ask the Father, and He will give you another Advocate to be with you forever” (John 14:16). The word means someone called to your side: a helper, a counselor, one who speaks for you. “Another” means that they already had one. That was Jesus.',
         'Think what it would mean if the other Advocate were only a force. A child whose mother is leaving is told, “I will send you someone else.” It would be a poor joke to send a supply of power. But Jesus says that this other one will teach them, remind them, testify, guide them, speak what he hears, and glorify Jesus (John 14:26, 15:26 and 16:13-14). He even says that it is better for them that he himself should go.',
-        'Do not rest your case on the Greek pronouns, though some people do. A Witness may know that the word for “advocate” is masculine in Greek and that “he” may only follow the grammar. That is right. You do not need it. Rest on what he does. He does everything that Jesus had done for them.',
+        'Do not rest your case on the Greek pronouns, though some people do. A Witness may know that the word for “advocate” is masculine in Greek and that “he” may only follow the grammar. That is right. You do not need it. Rest on what he does. He teaches them, guides them and stays with them, as Jesus had done.',
       ],
       references: ['John 14:16-17', 'John 14:26', 'John 15:26', 'John 16:7', 'John 16:13-14', '1 John 2:1'],
     },
@@ -70,7 +70,7 @@ export const trinityAndSpirit: Topic = {
       heading: 'One name for three',
       keyLine: 'Jesus told his disciples to baptize in one name, and it is the name of the Father, and of the Son, and of the Holy Spirit.',
       body: [
-        'Every Christian is baptized with these words: “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19). Witnesses believe that Jesus said this too. Look at how it is built. It says “the name,” and not “the names.” And it puts three side by side. Suppose that it said, “in the name of Jehovah, and of his archangel, and of his energy.” That would be a strange name to give your life to. But this is what it comes to if the Son is an angel and the Spirit is a force.',
+        'Nearly every Christian is baptized with these words: “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19). Witnesses believe that Jesus said this too. Look at how it is built. It says “the name,” and not “the names.” A Witness may answer that “in the name of” can mean “by the authority of,” as in “the name of the law.” So look most of all at how it puts three side by side. Suppose that it said, “in the name of Jehovah, and of his archangel, and of his energy.” That would be a strange name to give your life to. But this is what it comes to if the Son is an angel and the Spirit is a force.',
         'Paul ends a letter in the same way: “The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you” (2 Corinthians 13:14). You can have fellowship with someone. And see where he puts them, all three together, as the one source of every blessing.',
         'This is not a riddle to be solved. It is the way in which we are saved. “For through Him we both have access to the Father by one Spirit” (Ephesians 2:18). The Father loved us and sent the Son. The Son died for us. The Spirit brings us home, and lives in us. From first to last it is God who does it, and he did not hand the work to anyone else.',
       ],
@@ -82,7 +82,7 @@ export const trinityAndSpirit: Topic = {
       body: [
         'Witnesses are taught that the first Christians knew nothing of the Trinity, and that it came in with the emperor Constantine and the bishops, out of Greek philosophy and pagan religion. It is true that the careful wording was worked out over several centuries. Words such as “of one being” were chosen at Nicaea in 325, because people had begun to teach that the Son was made. But a word for a belief usually comes after the belief.',
         'You can read the earlier Christians for yourself. Ignatius, bishop of Antioch, was taken to Rome to die about AD 110. On the way he wrote to the church in Ephesus of “our God, Jesus Christ,” who was conceived by Mary. That was some two hundred years before Constantine.',
-        'About 177 Athenagoras of Athens wrote to the emperor to defend the Christians. They speak, he said, “of God the Father, and of God the Son, and of the Holy Spirit,” and declare “both their power in union and their distinction in order.” About 180 Theophilus of Antioch wrote of “the Trinity, of God, and His Word, and His wisdom.” These people were being hunted by the empire. They were not trying to please it.',
+        'About 177 Athenagoras of Athens wrote to the emperors Marcus Aurelius and Commodus to defend the Christians. They speak, he said, “of God the Father, and of God the Son, and of the Holy Spirit,” and declare “both their power in union and their distinction in order.” About 180 Theophilus of Antioch wrote of “the Trinity, of God, and His Word, and His wisdom.” Christians were being put to death in those years, long before any emperor favored them.',
         'Not every early writer puts the matter as a later one would. Some say things about the Son that sound clumsy to us, and a Witness may have a list of them. So do not claim that they had it all worked out. Claim what is true: they worshiped Jesus as God, and they baptized in the threefold name.',
       ],
     },
@@ -112,7 +112,7 @@ export const trinityAndSpirit: Topic = {
       id: 'jwt-2',
       objection: 'Jesus prayed to the Father and called him “the only true God.” That is John 17:3. If the Father is the only true God, then Jesus is not.',
       response:
-        'I love that verse, and I believe every word of it. There is only one true God, and the Father is that God. But see what it doesn’t say. It doesn’t say, “Only the Father is the true God.” Jesus isn’t setting himself against the Father. He’s setting the true God against all the false ones. And look at what he puts together: eternal life is to know the Father and Jesus Christ. Would you ever say, “Eternal life is to know Jehovah and Michael”? Two verses on he asks for the glory that he shared with the Father before the world existed (John 17:5). And God says that he won’t give his glory to another.',
+        'I love that verse, and I believe every word of it. There is only one true God, and the Father is that God. But see what it doesn’t say. It doesn’t say, “Only the Father is the true God.” Jesus isn’t setting himself against the Father. He’s setting the true God against all the false ones. And look at what he puts together: eternal life is to know the Father and Jesus Christ. Would you ever say, “Eternal life is to know Jehovah and Michael”? Two verses later he asks for the glory that he shared with the Father before the world existed (John 17:5). And God says that he won’t give his glory to another.',
       keyPoints: ['The Father is the only true God, as against idols.', 'Jesus puts knowing himself beside knowing the Father.', 'In John 17:5 he shares the Father’s glory from before the world.'],
       references: ['John 17:3', 'John 17:5', 'Isaiah 42:8', 'Jude 1:4', '1 John 5:20'],
       followUps: [
@@ -138,7 +138,7 @@ export const trinityAndSpirit: Topic = {
       followUps: [
         {
           reply: 'Jesus calls the spirit “the finger of God.” A finger isn’t another person. It’s how a person does something.',
-          answer: 'It’s a good picture, and I believe it: God does his work by his Spirit. But when Isaiah begins to tell of the suffering servant, he asks to whom “the arm of the LORD” has been revealed, and you don’t think that the servant is only a power. A picture tells us one thing about someone. It doesn’t tell us everything. If you want to know whether the Spirit is a person, don’t ask what he’s compared to. Ask what he says. In Acts 13 he says, “for the work to which I have called them.” Who is “I” in that sentence?',
+          answer: 'It’s a good picture, and I believe it: God does his work by his Spirit. But a picture tells us one thing about someone. It doesn’t tell us everything. If you want to know whether the Spirit is a person, don’t ask what he’s compared to. Ask what he says. In Acts 13 he says, “for the work to which I have called them.” Who is “I” in that sentence?',
           followUps: [
             {
               reply: 'Jehovah is. God was speaking to them by means of his spirit, the way you speak through a telephone.',
@@ -152,7 +152,7 @@ export const trinityAndSpirit: Topic = {
       id: 'jwt-4',
       objection: 'The Bible speaks of many things as though they were persons. Wisdom calls in the streets and has children. Sin deceives and kills. It is a way of speaking, and it’s the same with the holy spirit.',
       response:
-        'You’re right that the Bible does this, and it’s good to ask how we can tell. I look at two things. First, what sort of writing is it? Wisdom calls out in a poem, and Paul is painting a picture when sin “deceives” him. But “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul’” is in a history (Acts 13:2). It’s a report of what happened on a certain day, and two men packed their bags because of it. Secondly, is there someone standing behind the picture? When wisdom speaks, I can say what is meant: it’s wise to listen. What’s meant by “the Spirit forbade them to go to Asia,” except that he did?',
+        'You’re right that the Bible does this, and it’s good to ask how we can tell. I look at two things. First, what sort of writing is it? Wisdom calls out in a poem, and Paul is painting a picture when sin “deceives” him. But “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul’” is in a history (Acts 13:2). It’s a report of what happened on a certain day, and two men packed their bags because of it. Second, is there someone standing behind the picture? When wisdom speaks, I can say what is meant: it’s wise to listen. In Acts 16:6 he “had prevented them from speaking the word in the province of Asia.” What’s meant by that, except that he did?',
       keyPoints: ['Ask what sort of writing it is.', 'Poems personify. Acts is a report of events.', 'The Spirit gives a real order, and real people act on it.'],
       references: ['Acts 13:2', 'Acts 16:6-7', 'Acts 15:28', 'Proverbs 8:1', 'Romans 7:11'],
       followUps: [
@@ -172,7 +172,7 @@ export const trinityAndSpirit: Topic = {
       id: 'jwt-5',
       objection: 'The Father has a name, Jehovah. The Son has a name, Jesus. The holy spirit has none. And Stephen saw only two in heaven, God and Jesus. Where was the third?',
       response:
-        'Read the verse once more, because it does tell us where he was: “But Stephen, full of the Holy Spirit, looked intently into heaven” (Acts 7:55). He was in Stephen. That is just what Jesus had promised: “He abides with you and will be in you” (John 14:17). All three are in that verse. As for a name, plenty of persons in the Bible don’t have one. We aren’t told the names of most of the angels, or of Noah’s wife. Not being told a name doesn’t make someone a thing. And in Matthew 28 the Spirit shares in the one name with the Father and the Son.',
+        'He did see two. But the same verse tells us where the third was: “But Stephen, full of the Holy Spirit, looked intently into heaven” (Acts 7:55). Your teachers quote those words too, and say that the spirit let him see the vision. I agree. But then he was there, in Stephen. That is just what Jesus had promised: “He abides with you and will be in you” (John 14:17). All three are in that verse. As for a name, plenty of persons in the Bible don’t have one. We aren’t told the names of most of the angels, or of Noah’s wife. Not being told a name doesn’t make someone a thing. And in Matthew 28 the Spirit shares in the one name with the Father and the Son.',
       keyPoints: ['The Spirit is in the verse: he was filling Stephen.', 'Many persons in the Bible are not named.', 'In Matthew 28:19 he shares one name with the Father and the Son.'],
       references: ['Acts 7:55-56', 'John 14:17', 'Matthew 28:19'],
       followUps: [
@@ -202,7 +202,7 @@ export const trinityAndSpirit: Topic = {
           followUps: [
             {
               reply: 'I wouldn’t cross any out. I would say that Jesus is a god in a lesser sense, as angels are, and that keeps God one.',
-              answer: 'Then tell me what I should do with him. May I pray to him, as Stephen did? May I worship him, as the angels are told to? May I trust him with my eternal life, and love him with all my heart? If I may, then he’s God to me in every way that counts. And if I may not, then I’ve lost the Jesus of the New Testament. This is why it matters. The Trinity isn’t a sum. It’s the reason why I can give myself to Jesus and not be an idolater.',
+              answer: 'Then tell me what I should do with him. May I pray to him, as Stephen did? May I worship him, as the angels are told to? May I trust him with my eternal life, and love him with all my heart? If I may, then he’s God to me in every way that counts. And if I may not, then I’ve lost the Jesus of the New Testament. This is why it matters. The Trinity isn’t a math problem. It’s the reason why I can give myself to Jesus and not be an idolater.',
             },
           ],
         },
@@ -340,7 +340,7 @@ export const trinityAndSpirit: Topic = {
         'As the elders think best',
       ],
       answer: 0,
-      explanation: 'Their Bible has “just as it wills.” What kind of thing has a will?',
+      explanation: 'Their Bible has “just as it wills.” He decides who receives which gift.',
     },
     {
       id: 'jwt-q12',
@@ -448,7 +448,7 @@ export const trinityAndSpirit: Topic = {
         'The oldest manuscripts have left out all of the pronouns',
       ],
       answer: 2,
-      explanation: 'Rest on what the Spirit does. He does everything that Jesus had done for them.',
+      explanation: 'Rest on what the Spirit does. He teaches, guides and stays with them, as Jesus had done.',
     },
     {
       id: 'jwt-q21',
@@ -500,7 +500,7 @@ export const trinityAndSpirit: Topic = {
     },
     {
       id: 'jwt-q25',
-      question: 'What did Athenagoras tell the emperor about Christians, about AD 177?',
+      question: 'What did Athenagoras tell the emperors about Christians, about AD 177?',
       options: [
         'They would take up the emperor’s religion if he spared them',
         'They believe that Jesus was the first of the angels to be made',
@@ -577,7 +577,7 @@ export const trinityAndSpirit: Topic = {
         'It says that the word “only” was added by a copyist',
         'It calls Michael the only one who may rebuke the devil',
         'It says that only the Spirit knows who the true God is',
-        'It calls Jesus “our only Lord,” yet the Father is Lord too',
+        'It calls Jesus “our only Master and Lord,” yet the Father is Lord too',
       ],
       answer: 3,
       explanation: 'The Father and the Son are not two rivals. They are one God.',
@@ -676,7 +676,7 @@ export const trinityAndSpirit: Topic = {
         'You can pray to the angels as well, because he is one of them',
       ],
       answer: 0,
-      explanation: 'It is not a sum. It is the reason why you can give yourself to him.',
+      explanation: 'It is not a math problem. It is the reason why you can give yourself to him.',
     },
     {
       id: 'jwt-q40',
@@ -692,7 +692,7 @@ export const trinityAndSpirit: Topic = {
     },
   ],
   furtherReading: [
-    'What Is the Holy Spirit? and Is the Trinity Doctrine in the Bible?, on jw.org',
+    'What Is the Holy Spirit? and Is God a Trinity?, on jw.org',
     'The Athanasian Creed, in the Book of Common Prayer',
     'Ignatius of Antioch, To the Ephesians, chapters 7 and 18; Athenagoras, A Plea for the Christians, chapter 10; Theophilus of Antioch, To Autolycus, book 2, chapter 15 (translations at newadvent.org)',
     'Fred Sanders, The Triune God (Zondervan, 2016)',

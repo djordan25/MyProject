@@ -541,7 +541,7 @@ export const TRAPS: ArgumentTraps[] = [
   },
   {
     topicId: 'jw-governing-body',
-    heading: 'The sum behind 1914',
+    heading: 'The math behind 1914',
     traps: [
       [
         { text: 'The Governing Body’s authority rests on words that its members receive from God.', why: 'They say the opposite: “neither inspired nor infallible.” What they claim is to have been appointed.' },
@@ -559,12 +559,12 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'The date 1914 depends on Jerusalem having fallen in AD 70 to the Romans.', why: 'That is a different fall of the city. The count begins with the fall to Babylon.' },
       ],
       [
-        { text: 'The Babylonian records are useless, and only the Bible can tell us when the city fell.', why: 'The lesson uses both, and they agree. No verse has to be set aside.' },
+        { text: 'The Babylonian records are useless, and only the Bible can tell us when the city fell.', why: 'The lesson uses both, and they fit together.' },
         { text: 'The Bible contradicts the records, and historians have shown that it is wrong about the exile.', why: 'The lesson says the opposite: Jeremiah’s own words fit the dates from Babylon.' },
         { text: 'The Babylonian records show that Jerusalem was never destroyed at all.', why: 'The records tell of Jerusalem’s capture. The question is the year.' },
       ],
       [
-        { text: 'So everything that the Governing Body has ever taught about the Bible is false.', why: 'Too much. The argument reaches its claim to be the one channel, not each thing it teaches.' },
+        { text: 'So everything that the Governing Body has ever taught about the Bible is false.', why: 'Too much. The argument reaches the claim about 1919, not each thing that is taught.' },
         { text: 'So Jehovah’s Witnesses do not love God or take the Bible seriously.', why: 'The argument is about a date and a claim. It says nothing about how sincere anyone is.' },
         { text: 'So Christ has never ruled as King, in 1914 or at any other time.', why: 'He was given “all authority” when he rose. What fails is the date, not his rule.' },
       ],
@@ -612,7 +612,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'Michael is a prince, and one of several (Daniel 10:13).', why: 'True, but the argument needs him to be an angel.' },
-        { text: 'Michael is above the angels and is not one of them.', why: 'An archangel is a chief angel, as a head teacher is a teacher.' },
+        { text: 'Michael is above the angels and is not one of them.', why: 'An archangel is a chief angel, as a head coach is a coach.' },
         { text: 'Michael is an angel, the only one with a name (Jude 9).', why: 'The Bible names Gabriel as well.' },
       ],
       [

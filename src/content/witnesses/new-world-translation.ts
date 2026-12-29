@@ -12,7 +12,7 @@ export const newWorldTranslation: Topic = {
       body: [
         'For seventy years the Witnesses used other people’s Bibles, mostly the King James Version and the American Standard Version. In 1950 the Watch Tower Society published its own New Testament, and the whole Bible followed by 1961. It was revised in 1984 and again in 2013. It is free, clearly printed, easy to read, and available in hundreds of languages. A Witness is proud of it and knows it well.',
         'The translators asked to remain anonymous, and said that they wanted the honor to go to God. The Society’s book Reasoning From the Scriptures (1989) says that the question of their qualifications “cannot here be answered in terms of their educational background.” It asks readers to judge the translation on its merits. That is a fair request, and this lesson does so.',
-        'Be fair in return. Most of it is accurate, and you can preach the gospel from it. Jason BeDuhn, a scholar of religion who does not write as a defender of the Trinity, compared nine versions in Truth in Translation (2003) and ranked it among the most accurate. The trouble lies in a small number of places, and many of these are the places that speak of who Jesus is.',
+        'Be fair in return. Most of it is accurate, and you can preach the gospel from it. Jason BeDuhn, a scholar of religion who does not write as a defender of the Trinity, compared nine versions in Truth in Translation (2003) and called it “the most accurate of the translations compared.” He even sides with it at John 1:1, though he faults it in other places. Many scholars judge it very differently, and this lesson looks at the reasons. The trouble lies in a small number of places, and many of these are the places that speak of who Jesus is.',
         'So do not begin by telling a Witness that their Bible is bad. Begin by reading it with them. Several of the strongest verses about Christ say in their Bible just what they say in yours.',
       ],
     },
@@ -21,12 +21,12 @@ export const newWorldTranslation: Topic = {
       keyLine: 'John says that the Word was with God and was God. The New World Translation has “the Word was a god.”',
       body: [
         'Here is the verse in the Berean Standard Bible: “In the beginning was the Word, and the Word was with God, and the Word was God” (John 1:1). The New World Translation ends it with the words “and the Word was a god.” Witnesses explain that the Greek has the word “the” before the first “God” and not before the second. So the second, they say, only describes what the Word is like. He is godlike, a mighty being, but not Almighty God.',
-        'It is true that “the” is missing. But Greek regularly drops it when a noun like this comes before the verb, as this one does. John could not well have put it in, because “the Word was the God” would have meant that the Word is the same person as the Father, whom he had just been with. John wanted to say two things: that the Word is not the Father, and that the Word is everything that God is.',
-        'Philip Harner studied sentences built this way in the Journal of Biblical Literature in 1973. He agreed that such a noun describes a nature. What nature is it? He suggested, “the Word had the same nature as God,” and wrote that the Word, “no less than” God the Father, “had the nature of” God. That is what Christians believe. It is not what Witnesses mean by “a god.”',
-        'Nor can a missing “the” settle it by itself. The same Greek word stands without “the” in John 1:6, 1:12, 1:13 and 1:18. In each of those verses the New World Translation has “God,” with a capital letter. No one would think of writing that John the Baptist was sent from “a god.”',
+        'It is true that “the” is missing. John could not well have put it in, because “the Word was the God” would have meant that the Word is the same person as the Father, whom he had just been with. A noun that stands before the verb without “the,” as this one does, usually tells what something is, its nature. John wanted to say two things: that the Word is not the Father, and that the Word is everything that God is.',
+        'Philip Harner studied sentences built this way in the Journal of Biblical Literature in 1973. He agreed that such a noun describes a nature. What nature is it? He suggested, “the Word had the same nature as God.” Witnesses quote that sentence too. But he also wrote that the Word, “no less than” God the Father, “had the nature of” God. That is what Christians believe. It is not what Witnesses mean by “a god.”',
+        'Nor can a missing “the” settle it by itself. The same Greek word stands without “the” in John 1:6, 1:12 and 1:13. In each of those verses the New World Translation has “God,” with a capital letter. No one would think of writing that John the Baptist was sent from “a god.” Those sentences are not built just like John 1:1, but they show that a missing “the” does not by itself mean “a.”',
         'There is a larger problem. The Bible allows only one God. If the Word is a second, lesser god, then there are two. In Isaiah God says, “Before Me no god was formed, and after Me none will come” (Isaiah 43:10). That is the very verse from which the Witnesses take their name.',
       ],
-      references: ['John 1:1', 'John 1:6', 'John 1:18', 'Isaiah 43:10'],
+      references: ['John 1:1', 'John 1:6', 'John 1:12-13', 'Isaiah 43:10'],
     },
     {
       heading: 'Two verses later',
@@ -58,24 +58,24 @@ export const newWorldTranslation: Topic = {
     },
     {
       heading: 'The name Jehovah in the New Testament',
-      keyLine: 'Their New Testament has the name Jehovah 237 times. No Greek manuscript of the New Testament has it even once.',
+      keyLine: 'Their New Testament has the name Jehovah 237 times. No Greek manuscript of the New Testament has the full name even once.',
       body: [
         'In the Hebrew Bible God’s name stands nearly seven thousand times, and it is right that a reader should know it. But the New World Translation also puts “Jehovah” in the New Testament 237 times, where the Greek has “Lord” or “God.” Its appendix argues that the apostles must have written the name and that later copyists took it out.',
-        'We have more than five thousand Greek manuscripts of the New Testament or parts of it, some from the second and third centuries. Not one has the name in it. BeDuhn, who thinks well of the translation in other ways, says here that it “is not accurate translation by the most basic principle of accuracy.” If a name had been removed from every copy in every country, someone would have left a trace or made a protest. No one did.',
+        'We have more than five thousand Greek manuscripts of the New Testament or parts of it, some from the second and third centuries. Not one has the full name in it. BeDuhn, who thinks well of the translation in other ways, says here that it “is not accurate translation by the most basic principle of accuracy.” Their appendix points to “Hallelujah” in Revelation 19, which has the short form “Jah” in it, to a line about Christian books in an old collection of Jewish laws, and to a few scholars who think that the name was once there. But if it had been removed from every copy in every country, we would expect some copy that still had it, or some protest. None has been found.',
         'It makes a difference to what the reader learns about Jesus. In Romans 10 Paul says that if you confess that “Jesus is Lord” you will be saved (Romans 10:9). A few lines later he quotes the prophet Joel: “Everyone who calls on the name of the Lord will be saved” (Romans 10:13). In Joel, the Lord is God himself. Paul uses the same word for Jesus and for the God of Joel, and that is his point: to call on Jesus is to call on him. In the New World Translation verse 9 has “Lord” and verse 13 has “Jehovah,” and the link is gone.',
-        'Sometimes the translators did not follow their own rule. Hebrews 1:10 quotes Psalm 102, which is a prayer to Jehovah, and says that God speaks these words to the Son: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10). There the New World Translation leaves “Lord” as it is. If it had put “Jehovah,” as it does elsewhere when the New Testament quotes the Old, it would have said that the Son is Jehovah, the maker of heaven and earth.',
+        'Look also at where their Bible does not put the name. “Taste and see that the LORD is good,” says Psalm 34:8, and the Hebrew there has the name. In 1 Peter 2:3 Peter borrows those words and says them of Jesus, and there the New World Translation has “Lord.” In Hebrews, God speaks words from Psalm 102 to the Son: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10). The Witnesses’ note says that this fits, because God made the earth through Jesus. But the psalm is a prayer to Jehovah, and the maker in it is Jehovah himself.',
       ],
-      references: ['Romans 10:9', 'Romans 10:13', 'Joel 2:32', 'Hebrews 1:10', 'Psalms 102:25'],
+      references: ['Romans 10:9', 'Romans 10:13', 'Joel 2:32', '1 Peter 2:3', 'Psalms 34:8', 'Hebrews 1:10', 'Psalms 102:25'],
     },
     {
       heading: 'Other places to compare',
-      keyLine: 'In several more verses the wording has been turned aside from what the Greek most naturally says about Christ.',
+      keyLine: 'In several more verses, where translators have a choice, their Bible takes the wording that says less about Christ.',
       body: [
         'Second Peter opens with “the righteousness of our God and Savior Jesus Christ” (2 Peter 1:1). Their Bible has “our God and the Savior Jesus Christ,” as if two persons were meant. But ten verses later Peter uses the same form of words, with “Lord” in the place of “God,” and there it has “our Lord and Savior Jesus Christ,” one person. The Greek is built the same way in both. Titus 2:13 is treated like the first of these.',
         'In John 8 Jesus says, “before Abraham was born, I am!” (John 8:58). Their Bible has “I have been.” Greek can use a present tense in that way, so this is not absurd. But it makes it hard to see why his hearers at once picked up stones to kill him.',
         'In John 14 Jesus says, “If you ask Me for anything in My name, I will do it” (John 14:14). The word “me” shows the disciples praying to him. Their Bible leaves it out, and a note explains that some old manuscripts do so too, while others have it. Yet the Society’s own Kingdom Interlinear, a Greek New Testament with an English word under each Greek one, prints it: “If ever anything you should ask me.”',
         'In Hebrews God says of the Son, “Let all God’s angels worship Him” (Hebrews 1:6). Their Bible has “do obeisance.” It did not always. The Watchtower of May 15, 1954, quoted the verse from the New World Translation of that time with the word “worship.”',
-        'None of these proves bad faith. The translators believed that Jesus is not God, and so they looked for wording that would not say that he is. But a Witness has been taught that this Bible is free of such leanings. It is worth showing them, kindly, that it is not.',
+        'None of these proves bad faith, and a few older Bibles share some of them. The American Standard Version reads much like theirs in 2 Peter 1:1 and John 14:14. But taken together they lean one way. The translators believed that Jesus is not God, and so they looked for wording that would not say that he is. A Witness may have been told that only other Bibles lean. It is worth showing them, kindly, that theirs does too.',
       ],
       references: ['2 Peter 1:1', '2 Peter 1:11', 'Titus 2:13', 'John 8:58', 'John 14:14', 'Hebrews 1:6'],
     },
@@ -95,9 +95,9 @@ export const newWorldTranslation: Topic = {
       id: 'jwn-1',
       objection: 'The Greek has “the” before the first “God” in John 1:1, but not before the second. John did that on purpose. So “the Word was a god” is the exact translation.',
       response:
-        'You’re right that “the” isn’t there, and right that John meant something by it. But Greek has no word for “a,” so a missing “the” does not mean that “a” must go in. When this kind of noun comes before the verb, “the” is usually left out. Look at your own Bible: in John 1:6, 1:12, 1:13 and 1:18 the same word has no “the,” and it is translated “God” every time. Philip Harner, who made a study of such sentences, suggested “the Word had the same nature as God.” John is telling us two things: the Word was with God, so he is not the Father, and the Word was God, so he is all that the Father is.',
-      keyPoints: ['Greek has no word for “a,” and it often leaves out “the.”', 'The New World Translation has “God” for the same word in John 1:6, 1:12, 1:13 and 1:18.', 'The sentence describes the Word’s nature, and that nature is God’s.'],
-      references: ['John 1:1', 'John 1:6', 'John 1:18'],
+        'You’re right that “the” isn’t there, and right that John meant something by it. But Greek has no word for “a,” so a missing “the” does not mean that “a” must go in. Look at your own Bible: in John 1:6, 1:12 and 1:13 the same word has no “the,” and it is translated “God” every time. When a noun like this comes before the verb, it usually tells what something is. Philip Harner, who made a study of such sentences, suggested “the Word had the same nature as God.” John is telling us two things: the Word was with God, so he is not the Father, and the Word was God, so he is all that God is.',
+      keyPoints: ['Greek has no word for “a,” and it often leaves out “the.”', 'The New World Translation has “God” for the same word in John 1:6, 1:12 and 1:13.', 'The sentence describes the Word’s nature, and that nature is God’s.'],
+      references: ['John 1:1', 'John 1:6', 'John 1:12-13'],
       followUps: [
         {
           reply: 'If he was with God, he cannot be the God he was with. You can’t be with someone and be that same person.',
@@ -141,7 +141,7 @@ export const newWorldTranslation: Topic = {
       followUps: [
         {
           reply: 'A firstborn is the first one born. The word always means the first of a group. It can’t mean someone outside the group.',
-          answer: 'Often it does. But in the Bible the firstborn is also the heir, the one who has the highest place. God says of David, who was the youngest of eight brothers, “I will indeed appoint him as My firstborn, the highest of the kings of the earth” (Psalm 89:27). That’s about rank. And Paul had a word for “first created,” if that was what he wanted to say. He didn’t use it. He wrote “firstborn,” and then gave his reason: “For in Him all things were created.”',
+          answer: 'Often it does. But in the Bible the firstborn is also the heir, the one who has the highest place. God says of David, who was the youngest of eight brothers, “I will indeed appoint him as My firstborn, the highest of the kings of the earth” (Psalm 89:27). That’s about rank. And if Paul had wanted to say “first created,” he could have said it. He wrote “firstborn,” and then gave his reason: “For in Him all things were created.”',
           followUps: [
             {
               reply: 'In First Corinthians 15 Paul says “all things” are put under Christ, and then says this obviously doesn’t include God. So “all” can have an exception.',
@@ -155,8 +155,8 @@ export const newWorldTranslation: Topic = {
       id: 'jwn-4',
       objection: 'Very old copies of the Greek Old Testament had God’s name written in Hebrew letters. So the apostles knew it and used it, and copyists later replaced it with “Lord.” We only put it back.',
       response:
-        'It’s true about those old copies. A few pieces of the Greek Old Testament from before the time of Jesus or near it do have the name in Hebrew letters, and I’m glad you know about them. But they are copies of the Old Testament. We were talking about the New, and there we have thousands of copies, some of them very early, and none has the name. To put it in 237 times is to correct every witness we have by a theory. Jason BeDuhn praises your translation on other points, and he says that this is not accurate translation. If we could not trust the copies on something as great as God’s name, how could we trust them on anything?',
-      keyPoints: ['The old copies with the name are of the Old Testament.', 'Not one of the thousands of New Testament manuscripts has it.', 'If the copies lost God’s name everywhere, we could not rely on them for the rest.'],
+        'It’s true about those old copies. A few pieces of the Greek Old Testament from before the time of Jesus or near it do have the name in Hebrew letters, and I’m glad you know about them. But they are copies of the Old Testament. We were talking about the New, and there we have thousands of copies, some of them very early, and none has the full name. To put it in 237 times is to correct every witness we have by a theory. Jason BeDuhn praises your translation on other points, and he says that this is not accurate translation. If we could not trust the copies on something as great as God’s name, how could we trust them on anything?',
+      keyPoints: ['The old copies with the name are of the Old Testament.', 'Not one of the thousands of New Testament manuscripts has the full name.', 'If the copies lost God’s name everywhere, we could not rely on them for the rest.'],
       references: ['Romans 10:9-13', 'Philippians 2:9-11'],
       followUps: [
         {
@@ -165,7 +165,7 @@ export const newWorldTranslation: Topic = {
           followUps: [
             {
               reply: 'Without the name, you can’t tell when “Lord” means Jehovah and when it means Jesus. Our Bible clears up the confusion.',
-              answer: 'What if it is not a confusion? Look at Hebrews 1:10 in your Bible. It quotes Psalm 102, a prayer to Jehovah, and says it’s spoken to the Son. Your translators left “Lord” there. They didn’t put “Jehovah,” though the psalm is plainly to him. Look also at 1 Peter 2:3, which borrows from Psalm 34:8, “Taste and see that the LORD is good.” In Peter it’s about Jesus, the living stone. So the first Christians took words about Jehovah and said them of Jesus, again and again. Why would they do that?',
+              answer: 'What if it is not a confusion? Look at 1 Peter 2:3 in your Bible. It borrows from Psalm 34:8, “Taste and see that the LORD is good.” The Hebrew has the name there. But Peter is speaking of Jesus, the living stone, and so your Bible has “Lord.” Look also at Hebrews 1:10. The words come from Psalm 102, a prayer to Jehovah, and God says them to his Son. So the first Christians took words about Jehovah and said them of Jesus, again and again. Why would they do that?',
             },
           ],
         },
@@ -175,7 +175,7 @@ export const newWorldTranslation: Topic = {
       id: 'jwn-5',
       objection: 'Unbiased scholars have praised our translation. It’s your Bibles that are biased. They were made by Trinitarians who read their creed into the text.',
       response:
-        'Every translator has beliefs, and I wouldn’t claim that mine have none. That’s a good reason to compare many translations and to look at the Greek. You’re right that some scholars have said good things about yours. Jason BeDuhn is one, and he should be heard. He also says that putting “Jehovah” in the New Testament isn’t accurate translation. Others were much harsher. Bruce Metzger of Princeton, one of the leading experts on the Greek text, called the rendering of John 1:1 “a frightful mistranslation.” So let’s not trade scholars. Let’s take one verse and see what the words are. Would you choose one, or shall I?',
+        'Every translator has beliefs, and I wouldn’t claim that mine have none. That’s a good reason to compare many translations and to look at the Greek. You’re right that some scholars have said good things about yours. Jason BeDuhn is one, and he should be heard. He put it first of the nine that he compared, and he even agrees with it about John 1:1. He also says that putting “Jehovah” in the New Testament isn’t accurate translation. Others were much harsher. Bruce Metzger of Princeton, one of the leading experts on the Greek text, called the rendering of John 1:1 “a frightful mistranslation.” So let’s not trade scholars. Let’s take one verse and see what the words are. Would you choose one, or shall I?',
       keyPoints: ['Every translator has beliefs, so compare and check.', 'BeDuhn praises much of it, but not “Jehovah” in the New Testament.', 'Looking at one verse together is worth more than trading experts.'],
       references: ['Acts 17:11'],
       followUps: [
@@ -184,8 +184,8 @@ export const newWorldTranslation: Topic = {
           answer: 'I respect the wish to stay out of sight. But if I were going to have an operation, I would want to know who the surgeon was and where they had trained, and it wouldn’t be to flatter them. When a translation differs from nearly all others at the most important verse, it’s fair to ask who made that decision and how well they knew Greek. The Society’s own book says that the question can’t be answered in terms of their education.',
           followUps: [
             {
-              reply: 'Other translations have “divine” or “a god” as well. Moffatt has “the Logos was divine.” Ours isn’t alone.',
-              answer: 'It isn’t quite alone, that’s true. But ask what they meant by it. If “divine” means that the Word has God’s own nature, then I agree with it, and so does the church. That isn’t what your teachers mean. They mean that he is a creature, a mighty angel. No one can get that from John 1, because two verses later everything that ever came into existence came through him. So whichever wording you prefer in verse 1, what do you do with verse 3?',
+              reply: 'Other translations have “divine” or “a god” as well. Moffatt has “the Logos was divine.” And your own Bibles put “a” in sentences like it. Judas is “a devil” in John 6:70.',
+              answer: 'That’s true, and it’s a fair point. The sense has to decide each time. There are many devils, and Judas can be one of them. But for John there’s only one God. As for “divine,” ask what is meant by it. If it means that the Word has God’s own nature, then I agree with it, and so does the church. Your teachers mean that he is a creature, a mighty angel. No one can get that from John 1, because two verses later everything that ever came into existence came through him. So whichever wording you prefer in verse 1, what do you do with verse 3?',
             },
           ],
         },
@@ -201,7 +201,7 @@ export const newWorldTranslation: Topic = {
       followUps: [
         {
           reply: 'But Jesus has a God. He called the Father “my God.” How can God have a God?',
-          answer: 'Because he had become truly human. As a man, he prayed, obeyed and worshiped, as every man should. If he had not called the Father his God, he would not have been the perfect man. Notice, though, how he puts it: “My Father and your Father, to My God and your God” (John 20:17). He doesn’t say “our.” God is his Father in one way and ours in another. And eleven verses later, he lets a man call him “my God.” You need a Jesus who fits both verses, and the one the church confesses, fully God and fully man, does.',
+          answer: 'Because he had become truly human. As a man, he prayed, obeyed and worshiped, as every man should. If he had not called the Father his God, he would not have been the perfect man. He’s still a man, so he still says it in Revelation 3:12. Notice, though, how he puts it: “My Father and your Father, to My God and your God” (John 20:17). He doesn’t say “our.” God is his Father in one way and ours in another. And eleven verses later, he lets a man call him “my God.” You need a Jesus who fits both verses, and the one the church confesses, fully God and fully man, does.',
           followUps: [
             {
               reply: 'People in the Old Testament sometimes spoke to an angel as if he were Jehovah, because he represented him. Thomas did the same.',
@@ -241,13 +241,13 @@ export const newWorldTranslation: Topic = {
       id: 'jwn-q3',
       question: 'What did the scholar Jason BeDuhn conclude about the New World Translation?',
       options: [
-        'It is among the most accurate of the nine he compared, with some faults',
+        'It is the most accurate of the nine he compared, though it has faults',
         'It is too poor to be compared with other versions of the Bible',
         'It is the only version that contains no mistakes of any kind at all',
         'It is the least accurate of the nine versions that he compared',
       ],
       answer: 0,
-      explanation: 'He should be heard on both sides. He also says that putting “Jehovah” in the New Testament is not accurate translation.',
+      explanation: 'He should be heard on both sides. He even agrees with it about John 1:1, and he also says that putting “Jehovah” in the New Testament is not accurate translation.',
     },
     {
       id: 'jwn-q4',
@@ -283,7 +283,7 @@ export const newWorldTranslation: Topic = {
         'The verse was added long after John had died',
       ],
       answer: 2,
-      explanation: 'It is true that “the” is missing. But Greek regularly drops it when a noun like this comes before the verb.',
+      explanation: 'It is true that “the” is missing. But a noun that stands before the verb without “the” usually tells what something is.',
     },
     {
       id: 'jwn-q7',
@@ -311,11 +311,11 @@ export const newWorldTranslation: Topic = {
     },
     {
       id: 'jwn-q9',
-      question: 'What do John 1:6, 1:12, 1:13 and 1:18 show about “a god”?',
+      question: 'What do John 1:6, 1:12 and 1:13 show about “a god”?',
       options: [
         'Those verses have the word “the,” so they can never be compared',
         'The word for “God” in those verses is Hebrew and has no article',
-        'Their Bible has “a god” in all four of those places as well',
+        'Their Bible has “a god” in all three of those places as well',
         'The same Greek word lacks “the” there, and their Bible still has “God”',
       ],
       answer: 3,
@@ -443,7 +443,7 @@ export const newWorldTranslation: Topic = {
     },
     {
       id: 'jwn-q20',
-      question: 'How many Greek manuscripts of the New Testament have the name Jehovah in them?',
+      question: 'How many Greek manuscripts of the New Testament have the full name Jehovah in them?',
       options: [
         '237',
         'About half of them',
@@ -463,13 +463,13 @@ export const newWorldTranslation: Topic = {
         'They say that God forbade the Greeks to use it',
       ],
       answer: 1,
-      explanation: 'But a change made in every copy, in every country, would have left a trace.',
+      explanation: 'But if every copy in every country had been changed, we would expect to find one that still had the name, or some protest.',
     },
     {
       id: 'jwn-q22',
       question: 'What does Paul do in Romans 10:9-13?',
       options: [
-        'He uses for Jesus the word “Lord” that Joel used for God',
+        'He uses “Lord” for Jesus, and then for God in Joel’s words',
         'He explains how God’s name ought to be pronounced',
         'He says that Joel had been speaking about an angel',
         'He warns his readers never to call on the name of Jesus',
@@ -503,15 +503,15 @@ export const newWorldTranslation: Topic = {
     },
     {
       id: 'jwn-q25',
-      question: 'What did the translators do at Hebrews 1:10, where a psalm to Jehovah is applied to Jesus?',
+      question: 'Where does their Bible keep “Lord,” though Peter is borrowing words that a psalm says about Jehovah?',
       options: [
-        'They left the verse out, because it was not in their Greek text',
-        'They put “Jehovah,” as they do in all quotations of the Old Testament',
-        'They put “Michael” there, because they thought that he was meant',
-        'They left “Lord,” though they put “Jehovah” in many other quotations',
+        'In 2 Peter 2:16, which speaks of a donkey',
+        'In 1 Peter 5:8, which speaks of a roaring lion',
+        'In 2 Peter 3:8, which speaks of a thousand years',
+        'In 1 Peter 2:3, which speaks of Jesus',
       ],
       answer: 3,
-      explanation: '“Jehovah” there would have said that the Son is Jehovah.',
+      explanation: 'Psalm 34:8 says, “Taste and see that the LORD is good.” Peter says it of Jesus, the living stone.',
     },
     {
       id: 'jwn-q26',
@@ -523,7 +523,7 @@ export const newWorldTranslation: Topic = {
         'The same wish for grace and peace, spoken to the same church',
       ],
       answer: 0,
-      explanation: 'Their Bible makes two persons of the first and one person of the second.',
+      explanation: 'Their Bible makes two persons of the first and one person of the second. A few older Bibles do the same, so it does not prove bad faith.',
     },
     {
       id: 'jwn-q27',

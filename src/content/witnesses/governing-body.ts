@@ -12,65 +12,65 @@ export const governingBody: Topic = {
       body: [
         'In Matthew 24 Jesus tells of a servant who is put in charge of his master’s household, “to give the others their food at the proper time” (Matthew 24:45). Most readers take this as a call to every Christian, and leaders above all, to be found faithful when the Lord comes. Jehovah’s Witnesses read it as a prophecy about a particular group.',
         'The Watchtower of July 15, 2013, explains their view. After Christ became King in 1914, it says, he inspected his people, and in 1919 he appointed “one organized channel to dispense spiritual food.” The slave “is made up of a small group of anointed brothers” who prepare that food, and in recent decades it “has been closely identified with the Governing Body.” Until that year Witnesses had been taught that the slave was the whole body of anointed Christians on earth.',
-        'This belief carries great weight. It is why a Witness may not say, “I read the passage and I think it means something else.” In 1983 The Watchtower listed what God requires of those who would live forever on earth. The third requirement was “that we be associated with God’s channel, his organization,” and it added that “Jehovah is using only one organization today to accomplish his will.” In November 2013 the magazine said, “All of us must be ready to obey any instructions we may receive, whether these appear sound from a strategic or human standpoint or not.”',
+        'This belief carries great weight. It is why a Witness may not teach others, “I read the passage and I think it means something else.” In 1983 The Watchtower listed what God requires of those who would live forever on earth. The third requirement was “that we be associated with God’s channel, his organization,” and it added that “Jehovah is using only one organization today to accomplish his will.” In November 2013 the magazine spoke of a coming attack on God’s people. It said that the direction from the organization “may not appear practical from a human standpoint,” and it went on, “All of us must be ready to obey any instructions we may receive, whether these appear sound from a strategic or human standpoint or not.”',
         'So for a Witness, behind every question about the Trinity or the soul stands another: who has the right to say what the Bible means? If you never touch that question, the others may seem settled before you begin.',
       ],
       references: ['Matthew 24:45-47'],
     },
     {
       heading: 'What they say about being wrong',
-      keyLine: 'The Governing Body says it is “neither inspired nor infallible,” yet it asks for the trust one would give to a voice from God.',
+      keyLine: 'The Governing Body says it is “neither inspired nor infallible,” yet it also asks to be trusted as God’s one channel.',
       body: [
-        'Be fair here. The Governing Body does not claim to be a prophet who receives new words from heaven. The Watchtower of February 2017 said, “The Governing Body is neither inspired nor infallible. Therefore, it can err in doctrinal matters or in organizational direction.” The magazine had said as much many times since 1883. In 1993 Awake! admitted that Witnesses “have suggested dates that turned out to be incorrect,” and said that they had never claimed to be speaking “in the name of Jehovah.”',
+        'Be fair here. The Governing Body does not claim to be a prophet who receives new words from heaven. The Watchtower of February 2017 said, “The Governing Body is neither inspired nor infallible. Therefore, it can err in doctrinal matters or in organizational direction.” The magazine had said as much many times since 1883. In 1993 Awake! admitted that Witnesses “have suggested dates that turned out to be incorrect,” and said that they never presumed “to originate predictions ‘in the name of Jehovah.’”',
         'Other statements sound different. On April 1, 1972, The Watchtower asked whether God had a prophet to warn people today, and answered that he did: “This ‘prophet’ was not one man, but was a body of men and women.” It went on to name them as Jehovah’s Christian witnesses. It also invited a test: “Of course, it is easy to say that this group acts as a ‘prophet’ of God. It is another thing to prove it. The only way that this can be done is to review the record.”',
-        'That is a fair offer, and this lesson takes it up. Every date below comes from the Witnesses’ own books and magazines, most of which can be read on their website. The purpose is not to embarrass anyone. A person who has given a lifetime to an organization deserves to know whether it can bear that weight.',
+        'That is a fair offer, and this lesson takes it up. Every failed date below comes from the Witnesses’ own books and magazines, most of which can be read on their website. The purpose is not to embarrass anyone. A person who has given a lifetime to an organization deserves to know whether it can bear that weight.',
       ],
     },
     {
       heading: '1914 and 1925',
-      keyLine: 'Before 1914 the books called it an “established truth” that this world’s kingdoms would end that year. Later printings changed the date.',
+      keyLine: 'Before 1914 the books called it an “established truth” that this world’s kingdoms would end that year. Some later printings moved it to 1915.',
       body: [
         'In 1889 Charles Russell published The Time Is at Hand. It said, “we consider it an established truth that the final end of the kingdoms of this world, and the full establishment of the Kingdom of God, will be accomplished by the end of A.D. 1914.” It said that the battle of Armageddon had already begun and would “end in A.D. 1914 with the complete overthrow of earth’s present rulership.”',
-        'When October 1914 came, the governments of the earth went on. You can hold later printings of the same book beside the first. They read, “near the end of A.D. 1915.” The words “an established truth” were left as they were.',
+        'Some printings of the same book, from 1911 on, read, “near the end of A.D. 1915.” The words “an established truth” were left as they were. Cautions were printed too. On January 1, 1914, The Watch Tower said, “we are by no means confident that this year, 1914, will witness as radical and swift changes of dispensation as we have expected.” Then October 1914 came, and after it the end of 1915, and the governments of the earth went on.',
         'Witnesses today are taught that 1914 was right after all. It was the year when Jesus began to rule in heaven, unseen, and a world war did break out. But that is not what the book had promised. It had promised that human government would be over.',
-        'Then came 1925. In a booklet of 1920, Millions Now Living Will Never Die, Joseph Rutherford wrote, “we may confidently expect that 1925 will mark the return of Abraham, Isaac, Jacob and the faithful prophets of old.” The Witnesses’ own history quotes him and says, “The year 1925 came and went. Some abandoned their hope.”',
+        'Then came 1925. In a booklet of 1920, Millions Now Living Will Never Die, Joseph Rutherford wrote, “we may confidently expect that 1925 will mark the return of Abraham, Isaac, Jacob and the faithful prophets of old.” The Witnesses’ own history quotes him and says, “The year 1925 came and went. Some abandoned their hope. But the vast majority of the Bible Students remained faithful.”',
       ],
     },
     {
       heading: '1975 and “this generation”',
       keyLine: 'Hopes were raised for 1975, and the promise about the generation of 1914 has been explained in new ways as that generation died.',
       body: [
-        'In the 1960s the Society’s books worked out that six thousand years of human history would end in the autumn of 1975. On August 15, 1968, The Watchtower asked, “Are we to assume from this study that the battle of Armageddon will be all over by the autumn of 1975?” It answered, “Possibly, but we wait to see.” In May 1974 the Witnesses’ monthly newsletter told of members who were selling their homes to spend the remaining time preaching: “Certainly this is a fine way to spend the short time remaining before the wicked world’s end.”',
+        'In the 1960s the Society’s books worked out that six thousand years of human history would end in the autumn of 1975. On August 15, 1968, The Watchtower asked, “Are we to assume from this study that the battle of Armageddon will be all over by the autumn of 1975,” and that Christ’s thousand years would begin by then? It answered, “Possibly, but we wait to see…” It called its dates “reasonably accurate (but admittedly not infallible).” In May 1974 the Witnesses’ monthly newsletter told of members who were selling their homes to spend the remaining time preaching: “Certainly this is a fine way to spend the short time remaining before the wicked world’s end.”',
         'In 1980 The Watchtower looked back with regret. It said that along with words of caution “there were other statements published that implied that such realization of hopes by that year was more of a probability than a mere possibility.” That was an honest thing to print. But some people had sold their homes, and those years could not be given back to them.',
-        'Jesus said, “this generation will not pass away until all these things have happened” (Matthew 24:34). For decades Witnesses were taught that this meant people alive in 1914. Until 1995 Awake! printed on its contents page that it built confidence in God’s promise of a new world “before the generation that saw the events of 1914 passes away.” On November 1, 1995, The Watchtower gave up counting a generation in years.',
-        'Now there is a third explanation. The book God’s Kingdom Rules! (2014) says, “The generation consists of two overlapping groups of anointed ones.” The first group saw 1914, and the second were anointed while some of the first were still alive. In this way “this generation” can still be living more than a century later. Ask gently whether anyone reading Matthew 24 would have found that there.',
+        'Jesus said, “this generation will not pass away until all these things have happened” (Matthew 24:34). For decades Witnesses were taught that this meant people alive in 1914. Until 1995 Awake! said on page 4 of each issue that it built confidence in God’s promise of a new world “before the generation that saw the events of 1914 passes away.” On November 1, 1995, The Watchtower gave up counting a generation in years.',
+        'Since 2010 there has been another explanation. The book God’s Kingdom Rules! (2014) puts it in this way: “The generation consists of two overlapping groups of anointed ones.” The first group saw 1914, and the second were anointed while some of the first were still alive. In this way “this generation” can still be living more than a century later. Ask gently whether anyone reading Matthew 24 would have found that there.',
       ],
       references: ['Matthew 24:34'],
     },
     {
-      heading: 'The sum behind 1914',
+      heading: 'The math behind 1914',
       keyLine: 'The date 1914 needs Jerusalem to have fallen in 607 BC. The evidence from Babylon puts its fall twenty years later.',
       body: [
-        'How do Witnesses arrive at 1914? They start from Daniel 4, where King Nebuchadnezzar loses his mind for “seven times.” They take these as seven prophetic years of 360 days, 2,520 days in all, and count each day as a year. They begin from the fall of Jerusalem to Babylon, which they date to 607 BC, and arrive at 1914.',
-        'Daniel says what the dream was about. It was fulfilled in the king himself: “All this happened to King Nebuchadnezzar” (Daniel 4:28). The chapter says nothing about a second fulfillment, about days that stand for years, or about the coming of the Messiah.',
+        'How do Witnesses arrive at 1914? They start from Daniel 4, where King Nebuchadnezzar loses his mind for “seven times.” They take these as seven prophetic years of 360 days, 2,520 days in all, and count each day as a year, as in Numbers 14:34 and Ezekiel 4:6. They link this with “the times of the Gentiles” in Luke 21:24. They begin from the fall of Jerusalem to Babylon, which they date to 607 BC, and arrive at 1914.',
+        'Daniel says what the dream was about. It was fulfilled in the king himself: “All this happened to King Nebuchadnezzar” (Daniel 4:28). The chapter says nothing about a second fulfillment, or about days that stand for years. And Luke says nothing about Nebuchadnezzar’s dream.',
         'The starting date is wrong too. Historians place the fall of Jerusalem in 587 or 586 BC, and The Watchtower of November 1, 2011, grants that “the majority of secular historians” hold to 587. The evidence is good. A clay tablet in the British Museum, the Babylonian Chronicle, records that Nebuchadnezzar took Jerusalem’s king captive in the seventh year of his reign. We know when that was, because another tablet records where the moon and planets stood in his thirty-seventh year, and astronomers can date that sky to 568 BC. The seventh year was therefore 598/597, and the city was destroyed about ten years after that.',
-        'Witnesses answer that the Bible speaks of seventy years of exile, and that seventy years before the return in 537 is 607. But Jeremiah says that the nations “will serve the king of Babylon for seventy years” (Jeremiah 25:11), and God promises to act “when Babylon’s seventy years are complete” (Jeremiah 29:10). The seventy years are Babylon’s time of power, which ended when the city fell in 539. No verse has to be set aside. If Jerusalem fell in 587, the sum does not come to 1914, and with it go the invisible enthronement and the appointment of 1919.',
+        'Witnesses answer that the Bible speaks of seventy years of exile, and that seventy years before the return in 537 is 607. They point to Daniel 9:2, which speaks of seventy years for the desolation of Jerusalem. But Daniel says that he learned this from Jeremiah, and Jeremiah says, “this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). It is the nations that serve for seventy years. God promises to act “when Babylon’s seventy years are complete” (Jeremiah 29:10). Their own Bible has “at Babylon” there, but most newer translations have “for Babylon.” The seventy years are Babylon’s time of power, which ended when the city fell in 539, and Jerusalem lay in ruins for the last part of them. If Jerusalem fell in 587, the count does not come to 1914, and with it go the invisible enthronement and the appointment of 1919.',
       ],
       argument: [
         'The Governing Body’s authority rests on its appointment by Christ in 1919.',
         'That appointment depends on Christ having begun to rule in 1914.',
         'The date 1914 depends on Jerusalem having fallen in 607 BC.',
         'The Babylonian records and the Bible’s own words fit 587 or 586, not 607.',
-        'So the claim to be God’s one channel has no foundation in history or in Scripture.',
+        'So the claim that Christ appointed one channel in 1919 loses its foundation.',
       ],
-      references: ['Daniel 4:25', 'Daniel 4:28', 'Jeremiah 25:11', 'Jeremiah 29:10'],
+      references: ['Daniel 4:25', 'Daniel 4:28', 'Luke 21:24', 'Daniel 9:2', 'Jeremiah 25:11', 'Jeremiah 29:10'],
     },
     {
       heading: 'What Jesus said about dates and hidden comings',
       keyLine: 'Jesus told his disciples that the times were not theirs to know, and that his return would be as plain as lightning.',
       body: [
         'After he rose, the disciples asked Jesus whether the kingdom was about to come. “It is not for you to know times or seasons that the Father has fixed by His own authority,” he said (Acts 1:7). He had already told them, “No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father” (Matthew 24:36). Every group that has set a date, and there have been many, including Christians, has had to explain afterward why it was wrong.',
-        'He also warned them about people who would say that he had come in secret. “So if they tell you, ‘There He is in the wilderness,’ do not go out; or, ‘Here He is in the inner rooms,’ do not believe it. For just as the lightning comes from the east and flashes as far as the west, so will be the coming of the Son of Man” (Matthew 24:26-27). When he comes, nobody will need a chart to learn of it.',
+        'He also warned them about people who would say that he had come in secret. “So if they tell you, ‘There He is in the wilderness,’ do not go out; or, ‘Here He is in the inner rooms,’ do not believe it. For just as the lightning comes from the east and flashes as far as the west, so will be the coming of the Son of Man” (Matthew 24:26-27). Their Bible has “the presence of the Son of man” here, because they believe that he came unseen in 1914. But the picture is of lightning, which everybody sees. When he comes, nobody will need a chart to learn of it.',
         'The angels at the ascension said the same: “This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven” (Acts 1:11). And Revelation says that “every eye will see Him” (Revelation 1:7).',
       ],
       references: ['Acts 1:7', 'Matthew 24:36', 'Matthew 24:26-27', 'Acts 1:11', 'Revelation 1:7'],
@@ -80,7 +80,7 @@ export const governingBody: Topic = {
       keyLine: 'The Bereans tested even Paul by the Scriptures, and were praised for it. A Witness has the same right.',
       body: [
         'When Paul preached in Berea, his hearers “examined the Scriptures every day to see if these teachings were true” (Acts 17:11). Luke calls them noble for it. They were testing an apostle. Paul himself told the Galatians to reject a different gospel “even if we or an angel from heaven” should bring it (Galatians 1:8). No teacher stands above that test, neither a governing body nor a pastor.',
-        'So do not ask a Witness to swap their authority for yours. Ask them to do what the Bereans did. “If the Governing Body can be mistaken, how would you find out? What would you do if you read a passage and it plainly said something else?” These are questions a person can carry home.',
+        'So do not ask a Witness to swap their authority for yours. Their own magazine tells them to be like the Bereans and to “examine the Scriptures daily,” so encourage them to do it. Then ask what happens when the Bible and the magazine do not agree. “If the Governing Body can be mistaken, how would you find out? What would you do if you read a passage and it plainly said something else?” These are questions a person can carry home.',
         'Then point beyond every human teacher. In the past God spoke through prophets, “But in these last days He has spoken to us by His Son” (Hebrews 1:2). There is one mediator between God and us, and he does not need a second channel. Jesus did not say, “Come to my organization.” He said, “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
       ],
       references: ['Acts 17:11', 'Galatians 1:8', 'Hebrews 1:2', 'Matthew 11:28', '1 Timothy 2:5'],
@@ -92,7 +92,7 @@ export const governingBody: Topic = {
       objection: 'The Bible says the path of the righteous grows brighter and brighter until full daylight. Our understanding has been adjusted as Jehovah gives more light. That is a sign of humility, not of failure.',
       response:
         'I like a person who can say, “I was wrong,” and every one of us has to learn. But look at the verse where it stands. Proverbs 4 is about two ways of living, the way of the wicked and “the path of the righteous” (Proverbs 4:18). It is about how a good person walks, not about how doctrine changes. And think about what the picture says. When a light gets brighter, you see more of what was already there. You do not find that the chair was never in the room. The light on 1914 did not grow brighter. The world’s governments were to end that year, and they didn’t.',
-      keyPoints: ['Proverbs 4:18 contrasts two ways of life. It is not about changing doctrine.', 'More light shows the same thing more clearly. It does not reverse it.', 'Admitting a mistake is good. Asking for unquestioning trust afterward is the problem.'],
+      keyPoints: ['Proverbs 4:18 contrasts two ways of life. It is not about changing doctrine.', 'More light shows the same thing more clearly. It does not reverse it.', 'Admitting a mistake is good. Asking for the same trust afterward is the problem.'],
       references: ['Proverbs 4:18-19', 'Hebrews 13:8', 'Jude 1:3'],
       followUps: [
         {
@@ -117,7 +117,7 @@ export const governingBody: Topic = {
       followUps: [
         {
           reply: 'The article put “prophet” in quotation marks. It meant someone who declares God’s message from the Bible, not someone who foretells the future.',
-          answer: 'That is a reasonable reading, and I’ll accept it. In that sense any preacher is a prophet. But then the message must be what the Bible says. The Bible does not say that the kingdoms of this world would end in 1914, or that Abraham would return in 1925. Those things were taught as the meaning of Scripture, and they were not true. So the question remains: how can I know which of today’s teachings will be dropped tomorrow?',
+          answer: 'That is partly so, and in that sense any preacher is a prophet. But the article asks for more than that. It asks whether Jehovah has a prophet “to declare things to come.” And either way, the message must be what the Bible says. The Bible does not say that the kingdoms of this world would end in 1914, or that Abraham would return in 1925. Those things were taught as the meaning of Scripture, and they were not true. So the question remains: how can I know which of today’s teachings will be dropped tomorrow?',
           followUps: [
             {
               reply: 'You can never be certain about every detail. But where else would we go? Who else does the work that Jehovah’s organization does?',
@@ -131,8 +131,8 @@ export const governingBody: Topic = {
       id: 'jwg-3',
       objection: 'But something did happen in 1914. The Great War broke out, and the world has never been the same. We said decades beforehand that the year would be a turning point. How did we know?',
       response:
-        'It was a terrible turning point, and I can see why it impressed people. But let us ask what had been foretold. The Time Is at Hand did not say that a war would begin in 1914. It said that by the end of 1914 the kingdoms of this world would be finished and God’s kingdom fully set up. By that measure 1914 was a year like others: the governments were still there. If I tell you that your house will be gone by Friday, and on Friday it catches fire and is put out, I wasn’t a prophet. And war, famine and earthquakes were signs that Jesus told his disciples not to be alarmed by: “These things must happen, but the end is still to come” (Matthew 24:6).',
-      keyPoints: ['The prediction was of the end of human government, not of a war.', 'A later printing changed 1914 to 1915.', 'Jesus said that wars must happen, “but the end is still to come.”'],
+        'It was a terrible turning point, and I can see why it impressed people. But let us ask what had been foretold. The Time Is at Hand did not say that a war would begin in 1914. It said that by the end of 1914 the kingdoms of this world would be finished and God’s kingdom fully set up. By that measure 1914 was a year like others: the governments were still there. And war, famine and earthquakes were signs that Jesus told his disciples not to be alarmed by: “These things must happen, but the end is still to come” (Matthew 24:6).',
+      keyPoints: ['The prediction was of the end of human government, not of a war.', 'Some printings from 1911 on already had 1915.', 'Jesus said that wars must happen, “but the end is still to come.”'],
       references: ['Matthew 24:6-8'],
       followUps: [
         {
@@ -140,8 +140,8 @@ export const governingBody: Topic = {
           answer: 'If an event can’t be seen, and it was announced only after the visible one failed to happen, how could anyone ever show that it did not happen? Adventist preachers had done the same with 1844, and Russell’s friends with 1874. And the New Testament says that Jesus was already ruling. He told his disciples after he rose, “All authority in heaven and on earth has been given to Me” (Matthew 28:18). What did he receive in 1914 that he did not have then?',
           followUps: [
             {
-              reply: 'He sat down at God’s right hand to wait, as Psalm 110 says, until his enemies were made a footstool. In 1914 the waiting ended.',
-              answer: 'Look at how Paul uses that very psalm. He says that Christ “must reign until He has put all His enemies under His feet” (1 Corinthians 15:25). For Paul, the time between the ascension and the last victory is the time of his reign. He is not waiting to be King. And Peter says at Pentecost that God had made him “both Lord and Christ” (Acts 2:36). That was in the year he rose.',
+              reply: 'He sat down at God’s right hand to wait, as Psalm 110 and Hebrews 10 say, until his enemies were made a footstool. In 1914 the waiting ended.',
+              answer: 'He does wait, but look at what he is waiting for: for his enemies to be put under his feet. He isn’t waiting to be King. Paul uses that very psalm, and he says that Christ “must reign until He has put all His enemies under His feet” (1 Corinthians 15:25). For Paul, the time between the ascension and the last victory is the time of his reign. And Peter says at Pentecost that God had made him “both Lord and Christ” (Acts 2:36). That was in the year he rose.',
             },
           ],
         },
@@ -151,13 +151,13 @@ export const governingBody: Topic = {
       id: 'jwg-4',
       objection: 'The Bible says the land lay desolate for seventy years. The Jews came home in 537. Count back, and Jerusalem fell in 607. I trust God’s Word over secular historians.',
       response:
-        'I want to trust God’s Word too, so let’s see what it says about the seventy years. “These nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). “When Babylon’s seventy years are complete, I will attend to you” (Jeremiah 29:10). They are Babylon’s seventy years, the time when it ruled the nations, and they ended when Babylon fell in 539. Judah served Babylon for nearly the whole of that time, years before the city was burned. So I don’t have to choose between the Bible and the historians. The dates that come from Babylon’s own records fit what Jeremiah wrote.',
+        'I want to trust God’s Word too, so let’s see what it says about the seventy years. “And this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). The land is ruined, yes. But the seventy years are how long the nations serve. “When Babylon’s seventy years are complete, I will attend to you” (Jeremiah 29:10). They are Babylon’s seventy years, the time when it ruled the nations, and they ended when Babylon fell in 539. Judah served Babylon for nearly the whole of that time, years before the city was burned. So I don’t have to choose between the Bible and the historians. The dates that come from Babylon’s own records fit what Jeremiah wrote.',
       keyPoints: ['Jeremiah says the seventy years are Babylon’s.', 'Judah served Babylon for years before Jerusalem was destroyed.', 'Scripture and the Babylonian records agree. The date 607 is the odd one out.'],
       references: ['Jeremiah 25:11-12', 'Jeremiah 29:10', '2 Chronicles 36:20-21', 'Daniel 1:1-2'],
       followUps: [
         {
-          reply: 'Second Chronicles says the land kept its sabbath “all the days of the desolation, until seventy years were completed.” It was desolate for seventy years.',
-          answer: 'Read it slowly. It says that the land rested all the days that it lay desolate, and that this went on until the seventy years were completed, “in fulfillment of the word of the LORD through Jeremiah” (2 Chronicles 36:20-21). It points us back to Jeremiah for what the seventy years were, and he says that they were years of serving Babylon. The desolation filled the last part of them. It does not have to be the whole.',
+          reply: 'Second Chronicles says the land kept its sabbath “all the days of the desolation, until seventy years were completed.” And Daniel says that the desolation of Jerusalem would last seventy years.',
+          answer: 'Let’s read them slowly. Chronicles says that the land rested all the days that it lay desolate, and that this went on until the seventy years were completed, “in fulfillment of the word of the LORD through Jeremiah” (2 Chronicles 36:20-21). Daniel says that he learned it from Jeremiah too (Daniel 9:2). So they both send us back to Jeremiah for what the seventy years were, and he says that they were years of serving Babylon. The desolation filled the last part of them. It does not have to be the whole.',
           followUps: [
             {
               reply: 'The Watchtower showed in 2011 that the tablet with the moon positions fits 588 for Nebuchadnezzar’s thirty-seventh year, which supports 607.',
@@ -171,13 +171,13 @@ export const governingBody: Topic = {
       id: 'jwg-5',
       objection: 'Jesus promised a faithful and discreet slave who would give food at the proper time. If it is not the Governing Body, who is it?',
       response:
-        'Look at how Jesus tells it. He asks, “Who then is the faithful and wise servant?” and then he describes two kinds of servant, a faithful one and a wicked one who says that his master is taking a long time (Matthew 24:45-51). He is not naming an organization that would appear nineteen centuries later. He is asking his hearers, “Which one will you be?” He does the same with the ten virgins and with the talents in the next chapter. And notice when the faithful servant is rewarded: it is when the master comes. Who has the right to announce beforehand that he has already won the prize?',
+        'Look at how Jesus tells it. He asks, “Who then is the faithful and wise servant?” and then he describes two kinds of servant, a faithful one and a wicked one who says that his master is taking a long time (Matthew 24:45-51). He is not naming an organization that would appear nineteen centuries later. He is asking his hearers, “Which one will you be?” He does the same with the ten virgins and with the talents in the next chapter. And notice when the faithful servant is rewarded: it is when the master comes. Your own magazine now says that the reward is still to come. Then isn’t it for the master to say who was faithful, on the day when he comes?',
       keyPoints: ['The parable describes two servants and asks each hearer which they will be.', 'The parables beside it, the virgins and the talents, do the same.', 'The master gives the verdict when he comes.'],
       references: ['Matthew 24:45-51', 'Matthew 25:1-13', 'Luke 12:41-48'],
       followUps: [
         {
-          reply: 'Jesus fed thousands through the hands of a few, his apostles. He has always worked through a small group.',
-          answer: 'He did use the apostles, and we still eat what they served, because we have it in the New Testament. When they died, they did not name a small group in one city to replace them. They appointed elders in every town, and told them to guard what they had received (2 Timothy 1:13-14). The faith was “entrusted once for all to the saints” (Jude 1:3). It has been given. We don’t need a new channel. We need to read what the first one left us.',
+          reply: 'Jesus fed thousands through the hands of a few, his apostles. In Acts 15 the apostles and elders in Jerusalem decided for all the congregations. He has always worked through a small group.',
+          answer: 'He did use the apostles, and we still eat what they served, because we have it in the New Testament. Their letter from that meeting is in there too. But they talked it through from the Scriptures, and they chose what to do “with the whole church” (Acts 15:22). And when they died, they did not name a small group in one city to replace them. They appointed elders in every town, and told them to guard what they had received (2 Timothy 1:13-14). The faith was “entrusted once for all to the saints” (Jude 1:3). It has been given. We don’t need a new channel. We need to read what the first one left us.',
           followUps: [
             {
               reply: 'Without direction everyone would have their own interpretation. Look at the thousands of denominations. Jehovah is a God of order.',
@@ -197,11 +197,11 @@ export const governingBody: Topic = {
       followUps: [
         {
           reply: 'Why dwell on the past? Those men were imperfect. What matters is the truth we have now.',
-          answer: 'I would agree if the past were all it was. But in each of those years, Witnesses were told that what they had was the truth, and someone who doubted it was doubting God’s channel. A person who said in 1974 that 1975 meant nothing special was right, and yet might have been looked on as weak in faith. So here is my question. If something taught today will be changed in twenty years, how would you be able to say so now?',
+          answer: 'I would agree if the past were all it was. But each time, Witnesses were taught these things as what the Bible says, and later they were dropped. So here is my question. If something taught today will be changed in twenty years, how would you be able to say so now?',
           followUps: [
             {
               reply: 'I would wait on Jehovah. If something needs correcting, he will correct it in his time through his organization.',
-              answer: 'I respect your patience. But you will stand before Christ yourself, as I will. He will not ask us whether we waited for others to see it. Jesus told people who trusted their teachers more than the text, “You pore over the Scriptures because you presume that by them you possess eternal life. These are the very words that testify about Me” (John 5:39). Would you read the Gospel of John with me, just the Gospel, with no magazine of yours and no book of mine?',
+              answer: 'I respect your patience. But you will stand before Christ yourself, as I will. He will not ask us whether we waited for others to see it. Jesus told people who studied the Bible hard and still missed him, “You pore over the Scriptures because you presume that by them you possess eternal life. These are the very words that testify about Me” (John 5:39). Would you read the Gospel of John with me, just the Gospel, with no magazine of yours and no book of mine?',
             },
           ],
         },
@@ -235,7 +235,7 @@ export const governingBody: Topic = {
     },
     {
       id: 'jwg-q3',
-      question: 'Before 2013, whom were Witnesses taught to see as the slave?',
+      question: 'Just before 2013, whom were Witnesses taught to see as the slave?',
       options: [
         'The committee that made their Bible',
         'Charles Russell, and nobody who came after him',
@@ -263,7 +263,7 @@ export const governingBody: Topic = {
       options: [
         'The Governing Body has asked that it be taught first',
         'A Witness is not allowed to discuss the Trinity before the third visit',
-        'For a Witness, the Governing Body decides what the Bible means',
+        'Witnesses trust the Governing Body to explain what the Bible means',
         'The Trinity and the soul are not mentioned in their books',
       ],
       answer: 2,
@@ -331,12 +331,12 @@ export const governingBody: Topic = {
     },
     {
       id: 'jwg-q11',
-      question: 'How do later printings of The Time Is at Hand differ from the first?',
+      question: 'How do some printings of The Time Is at Hand, from 1911 on, differ from the first?',
       options: [
         'They admit that the first edition had only been a guess',
         'They replace the name Russell with Rutherford',
         'They leave out the chapter about Armageddon',
-        'They move the end of the kingdoms from 1914 to 1915',
+        'They move the end of the kingdoms to 1915',
       ],
       answer: 3,
       explanation: '“By the end of A.D. 1914” became “near the end of A.D. 1915.” The words “established truth” stayed.',
@@ -375,7 +375,7 @@ export const governingBody: Topic = {
         '“Nobody had believed the date”',
       ],
       answer: 0,
-      explanation: 'The history, published in 1993, says, “The year 1925 came and went. Some abandoned their hope.”',
+      explanation: 'The history, published in 1993, says, “The year 1925 came and went. Some abandoned their hope. But the vast majority of the Bible Students remained faithful.”',
     },
     {
       id: 'jwg-q15',
@@ -395,11 +395,11 @@ export const governingBody: Topic = {
       options: [
         '“No one should ever ask this”',
         '“No, for that would be setting a date”',
-        '“Possibly, but we wait to see”',
+        '“Possibly, but we wait to see…”',
         '“Yes, for the Bible gives the date”',
       ],
       answer: 2,
-      explanation: 'It gave a caution, but it raised the hope as well.',
+      explanation: 'It called its dates “reasonably accurate (but admittedly not infallible).” It was a caution, but it raised the hope as well.',
     },
     {
       id: 'jwg-q17',
@@ -495,7 +495,7 @@ export const governingBody: Topic = {
         '722 BC',
       ],
       answer: 2,
-      explanation: 'Their sum needs that date. Historians place the fall in 587 or 586.',
+      explanation: 'Their count needs that date. Historians place the fall in 587 or 586.',
     },
     {
       id: 'jwg-q25',
@@ -659,7 +659,7 @@ export const governingBody: Topic = {
       options: [
         'Say that they are lying about their history',
         'Agree that they have said so many times',
-        'Change to another subject straight away',
+        'Change to another subject right away',
         'Point out that nobody has ever believed it',
       ],
       answer: 1,
@@ -699,7 +699,7 @@ export const governingBody: Topic = {
         'Which group will feed you in 1919?',
       ],
       answer: 0,
-      explanation: 'It describes a faithful servant and a wicked one, as the next parables describe wise and foolish virgins.',
+      explanation: 'It describes a faithful servant and a wicked one, as the next parable tells of wise and foolish virgins.',
     },
     {
       id: 'jwg-q42',
@@ -711,7 +711,7 @@ export const governingBody: Topic = {
         'When the master comes',
       ],
       answer: 3,
-      explanation: 'The master gives the verdict. Nobody can announce beforehand that they have won it.',
+      explanation: 'Witnesses now teach that the reward is still to come. Then it is for the master to say who was faithful, on the day when he comes.',
     },
     {
       id: 'jwg-q43',

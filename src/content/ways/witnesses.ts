@@ -3,7 +3,7 @@ import type { OtherWays } from './index';
 export const witnesses: Record<string, OtherWays> = {
   // Understanding Jehovah’s Witnesses
   'jwu-1': {
-    short: 'I can see that you try to live as Jesus taught, and I respect it. Where we differ is over who he is: the first thing that God made, or the one through whom everything was made.',
+    short: 'I can see that you try to live as Jesus taught, and I respect it. Where we differ is over who he is: the first of all that God created, or the one through whom everything was made.',
     ask: 'When Thomas called Jesus “my Lord and my God,” do you think that he was right to say it?',
   },
   'jwu-1.0': {
@@ -16,7 +16,7 @@ export const witnesses: Record<string, OtherWays> = {
   },
   'jwu-2.0': {
     short: 'Paul let believers eat meat that had been offered to idols. So where a thing came from doesn’t spoil it for someone who uses it to thank God.',
-    ask: 'Paul says that you may eat meat from an idol’s temple with thanks to God. Why would a day be different?',
+    ask: 'Paul lets a believer eat what the market sells, even if it had been offered to an idol. Why would a day be different?',
   },
   'jwu-3': {
     short: 'Your work puts many of us to shame. But Paul says what the good news is: Christ died for our sins, was buried and was raised. He never mentions 1914.',
@@ -39,8 +39,8 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'Jesus gave that test for telling true prophets from false ones. Shouldn’t it cover what is taught as well?',
   },
   'jwu-5.0': {
-    short: 'Love is the mark, I agree. But the Mennonites have refused war for centuries, and they worship Jesus as God. So this test can’t settle our question.',
-    ask: 'If refusing war proves who God’s people are, what would you say about the Mennonites?',
+    short: 'Love is the mark, I agree. But many Mennonites have refused war since the 1500s, and they worship Jesus as God. So this test can’t settle our question.',
+    ask: 'If refusing war proves who God’s people are, what would you say about Mennonites who refuse it?',
   },
   'jwu-6': {
     short: 'Christians should know that name, I agree. But when Jesus taught his friends to pray, he told them to say, “Our Father.” That’s the closest name there is.',
@@ -97,14 +97,14 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'Would you read the article of March 15, 1980, for yourself, and tell me what you think that it says?',
   },
   'jwg-6.0': {
-    short: 'I’d agree, if it were only the past. But each time people were told that this was the truth, and anyone who doubted it was doubting God’s channel.',
+    short: 'I’d agree, if it were only the past. But each time people were taught it as what the Bible says, and later it was dropped.',
     ask: 'If something that is taught today turns out to be wrong, how could you say so now?',
   },
 
   // Their Bible: “The Word Was a God”
   'jwn-1': {
     short: 'The word “the” is missing, you’re right. But Greek has no word for “a.” In John 1:6 “the” is missing too, and your Bible has “God” there, not “a god.”',
-    ask: 'Could we look at John 1:6 and 1:18 in your Bible? “The” is missing there too. Why isn’t it “a god”?',
+    ask: 'Could we look at John 1:6 and 1:12 in your Bible? “The” is missing there too. Why isn’t it “a god”?',
   },
   'jwn-1.0': {
     short: 'I agree, and so does every Christian. The Son isn’t the Father. John says who he was with, and then he says what he is.',
@@ -127,7 +127,7 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'God makes David his firstborn. Was David born first?',
   },
   'jwn-4': {
-    short: 'Those old copies are of the Old Testament. For the New Testament we have thousands of copies, and not one of them has the name.',
+    short: 'Those old copies are of the Old Testament. For the New Testament we have thousands of copies, and not one of them has the full name.',
     ask: 'If every copy that we have says “Lord,” what lets a translator write something else?',
   },
   'jwn-4.0': {
