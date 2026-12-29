@@ -15,6 +15,7 @@ import { loadReminders, MAX_REMINDERS, planReminders } from '../lib/reminders';
 import { currentProgress, onProgress } from '../lib/progress';
 import { getAudience } from '../lib/profile';
 import { ANDROID_PLAN_PRODUCT, loadSupport, PLANS, saveSupport, TIP_IDS, type IconId, type PlanId } from '../lib/support';
+import { visit } from '../lib/visit';
 import { flush } from './storage';
 
 const quiet = () => undefined;
@@ -264,7 +265,7 @@ function onBack(): void {
   if (popup) popup.click();
   else if (['', '#/', '#'].includes(location.hash)) void Phone.minimizeApp();
   else if (hasPageBefore()) history.back();
-  else location.hash = '#/'; // opened from a reminder, so there is nothing to go back to
+  else visit('/'); // opened from a reminder, so there is nothing to go back to
 }
 
 /** Connects the running app to the phone. */
@@ -293,7 +294,7 @@ export function connect(): void {
   void Phone.addListener('backButton', onBack);
   void LocalNotifications.addListener('localNotificationActionPerformed', ({ notification }) => {
     const path: unknown = notification.extra?.path;
-    if (typeof path === 'string' && path.startsWith('/')) location.hash = path;
+    if (typeof path === 'string' && path.startsWith('/')) visit(path);
   });
   arrive();
   void useUpTips().catch(quiet);
