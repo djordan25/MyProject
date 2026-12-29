@@ -22,6 +22,7 @@ describe('audience ordering', () => {
     }
     expect(buildFeed(empty, 'witness')[0]).toHaveProperty('topicId', 'jw-understanding');
     expect(buildFeed(empty, 'saint')[0]).toHaveProperty('topicId', 'lds-understanding');
+    expect(buildFeed(empty, 'hindu')[0]).toHaveProperty('topicId', 'hin-understanding');
   });
 
   it('starts doubts with the hardest questions and keeps every topic once', () => {

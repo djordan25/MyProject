@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { EdAnswerGroup, EdAnswerOption, EdIcon, type EdIconName } from 'editorial-ui';
 import { AUDIENCES, type Audience } from '../lib/profile';
 
-const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', witness: 'DoorOpen', saint: 'Mountain', doubts: 'CloudRain', all: 'Library' };
+const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', witness: 'DoorOpen', saint: 'Mountain', hindu: 'FlameKindling', doubts: 'CloudRain', all: 'Library' };
 
 /** Why it is asked, said wherever it is. */
 export const WHY = 'Different people ask different questions. Your choice puts the lessons you’ll need most at the front.';
@@ -30,7 +30,7 @@ const row = (a: (typeof AUDIENCES)[number]): Row => ({ id: a.id, icon: ICON[a.id
 /** The first answers offered. The faiths there is a track for stand as one answer, where the first of them would be. */
 const FIRST: Row[] = AUDIENCES.flatMap((a) => {
   if (!a.track) return [row(a)];
-  return a === FAITHS[0] ? [{ id: 'faith' as const, icon: 'Users' as const, label: 'A friend of another faith', detail: 'A Muslim, a Jehovah’s Witness or a Latter-day Saint.' }] : [];
+  return a === FAITHS[0] ? [{ id: 'faith' as const, icon: 'Users' as const, label: 'A friend of another faith', detail: 'A Muslim, a Hindu, a Jehovah’s Witness or a Latter-day Saint.' }] : [];
 });
 
 /** Whom the learner is preparing to talk with: the answers to choose from, drawn like those of a question in the feed. */

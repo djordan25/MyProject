@@ -26,7 +26,7 @@ npm run preview   # serve the production build
 
 ## Adding content
 
-Lessons live in `src/content/topics/*.ts` (Foundations), `src/content/islam/*.ts` and `src/content/islam/sects/*.ts`, `src/content/witnesses/*.ts` (Jehovah's Witnesses) and `src/content/saints/*.ts` (Latter-day Saints), one file per topic (see `src/content/types.ts`). To add a topic, create a file, register it in `src/content/index.ts`, and place it in a track section in `src/content/tracks.ts`. Each topic has:
+Lessons live in `src/content/topics/*.ts` (Foundations), `src/content/islam/*.ts` and `src/content/islam/sects/*.ts`, `src/content/witnesses/*.ts` (Jehovah's Witnesses), `src/content/saints/*.ts` (Latter-day Saints) and `src/content/hindu/*.ts` (Hindus), one file per topic (see `src/content/types.ts`). To add a topic, create a file, register it in `src/content/index.ts`, and place it in a track section in `src/content/tracks.ts`. Each topic has:
 
 - `lesson`: sections with a `keyLine`, paragraphs, an optional numbered argument, and scripture references
 - `objections`: objection, model response, key points, and nested `followUps`

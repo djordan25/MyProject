@@ -79,6 +79,13 @@ import { bookOfAbraham } from './saints/book-of-abraham';
 import { godOnceAMan } from './saints/god-once-a-man';
 import { graceAndTemple } from './saints/grace-and-temple';
 import { sharingWithSaints } from './saints/sharing';
+import { understandingHindus } from './hindu/understanding';
+import { hinduScriptures } from './hindu/scriptures';
+import { oneGodOrMany } from './hindu/one-god';
+import { karmaAndRebirth } from './hindu/karma-and-rebirth';
+import { allPathsOneGod } from './hindu/all-paths';
+import { oneAvatarAmongMany } from './hindu/one-avatar';
+import { sharingWithHindus } from './hindu/sharing-with-hindus';
 
 export const topics: Topic[] = [
   truthAndRelativism, existenceOfGod, scienceAndFaith, identityOfJesus, fulfilledProphecy, reliabilityOfScripture, howWeGotTheBible, disputedTranslations, canonsCompared, oldTestamentApocrypha, otherGospels, edgesOfTheCanon, ancientWriters, archaeologyAndTheBible, resurrection, jesusOnlyWay, problemOfEvil, hardPassages, havingTheConversation,
@@ -92,6 +99,7 @@ export const topics: Topic[] = [
   quranistOverview, quranistAnswering, ahmadiyyaOverview, ahmadiyyaJesusInIndia, noiOverview, noiAnswering, druze, alawites, alevis,
   understandingWitnesses, governingBody, newWorldTranslation, jesusAndMichael, trinityAndSpirit, hopeAndDeath, sharingWithWitnesses,
   understandingSaints, firstVision, bookOfMormon, bookOfAbraham, godOnceAMan, graceAndTemple, sharingWithSaints,
+  understandingHindus, hinduScriptures, oneGodOrMany, karmaAndRebirth, allPathsOneGod, oneAvatarAmongMany, sharingWithHindus,
 ];
 
 export { tracks };

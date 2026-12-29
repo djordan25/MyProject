@@ -29,6 +29,7 @@ export default defineConfig(({ mode }) => ({
           if (/\/src\/content\/(islam\/|ways\/islam)/.test(id)) return 'lessons-islam';
           if (/\/src\/content\/(witnesses\/|ways\/witnesses)/.test(id)) return 'lessons-witnesses';
           if (/\/src\/content\/(saints\/|ways\/saints)/.test(id)) return 'lessons-saints';
+          if (/\/src\/content\/(hindu\/|ways\/hindu)/.test(id)) return 'lessons-hindus';
           if (/\/src\/content\/(topics\/|ways\/foundations)/.test(id)) return 'lessons-foundations';
         },
       },

@@ -244,4 +244,38 @@ export const tracks: Track[] = [
       },
     ],
   },
+  {
+    id: 'hindus',
+    title: 'Hindus',
+    icon: '🪔',
+    summary: 'How to talk with Hindu friends: who they are, what their scriptures say about God, karma and rebirth, the thought that all paths lead to God, and the grace they already sing about.',
+    intro: [
+      'There is no single creed that every Hindu holds, so these lessons say who believes what. It is taken from their own scriptures, their teachers, and Hindu groups that explain their faith to others. The history comes from scholars and public records. The lessons give things as they stood at the end of 2026.',
+      'Your friend is the expert on what your friend believes. Use these lessons to ask better questions, and not to tell people what they think.',
+      'Bible quotations follow the Berean Standard Bible. The Bhagavad Gita is quoted from the translation by Swami Swarupananda, a Hindu monk, unless a lesson says otherwise.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who Hindus are, how varied they are, and what they read.',
+        topicIds: ['hin-understanding', 'hin-scriptures'],
+      },
+      {
+        title: 'God and the soul',
+        description: 'Whether God is one, many or everything, and whether we live once or many times.',
+        topicIds: ['hin-one-god', 'hin-karma'],
+      },
+      {
+        title: 'Jesus and the other paths',
+        description: 'Whether all paths lead to God, and whether Jesus is one avatar among many.',
+        topicIds: ['hin-all-paths', 'hin-jesus'],
+      },
+      {
+        title: 'Grace and friendship',
+        description: 'The longing for grace, what it can cost to follow Jesus, and how to share good news.',
+        topicIds: ['hin-sharing'],
+      },
+    ],
+  },
 ];

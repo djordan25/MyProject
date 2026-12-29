@@ -28,8 +28,8 @@ export default function About() {
         </p>
         <p>
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,
-          Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis. Jehovah’s Witnesses
-          and Latter-day Saints each have a track of their own.
+          Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis. Jehovah’s Witnesses,
+          Latter-day Saints and Hindus each have a track of their own.
         </p>
       </section>
       <section className="card lesson">
@@ -74,6 +74,11 @@ export default function About() {
           What the lessons say Latter-day Saints believe is taken from their church’s own scriptures, essays, handbook and
           talks, and from the Joseph Smith Papers, which it publishes. The Egyptian papyri are described from the church’s
           own essay and from the work of Egyptologists. Here too, websites run by critics are not used as a source.
+        </p>
+        <p>
+          What the lessons say Hindus believe is taken from their scriptures in translations by Hindu teachers and by
+          scholars, from teachers such as Shankara, Ramanuja and Vivekananda in their own words, and from Hindu groups that
+          explain their faith to others. Hindus differ about a great deal, so the lessons try to say who holds which view.
         </p>
       </section>
       <section className="card lesson">
