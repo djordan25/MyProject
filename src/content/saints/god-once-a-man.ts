@@ -21,9 +21,9 @@ export const godOnceAMan: Topic = {
       keyLine: 'Less than three months before he died, Joseph Smith preached that God was once a man and that people must learn to be gods.',
       body: [
         'On April 7, 1844, Joseph Smith spoke to a conference of the church in Nauvoo. A member named King Follett had died in an accident, and he preached about the dead. Several people took notes. It is known as the King Follett sermon.',
-        'He began with God. As a church magazine printed it in 1971, he said, “God himself was once as we are now, and is an exalted man, and sits enthroned in yonder heavens!” Then he said, “We have imagined and supposed that God was God from all eternity. I will refute that idea.” Notes taken that day by Willard Richards have the same words: “refute the Idea that God was God from all eternity.”',
-        'He told his hearers that they must learn how to be gods themselves, going from one small step to the next, as all gods had done before them. Lorenzo Snow, who later became president of the church, put it in a line that many Latter-day Saints know by heart: “As man now is, God once was: As God now is, man may be.”',
-        'Many who heard it were overwhelmed with joy. Others were horrified, and some of them published their objections. It was their newspaper’s press that was destroyed that June, and the arrests that followed took him to Carthage.',
+        'He began with God. As a church magazine printed it in 1971, he said, “God himself was once as we are now, and is an exalted man, and sits enthroned in yonder heavens!” Then he said, “We have imagined and supposed that God was God from all eternity. I will refute that idea.” Notes taken that day by Willard Richards have the same words: “refute the Idea that God was God from all eternity.” Wilford Woodruff wrote down that the Father “was once on an earth like us.” The notes don’t agree word for word, but they say much the same.',
+        'He told his hearers that they must learn how to be gods themselves, going from one small step to the next, as all gods had done before them. Lorenzo Snow, who later became president of the church, had already put it in a line that many Latter-day Saints know by heart: “As man now is, God once was: As God now is, man may be.”',
+        'Many who heard it were overwhelmed with joy. Others were horrified. In June some who had broken with him printed a newspaper against this teaching, and also against plural marriage and his political power. It was their press that was destroyed, and the arrests that followed took him to Carthage.',
       ],
     },
     {
@@ -42,7 +42,8 @@ export const godOnceAMan: Topic = {
       body: [
         'This is the heart of it. God speaks through Isaiah to people who are tempted by other gods, and he says it again and again. “Before Me no god was formed, and after Me none will come” (Isaiah 43:10). “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). “Is there any God but Me? There is no other Rock; I know not one” (Isaiah 44:8).',
         'Read those slowly with your friend. If God had once been a man on another world, with a God of his own, then a god was formed before him. If faithful people become gods, then others come after him. And if there were other gods, God would know about them.',
-        'Moses says it as a prayer: “Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God” (Psalm 90:2). There’s no point in the past at which he began. And everything else did begin: “All things were created through Him and for Him. He is before all things” (Colossians 1:16-17).',
+        'Latter-day Saints believe that the one speaking here, Jehovah, is Jesus before he was born. They may say that he is only comparing himself with idols. You can ask, “If he says that no god was formed before him, where does that leave the Father?”',
+        'Moses says it as a prayer: “Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God” (Psalm 90:2). There’s no point in the past at which he began. And everything else did begin. Paul says it even of the Son: “All things were created through Him and for Him. He is before all things” (Colossians 1:16-17).',
         'So he isn’t one of us who has gone further. He is the reason that there is anyone at all. “God is not a man, that He should lie, or a son of man, that He should change His mind” (Numbers 23:19). That is why you can trust him with everything.',
       ],
       references: ['Isaiah 43:10', 'Isaiah 44:6-8', 'Psalm 90:2', 'Colossians 1:16-17'],
@@ -53,7 +54,7 @@ export const godOnceAMan: Topic = {
       body: [
         'Your friend will point out that the Bible speaks of God’s face, hands and arm. It does. It also speaks of his wings and feathers (Psalm 91:4). These are pictures that help us know him. When the Bible speaks plainly, it says that he can’t be contained: “Even heaven, the highest heaven, cannot contain You” (1 Kings 8:27). “Do I not fill the heavens and the earth?” (Jeremiah 23:24).',
         'Jesus told a woman at a well, “God is Spirit, and His worshipers must worship Him in spirit and in truth” (John 4:24). She had asked which mountain was the right one. His answer is that the Father can be worshiped anywhere, because he isn’t in one place as a man is. After he rose, Jesus said, “a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
-        'What about being made in God’s image? Genesis says that both male and female were made in his image, and what it goes on to talk about is ruling and caring for the earth in his name (Genesis 1:26-28). A statue has the shape of a man but isn’t like him in the ways that matter. We are like God because we can know him, love, choose and answer him.',
+        'What about being made in God’s image? Genesis says that both male and female were made in his image, and what it goes on to talk about is ruling the earth for him (Genesis 1:26-28). Your friend may say that both are in his image because we also have a Heavenly Mother. Genesis doesn’t speak of one. A statue has the shape of a man but isn’t like him in the ways that matter. We are like God because we can know him, love, choose and answer him.',
         'And here is the wonder. The one who has no body took one. “The Word became flesh and made His dwelling among us” (John 1:14). God didn’t climb up from being a man. He came down and became one, for us.',
       ],
       references: ['John 4:24', 'Luke 24:39', '1 Kings 8:27', 'John 1:14'],
@@ -62,17 +63,18 @@ export const godOnceAMan: Topic = {
       heading: 'What their own scriptures say',
       keyLine: 'The Book of Mormon and the early revelations say there is one unchanging God, which is hard to fit with the sermon of 1844.',
       body: [
-        'Your friend may listen more readily to books that they already trust. Turn to these together. “God is not a partial God, neither a changeable being; but he is unchangeable from all eternity to all eternity” (Moroni 8:18). In Alma 11 the prophet is asked whether there is more than one God, and he answers, “No.”',
+        'Your friend may listen more readily to books that they already trust. Turn to these together. “God is not a partial God, neither a changeable being; but he is unchangeable from all eternity to all eternity” (Moroni 8:18). In Alma 11 a preacher named Amulek is asked whether there is more than one God, and he answers, “No.”',
         'In the revelation given when the church was organized, God is “infinite and eternal, from everlasting to everlasting the same unchangeable God,” and “the only living and true God” (Doctrine and Covenants 20:17-19). The lectures printed with the revelations in 1835 called the Father “a personage of spirit.”',
-        'Then compare two accounts of creation. In the book of Moses, from 1830, God says, “I created the heaven, and the earth.” In the book of Abraham, published in 1842, “the Gods” do it: they “organized and formed the heavens and the earth.” One creates, and the other are many, working with what was already there.',
-        'A Latter-day Saint has an answer. The one God is the Godhead, perfectly united, and “from all eternity” may mean from before this world. God, they say, teaches us step by step. You can grant that people learn step by step. But these steps don’t go in one direction. The first says that he never changes, and the last says that he once wasn’t God.',
+        'Then compare two accounts of creation. In the book of Moses, from 1830, one God speaks. He says, “I created the heaven, and the earth,” and he does it by his Only Begotten. In the book of Abraham, published in 1842, “the Gods” do it together: they “organized and formed the heavens and the earth.”',
+        'A Latter-day Saint has an answer. The one God is the Godhead, perfectly united, and “from all eternity” may mean from before this world. One revelation even says of people who are exalted that they shall be “from everlasting to everlasting” (Doctrine and Covenants 132:20). God, they say, teaches us step by step. You can grant that people learn step by step. But these steps don’t go in one direction. The first says that he never changes, and the last says that he once wasn’t God.',
+        'Your friend may also say that the Father was once a man in the way that Jesus was, who was God before he was born. That’s a fair point to raise. But Joseph Smith said more than that. He said that he would tell “how God came to be God.”',
       ],
       argument: [
         'The Bible says that God has been God from everlasting and that no god was formed before him.',
         'The Book of Mormon and the revelation of 1830 also say that God never changes, from all eternity to all eternity.',
         'In 1844 Joseph Smith taught that God was once a man and was not God from all eternity.',
-        'Both cannot be true, because a being who became God has changed.',
-        'So the sermon contradicts the Bible, and the earlier Latter-day Saint scriptures too.',
+        'If he came to be God, then he was not God from everlasting, and he has changed.',
+        'So the sermon does not fit the Bible, or the plain sense of the earlier Latter-day Saint scriptures.',
       ],
     },
     {
@@ -81,8 +83,8 @@ export const godOnceAMan: Topic = {
       body: [
         'Your friend can quote real verses. “I have said, ‘You are gods’” (Psalm 82:6). We will “become partakers of the divine nature” (2 Peter 1:4). “We will be like Him” (1 John 3:2). And early Christians did say striking things. Athanasius wrote that the Son of God “was made man that we might be made God.” Don’t brush these aside. They’re part of our own faith.',
         'But look at what they meant. Athanasius spent his life defending the truth that the Son is the eternal God, while we are creatures. Irenaeus, who also spoke of people becoming gods, wrote that “in this respect God differs from man, that God indeed makes, but man is made.” For them, being made like God is a gift to creatures. God shares his life, holiness and immortality with us. It never means that God was once a creature, or that we will be what he is.',
-        'As for Psalm 82, read the next verse. “But like mortals you will die” (Psalm 82:7). God is judging rulers or powers that had failed, and he isn’t promising anyone a throne. Jesus quotes it to people who wanted to stone him (John 10:34-36). His point is that if Scripture could use the word of them, they had no right to call it blasphemy when the one whom the Father had sent said that he was God’s Son.',
-        'The Bible’s word for what we become is children, by adoption (Galatians 4:4-7). That’s far better than it sounds. We don’t have to become gods in order to come home. And the first time that someone in the Bible said, “you will be like God,” it was the serpent (Genesis 3:5).',
+        'As for Psalm 82, read the next verse. “But like mortals you will die” (Psalm 82:7). God is judging rulers or powers that had failed, and he isn’t promising anyone a throne. Some early Christians, Irenaeus among them, did use this psalm of believers. But he said that it comes to them by adoption, as a gift. Jesus quotes it to people who wanted to stone him (John 10:34-36). His point is that if Scripture could use the word of them, they had no right to call it blasphemy when the one whom the Father had sent said that he was God’s Son.',
+        'Paul’s word for what we become is children, by adoption (Galatians 4:4-7). That’s far better than it sounds. We don’t have to become gods in order to come home. And the first time that someone in the Bible said, “you will be like God,” it was the serpent (Genesis 3:5).',
       ],
       references: ['Psalm 82:6-7', 'John 10:34-36', '2 Peter 1:4', 'Galatians 4:4-7'],
     },
@@ -102,7 +104,7 @@ export const godOnceAMan: Topic = {
       id: 'ldg-1',
       objection: 'Genesis says that God made man in his own image. Children look like their parents. Of course our Father has a body like ours.',
       response:
-        'I love that you take Genesis seriously. We are made in his image, and nothing else in creation is. But look at what kind of likeness it is. Genesis says that male and female together are his image, and then it tells them to rule and care for the earth for him. So it seems to be about being like him in who we are and what we do more than in our shape. When Jesus talked about what God is, he said, “God is Spirit” (John 4:24). And after he rose he said that “a spirit does not have flesh and bones” (Luke 24:39). How do you put those together?',
+        'I love that you take Genesis seriously. We are made in his image, and nothing else in creation is. But look at what kind of likeness it is. Genesis says that male and female together are his image, and then it tells them to rule the earth for him. So it seems to be about being like him in who we are and what we do more than in our shape. When Jesus talked about what God is, he said, “God is Spirit” (John 4:24). And after he rose he said that “a spirit does not have flesh and bones” (Luke 24:39). How do you put those together?',
       keyPoints: ['Honor the image of God.', 'In Genesis it is male and female, and it is about ruling for God.', 'Jesus said that God is spirit.'],
       references: ['Genesis 1:26-28', 'John 4:24', 'Luke 24:39'],
       followUps: [
@@ -122,9 +124,9 @@ export const godOnceAMan: Topic = {
       id: 'ldg-2',
       objection: 'Jesus prayed to his Father. At his baptism the Son was in the water, the Father spoke from heaven and the Spirit came down. They are plainly three separate beings.',
       response:
-        'I agree that they’re distinct. The Son isn’t the Father, and he wasn’t talking to himself. If that’s what you’ve been told Christians believe, I’m sorry, because it isn’t. We believe that there is one God, and that the Father, the Son and the Holy Spirit are each fully that one God. What I can’t find is three Gods. The same Bible that shows us the baptism says, “there is no God but one” (1 Corinthians 8:4). Jesus himself called this the first of all the commandments: “the Lord is One” (Mark 12:29). So I have to hold on to both. How do you hold on to the second one?',
+        'I agree that they’re distinct. The Son isn’t the Father, and he wasn’t talking to himself. If that’s what you’ve been told Christians believe, I’m sorry, because it isn’t. We believe that there is one God, and that the Father, the Son and the Holy Spirit are each fully that one God. What I can’t find is three Gods. The same Bible that shows us the baptism tells us how Jesus began the first of all the commandments: “the Lord is One” (Mark 12:29). So I have to hold on to both. How do you hold on to the second one?',
       keyPoints: ['Christians do not think that the Father and the Son are the same person.', 'The Bible also insists that there is one God.', 'Any answer must keep both.'],
-      references: ['Matthew 3:16-17', 'Mark 12:29', '1 Corinthians 8:4', 'Deuteronomy 6:4'],
+      references: ['Matthew 3:16-17', 'Mark 12:29', 'Deuteronomy 6:4'],
       followUps: [
         {
           reply: 'They are one in purpose. Jesus prayed that his disciples would be one just as he and the Father are one. He didn’t want them to turn into one being.',
@@ -151,8 +153,8 @@ export const godOnceAMan: Topic = {
           answer: 'It’s an amazing promise (Romans 8:17). But look at how we get it. Two verses earlier Paul says that we received “the Spirit of sonship” (Romans 8:15), and in Galatians he calls it adoption. You don’t adopt someone who is already your child by nature. We’re brought into the family by grace. A child who is adopted inherits the home, the name and the love, and she is still not the one who built the house. I think that this is better news. I don’t have to become a god. I get to belong to him.',
           followUps: [
             {
-              reply: 'Acts says that we are God’s offspring. We are his children already. We don’t need to be adopted.',
-              answer: 'Paul does say that to the people of Athens (Acts 17:28-29), quoting one of their own poets. He means that God made every one of us and that we live because of him. But John says that Jesus gave people “the right to become children of God” when they received him (John 1:12). You can’t become what you already are. So there are two senses: everyone is made by God, and those who trust Christ are brought into the family. May I ask whether that has happened to you?',
+              reply: 'We believe in adoption too. But Acts says that we are God’s offspring. We were his spirit children before we were ever born again.',
+              answer: 'I’m glad that we both speak of being born again. Paul does say that to the people of Athens (Acts 17:28-29), quoting one of their own poets. I take him to mean that God made every one of us and that we live because of him. John says that Jesus gave people “the right to become children of God” when they received him (John 1:12). So I think we start as people he made, and we become his children by grace. May I ask whether that has happened to you?',
             },
           ],
         },
@@ -168,7 +170,7 @@ export const godOnceAMan: Topic = {
       followUps: [
         {
           reply: 'He was speculating. Prophets can have opinions. President Hinckley said that we don’t know much about it.',
-          answer: 'He did, and I respect him for not claiming to know. But listen to how the sermon goes. Joseph Smith doesn’t say, “I wonder.” He says, “I will refute that idea,” and he says that knowing the character of God for certain is “the first principle of the gospel.” He thought it was the most important thing that he had to tell them. So I don’t think I can treat it as a guess. He was either right or very wrong. Which do you think it was?',
+          answer: 'He did, and I respect him for not claiming to know. But listen to how the sermon goes. Joseph Smith doesn’t say, “I wonder.” He says, “I will refute that idea,” and he says that knowing the character of God for certain is “the first principle of the gospel.” That doesn’t sound like a side matter, so I don’t think I can treat it as a guess. He was either right or very wrong. Which do you think it was?',
           followUps: [
             {
               reply: 'Perhaps both are true in some way that we don’t understand yet. I’m willing to wait.',
@@ -203,7 +205,7 @@ export const godOnceAMan: Topic = {
       objection: 'The Trinity was invented by councils and Greek philosophers. The Bible never uses the word. Joseph Smith saw the Father and the Son, so he knew.',
       response:
         'The word isn’t in the Bible. It’s a short name for what is there. Let’s leave the councils out and look at the first chapter of John. “In the beginning was the Word, and the Word was with God, and the Word was God” (John 1:1). With God, and also God. Then Thomas says to Jesus, “My Lord and my God!” (John 20:28). And through it all there is only one God. The people who wrote these things were Jews who prayed every day that the Lord is one. They didn’t get this from philosophers. They got it from meeting Jesus. The councils came later, to guard it.',
-      keyPoints: ['The word is later, and the teaching is in the New Testament.', 'John 1 says both “with God” and “was God.”', 'The first Christians were Jews who believed in one God.'],
+      keyPoints: ['The word and the exact definition came later. What they describe is in the New Testament.', 'John 1 says both “with God” and “was God.”', 'The first Christians were Jews who believed in one God.'],
       references: ['John 1:1', 'John 20:28', 'Deuteronomy 6:4'],
       followUps: [
         {
@@ -212,7 +214,7 @@ export const godOnceAMan: Topic = {
           followUps: [
             {
               reply: 'I believe that God is eternal. All of us are eternal. Our spirits had no beginning either.',
-              answer: 'Thank you, that helps me understand. So when you say that God is eternal, it’s true of everyone, and it doesn’t set him apart. But in the Bible it does. It’s what makes him God and us not God: “He is before all things, and in Him all things hold together” (Colossians 1:17). I wasn’t always here. He chose to make me, and he didn’t have to. When I first understood that, I felt very small and very loved. Have you ever thought of him in that way?',
+              answer: 'Thank you, that helps me understand. So when you say that God is eternal, it’s true of everyone, and it doesn’t set him apart. But in the Bible it does. It’s what makes him God and us not God. Paul says of Jesus, “He is before all things, and in Him all things hold together” (Colossians 1:17). I wasn’t always here. He chose to make me, and he didn’t have to. When I first understood that, I felt very small and very loved. Have you ever thought of him in that way?',
             },
           ],
         },
@@ -342,7 +344,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q11',
-      question: 'What happened after some members published their objections to teachings like these?',
+      question: 'What happened after some who had broken with him published their objections to teachings like these?',
       options: [
         'The press that had printed them was destroyed',
         'The church voted to withdraw the sermon at once',
@@ -527,7 +529,7 @@ export const godOnceAMan: Topic = {
         'How tall Adam and Eve were made',
         'The family that God himself came from',
         'The day when people will become gods',
-        'Ruling and caring for the earth',
+        'Ruling the earth for God',
       ],
       answer: 3,
       explanation: 'Both male and female are in his image, so it isn’t mainly about shape.',
@@ -573,7 +575,7 @@ export const godOnceAMan: Topic = {
       question: 'How do the books of Moses and Abraham differ in telling of creation?',
       options: [
         'In Moses the world is flat, and in Abraham it is round',
-        'In Moses one God creates, and in Abraham “the Gods” organize',
+        'In Moses God says “I created,” and in Abraham “the Gods” organize',
         'In Moses it takes a thousand years, and in Abraham one hour',
         'In Moses there are no people, and in Abraham there are no animals',
       ],
@@ -654,7 +656,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q37',
-      question: 'What is the Bible’s word for how we become God’s children?',
+      question: 'What is Paul’s word for how we become God’s children?',
       options: [
         'Restoration',
         'Progression',

@@ -32,8 +32,8 @@ export const understandingSaints: Topic = {
       keyLine: 'The church began in New York in 1830, was driven from state to state, lost its prophet to a mob and settled in Utah.',
       body: [
         'Joseph Smith grew up on a farm in western New York when revival meetings were drawing crowds. He said that when he was about fourteen, God the Father and Jesus Christ appeared to him in a grove of trees. He said that later an angel led him to an ancient record on gold plates. He published it in 1830 as the Book of Mormon, and that April he organized a church. The next two lessons look at both claims.',
-        'His people moved west, to Ohio, Missouri and then Illinois. In Missouri there was violence on both sides, but the Saints suffered most. On October 27, 1838, Governor Lilburn Boggs signed an order that they must be “exterminated or driven from the State if necessary.” Three days later armed men attacked a small settlement called Hawn’s Mill and killed seventeen Latter-day Saints, some of them boys.',
-        'They built a city in Illinois and named it Nauvoo. There, in June 1844, Joseph Smith, as mayor, and his city council had a newspaper’s press destroyed after it attacked him and his teaching. He was jailed at Carthage. The governor had promised to protect him. On June 27 a mob rushed the jail and killed him and his brother Hyrum.',
+        'His people moved west, to Ohio, Missouri and then Illinois. In Missouri there was violence on both sides, but the Saints suffered most. On October 27, 1838, Governor Lilburn Boggs signed an order that they must be “exterminated or driven from the State if necessary.” Three days later armed men, who don’t seem to have known about the order, attacked a small settlement called Hawn’s Mill and killed seventeen Latter-day Saints, some of them boys.',
+        'They built a city in Illinois and named it Nauvoo. There, in June 1844, Joseph Smith, as mayor, and his city council had a newspaper’s press destroyed after it attacked him and his teaching. He was jailed at Carthage on a charge of treason. The governor had promised to protect him. On June 27 a mob rushed the jail and killed him and his brother Hyrum.',
         'Most of the Saints then followed Brigham Young. They left Nauvoo in 1846, many of them across the Mississippi in winter, and the first of them reached the valley of the Great Salt Lake in 1847. Many died on the way west. Your friend may be able to name an ancestor who walked it.',
         'Know this story, and don’t hurry past it. It was a crime, and people who claimed the name of Christ were among those who hated them. It doesn’t show that Joseph Smith was a prophet, but it may explain why criticism of him feels like one more mob.',
       ],
@@ -131,7 +131,7 @@ export const understandingSaints: Topic = {
       followUps: [
         {
           reply: 'Joseph went to Carthage knowing that he would probably die. Who does that for something he made up?',
-          answer: 'I think it does count for something. It suggests that he believed in his calling, at least by then. But people have died for things that weren’t so. The apostles’ case is a little different, because they died for something they said they had seen together, a man alive after his burial. And to be careful with the story, Joseph Smith was in jail because a newspaper’s press had been destroyed. That doesn’t excuse the mob at all. It was murder. It means only that his death can’t settle whether he was a prophet.',
+          answer: 'I think it does count for something. It suggests that he believed in his calling, at least by then. But people have died for things that weren’t so. The apostles’ case is a little different, because some of them died for something they said they had seen together, a man alive after his burial. And to be careful with the story, Joseph Smith went to Carthage to answer for the destruction of a newspaper’s press, and he was jailed there on a charge of treason, because he had put Nauvoo under martial law. That doesn’t excuse the mob at all. It was murder. It means only that his death can’t settle whether he was a prophet.',
           followUps: [
             {
               reply: 'You say you are sorry, and then you say our prophet was wrong. That is what the mobs said too.',
@@ -165,7 +165,7 @@ export const understandingSaints: Topic = {
       id: 'ldu-5',
       objection: 'We agree on so much: God, Jesus, the Bible, family. Why spend our time on the differences?',
       response:
-        'I like starting there too. I’m glad to stand beside you for marriage and for the freedom to worship. But some differences are bigger than others. If you kept Saturday and I kept Sunday, I could leave it alone. This is about who God is. I believe he has always been God and that nobody made him or came before him. Joseph Smith taught that he was once a man like us. Those can’t both be so. And it changes what grace is, and what we hope for. When two people love each other, I think they can talk about what matters most.',
+        'I like starting there too. I’m glad to stand beside you for marriage and for the freedom to worship. But some differences are bigger than others. If you kept Saturday and I kept Sunday, I could leave it alone. This is about who God is. I believe he has always been God and that nobody made him or came before him. Joseph Smith taught that he was once a man, and said that he would tell “how God came to be God.” Those can’t both be so. And it changes what grace is, and what we hope for. When two people love each other, I think they can talk about what matters most.',
       keyPoints: ['Thank them for what you share.', 'Separate small differences from the central one.', 'Who God is changes everything else.'],
       references: ['Isaiah 43:10', 'Psalm 90:2', 'John 17:3'],
       followUps: [
@@ -349,7 +349,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q13',
-      question: 'What happened at Hawn’s Mill three days after the governor’s order?',
+      question: 'What happened at Hawn’s Mill on October 30, 1838?',
       options: [
         'The Saints burned their own homes and left',
         'Joseph Smith was arrested and put in chains',
@@ -713,7 +713,7 @@ export const understandingSaints: Topic = {
       options: [
         'He died for sins and rose bodily from the grave',
         'He was never seen again after he left Jerusalem',
-        'He finished everything needed for eternal life',
+        'He was a great teacher, but no more than a man',
         'He is one being with the Father and the Spirit',
       ],
       answer: 0,

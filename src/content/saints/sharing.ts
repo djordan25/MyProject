@@ -11,7 +11,8 @@ export const sharingWithSaints: Topic = {
       keyLine: 'For many Latter-day Saints, leaving would mean losing a whole world, so never ask for it lightly.',
       body: [
         'Think about what this church is to someone who was raised in it. Their parents and grandparents belonged to it. Perhaps someone in the family crossed the plains. They were blessed as a baby, baptized at eight, sent on a mission and married in a temple. Their friends, their evenings and their children’s activities are all there. In some towns so is almost everyone they know.',
-        'If they begin to doubt, all of that shakes. A husband or wife may feel that their eternal marriage is being thrown away. Parents may grieve as if there had been a death. Someone who leaves can lose their place in the community, and sometimes their marriage or their work.',
+        'If they begin to doubt, all of that shakes. A husband or wife may feel that their eternal marriage is being thrown away. Parents may grieve as if there had been a death. Someone who leaves can lose their place in the community, and it can strain a marriage. Those who work for the church or its schools can lose their work.',
+        'Be fair here. The church doesn’t tell families to cut people off. Its leaders ask them to go on loving anyone who leaves, and many do. It can still hurt.',
         'So when you ask a friend to look again at Joseph Smith, you’re asking for more than a change of opinion. Jesus never hid that following him could cost a family (Matthew 10:37). But he also promised that no one who left home for him would be left without one (Mark 10:29-30). His people are supposed to be the way that he keeps that promise. Are you ready to be family to them?',
       ],
       references: ['Matthew 10:37', 'Mark 10:29-30'],
@@ -31,7 +32,7 @@ export const sharingWithSaints: Topic = {
       heading: 'When they bear their testimony',
       keyLine: 'When a friend says, “I know the church is true,” don’t argue with the feeling; thank them, and tell them what you know.',
       body: [
-        'At some point the talk may turn, and your friend will grow quiet and say something like this: “I know that Heavenly Father loves me. I know that Joseph Smith was a prophet and that this church is true.” They call this bearing a testimony. They’ve heard it and said it since they were small. It often comes when a question has become uncomfortable, and it’s also quite sincere.',
+        'At some point the talk may turn, and your friend will grow quiet and say something like this: “I know that Heavenly Father loves me. I know that Joseph Smith was a prophet and that this church is true.” They call this bearing a testimony. Many have heard it and said it since they were small. It may come in the middle of a hard question. Don’t take it as a dodge. They’re telling you what matters most to them.',
         'Don’t pounce. Say, “Thank you for telling me. I can see how much it means to you.” Then ask, “What do you mean by know? Was there a time when it came to you?” You’ll learn what their faith rests on.',
         'Then give your own. Many Christians never do this. “May I tell you what I know? I know that I’m a sinner, and that Jesus died for me. God has forgiven me for his sake, and I’ll be with him. I don’t know it because of a feeling, although I have felt it. I know it because he rose, and people who saw him wrote it down.” Then stop talking.',
         'Paul told his own story again and again. But he always tied it to something outside himself, that Christ died “according to the Scriptures” and “was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Do both.',
@@ -42,7 +43,7 @@ export const sharingWithSaints: Topic = {
       heading: 'Open the Bible together',
       keyLine: 'Read one passage slowly, let your friend read it aloud, and ask what it says before you say what it means.',
       body: [
-        'Your friend already believes that the Bible is God’s word, as far as it is translated correctly. Use their own King James Bible if they like it. Since the end of 2025 their church has also said that members may find help in other translations, and it has named the English Standard Version and the New International Version among them.',
+        'Your friend already believes that the Bible is God’s word, as far as it is translated correctly. Use their own King James Bible if they like it. Since the end of 2025 their church has also said that members may find help in other translations, and it has named the English Standard Version and the New International Version among them. At church they still use the King James.',
         'Good places to begin are Isaiah 43 to 46, on the one God; Luke 18:9-14, on the two men in the temple; Romans 3 and 4, on being counted righteous; Hebrews 9 and 10, on the temple and the one sacrifice; and the Gospel of John. Choose one. Read it more than once.',
         'Ask simple questions. “What stands out to you?” “Who does this man trust in?” “How does Isaiah’s God describe himself?” When a verse surprises them, don’t rush in to explain. Give it time. A person who finds something in the Bible will hold on to it far longer than one who was told it.',
         'And let them ask you things. They may show you a verse that you’ve never thought about. “I don’t know. Can I look into it?” is a perfectly good answer.',
@@ -65,6 +66,7 @@ export const sharingWithSaints: Topic = {
       body: [
         'Many Latter-day Saints come upon the hard parts of their history alone, late at night, on a screen. They may be angry that they were never told. They may be frightened of what it will do to their marriage. If a friend tells you about it, you’re standing on holy ground.',
         'Don’t celebrate. Listen, and keep it to yourself. Don’t hand them ten more problems. They have enough. And don’t hurry them to make a decision or an announcement.',
+        'There is one exception to keeping it to yourself. If they talk of harming themselves, or they aren’t safe at home, stay with them and get help at once. And don’t come between a husband and wife. Encourage your friend to be honest at home when they’re ready, and to see a good counselor if the marriage is hurting.',
         'There’s a danger here. People who have been told all their lives that this is the one true church may think, “If this isn’t true, nothing is.” A person can walk out of a church and away from God on the same day. So give them something to stand on. “I think that you’ve been let down. But I don’t think that it was Jesus who let you down. Would you read Mark or John with me, as if you had never seen it before?”',
         'Be patient about small things too. They may want to go on avoiding coffee, or find your worship noisy, or miss the hymns. They may be afraid of having a pastor, or of trusting anyone. Give it time. Christ is gentle, and he isn’t in a rush. “A bruised reed He will not break” (Matthew 12:20).',
       ],
@@ -75,8 +77,8 @@ export const sharingWithSaints: Topic = {
       keyLine: 'If you remember only one thing, tell your friend that Jesus is the eternal God, and that what he did is enough.',
       body: [
         'You’ve learned a lot in these lessons: papyri, seer stones, sermons and revisions. You’ll seldom need most of it. Know it so that you won’t be thrown, and so that you can help if someone asks. But facts about Joseph Smith never saved anyone.',
-        'Two truths matter most. The first is that there is one God, who has always been God, and that he himself came to us in Jesus. The second is that Jesus finished the work, so that anyone who trusts him is forgiven and at peace with the Father today, with nothing left to earn.',
-        'So pray for your friend. Paul prayed for people who were “zealous for God” and still trying to establish a righteousness of their own (Romans 10:1-4). He didn’t despise them. He said that he longed for them to be saved. If you can’t speak of your friend to God with love, wait a little before you speak of God to your friend.',
+        'Two truths matter most. The first is that there is one God, who has always been God, and that he himself came to us in Jesus. Your friend may use the same words, so ask what they mean by them. The second is that Jesus finished the work, so that anyone who trusts him is forgiven and at peace with the Father today, with nothing left to earn.',
+        'So pray for your friend. Paul prayed for his own people, Israel, who were “zealous for God” and still trying to establish a righteousness of their own (Romans 10:1-4). He didn’t despise them. He said that he longed for them to be saved. If you can’t speak of your friend to God with love, wait a little before you speak of God to your friend.',
         'And then say it simply. “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). It has been enough for a very long time.',
       ],
       references: ['Romans 10:1-4', 'Matthew 11:28-30', 'John 19:30'],
@@ -92,8 +94,8 @@ export const sharingWithSaints: Topic = {
       references: ['1 John 5:13', '1 Corinthians 15:3-8'],
       followUps: [
         {
-          reply: 'I know that I can be forgiven as I repent and keep my covenants. I am working on it every day.',
-          answer: 'I admire how seriously you take it. But I hear “can be,” and “working on it.” May I read you something? “Therefore, there is now no condemnation for those who are in Christ Jesus” (Romans 8:1). He says now. He doesn’t say after we’ve made enough progress. I still repent every day, but as someone who’s already been forgiven. I used to be always checking whether I was all right with God. I can’t tell you what a relief it was to find out that Jesus had settled it. Is that something that you’d want?',
+          reply: 'I have felt forgiven. I repent and renew my covenants every week, so that I can stay that way.',
+          answer: 'I’m glad, and I admire how seriously you take it. But I hear “so that I can stay that way.” May I read you something? “Therefore, there is now no condemnation for those who are in Christ Jesus” (Romans 8:1). He says now, and he doesn’t say, “for this week.” I still repent every day, but as someone who’s already been forgiven. You don’t have to keep checking whether you’re still all right with God, because Jesus has settled it. Is that something that you’d want?',
           followUps: [
             {
               reply: 'That sounds too easy. God would not just let us off.',
@@ -127,8 +129,8 @@ export const sharingWithSaints: Topic = {
       id: 'lds-3',
       objection: 'Even if I had doubts, I couldn’t leave. I would lose my family, my friends and my whole life. You don’t know what you are asking.',
       response:
-        'You’re right that I don’t know what it would be like, and I’m not asking you to leave anything today. I can only imagine how frightening it is even to say that out loud. Thank you for trusting me with it. Whatever you decide, I’ll be your friend, and I won’t tell anyone. I would only say this. Jesus knew that following him could cost people their families, and he didn’t pretend otherwise. He said that no one who gave them up for him would be left without a home (Mark 10:29-30). You wouldn’t be alone. Can I ask what the doubts are about?',
-      keyPoints: ['Don’t push. Thank them for trusting you.', 'Promise to stay, and to keep it private.', 'Jesus spoke honestly about the cost, and made a promise.'],
+        'You’re right that I don’t know what it would be like, and I’m not asking you to leave anything today. I can only imagine how frightening it is even to say that out loud. Thank you for trusting me with it. Whatever you decide, I’ll be your friend, and I’ll keep this between us, unless you’re in danger. I would only say this. Jesus knew that following him could cost people their families, and he didn’t pretend otherwise. He said that no one who gave them up for him would be left without a home (Mark 10:29-30). You wouldn’t be alone. Can I ask what the doubts are about?',
+      keyPoints: ['Don’t push. Thank them for trusting you.', 'Promise to stay, and to keep it private unless they are in danger.', 'Jesus spoke honestly about the cost, and made a promise.'],
       references: ['Mark 10:29-30', 'Matthew 10:37'],
       followUps: [
         {
@@ -147,8 +149,8 @@ export const sharingWithSaints: Topic = {
       id: 'lds-4',
       objection: 'If this church isn’t true, then nothing is. I’ve seen every other church, and I would sooner believe in nothing at all.',
       response:
-        'I can understand feeling that. You gave it everything. But I don’t think that it follows. If someone gave you a forged letter from your father, you’d be hurt and angry, but you’d still have a father. People had been hearing about Jesus from the apostles’ own writings for more than seventeen hundred years before Joseph Smith was born. That doesn’t depend on him at all. People saw Jesus alive after he had been buried. They named each other, and some of them died for saying so. I’d ask you not to throw that away without looking at it for itself. Would you look at it with me, with no church in the picture at all?',
-      keyPoints: ['Acknowledge the hurt.', 'Jesus does not stand or fall with Joseph Smith.', 'The evidence for the resurrection is older, and it was public.'],
+        'I can understand feeling that. You gave it everything. But I don’t think that it follows. If someone gave you a forged letter from your father, you’d be hurt and angry, but you’d still have a father. People had been hearing about Jesus from the apostles’ own writings for more than seventeen hundred years before Joseph Smith was born. That doesn’t depend on him at all. People saw Jesus alive after he had been buried. They named each other, and they went on saying so when it cost them dearly. I’d ask you not to throw that away without looking at it for itself. Would you look at it with me, with no church in the picture at all?',
+      keyPoints: ['Acknowledge the hurt.', 'Jesus does not stand or fall with Joseph Smith.', 'The evidence for the resurrection is older, and many people saw him.'],
       references: ['1 Corinthians 15:3-8', 'John 6:67-69'],
       followUps: [
         {
@@ -167,17 +169,17 @@ export const sharingWithSaints: Topic = {
       id: 'lds-5',
       objection: 'I already have Jesus, and my life is happy. Why are you trying to convert me?',
       response:
-        'I’m glad that you’re happy, and I’m not trying to win you for my team. I’d ask the same thing if I were you. I think that you and I both believe there’s a true answer about who God is, and that it matters. Your missionaries leave home for two years because of it. When I read what Joseph Smith taught about God, and what Isaiah says, I can’t make them the same. And I care about you too much to act as though it didn’t matter. If I’m wrong, I’d want you to show me. Isn’t that what friends do?',
+        'I’m glad that you’re happy, and I’m not trying to win you for my team. I’d ask the same thing if I were you. I think that you and I both believe there’s a true answer about who God is, and that it matters. Your missionaries leave home for up to two years because of it. When I read what Joseph Smith taught about God, and what Isaiah says, I can’t make them the same. And I care about you too much to act as though it didn’t matter. If I’m wrong, I’d want you to show me. Isn’t that what friends do?',
       keyPoints: ['Don’t argue with their happiness.', 'Remind them that their church also believes in sharing the truth.', 'Say why it matters, and invite correction.'],
       references: ['Isaiah 43:10', 'Proverbs 27:6', 'Ephesians 4:15'],
       followUps: [
         {
           reply: 'I think that you should worry about people who don’t believe in Jesus at all, and leave us alone.',
-          answer: 'I do care about them too. And if you’d like me to drop it, I will, and we’ll still be friends. But I’d be sorry if you thought that I brought it up because I look down on you. It’s the other way around. You take God seriously. There aren’t many people I can talk to about this. So I’ll leave it there, unless you want to pick it up again. Could I ask one last question to think about? If you stood before God tonight and he asked why he should receive you, what would you say?',
+          answer: 'I do care about them too. And if you’d like me to drop it, I will, and we’ll still be friends. But I’d be sorry if you thought that I brought it up because I look down on you. It’s the other way around. You take God seriously. There aren’t many people I can talk to about this. So I’ll leave it there, unless you want to pick it up again.',
           followUps: [
             {
-              reply: 'I would say that I tried my best to follow his Son.',
-              answer: 'Thank you. That’s an honest answer, and I believe that it’s true. Mine would be that his Son did everything for me, and that I’m trusting him. Those sound almost the same, but one points to me and the other points to Jesus. On my best days I’d still rather have the second. Paul said it like this: “not having my own righteousness from the law, but that which is through faith in Christ” (Philippians 3:9). That’s all I wanted to tell you. Now, how’s your family?',
+              reply: 'All right, then. What is it that you think I am missing?',
+              answer: 'Thank you for asking. Maybe nothing. But if God asked you tonight why he should receive you, what would you say? If you’d say, “Because of the merits of Christ,” as your own scripture does, then we’re saying the same thing, and we can both rest there. If you’d say, “Because I tried my best,” then I’d want you to have something better to lean on. Paul said it like this: “not having my own righteousness from the law, but that which is through faith in Christ” (Philippians 3:9). That’s all I wanted to tell you. Now, how’s your family?',
             },
           ],
         },
@@ -187,7 +189,7 @@ export const sharingWithSaints: Topic = {
       id: 'lds-6',
       objection: 'You learned all this from anti-Mormon material. If you want to know about us, ask us. You wouldn’t ask an enemy about your own mother.',
       response:
-        'I agree with you, and that’s why I’m asking you. I’ve tried to read only what your church publishes itself: its scriptures, its essays, its handbook and Joseph Smith’s own papers. If I’ve got something wrong, please tell me, because I don’t want to repeat it. There’s one thing that I’d love to understand from you. Your church’s essay on the book of Abraham says that the pieces of papyrus we still have don’t match the translation. Have you read that essay? I’d honestly like to know how you think about it.',
+        'I agree with you, and that’s why I’m asking you. I’ve been using some lessons that Christians wrote. They try to go by what your church publishes: its scriptures, its essays, its handbook and Joseph Smith’s own papers. But I’d rather check with you. If I’ve got something wrong, please tell me, because I don’t want to repeat it. There’s one thing that I’d love to understand from you. Your church’s essay on the book of Abraham says that the pieces of papyrus we still have don’t match the translation. Have you read that essay? I’d honestly like to know how you think about it.',
       keyPoints: ['Agree, and use their own sources.', 'Invite correction, and mean it.', 'Ask one question from a source they trust.'],
       references: ['Proverbs 18:13', 'Proverbs 18:17'],
       followUps: [
@@ -311,7 +313,7 @@ export const sharingWithSaints: Topic = {
         'Reading a chapter aloud for the whole family',
       ],
       answer: 2,
-      explanation: 'They’ve heard it and said it since they were small.',
+      explanation: 'Many have heard it and said it since they were small.',
     },
     {
       id: 'lds-q10',
@@ -567,7 +569,7 @@ export const sharingWithSaints: Topic = {
     },
     {
       id: 'lds-q31',
-      question: 'How did Paul feel about people who were “zealous for God” but trusted in their own righteousness?',
+      question: 'How did Paul feel about his own people, Israel, who were “zealous for God” but had not believed in Christ?',
       options: [
         'He thought that they were safe already',
         'He longed for them to be saved',
@@ -700,7 +702,7 @@ export const sharingWithSaints: Topic = {
   ],
   furtherReading: [
     'Becoming Like God; First Vision Accounts; Translation and Historicity of the Book of Abraham, Gospel Topics Essays, on churchofjesuschrist.org',
-    'Bible Translations, General Handbook 38.8.41, and the church’s news release of December 2025, on churchofjesuschrist.org',
+    'Bible Translations, General Handbook 38.8.41.1, and the church’s news release of December 2025, on churchofjesuschrist.org',
     'Craig L. Blomberg and Stephen E. Robinson, How Wide the Divide? A Mormon and an Evangelical in Conversation (InterVarsity Press, 1997)',
     'The Gospel of John; Romans 3–5; Hebrews 9–10; Isaiah 43–46',
   ],

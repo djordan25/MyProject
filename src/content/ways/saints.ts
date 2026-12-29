@@ -27,7 +27,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'If a man dies for what he believes, does that make it true?',
   },
   'ldu-4': {
-    short: 'Some of it is done badly, and I’m sorry for that. But your church says that mine was lost until 1830. You say it because you believe it, and I only ask to be able to answer.',
+    short: 'Some of it is done badly, and I’m sorry for that. But your church says that the true church was lost until 1830. You believe it, so you say it, and I only ask to be able to answer.',
     ask: 'If you thought that a friend had the wrong idea about God, would you tell them?',
   },
   'ldu-4.0': {
@@ -35,7 +35,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'What would I have to leave behind if I joined you?',
   },
   'ldu-5': {
-    short: 'I’m glad of all that we share. But this is about who God is. If he has always been God, then he was never a man like us. Those can’t both be so.',
+    short: 'I’m glad of all that we share. But this is about who God is. I believe that he has always been God. Joseph Smith said he would tell “how God came to be God.” Those can’t both be so.',
     ask: 'Which would you say matters more: what we do together, or who we think God is?',
   },
   'ldu-5.0': {
@@ -56,7 +56,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'If you had seen God the Father, would you leave him out the first time you wrote it down?',
   },
   'ldf-1.0': {
-    short: 'It’s possible, and I can’t rule it out. But I don’t think that anyone would find two beings on that page without having read the later account first.',
+    short: 'It’s possible, and I can’t rule it out. But I don’t think that most people would find two beings on that page without having read the later account first.',
     ask: 'If the 1832 account were the only one we had, what would you think he saw?',
   },
   'ldf-2': {
@@ -88,7 +88,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'Would you read Acts 7:55 aloud, and tell me exactly what Stephen saw?',
   },
   'ldf-5.0': {
-    short: 'The right hand is the place of honor. The Bible also says that God covers us with his feathers, and neither of us thinks that he’s a bird.',
+    short: 'The right hand is the place of honor and power. The Bible also says that God covers us with his feathers, and neither of us thinks that he’s a bird.',
     ask: 'John says that no one has ever seen God. How do you understand that?',
   },
   'ldf-6': {
@@ -117,11 +117,11 @@ export const saints: Record<string, OtherWays> = {
     ask: 'That ending is in the King James Bible. How do you think it came to be in 3 Nephi?',
   },
   'ldb-3': {
-    short: 'You’re right, and it’s a serious point. I think they believed it. But none of them could read the plates, so they can’t tell us whether the English book is a true translation.',
+    short: 'You’re right, and it’s a serious point. None of them could read the plates, but three said that God’s voice told them the translation was true. So we’d have to ask whose voice it was.',
     ask: 'Suppose an angel did come. What did Paul say to ask next?',
   },
   'ldb-3.0': {
-    short: 'That’s a good challenge. But Jesus rose in public, many people saw him, and it fit what the Scriptures had said. The message that came with the plates led to another view of God.',
+    short: 'That’s a good challenge. But Jesus died in public, many people saw him alive again, and it fit what the Scriptures had said. The plates led to another view of God.',
     ask: 'Which of the two can we test by what God had already said?',
   },
   'ldb-4': {
@@ -138,7 +138,7 @@ export const saints: Record<string, OtherWays> = {
   },
   'ldb-5.0': {
     short: 'I can’t dig up the resurrection either. But I can visit Jerusalem and read about Pilate on a stone. My faith has real places and people under it.',
-    ask: 'Is there anything outside the book itself that tells us the Nephites were there?',
+    ask: 'Has anything been found in the Americas that tells us the Nephites were there?',
   },
   'ldb-6': {
     short: 'I’m glad for every page that tells people to trust Christ. But the same prophet went on to teach that God was once a man. So I want to weigh the whole of it.',
@@ -150,11 +150,11 @@ export const saints: Record<string, OtherWays> = {
   },
   // The Book of Abraham and Later Scripture
   'lda-1': {
-    short: 'Some of it is lost. But the third picture was printed with its Egyptian writing. He said that it named Pharaoh, and it names the goddess Isis. No missing scroll can change that.',
+    short: 'Some of it is lost. But the third picture was printed with its Egyptian writing. He said that it named Pharaoh, and it names the goddess Isis. A missing scroll doesn’t explain that.',
     ask: 'What do you make of the third picture, whose writing we can still read?',
   },
   'lda-1.0': {
-    short: 'I grant that a picture and the text beside it may not match. But he said that Pharaoh’s name was in the characters above the figure’s head, and we can read those characters.',
+    short: 'I grant that a picture and the text beside it may not match. But he said that Pharaoh’s name was in the characters above one figure, and those who have read them find Isis.',
     ask: 'If the characters don’t say what he said they do, how would you explain it?',
   },
   'lda-2': {
@@ -191,7 +191,7 @@ export const saints: Record<string, OtherWays> = {
   },
   'lda-6': {
     short: 'Jeremiah’s new scroll had more words of the same kind. That’s fine with me. But “no other gift” and “no other gift until it is finished” say two different things.',
-    ask: 'If you had read only the first version in 1833, what would you have believed?',
+    ask: 'What do you think that the first version meant by “no other gift”?',
   },
   'lda-6.0': {
     short: 'I learn line upon line too. But a later line should build on the earlier one and not undo it. With people a change of mind is fine. This is meant to be God speaking.',
@@ -199,8 +199,8 @@ export const saints: Record<string, OtherWays> = {
   },
   // Was God Once a Man?
   'ldg-1': {
-    short: 'We are made in his image, and I love that. But Genesis goes on to speak of ruling and caring for the earth, not of our shape. And Jesus said, “God is Spirit.”',
-    ask: 'Both men and women are in God’s image. What does that tell us about what the image is?',
+    short: 'We are made in his image, and I love that. But Genesis goes on to speak of ruling the earth for God, not of our shape. And Jesus said, “God is Spirit.”',
+    ask: 'How do you understand what Jesus said to the woman at the well?',
   },
   'ldg-1.0': {
     short: 'Look at why Jesus said it. She had asked which place was right for worship. He told her that the place no longer mattered, because of what God is.',
@@ -215,7 +215,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'Why do you think they wanted to stone him for saying it?',
   },
   'ldg-3': {
-    short: 'Read the next verse: “But like mortals you will die.” God is judging people who misused their power. He isn’t promising that anyone will become a God.',
+    short: 'Read the next verse: “But like mortals you will die.” God is judging rulers or powers that misused what they had. He isn’t promising that anyone will become a God.',
     ask: 'What does God say will happen to those he calls gods in that psalm?',
   },
   'ldg-3.0': {
@@ -256,8 +256,8 @@ export const saints: Record<string, OtherWays> = {
     ask: 'If you had no time left to do anything, which of the two would you want to hear?',
   },
   'ldw-2': {
-    short: 'I’m glad to hear you say that. Then we’re very close. What I’d ask is whether anything else is needed, because if it is, grace doesn’t quite decide it.',
-    ask: 'Will someone who trusts Christ but never enters a temple live with the Father forever?',
+    short: 'I’m glad to hear you say that. Then we’re very close. I know you believe that baptism and the temple can be done for people after they die. But then it still has to be done.',
+    ask: 'If grace is what saves us, why isn’t trusting Christ enough?',
   },
   'ldw-2.0': {
     short: 'I’d want everyone who trusts Jesus to be baptized. But he told Nicodemus that everyone who believes in him has eternal life. He didn’t mention a temple.',
@@ -273,7 +273,7 @@ export const saints: Record<string, OtherWays> = {
   },
   'ldw-4': {
     short: 'It’s a hard verse. But Paul says “those,” not “we,” and he never tells the church to do it. And I trust God to do right by everyone I’ve lost.',
-    ask: 'Why do you think Paul says “those” there, when he says “we” in the rest of the chapter?',
+    ask: 'Why do you think Paul says “those” there, when he says “we” in the very next verse?',
   },
   'ldw-4.0': {
     short: 'Those verses are hard, and scholars differ over them. But neither one mentions a baptism done on earth for someone who has died.',
@@ -288,11 +288,11 @@ export const saints: Record<string, OtherWays> = {
     ask: 'How do you understand the answer that he gave them?',
   },
   'ldw-6': {
-    short: 'Read on to the end. The disciples ask who can be saved, and Jesus says, “With man this is impossible.” He was showing a man who thought he was good enough that he wasn’t.',
+    short: 'Read on to the end. He had kept the commandments, and he still asked what he lacked. Then Jesus says, “With man this is impossible, but with God all things are possible.”',
     ask: 'The people in Matthew 7 had a long list of good works. What do you think was missing?',
   },
   'ldw-6.0': {
-    short: 'I want to obey too. But when people asked Jesus what works God wants, he said, “to believe in the One He has sent.” That comes first.',
+    short: 'I want to do what he says too. But when people asked Jesus what works God wants, he said, “to believe in the One He has sent.” That comes first.',
     ask: 'What did Jesus say is the work of God, in John 6?',
   },
   // Sharing the Gospel with Latter-day Saints
@@ -301,7 +301,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'When you say that you know, does it include knowing that you’re forgiven?',
   },
   'lds-1.0': {
-    short: 'I admire how seriously you take it. But Paul says that there is now no condemnation for those who are in Christ. He says now, not after we’ve made enough progress.',
+    short: 'I’m glad, and I admire how seriously you take it. But Paul says that there is now no condemnation for those who are in Christ. He says now, not just for this week.',
     ask: 'What would change for you if it were already settled?',
   },
   'lds-2': {
@@ -313,7 +313,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'Shall we begin with your Alma 11 and my Isaiah 43?',
   },
   'lds-3': {
-    short: 'I’m not asking you to leave anything today. Thank you for trusting me. Whatever you decide, I’ll be your friend, and I won’t tell anyone.',
+    short: 'I’m not asking you to leave anything today. Thank you for trusting me. Whatever you decide, I’ll be your friend, and I’ll keep this between us, unless you’re in danger.',
     ask: 'Can I ask what the doubts are about?',
   },
   'lds-3.0': {
@@ -330,14 +330,14 @@ export const saints: Record<string, OtherWays> = {
   },
   'lds-5': {
     short: 'I’m not trying to win you for my team. We both think that there’s a true answer about who God is, and that it matters. If I’m wrong, I’d want you to show me.',
-    ask: 'Why do your missionaries leave home for two years to tell people what they believe?',
+    ask: 'Why do your missionaries leave home to tell people what they believe?',
   },
   'lds-5.0': {
-    short: 'If you’d like me to drop it, I will, and we’ll still be friends. I brought it up because you take God seriously, and I can talk about this with you.',
-    ask: 'If God asked you why he should receive you, what would you say?',
+    short: 'If you’d like me to drop it, I will, and we’ll still be friends. I only brought it up because you take God seriously, and I can talk about this with you.',
+    ask: 'Shall we leave it there, unless you want to pick it up again?',
   },
   'lds-6': {
-    short: 'I agree, and that’s why I’m asking you. I’ve tried to read what your church publishes itself. If I have something wrong, please tell me.',
+    short: 'I agree, and that’s why I’m asking you. I’ve used lessons that Christians wrote, and they try to go by what your church publishes. If I have something wrong, please tell me.',
     ask: 'Have you read your church’s own essay on the book of Abraham?',
   },
   'lds-6.0': {

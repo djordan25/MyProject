@@ -720,14 +720,14 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'Some of those papyri still exist, but nobody has ever learned to read the language on them.', why: 'Egyptian has been read since the 1820s, and these have been translated and published.' },
       ],
       [
-        { text: 'Egyptologists cannot agree about anything that is written on the papyri that we have.', why: 'They debate details of the pictures. But they agree that the text doesn’t match the book of Abraham.' },
-        { text: 'Only people who have left the church say that the papyri don’t match what he said.', why: 'The church’s own essay says it, and it names Latter-day Saint Egyptologists too.' },
-        { text: 'Egyptologists agree that the papyri tell the story of Abraham, but in other words.', why: 'None of the characters mentions Abraham or anything that happens in the book.' },
+        { text: 'In the third picture he said that certain characters name Pharaoh, and Egyptologists have found that he was right.', why: 'Those who have published a reading of them found the name of the goddess Isis.' },
+        { text: 'In the third picture he never said what the characters mean, so there is nothing for anyone to compare.', why: 'He said that Pharaoh’s name “is given in the characters above his head.”' },
+        { text: 'In the third picture the writing was never printed, so nobody today can know what was in it.', why: 'It was printed in 1842, with his explanation beside it.' },
       ],
       [
         { text: 'So everything in the book of Abraham was copied by him from another book that he owned.', why: 'The argument doesn’t show where the book came from. It shows only that the papyri don’t say it.' },
         { text: 'So he knew the whole time that the papyri said something else, and he hid it from the Saints.', why: 'The papyri can’t show what he knew. A sincere person can be mistaken.' },
-        { text: 'So there is no way of telling whether he could translate, because nothing of his can be checked.', why: 'This is the one place where something can be checked.' },
+        { text: 'So there is no way of telling whether he could translate, because nothing of his can be checked.', why: 'This is the place where something can best be checked.' },
       ],
       [
         { text: 'That proves that the gold plates never existed and that every one of the witnesses was lying.', why: 'The argument can’t reach that far. It gives a reason for caution, and not a proof.' },
@@ -756,9 +756,9 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'In 1844 Joseph Smith taught that the Book of Mormon had been wrong, and he took it back.', why: 'He never said that. This is why the two are left standing side by side.' },
       ],
       [
-        { text: 'Both can be true, because God may have changed a great deal and still be called unchangeable.', why: 'Then the word would mean nothing. Becoming God is the greatest change that there could be.' },
-        { text: 'Both can be true, because each book is true for the people to whom it was first given.', why: 'The question is what God is, and that doesn’t depend on who is reading.' },
-        { text: 'Neither can be true, because nobody is able to say anything about God that is certain.', why: 'That would undo the first two steps, where God himself has spoken.' },
+        { text: 'If he came to be God, then he can still be called unchangeable, because he has not changed since then.', why: 'The words are “from all eternity.” And becoming God is the greatest change that there could be.' },
+        { text: 'If he came to be God, then it makes no difference to us, because he is our God today in any case.', why: 'God himself treats it as important: “Before Me no god was formed.”' },
+        { text: 'If he came to be God, then each one of us must have been God from the beginning as well.', why: 'That doesn’t follow, and nobody teaches it. The sermon says that people must learn to be gods.' },
       ],
       [
         { text: 'So every Latter-day Saint believes the sermon and doesn’t care what the Bible has to say.', why: 'Many have never thought about it, and some would say no. That is why you ask.' },

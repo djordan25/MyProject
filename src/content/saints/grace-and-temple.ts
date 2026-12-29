@@ -10,32 +10,32 @@ export const graceAndTemple: Topic = {
       heading: 'Two meanings of “saved”',
       keyLine: 'For Latter-day Saints nearly everyone is saved in some degree, but living with the Father forever is something more.',
       body: [
-        'If you ask, “Are you saved?” your friend may not know what you mean. In their teaching, because Jesus died and rose, everyone who has lived will be raised with an immortal body. That is a free gift. Then there are three kingdoms of glory, called celestial, terrestrial and telestial. Even the lowest is said to be glorious. Only a few people, the “sons of perdition,” receive no glory at all.',
-        'But only those in the highest, the celestial kingdom, live in the presence of God the Father. Of those in the lowest, their scripture says, “where God and Christ dwell they cannot come” (Doctrine and Covenants 76:112). And within the celestial kingdom the highest place is for couples sealed in eternal marriage. This is exaltation, or eternal life.',
+        'If you ask, “Are you saved?” your friend may not know what you mean. Many will say, “Yes, through Christ, if I stay faithful.” In their teaching, because Jesus died and rose, everyone who has lived will be raised with an immortal body. That is a free gift. Then there are three kingdoms of glory, called celestial, terrestrial and telestial. Even the lowest is said to be glorious. Only a few people, the “sons of perdition,” receive no glory at all.',
+        'But only those in the highest, the celestial kingdom, live in the presence of God the Father. Of those in the lowest, their scripture says, “where God and Christ dwell they cannot come” (Doctrine and Covenants 76:112). And within the celestial kingdom the highest place is for couples sealed in eternal marriage. This is exaltation, or eternal life. They believe that people who never had the chance to hear, or to marry, will be given it after this life.',
         'So the question that matters to a Latter-day Saint is seldom, “Will I go to hell?” It’s more often, “Will I make it back to Heavenly Father, with my family?” That’s a tender question, and a heavy one. It deserves a real answer.',
-        'The Bible doesn’t divide the hope in this way. Jesus told his friends, “I will come back and welcome you into My presence, so that you also may be where I am” (John 14:3). That’s for everyone who trusts him. There’s no outer court for those who fell short, because all of us did.',
+        'Your friend may point to the “many rooms” in John 14:2, or to the sun, moon and stars in 1 Corinthians 15:40-42. But Paul is comparing the body that we have now with the body that we’ll be raised with. He isn’t sorting people into three heavens. And in the very next verse of John, Jesus tells his friends, “I will come back and welcome you into My presence, so that you also may be where I am” (John 14:3). That’s for everyone who trusts him. There’s no outer court for those who fell short, because all of us did.',
       ],
-      references: ['John 14:3', 'John 5:24'],
+      references: ['John 14:2-3', '1 Corinthians 15:40-44', 'John 5:24'],
     },
     {
       heading: '“After all we can do”',
-      keyLine: 'Latter-day Saints believe in grace, but their books often speak of it as coming after our own best efforts.',
+      keyLine: 'Latter-day Saints believe in grace, but some of their books speak of it as coming after our own best efforts.',
       body: [
-        'Don’t tell your friend, “You don’t believe in grace.” They do. The Book of Mormon says that no one can live in God’s presence except “through the merits, and mercy, and grace of the Holy Messiah” (2 Nephi 2:8). They sing about it and thank God for it.',
-        'But listen to how it is put. The best-known verse is 2 Nephi 25:23: “it is by grace that we are saved, after all we can do.” Moroni 10:32 says that if you “deny yourselves of all ungodliness, and love God with all your might, mind and strength, then is his grace sufficient for you.” The Bible Dictionary that their church publishes says that grace lets people reach eternal life “after they have expended their own best efforts.” It says that grace “cannot suffice without total effort on the part of the recipient.”',
-        'Some of their leaders have worked hard to soften this. In April 2015 Dieter F. Uchtdorf, then in the First Presidency, said, “We cannot earn our way into heaven,” and “Salvation cannot be bought with the currency of obedience; it is purchased by the blood of the Son of God.” He said that “after” in that verse does not mean “because.” Be glad of this. Your friend may believe just what he said.',
+        'Don’t tell your friend, “You don’t believe in grace.” They do. The Book of Mormon says that no one can live in God’s presence except “through the merits, and mercy, and grace of the Holy Messiah” (2 Nephi 2:8). It speaks of “relying wholly upon the merits of him who is mighty to save” (2 Nephi 31:19). They sing about grace and thank God for it.',
+        'But listen to how it is put. The best-known verse is 2 Nephi 25:23: “it is by grace that we are saved, after all we can do.” Moroni 10:32 says that if you “deny yourselves of all ungodliness, and love God with all your might, mind and strength, then is his grace sufficient for you.” The Bible Dictionary in their Bibles is a study help and not an official statement. It says that grace gives people “strength and assistance to do good works,” and that it lets them reach eternal life “after they have expended their own best efforts.” It adds that grace “cannot suffice without total effort on the part of the recipient.”',
+        'Some of their leaders say that this verse has been misread. In April 2015 Dieter F. Uchtdorf, then in the First Presidency, said, “We cannot earn our way into heaven,” and that “after” in that verse does not mean “because.” He asked, “Does God wait until we’ve expended every effort before He will intervene in our lives with His saving grace?” Be glad of this. Your friend may believe just what he said.',
         'So ask, “When you’ve done all that you can do, how will you know that it’s enough?” Paul says, “it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast” (Ephesians 2:8-9). He puts grace first. The good works come after it, as its fruit (Ephesians 2:10).',
       ],
       references: ['Ephesians 2:8-10', 'Romans 11:6'],
     },
     {
       heading: 'What is asked of them',
-      keyLine: 'To live with the Father forever, a member needs ordinances, temple promises and a life found worthy in an interview.',
+      keyLine: 'Their church teaches that to live with the Father forever a person needs its ordinances, the promises made in a temple and a faithful life.',
       body: [
         'Faith and repentance come first. Then a person must be baptized by someone who holds their priesthood, and receive the Holy Ghost by the laying on of hands. Men are ordained to the priesthood. In the temple comes the endowment, with its promises, and then marriage for eternity. After that they must stay faithful to the end.',
-        'To enter a temple, a member needs a card called a recommend. Local leaders hold two private interviews, one after the other, and the church publishes the questions. Do you have faith in God, in Jesus Christ and in the Holy Ghost? Do you sustain the president of the church as the prophet? Do you live by the law of chastity? Do you strive to be honest in all that you do? “Are you a full-tithe payer?” Do you obey the Word of Wisdom? The last one is, “Do you consider yourself worthy to enter the Lord’s house and participate in temple ordinances?”',
-        'Many of the things asked are good, and don’t sneer at them. A person who tells the truth and keeps their marriage vows is doing well. But feel the weight of that last question. Imagine answering it each time your card runs out, in a room with someone who knows you, with your place beside your family depending on it.',
-        'Some answer it calmly. Some lie awake. A great many good people carry a quiet fear that they aren’t doing enough. If your friend is one of them, they don’t need an argument. They need rest. “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
+        'To enter a temple, a member needs a pass called a recommend. For most of what is done there, local leaders hold two private interviews, and the church publishes the questions. Do you have faith in God, in Jesus Christ and in the Holy Ghost? Do you sustain the president of the church as the prophet? Do you live by the law of chastity? Do you strive to be honest in all that you do? “Are you a full-tithe payer?” Do you obey the Word of Wisdom? The last one is, “Do you consider yourself worthy to enter the Lord’s house and participate in temple ordinances?”',
+        'Many of the things asked are good, and don’t sneer at them. A person who tells the truth and keeps their marriage vows is doing well. But feel the weight of that last question. Imagine answering it every two years, in a room with someone who knows you, perhaps with a daughter’s temple wedding a month away.',
+        'One of their leaders has said, “Worthiness is not flawlessness. Worthiness is being honest and trying.” So some answer it calmly. But some lie awake, with a quiet fear that they aren’t doing enough. If your friend is one of them, they don’t need an argument. They need rest. “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
       ],
       references: ['Matthew 11:28-30'],
     },
@@ -45,6 +45,7 @@ export const graceAndTemple: Topic = {
       body: [
         'Jesus told a story about two men in the temple. One had kept all the rules. He fasted twice a week and paid his tithes. The other stood at a distance, wouldn’t even look up, and said, “God, have mercy on me, a sinner!” Jesus said, “this man, rather than the Pharisee, went home justified” (Luke 18:14). He was put right with God that same day. He hadn’t yet done one thing to deserve it.',
         'Paul explains why. “Now the wages of the worker are not credited as a gift, but as an obligation. However, to the one who does not work, but believes in Him who justifies the wicked, his faith is credited as righteousness” (Romans 4:4-5). God justifies the wicked. He doesn’t wait for them to become worthy.',
+        'Your friend’s Bible may have a note here. Joseph Smith changed this verse to say that God “justifieth not the ungodly.” If that comes up, read on together. Two verses later Paul says whom he means, people “whose lawless acts are forgiven” (Romans 4:7).',
         'He can do this and still be just, because Jesus carried our guilt. When he had offered himself he sat down, because the work was done (Hebrews 10:12). “By a single offering He has made perfect for all time those who are being sanctified” (Hebrews 10:14).',
         'Does it matter then how we live? It matters very much. “We are God’s workmanship, created in Christ Jesus to do good works” (Ephesians 2:10). A forgiven person wants to obey. But they do it as a child who is already home, and not in order to be let in.',
       ],
@@ -59,23 +60,24 @@ export const graceAndTemple: Topic = {
     },
     {
       heading: 'The temple, then and now',
-      keyLine: 'The temple in Jerusalem was about sacrifice, and when Jesus died its curtain was torn, because the way to God was open.',
+      keyLine: 'The temple in Jerusalem was above all about sacrifice, and when Jesus died its curtain was torn, because the way to God was open.',
       body: [
         'Latter-day Saint temples are beautiful, and your friend may love no place on earth more. Honor that. What is done there is sacred to them, and there are parts of it that they don’t speak about outside. Don’t press them, and don’t repeat what you’ve found on the internet.',
         'You can talk about the Bible’s temple, though. In Jerusalem animals were offered for sins, day after day. There was an inner room, called the Most Holy Place, where only the high priest could go, once a year, with blood (Hebrews 9:7). A great curtain hung in front of it. It said, “You can’t come in.”',
-        'We don’t read of anyone being married there, or baptized for the dead, or taken through ceremonies on the way to exaltation. The temple pointed to one thing, the sacrifice that takes away sin. When Jesus died, “the veil of the temple was torn in two from top to bottom” (Matthew 27:51). God tore it. The way in was open.',
+        'We don’t read of anyone being married there, or baptized for the dead. Your friend may mention that priests were washed, anointed and clothed (Exodus 29:4-9). But that was for men who offered sacrifices, and Hebrews says that Jesus is our priest now (Hebrews 10:21).',
+        'Above all, the temple pointed to the sacrifice that takes away sin. When Jesus died, “the veil of the temple was torn in two from top to bottom” (Matthew 27:51). God tore it. The way in was open.',
         'So Hebrews says, “we have confidence to enter the Most Holy Place by the blood of Jesus” (Hebrews 10:19). We don’t have to be found worthy at the door, because Jesus is the door. And where is God’s temple now? Paul tells ordinary believers, “you yourselves are God’s temple, and that God’s Spirit dwells in you” (1 Corinthians 3:16).',
       ],
-      references: ['Matthew 27:51', 'Hebrews 9:7-14', 'Hebrews 10:19-22', '1 Corinthians 3:16'],
+      references: ['Matthew 27:51', 'Exodus 29:4-9', 'Hebrews 9:7-14', 'Hebrews 10:19-22', '1 Corinthians 3:16'],
     },
     {
       heading: 'Baptism for the dead, and families forever',
       keyLine: 'Behind both teachings is love for people they have lost, so answer the love first and the texts second.',
       body: [
         'Latter-day Saints are baptized in the temple on behalf of ancestors and others who died without it. They believe that these people are taught in the world of spirits and may accept or refuse. It comes from caring about people who never had the chance to hear. That’s a good thing to care about.',
-        'The verse they use is 1 Corinthians 15:29: “what will those do who are baptized for the dead?” It’s a puzzling verse, and scholars have explained it in many ways. But notice that Paul says “those” and not “we.” He is arguing that the dead will be raised, and he points to something that some people were doing. He never tells anyone to do it, and neither does any other book of the Bible. The Book of Mormon doesn’t mention it either.',
-        'The other teaching is that a marriage sealed in a temple lasts forever. The hope is lovely. But Jesus was asked about marriage after death, and he said, “In the resurrection, people will neither marry nor be given in marriage. Instead, they will be like the angels in heaven” (Matthew 22:30). Latter-day Saints answer that this means that no new marriages are made there. But he had been asked whose wife a woman would be, and he didn’t say that one of the marriages might go on.',
-        'So have we less to offer? No. We won’t lose the people we love who belong to Christ. Paul says that we’ll be “caught up together with them,” and “we will always be with the Lord” (1 Thessalonians 4:17). We’ll know and love each other better than we ever did here. Marriage is a picture of something greater, and when we have the real thing no one will feel that they’ve lost anything.',
+        'The verse they use is 1 Corinthians 15:29: “what will those do who are baptized for the dead?” It’s a puzzling verse. Many scholars think that some people in Corinth really were doing this, and others explain it in other ways. But notice that Paul says “those” here, and “we” in the very next verse. He is arguing that the dead will be raised, and he points to something that some people were doing. He never tells anyone to do it, and neither does any other book of the Bible. The Book of Mormon doesn’t mention it either.',
+        'The other teaching is that a marriage sealed in a temple lasts forever. The hope is lovely. But Jesus was asked about marriage after death, and he said, “In the resurrection, people will neither marry nor be given in marriage. Instead, they will be like the angels in heaven” (Matthew 22:30). Latter-day Saints answer that no new marriages are made there, or that he meant only the men who had asked him. Their own New Testament manual grants that eternal marriage is “not explicitly taught in the Bible.” And he had been asked whose wife a woman would be, and he didn’t say that one of the marriages might go on.',
+        'So have we less to offer? No. We won’t lose the people we love who belong to Christ. Paul says that we’ll be “caught up together with them,” and “we will always be with the Lord” (1 Thessalonians 4:17). I believe that we’ll know and love each other better than we ever did here. Marriage is a picture of something greater, and when we have the real thing I don’t think that anyone will feel that they’ve lost something.',
       ],
       references: ['1 Corinthians 15:29', 'Matthew 22:30', '1 Thessalonians 4:13-17'],
     },
@@ -83,7 +85,7 @@ export const graceAndTemple: Topic = {
       heading: 'Good news for tired people',
       keyLine: 'You can offer your friend what no list of duties can give: peace with God today, resting on what Jesus has finished.',
       body: [
-        'Some Latter-day Saints are happy and secure, and they’ll tell you so. Believe them. But others are worn out, often the most faithful ones, and they may tell a friend what they wouldn’t tell their bishop. If that happens, you’ve been trusted with something. Be gentle.',
+        'Some Latter-day Saints are happy and secure, and they’ll tell you so. Believe them. But some are worn out, as people are in many churches, and they may tell a friend what they wouldn’t tell their bishop. If that happens, you’ve been trusted with something. Be gentle.',
         'Don’t say, “You’re trying to earn your salvation.” They’ll say no, and they’ll feel judged. Try, “Do you ever feel that you’ve done enough?” or “What do you think God feels when he looks at you?” Then tell them how you’d answer.',
         'A good passage to read together is Romans 4, where Abraham is counted righteous because he believed God. Another is Luke 15, where a son comes home with a speech ready about working for his father as a hired man. His father runs to meet him, and he never gets to that part of it.',
         'John says that he wrote “so that you may know that you have eternal life” (1 John 5:13). That word, know, may be the best gift that you have to give.',
@@ -106,7 +108,7 @@ export const graceAndTemple: Topic = {
           followUps: [
             {
               reply: 'I would want to hear about mercy. But I’d still wish that I had done more.',
-              answer: 'So would I. I think that everyone would. That’s why I love the thief on the cross. He had no time to be baptized, pay a tithe or make anything right. He only asked Jesus to remember him. And Jesus said, “today you will be with Me in Paradise” (Luke 23:43). He didn’t say, “after all you can do.” If that was enough for him, it’s enough for you and me, and then whatever years we have left are for saying thank you.',
+              answer: 'So would I. I think that everyone would. That’s why I love the thief on the cross. He had no time to be baptized, pay a tithe or make anything right. He only asked Jesus to remember him. And Jesus said, “today you will be with Me in Paradise” (Luke 23:43). I know that Joseph Smith took that to mean the world of spirits. But Jesus says “with Me,” and he says “today.” He didn’t say, “after all you can do.” If that was enough for him, it’s enough for you and me, and then whatever years we have left are for saying thank you.',
             },
           ],
         },
@@ -116,17 +118,17 @@ export const graceAndTemple: Topic = {
       id: 'ldw-2',
       objection: 'We believe in grace as much as you do. “After all we can do” only means that even after everything we do, it is still grace that saves us.',
       response:
-        'I’m glad to hear you say that, and I’ve read President Uchtdorf’s talk, which says much the same. If that’s what you believe, then we’re very close on this. So let me ask what follows from it. Suppose that someone trusts Christ with their whole heart, but is never baptized by your priesthood and never enters a temple. Will they live with the Father forever? If grace alone saves us, I’d think the answer is yes. If the answer is no, then there’s something else that has to be done, and it isn’t quite grace that decides it. How would you answer?',
-      keyPoints: ['Be glad when your friend speaks of grace.', 'Ask what is needed to live with the Father forever.', 'If ordinances are required, grace is not the whole answer.'],
+        'I’m glad to hear you say that. President Uchtdorf has said much the same, and if that’s what you believe, then we’re very close on this. So let me ask what follows from it. Suppose that someone trusts Christ with their whole heart, but is never baptized by your priesthood and never enters a temple. Will they live with the Father forever? I know you believe that it can be done for them after they die. But then it still has to be done. If grace is what saves us, why isn’t trusting Christ enough? How would you answer?',
+      keyPoints: ['Be glad when your friend speaks of grace.', 'Ask what is needed to live with the Father forever.', 'Ask why a temple is needed, when the New Testament never says so.'],
       references: ['Ephesians 2:8-9', 'Romans 11:6'],
       followUps: [
         {
           reply: 'Grace makes it possible. The ordinances are how we receive it. Jesus himself said that we must be born of water and of the Spirit.',
-          answer: 'He did say that to Nicodemus, and Christians differ over whether the water there means baptism. I’ve been baptized, and I’d want everyone who trusts him to be. But then look at what he tells Nicodemus a moment later: “everyone who believes in Him shall not perish but have eternal life” (John 3:16). He doesn’t mention an endowment or being sealed in marriage. So I’d ask you where the Bible says that a person needs those in order to live with the Father. I’ve looked, and I can’t find it.',
+          answer: 'He did say that to Nicodemus, and Christians differ over whether the water there means baptism. Many believe that God gives his grace in it, and I’d want everyone who trusts Jesus to be baptized. But look at what he tells Nicodemus a moment later: “everyone who believes in Him may have eternal life” (John 3:15). He doesn’t mention an endowment or being sealed in marriage. So I’d ask you where the Bible says that a person needs those in order to live with the Father. I’ve looked, and I can’t find it.',
           followUps: [
             {
               reply: 'Those are among the plain and precious things that were restored. The Bible doesn’t have everything.',
-              answer: 'I understand. But then the gospel that Paul preached was missing something that people needed in order to reach the Father. He told the elders at Ephesus that he hadn’t held back anything that would help them (Acts 20:20, 27). And to the Galatians he said that anyone who brought another gospel, even an angel, was not to be believed (Galatians 1:8). So I can’t think that he left out the most important part. I’d rather trust the message that he said was enough. Would you read Galatians with me? It only takes about twenty minutes.',
+              answer: 'I understand. You believe that Paul taught it and that it was lost later. But we still have whole letters, Romans and Galatians, in which he explains how a person is put right with God, and he never hints that anything like that is needed. He told the Galatians that anyone who brought another gospel, even an angel, was not to be believed (Galatians 1:8). So I’d rather trust the message that he wrote down. Would you read Galatians with me? It only takes about twenty minutes.',
             },
           ],
         },
@@ -156,13 +158,13 @@ export const graceAndTemple: Topic = {
       id: 'ldw-4',
       objection: 'Paul himself speaks of baptism for the dead. What does your church do about that verse? A just God would give everyone a chance.',
       response:
-        'It’s a hard verse, and I’d be careful of anyone who says that they’re sure about it. Here’s what I notice. Paul is proving that the dead will be raised. All through the chapter he says “we” and “you,” but here he says, “what will those do who are baptized for the dead?” (1 Corinthians 15:29). He points to what some people were doing, and he doesn’t say whether it was right. He never tells the church to do it. And I agree with you about the justice of God. “Will not the Judge of all the earth do what is right?” (Genesis 18:25). I can trust him with everyone I’ve lost. I don’t have to finish it for them.',
+        'It’s a hard verse, and I’d be careful of anyone who says that they’re sure about it. Here’s what I notice. Paul is proving that the dead will be raised. He says, “what will those do who are baptized for the dead?” (1 Corinthians 15:29). In the very next verse he says “we.” So he points to what some people were doing, and he doesn’t say whether it was right. He never tells the church to do it. And I agree with you about the justice of God. “Will not the Judge of all the earth do what is right?” (Genesis 18:25). I can trust him with everyone I’ve lost. I don’t have to finish it for them.',
       keyPoints: ['Admit that the verse is difficult.', 'Paul says “those,” and he never commands it.', 'God is just, and we can leave the dead with him.'],
       references: ['1 Corinthians 15:29', 'Genesis 18:25', 'Hebrews 9:27'],
       followUps: [
         {
           reply: 'Peter says that the gospel was preached to the dead, and that Jesus went to the spirits in prison. Why preach to them if nothing can be done for them?',
-          answer: 'Those verses are hard too (1 Peter 3:18-20, 4:6). Many readers think that Peter means people who heard the gospel while they were alive and have since died. Others think that Jesus went to announce his victory. But look at what neither verse says. Neither one mentions a baptism done on earth for someone else. And in Jesus’ own story the rich man learns that “a great chasm has been fixed” that no one can cross (Luke 16:26). I don’t want to build something as big as the work of your temples on a verse that no one is certain of. Do you know where else the Bible teaches it?',
+          answer: 'Those verses are hard too (1 Peter 3:18-20, 4:6). Some early Christians, such as Clement of Alexandria, did think that Jesus offered the gospel to the dead. Many readers think that Peter means people who heard the gospel while they were alive and have since died. Others think that Jesus went to announce his victory. But look at what neither verse says. Neither one mentions a baptism done on earth for someone else. And in Jesus’ own story the rich man learns that “a great chasm has been fixed” that no one can cross (Luke 16:26). I know many of you believe that Jesus has bridged it since, but I don’t find that written there. I don’t want to build something as big as the work of your temples on a verse that no one is certain of. Do you know where else the Bible teaches it?',
           followUps: [
             {
               reply: 'It was restored through Joseph Smith. Without it, billions of people would be lost just because they were born in the wrong place.',
@@ -182,11 +184,11 @@ export const graceAndTemple: Topic = {
       followUps: [
         {
           reply: 'Jesus only meant that no weddings are performed there. Those sealed by the priesthood here are already married.',
-          answer: 'I’ve read that explanation. But look at the question he’d been asked. A woman had been married to seven brothers, one after another. “In the resurrection, then, whose wife will she be of the seven?” (Matthew 22:28). If a marriage could last, that was the time to say so. He might have said, “She’ll belong to the one to whom she was sealed.” Instead he says that they’ve misunderstood, and that people will be “like the angels in heaven.” And Luke adds a reason: “they can no longer die” (Luke 20:36). How do you understand his answer to them?',
+          answer: 'I’ve read that explanation. But look at the question he’d been asked. A woman had been married to seven brothers, one after another. “In the resurrection, then, whose wife will she be of the seven?” (Matthew 22:28). If a marriage could last, that was the time to say so. I know some say that he meant only those men, who didn’t believe in the resurrection. But he doesn’t say anything about being sealed. He says that they’ve misunderstood, and that people will be “like the angels in heaven.” And Luke adds a reason: “they can no longer die” (Luke 20:36). How do you understand his answer to them?',
           followUps: [
             {
               reply: 'It would break my heart to think that my marriage would end.',
-              answer: 'I understand. I don’t think that heaven will feel like losing anything. The Bible’s last picture is of a wedding, of Jesus and his people, and every tear is wiped away (Revelation 21:2-4). The best day of your marriage is a taste of that. And nobody will be on the outside, not the widow, or the person who never married, or the one whose husband walked away. That’s one of the things I love about it. All that anyone needs is Jesus. Does that sound like less to you, or more?',
+              answer: 'I understand. I don’t think that heaven will feel like losing anything. The Bible’s last picture is of a wedding, of Jesus and his people, and every tear is wiped away (Revelation 21:2-4). The best day of your marriage is a taste of that. I know your church says that widows and single people will have their chance too. What I love is that nobody will need one. All that anyone needs is Jesus. Does that sound like less to you, or more?',
             },
           ],
         },
@@ -196,17 +198,17 @@ export const graceAndTemple: Topic = {
       id: 'ldw-6',
       objection: 'Jesus told the rich young man, “If you want to enter life, keep the commandments.” He didn’t say, “Just believe.” He said that not everyone who calls him Lord will enter.',
       response:
-        'He did say both of those things, and I take them to heart. But read on. The young man says that he’s kept all the commandments, and Jesus puts his finger on the one thing that the man can’t do. He goes away sad. Then the disciples ask, “Who then can be saved?” Jesus says, “With man this is impossible, but with God all things are possible” (Matthew 19:25-26). That’s the point of the story. He was showing a man who thought he was good enough that he wasn’t. And the people who say, “Lord, Lord,” in Matthew 7 come with a list of what they’ve done, and he says, “I never knew you.” What do you think was missing?',
-      keyPoints: ['Read to the end of the story: “With man this is impossible.”', 'Those in Matthew 7 pointed to their own works.', 'What counts is being known by Jesus.'],
+        'He did say both of those things, and I take them to heart. But read on. The young man says that he’s kept all the commandments, and still he asks, “What do I still lack?” (Matthew 19:20). Jesus names the one thing that he can’t bring himself to do, and he goes away sad. Then the disciples ask, “Who then can be saved?” Jesus says, “With man this is impossible, but with God all things are possible” (Matthew 19:25-26). That’s the point of the story. He had kept the rules, and it hadn’t given him peace. And the people who say, “Lord, Lord,” in Matthew 7 come with a list of what they’ve done, and he says, “I never knew you.” What do you think was missing?',
+      keyPoints: ['Read to the end of the story: “With man this is impossible.”', 'He had kept the rules, and he still lacked something.', 'What counts is being known by Jesus.'],
       references: ['Matthew 19:16-26', 'Matthew 7:21-23', 'John 6:28-29'],
       followUps: [
         {
           reply: 'They were missing obedience. He says that only those who do the will of the Father will enter.',
-          answer: 'Yes, and it matters to know what the Father’s will is. People asked Jesus nearly that: “What must we do to perform the works of God?” He answered, “The work of God is this: to believe in the One He has sent” (John 6:28-29). I want to obey in everything else too, and I fail at it every day. If entering depended on that, I’d be outside. So I hold on to what he said the Father wants first, which is that I trust his Son.',
+          answer: 'Yes, and he sends them away for their lawlessness. I don’t want to get around that. He wants us to do what he says. But what is the Father’s will? People asked Jesus nearly that: “What must we do to perform the works of God?” He answered, “The work of God is this: to believe in the One He has sent” (John 6:28-29). I want to obey in everything else too, and I fail at it every day. If entering depended on that, I’d be outside. So I hold on to what he said the Father wants first, which is that I trust his Son.',
           followUps: [
             {
               reply: 'I do trust his Son. I just believe that I also have to prove it by enduring to the end.',
-              answer: 'I want to keep going to the end too. But who does the holding? Jesus says of his sheep, “they will never perish. No one can snatch them out of My hand” (John 10:28). And Paul was sure that “He who began a good work in you will carry it on to completion” (Philippians 1:6). So I’ll endure because he holds on to me, and not so that he will. Some days that’s all I have, and it’s enough. Could I pray for you about it?',
+              answer: 'I want to keep going to the end too. Christians don’t all agree about whether a person can turn away for good. But look at who does the holding. Jesus says of his sheep, “they will never perish. No one can snatch them out of My hand” (John 10:28). And Paul was sure that “He who began a good work in you will carry it on to completion” (Philippians 1:6). So I’ll endure because he holds on to me, and not so that he will. Some days that’s all I have, and it’s enough. Could I pray for you about it?',
             },
           ],
         },
@@ -392,7 +394,7 @@ export const graceAndTemple: Topic = {
         'A letter from their parents',
       ],
       answer: 1,
-      explanation: 'It’s a card given after two private interviews with local leaders.',
+      explanation: 'It’s a pass, on paper or on a phone, given after private interviews with local leaders.',
     },
     {
       id: 'ldw-q16',
@@ -464,7 +466,7 @@ export const graceAndTemple: Topic = {
         '“The circumcised”',
       ],
       answer: 0,
-      explanation: 'He doesn’t wait for people to become worthy. He counts their faith as righteousness.',
+      explanation: 'He counts their faith as righteousness. Joseph Smith’s own version of the verse says that he “justifieth not the ungodly.”',
     },
     {
       id: 'ldw-q22',
@@ -728,7 +730,7 @@ export const graceAndTemple: Topic = {
         '“If you had more time, I could help you”',
       ],
       answer: 0,
-      explanation: 'He had no time to do anything but ask, and that was enough.',
+      explanation: 'Latter-day Saints take Paradise to be the world of spirits. But Jesus says that he will be “with Me.”',
     },
     {
       id: 'ldw-q44',
@@ -740,7 +742,7 @@ export const graceAndTemple: Topic = {
         '“Those who keep the commandments and who endure until the very end”',
       ],
       answer: 2,
-      explanation: 'The rich young man thought that he was good enough. Jesus showed him that he wasn’t.',
+      explanation: 'The young man had kept the rules, and he still asked, “What do I still lack?”',
     },
   ],
   furtherReading: [

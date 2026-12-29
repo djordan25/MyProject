@@ -4,7 +4,7 @@ export const bookOfAbraham: Topic = {
   id: 'lds-abraham',
   title: 'The Book of Abraham and Later Scripture',
   icon: '🏺',
-  summary: 'The one translation that can be checked, what the Egyptian papyri say, how later revelations were revised, and whether the Bible was corrupted.',
+  summary: 'A book said to come from papyri we can still look at, how later revelations were revised, and whether the Bible was corrupted.',
   lesson: [
     {
       heading: 'More than one book of scripture',
@@ -21,7 +21,7 @@ export const bookOfAbraham: Topic = {
       body: [
         'In the summer of 1835 a man named Michael Chandler came to Kirtland, Ohio, with four Egyptian mummies and some rolls of papyrus. He traveled from town to town and charged people to see them. At that time hardly anyone in America could read Egyptian. The key to it had been found in France only thirteen years before.',
         'Joseph Smith looked at the papyri and began to translate. His history says that “much to our joy” they found that “one of the rolls contained the writings of Abraham.” The Saints bought the collection. He published the book of Abraham in the church’s newspaper in 1842, with three of the pictures and his explanation of each one. In 1880 the church accepted it as scripture.',
-        'The heading of the book calls it a translation of some ancient records “from the catacombs of Egypt.” It describes them as the writings of Abraham while he was in Egypt, “written by his own hand, upon papyrus.” And the text points to the pictures. Abraham says that so his readers can know what the altar looked like, “I will refer you to the representation at the commencement of this record” (Abraham 1:12).',
+        'The heading of the book calls it a translation of some ancient records “from the catacombs of Egypt.” It describes them as the writings of Abraham while he was in Egypt, “written by his own hand, upon papyrus.” The church’s essay says that this may mean only that Abraham was the author. And the text points to the pictures. Abraham says that so his readers can know what the altar looked like, “I will refer you to the representation at the commencement of this record” (Abraham 1:12). Some Latter-day Saint scholars think that this line was added later.',
         'After his death the papyri were sold, and people thought that they had all burned in the Chicago fire of 1871. But some had survived. In 1967 the Metropolitan Museum of Art in New York, which had them, gave them to the church. One of them has the very picture that opens the book of Abraham.',
       ],
     },
@@ -31,8 +31,8 @@ export const bookOfAbraham: Topic = {
       body: [
         'You don’t have to take a critic’s word for this. The church’s own essay says that “none of the characters on the papyrus fragments mentioned Abraham’s name or any of the events recorded in the book of Abraham.” It says that Egyptologists inside and outside the church “agree that the characters on the fragments do not match the translation.”',
         'So what are they? The essay calls them “standard funerary texts that were deposited with mummified bodies.” It dates them between the third century BC and the first century AD, long after Abraham. The one with the opening picture was made for an Egyptian priest named Hor. Scholars call it a “breathing permit.” It was buried with him to help him live on after death. Klaus Baer of the University of Chicago published a translation of it in 1968.',
-        'The third picture can be tested too, because the Egyptian writing in it was printed. Joseph Smith said that one figure was “King Pharaoh, whose name is given in the characters above his head.” Robert Ritner, also an Egyptologist at Chicago, read those characters. They say “Isis the great, the god’s mother.” It is the goddess Isis. The figure called a prince is the goddess Maat.',
-        'This matters more than horses or steel. It is the one place where he said, “These characters mean this,” and we can look at the characters.',
+        'The third picture can be tested too, because the Egyptian writing in it was printed. Joseph Smith said that one figure was “King Pharaoh, whose name is given in the characters above his head.” Two Egyptologists have published a reading of those characters: Robert Ritner, also of Chicago, and Michael Rhodes, a Latter-day Saint. Both found the name of the goddess Isis. In Ritner’s reading they say “Isis the great, the god’s mother.” Some scholars at Brigham Young University answer that the signs were copied too badly to be read for certain. But they grant that there is good reason to see Isis in that figure.',
+        'This matters more than horses or steel. It is the clearest place where he told us what certain characters say, and we can compare.',
       ],
     },
     {
@@ -41,14 +41,14 @@ export const bookOfAbraham: Topic = {
       body: [
         'Know the answers before you raise the question. The essay offers two. The first is that much of what Joseph Smith had is gone. People who saw the collection spoke of “a long roll,” and what we have may not be the part he translated.',
         'That’s possible, and part of the collection is certainly missing. But it doesn’t help with the third picture, whose writing we can read. And the book itself says that the first picture stands at the beginning of Abraham’s record. The writing that follows that picture on the papyrus is the breathing permit.',
-        'The second answer is that he didn’t translate in the usual sense. Studying the papyri was the occasion on which God gave him a revelation about Abraham, whatever the characters said. Many Latter-day Saint scholars now prefer this.',
-        'Nobody can disprove that, but look at what it gives up. Joseph Smith thought that he was reading Abraham’s own writing, and he told his people so. If he was mistaken about that, then when he said that he was translating, he could be wrong and not know it. Then what about the Book of Mormon, where we can’t check?',
+        'The second answer is that he didn’t translate in the usual sense. Studying the papyri was the occasion on which God gave him a revelation about Abraham, whatever the characters said. A number of Latter-day Saint scholars hold this view.',
+        'Nobody can disprove that, but look at what it gives up. Joseph Smith thought that he was reading Abraham’s own writing, and he told his people so. Days before he died he spoke of something that he had learned “by translating the papyrus now in my house.” If he was mistaken about that, then when he said that he was translating, he could be wrong and not know it. Then what about the Book of Mormon, where we can’t check?',
       ],
       argument: [
         'Joseph Smith said that he translated the book of Abraham from Egyptian papyri, and he explained what the pictures and their characters meant.',
-        'Some of those papyri and characters can be read today.',
-        'Egyptologists, including Latter-day Saints, agree that the papyri we have do not say what he said.',
-        'So in the one place where his translating can be checked, it does not hold up.',
+        'The surviving papyri can be read today, and they do not mention Abraham, though part of the collection is lost.',
+        'In the third picture he said that certain characters name Pharaoh, and those who have read them find the name of Isis.',
+        'So in the place where his explanation can best be checked, it does not hold up.',
         'That is a good reason not to rely on it in places where it cannot be checked.',
       ],
     },
@@ -68,7 +68,7 @@ export const bookOfAbraham: Topic = {
       keyLine: 'Some of Joseph Smith’s own revelations were changed after they were first printed, in ways that match his later teaching.',
       body: [
         'In 1833 his church printed his early revelations in a book called the Book of Commandments. One of them, from March 1829, says that God gave him a gift to translate the book, and “that he shall pretend to no other gift, for I will grant him no other gift.” In the Doctrine and Covenants today, section 5 says that he should claim no other gift “until my purpose is fulfilled in this; for I will grant unto you no other gift until it is finished.” By the time the change was made he was doing much more than translating.',
-        'Another change is larger. From 1835 the Doctrine and Covenants opened with seven Lectures on Faith. The fifth said that the Father is “a personage of spirit.” Scholars think that Sidney Rigdon wrote most of them, but the church’s history page says that Joseph Smith seems to have approved of what they say. In 1843 Joseph Smith taught that the Father “has a body of flesh and bones as tangible as man’s,” and this is now in section 130. For many years both were printed in the same book. In 1921 the lectures were taken out. The church explained that they had never been accepted as revelations, only as lessons.',
+        'There was also a change in what was taught. From 1835 the Doctrine and Covenants opened with seven Lectures on Faith. The fifth said that the Father is “a personage of spirit.” Scholars think that Sidney Rigdon wrote most of them, but the church’s history page says that Joseph Smith seems to have approved of what they say. In 1843 Joseph Smith taught that the Father “has a body of flesh and bones as tangible as man’s,” and this is now in section 130. For many years both were printed in the same book. In 1921 the lectures were taken out. The church explained that they had never been accepted as revelations, only as lessons.',
         'Latter-day Saints see no scandal here. A prophet, they say, may add to what he has written as he learns more. Jeremiah’s scroll was written again and “many similar words were added” (Jeremiah 36:32). And no one is hiding it. You can read every early version on the church’s own Joseph Smith Papers website.',
         'That is a fair reply. The question is what kind of change it is. Adding words is one thing. “No other gift” and “no other gift until it is finished” don’t mean the same thing, and neither do “spirit” and “flesh and bones.”',
       ],
@@ -80,7 +80,7 @@ export const bookOfAbraham: Topic = {
       body: [
         'Your friend may ask, “Why would God stop?” Don’t answer with Revelation 22:18, as if it closed the whole Bible. John is speaking there of “this book,” the book of Revelation. Latter-day Saints know this, and they will point out that Moses said something similar in Deuteronomy.',
         'Go instead to Hebrews: “God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son” (Hebrews 1:1-2). God’s speaking came to its high point in Jesus. The apostles saw him and passed on what he said and did. Jude calls this “the faith entrusted once for all to the saints” (Jude 1:3).',
-        'Paul told Timothy that the Scriptures make us “complete, fully equipped for every good work” (2 Timothy 3:17). So we aren’t left short. God guides, comforts and speaks to his people every day through what he has said. What we don’t need is another gospel.',
+        'Paul told Timothy that Scripture makes us “complete, fully equipped for every good work” (2 Timothy 3:17). He was speaking first of the Old Testament, which Timothy had known since he was a child. If that was enough to equip him, how much more do we have, with the apostles’ words as well? God guides, comforts and speaks to his people every day through what he has said. What we don’t need is another gospel.',
         'If you want to show this rather than argue it, read a Gospel with your friend. Most people who read John slowly don’t come to the end feeling that something is missing.',
       ],
       references: ['Hebrews 1:1-2', 'Jude 1:3', '2 Timothy 3:16-17'],
@@ -89,7 +89,7 @@ export const bookOfAbraham: Topic = {
       heading: 'How to talk about this',
       keyLine: 'This evidence can shake a person badly, so bring it slowly, use the church’s own pages, and offer Christ along with it.',
       body: [
-        'Of everything in these lessons, the book of Abraham has probably troubled the most Latter-day Saints. If your friend hasn’t heard about it, they may feel as if the floor has moved. So don’t throw it out in passing. Ask first: “Have you ever read your church’s essay on the book of Abraham?” Then read it together.',
+        'The book of Abraham has troubled many Latter-day Saints. If your friend hasn’t heard about it, they may feel as if the floor has moved. So don’t throw it out in passing. Ask first: “Have you ever read your church’s essay on the book of Abraham?” Then read it together.',
         'Use their sources. An essay on churchofjesuschrist.org will be heard. A website with an angry name won’t. And keep to what can be shown. Don’t say that he knew it was false. Don’t say that every Egyptologist agrees about every detail of the pictures, because the essay is right that they don’t.',
         'Then be careful about where you leave a person. Someone who stops trusting Joseph Smith may stop trusting everyone, and God too. Say plainly, “I’m not asking you to give up on God. I’m asking you to look at Jesus, whose story was told in public by many people who knew him.” That is why you raised it.',
       ],
@@ -105,11 +105,11 @@ export const bookOfAbraham: Topic = {
       followUps: [
         {
           reply: 'The essay says that a picture and the text beside it don’t always go together in Egyptian papyri. And even Egyptologists don’t agree on what the pictures mean.',
-          answer: 'You’ve read it carefully, and it does say both. I can grant the first: the text beside a picture might not explain it. And there’s some debate about details of the first picture, partly because the papyrus is damaged. But the third one has labels. He didn’t say only, “This picture reminds me of Abraham.” He said that Pharaoh’s name “is given in the characters above his head.” That is a statement about what the letters say, and we can read them. I don’t see a way around that. Do you?',
+          answer: 'You’ve read it carefully, and it does say both. I can grant the first: the text beside a picture might not explain it. And there’s some debate about details of the first picture, partly because the papyrus is damaged. But the third one has labels. He didn’t say only, “This picture reminds me of Abraham.” He said that Pharaoh’s name “is given in the characters above his head.” That is a statement about what the letters say. Two Egyptologists have published a reading of them, one of them a Latter-day Saint, and both found the name of Isis. I find that very hard to get around. How do you see it?',
           followUps: [
             {
               reply: 'Maybe not. But I don’t need every question answered. I know that the book teaches truth.',
-              answer: 'I don’t have every question answered either. But some questions matter more than others. This is the one time that we can stand next to him and look at the same page. If he was mistaken there, and was sure that he was right, I’d want to be very careful about trusting him on what I can’t see, and most of all on who God is. I’m not asking you to decide now. Would you be willing to pray about it, and read Isaiah 43 to 46 while you do?',
+              answer: 'I don’t have every question answered either. But some questions matter more than others. This is our best chance to stand next to him and look at the same page. If he was mistaken there, and was sure that he was right, I’d want to be very careful about trusting him on what I can’t see, and most of all on who God is. I’m not asking you to decide now. Would you be willing to pray about it, and read Isaiah 43 to 46 while you do?',
             },
           ],
         },
@@ -119,7 +119,7 @@ export const bookOfAbraham: Topic = {
       id: 'lda-2',
       objection: 'It wasn’t a translation in the ordinary sense. The papyri were a catalyst. As he studied them, God revealed to him the true story of Abraham.',
       response:
-        'I know that some of your scholars see it that way, and I can’t prove that God didn’t do it. But it isn’t what Joseph Smith told people. His history says that “one of the rolls contained the writings of Abraham,” and the book’s heading says that they were “written by his own hand, upon papyrus.” So he believed that he was reading Abraham. If the papyri say something else, he was wrong about what he was doing. Then I have to ask: when he told people that he was translating the gold plates, how do we know that he wasn’t mistaken in the same way?',
+        'I know that some of your scholars see it that way, and I can’t prove that God didn’t do it. But it isn’t what Joseph Smith told people. His history says that “one of the rolls contained the writings of Abraham,” and the book’s heading says that they were “written by his own hand, upon papyrus.” In June 1844 he spoke of what he had learned “by translating the papyrus now in my house.” So he believed that he was reading Abraham. If the papyri say something else, he was wrong about what he was doing. Then I have to ask: when he told people that he was translating the gold plates, how do we know that he wasn’t mistaken in the same way?',
       keyPoints: ['It cannot be disproved, but it is not what he said.', 'He told people that the roll held Abraham’s own writing.', 'If he could be wrong about this, he could be wrong about the plates.'],
       references: ['Deuteronomy 18:21-22'],
       followUps: [
@@ -129,7 +129,7 @@ export const bookOfAbraham: Topic = {
           followUps: [
             {
               reply: '“Elohim” in Genesis is plural in Hebrew. Joseph Smith was restoring what the word really says.',
-              answer: 'You’re right that the word has a plural form. But look at the verb. In Hebrew, “created” in Genesis 1:1 is singular: he created, and not they. The same word is used for the one God all through the Old Testament. And Isaiah leaves no doubt: “I am the LORD, who has made all things, who alone stretched out the heavens, who by Myself spread out the earth” (Isaiah 44:24). Could we read that chapter together and ask how many made the world?',
+              answer: 'You’re right that the word has a plural form. But look at the verb. In Hebrew, “created” in Genesis 1:1 is singular: he created, and not they. God does say, “Let Us make man” (Genesis 1:26), but the next verse goes back to one who created. The same word is used for the one God all through the Old Testament. And Isaiah leaves no doubt: “I am the LORD, who has made all things, who alone stretched out the heavens, who by Myself spread out the earth” (Isaiah 44:24). Could we read that chapter together and ask how many made the world?',
             },
           ],
         },
@@ -139,8 +139,8 @@ export const bookOfAbraham: Topic = {
       id: 'lda-3',
       objection: 'The Bible has been copied and translated so many times over the centuries. Plain and precious things were lost. That is why God had to restore them.',
       response:
-        'Many people think that, so I was surprised by what I found. Our Bibles aren’t a translation of a translation. They’re made straight from the Hebrew and Greek, using thousands of copies, some of them very old. When the Dead Sea Scrolls were found, they gave us Isaiah about a thousand years earlier than we’d had before, and it was the same book. The copies do differ in places, and the notes in my Bible show me where. But none of those differences brings back a different God or a different gospel. So could I ask you which verse you have in mind, and what you think it used to say?',
-      keyPoints: ['Modern Bibles are translated directly from Hebrew and Greek copies.', 'The Dead Sea Scrolls confirmed the text.', 'Ask which verse was changed, and what it said before.'],
+        'Many people think that, so I was surprised by what I found. Our Bibles aren’t a translation of a translation. They’re made straight from the Hebrew and Greek, using thousands of copies, some of them very old. When the Dead Sea Scrolls were found, they gave us Isaiah about a thousand years earlier than we’d had before, and it was the same book. A few books, like Jeremiah, were found in more than one form, and none of them has a lost gospel. The copies do differ in places, and the notes in my Bible show me where. But none of those differences brings back a different God or a different gospel. So could I ask you which verse you have in mind, and what you think it used to say?',
+      keyPoints: ['Modern Bibles are translated directly from Hebrew and Greek copies.', 'The Dead Sea Scrolls show that Isaiah was passed down with great care.', 'Ask which verse was changed, and what it said before.'],
       references: ['Isaiah 40:8', 'Matthew 24:35', '1 Peter 1:25'],
       followUps: [
         {
@@ -159,7 +159,7 @@ export const bookOfAbraham: Topic = {
       id: 'lda-4',
       objection: 'The Bible mentions books that we don’t have. Paul wrote a letter to the Laodiceans and an earlier one to Corinth. So the Bible itself shows that scripture is missing.',
       response:
-        'Those letters did exist, and I’d love to read them. Paul mentions one in 1 Corinthians 5:9 and one in Colossians 4:16. But an apostle could write a letter without its being meant for every church in every age. The Old Testament also mentions royal records, the way a history book today cites its sources. John tells us that Jesus did many other signs that he didn’t write down, “But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name” (John 20:31). We don’t have everything. We do have what God wanted us to have for life.',
+        'Those letters did exist, and I’d love to read them. Paul mentions one in 1 Corinthians 5:9 and one in Colossians 4:16. But an apostle could write a letter without its being meant for every church in every age. The Old Testament also mentions royal records, and even books by prophets like Nathan and Gad. So not everything that a prophet wrote was kept for us. John tells us that Jesus did many other signs that he didn’t write down, “But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name” (John 20:31). We don’t have everything. We do have what God wanted us to have for life.',
       keyPoints: ['Agree that some letters are lost.', 'Not everything an apostle wrote was meant for every age.', 'John says that what is written is enough for life.'],
       references: ['1 Corinthians 5:9', 'Colossians 4:16', 'John 20:30-31', '2 Timothy 3:15-17'],
       followUps: [
@@ -185,7 +185,7 @@ export const bookOfAbraham: Topic = {
       followUps: [
         {
           reply: 'The Bible doesn’t speak about many things that we face today. A living prophet can guide us through them.',
-          answer: 'It’s true that the Bible has no verse about phones. But it says that Scripture makes us “complete, fully equipped for every good work” (2 Timothy 3:17). I ask for wisdom, I get advice from older Christians, and I try to work out what love requires. Sometimes I get it wrong. Haven’t your leaders also had to correct what earlier leaders taught? Your church’s essay on race says that it disavows what was once taught to explain keeping Black men from the priesthood. So even with a living prophet, you still have to weigh what you hear. What do you weigh it by?',
+          answer: 'It’s true that the Bible has no verse about phones. But it says that Scripture makes us “complete, fully equipped for every good work” (2 Timothy 3:17). Paul was speaking first of the Old Testament, and we have the apostles’ words as well. I ask for wisdom, I get advice from older Christians, and I try to work out what love requires. Sometimes I get it wrong. Haven’t your leaders also had to correct what earlier leaders taught? Your church’s essay on race says that it disavows what was once taught to explain keeping Black men from the priesthood. So even with a living prophet, you still have to weigh what you hear. What do you weigh it by?',
           followUps: [
             {
               reply: 'By the scriptures, and by the Spirit.',
@@ -199,7 +199,7 @@ export const bookOfAbraham: Topic = {
       id: 'lda-6',
       objection: 'Prophets have always revised what they wrote. Jeremiah’s scroll was rewritten with more added. Changing a revelation doesn’t make it false.',
       response:
-        'Jeremiah is a good example. The king burned his scroll, so he dictated it again, and “many similar words were added” (Jeremiah 36:32). I have no trouble with that. More words that say the same kind of thing are not a problem. What I’m asking about is different. The revelation printed in 1833 has God saying about Joseph Smith, “I will grant him no other gift.” The later one says, “no other gift until it is finished.” Those say two different things. If I’d been there in 1833 and believed the first one, I’d have been right to say that he wasn’t meant to do more than translate one book.',
+        'Jeremiah is a good example. The king burned his scroll, so he dictated it again, and “many similar words were added” (Jeremiah 36:32). I have no trouble with that. More words that say the same kind of thing are not a problem. What I’m asking about is different. The revelation printed in 1833 has God saying about Joseph Smith, “I will grant him no other gift.” The later one says, “no other gift until it is finished.” Those say two different things. The same book of 1833 also calls him a prophet, so the first wording was already hard to fit with the rest. Then the wording was changed. How do you understand that?',
       keyPoints: ['Accept that prophets could add to their writings.', 'Adding is different from changing the meaning.', 'Compare the two versions side by side.'],
       references: ['Jeremiah 36:32', 'Numbers 23:19'],
       followUps: [
@@ -209,7 +209,7 @@ export const bookOfAbraham: Topic = {
           followUps: [
             {
               reply: 'A little. But Joseph was the one the Lord spoke to. He had the right to make the wording clearer.',
-              answer: 'Thank you for being honest. I’d only point out that this one change opened the door to all that came later, because without it he had no other gift. So a lot hangs on it. That’s why I’d rather build on something that doesn’t move. “Heaven and earth will pass away, but My words will never pass away” (Matthew 24:35). When Jesus said that, he was telling you that you can put your whole weight on him.',
+              answer: 'Thank you for being honest. By 1835 he was already doing much more than translating, and the first wording no longer fit. Then the wording was changed. That’s what makes me stop and think, and it’s why I’d rather build on something that doesn’t move. “Heaven and earth will pass away, but My words will never pass away” (Matthew 24:35). When Jesus said that, he was telling you that you can put your whole weight on him.',
             },
           ],
         },
@@ -311,7 +311,7 @@ export const bookOfAbraham: Topic = {
         'It was “seen in a dream by night”',
       ],
       answer: 2,
-      explanation: 'It means Abraham’s own hand, while he was in Egypt.',
+      explanation: 'The church’s essay says that it may mean only that Abraham was the author.',
     },
     {
       id: 'lda-q9',
@@ -407,7 +407,7 @@ export const bookOfAbraham: Topic = {
         '“Hor, the servant of the temple”',
       ],
       answer: 2,
-      explanation: 'Robert Ritner, an Egyptologist at Chicago, read them. The figure is the goddess Isis.',
+      explanation: 'This is Robert Ritner’s reading. Michael Rhodes, a Latter-day Saint, also found the name of Isis.',
     },
     {
       id: 'lda-q17',
@@ -419,7 +419,7 @@ export const bookOfAbraham: Topic = {
         'He explained the characters, and we can read them',
       ],
       answer: 3,
-      explanation: 'It is a place where he said, “These characters mean this.”',
+      explanation: 'He said that the king’s name “is given in the characters above his head.”',
     },
     {
       id: 'lda-q18',
@@ -473,7 +473,7 @@ export const bookOfAbraham: Topic = {
       id: 'lda-q22',
       question: 'What does the lesson conclude from the book of Abraham?',
       options: [
-        'Where his translating can be checked, it doesn’t hold up',
+        'Where his explanation can best be checked, it doesn’t hold up',
         'Everything that he ever wrote must have been copied',
         'He must have known the whole time that it was not true',
         'Nothing at all can be learned from it one way or the other',
@@ -683,7 +683,7 @@ export const bookOfAbraham: Topic = {
         '“Complete, fully equipped for every good work”',
       ],
       answer: 3,
-      explanation: 'We aren’t left short, and we don’t need another gospel.',
+      explanation: 'Paul was speaking first of the Old Testament, and we have the apostles’ words as well.',
     },
     {
       id: 'lda-q40',

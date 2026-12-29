@@ -218,7 +218,7 @@ export const tracks: Track[] = [
     intro: [
       'What Latter-day Saints believe is taken here from their own church: its scriptures, its essays, its handbook, talks by its leaders and the Joseph Smith Papers, which it publishes. Where history or the Egyptian papyri come in, the lessons use scholars’ work and say whose it is. The lessons give things as they stood at the end of 2026.',
       'The church asks people not to call its members Mormons, so these lessons say Latter-day Saints. You may hear both.',
-      'Bible quotations follow the Berean Standard Bible. Your friend will probably use the King James Bible, and it says the same things.',
+      'Bible quotations follow the Berean Standard Bible. Your friend will probably use the King James Bible, and nearly everywhere it says the same thing.',
       '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
     ],
     sections: [

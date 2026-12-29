@@ -22,7 +22,7 @@ export const firstVision: Topic = {
       keyLine: 'Joseph Smith told the story at least four times, and the earliest account mentions only “the Lord.”',
       body: [
         'Joseph Smith wrote or dictated four accounts that we still have. The church now prints them all on its website, with an essay that explains them. It says that the first two were “generally forgotten” until historians found and published them in the 1960s.',
-        'The first dates from 1832, twelve years after the event. It is the only one partly in his own handwriting. He says that he grieved over his sins and that by reading the Bible he had found that no church was true to the New Testament. In what the text calls the sixteenth year of his age, he prayed. “The Lord opened the heavens upon me and I saw the Lord,” he wrote. The Lord told him that his sins were forgiven and said, “I was crucified for the world.” (His spelling is corrected here.) He mentions no second person, and nothing about which church to join.',
+        'The first dates from 1832, twelve years after the event. It is the only one partly in his own handwriting. He says that he grieved over his sins and that by reading the Bible he had found that no church was true to the New Testament. In what the text calls the sixteenth year of his age, he prayed. “The Lord opened the heavens upon me and I saw the Lord,” he wrote. The Lord told him that his sins were forgiven and said, “I was crucified for the world.” (His spelling is corrected here.) The Lord also said that people had “turned aside from the gospel.” But he mentions no second person, and he doesn’t ask which church to join.',
         'The second dates from 1835. A figure appears in a pillar of flame, then another like the first. One tells him that his sins are forgiven and that Jesus Christ is the Son of God. He adds that he saw many angels. He does not say who the two figures were.',
         'The third was begun in 1838 and is the one that Latter-day Saints know. Here the Father and the Son both appear, and the question is which church is right. The fourth is short, was written for a newspaper editor and was printed in 1842. It also has two personages.',
       ],
@@ -44,7 +44,7 @@ export const firstVision: Topic = {
         'The whole message rests on this. If Christ’s church was never lost, it never had to be restored. Latter-day Saints teach that after the apostles were killed, “the Lord withdrew the authority of the priesthood from the earth.” They point to verses that foretell a falling away.',
         'Those verses are real. Paul warned the elders of Ephesus that wolves would come in among the flock (Acts 20:29-30). He wrote that “some will abandon the faith” (1 Timothy 4:1). There have been dark times in the church’s history, and Christians should admit it.',
         'But some is not all. Jesus said, “on this rock I will build My church, and the gates of Hades will not prevail against it” (Matthew 16:18). He said, “surely I am with you always, even to the end of the age” (Matthew 28:20). Paul prayed that God would have glory in the church “throughout all generations, forever and ever” (Ephesians 3:21). There is no room in those words for a gap of seventeen hundred years.',
-        'And the apostles did make plans for what came after them. They didn’t hand on a priesthood that could be lost. They handed on a message. Paul told Timothy to entrust what he had heard to “faithful men who will be qualified to teach others as well” (2 Timothy 2:2). Jude calls it “the faith entrusted once for all to the saints” (Jude 1:3). We still have that message, in the very letters the apostles wrote.',
+        'And the apostles did make plans for what came after them. They chose elders and laid hands on them, and some churches trace a line of bishops back to them. But look at where their letters put the weight. It is on a message. Paul told Timothy to entrust what he had heard to “faithful men who will be qualified to teach others as well” (2 Timothy 2:2). Jude calls it “the faith entrusted once for all to the saints” (Jude 1:3). We still have that message, in the very letters the apostles wrote.',
       ],
       references: ['Matthew 16:18', 'Matthew 28:20', 'Ephesians 3:21', 'Jude 1:3'],
     },
@@ -71,8 +71,8 @@ export const firstVision: Topic = {
       body: [
         'In September 1832 Joseph Smith gave a revelation, now Doctrine and Covenants 84, about a temple at a place that had been chosen in Missouri. It says that the temple “shall be reared in this generation.” Then it says it again: “this generation shall not all pass away until an house shall be built unto the Lord” (verses 4 and 5).',
         'The Saints were driven from that county in 1833. No temple has been built on the spot. Everyone who was alive in 1832 has died.',
-        'Tell your friend’s side of it too. A revelation of 1841 says that when enemies stop people from doing what God commanded, he no longer requires it and accepts what they offered (Doctrine and Covenants 124:49-51). And some prophecies in the Bible depend on what people do. Jonah said that Nineveh would fall, and it repented and was spared.',
-        'So is this enough by itself? I would use it as a question more than as a proof. The 1832 text doesn’t only command the temple. It also says that it will be built before a generation has passed. “How do you understand that?” is a fair thing to ask. But the question of who God is matters more, and it is firmer ground.',
+        'Tell your friend’s side of it too. A revelation of 1841 says that when enemies stop people from doing what God commanded, he no longer requires it and accepts what they offered (Doctrine and Covenants 124:49-51). The church says that for now the Lord has excused them. Joseph Fielding Smith, who later led it, wrote, “A generation may mean the time of this present dispensation,” that is, the whole age we live in. And some prophecies in the Bible depend on what people do. Jonah said that Nineveh would fall, and it repented and was spared.',
+        'So is this enough by itself? I would use it as a question more than as a proof. The 1832 text doesn’t only command the temple. It also says that it will be built before a generation has passed. Would people in 1832 have heard that as a whole age? “How do you understand that?” is a fair thing to ask. But the question of who God is matters more, and it is firmer ground.',
       ],
       references: ['Deuteronomy 18:20-22', 'Jonah 3:10'],
     },
@@ -80,9 +80,9 @@ export const firstVision: Topic = {
       heading: 'The painful parts',
       keyLine: 'Plural marriage and the old limits on Black members are real wounds, so speak of them rarely and never to score a point.',
       body: [
-        'The church’s own essays now tell these stories, and they are worth reading before you say anything. In secret Joseph Smith was married, or “sealed,” to many women. The essay says that the exact number is unknown. Most were between twenty and forty. The youngest was a girl a few months short of fifteen. Some already had husbands. It says that this was an “excruciating ordeal” for his wife Emma. The church ended new plural marriages after 1890, though not all at once.',
-        'His own scripture points two ways. In the Book of Mormon the Lord calls David’s and Solomon’s many wives “abominable,” though it leaves room for God to command otherwise. In the revelation on plural marriage, David’s wives “were given unto him” by God.',
-        'From 1852 until 1978 the church did not ordain men of Black African descent, and it kept Black men and women from its temples. Leaders gave many reasons for this. The church now says that it “disavows” those theories, and it condemns all racism.',
+        'The church’s own essays now tell these stories, and they are worth reading before you say anything. In secret Joseph Smith was married, or “sealed,” to many women. The essay says that the exact number is unknown. Most were between twenty and forty. The youngest was a girl a few months short of fifteen. Some already had husbands. The essay says that some of these sealings, the youngest girl’s among them, were said to be “for eternity alone,” that is, for the next life only. For others we can’t know. It says that this was an “excruciating ordeal” for his wife Emma. The church ended new plural marriages after 1890, though not all at once.',
+        'His own scripture points two ways. In the Book of Mormon the Lord calls David’s and Solomon’s many wives “abominable,” though it leaves room for God to command otherwise. In the revelation on plural marriage, David’s wives “were given unto him” by God. But don’t lean on this. Your friend may point out that in the Bible God tells David that he gave him Saul’s wives (2 Samuel 12:8).',
+        'From 1852 until 1978 the church did not ordain men of Black African descent, and it did not let Black men or women receive the endowment or be sealed in its temples. Leaders gave many reasons for this. The church now says that it “disavows” those theories, and it condemns all racism.',
         'Many Latter-day Saints have wept over these things. Christians have no room to boast, because churches of every kind defended slavery and segregation from the Bible. So don’t bring this up to win. If your friend raises it, listen. If it leads anywhere, it should lead to this question: how can we know when a prophet is speaking for God and when he isn’t?',
       ],
     },
@@ -108,7 +108,7 @@ export const firstVision: Topic = {
       followUps: [
         {
           reply: 'The 1832 account can be read as two beings. First “the Lord” opens the heavens, and then he sees “the Lord.” And he was writing about forgiveness, so he spoke of Christ.',
-          answer: 'I’ve read that explanation in your church’s essay, and it is possible. I can’t rule it out. But I notice that nobody would get two beings from that page without having read the later account first. The church’s own historians say in a note that he recorded seeing only Jesus Christ there. So I’d put it this way: the earliest account doesn’t teach what the later one is used to teach, that the Father has a body and stood beside the Son. For something that important, I’d want more than one possible reading. Wouldn’t you?',
+          answer: 'I’ve read that explanation in your church’s essay, and it is possible. I can’t rule it out. But I don’t think that most people would get two beings from that page without having read the later account first. The church’s own historians say in a note that he recorded seeing only Jesus Christ there. So I’d put it this way: the earliest account doesn’t teach what the later one is used to teach, that the Father has a body and stood beside the Son. For something that important, I’d want more than one possible reading. Wouldn’t you?',
           followUps: [
             {
               reply: 'I don’t rest my faith on comparing documents. I prayed about it, and I know it happened.',
@@ -168,7 +168,7 @@ export const firstVision: Topic = {
       followUps: [
         {
           reply: 'But who gave your pastor authority? Nobody can take that honor on himself. It has to come down from the apostles by the laying on of hands.',
-          answer: 'Churches answer that in different ways, and some do point to a line of bishops. But I’d ask where the apostles themselves put the weight. When the risen Jesus sent them out, he said, “All authority in heaven and on earth has been given to Me. Therefore go” (Matthew 28:18-19). The authority is his, and he hasn’t lost it. When people outside the Twelve were casting out demons in his name, John wanted to stop them, and Jesus said, “Do not stop him” (Mark 9:39). My pastor has no power of his own. He has a message, and it can be checked.',
+          answer: 'Churches answer that in different ways, and some do point to a line of bishops. But I’d ask where the apostles themselves put the weight. When the risen Jesus sent them out, he said, “All authority in heaven and on earth has been given to Me. Therefore go” (Matthew 28:18-19). The authority is his, and he hasn’t lost it. When a man who wasn’t one of the Twelve was casting out demons in his name, John wanted to stop him, and Jesus said, “Do not stop him” (Mark 9:39). My pastor has no power of his own. He has a message, and it can be checked.',
           followUps: [
             {
               reply: 'Without the priesthood, though, your baptism isn’t valid. That is why God had to restore it.',
@@ -188,7 +188,7 @@ export const firstVision: Topic = {
       followUps: [
         {
           reply: 'How can Jesus stand at the right hand of someone who has no body and no right hand?',
-          answer: 'The right hand is the place of honor. In Psalm 110 the Lord says to the king, “Sit at My right hand,” and that king reigned on earth. The Bible also says that God covers us with his feathers and shelters us under his wings (Psalm 91:4), and none of us thinks that he is a bird. John says it straight out: “No one has ever seen God, but the one and only Son, who is Himself God and is at the Father’s side, has made Him known” (John 1:18). If you want to see what the Father is like, look at Jesus.',
+          answer: 'The right hand is the place of honor and power. Israel sang that God’s right hand had “shattered the enemy” (Exodus 15:6), and they were praising his power. The Bible also says that God covers us with his feathers and shelters us under his wings (Psalm 91:4), and none of us thinks that he is a bird. John says it straight out: “No one has ever seen God, but the one and only Son, who is Himself God and is at the Father’s side, has made Him known” (John 1:18). If you want to see what the Father is like, look at Jesus.',
           followUps: [
             {
               reply: 'But others did see God. Moses spoke with him face to face, and Jacob said, “I have seen God face to face.”',
@@ -338,7 +338,7 @@ export const firstVision: Topic = {
         'The Lord, and any mention of the heavens having been opened',
       ],
       answer: 0,
-      explanation: 'These are the very things that the later story is used to teach.',
+      explanation: 'The Lord does say in it that people have turned away from the gospel.',
     },
     {
       id: 'ldf-q11',
@@ -590,7 +590,7 @@ export const firstVision: Topic = {
         'It would never be built in that place',
       ],
       answer: 0,
-      explanation: 'Everyone alive in 1832 has died, and no temple stands on the spot.',
+      explanation: 'No temple stands on the spot. Some of their leaders say that “generation” can mean a whole age.',
     },
     {
       id: 'ldf-q32',

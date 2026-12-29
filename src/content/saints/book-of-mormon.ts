@@ -23,7 +23,7 @@ export const bookOfMormon: Topic = {
         'Joseph Smith said that an angel named Moroni came to him in 1823 and told him of a book written on gold plates and buried in a hill near his home. He received the plates in 1827. He translated them, he said, “by the gift and power of God.” The plates were not left behind for anyone to study. He said that the angel took them back.',
         'The church’s essay on the translation says how those who were there described it. Two instruments were used. One was a pair of clear stones found with the plates. The other was a “seer stone” that he had found in the ground years before. As a young man he had used such a stone “to look for lost objects and buried treasure.” He put the stone in a hat, put his face into the hat to shut out the light, and read out the words that he said he saw. The plates often lay on the table wrapped in a cloth.',
         'Some Latter-day Saints grew up with pictures of him studying the open plates, and were troubled to learn this. Others see no problem in it. God used a staff, a bronze serpent and mud, they say, so why not a stone?',
-        'Don’t mock the hat. The more useful point is a simple one. Because the translation didn’t depend on reading the plates, and because the plates are gone, nobody can check it against the original. We have only the English book. So the book has to be tested by what it says.',
+        'Don’t mock the hat. The more useful point is a simple one. Some accounts say that he studied the characters on the plates, but most speak of the stones. Either way he said that the English came by the gift of God, and the plates are gone. So nobody can check it against the original. We have only the English book. So the book has to be tested by what it says.',
       ],
     },
     {
@@ -33,7 +33,7 @@ export const bookOfMormon: Topic = {
         'Every copy of the book prints two statements. In one, Oliver Cowdery, David Whitmer and Martin Harris say that an angel showed them the plates and that they heard God’s voice. In the other, eight men from the Whitmer and Smith families and their circle say that Joseph Smith showed them the plates and that they handled them.',
         'This is the best outside evidence that your friend has, and you should say so. All three of the first group later broke with Joseph Smith. Cowdery and Harris came back years afterward, and Whitmer never did. Yet they went on saying that they had seen what they saw.',
         'There are fair questions too. The three said that they saw the plates by the power of God, and people argued even then about what kind of seeing that was. Harris spoke of seeing with “a spiritual eye.” Another time he said that he saw the angel as surely as the person he was talking to was standing there. The church’s own history page quotes both.',
-        'So what does it show? At the most, that there was an object, and that these men believed something wonderful had happened to them. It can’t tell us whether the English book is a true translation, because none of them could read the plates. And if the witnesses were right about an angel, Paul has already told us what to ask next: does the message agree with the gospel that the apostles preached (Galatians 1:8)?',
+        'So what does it show? At the most, that there was an object, and that these men believed something wonderful had happened to them. None of them could read the plates, so they couldn’t check the translation themselves. The three did say that God’s voice told them it was true. So everything rests on whether that voice was God’s, and Paul has already told us what to ask next: does the message agree with the gospel that the apostles preached (Galatians 1:8)?',
       ],
       references: ['Galatians 1:8'],
     },
@@ -42,14 +42,15 @@ export const bookOfMormon: Topic = {
       keyLine: 'Outside the book itself, no ancient site, inscription or people has been confirmed as Nephite or Lamanite.',
       body: [
         'The Bible’s world is easy to find. You can visit Jerusalem, read Assyrian records of its kings and see the pool of Siloam. That doesn’t prove the Bible is God’s word, but it shows that it speaks of real places. The Book of Mormon says that whole nations with cities, temples, ships and armies lived in the Americas for a thousand years.',
-        'The church takes no position on where any of it happened, except that it was in the ancient Americas. Michael Coe, an archaeologist at Yale who studied the Maya, wrote about this in 1973 in a journal run by Latter-day Saints. He listed things in the book that do not fit what is known of the Americas in those centuries, among them the horse, the chariot, wheat and metalworking. The horse had died out there thousands of years before.',
-        'The church has also written about DNA. It says plainly that most of what has been found in Native Americans is closest to the peoples of eastern Asia. It adds that a small group could be absorbed by a larger one and leave no trace, and that nothing is known about the DNA of the book’s peoples. That is a reasonable caution. In 2006 the introduction was changed. It had said that the Lamanites were “the principal ancestors” of the American Indians, and now it says that they are “among the ancestors.”',
-        'Latter-day Saint scholars have answers. Perhaps “horse” was the name given to some other animal, or the bones have not turned up yet. These things are possible. But if someone wants to use archaeology as evidence for the book, there isn’t any yet that scholars outside the church accept. Say that quietly. Lack of evidence isn’t proof that something is false.',
+        'The church takes no position on where any of it happened, except that it was in the ancient Americas. Michael Coe, an archaeologist at Yale who studied the Maya, wrote about this in 1973 in a journal run by Latter-day Saints. He listed things in the book that did not fit what was known of the Americas in those centuries, among them the horse, the chariot, wheat, barley and the smelting of metal. Since then a native kind of barley has been found, and Latter-day Saints are right to say so. The horse had died out there thousands of years before.',
+        'The church has also written about DNA. It says plainly that most of what has been found in Native Americans is closest to the peoples of eastern Asia. It adds that a small group could be absorbed by a larger one and leave no trace, and that nothing is known about the DNA of the book’s peoples. That is a reasonable caution. The introduction is a modern page and not part of the book’s own text. In 2006 one line of it was changed. It had said that the Lamanites were “the principal ancestors” of the American Indians, and now it says that they are “among the ancestors.”',
+        'Your friend may mention Nahom. The book says that a man was buried there on the way through Arabia, and altars found in Yemen, from about that time, carry a similar name, Nihm. That is interesting, and you should say so. But it’s in Arabia. It doesn’t show us Nephites in the Americas.',
+        'Latter-day Saint scholars have other answers too. Perhaps “horse” was the name given to some other animal, or the bones have not turned up yet. These things are possible. But if someone wants to use archaeology as evidence for the book, there isn’t any yet that scholars outside the church accept. Say that quietly. Lack of evidence isn’t proof that something is false.',
       ],
     },
     {
       heading: 'The King James Bible inside it',
-      keyLine: 'Long parts of the book follow the King James Bible word for word, including a line the oldest copies of Matthew lack.',
+      keyLine: 'Long parts of the book follow the King James Bible very closely, including a line the oldest copies of Matthew lack.',
       body: [
         'Open 2 Nephi 12 and you will find Isaiah 2, and it goes on for thirteen chapters. In 3 Nephi 12 to 14 Jesus gives the Sermon on the Mount again. Both follow the English of the King James Bible of 1611 very closely, with some changes.',
         'Your friend may say that God gave Joseph Smith the words in the scripture language that people knew. That would explain the style. It doesn’t explain everything as easily. In the King James Bible the Lord’s Prayer ends, “For thine is the kingdom, and the power, and the glory, for ever.” The earliest copies of Matthew don’t have those words, and most modern Bibles leave them out or put them in a note. They seem to have been added in worship. But they are there in 3 Nephi 13.',
@@ -60,12 +61,12 @@ export const bookOfMormon: Topic = {
     },
     {
       heading: 'What it says about God',
-      keyLine: 'The Book of Mormon teaches that there is one God who never changes, which is not what Joseph Smith taught later.',
+      keyLine: 'The Book of Mormon speaks of one God who never changes, and that is hard to fit with what Joseph Smith taught later.',
       body: [
-        'Here is the most helpful thing to know about the book. In Alma 11 a man named Zeezrom asks the prophet Amulek, “Is there more than one God?” He answers, “No.” He says that an angel told him so. At the end of 2 Nephi 31 the Father, the Son and the Holy Ghost are called “one God, without end.” Moroni 8:18 says that God “is unchangeable from all eternity to all eternity.”',
-        'The book also says that Jesus is “the very Eternal Father of heaven and of earth” (Alma 11:39). It says that “God himself shall come down among the children of men, and shall redeem his people” (Mosiah 15:1). Christians would want to say some of this more carefully, because the Son is not the Father. But it is far from the idea of separate Gods, one of whom was once a man.',
+        'Here is the most helpful thing to know about the book. In Alma 11 a man named Zeezrom asks a preacher named Amulek, “Is there more than one God?” He answers, “No.” He says that an angel told him so. At the end of 2 Nephi 31 the Father, the Son and the Holy Ghost are called “one God, without end.” Moroni 8:18 says that God “is unchangeable from all eternity to all eternity.”',
+        'The book also says that Jesus is “the very Eternal Father of heaven and of earth” (Alma 11:39). It says that “God himself shall come down among the children of men, and shall redeem his people” (Mosiah 15:1). Your friend will say that the Father and the Son are “one God” because they are perfectly united, and that Jesus is called “Father” because he made heaven and earth. In this book the Son prays to the Father, and the Father speaks from heaven about his Son. So that is a fair reading. The harder question is whether God has always been God.',
         'Some wording was changed. In the first printing, 1 Nephi called Mary “the mother of God” and called the Lamb of God “the Eternal Father.” In the edition of 1837 these became “the mother of the Son of God” and “the Son of the Eternal Father.” Joseph Smith made the changes himself, and Latter-day Saints say that they only made the meaning plain. You can see both editions on the Joseph Smith Papers website.',
-        'Now ask what isn’t there. The introduction says that the book has “the fulness of the everlasting gospel.” Yet it never mentions that God has a body like ours from having once been a man, or that people can become gods. It doesn’t mention marriage for eternity or baptism for the dead. Your friend may say that these came later, step by step. Then it’s fair to ask whether they agree with what came first.',
+        'Now ask what isn’t there. The introduction says that the book has “the fulness of the everlasting gospel.” Yet it never says that God was once a man. It never says in plain words that people can become gods, though your friend may point to 3 Nephi 28:10. It doesn’t mention marriage for eternity or baptism for the dead. Latter-day Saints answer that “fulness” means what we need to be saved, and not every teaching. Then it’s fair to ask why the highest reward, and the way to it, isn’t there.',
       ],
     },
     {
@@ -114,7 +115,7 @@ export const bookOfMormon: Topic = {
       id: 'ldb-2',
       objection: 'Joseph Smith was an uneducated farm boy. He dictated more than five hundred pages in about three months, without notes. No one could do that without God.',
       response:
-        'It is a remarkable book, and I won’t pretend that I could have done it. But “I can’t explain it” isn’t the same as “God did it.” He’d been telling his family about the plates since 1823. He began dictating in 1828, and that first part was lost, so he’d had years to think about the story. He knew his Bible well, and long parts of the book follow it closely. Muslims tell me that Muhammad couldn’t read and that nobody could produce a book like the Quran. I’d guess that doesn’t persuade you. So I’d rather ask whether what it says is true. Would that be fair?',
+        'It is a remarkable book, and I won’t pretend that I could have done it. But “I can’t explain it” isn’t the same as “God did it.” He’d been telling his family about the plates since 1823. He began dictating in 1828, and that first part was lost, so he’d had years to think about the story. He says himself that he had searched the Scriptures since he was a boy, and long parts of the book follow the King James Bible closely. Muslims tell me that Muhammad couldn’t read and that nobody could produce a book like the Quran. I’d guess that doesn’t persuade you. So I’d rather ask whether what it says is true. Would that be fair?',
       keyPoints: ['Admit that it is remarkable.', 'He had years between the first claim and the dictation.', 'Muslims argue the same way for the Quran.'],
       references: ['1 John 4:1', 'Galatians 1:8'],
       followUps: [
@@ -134,17 +135,17 @@ export const bookOfMormon: Topic = {
       id: 'ldb-3',
       objection: 'Eleven men saw the plates and signed their names to it. Some later left the church and even turned against Joseph, but none of them ever denied it.',
       response:
-        'You’re right about that, and it’s a serious point. I’ve read their statements, and I think they believed what they said. So let me take it as far as I can. Suppose that there were plates, and that the three saw something that they took to be an angel. What would that tell us? It wouldn’t tell us what the plates said, because none of them could read them. And Paul thought of this very thing: “even if we or an angel from heaven should preach a gospel contrary to the one we preached to you” (Galatians 1:8), we shouldn’t accept it. So even with an angel, I’d still have to look at the message.',
-      keyPoints: ['Concede that none of them is known to have denied it.', 'They could not vouch for the translation.', 'Paul says to test the message even if an angel brings it.'],
+        'You’re right about that, and it’s a serious point. I’ve read their statements, and I think they believed what they said. So let me take it as far as I can. Suppose that there were plates, and that the three saw something that they took to be an angel. What would that tell us? None of them could read the plates. The three say that a voice from God told them the translation was true. So everything hangs on whose voice it was. And Paul thought of this very thing: “even if we or an angel from heaven should preach a gospel contrary to the one we preached to you” (Galatians 1:8), we shouldn’t accept it. So even with an angel, I’d still have to look at the message.',
+      keyPoints: ['Concede that none of them is known to have denied it.', 'They could not check the translation themselves.', 'Paul says to test the message even if an angel brings it.'],
       references: ['Galatians 1:8', '2 Corinthians 11:14'],
       followUps: [
         {
           reply: 'You accept the apostles’ testimony that they saw the risen Christ. This is the same kind of evidence. You can’t accept one and reject the other.',
-          answer: 'That’s a good challenge. I’d say two things. Christ’s rising was in public. He had been seen to die, his tomb was known, and he appeared to many people, among them Paul, who was an enemy (1 Corinthians 15:3-8). And his rising fits with what God had already said. The apostles showed people from the Scriptures that it had to be so. When I look at the message that came with the plates, and where it led about God, I can’t say the same.',
+          answer: 'That’s a good challenge. I’d say two things. Jesus died in public, and his tomb was known. Afterward he appeared to many people, at different times and places, and one of them was Paul, who was an enemy (1 Corinthians 15:3-8). And his rising fits with what God had already said. The apostles showed people from the Scriptures that it had to be so. When I look at the message that came with the plates, and where it led about God, I can’t say the same.',
           followUps: [
             {
               reply: 'The Book of Mormon does agree with the Bible. It is another testament of Jesus Christ.',
-              answer: 'In many places it does, and I was glad to see it. Alma 11 says that there is only one God, and I’d say amen. My trouble is with what came afterward. If the Book of Mormon is right that there is only one God, who never changes, then what do we do with the sermon in which Joseph Smith said that he would refute the idea that God was God from all eternity? Which of the two do you believe?',
+              answer: 'In many places it does, and I was glad to see it. Alma 11 says that there is only one God, and I’d say amen, though I know you take that to mean one in purpose. My trouble is with what came afterward. If the Book of Mormon is right that God never changes, then what do we do with the sermon in which Joseph Smith said that he would refute the idea that God was God from all eternity? Which of the two do you believe?',
             },
           ],
         },
@@ -154,7 +155,7 @@ export const bookOfMormon: Topic = {
       id: 'ldb-4',
       objection: 'The Bible itself foretells the book. Ezekiel wrote of the stick of Judah and the stick of Joseph becoming one, and Jesus said, “Other sheep I have, which are not of this fold.”',
       response:
-        'Let’s look at them. In Ezekiel 37 God tells the prophet to write on two sticks and hold them together. Then the people ask what it means, and God explains it: “I will make them one nation in the land… Then they will no longer be two nations” (Ezekiel 37:22). So the sticks stand for the two kingdoms, Judah and Israel, which had split after Solomon. God says what they mean, and it isn’t two books. As for the other sheep, Jesus said that he would bring them in and that there would be “one flock and one shepherd” (John 10:16). That’s what happened when the gospel went to the Gentiles.',
+        'Let’s look at them. In Ezekiel 37 God tells the prophet to write on two sticks and hold them together. Then the people ask what it means, and God explains it: “I will make them one nation in the land… Then they will no longer be two nations” (Ezekiel 37:22). So the sticks stand for the two kingdoms, Judah and Israel, which had split after Solomon. God says what they mean, and it isn’t two books. You may say that the sticks were for writing on. Even so, he tells us what joining them means. As for the other sheep, Jesus said that he would bring them in and that there would be “one flock and one shepherd” (John 10:16). That’s what happened when the gospel went to the Gentiles.',
       keyPoints: ['Read on in Ezekiel 37: God explains the sticks himself.', 'They are two kingdoms made one.', 'The other sheep are the Gentiles, brought in through the gospel.'],
       references: ['Ezekiel 37:15-22', 'John 10:16', 'Ephesians 2:13-16'],
       followUps: [
@@ -174,16 +175,16 @@ export const bookOfMormon: Topic = {
       id: 'ldb-5',
       objection: 'Archaeology hasn’t caught up yet. Critics once laughed at things in the book that were later found. Absence of evidence is not evidence of absence.',
       response:
-        'That’s fair as far as it goes, and new things are found every year. I wouldn’t say that archaeology has proved the book false. But a missing coin is one thing. The book describes nations, cities, temples, horses, chariots, wheat and steel over a thousand years, and big wars. When that many people live in a place for that long, we usually find something. Your own church says that it takes no position on where it happened. So I’d say only this: at present, archaeology can’t be a reason to believe it. The better question is what the book teaches, and how that compares with the Bible.',
-      keyPoints: ['Don’t claim that archaeology disproves the book.', 'Large nations usually leave traces.', 'Move from the ground to the message.'],
+        'That’s fair as far as it goes, and new things are found every year. I wouldn’t say that archaeology has proved the book false. But a missing coin is one thing. The book describes nations, cities, temples, horses, chariots, wheat and steel over a thousand years, and big wars. Many old cities have been found in the Americas, but nothing in them has yet been tied to the Nephites in a way that scholars outside your church accept. I’ve heard about Nahom, and it’s interesting, but that’s in Arabia. Your own church says that it takes no position on where it happened. So I’d say only this: at present, archaeology can’t be a reason to believe it. The better question is what the book teaches, and how that compares with the Bible.',
+      keyPoints: ['Don’t claim that archaeology disproves the book.', 'So far, nothing in the Americas has been tied to the Nephites.', 'Move from the ground to the message.'],
       references: ['1 Thessalonians 5:21'],
       followUps: [
         {
           reply: 'You can’t prove the exodus or the resurrection by archaeology either. It always comes down to faith.',
-          answer: 'You’re right that I can’t dig up the resurrection. But I can stand in Jerusalem, and I can read about Pontius Pilate on a stone found at Caesarea. The New Testament names real places and rulers that others also wrote about, and it was written while people who had been there were alive. So my faith has something under it. With the Book of Mormon, I’m asked to trust not only the miracles but the nations too, and I have only one man’s word for them. Is that how it looks to you?',
+          answer: 'You’re right that I can’t dig up the resurrection. But I can stand in Jerusalem, and I can read about Pontius Pilate on a stone found at Caesarea. The New Testament names real places and rulers that others also wrote about, and it was written while people who had been there were alive. So my faith has something under it. With the Book of Mormon, I’m asked to trust not only the miracles but the nations too, and the only record of those nations is the book itself. Is that how it looks to you?',
           followUps: [
             {
-              reply: 'It isn’t only one man’s word. The Spirit has told millions of us that it is true.',
+              reply: 'It isn’t only the book. The Spirit has told millions of us that it is true.',
               answer: 'I know that is the heart of it for you, and I don’t want to brush it aside. But if the Spirit is the only evidence, then we have to be very sure that it’s the Spirit we’re hearing. John says to “test the spirits to see whether they are from God” (1 John 4:1). His test is what they say about Jesus. Could we do that? Let’s take what John says about who Jesus is and lay it beside what you’ve been taught.',
             },
           ],
@@ -338,7 +339,7 @@ export const bookOfMormon: Topic = {
       options: [
         'The angel took them back',
         'Lost on the way to Missouri',
-        'Buried again in the same hill',
+        'Sent back to Jerusalem by ship',
         'In a museum in Salt Lake City',
       ],
       answer: 0,
@@ -414,7 +415,7 @@ export const bookOfMormon: Topic = {
         'That every other church had lost the authority of God',
       ],
       answer: 2,
-      explanation: 'None of them could read the plates, so they couldn’t judge the translation.',
+      explanation: 'None of them could read the plates. The three said that God’s voice told them the translation was true.',
     },
     {
       id: 'ldb-q18',
@@ -486,11 +487,11 @@ export const bookOfMormon: Topic = {
         '“Another testament” became “the only testament”',
       ],
       answer: 0,
-      explanation: 'It is about how the Lamanites are related to the American Indians.',
+      explanation: 'The introduction is a modern page and not part of the book’s own text.',
     },
     {
       id: 'ldb-q24',
-      question: 'Which Bible do long parts of the book follow word for word?',
+      question: 'Which Bible do long parts of the book follow very closely?',
       options: [
         'The King James Bible',
         'The Revised Version',
@@ -570,7 +571,7 @@ export const bookOfMormon: Topic = {
         '“Two personages and a power”',
       ],
       answer: 1,
-      explanation: 'The book’s early teaching is far from the idea of separate Gods.',
+      explanation: 'Latter-day Saints take this to mean that the three are one in purpose.',
     },
     {
       id: 'ldb-q31',
@@ -590,11 +591,11 @@ export const bookOfMormon: Topic = {
       options: [
         'Prayer to the Father',
         'The death of Jesus',
-        'People becoming gods',
+        'Marriage for eternity',
         'Baptism in water',
       ],
       answer: 2,
-      explanation: 'It also says nothing of marriage for eternity or baptism for the dead.',
+      explanation: 'It also says nothing of baptism for the dead, or of God having once been a man.',
     },
     {
       id: 'ldb-q33',
@@ -606,7 +607,7 @@ export const bookOfMormon: Topic = {
         '“The fulness of the everlasting gospel”',
       ],
       answer: 3,
-      explanation: 'So it’s fair to ask why later teachings aren’t in it.',
+      explanation: 'Latter-day Saints say that this means what we need to be saved, and not every teaching.',
     },
     {
       id: 'ldb-q34',

@@ -367,7 +367,7 @@ export const CHARTS: Chart[] = [
     right: 'Later, 1842 to 1844',
     rows: [
       { label: 'Has God always been God?', left: '“unchangeable from all eternity to all eternity”', right: '“I will refute that idea”', topicId: 'lds-god', quote: 'he is unchangeable from all eternity to all eternity” (Moroni 8:18)', also: '“We have imagined and supposed that God was God from all eternity. I will refute that idea.”' },
-      { label: 'Who made the heavens and the earth?', left: '“I created”', right: '“the Gods” “organized and formed”', topicId: 'lds-god', quote: 'God says, “I created the heaven, and the earth.”', also: '“the Gods” do it: they “organized and formed the heavens and the earth.”' },
+      { label: 'Who made the heavens and the earth?', left: '“I created”', right: '“the Gods” “organized and formed”', topicId: 'lds-god', quote: 'He says, “I created the heaven, and the earth,”', also: '“the Gods” do it together: they “organized and formed the heavens and the earth.”' },
       { label: 'What is the Father?', left: '“a personage of spirit”', right: '“a body of flesh and bones”', topicId: 'lds-god', quote: 'The lectures printed with the revelations in 1835 called the Father “a personage of spirit.”', also: 'the Father “has a body of flesh and bones as tangible as man’s.”' },
       { label: 'What is he called?', left: '“the only living and true God”', right: '“an exalted man”', topicId: 'lds-god', quote: '“the only living and true God” (Doctrine and Covenants 20:17-19)', also: '“God himself was once as we are now, and is an exalted man' },
     ],
@@ -382,7 +382,7 @@ export const CHARTS: Chart[] = [
     no: '“The Lord”',
     neutral: true,
     rows: [
-      { label: '1832, partly in his own handwriting', verdict: 'no', topicId: 'lds-first-vision', quote: 'He mentions no second person' },
+      { label: '1832, partly in his own handwriting', verdict: 'no', topicId: 'lds-first-vision', quote: 'he mentions no second person' },
       { label: '1835, with many angels', verdict: 'yes', topicId: 'lds-first-vision', quote: 'A figure appears in a pillar of flame, then another like the first.' },
       { label: '1838, now scripture', verdict: 'yes', topicId: 'lds-first-vision', quote: 'Here the Father and the Son both appear' },
       { label: '1842, for a newspaper editor', verdict: 'yes', topicId: 'lds-first-vision', quote: 'It also has two personages.' },
