@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getTopic, type Topic } from '.';
 import { CHARTS } from './charts';
 import { MAPS, PLACES, ROUTES, placeNamed } from './maps';
-import { layoutMap } from '../lib/mapLayout';
+import { layoutMap, onMap } from '../lib/mapLayout';
 import { mapQuestion, placesIn } from '../lib/mapGame';
 
 const textOf = (t: Topic): string => JSON.stringify(t);
@@ -84,12 +84,13 @@ describe('where was it?', () => {
     }
   });
 
-  it('never offers a place that sits on top of the marked one', () => {
+  it('never offers a place too near the marked one to be told from it', () => {
     for (const { id, target } of every) {
       for (let n = 0; n < 8; n++) {
-        for (const name of mapQuestion(id, target).options.filter((o) => o !== target.name)) {
-          const other = placeNamed(name)!;
-          expect(other.lat === target.lat && other.lon === target.lon, `${id}: ${name}/${target.name}`).toBe(false);
+        const q = mapQuestion(id, target);
+        for (const name of q.options.filter((o) => o !== target.name)) {
+          const [a, b] = [onMap(placeNamed(name)!), onMap(target)];
+          expect(Math.hypot(a.x - b.x, a.y - b.y) / q.view.u, `${id}: ${name}/${target.name}`).toBeGreaterThanOrEqual(4);
         }
       }
     }

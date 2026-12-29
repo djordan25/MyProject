@@ -45,7 +45,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'The fine-tuning of the universe is due to evolution, chance, or design.', why: 'Evolution is not one of the three explanations the argument weighs. The one to list is physical necessity.' },
         { text: 'The fine-tuning of the universe is due to either chance or design.', why: 'This leaves out physical necessity, an option the lesson takes seriously. The next step would then rule out something never listed.' },
-        { text: 'The fine-tuning of the universe is plainly due to design and nothing else.', why: 'That assumes the conclusion. The argument must first list the rival explanations and then weigh them.' },
+        { text: 'The fine-tuning of the universe is plainly due to design, whatever other explanations are offered.', why: 'That assumes the conclusion. The argument must first list the rival explanations and then weigh them.' },
       ],
       [
         { text: 'It is not due to physical necessity.', why: 'That leaves chance standing, so two options remain and design does not yet follow.' },
@@ -112,7 +112,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'Either the claim was a deliberate lie or the truth.', why: 'This leaves out the option that he sincerely believed something false, which the argument has to face.' },
-        { text: 'Either the claim was a later legend, a sincere delusion, or the truth.', why: 'The first step already says Jesus made the claim. The options here are about a claim he made himself.' },
+        { text: 'Either the claim was a legend added later, a sincere delusion, or the truth.', why: 'The first step already says Jesus made the claim. The options here are about a claim he made himself.' },
         { text: 'The claim was too great to be anything but the truth.', why: 'That assumes the conclusion. The other possibilities have to be set out before they can be ruled out.' },
       ],
       [
@@ -142,7 +142,7 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'That no verse about Jesus is really in dispute among translators is shown by Thomas’s words to him: “My Lord and my God!” (John 20:28).', why: 'The lesson grants that the disagreements are real. The point is that the belief does not depend on them.' },
       ],
       [
-        { text: 'So each disputed verse must be defended in our own Bible’s wording, or the belief itself will be at risk.', why: 'This is the opposite of what follows. The belief rests on undisputed passages, so no single verse carries it.' },
+        { text: 'So each disputed verse must be defended in the wording of our own Bible, even where scholars doubt it, or the belief itself will be at risk.', why: 'This is the opposite of what follows. The belief rests on undisputed passages, so no single verse carries it.' },
         { text: 'So each disputed verse should be given up as mistranslated, since the belief does not need any of them.', why: 'Granting a verse for the sake of argument is not admitting it is wrong. Each is still weighed on its merits.' },
         { text: 'So each disputed verse can be weighed on its merits, and the belief will stand or fall with the result.', why: 'The premises say the belief rests on undisputed passages, so it does not stand or fall with a disputed one.' },
       ],
@@ -159,7 +159,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'Roman and Jewish writers within about a century confirm that Jesus rose from the dead and is the Son of God.', why: 'The lesson says to keep the claim modest: they confirm the frame of the story, not the resurrection.' },
-        { text: 'Christian writers within about a century confirm that Jesus was executed under Pilate and was soon worshiped.', why: 'The conclusion is about testimony from outside the church. Christian writers cannot supply that.' },
+        { text: 'Christian writers within about a century, beginning with Paul, confirm that Jesus was executed under Pilate and was soon worshiped.', why: 'The conclusion is about testimony from outside the church. Christian writers cannot supply that.' },
         { text: 'Roman and Jewish writers within about a century confirm that there were Christians in the empire.', why: 'Too weak: nobody denies that Christians existed. The step needs what they say about Jesus’ execution and worship.' },
       ],
       [
@@ -186,7 +186,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'So archaeology has proved that the Bible is true in all it says.', why: 'The lesson warns against “archaeology proves the Bible.” It confirms much and leaves most things untouched.' },
         { text: 'So the writers must also be right about the miracles they describe.', why: 'This goes further than the premises. A writer correct where tested has earned a hearing elsewhere, not proof.' },
-        { text: 'So the hard questions about the earliest periods can safely be set aside.', why: 'That does not follow, and the lesson says an honest apologist knows those questions and grants what is true in them.' },
+        { text: 'So the hard questions that remain about the earliest periods can safely be set aside.', why: 'That does not follow, and the lesson says an honest apologist knows those questions and grants what is true in them.' },
       ],
     ],
   },
@@ -227,7 +227,7 @@ export const TRAPS: ArgumentTraps[] = [
     traps: [
       [
         { text: 'The Quran affirms that the Torah and Gospel as first given to Moses and Jesus were God’s inspired and authoritative word.', why: 'That leaves room for a lost original. The step must be about the books Jews and Christians held in Muhammad’s day.' },
-        { text: 'The Quran affirms that every teaching held by Jews and Christians in Muhammad’s day was God’s inspired and authoritative word.', why: 'Overstated: the Quran affirms their scriptures, not everything they taught. The dilemma is only about the books.' },
+        { text: 'The Quran affirms that every teaching and custom held by the Jews and Christians of Arabia in Muhammad’s day was God’s inspired and authoritative word.', why: 'Overstated: the Quran affirms their scriptures, not everything they taught. The dilemma is only about the books.' },
         { text: 'The Quran speaks with respect of the Torah and Gospel possessed by Jews and Christians in Muhammad’s day.', why: 'Too weak: respect is not enough. The dilemma needs the Quran to affirm those books as God’s authoritative word.' },
       ],
       [
@@ -243,7 +243,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'If corrupted, the Quran is false, because it contradicts them on Jesus’ death, deity and resurrection.', why: 'Contradicting corrupted books would be no fault. On this side the trouble is that the Quran affirms them.' },
         { text: 'If corrupted, the Bible is false, because God’s words cannot be changed.', why: 'Wrong subject: this step must say what follows for the Quran if the books it affirms were corrupted.' },
-        { text: 'If corrupted, the Quran is harder to check, because the books it points to can no longer be trusted.', why: 'Too weak: the Quran affirms those books, so their corruption would make it mistaken, not merely hard to check.' },
+        { text: 'If corrupted, the Quran is harder to check, because the books that it tells people to consult can no longer be trusted.', why: 'Too weak: the Quran affirms those books, so their corruption would make it mistaken, not merely hard to check.' },
       ],
       [
         { text: 'Therefore, either way, the Bible is proved to be the word of God.', why: 'This goes further than the premises: they show a problem in the Quran, not yet the truth of the Bible.' },
@@ -264,7 +264,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Muhammad’s message differs from the earlier revelation on matters that are not central to it.', why: 'Too weak: the argument needs a denial of what is central, the Father and the Son and Christ’s death.' },
         { text: 'Muhammad’s message denies everything that the earlier revelation teaches.', why: 'Overstated: the lesson points to the central denials only. The Quran itself says the Torah and Gospel came from God.' },
-        { text: 'Muhammad’s message denies the Father and the Son and the death of Christ, which Christians hold dear.', why: 'What Christians hold dear proves nothing. The step must say these things are central to God’s earlier revelation.' },
+        { text: 'Muhammad’s message denies the Father and the Son and the death of Christ, which Christians everywhere hold dear and do not want to give up.', why: 'What Christians hold dear proves nothing. The step must say these things are central to God’s earlier revelation.' },
       ],
       [
         { text: 'Therefore, nothing in Muhammad’s message is true.', why: 'This goes further than the premises: they show the message is not from God, not that every statement in it is false.' },
@@ -295,7 +295,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Either way, the Sahih hadith are shown to be unreliable.', why: 'The premises leave open whether the hadith are reliable. The conclusion is what follows on both sides.' },
         { text: 'Either way, the Quran is shown to have been corrupted beyond recovery.', why: 'This goes further than the premises: they undermine the claim of perfect, verified preservation, and no more.' },
-        { text: 'Either way, the Bible is shown to be better preserved than the Quran.', why: 'The premises say nothing about the Bible, so no conclusion about it can follow from them.' },
+        { text: 'Either way, the Bible is shown to have been better preserved and better verified than the Quran.', why: 'The premises say nothing about the Bible, so no conclusion about it can follow from them.' },
       ],
     ],
   },
@@ -314,7 +314,7 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'Writers outside Islam were describing him and his movement at about the time the Muslim account was written.', why: 'Then they would not be earlier witnesses. The argument needs them to have written within ten to thirty years.' },
       ],
       [
-        { text: 'So the traditional account should be set aside, and the earlier witnesses believed wherever the two differ.', why: 'This goes too far: the lesson does not trust the outsiders over Muslim sources as a rule. It asks for testing.' },
+        { text: 'So the traditional account should be set aside as worthless, and the earlier witnesses believed wherever the two differ.', why: 'This goes too far: the lesson does not trust the outsiders over Muslim sources as a rule. It asks for testing.' },
         { text: 'So Muhammad probably never lived, and the traditional account was made up afterward.', why: 'The lesson says not to use this claim. The outside writers show the opposite: they name him.' },
         { text: 'So these earlier witnesses should be tested against the traditional account, which can be taken on its own word.', why: 'This is reversed. The earlier date is what gives the outside witnesses their use as a check.' },
       ],
@@ -326,7 +326,7 @@ export const TRAPS: ArgumentTraps[] = [
     traps: [
       [
         { text: 'Christians hold that Muhammad’s example, as recorded in the sound hadith, ought to bind every Muslim.', why: 'What Christians think binds no one. The argument works only from what Sunni Islam itself holds.' },
-        { text: 'Many Sunnis are troubled by parts of Muhammad’s example as recorded in the sound hadith.', why: 'The lesson grants this, but the argument needs what Sunni doctrine holds: that the example is binding.' },
+        { text: 'Many Sunnis today are troubled by some parts of Muhammad’s example as it is recorded in the sound hadith.', why: 'The lesson grants this, but the argument needs what Sunni doctrine holds: that the example is binding.' },
         { text: 'The Quran says there is a good example in the messenger of Allah (Quran 33:21).', why: 'The verse alone does not mention the hadith. The step must say the recorded example is held to be binding.' },
       ],
       [
@@ -348,17 +348,17 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Sunni Islam honors the companions as the best generation of Muslims.', why: 'Honor alone is not enough. The step must say the Quran and hadith are accepted on the companions’ word.' },
         { text: 'The Quran says that Allah is pleased with the first emigrants and helpers (Quran 9:100).', why: 'True, but it does not say what Sunni Islam rests on the companions, and the conclusion’s “what rests on it” needs that.' },
-        { text: 'Christians accept the New Testament on the word of the apostles, who argued and were reconciled.', why: 'This is the other half of the lesson’s comparison. The argument needs what Sunni Islam rests on the companions.' },
+        { text: 'Christians accept the New Testament on the word of the apostles, who sometimes argued with one another and were reconciled.', why: 'This is the other half of the lesson’s comparison. The argument needs what Sunni Islam rests on the companions.' },
       ],
       [
         { text: 'Books that Sunnis do not accept record that leading companions fought and killed one another.', why: 'The lesson takes its facts from the books Sunnis trust most. A Sunni need not answer for books he rejects.' },
         { text: 'Its most trusted books record that Muhammad called his own generation the best of people (Sahih al-Bukhari 6429).', why: 'True, but this supports the doctrine. The argument needs the reports that put it in question.' },
-        { text: 'Its most trusted books record that the companions, like all people, were not free from sin or from honest mistakes.', why: 'Too weak: Sunni scholars already say uprightness is not sinlessness, so this raises no difficulty for the doctrine.' },
+        { text: 'Its most trusted books record that the companions, like all people before and after them, were not free from sin or from honest mistakes, as Sunni scholars themselves have always been ready to say.', why: 'Too weak: Sunni scholars already say uprightness is not sinlessness, so this raises no difficulty for the doctrine.' },
       ],
       [
         { text: 'Therefore none of the companions was upright, and what rests on their word is false.', why: 'This goes too far. A sinner can tell the truth; the premises only remove the right to assume uprightness.' },
         { text: 'Therefore the companions were sinners, as all people are, and were not free from error.', why: 'Sunni scholars already grant this. The conclusion concerns whether the uprightness of all can simply be assumed.' },
-        { text: 'Therefore the testimony of the apostles is shown to be true, and what rests on it needs no other support.', why: 'The premises say nothing about the apostles. The lesson’s comparison comes later and does not settle every question.' },
+        { text: 'Therefore the testimony of the apostles to Jesus is shown to be true, and what rests on it needs no other support at all.', why: 'The premises say nothing about the apostles. The lesson’s comparison comes later and does not settle every question.' },
       ],
     ],
   },
@@ -367,7 +367,7 @@ export const TRAPS: ArgumentTraps[] = [
     heading: 'The dilemma: who handed down the Quran?',
     traps: [
       [
-        { text: 'Most of Muhammad’s leading companions did in fact disobey his clear appointment of Ali.', why: 'The lesson takes no side on whether Ali was appointed. The step only reports what the Shia account says.' },
+        { text: 'It is a settled fact that most of Muhammad’s leading companions disobeyed his clear appointment of Ali.', why: 'The lesson takes no side on whether Ali was appointed. The step only reports what the Shia account says.' },
         { text: 'On the Sunni account, all of Muhammad’s companions are trustworthy witnesses.', why: 'True, but the dilemma is drawn from the Shia account. This gives no reason to question the companions.' },
         { text: 'On the Shia account, companions such as Salman, Abu Dharr, al-Miqdad and Ammar stood by Ali.', why: 'True, but the dilemma turns on the many who are said to have set the appointment aside, not the few.' },
       ],
@@ -384,7 +384,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Either way the Sunni account of the companions is shown to be the right one.', why: 'The lesson says plainly that this is not an argument for the Sunni side.' },
         { text: 'Either way the Quran in Shia hands is shown to have been altered.', why: 'This goes too far: the premises raise a difficulty about confidence. They do not show that anything was altered.' },
-        { text: 'Either way the Shia account of the companions is shown to be mistaken, and Ali was never appointed.', why: 'Only the first side points that way, and even there only as strong evidence, not as proof.' },
+        { text: 'Either way the Shia account of the companions is shown to be mistaken, and Ali was never appointed by Muhammad.', why: 'Only the first side points that way, and even there only as strong evidence, not as proof.' },
       ],
     ],
   },
@@ -400,7 +400,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Sunni Muslims hold that what those generations reported about Muhammad is reliable and binding.', why: 'True, but this argument is put to the Quran-only Muslim, and the next step starts from his rejection of the reports.' },
         { text: 'Christians hold that what those generations reported about Muhammad is too unreliable to use.', why: 'The argument tests the Quran-only view by its own standard. What Christians think of the reports is beside the point.' },
-        { text: 'Quran-only Muslims hold that the Quran was written early and recited by the whole community.', why: 'The lesson grants this, but the dilemma needs their judgment on the reports about Muhammad, not on the Quran.' },
+        { text: 'Quran-only Muslims hold that the Quran was written down early and was recited by the whole community.', why: 'The lesson grants this, but the dilemma needs their judgment on the reports about Muhammad, not on the Quran.' },
       ],
       [
         { text: 'If their reports are that unreliable, the wholesale rejection of the rest is unjustified. If they are reliable enough for that, the reports of how the Quran was written, collected and standardized are in doubt as well.', why: 'The two halves are swapped. Unreliable reports justify rejection, and reliable ones put nothing in doubt.' },
@@ -408,7 +408,7 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'Their reports are that unreliable, so the reports of how the Quran was written, collected and standardized are in doubt as well.', why: 'This takes one side as settled. The argument leaves both open, which is why it concludes “either way.”' },
       ],
       [
-        { text: 'Either way, the Quran is shown to be as unreliable as the reports of those who handed it down.', why: 'This goes too far: the premises show that two positions cannot be held together, not that the Quran is unreliable.' },
+        { text: 'Either way, the Quran is shown to be just as unreliable as the many reports about Muhammad that were handed down with it.', why: 'This goes too far: the premises show that two positions cannot be held together, not that the Quran is unreliable.' },
         { text: 'Either way, the Quran-only Muslim is bound to accept the hadith as binding.', why: 'The premises do not show that the hadith are binding, only that the witnesses cannot be dismissed wholesale.' },
         { text: 'Either way, the hadith are shown to be as reliable as the Quran.', why: 'The lesson grants a real difference between them. The premises do not make the two equal.' },
       ],
@@ -419,7 +419,7 @@ export const TRAPS: ArgumentTraps[] = [
     heading: 'What turns on the disputed books',
     traps: [
       [
-        { text: 'The Protestant Bible is the true one, and the other main traditions have added false books at the edge of the Old Testament.', why: 'The lesson says never to call another church’s Bible wrong or its books false. The step only says where the lists differ.' },
+        { text: 'The Protestant Bible, with its sixty-six books, is the only true one, and all the other main traditions have added false books of their own at the edge of the Old Testament.', why: 'The lesson says never to call another church’s Bible wrong or its books false. The step only says where the lists differ.' },
         { text: 'Most of the main traditions share some New Testament books and some of the Hebrew Bible, and differ over the rest.', why: 'Too weak: if only some books were shared, the center of the faith might lie in the disputed ones.' },
         { text: 'The Jewish Bible has 24 books and the Protestant Old Testament 39, though the content of the two is the same.', why: 'True, but it is about counting. The step must say what all the traditions share and where they differ.' },
       ],
@@ -429,7 +429,7 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'The books at the edge of the Old Testament are, for the most part, Jewish writings from the last centuries before Christ.', why: 'True, but it does not say where the center of the faith is taught, so the conclusion does not follow.' },
       ],
       [
-        { text: 'So the disagreement over the list is about the edge of the Old Testament, and nothing at all turns on it.', why: 'Goes too far. The lesson says it would be untrue to say that nothing turns on these books.' },
+        { text: 'So the disagreement over the list is only about the edge of the Old Testament, and nothing that anyone believes turns on it.', why: 'Goes too far. The lesson says it would be untrue to say that nothing turns on these books.' },
         { text: 'So the Protestant list is the right one, and the longer Bibles of the other traditions are wrong.', why: 'The premises say what is shared, not which list is right. The lesson says never to call another Bible wrong.' },
         { text: 'So Christians do not really disagree about which books belong in the Bible.', why: 'The lists do differ, and the lesson says to admit it plainly. The conclusion is about what turns on the difference.' },
       ],
@@ -440,14 +440,14 @@ export const TRAPS: ArgumentTraps[] = [
     heading: 'How to use this',
     traps: [
       [
-        { text: 'Jesus and the apostles give a list of the books of Scripture, and it is the list of the Hebrew Bible.', why: 'Overstated. They give no list; the lesson says only that they treat the Scriptures as a known body of writings.' },
+        { text: 'Jesus and the apostles give a full list of the books of Scripture, name by name, and it is the same as the list of the Hebrew Bible that the Jews use today.', why: 'Overstated. They give no list; the lesson says only that they treat the Scriptures as a known body of writings.' },
         { text: 'A council of rabbis at Jamnia fixed the Hebrew canon in about AD 90, and it shut these books out.', why: 'The lesson says to drop this old story. Scholars no longer hold it, and it says nothing of Jesus and the apostles.' },
         { text: 'Jesus argued with the Pharisees and the Sadducees about many things, and the Gospels record those arguments.', why: 'True, but it misses the point: what they are never recorded arguing about is which books were Scripture.' },
       ],
       [
         { text: 'None of these books is in the Hebrew Bible, and the New Testament writers show no knowledge of any of them.', why: 'Overstated. The lesson says the writers knew them: most commentators see the martyrs of 2 Maccabees in Hebrews 11:35.' },
         { text: 'These were Greek books, foreign to the Jews of the land of Israel, and so no New Testament writer used them.', why: 'The lesson calls this too simple: some of these books were read in the land of Israel in their original languages.' },
-        { text: 'No New Testament writer quotes one of these books, and a book that the New Testament does not quote is not Scripture.', why: 'That test would shut out Esther, Ecclesiastes and the Song of Songs, which the New Testament does not quote either.' },
+        { text: 'No New Testament writer quotes one of these books with a formula such as “it is written,” and a book that the New Testament does not quote is not Scripture.', why: 'That test would shut out Esther, Ecclesiastes and the Song of Songs, which the New Testament does not quote either.' },
       ],
       [
         { text: 'In the fourth century the whole church agreed that books such as Wisdom, Sirach, Judith and Tobit are not in the canon.', why: 'Overstated. Augustine and the North African councils took the other view; the early church spoke with two voices.' },
@@ -456,7 +456,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'So it is proved that these books are not Scripture, and Christians have no reason to read them.', why: 'Too strong twice over: the lesson calls the evidence short of proof, and says to read these books.' },
-        { text: 'So these books are false, and the Catholic and Orthodox churches were wrong to keep them in their Bibles.', why: 'The premises do not show the books false. The lesson says they deserve respect and grants the strength of the other case.' },
+        { text: 'So these books are false from beginning to end, the Catholic and Orthodox churches were wrong to keep them in their Bibles, and Christians today should not be reading them at all.', why: 'The premises do not show the books false. The lesson says they deserve respect and grants the strength of the other case.' },
         { text: 'So nobody can say whether these books are Scripture, and the question is best left alone.', why: 'Too weak. The lesson calls the evidence real, and teaches you to state your own position modestly.' },
       ],
     ],
@@ -466,13 +466,13 @@ export const TRAPS: ArgumentTraps[] = [
     heading: 'Why four',
     traps: [
       [
-        { text: 'All scholars agree that Matthew, Mark, Luke and John were written by eyewitnesses, within a few years of the crucifixion.', why: 'Overstated in every part. The lesson says most scholars, the first century, and within about seventy years.' },
+        { text: 'All scholars, skeptical ones included, agree that Matthew, Mark, Luke and John were written by eyewitnesses, within a few years of the crucifixion.', why: 'Overstated in every part. The lesson says most scholars, the first century, and within about seventy years.' },
         { text: 'The Council of Nicaea in AD 325 chose Matthew, Mark, Luke and John as the four Gospels of the church.', why: 'The lesson says Nicaea made no ruling about the books, and a council’s choice would not show the four are early.' },
         { text: 'Around AD 180 Irenaeus, in Gaul, argued that there are four Gospels, Matthew, Mark, Luke and John, and no more.', why: 'True, but it shows the four were accepted by then. The argument needs when they were written.' },
       ],
       [
         { text: 'Of the other gospels, not one has any serious defender of a first-century date.', why: 'Overstated. The lesson says Thomas has serious defenders of an early date, and that you should say so.' },
-        { text: 'The other gospels, Thomas included, are all forgeries written under the false names of apostles.', why: 'The lesson says not to call them forgeries as a class, and the argument is about dates, not names.' },
+        { text: 'The other gospels, Thomas included, are all forgeries, written by heretics under the false names of apostles.', why: 'The lesson says not to call them forgeries as a class, and the argument is about dates, not names.' },
         { text: 'The other gospels are all in print, and good translations of them are in any bookshop.', why: 'True, and worth saying, but it does not tell us when those books were written.' },
       ],
       [
@@ -482,7 +482,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'So the other gospels are worthless forgeries, and no one has any reason to read them.', why: 'The lesson says not to call them forgeries as a class, and encourages people to read them.' },
-        { text: 'So everything in the Gospels the churches kept is proved true, and nothing in the other gospels is.', why: 'The premises are about which sources are earlier. Earlier is stronger evidence; it is not proof of every word.' },
+        { text: 'So everything in the Gospels the churches kept is proved to be true, and nothing in the other gospels, whatever their date, can tell us anything about Jesus.', why: 'The premises are about which sources are earlier. Earlier is stronger evidence; it is not proof of every word.' },
         { text: 'So there were no other gospels in the early church, and early Christians never disagreed with one another.', why: 'The lesson says to grant both. Denying them loses the trust of anyone who has read a little.' },
       ],
     ],
@@ -493,12 +493,12 @@ export const TRAPS: ArgumentTraps[] = [
     traps: [
       [
         { text: 'The churches asked whether a book carried the name of an apostle, and received every book that did.', why: 'The lesson says the opposite: the churches did not take a book just because it carried a great name.' },
-        { text: 'The bishops asked which books they preferred, and a single vote settled the list for churches everywhere.', why: 'The lesson says no single vote created the New Testament, and nobody had the power to impose a list on everyone.' },
+        { text: 'The bishops asked one another which books they preferred, and in the end a single vote at a council settled the list for the churches everywhere, whatever each had been using before.', why: 'The lesson says no single vote created the New Testament, and nobody had the power to impose a list on everyone.' },
         { text: 'The churches asked whether a book was popular, and whether those who read it loved and respected it.', why: 'The Shepherd was among the most popular books and was still not counted. The tests were origin, teaching and long use.' },
       ],
       [
         { text: 'The Shepherd of Hermas was not counted because it was a forgery of heretics, and it was not worth reading.', why: 'The lesson says the reverse: it was a good book, to be read. Its fault was its date.' },
-        { text: 'The Shepherd of Hermas was one of the most popular books in the early church, and Irenaeus and Clement of Alexandria quoted it as Scripture.', why: 'True, but it leaves out why the book was not counted: it was written after the apostles’ time.' },
+        { text: 'The Shepherd of Hermas was one of the most popular books in the early church, and writers as early as Irenaeus and Clement of Alexandria quoted it as Scripture.', why: 'True, but it leaves out why the book was not counted: it was written after the apostles’ time.' },
         { text: 'The Shepherd of Hermas was in the New Testament of every church until the bishops voted it out.', why: 'Overstated. Some read it as Scripture, but the reason on record for not counting it is its date, not a vote.' },
       ],
       [
@@ -508,7 +508,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'So the New Testament was never in any doubt, and no book now in it was ever questioned.', why: 'The lesson says to grant that the edge was unsettled for centuries. Only the center was firm early.' },
-        { text: 'So the canon was arbitrary, because a few books at the edge were received in some places and not in others.', why: 'It does not follow. The premises show tests of date and origin applied in the open, which is not arbitrary.' },
+        { text: 'So the canon was arbitrary from the start, because a few books at the edge were received in some places and not in others, and no one can now say why the list ended where it did.', why: 'It does not follow. The premises show tests of date and origin applied in the open, which is not arbitrary.' },
         { text: 'So the books that were honored but not counted are worthless, and Christians should not read them.', why: '“Not Scripture” is a different verdict from “not worth reading.” The lesson says these books are well worth reading.' },
       ],
     ],
@@ -520,11 +520,11 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'Many Muslims grow up hearing that the Quran is from God, and Christians do not accept that it is.', why: 'True, but the argument tests one reason given for it: that the text is the same down to the last letter.' },
         { text: 'Many Muslims grow up hearing that there is one Quran, and there is no real substance behind that confidence.', why: 'The lesson says the opposite: the written consonants have been remarkably stable, and you should say so plainly.' },
-        { text: 'Many Muslims quote the verse, “We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9).', why: 'That is the verse quoted, but the claim under test is the argument built on it: sameness as proof.' },
+        { text: 'Many Muslims quote the verse, “We, even We, reveal the Reminder, and lo! We verily are its Guardian” (Quran 15:9), and they are sincere in what they believe about it.', why: 'That is the verse quoted, but the claim under test is the argument built on it: sameness as proof.' },
       ],
       [
         { text: 'Muslim scholars have always taught that the Quran is recited in several authorized readings, which differ only in details of pronunciation.', why: 'Too weak. Pronunciation is most of it, but the readings also differ in some words, and the argument needs that.' },
-        { text: 'Critics of Islam have discovered that the Quran exists in several versions, which differ in a great many words.', why: 'The lesson offers this as what Muslim scholars themselves teach, and says differences of wording are far fewer than those of pronunciation.' },
+        { text: 'Critics of Islam have discovered, against the word of every Muslim scholar, that the Quran exists in several versions, which differ in a great many words and in what they teach.', why: 'The lesson offers this as what Muslim scholars themselves teach, and says differences of wording are far fewer than those of pronunciation.' },
         { text: 'The seven ahruf of the hadith are the seven readings, so the Prophet himself named the readings in use today.', why: 'Muslim scholars say firmly that they are not the same: the seven readers had not been born when the Prophet spoke.' },
       ],
       [
@@ -535,7 +535,7 @@ export const TRAPS: ArgumentTraps[] = [
       [
         { text: 'So the Quran is hopelessly corrupt, and Muslims cannot know what it says.', why: 'The lesson says you are not saying this. The readings agree on the overwhelming bulk of the text.' },
         { text: 'So the Quran is not from God, and the Muslim account of the readings is false.', why: 'Goes beyond the premises. They remove one proof, and the lesson says a Christian need not show that account false.' },
-        { text: 'So differences of wording undo the Quran, while the differences in the New Testament manuscripts do not matter.', why: 'That uses two sets of scales. The lesson asks for one standard for both books.' },
+        { text: 'So differences of wording undo the Quran, while the many differences of wording in the manuscripts of the New Testament do not matter and need not be mentioned.', why: 'That uses two sets of scales. The lesson asks for one standard for both books.' },
       ],
     ],
   },

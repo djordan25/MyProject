@@ -10,7 +10,7 @@ import { openingSpeech, say, sayCard, type Speech } from '../lib/cardSpeech';
 import { snippet } from '../lib/games';
 import { showField } from '../lib/keyboard';
 import { loadPassages, type Passage } from '../lib/passages';
-import { CONFIDENCE, currentProgress, daysTo, daysUntilReview, inDays, useProgress, type Confidence } from '../lib/progress';
+import { CONFIDENCE, currentProgress, daysTo, inDays, reviewAfter, useProgress, type Confidence } from '../lib/progress';
 import { KIND_LABEL, parseRef } from '../lib/references';
 import { spoken } from '../lib/spoken';
 import { compareRecall, firstLetters, suggestFromRecall, verseText, type RecallMode } from '../lib/verses';
@@ -124,7 +124,8 @@ const SHORT: Record<Confidence, string> = { again: 'Again', shaky: 'Shaky', soli
 function Rate({ card, answer, shown, todo, ask = 'How did yours compare?', full, suggested, onAnswer, onNext, children }: Pick<CardProps<CardOf<'objection' | 'recite'>>, 'card' | 'answer' | 'onAnswer' | 'onNext'> & {
   shown: boolean; todo: string; ask?: string; full: boolean; suggested?: Confidence; children: ReactNode;
 }) {
-  const review = useProgress().review[card.id];
+  const p = useProgress();
+  const review = p.review[card.id];
   const dated = full && !('after' in card);
   if (answer !== undefined) {
     const level = CONFIDENCE.find((r) => r.id === answer)?.label;
@@ -139,7 +140,7 @@ function Rate({ card, answer, shown, todo, ask = 'How did yours compare?', full,
         {CONFIDENCE.filter((r) => full || r.id !== 'teach').map(({ id, label }) => {
           return (
             <CardButton key={id} className={`fbtn${id === suggested ? ' suggested' : ''}`} onClick={() => onAnswer(id)}>
-              {dated ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{inDays(daysUntilReview(review, id))}</small></span> : full ? SHORT[id] : label}
+              {dated ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{inDays(daysTo(reviewAfter(p, card.id, id).due))}</small></span> : full ? SHORT[id] : label}
             </CardButton>
           );
         })}
@@ -305,7 +306,7 @@ function ReciteCard(props: CardProps<CardOf<'recite'>>) {
       <h2>{card.ref}</h2>
       {passage === null && <NoText />}
       {seen
-        ? <p key="verse" className={`fverse fanswer${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text} </span>) : text}</p>
+        ? <p key="verse" className={`fverse fanswer${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text}</span>) : text}</p>
         : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
       {typing && !shown && help !== 'read' && <Draft label="Type the verse" value={draft} onChange={setDraft} />}
     </Shell>

@@ -95,7 +95,11 @@ export interface Attempt {
   answers: ExamAnswer[];
 }
 
-const key = (trackId: string) => `apologetics-exam-${trackId}`;
+const EXAM_KEY = 'apologetics-exam-';
+const key = (trackId: string) => EXAM_KEY + trackId;
+
+/** Forgets every exam under way, when the progress it belongs to is reset or replaced. */
+export const clearAttempts = (): void => store.keys().filter((k) => k.startsWith(EXAM_KEY)).forEach((k) => store.set(k, null));
 
 export function loadAttempt(trackId: string): Attempt | null {
   try {

@@ -27,6 +27,8 @@ export interface Round {
   had?: string[];
   /** Asked for after the day's own round was done. */
   extra?: boolean;
+  /** One lesson's cards, not the day's. */
+  lesson?: boolean;
 }
 
 const KEY = 'apologetics-feed';
@@ -42,18 +44,20 @@ const roundOf = (cards: Card[], audience: Audience | null, step: string, p: Prog
 export const newRound = (audience: Audience | null, p: Progress = currentProgress(), now = Date.now()): Round => roundOf(buildFeed(p, audience, now), audience, stepKey(p, audience), p, now);
 
 /** The next cards of one lesson. */
-export const newLesson = (topic: Topic, p: Progress = currentProgress(), now = Date.now()): Round => roundOf(buildLesson(p, topic, now), null, '', p, now);
+export const newLesson = (topic: Topic, p: Progress = currentProgress(), now = Date.now()): Round => ({ ...roundOf(buildLesson(p, topic, now), null, '', p, now), lesson: true });
 
 /** Whether a saved record has all that the feed needs to show it. */
 const isWhole = (r: Round | null): r is Round =>
   Boolean(r?.answers) && Array.isArray(r!.cleared) && Array.isArray(r!.cards) && r!.cards.every((c) => typeof c?.key === 'string' && typeof c.kind === 'string') && r!.at >= 0;
 
-/** The round under way on this device, unless it is from another day, for someone else, or has been overtaken. */
+/** The round under way on this device, unless it is from another day or for someone else. A challenge or exam it ends on is gone once passed. */
 export function savedRound(audience: Audience | null, now = Date.now()): Round | null {
   try {
     const r = JSON.parse(store.get(KEY) ?? 'null') as Round | null;
     if (!isWhole(r) || r.day !== localDate(now) || r.audience !== audience) return null;
-    return r.step && r.step !== stepKey(currentProgress(), audience) ? null : r;
+    if (!r.step || r.step === stepKey(currentProgress(), audience)) return r;
+    const cards = r.cards.filter((c) => c.kind !== 'step');
+    return cards.length ? { ...r, step: '', cards, at: Math.min(r.at, cards.length) } : null;
   } catch {
     return null; // a damaged record: start again
   }
@@ -110,8 +114,11 @@ export const rightIn = (r: Round): number => {
   return new Set(right.map((c) => (isReturn(c) ? c.key.slice(0, -1) : c.key))).size;
 };
 
-/** Marks a lesson read once every part of it has been swiped through, and records its quiz once the feed has asked enough of it. */
-function settle(topicId: string): boolean {
+/**
+ * Marks a lesson read once every part of it has been swiped through, and records its quiz once enough of its questions have
+ * been asked. Called after anything that may have been the last of it, wherever that was done. True if it is cleared now.
+ */
+export function settle(topicId: string): boolean {
   const topic = getTopic(topicId);
   if (!topic || topicCleared(currentProgress(), topic)) return false;
   if (ideasSeen(currentProgress(), topic)) progress.markLessonRead(topicId);
@@ -128,7 +135,7 @@ export function answerCard(r: Round, card: Card, a: Answer): Round {
   record(card, a);
   let next: Round = { ...r, answers: { ...r.answers, [card.key]: a }, cards: withReturn(r.cards, card.key, a) };
   if ('topicId' in card && card.topicId) next = settled(next, card.topicId);
-  if (left(r) > 0 && left(next) === 0) progress.finishRound();
+  if (!r.lesson && left(r) > 0 && left(next) === 0) progress.finishRound();
   return next;
 }
 

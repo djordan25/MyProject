@@ -24,9 +24,12 @@ export interface MapView {
 const ASPECT = 1.5;
 const MIN_H = 7;
 
+/** A place's position on the map, in the same units as the land. */
+export const onMap = (p: Place) => ({ x: p.lon * MAP_X_SCALE, y: -p.lat });
+
 /** Frames the places with a margin and spreads badges that would overlap. Coordinates match the land path. */
 export function layoutMap(places: Place[]): MapView {
-  const pts = places.map((place) => ({ place, x: place.lon * MAP_X_SCALE, y: -place.lat }));
+  const pts = places.map((place) => ({ place, ...onMap(place) }));
   const xs = pts.map((p) => p.x);
   const ys = pts.map((p) => p.y);
   let w = Math.max(...xs) - Math.min(...xs);

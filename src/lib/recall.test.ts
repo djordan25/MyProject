@@ -42,6 +42,16 @@ describe('recall practice', () => {
     expect(wordMatches('creeds', 'creed')).toBe(false);
   });
 
+  it('does not take the opposite of a word for a slip', () => {
+    for (const [a, b] of [['dependent', 'independent'], ['morality', 'immorality'], ['certainty', 'uncertainty'], ['theism', 'atheism'], ['exclusivity', 'inclusivity'], ['decreasing', 'increasing']]) {
+      expect(wordMatches(a, b), `${a} for ${b}`).toBe(false);
+      expect(wordMatches(b, a), `${b} for ${a}`).toBe(false);
+      expect(wordMatches(a, a)).toBe(true);
+    }
+    expect(wordMatches('indepedent', 'independent')).toBe(true);
+    expect(wordMatches('erliability', 'reliability')).toBe(true);
+  });
+
   it('never prints a key line before asking for its missing word', () => {
     for (const t of topics) {
       const round = recallRound([t], { quizLog: {}, quizDue: {} }, 100);

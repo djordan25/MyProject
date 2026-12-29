@@ -14,6 +14,7 @@ import RefText from '../components/RefText';
 import Seal from '../components/Seal';
 import StartCard from '../components/StartCard';
 import { coverOf } from '../lib/feed';
+import { settle } from '../lib/feedState';
 import { buzz } from '../lib/haptics';
 import { placeVisuals } from '../lib/lessonSteps';
 import { isNative } from '../lib/native';
@@ -187,7 +188,7 @@ function Text({ topic }: { topic: Topic }) {
         {read ? (
           <span className={`lesson-done${finished ? ' now' : ''}`} role="status"><AwardSeal id="done" on /> Lesson read</span>
         ) : (
-          <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => { progress.markLessonRead(topic.id); setFinished(true); buzz('success'); }}>Mark it as read</EdButton>
+          <EdButton variant="secondary" leadingIcon={<EdIcon name="Check" size="sm" />} onClick={() => { progress.markLessonRead(topic.id); settle(topic.id); setFinished(true); buzz('success'); }}>Mark it as read</EdButton>
         )}
         <EdButton asChild variant="primary"><Link to={`/practice?topic=${topic.id}`}>Practice the objections <EdIcon name="ArrowRight" size="sm" aria-hidden /></Link></EdButton>
       </div>

@@ -8,6 +8,7 @@ describe('searching everything', () => {
     expect(fold('Gerd Lüdemann and Lemaître')).toBe('gerd ludemann and lemaitre');
     expect(wordsOf('“son of God”, Trinity?')).toEqual(['son', 'of', 'god', 'trinity']);
     expect(wordsOf('Qur’an 4:157.')).toEqual(['quran', '4:157']);
+    expect(wordsOf('Al-Qur’an, Qur’anic, Koranic')).toEqual(['quran', 'quranic', 'quranic']);
     expect(wordsOf('a "')).toEqual([]);
   });
 

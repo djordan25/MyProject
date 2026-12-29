@@ -1,5 +1,5 @@
 import { MAPS, PLACES, placeNamed, type Place } from '../content/maps';
-import { layoutMap, type MapView } from './mapLayout';
+import { layoutMap, onMap, type MapView } from './mapLayout';
 import { shuffle } from './shuffle';
 
 /** One question of "Where was it?": a lesson's map with one place marked, to be named from four. */
@@ -17,10 +17,8 @@ export interface MapQuestion {
 const TOO_CLOSE = 4;
 
 const apart = (a: Place, b: Place, view: MapView): boolean => {
-  const pa = view.pins.find((p) => p.place.name === a.name);
-  const pb = view.pins.find((p) => p.place.name === b.name);
-  if (!pa || !pb) return a.lat !== b.lat || a.lon !== b.lon;
-  return Math.hypot(pa.x - pb.x, pa.y - pb.y) >= TOO_CLOSE * view.u;
+  const [p, q] = [onMap(a), onMap(b)];
+  return Math.hypot(p.x - q.x, p.y - q.y) >= TOO_CLOSE * view.u;
 };
 
 /** The places on a lesson's map, if it has one. */

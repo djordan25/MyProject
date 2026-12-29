@@ -118,8 +118,20 @@ export function nextReview(prev: ReviewState | undefined, rating: DrillRating | 
   return { due: days ? dayStart(now, days) : now, streak };
 }
 
-/** Days until the next review if the learner picks this level now (0 = today). */
-export const daysUntilReview = (prev: ReviewState | undefined, level: Confidence): number => nextStep(prev, level).days;
+/** Whether a review's date has come. One further off than any wait can be was set while the phone's clock was ahead, and is due too. */
+const dateCome = (r: ReviewState | undefined, now: number): boolean => !r || r.due <= now || r.due > now + 31 * DAY;
+
+/**
+ * An objection's review after a rating. One known already that is said well again before its date keeps that date, so that
+ * going over it early does not rush it; only "Could teach it" may still move it on, to where that level starts.
+ */
+export function reviewAfter(p: Pick<Progress, 'drills' | 'review'>, objectionId: string, level: Confidence, now = Date.now()): ReviewState {
+  const prev = p.review[objectionId];
+  const early = prev && p.drills[objectionId] === 'got' && ratingOf(level) === 'got' && !dateCome(prev, now);
+  if (!early) return nextReview(prev, level, now);
+  const alone = nextReview(undefined, level, now);
+  return alone.streak > prev.streak ? alone : prev;
+}
 
 /** How many of the last seven days (today included) the learner practiced on. */
 export const daysPracticed = (p: Progress, now = Date.now()): number => Array.from({ length: 7 }, (_, n) => daysAgo(n, now)).filter((d) => p.days.includes(d)).length;
@@ -178,6 +190,9 @@ export function currentStreak(p: Pick<Progress, 'days' | 'frozen' | 'freezes'>, 
   return run;
 }
 
+/** Ten years or so: a run of days can be no longer than the days that are kept. */
+const DAYS_KEPT = 4000;
+
 /** Marks today as practiced and adds points. Spends a freeze on a single missed day, and awards one for every seventh day of a run. */
 function touch(s: Progress, gain = 0, now = Date.now()): Progress {
   const today = localDate(now);
@@ -185,10 +200,10 @@ function touch(s: Progress, gain = 0, now = Date.now()): Progress {
   // Looked for in the whole list, since a traveler's date can go back a day.
   if (!days.includes(today)) {
     if (freezes > 0 && !days.includes(daysAgo(1, now)) && days.includes(daysAgo(2, now))) {
-      frozen = [...frozen, daysAgo(1, now)].slice(-60);
+      frozen = [...frozen, daysAgo(1, now)].slice(-DAYS_KEPT);
       freezes -= 1;
     }
-    days = [...days, today].slice(-400);
+    days = [...days, today].slice(-DAYS_KEPT);
     const run = currentStreak({ days, frozen, freezes }, now);
     if (run > 0 && run % 7 === 0) freezes = Math.min(MAX_FREEZES, freezes + 1);
   }
@@ -216,7 +231,7 @@ let gainEvent: GainEvent | null = null;
 export function answerRecorded(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, right: boolean, now: number): Pick<Progress, 'quizLog' | 'quizDue'> {
   const prev = p.quizDue?.[questionId];
   const seen = p.quizLog?.[questionId] !== undefined;
-  const early = right && seen && p.quizLog[questionId] === 1 && (prev?.due ?? 0) > now;
+  const early = right && seen && p.quizLog[questionId] === 1 && !dateCome(prev, now);
   return {
     quizLog: { ...p.quizLog, [questionId]: right ? 1 : 0 },
     quizDue: early ? p.quizDue : { ...p.quizDue, [questionId]: nextReview(prev, right ? 'solid' : 'again', now) },
@@ -226,12 +241,12 @@ export function answerRecorded(p: Pick<Progress, 'quizLog' | 'quizDue'>, questio
 /** Whether a quiz question has been answered before and is due again (every missed one is). */
 export function questionDue(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, now = Date.now()): boolean {
   const last = p.quizLog?.[questionId];
-  return last === 0 || (last === 1 && (p.quizDue?.[questionId]?.due ?? 0) <= now);
+  return last === 0 || (last === 1 && dateCome(p.quizDue?.[questionId], now));
 }
 
 /** Due if never practiced, or its review date has arrived: at once after "again", the next day after "shaky", as the buttons say. */
 export function isDue(p: Progress, objectionId: string, now = Date.now()): boolean {
-  return !p.drills[objectionId] || (p.review[objectionId]?.due ?? 0) <= now;
+  return !p.drills[objectionId] || dateCome(p.review[objectionId], now);
 }
 
 const KEY = 'apologetics-progress-v1';
@@ -242,10 +257,34 @@ const empty: Progress = {
 
 const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ? 'null' : typeof x);
 
-/** A saved record, with anything in it of the wrong kind left blank: one damaged part must not keep the app from opening. */
+const isNumber = (x: unknown): boolean => Number.isFinite(x);
+const isText = (x: unknown): x is string => typeof x === 'string';
+const isReview = (x: unknown): boolean => kindOf(x) === 'object' && isNumber((x as ReviewState).due) && isNumber((x as ReviewState).streak);
+/** What each entry of a list or a table in the record must be. */
+const ENTRY: Partial<Record<keyof Progress, (x: unknown) => boolean>> = {
+  lessonsRead: (x) => x === true, ideas: (x) => x === true, notes: isText, awards: isText, days: isText, frozen: isText, verses: isText,
+  quizBest: isNumber, xpDays: isNumber, bosses: isNumber, exams: isNumber, games: isNumber, quizLog: isNumber, review: isReview, quizDue: isReview,
+  drills: (x) => x === 'got' || x === 'review', confidence: (x) => CONFIDENCE.some((c) => c.id === x), conversations: (x) => kindOf(x) === 'object',
+};
+/** What the learner wrote about a conversation is worth keeping even where some of it is missing. */
+const mendedTalk = (c: Partial<Conversation>, i: number): Conversation => ({
+  ...Object.fromEntries((['date', 'who', 'notes', 'next'] as const).map((k) => [k, isText(c[k]) ? c[k] : ''])) as Pick<Conversation, 'date' | 'who' | 'notes' | 'next'>,
+  id: isText(c.id) ? c.id : `mended-${i}`,
+  objectionIds: Array.isArray(c.objectionIds) ? c.objectionIds.filter(isText) : [],
+});
+
+/** A saved record without anything of the wrong kind, so that one damaged entry neither keeps a page from opening nor costs the rest. */
 function mended(saved: unknown): Progress {
   const parts = kindOf(saved) === 'object' ? Object.entries(saved as object) : [];
-  return { ...empty, ...Object.fromEntries(parts.filter(([k, v]) => !(k in empty) || kindOf(v) === kindOf(empty[k as keyof Progress]))) };
+  const sound = parts.flatMap(([k, v]): [string, unknown][] => {
+    if (k in empty && (kindOf(v) !== kindOf(empty[k as keyof Progress]) || (typeof v === 'number' && !isNumber(v)))) return [];
+    const ok = ENTRY[k as keyof Progress];
+    if (!ok) return [[k, v]];
+    if (Array.isArray(v)) return [[k, v.filter(ok)]];
+    return kindOf(v) === 'object' ? [[k, Object.fromEntries(Object.entries(v as object).filter(([, x]) => ok(x)))]] : [];
+  });
+  const p: Progress = { ...empty, ...Object.fromEntries(sound) };
+  return { ...p, conversations: p.conversations.map(mendedTalk) };
 }
 
 function load(): Progress {
@@ -296,14 +335,14 @@ export const progress = {
     const level: Confidence = rating === 'got' ? 'solid' : rating === 'review' ? 'again' : rating;
     const now = Date.now();
     // A review done once it has come due earns a little more than a first attempt or an early repeat.
-    const onTime = Boolean(state.drills[objectionId]) && (state.review[objectionId]?.due ?? 0) <= now;
+    const onTime = Boolean(state.drills[objectionId]) && isDue(state, objectionId, now);
     set(
       touch(
         {
           ...state,
           drills: { ...state.drills, [objectionId]: ratingOf(level) },
           confidence: { ...state.confidence, [objectionId]: level },
-          review: { ...state.review, [objectionId]: nextReview(state.review[objectionId], level, now) },
+          review: { ...state.review, [objectionId]: reviewAfter(state, objectionId, level, now) },
           recovered: state.recovered + (state.confidence[objectionId] === 'again' && ratingOf(level) === 'got' ? 1 : 0),
         },
         XP.drill + (onTime ? XP.onTime : 0),

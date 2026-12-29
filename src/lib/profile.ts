@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { store } from './store';
-import { getTopic, topLevelTracks, topicsInTrack, type Topic, type Track } from '../content';
+import { getTopic, subtracksOf, topLevelTracks, topicsInTrack, type Topic, type Track } from '../content';
 
 /** Who the learner is preparing to talk with; shapes the order of tracks, topics and daily practice. */
 export type Audience = 'skeptic' | 'muslim' | 'doubts' | 'all';
@@ -50,6 +50,9 @@ export function orderedTracks(a: Audience | null): Track[] {
   if (a !== 'muslim') return topLevelTracks;
   return [...topLevelTracks.filter((t) => t.id === 'islam'), ...topLevelTracks.filter((t) => t.id !== 'islam')];
 }
+
+/** Every track in the order the path takes them: the main ones, and after them their sub-tracks. */
+export const pathTracks = (a: Audience | null): Track[] => [...orderedTracks(a), ...orderedTracks(a).flatMap(subtracksOf)];
 
 /** Every topic in the order this audience should meet them. */
 export function orderedTopics(a: Audience | null): Topic[] {

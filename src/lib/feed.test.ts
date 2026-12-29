@@ -4,12 +4,12 @@ import passages from '../content/data/passages.json';
 import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, nearestAward, newAwards } from './awards';
-import { asks, isReturn, type Answer, type Card, type CardOf } from './cards';
+import { asks, isReturn, objectionCard, quizCard, record, type Answer, type Card, type CardOf } from './cards';
 import { answered, ASKING, buildFeed, buildLesson, ENOUGH_ASKED, feedReviews, lessonShare, minutesFor, PARTS, planFor, ROUND, standsAlone, withReturn } from './feed';
-import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newLesson, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, type Round } from './feedState';
+import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newLesson, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, settle, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
-import { orderedTracks } from './profile';
+import { orderedTracks, pathTracks } from './profile';
 import { currentProgress, emptyProgress, progress, type Progress } from './progress';
 import { introDue, introSeen } from './intro';
 
@@ -107,8 +107,8 @@ describe('a round of the feed', () => {
 
   it('still has cards for someone who has finished everything', () => {
     const p = { ...allDue(), lessonsRead: Object.fromEntries(topics.map((t) => [t.id, true])), quizBest: Object.fromEntries(topics.map((t) => [t.id, 1])) };
-    p.bosses = Object.fromEntries(orderedTracks('all').flatMap((t) => t.sections.map((_, i) => [`${t.id}:${i}`, 1])));
-    p.exams = Object.fromEntries(orderedTracks('all').map((t) => [t.id, 1]));
+    p.bosses = Object.fromEntries(pathTracks('all').flatMap((t) => t.sections.map((_, i) => [`${t.id}:${i}`, 1])));
+    p.exams = Object.fromEntries(pathTracks('all').map((t) => [t.id, 1]));
     expect(nextUp(p, 'all')).toBeNull();
     expect(buildFeed(p, 'all', NOW).length).toBeGreaterThan(6);
   });
@@ -193,6 +193,36 @@ describe('answering cards', () => {
     saveRound(r);
     if (next?.kind === 'boss') progress.recordBoss(next.step.key, 1);
     expect(openRound('skeptic').cards.some((c) => c.kind === 'step')).toBe(false);
+  });
+
+  it('keeps the day’s work when the challenge at its end is passed', () => {
+    for (let i = 0; i < 40 && nextUp(currentProgress(), 'skeptic')?.kind === 'topic'; i++) play(newRound('skeptic'));
+    const r = play(openRound('skeptic'));
+    expect(r.cards.at(-1)).toMatchObject({ kind: 'step' });
+    saveRound(moveTo(r, r.cards.length - 1));
+    const next = nextUp(currentProgress(), 'skeptic');
+    progress.recordBoss(next?.kind === 'boss' ? next.step.key : '', 1);
+    const after = openRound('skeptic');
+    expect(after.cards).toEqual(r.cards.slice(0, -1));
+    expect([left(after), after.at]).toEqual([0, after.cards.length]);
+  });
+
+  it('clears a lesson whose last part was done in Practice or on its own page', () => {
+    const topic = topics[0];
+    for (const c of topic.quiz.slice(0, ENOUGH_ASKED).map((q) => quizCard(q))) record(c, good(c));
+    for (const o of topic.objections) record(objectionCard(o, topic), 'solid');
+    expect(settle(topic.id)).toBe(false);
+    progress.markLessonRead(topic.id);
+    expect(settle(topic.id)).toBe(true);
+    expect(topicCleared(currentProgress(), topic)).toBe(true);
+    expect(settle(topic.id)).toBe(false); // which has been said already
+  });
+
+  it('counts only the day’s own cards as a full round', () => {
+    play(newLesson(topics[0]));
+    expect(currentProgress().rounds).toBe(0);
+    play(newRound('skeptic'));
+    expect(currentProgress().rounds).toBe(1);
   });
 });
 

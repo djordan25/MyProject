@@ -7,4 +7,4 @@ export const fold = (text: string): string =>
 
 /** The words of a search, without the punctuation around them. A single letter says too little to search by. */
 export const wordsOf = (query: string): string[] =>
-  fold(query).split(/\s+/).map((w) => w.replace(/^["'(]+|["').,;:!?]+$/g, '').replace(/^(qur'an|koran)$/, 'quran')).filter((w) => w.length >= 2);
+  fold(query).split(/\s+/).map((w) => w.replace(/^["'(]+|["').,;:!?]+$/g, '').replace(/^(al-)?(qur'an|koran|quran)/, 'quran')).filter((w) => w.length >= 2);

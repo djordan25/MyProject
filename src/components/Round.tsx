@@ -7,6 +7,7 @@ import { buzz } from '../lib/haptics';
 import { hasPageBefore } from '../lib/history';
 import { useKept } from '../lib/kept';
 import { usePlaying, useWholeScreen } from '../lib/playing';
+import { settle } from '../lib/feedState';
 import { currentProgress } from '../lib/progress';
 import { quiet } from '../lib/speech';
 import { growFromTap } from '../lib/taps';
@@ -189,6 +190,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     const right = wasRight(c, a);
     buzz(right ? 'success' : a === 'shaky' ? 'tap' : 'miss');
     record(c, a);
+    if ('topicId' in c && c.topicId) settle(c.topicId);
     const next = [...live.current, { card: c, answer: a, right, left: seconds ? clock.current : 0 }];
     live.current = next;
     setPlay((p) => ({ ...p, turns: next }));
