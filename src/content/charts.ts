@@ -360,8 +360,8 @@ export const CHARTS: Chart[] = [
   {
     kind: 'pairs',
     id: 'one-prophet-on-god',
-    title: 'What Joseph Smith’s books say of God',
-    note: 'All of these come from Joseph Smith. The left side was in print or written down by 1835, and the right side comes from 1842 to 1844. Latter-day Saints say that God taught him step by step.',
+    title: 'What was taught about God, early and late',
+    note: 'All of these come from Joseph Smith, except that “a personage of spirit” was probably written by Sidney Rigdon, and Joseph Smith seems to have approved it. Latter-day Saints say that God taught him step by step.',
     topics: ['lds-god', 'lds-book-of-mormon'],
     left: 'Earlier, 1830 to 1835',
     right: 'Later, 1842 to 1844',
