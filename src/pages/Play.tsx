@@ -33,7 +33,7 @@ export default function Play() {
   const p = useProgress();
   const lessons = begunIn(orderedTopics(useAudience()), p);
   const due = dueTotal(dueItems(lessons, p));
-  const what = due ? `${due} due for review` : !topicStarted(p, lessons[0]) ? 'From your first lesson' : lessons.length === 1 ? 'From the lesson you’ve started' : `From the ${lessons.length} lessons you’ve started`;
+  const what = due ? `${due} due from your lessons` : !topicStarted(p, lessons[0]) ? 'From your first lesson' : lessons.length === 1 ? 'From the lesson you’ve started' : `From the ${lessons.length} lessons you’ve started`;
   const [{ objection }] = useState(() => {
     const all = objectionsIn(lessons);
     const short = all.filter((d) => d.objection.objection.length <= SHORT);

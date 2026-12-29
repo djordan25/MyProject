@@ -82,7 +82,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 - **Key-point self-check:** once the answer is shown, tap the key points yours covered. The count suggests a confidence rating.
 - **Confidence ratings and spaced repetition:** rate each objection Again (today), Shaky (tomorrow), Solid (1, 3, 7, 14, then 30 days as the run grows) or Could teach it (jumps to 14+ days). Each button shows when the objection will come back.
 - **They just said…:** the Search page opens in this mode. Type roughly what someone said and the closest objection or follow-up reply appears with its answer, key points and references, plus other likely matches. Matching is offline and word-based (`src/lib/quickAnswer.ts`); switch to Everything for a plain search. A result in a lesson that is still locked opens over the search, so what it says is never out of reach.
-- **Search:** finds lessons, objections and references (try a hadith number).
+- **Search:** finds lessons, objections and references (try a hadith number). A result opens over the list at the very part it is in, whether or not its lesson is open yet on the path.
 - **Summary and notes:** each lesson has a printable one-page review of its main points and objections (`/topic/:topicId/summary`).
 - **Glossary:** Islamic terms in plain English (`src/content/glossary.ts`).
 - **Progress backup:** download or restore progress in Settings. If part of a saved record is damaged, only that part is dropped. Tabs open side by side share their progress, and a new version of the site loads when the learner next changes page, never during a round.

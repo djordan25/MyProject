@@ -120,8 +120,10 @@ export const rightIn = (r: Round): number => {
  */
 export function settle(topicId: string): boolean {
   const topic = getTopic(topicId);
-  if (!topic || topicCleared(currentProgress(), topic)) return false;
-  if (ideasSeen(currentProgress(), topic)) progress.markLessonRead(topicId);
+  if (!topic) return false;
+  const before = topicCleared(currentProgress(), topic);
+  if (ideasSeen(currentProgress(), topic)) progress.markLessonRead(topicId); // which its seal needs, even if its quiz has cleared it already
+  if (before) return false;
   const score = feedScore(currentProgress(), topic);
   if (score !== null) progress.recordQuiz(topicId, score);
   return topicCleared(currentProgress(), topic);

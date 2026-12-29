@@ -8,8 +8,6 @@ import QuickAnswers from '../components/QuickAnswers';
 import RadioChips from '../components/RadioChips';
 import { glossary } from '../content/glossary';
 import { useKept } from '../lib/kept';
-import { lockedTopicIds } from '../lib/path';
-import { useProgress } from '../lib/progress';
 import { fold, wordsOf } from '../lib/searchText';
 
 interface Entry {
@@ -17,20 +15,18 @@ interface Entry {
   topic: string;
   title: string;
   text: string;
-  to: string;
-  /** Where in the lessons it is. */
+  /** Where in the lessons it is, if it is in one. */
   at?: { topic: Topic; section: number; objection?: Objection };
 }
 
 const index: Entry[] = [
-  ...glossary.map((g) => ({ kind: 'Glossary' as const, topic: 'Islamic terms', title: g.term, text: g.meaning, to: '/glossary' })),
+  ...glossary.map((g) => ({ kind: 'Glossary' as const, topic: 'Islamic terms', title: g.term, text: g.meaning })),
   ...topics.flatMap((t) => [
   ...t.lesson.map((s, section) => ({
     kind: 'Lesson' as const,
     topic: t.title,
     title: s.heading,
     text: [...s.body, ...(s.argument ?? []), ...(s.references ?? [])].join(' '),
-    to: `/topic/${t.id}`,
     at: { topic: t, section },
   })),
   ...t.objections.map((objection) => ({
@@ -38,7 +34,6 @@ const index: Entry[] = [
     topic: t.title,
     title: objection.objection,
     text: [objection.response, ...objection.keyPoints, ...(objection.references ?? []), ...flattenFollowUps(objection.followUps).flatMap((f) => [f.reply, f.answer])].join(' '),
-    to: `/topic/${t.id}/objections`,
     at: { topic: t, section: -1, objection },
   })),
   ]),
@@ -78,9 +73,7 @@ export default function Search() {
   // 'said': in-the-moment help that shows the closest answer; 'all': a plain search of everything.
   const [mode, setMode] = useKept<'said' | 'all'>('mode', () => 'said');
   const words = wordsOf(q);
-  // The page of a lesson further along the path is still locked. What it says is not: it opens here instead.
-  const p = useProgress();
-  const locked = useMemo(() => lockedTopicIds(p), [p]);
+  // What was found opens here, at the very part it is in, even if its lesson is further along the path and still locked.
   const [open, setOpen] = useState<Entry['at']>();
   const results = useMemo(() => {
     if (!words.length) return [];
@@ -138,9 +131,9 @@ export default function Search() {
                 <span className="list-row-summary"><Highlight text={snippet(r.text, words[0])} words={words} /></span>
               </span>
             );
-            return r.at && locked.has(r.at.topic.id)
+            return r.at
               ? <button key={i} type="button" className="list-row search-row" onClick={() => setOpen(r.at)}>{row}</button>
-              : <Link key={i} to={r.to} className="list-row search-row">{row}</Link>;
+              : <Link key={i} to="/glossary" className="list-row search-row">{row}</Link>;
           })}
         </div>
       )}

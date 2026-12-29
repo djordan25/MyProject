@@ -218,6 +218,16 @@ describe('answering cards', () => {
     expect(settle(topic.id)).toBe(false); // which has been said already
   });
 
+  it('marks a lesson read once every part has been, even if its quiz cleared it first, so that it can earn its seal', () => {
+    const topic = topics[0];
+    progress.recordQuiz(topic.id, 1);
+    expect(topicCleared(currentProgress(), topic)).toBe(true);
+    let r = newLesson(topic);
+    for (let i = 0; i < 6 && !currentProgress().lessonsRead[topic.id]; i++) r = play(newLesson(topic));
+    expect(currentProgress().lessonsRead[topic.id]).toBe(true);
+    expect(r.cleared).toEqual([]); // it was cleared before
+  });
+
   it('counts only the day’s own cards as a full round', () => {
     play(newLesson(topics[0]));
     expect(currentProgress().rounds).toBe(0);

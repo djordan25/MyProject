@@ -161,7 +161,9 @@ function SealStatus({ topic }: { topic: Topic }) {
     ) : <p className="seal-done"><Seal size={24} /> Sealed</p>;
   }
   const solid = ids.filter((id) => objectionScore(p, id) === 1).length;
-  return <p className="seal-done muted">It earns its seal once every objection is Solid. {solid} of {ids.length} so far.</p>;
+  const toRead = !p.lessonsRead[topic.id];
+  if (toRead && solid === ids.length) return <p className="seal-done muted">Read the rest of it to earn its seal.</p>;
+  return <p className="seal-done muted">It earns its seal once {toRead ? 'you have read it all and ' : ''}every objection is Solid. {solid} of {ids.length} so far.</p>;
 }
 
 /** All of the lesson on one page, to read through or to look something up in. */

@@ -19,6 +19,7 @@ export default function AwardMoment() {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const last = useRef(path);
+  const from = useRef<Element | null>(null);
 
   useEffect(() => {
     if (document.hidden) return; // earned in another tab, which shows it
@@ -35,6 +36,7 @@ export default function AwardMoment() {
     last.current = path;
     if (!queue.length || open || (path !== '/' && !moved)) return;
     const t = setTimeout(() => {
+      from.current = document.activeElement;
       setOpen(true);
       buzz('success');
     }, PAUSE);
@@ -48,7 +50,9 @@ export default function AwardMoment() {
   if (!award) return null;
   const close = () => {
     setQueue((q) => q.slice(1));
-    if (queue.length < 2) setOpen(false);
+    if (queue.length > 1) return;
+    setOpen(false);
+    if (from.current instanceof HTMLElement) from.current.focus({ preventScroll: true });
   };
   return (
     <div className="award-moment" role="dialog" aria-modal="true" aria-labelledby="award-title" onKeyDown={(e) => { if (e.key === 'Escape') close(); if (e.key === 'Tab') e.preventDefault(); }}>
