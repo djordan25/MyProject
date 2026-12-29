@@ -628,7 +628,7 @@ export const ESSENTIALS: Record<string, string[][]> = {
     ['0-2 You don’t have…match the translation.”', '3-6 So what are…priest named Hor.', '7-9 Scholars call it…it in 1968.', '10-15 The third picture…the goddess Maat.', '16-17 This matters more…at the characters.'],
     ['0-3 Know the answers…part he translated.', '4-7 That’s possible, and…the breathing permit.', '8-10 The second answer…now prefer this.', '11-14 Nobody can disprove…we can’t check?', '15-17 Joseph Smith said…what he said.', '18-19 So in the…cannot be checked.'],
     ['0-2 The eighth Article…it was changed.', '3-5 This can be…had relied on.', '6-7 The copies do…has a body.', '8-10 Joseph Smith began…through the Son.”', '11-13 Every early Greek…any ancient translation.', '14-16 Latter-day Saints may…it say before?”'],
-    ['0-1 In 1833 his…no other gift.”', '2-3 In the Doctrine…more than translating.', '5-7 From 1835 the…in section 130.', '8-10 For many years…only as lessons.', '11-15 Latter-day Saints see…Smith Papers website.', '16-19 That is a…“flesh and bones.”'],
+    ['0-1 In 1833 his…no other gift.”', '2-3 In the Doctrine…more than translating.', '5-7 From 1835 the…what they say.', '8-11 In 1843 Joseph…only as lessons.', '12-16 Latter-day Saints see…Smith Papers website.', '17-20 That is a…“flesh and bones.”'],
     ['0-3 Your friend may…similar in Deuteronomy.', '4-7 Go instead to…said and did.', '8-11 Jude calls this…every good work', '12-14 So we aren’t…is another gospel.', '15-16 If you want…something is missing.'],
     ['0-2 Of everything in…out in passing.', '3-7 Ask first: “Have…angry name won’t.', '8-10 And keep to…that they don’t.', '11-15 Then be careful…you raised it.'],
   ],
