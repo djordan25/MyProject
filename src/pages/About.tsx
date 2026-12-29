@@ -28,7 +28,8 @@ export default function About() {
         </p>
         <p>
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,
-          Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis.
+          Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis. Jehovah’s Witnesses
+          have a track of their own.
         </p>
       </section>
       <section className="card lesson">
@@ -63,6 +64,11 @@ export default function About() {
           standard reference works. Encyclopedias that anyone can edit are not used as a source. For closed
           communities such as the Druze and the Alawites, whose teaching is not public, the lessons say what outside
           scholars report and say that it is a report.
+        </p>
+        <p>
+          What the lessons say Jehovah’s Witnesses believe is taken from their own website, magazines, books and Bible, and
+          each is named with its date. Their New World Translation is under copyright, so lessons quote only the few words
+          whose wording matters. Websites run by former members or by critics are not used as a source.
         </p>
       </section>
       <section className="card lesson">

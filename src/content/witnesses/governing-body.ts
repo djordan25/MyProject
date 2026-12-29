@@ -31,7 +31,7 @@ export const governingBody: Topic = {
       keyLine: 'Before 1914 the books called it an “established truth” that this world’s kingdoms would end that year. Later printings changed the date.',
       body: [
         'In 1889 Charles Russell published The Time Is at Hand. It said, “we consider it an established truth that the final end of the kingdoms of this world, and the full establishment of the Kingdom of God, will be accomplished by the end of A.D. 1914.” It said that the battle of Armageddon had already begun and would “end in A.D. 1914 with the complete overthrow of earth’s present rulership.”',
-        'October 1914 came, and the governments of the earth went on. You can hold later printings of the same book beside the first. They read, “near the end of A.D. 1915.” The words “an established truth” were left as they were.',
+        'When October 1914 came, the governments of the earth went on. You can hold later printings of the same book beside the first. They read, “near the end of A.D. 1915.” The words “an established truth” were left as they were.',
         'Witnesses today are taught that 1914 was right after all. It was the year when Jesus began to rule in heaven, unseen, and a world war did break out. But that is not what the book had promised. It had promised that human government would be over.',
         'Then came 1925. In a booklet of 1920, Millions Now Living Will Never Die, Joseph Rutherford wrote, “we may confidently expect that 1925 will mark the return of Abraham, Isaac, Jacob and the faithful prophets of old.” The Witnesses’ own history quotes him and says, “The year 1925 came and went. Some abandoned their hope.”',
       ],

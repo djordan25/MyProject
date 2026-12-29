@@ -4,6 +4,7 @@ import { OTHER_WAYS } from '.';
 import { branches } from './branches';
 import { foundations } from './foundations';
 import { islam } from './islam';
+import { witnesses } from './witnesses';
 
 /** Every objection and its first comeback, with the full answer. */
 const full = new Map(topics.flatMap((t) => t.objections.flatMap((o) => [
@@ -14,7 +15,7 @@ const full = new Map(topics.flatMap((t) => t.objections.flatMap((o) => [
 describe('the other ways of saying an answer', () => {
   it('are there for every objection and its first comeback, and for nothing else', () => {
     expect(Object.keys(OTHER_WAYS)).toEqual([...full.keys()]);
-    expect([foundations, islam, branches].flatMap((x) => Object.keys(x)).length).toBe(full.size);
+    expect([foundations, islam, branches, witnesses].flatMap((x) => Object.keys(x)).length).toBe(full.size);
   });
 
   it('are short, and one of them asks something', () => {

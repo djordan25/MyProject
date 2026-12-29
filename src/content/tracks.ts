@@ -177,4 +177,37 @@ export const tracks: Track[] = [
       { title: 'Alawites and Alevis', description: 'Who each group is, what it believes, and where to begin.', topicIds: ['alawites', 'alevis'] },
     ],
   },
+  {
+    id: 'witnesses',
+    title: 'Jehovah’s Witnesses',
+    icon: '🚪',
+    summary: 'How to talk with the people who come to your door: what Witnesses believe, whom they trust, who Jesus is in their Bible and yours, and how to share the gospel with them.',
+    intro: [
+      'What Witnesses believe is taken here from their own publications: their website, jw.org, their online library, their Bible and their books. Each is named with its date, so that you, or a Witness friend, can look it up. Their teaching changes from time to time, and these lessons give it as it stood at the end of 2026.',
+      'Bible quotations follow the Berean Standard Bible. Where the wording of the Witnesses’ own New World Translation matters, a lesson says so and quotes it.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who the Witnesses are, what they believe, and what their faith costs them.',
+        topicIds: ['jw-understanding'],
+      },
+      {
+        title: 'Whom do they trust?',
+        description: 'The Governing Body and its record, and the Bible that Witnesses use.',
+        topicIds: ['jw-governing-body', 'jw-new-world-translation'],
+      },
+      {
+        title: 'Who is Jesus?',
+        description: 'Whether he is the archangel Michael, and what Christians mean by Father, Son and Holy Spirit.',
+        topicIds: ['jw-jesus-michael', 'jw-trinity-spirit'],
+      },
+      {
+        title: 'Hope and grace',
+        description: 'The 144,000, the soul and hell, and the good news that a Witness may never have heard.',
+        topicIds: ['jw-hope-death', 'jw-sharing'],
+      },
+    ],
+  },
 ];

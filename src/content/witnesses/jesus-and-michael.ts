@@ -3,7 +3,7 @@ import type { Topic } from '../types';
 export const jesusAndMichael: Topic = {
   id: 'jw-jesus-michael',
   title: 'Is Jesus the Archangel Michael?',
-  icon: '⚔️',
+  icon: '⚔',
   summary: 'Witnesses honor Jesus as God’s first and greatest creature. The Bible, even in their own translation, sets him above every angel and gives him what belongs to God.',
   lesson: [
     {

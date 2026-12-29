@@ -340,6 +340,23 @@ export const CHARTS: Chart[] = [
       { label: 'Isaiah 44:6 · Revelation 1:17', left: '“I am the first and I am the last”', right: '“I am the First and the Last”', topicId: 'islam-jesus-more-than-prophet', quote: 'The risen Jesus says, “I am the First and the Last” (Revelation 1:17)', also: 'The LORD says, “I am the first and I am the last” (Isaiah 44:6)' },
     ],
   },
+  {
+    kind: 'pairs',
+    id: 'two-bibles-on-christ',
+    title: 'What two Bibles say of Christ',
+    note: 'Most of the New World Translation reads much like other Bibles. These are among the few places where its wording differs over who Jesus is.',
+    topics: ['jw-new-world-translation'],
+    left: 'Berean Standard Bible',
+    right: 'New World Translation',
+    rows: [
+      { label: 'John 1:1', left: '“the Word was God”', right: '“the Word was a god”', topicId: 'jw-new-world-translation', quote: 'and the Word was God” (John 1:1). The New World Translation ends it with the words “and the Word was a god.”' },
+      { label: 'Colossians 1:16', left: '“all things were created”', right: '“all other things”', topicId: 'jw-new-world-translation', quote: 'In the New World Translation this becomes “all other things.”', also: '“For in Him all things were created' },
+      { label: 'John 8:58', left: '“before Abraham was born, I am!”', right: '“I have been”', topicId: 'jw-new-world-translation', quote: '“before Abraham was born, I am!” (John 8:58). Their Bible has “I have been.”' },
+      { label: 'John 14:14', left: '“If you ask Me for anything”', right: 'leaves out “me,” with a note', topicId: 'jw-new-world-translation', quote: 'Their Bible leaves it out, and a note explains', also: '“If you ask Me for anything in My name' },
+      { label: 'Hebrews 1:6', left: '“Let all God’s angels worship Him”', right: '“do obeisance”', topicId: 'jw-new-world-translation', quote: '“Let all God’s angels worship Him” (Hebrews 1:6). Their Bible has “do obeisance.”' },
+      { label: '2 Peter 1:1', left: '“our God and Savior Jesus Christ”', right: '“our God and the Savior Jesus Christ”', topicId: 'jw-new-world-translation', quote: 'Their Bible has “our God and the Savior Jesus Christ,”', also: 'our God and Savior Jesus Christ” (2 Peter 1:1)' },
+    ],
+  },
 ];
 
 export const chartsFor = (topicId: string): Chart[] => CHARTS.filter((c) => c.topics.includes(topicId));

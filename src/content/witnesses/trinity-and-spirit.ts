@@ -3,7 +3,7 @@ import type { Topic } from '../types';
 export const trinityAndSpirit: Topic = {
   id: 'jw-trinity-spirit',
   title: 'The Trinity and the Holy Spirit',
-  icon: '🕊️',
+  icon: '🕊',
   summary: 'What Christians mean by one God in three persons, why Witnesses reject it, and how the Bible shows that the Holy Spirit is someone and not something.',
   lesson: [
     {

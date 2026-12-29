@@ -243,6 +243,20 @@ export const ARGUMENTS: Argument[] = [
   { id: 'arg-shortest-bible-inside', topicId: 'canons-compared', verdict: 'sound', claim: 'Every book in a Protestant Bible is also in a Catholic and an Orthodox Bible, so the shortest Christian Bible sits inside the longer ones.', why: 'All the main traditions share the same twenty-seven New Testament books and the whole Hebrew Bible. The differences are additions at one edge of the Old Testament.' },
   { id: 'arg-nothing-turns-on-books', topicId: 'canons-compared', verdict: 'overstated', claim: 'Nothing at all turns on the books that Catholics have and Protestants do not.', why: 'Some things do: the Catholic Catechism quotes 2 Maccabees when it explains prayer for the dead. What does not turn on them is the center of the faith, which is taught in books every Christian tradition receives.' },
   { id: 'arg-their-bible-false', topicId: 'canons-compared', verdict: 'avoid', claim: 'Catholic, Orthodox and Ethiopian Bibles are wrong, because those churches added false books to Scripture.', why: 'The lesson says never to call their Bible wrong or their books false. Say what you hold and why, and name the weak points in your own case first.' },
+  // Jehovah’s Witnesses
+  { id: 'arg-jw-earn', topicId: 'jw-sharing', verdict: 'overstated', claim: 'Witnesses believe that they earn their salvation by going from door to door.', why: 'They say that salvation cannot be earned. What you can show is that they are told they must belong to the organization and serve in it.' },
+  { id: 'arg-jw-prophet', topicId: 'jw-governing-body', verdict: 'overstated', claim: 'The Governing Body claims to be a prophet who receives new words from God.', why: 'It says that it is “neither inspired nor infallible.” The question to ask is why it must then be obeyed as God’s only channel.' },
+  { id: 'arg-jw-1914-book', topicId: 'jw-governing-body', verdict: 'sound', claim: 'In 1889 their founder’s book called it “an established truth” that the kingdoms of this world would end by the end of 1914.', why: 'The words are in The Time Is at Hand, and later printings changed the date to 1915.' },
+  { id: 'arg-jw-blood', topicId: 'jw-understanding', verdict: 'avoid', claim: 'Witnesses let their children die because they do not love them.', why: 'It is cruel and untrue. Listen first: the rules changed in 2026, and the person may be grieving someone who obeyed the older ones.' },
+  { id: 'arg-jw-bible-bad', topicId: 'jw-new-world-translation', verdict: 'avoid', claim: 'Your Bible is wrong. Put it away, and I will read to you from mine.', why: 'They have an answer ready for that. Most of it is accurate, and you can show who Jesus is from its own pages.' },
+  { id: 'arg-jw-no-a', topicId: 'jw-new-world-translation', verdict: 'overstated', claim: 'The grammar of John 1:1 proves by itself that Jesus is God.', why: 'Grammar shows that the missing “the” does not mean “a god.” What settles it is what John says next: nothing was made without him.' },
+  { id: 'arg-jw-other', topicId: 'jw-new-world-translation', verdict: 'sound', claim: 'A note in the Witnesses’ own study Bible says that the literal Greek of Colossians 1:16 is “all things,” not “all other things.”', why: 'The note adds that the literal wording “could give the impression that Jesus was not created but was the Creator himself.”' },
+  { id: 'arg-jw-hebrews', topicId: 'jw-jesus-michael', verdict: 'sound', claim: 'Hebrews 1 asks which angel God ever called his Son, and it expects the answer, “None.”', why: 'If Jesus were the archangel Michael, the writer’s whole argument would fall to the ground.' },
+  { id: 'arg-jw-calvin', topicId: 'jw-jesus-michael', verdict: 'overstated', claim: 'No Christian has ever connected Michael with Christ.', why: 'Some have, John Calvin among them. But they meant that Christ is Lord of the angels, and they worshiped him as God.' },
+  { id: 'arg-jw-pronoun', topicId: 'jw-trinity-spirit', verdict: 'avoid', claim: 'In John 14 the Greek word “he” proves that the Holy Spirit is a person.', why: 'The word for “Advocate” is masculine, so “he” may only follow the grammar. Rest on what the Spirit does: he speaks, sends and grieves.' },
+  { id: 'arg-jw-ignatius', topicId: 'jw-trinity-spirit', verdict: 'sound', claim: 'Christians were calling Jesus God some two hundred years before the Council of Nicaea.', why: 'Ignatius of Antioch, on his way to die about AD 110, wrote of “our God, Jesus Christ.”' },
+  { id: 'arg-jw-born-again', topicId: 'jw-hope-death', verdict: 'sound', claim: 'In the Witnesses’ own Bible, 1 John 5:1 says that everyone who believes that Jesus is the Christ has been born from God.', why: 'Most Witnesses are taught that they are not born again. Ask them kindly what the verse says about them.' },
+  { id: 'arg-jw-hell-first', topicId: 'jw-hope-death', verdict: 'avoid', claim: 'Begin at the door with hell, because it is what a Witness most needs to hear about.', why: 'The lesson says that it is not the place to begin. Speak of it soberly, and begin with who Jesus is.' },
 ];
 
 export interface TimelineEvent {
@@ -433,4 +447,17 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-ibn-al-jazari', topicId: 'islam-quran-readings', label: 'Ibn al-Jazari, the great authority on the readings, dies', year: 1429, when: '1429' },
   { id: 'tl-qalun-printed', topicId: 'islam-quran-readings', label: 'The Qalun reading of the Quran is printed in Tunisia', year: 1981, when: '1981' },
   { id: 'tl-peshitta-nt', topicId: 'canons-compared', label: 'The Syriac Peshitta New Testament is made, with 22 books', year: 400, when: 'about AD 400' },
+  { id: 'tl-jw-jerusalem', topicId: 'jw-governing-body', label: 'Jerusalem falls to Nebuchadnezzar of Babylon', year: -587, when: '587 or 586 BC' },
+  { id: 'tl-jw-athenagoras', topicId: 'jw-trinity-spirit', label: 'Athenagoras defends the Christians before the emperor', year: 177, when: 'about 177' },
+  { id: 'tl-jw-watchtower', topicId: 'jw-understanding', label: 'Charles Taze Russell begins the magazine that becomes The Watchtower', year: 1879, when: 'July 1879' },
+  { id: 'tl-jw-russell', topicId: 'jw-understanding', label: 'Charles Taze Russell dies', year: 1916, when: '1916' },
+  { id: 'tl-jw-millions', topicId: 'jw-governing-body', label: 'A booklet says that Abraham, Isaac and Jacob will return in 1925', year: 1920, when: '1920' },
+  { id: 'tl-jw-name', topicId: 'jw-understanding', label: 'The movement takes the name Jehovah’s witnesses', year: 1931, when: 'July 1931' },
+  { id: 'tl-jw-multitude', topicId: 'jw-hope-death', label: 'Rutherford explains that the “great multitude” will live on the earth', year: 1935, when: '1935' },
+  { id: 'tl-jw-flag', topicId: 'jw-understanding', label: 'The Supreme Court rules that children cannot be forced to salute the flag', year: 1943, when: '1943' },
+  { id: 'tl-jw-nwt', topicId: 'jw-new-world-translation', label: 'The Watch Tower Society publishes its own New Testament', year: 1950, when: '1950' },
+  { id: 'tl-jw-regret', topicId: 'jw-governing-body', label: 'The Watchtower looks back with regret on what was said about 1975', year: 1980, when: '1980' },
+  { id: 'tl-jw-calling', topicId: 'jw-hope-death', label: 'The Watchtower no longer sets a date for the end of the calling to heaven', year: 2007, when: 'May 1, 2007' },
+  { id: 'tl-jw-generation', topicId: 'jw-governing-body', label: 'God’s Kingdom Rules! explains “this generation” as two overlapping groups', year: 2014, when: '2014' },
+  { id: 'tl-jw-blood', topicId: 'jw-understanding', label: 'Witnesses may decide for themselves about the main parts of blood', year: 2026, when: '2026' },
 ];

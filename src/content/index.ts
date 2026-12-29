@@ -65,6 +65,13 @@ import { noiAnswering } from './islam/sects/noi-answering';
 import { druze } from './islam/sects/druze';
 import { alawites } from './islam/sects/alawites';
 import { alevis } from './islam/sects/alevis';
+import { understandingWitnesses } from './witnesses/understanding';
+import { governingBody } from './witnesses/governing-body';
+import { newWorldTranslation } from './witnesses/new-world-translation';
+import { jesusAndMichael } from './witnesses/jesus-and-michael';
+import { trinityAndSpirit } from './witnesses/trinity-and-spirit';
+import { hopeAndDeath } from './witnesses/hope-and-death';
+import { sharingWithWitnesses } from './witnesses/sharing';
 
 export const topics: Topic[] = [
   truthAndRelativism, existenceOfGod, scienceAndFaith, identityOfJesus, fulfilledProphecy, reliabilityOfScripture, howWeGotTheBible, disputedTranslations, canonsCompared, oldTestamentApocrypha, otherGospels, edgesOfTheCanon, ancientWriters, archaeologyAndTheBible, resurrection, jesusOnlyWay, problemOfEvil, hardPassages, havingTheConversation,
@@ -76,6 +83,7 @@ export const topics: Topic[] = [
   trinity, deityObjections, atonementObjections, bibleCorruption, sharingTheGospel,
   sunniOverview, sunniCompanions, sunniSalafiSufi, shiaOverview, shiaImamate, shiaSources, shiaKarbalaGospel,
   quranistOverview, quranistAnswering, ahmadiyyaOverview, ahmadiyyaJesusInIndia, noiOverview, noiAnswering, druze, alawites, alevis,
+  understandingWitnesses, governingBody, newWorldTranslation, jesusAndMichael, trinityAndSpirit, hopeAndDeath, sharingWithWitnesses,
 ];
 
 export { tracks };

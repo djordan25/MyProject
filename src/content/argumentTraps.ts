@@ -539,4 +539,139 @@ export const TRAPS: ArgumentTraps[] = [
       ],
     ],
   },
+  {
+    topicId: 'jw-governing-body',
+    heading: 'The sum behind 1914',
+    traps: [
+      [
+        { text: 'The Governing Body’s authority rests on words that its members receive from God.', why: 'They say the opposite: “neither inspired nor infallible.” What they claim is to have been appointed.' },
+        { text: 'The Governing Body has no authority of any kind over what Witnesses believe and do.', why: 'That is not the step, and it is not so. The argument begins from what the authority is said to rest on.' },
+        { text: 'The Governing Body’s authority rests on its being chosen by a vote of the members.', why: 'Witnesses do not vote for it. They believe that Christ appointed it in 1919.' },
+      ],
+      [
+        { text: 'That appointment depends on Christ having risen from the dead in the first century.', why: 'True, but it would not lead to 1919. In their account he inspected his people after he became King in 1914.' },
+        { text: 'That appointment was announced by an angel to the first president in 1914.', why: 'Nobody claims this. The appointment is worked out from a date and not from a message.' },
+        { text: 'That appointment depends on a world war having broken out in 1914.', why: 'The war is offered as a sign. What the appointment needs is that Christ became King that year.' },
+      ],
+      [
+        { text: 'The date 1914 depends on the war that broke out in the summer of that year.', why: 'The date was announced decades before the war. It comes from counting years, beginning in 607 BC.' },
+        { text: 'The date 1914 depends on the Jews having returned from exile in 537 BC.', why: 'The return is used to find 607. The count to 1914 itself begins when Jerusalem fell.' },
+        { text: 'The date 1914 depends on Jerusalem having fallen in AD 70 to the Romans.', why: 'That is a different fall of the city. The count begins with the fall to Babylon.' },
+      ],
+      [
+        { text: 'The Babylonian records are useless, and only the Bible can tell us when the city fell.', why: 'The lesson uses both, and they agree. No verse has to be set aside.' },
+        { text: 'The Bible contradicts the records, and historians have shown that it is wrong about the exile.', why: 'The lesson says the opposite: Jeremiah’s own words fit the dates from Babylon.' },
+        { text: 'The Babylonian records show that Jerusalem was never destroyed at all.', why: 'The records tell of Jerusalem’s capture. The question is the year.' },
+      ],
+      [
+        { text: 'So everything that the Governing Body has ever taught about the Bible is false.', why: 'Too much. The argument reaches its claim to be the one channel, not each thing it teaches.' },
+        { text: 'So Jehovah’s Witnesses do not love God or take the Bible seriously.', why: 'The argument is about a date and a claim. It says nothing about how sincere anyone is.' },
+        { text: 'So Christ has never ruled as King, in 1914 or at any other time.', why: 'He was given “all authority” when he rose. What fails is the date, not his rule.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-new-world-translation',
+    heading: 'Two verses later',
+    traps: [
+      [
+        { text: 'Some of the things that came into existence came into existence through the Word (John 1:3).', why: '“Some” leaves a gap. John says “not even one thing” was made without him.' },
+        { text: 'All other things came into existence through the Word, who had come into existence first (John 1:3).', why: 'That puts in the word “other.” John 1:3 does not have it, even in the New World Translation.' },
+        { text: 'Everything that came into existence came into existence with the Word beside it (John 1:3).', why: '“Beside” is too weak. John says that all things were made through him.' },
+      ],
+      [
+        { text: 'Nothing can come into existence through someone else.', why: 'This would deny what John has just said. The point is that nothing can bring itself into being.' },
+        { text: 'Nothing can come into existence at all.', why: 'Then there would be no world. The step is only about a thing being its own maker.' },
+        { text: 'God cannot come into existence through himself.', why: 'True, but the step has to hold for everything, or it does not yet touch the Word.' },
+      ],
+      [
+        { text: 'So the Word came into existence before the others.', why: 'That still puts him among the things that were made, and John leaves nothing there without a maker.' },
+        { text: 'So the Word came into existence in some other way.', why: 'John closes that gap: nothing that was made was made without him.' },
+        { text: 'So the Word does not exist.', why: 'The step says that he had no beginning, not that he is not there.' },
+      ],
+      [
+        { text: 'Only God and the angels have always been.', why: 'Angels were made. If they had always been, this step would not lead to God alone.' },
+        { text: 'Only God is stronger than the angels.', why: 'That is about strength. The argument turns on who had no beginning.' },
+        { text: 'Only God knows the future.', why: 'True, but the argument is about having no beginning.' },
+      ],
+      [
+        { text: 'So the Word is the Father, as John 1:1 says.', why: 'John says that the Word was with God. He is not the same person as the Father.' },
+        { text: 'So the Word is a second god beside the Father.', why: 'That makes two gods. The Bible allows only one.' },
+        { text: 'So the Word is like God in many ways, as John 1:1 says.', why: 'Too weak. One who had no beginning is not only like God.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-jesus-michael',
+    heading: '“To which of the angels?”',
+    traps: [
+      [
+        { text: 'God never spoke to any angel at all (Hebrews 1:5 and 1:13).', why: 'Too much. God speaks to angels in the same chapter. He never spoke to one as he speaks to the Son.' },
+        { text: 'God spoke to only one of the angels as he speaks to the Son (Hebrews 1:5 and 1:13).', why: 'This lets Michael in, and it is what the chapter denies. The answer expected is “None.”' },
+        { text: 'God never sent any angel as he sent the Son (Hebrews 1:5 and 1:13).', why: 'Angels are sent too. The verses are about what God says to the Son.' },
+      ],
+      [
+        { text: 'Michael is a prince, and one of several (Daniel 10:13).', why: 'True, but the argument needs him to be an angel.' },
+        { text: 'Michael is above the angels and is not one of them.', why: 'An archangel is a chief angel, as a head teacher is a teacher.' },
+        { text: 'Michael is an angel, the only one with a name (Jude 9).', why: 'The Bible names Gabriel as well.' },
+      ],
+      [
+        { text: 'So God never spoke to Michael at all.', why: 'Goes beyond the first step. It only says that God never spoke to him as he speaks to the Son.' },
+        { text: 'So God spoke to Michael as he speaks to the Son.', why: 'This is the step turned around.' },
+        { text: 'So Michael never spoke to God as the Son speaks to him.', why: 'The verses are about what God says, not about what is said to him.' },
+      ],
+      [
+        { text: 'So the Son is greater than Michael.', why: 'He is, but the steps reach further: they are not the same person.' },
+        { text: 'So Michael is not an angel.', why: 'The second step says that he is one.' },
+        { text: 'So the Son has no angels.', why: 'The angels are his. The question was whether he is one of them.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-trinity-spirit',
+    heading: 'What the Bible says, piece by piece',
+    traps: [
+      [
+        { text: 'The Bible teaches that there is one God who is above all the other gods (Deuteronomy 6:4).', why: 'This lets lesser gods back in. The Bible says that there are no others.' },
+        { text: 'The Bible teaches that the Father alone is God (Deuteronomy 6:4).', why: 'The verse says that God is one. It does not say that only the Father is that God.' },
+        { text: 'The Bible teaches that God has one name (Deuteronomy 6:4).', why: 'The step is about how many Gods there are, not about names.' },
+      ],
+      [
+        { text: 'It teaches that the Father is God, that the Son is like God and that the Spirit comes from God.', why: 'Too weak. Thomas calls Jesus “my God,” and a lie to the Spirit is a lie to God.' },
+        { text: 'It teaches that the Father, the Son and the Holy Spirit are three Gods.', why: 'That breaks the first step.' },
+        { text: 'It teaches that the Father, the Son and the Holy Spirit are three parts of God.', why: 'Each of them is God, and not a third of God.' },
+      ],
+      [
+        { text: 'It teaches that the Father, the Son and the Spirit are three names for the same person.', why: 'At his baptism the Son stood in the water while the Father spoke and the Spirit came down.' },
+        { text: 'It teaches that the Father, the Son and the Spirit do not have the same nature.', why: 'This gives up the second step. What differs is the person, not the nature.' },
+        { text: 'It teaches that the Father, the Son and the Spirit do not agree with one another.', why: 'They always act together. The step is only that one is not the other.' },
+      ],
+      [
+        { text: 'So the one God is one person with three masks.', why: 'The third step rules this out: they are not the same person.' },
+        { text: 'So there are three gods who act as one.', why: 'The first step rules this out.' },
+        { text: 'So the Trinity is a contradiction.', why: 'One being and three persons is not a contradiction. One being and three beings would be.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-hope-death',
+    heading: '“You must be born again”',
+    traps: [
+      [
+        { text: 'Everyone who has been baptized as a Witness has been born of God (1 John 5:1).', why: 'The verse does not mention baptism. It says, “Everyone who believes that Jesus is the Christ.”' },
+        { text: 'Everyone who will rule with Christ in heaven has been born of God (1 John 5:1).', why: 'That is how Witnesses limit it. John’s word is “everyone who believes.”' },
+        { text: 'Everyone has been born of God, whatever they believe (1 John 5:1).', why: 'Too wide. John says it of those who believe that Jesus is the Christ.' },
+      ],
+      [
+        { text: 'Witnesses teach that nobody is ever born again.', why: 'They teach that it is for the 144,000 and not for most believers.' },
+        { text: 'Millions of Witnesses do not know that the Bible speaks of being born again.', why: 'They know it well. They are taught that it is for somebody else.' },
+        { text: 'Millions of Witnesses do not believe that Jesus is the Christ.', why: 'They would say that they do. That is what makes the verse so hopeful for them.' },
+      ],
+      [
+        { text: 'So nobody who is a Witness can ever be born of God, whatever they believe.', why: 'The verse says the opposite. Whoever believes has been born of God.' },
+        { text: 'So John was writing only about a small number of people, and not about believers in general.', why: 'He writes “everyone who believes.” That is what the argument rests on.' },
+        { text: 'So being born again is not important, because Witnesses serve God faithfully without it.', why: 'Jesus says that no one can see the kingdom without it.' },
+      ],
+    ],
+  },
 ];
