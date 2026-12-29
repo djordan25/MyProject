@@ -275,6 +275,24 @@ export const ARGUMENTS: Argument[] = [
   { id: 'arg-lds-those', topicId: 'lds-grace', verdict: 'sound', claim: 'Paul mentions baptism for the dead, but he never tells the church to do it.', why: 'In 1 Corinthians 15:29 he says “those,” not “we.” He is arguing that the dead will be raised.' },
   { id: 'arg-lds-planets', topicId: 'lds-sharing', verdict: 'avoid', claim: 'You believe that you will get your own planet one day.', why: 'The church calls that a caricature. Ask what your friend believes about becoming like God.' },
   { id: 'arg-lds-cult', topicId: 'lds-sharing', verdict: 'avoid', claim: 'You are in a cult, and you need to get out.', why: 'It informs nobody. It only tells your friend that you have stopped listening.' },
+
+  // Hindus
+  { id: 'arg-hin-many', topicId: 'hin-one-god', verdict: 'overstated', claim: 'Hindus believe in millions of gods.', why: 'Some do pray to many. But most will tell you that there is one God under many names, so ask first.' },
+  { id: 'arg-hin-stone', topicId: 'hin-one-god', verdict: 'avoid', claim: 'You worship a piece of stone.', why: 'They say that they worship God through the image and not the stone. Take them at their word, and then talk about what God is like.' },
+  { id: 'arg-hin-forgotten', topicId: 'hin-one-god', verdict: 'sound', claim: 'If only Brahman is real, and Brahman is perfect knowledge, it is hard to say who is ignorant.', why: 'Ramanuja, a great Hindu teacher, asked this about nine hundred years ago. It is still a fair question.' },
+  { id: 'arg-hin-prajapati', topicId: 'hin-scriptures', verdict: 'avoid', claim: 'The Vedas foretold Jesus, under the name of Prajapati.', why: 'The texts do not say that. A Hindu who knows them will trust you less afterward.' },
+  { id: 'arg-hin-news', topicId: 'hin-scriptures', verdict: 'sound', claim: 'If Jesus never lived, the gospel falls, because it is news and not only advice.', why: 'Paul says so himself: “if Christ has not been raised, your faith is futile.”' },
+  { id: 'arg-hin-caste', topicId: 'hin-understanding', verdict: 'overstated', claim: 'Hinduism is nothing but caste.', why: 'Caste has done great harm, and some old law books teach it. But many Hindus have fought it, and Christians in India have been guilty of it too.' },
+  { id: 'arg-hin-memory', topicId: 'hin-karma', verdict: 'sound', claim: 'If I am being punished for a past life, I ought to know what I did.', why: 'It is an old and careful question about karma. Hindus have answers to it, so ask it kindly and listen.' },
+  { id: 'arg-hin-dont-care', topicId: 'hin-karma', verdict: 'avoid', claim: 'Hindus do not help those who suffer, because they think that they deserve it.', why: 'Many give generously, and say that helping is their own dharma. Talk about the idea, and do not insult the people.' },
+  { id: 'arg-hin-stevenson', topicId: 'hin-karma', verdict: 'overstated', claim: 'All the stories of children who remember a past life are fakes.', why: 'Serious people have studied them, and some are hard to explain. You can say that they do not prove rebirth.' },
+  { id: 'arg-hin-line', topicId: 'hin-all-paths', verdict: 'sound', claim: 'To say that all paths are true is also to say that some people are wrong.', why: 'Many religions deny it, so it has to call them mistaken. Everybody draws a line somewhere.' },
+  { id: 'arg-hin-grandmother', topicId: 'hin-all-paths', verdict: 'avoid', claim: 'Your grandmother is in hell, because she was a Hindu.', why: 'You do not know what passed between God and that woman. Leave her with the Judge who does right.' },
+  { id: 'arg-hin-blasphemy', topicId: 'hin-jesus', verdict: 'sound', claim: 'When Jesus said that he and the Father are one, the Jews around him took it as a claim to be God.', why: 'They said so, and they picked up stones. In that place it could not mean that everyone is God.' },
+  { id: 'arg-hin-india', topicId: 'hin-jesus', verdict: 'avoid', claim: 'Jesus must have learned from yogis in India, and that is why he was so wise.', why: 'The story comes from a traveler’s book of 1894, and it was exposed soon afterward.' },
+  { id: 'arg-hin-no-grace', topicId: 'hin-sharing', verdict: 'overstated', claim: 'Hindus know nothing about grace.', why: 'Tukaram and many others sang about it for centuries. What is new in the gospel is that something happened.' },
+  { id: 'arg-hin-while', topicId: 'hin-sharing', verdict: 'sound', claim: 'Christ died for us while we were still sinners, and not after we had become pure.', why: 'It is in Romans 5:8, and it is the heart of what you have to share.' },
+  { id: 'arg-hin-western', topicId: 'hin-sharing', verdict: 'avoid', claim: 'To follow Jesus you have to leave your culture behind.', why: 'The apostles settled that in Acts 15. The worship of other gods has to go, but not the language, the music or the food.' },
 ];
 
 export interface TimelineEvent {
@@ -489,4 +507,11 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-lds-lectures', topicId: 'lds-abraham', label: 'The Lectures on Faith are taken out of the Doctrine and Covenants', year: 1921, when: '1921' },
   { id: 'tl-lds-uchtdorf', topicId: 'lds-grace', label: 'Dieter F. Uchtdorf tells Latter-day Saints, “We cannot earn our way into heaven”', year: 2015, when: 'April 2015' },
   { id: 'tl-lds-name', topicId: 'lds-understanding', label: 'Russell M. Nelson asks people to stop saying “Mormon”', year: 2018, when: 'October 2018' },
+  // Hindus
+  { id: 'tl-hin-origen', topicId: 'hin-karma', label: 'Origen writes that rebirth is “foreign to the church of God”', year: 250, when: 'about AD 250' },
+  { id: 'tl-hin-goa', topicId: 'hin-understanding', label: 'The Portuguese bring the Inquisition to Goa, in India', year: 1560, when: '1560' },
+  { id: 'tl-hin-charter', topicId: 'hin-understanding', label: 'British missionaries are let into the lands of the East India Company', year: 1813, when: '1813' },
+  { id: 'tl-hin-ramabai', topicId: 'hin-sharing', label: 'Pandita Ramabai, the Sanskrit scholar, is born', year: 1858, when: '1858' },
+  { id: 'tl-hin-ambedkar', topicId: 'hin-understanding', label: 'B. R. Ambedkar leaves Hinduism for Buddhism, and hundreds of thousands go with him', year: 1956, when: '1956' },
+  { id: 'tl-hin-court', topicId: 'hin-understanding', label: 'India’s Supreme Court describes Hinduism as “a way of life and nothing more”', year: 1966, when: 'January 14, 1966' },
 ];

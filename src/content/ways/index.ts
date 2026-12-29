@@ -1,5 +1,6 @@
 import { branches } from './branches';
 import { foundations } from './foundations';
+import { hindu } from './hindu';
 import { islam } from './islam';
 import { saints } from './saints';
 import { witnesses } from './witnesses';
@@ -13,4 +14,4 @@ export interface OtherWays {
 }
 
 /** By the id of the objection, or of its first comeback: `tr-rel-1`, `tr-rel-1.0`. The comebacks after those are only met in a long conversation. */
-export const OTHER_WAYS: Record<string, OtherWays> = { ...foundations, ...islam, ...branches, ...witnesses, ...saints };
+export const OTHER_WAYS: Record<string, OtherWays> = { ...foundations, ...islam, ...branches, ...witnesses, ...saints, ...hindu };
