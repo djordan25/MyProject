@@ -951,6 +951,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
    last card's buttons share rows, so they don't cover what it says. */
 @media (max-height: 480px) {
   .app.playing .appbar { display: none; }
+  .opening-talk { display: none; } /* so that its button is in view */
   .fcard:has(.fanswer) [data-ed-glide='actions'] { position: static; }
   .on-finish .finale { display: none; }
   .on-finish [data-ed-glide='actions'] { grid-template-columns: 1fr 1fr; }
