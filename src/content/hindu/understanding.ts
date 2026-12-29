@@ -8,7 +8,7 @@ export const understandingHindus: Topic = {
   lesson: [
     {
       heading: 'The people you already know',
-      keyLine: 'There are about a billion Hindus, and the one you know best is a neighbor, a doctor, a classmate or a friend at work.',
+      keyLine: 'There are more than a billion Hindus, and the one you know best is a neighbor, a doctor, a classmate or a friend at work.',
       body: [
         'India counted about 966 million Hindus in its census of 2011, four of every five people there. In Nepal, too, about four in five are Hindu. More than three million live in the United States, where many families came after the immigration law changed in 1965.',
         'So you may know a Hindu as your doctor, your child’s best friend or the person at the next desk. Some go to a temple every week. Some keep two or three festivals a year and seldom think about it in between. Some were born in Ohio and have been to India twice.',
@@ -22,7 +22,7 @@ export const understandingHindus: Topic = {
       keyLine: 'Hinduism has no founder, no creed and no single book that everyone must accept, so ask what your friend believes.',
       body: [
         '“Hindu” began as a Persian word for the people who lived by the Indus River. It was a name for a place long before it was a name for a religion. Many Hindus prefer an older phrase, Sanatana Dharma, which means something like “the eternal way.”',
-        'The Hindu American Foundation says that their tradition has no beginning in history that can be named, no single founder, no central authority and no one scripture above all others. In 1966 India’s Supreme Court had to say what a Hindu is, and it could not give a short answer. It wrote that the Hindu religion “does not claim any one prophet” and “does not subscribe to any one dogma.” It said that it might broadly be described “as a way of life and nothing more.”',
+        'The Hindu American Foundation says that their tradition has no beginning in history that can be named, no single founder, no central authority and no single book that alone has authority. In 1966 India’s Supreme Court had to say what a Hindu is, and it found the question very hard. It wrote that the Hindu religion “does not claim any one prophet” and “does not subscribe to any one dogma.” It named a few marks, such as reverence for the Vedas and the belief that there are many ways to salvation. But it said that Hinduism might broadly be described “as a way of life and nothing more.”',
         'That is why the usual questions don’t fit. “What do Hindus believe?” is a little like asking, “What do Europeans eat?” One Hindu loves Krishna and prays to him as the one true God. Another says that God is beyond all names and that, deep down, we are God. A third doesn’t believe in God at all and still lights the lamps at Diwali.',
         'So don’t tell a Hindu friend what Hindus believe. You will probably be wrong about them. Ask instead: “What does it mean to you?” These lessons describe what many Hindus believe. Only your friend can tell you what they believe.',
       ],
@@ -52,18 +52,18 @@ export const understandingHindus: Topic = {
       heading: 'At home and in the temple',
       keyLine: 'Hindu worship happens mostly at home, with a small shrine, a lamp, a prayer and food that is offered to God.',
       body: [
-        'Many Hindu homes have a shrine, on a shelf or in a room of its own. Someone lights a lamp there in the morning, offers flowers or fruit and says a prayer. This is called puja. The image is called a murti. In a temple, priests wake the image, wash it, dress it and offer it food, the way you would treat an honored guest.',
+        'Many Hindu homes have a shrine, on a shelf or in a room of its own. Someone lights a lamp there in the morning, offers flowers or fruit and says a prayer. This is called puja. The image is called a murti. In a temple, priests wake the deity in the morning, wash and dress the image and offer it food, the way servants care for a king in his palace.',
         'Food that has been offered comes back as prasad, and it is shared with everyone. A friend may offer you some. The last lesson looks at how to answer.',
-        'Diwali falls in October or November. The name means a row of lights. Many families remember how Prince Rama came home after fourteen years of exile. They clean the house, light lamps, wear new clothes, pray to Lakshmi and visit each other with sweets. If you are invited to a meal, go, and bring something without beef in it.',
-        'Many Hindus don’t eat meat, because they don’t want to harm living things, though most in fact do eat some. Hindus who honor the cow will tell you that they don’t worship it. They respect it as a gentle animal that gives more than it takes. And the dot on the forehead can be a sign of prayer, of marriage or simply of style. Ask, and don’t guess.',
+        'Diwali falls in October or November. The name means a row of lights. Many families remember how Prince Rama came home after fourteen years of exile. They clean the house, light lamps, wear new clothes, pray to Lakshmi and visit each other with sweets. If you are invited to a meal, go, and bring fruit, flowers or sweets.',
+        'Many Hindus don’t eat meat, because they don’t want to harm living things, though most in fact do eat some. Many Hindus who honor the cow will tell you that they don’t worship it as God. They respect it as a gentle animal that gives more than it takes. And the dot on the forehead can be a sign of prayer, of marriage or simply of style. Ask, and don’t guess.',
       ],
     },
     {
       heading: 'Caste, told honestly',
       keyLine: 'Caste has done great harm, many Hindus have fought it, and Christians in India have been guilty of it too.',
       body: [
-        'Caste is a painful subject, and people often use it to win a point. So know the facts, and be fair with them. An old hymn of the Rig Veda says that the priest came from the mouth of the first being, the ruler from his arms, the common people from his thighs and the servant from his feet (10.90). A later law book, the Laws of Manu, gave the servant class only one task, “to serve meekly” the other three. Below them all were people who were called untouchable. They now call themselves Dalits.',
-        'Many Hindus say that this was never the heart of their faith, and many have fought it. Gandhi called untouchability a sin. India’s constitution says that “‘Untouchability’ is abolished and its practice in any form is forbidden.” The man who led its drafting, B. R. Ambedkar, was born a Dalit himself. In 1956 he left Hinduism for Buddhism, and several hundred thousand people went with him.',
+        'Caste is a painful subject, and people often use it to win a point. So know the facts, and be fair with them. An old hymn of the Rig Veda says that the priest came from the mouth of the first being, the ruler from his arms, the common people from his thighs and the servant from his feet (10.90). A later law book, the Laws of Manu, gave the servant class only one task, “to serve meekly” the other three. Below them all were people who were called untouchable. Many of them now call themselves Dalits, a word that means “broken” or “crushed.”',
+        'Many Hindus say that this was never the heart of their faith, and many have fought it. Gandhi called untouchability a sin, though for years he defended the idea of the four classes. His name for these people was Harijans, “people of God,” but many Dalits don’t like it, so don’t use it. India’s constitution says that “‘Untouchability’ is abolished and its practice in any form is forbidden.” The man who led its drafting, B. R. Ambedkar, was born a Dalit himself. In 1956 he left Hinduism for Buddhism, and several hundred thousand people went with him.',
         'Christians can’t boast. Churches in India have had separate seats, and even separate graves, for Dalits. In 2016 the Catholic bishops of India admitted that Dalit Christians still suffered from untouchability inside the church. In America, Christians owned slaves and later kept Black believers in the back pews.',
         'So don’t use caste as a stick. But do say what the gospel says, because it is good news for everyone who has ever been told that they were born low. God made every nation “from one man” (Acts 17:26), and in Christ “there is neither Jew nor Greek, slave nor free, male nor female” (Galatians 3:28). When we fail to live like that, our own Scriptures condemn us.',
       ],
@@ -74,7 +74,7 @@ export const understandingHindus: Topic = {
       keyLine: 'You and your friend may both say God, sin, salvation and born again, and mean quite different things by them.',
       body: [
         'When you say “God,” you mean the maker of everything, who is not a part of what he made. Your friend may mean Krishna, or a God with many faces, or the one being that is in everything and is everything. When you say “sin,” you mean something done against God, who loves you. Your friend may hear “a mistake,” or “bad karma,” or “ignorance of who I really am.”',
-        '“Salvation” is a word to be careful with. You mean forgiveness, and life with God forever. Your friend may think of moksha, which is being set free from rebirth. “Born again” is worse. To a Christian it is the best news in the world. To a Hindu it can sound like the very thing they hope to escape.',
+        '“Salvation” is a word to be careful with. You mean forgiveness, and life with God forever. Your friend may think of moksha, which is being set free from rebirth. For some that means waking up to being one with God. For others it means living with Vishnu or Krishna forever, by his grace. “Born again” is worse. To a Christian it is the best news in the world. To a Hindu it can sound like the very thing they hope to escape.',
         'Even “I believe in Jesus” can mislead you. Many Hindus love Jesus. They may have his picture beside Krishna’s. They may gladly say yes when you ask them to pray to him, and simply add him to the others. That isn’t dishonest. In their world it makes perfect sense.',
         'So go slowly and explain your words. Don’t say, “You must be born again,” and leave it there. Say, “I believe that God can give a person a new heart, now, in this life.” And ask, “When you say God, what do you picture?”',
       ],
@@ -84,7 +84,7 @@ export const understandingHindus: Topic = {
       heading: 'How to begin well',
       keyLine: 'Come as a friend and a learner, don’t mock what is holy to them, and keep coming back to the person of Jesus.',
       body: [
-        'Begin with curiosity. Ask about the festival, the family, the food and the shrine. Ask, “What do you love most about your faith?” and, “What do you hope for when you die?” Most Hindus enjoy talking about these things, and few Christians have ever asked them.',
+        'Begin with curiosity. Ask about the festival, the family, the food and the shrine. Ask, “What do you love most about your faith?” and, “What do you hope for when you die?” Many Hindus enjoy talking about these things, and some have never been asked by a Christian.',
         'Never joke about the gods, the images or the cow. Paul walked through Athens, a city full of idols, and it grieved him. But when he stood up to speak he didn’t sneer. He said, “I see that in every way you are very religious” (Acts 17:22), and he began from an altar that he had found there.',
         'Don’t try to answer everything. Hinduism is too big for that, and you don’t need to win an argument about the Vedas. A few questions matter most. Is God a person who knows me and loves me? What is really wrong with us? Can I be forgiven? And who is Jesus?',
         'Above all, get to Jesus. Gandhi said that the Sermon on the Mount went straight to his heart. Many Hindus honor Jesus already and have never read a whole Gospel. “Would you like to read one with me?” may be the best question you ever ask.',
@@ -123,11 +123,11 @@ export const understandingHindus: Topic = {
       followUps: [
         {
           reply: 'A tradition doesn’t last for thousands of years unless there is truth in it.',
-          answer: 'I agree that there’s truth in it. You’ve kept hold of things that many people in my country have forgotten, that we are more than bodies, and that what we do matters. But other old things have lasted too. Caste lasted for thousands of years, and many Hindus will tell me that it was wrong. The Jewish faith has lasted for thousands of years as well, and it says things about God that don’t fit with what you believe. So I’d rather take one teaching at a time and ask about each: is this so?',
+          answer: 'I agree that there’s truth in it. You’ve kept hold of things that many people in my country have forgotten, that we are more than bodies, and that what we do matters. But other old things have lasted too. Caste has lasted for a very long time, and many Hindus will tell me that it’s wrong. The Jewish faith has lasted for thousands of years as well, and it says things about God that don’t fit with what you believe. So I’d rather take one teaching at a time and ask about each: is this so?',
           followUps: [
             {
               reply: 'Then why did God wait so long? If Jesus is the only way, what about all those people before him?',
-              answer: 'That’s one of the best questions you could ask. Paul met it in Athens. He said that God was never far away: “He is not far from each one of us” (Acts 17:27). God gave rain and harvests and filled people’s hearts with joy. And I believe that when Jesus died, he died for people who came before him as well as after. I don’t know how God will judge each person. I do know that he is fair, and I know what he’s done now. He has sent his Son, and you and I have heard about him.',
+              answer: 'That’s one of the best questions you could ask. Paul met it in Athens. He said that God was never far away: “He is not far from each one of us” (Acts 17:27). In another city he said that God had always given people rain and harvests, and had filled their hearts with joy. And I believe that when Jesus died, he died for people who came before him as well as after. I don’t know how God will judge each person. I do know that he is fair, and I know what he’s done now. He has sent his Son, and you and I have heard about him.',
             },
           ],
         },
@@ -137,7 +137,7 @@ export const understandingHindus: Topic = {
       id: 'hnu-3',
       objection: 'Christianity is a Western religion. I am Indian. It isn’t for us.',
       response:
-        'I understand why it looks that way. But Jesus wasn’t from the West. He was born in Asia, in a Jewish family, and he looked nothing like the pictures in American churches. The faith reached India long before it reached many parts of Europe. A trader from Egypt named Cosmas wrote in the sixth century that he knew of churches on the coast where the pepper grows, in the south of India. The Christians of Kerala say that the apostle Thomas brought them the news himself. So it’s been an Indian faith for at least fourteen hundred years. It isn’t mine to give away or to keep. I’m only a guest in it too.',
+        'I understand why it looks that way. But Jesus wasn’t from the West. He was born in Asia, in a Jewish family, and he looked nothing like the pictures in American churches. The faith reached India long before it reached many parts of Europe. A trader from Egypt named Cosmas wrote in the sixth century of a church in the land where the pepper grows, in the south of India, and of a bishop in another place. The Christians of Kerala say that the apostle Thomas brought them the news himself. So it’s been an Indian faith for at least fourteen hundred years. It isn’t mine to give away or to keep. I’m only a guest in it too.',
       keyPoints: ['Jesus was born in Asia, not Europe.', 'There were churches in South India by the sixth century.', 'The good news belongs to every people.'],
       references: ['Acts 17:26-27', 'Revelation 7:9-10'],
       followUps: [
@@ -147,7 +147,7 @@ export const understandingHindus: Topic = {
           followUps: [
             {
               reply: 'If it is Indian, then why did Tilak’s own family turn against him?',
-              answer: 'They did at first, and it hurt him terribly. His wife was so distressed that people feared for her life. They saw his baptism as leaving them. I won’t pretend that following Jesus never costs anything. But the story doesn’t end there. He kept faith with her and wrote to her for years, and after about five years she came back to him. She came to believe for herself and was baptized with their son. She became a well-loved writer. Would you like to hear why he thought it was worth it?',
+              answer: 'They did at first, and it hurt him terribly. His wife was so distressed that people feared for her life. They saw his baptism as leaving them. I won’t pretend that following Jesus never costs anything. But the story doesn’t end there. He promised to be true to her, and he waited. After about five years she came back to him. She came to believe for herself and was baptized with their son. She became a well-loved writer. Would you like to hear why he thought it was worth it?',
             },
           ],
         },
@@ -163,7 +163,7 @@ export const understandingHindus: Topic = {
       followUps: [
         {
           reply: 'That is too easy. The missionaries and the empire helped each other.',
-          answer: 'Often they did. After 1813 the missionaries were allowed in, and many of them thought that British rule was God’s gift to India. I can’t defend that. But some of them did things you might be glad of. They wrote down languages and opened schools for girls and for people of low caste. And some Indians came to Christ against the wishes of everybody around them, British and Indian. Pandita Ramabai was a Sanskrit scholar whom nobody could push. She read the Gospels for herself, argued with her British teachers and followed Jesus in her own way.',
+          answer: 'Often they did. After 1813 the missionaries were allowed in, and many of them thought that British rule was God’s gift to India. I can’t defend that. But some of them did things you might be glad of. They wrote down languages and opened schools for girls and for people of low caste. And some Indians came to Christ when they knew that it would upset their own friends. Pandita Ramabai was a famous Sanskrit scholar. Missionaries taught her, but she read the Gospels for herself and made up her own mind. She was baptized in 1883, and she gave the rest of her life to the widows and orphans of India.',
           followUps: [
             {
               reply: 'Then follow him quietly, and let us be. We have had enough of outsiders telling us what is wrong with us.',
@@ -197,13 +197,13 @@ export const understandingHindus: Topic = {
       id: 'hnu-6',
       objection: 'My family has been Hindu for as long as anyone can remember. It’s who I am. You can’t just stop being what you were born.',
       response:
-        'I wouldn’t want you to lose your family, your language or your food, or to stop loving where you came from. Those are gifts. The Bible itself says to honor your father and mother. I can see that the word Hindu carries all of that for you. But I think there are two questions here. One is, “Who are my people?” That was settled when you were born. The other is, “Who is God, and what does he want of me?” I don’t think birth can settle that one, for you or for me. I was born into a Christian country, and it didn’t make me a Christian. Have you ever asked that second question just for yourself?',
+        'I wouldn’t want you to lose your family, your language or your food, or to stop loving where you came from. Those are gifts. The Bible itself says to honor your father and mother. I can see that the word Hindu carries all of that for you. But I think there are two questions here. One is, “Who are my people?” That was settled when you were born. The other is, “Who is God, and what does he want of me?” I don’t think birth can settle that one, for you or for me. Being born into a Christian family wouldn’t make me a Christian. Have you ever asked that second question just for yourself?',
       keyPoints: ['Family, language and culture are good gifts.', 'Where you were born and what is true are two different questions.', 'Nobody is a Christian by birth either.'],
       references: ['Exodus 20:12', 'John 1:12-13', 'Acts 17:26-27'],
       followUps: [
         {
           reply: 'For you they are separate. For us they aren’t. If I changed my religion, it would feel like telling my ancestors that they were wrong.',
-          answer: 'I can feel how heavy that is. I don’t think it has to mean that you despise them. You can thank God for all that they gave you, and still say that you’ve found something they didn’t know. Your grandparents may have left a village for a city, or India for America. They weren’t insulting their parents. They were looking for life. Ramabai’s father and mother died still seeking God on pilgrimage, and she wrote of them with love. She believed that she had found the one they were looking for.',
+          answer: 'I can feel how heavy that is. I don’t think it has to mean that you despise them. You can thank God for all that they gave you, and still say that you’ve found something they didn’t know. Your grandparents may have left a village for a city, or India for America. They weren’t insulting their parents. They were looking for life. Pandita Ramabai’s father and mother spent their lives on pilgrimage, and they died of hunger in a famine. She wrote of them with love. She believed that she had found the God whom her father had served without knowing him.',
           followUps: [
             {
               reply: 'That is easy for you to say. You would lose nothing.',
@@ -273,7 +273,7 @@ export const understandingHindus: Topic = {
         'It “must accept the Bhagavad Gita as law”',
       ],
       answer: 0,
-      explanation: 'The court could give no short answer. It said that it might broadly be described “as a way of life.”',
+      explanation: 'The court found the question very hard. It said that it might broadly be described “as a way of life.”',
     },
     {
       id: 'hnu-q6',
@@ -429,7 +429,7 @@ export const understandingHindus: Topic = {
         'The song that is sung at Diwali',
       ],
       answer: 2,
-      explanation: 'In a temple the priests treat the murti as an honored guest.',
+      explanation: 'In a temple the priests serve the murti as they would serve a king.',
     },
     {
       id: 'hnu-q19',
@@ -469,7 +469,7 @@ export const understandingHindus: Topic = {
     },
     {
       id: 'hnu-q22',
-      question: 'What do people who were once called untouchable now call themselves?',
+      question: 'What do many of the people who were once called untouchable now call themselves?',
       options: [
         'Smartas',
         'Brahmins',
@@ -477,7 +477,7 @@ export const understandingHindus: Topic = {
         'Harijans',
       ],
       answer: 2,
-      explanation: '“Harijan” was Gandhi’s name for them. “Dalit” is the name that they chose themselves.',
+      explanation: '“Harijan” was Gandhi’s name for them, but many of them don’t like it.',
     },
     {
       id: 'hnu-q23',
@@ -597,7 +597,7 @@ export const understandingHindus: Topic = {
         'It had put him to sleep',
       ],
       answer: 1,
-      explanation: 'It was Genesis and the books after it that sent him to sleep. The Sermon on the Mount moved him.',
+      explanation: 'Many Hindus honor Jesus already and have never read a whole Gospel. Offer to read one together.',
     },
     {
       id: 'hnu-q33',
@@ -637,7 +637,7 @@ export const understandingHindus: Topic = {
     },
     {
       id: 'hnu-q36',
-      question: 'Who was Cosmas, whose book speaks of churches in South India?',
+      question: 'Who was Cosmas, whose book speaks of a church in South India?',
       options: [
         'A trader from Egypt in the sixth century',
         'A Portuguese priest in the city of Goa',
@@ -645,7 +645,7 @@ export const understandingHindus: Topic = {
         'A British missionary in the nineteenth century',
       ],
       answer: 0,
-      explanation: 'He wrote of churches where the pepper grows, long before Europeans ruled there.',
+      explanation: 'He wrote of a church where the pepper grows, long before Europeans ruled there.',
     },
     {
       id: 'hnu-q37',

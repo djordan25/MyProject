@@ -15,11 +15,11 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'If two teachings are both very old and they disagree, how would you choose?',
   },
   'hnu-2.0': {
-    short: 'I agree that there’s truth in it. But caste lasted for thousands of years too, and many Hindus say that it was wrong. So I’d take one teaching at a time.',
+    short: 'I agree that there’s truth in it. But caste has lasted a very long time too, and many Hindus say that it’s wrong. So I’d take one teaching at a time.',
     ask: 'Which teaching would you most like us to look at first?',
   },
   'hnu-3': {
-    short: 'Jesus was born in Asia, in a Jewish family. There were churches in the south of India at least fourteen hundred years ago. It’s been an Indian faith for a long time.',
+    short: 'Jesus was born in Asia, in a Jewish family. There was a church in the south of India at least fourteen hundred years ago. It’s been an Indian faith for a long time.',
     ask: 'Did you know that there were Christians in India before there were any in much of Europe?',
   },
   'hnu-3.0': {
@@ -31,7 +31,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Could we look at Jesus himself, apart from what was done in his name?',
   },
   'hnu-4.0': {
-    short: 'Often they did, and I can’t defend it. Yet some Indians came to Christ against everyone’s wishes. Ramabai read the Gospels for herself and made up her own mind.',
+    short: 'Often they did, and I can’t defend it. Yet some Indians came to Christ knowing it would upset their friends. Ramabai read the Gospels for herself and made up her own mind.',
     ask: 'Would you like to hear what she found there?',
   },
   'hnu-5': {
@@ -56,11 +56,11 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'How could the two of us test a book that says nobody wrote it?',
   },
   'hns-1.0': {
-    short: 'Shankara and Madhva were both devoted, and they read the same Upanishads. One saw that we are God, and the other saw that we never are. Seeing alone can’t tell me who is right.',
+    short: 'Shankara and Madhva read the same Upanishads. One concluded that we are God, and the other that we never are. “The sages saw it” can’t tell me which reading is right.',
     ask: 'When two holy teachers disagree, how do you decide between them?',
   },
   'hns-2': {
-    short: 'I’d ask the same of both. How soon was it written, and did the writers know people who were there? Paul wrote about twenty years later, and he knew Peter.',
+    short: 'I’d ask the same of both. How soon was it written, and did the writers know people who were there? Paul began to write about twenty years later, and he knew Peter.',
     ask: 'Does it matter to you whether these things really happened?',
   },
   'hns-2.0': {
@@ -77,7 +77,7 @@ export const hindu: Record<string, OtherWays> = {
   },
   'hns-4': {
     short: 'They do meet in places. But Krishna says that nobody is really killed, because the soul only changes bodies. Jesus wept at his friend’s grave, and then he called him out.',
-    ask: 'Is death something that isn’t quite real, or is it an enemy?',
+    ask: 'Is death only a change of clothes, or is it an enemy?',
   },
   'hns-4.0': {
     short: 'Even if the battle is a picture, the reason that Krishna gives is still there: the wise don’t grieve. Jesus did grieve, and that helps me.',
@@ -96,7 +96,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'How do you know that what you’ve experienced is God?',
   },
   'hns-6.0': {
-    short: 'I’ve been completely certain and completely wrong. Some have come out of deep meditation sure that they were God, and others sure that there is no God.',
+    short: 'I’ve been completely certain and completely wrong. Some have come out of deep meditation sure that they were God, and others sure that there is no Creator.',
     ask: 'Would a feeling of certainty be enough for you to build your life on?',
   },
   // One God, many gods, or all is God?

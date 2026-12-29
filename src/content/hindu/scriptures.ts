@@ -13,7 +13,7 @@ export const hinduScriptures: Topic = {
         'A Christian can hold the whole Bible in one hand. A Hindu can’t do that with the Hindu scriptures. There are hundreds of books, written over many centuries, and no council ever drew up one final list.',
         'Hindus sort them into two groups. Shruti means “what was heard.” These are the Vedas, and they stand highest. Many Hindus believe that nobody wrote them. Ancient sages, called rishis, heard or saw truths that have always been there, and passed them on. Smriti means “what was remembered.” It covers the great stories, the law books and much more.',
         'In practice it often works the other way around. The Vedas have the most honor, and very few people read them. The books that most Hindus know and love are among the “remembered” ones, and above all they love the Bhagavad Gita and the stories of Rama and Krishna.',
-        'So begin with a simple question. “Is there a scripture or a story that you grew up with?” You may hear about a comic book, a television series or a grandmother who told the Ramayana at bedtime. That is how most Hindus first met their scriptures.',
+        'So begin with a simple question. “Is there a scripture or a story that you grew up with?” You may hear about a comic book, a television series or a grandmother who told the Ramayana at bedtime. That is how many Hindus first met their scriptures.',
       ],
     },
     {
@@ -21,9 +21,9 @@ export const hinduScriptures: Topic = {
       keyLine: 'The Vedas are hymns and prayers more than three thousand years old at their oldest, handed down with astonishing care.',
       body: [
         'There are four Vedas, and the Rig Veda is the oldest. It holds a little over a thousand hymns. Scholars usually say that the Vedas were made over many centuries, from about 1500 to 600 BC. For a long time they weren’t written down. Priests learned them by heart, sound by sound, and some still do. Be impressed by that, because it is impressive.',
-        'Most of the hymns praise gods who are linked with fire, storm, dawn and the sky. But some of them reach further. One tells of a single Lord of everything who made firm the earth and heaven, and asks again and again, “What God shall we adore with our oblation?” (Rig Veda 10.121). An oblation is an offering.',
+        'Most of the hymns praise gods who are linked with fire, storm, dawn and the sky. But some of them reach further. One tells of a single Lord of everything who made firm the earth and heaven. It asks again and again, “What God shall we adore with our oblation?” (Rig Veda 10.121). An oblation is an offering. The last verse gives him a name, Prajapati, the lord of all creatures.',
         'Another asks how everything began, and it ends with a question. “Who verily knows and who can here declare it?” Perhaps the one who looks down from the highest heaven knows, “or perhaps he knows not” (Rig Veda 10.129). That is an honest and moving line from people who wanted to know who made them.',
-        'Paul found an altar in Athens “TO AN UNKNOWN GOD” (Acts 17:23). He didn’t mock the people who had built it. He said that he had come to tell them who that God is. You can read those old hymns in the same spirit.',
+        'Paul found an altar in Athens “TO AN UNKNOWN GOD” (Acts 17:23). He didn’t mock the people who had built it. He said that he had come to tell them who that God is. You can read that old hymn in the same spirit.',
       ],
       references: ['Acts 17:23-27', 'Romans 1:19-20'],
     },
@@ -42,7 +42,7 @@ export const hinduScriptures: Topic = {
       heading: 'The great stories',
       keyLine: 'The Ramayana and the Mahabharata have taught Hindus for two thousand years what courage, duty and love look like.',
       body: [
-        'Two long poems shape Hindu life more than any book of teaching. The Ramayana tells of Prince Rama, who goes into exile to keep his father’s word. His wife, Sita, is carried off by a demon king, and he wins her back with the help of Hanuman, who leads an army of monkeys. Children learn from it to be loyal and to keep their promises.',
+        'Two long poems shape Hindu life more than any book of teaching. The Ramayana tells of Prince Rama, who goes into exile to keep his father’s word. His wife, Sita, is carried off by a demon king, and he wins her back with the help of an army of monkeys, and of Hanuman, his most faithful servant. Children learn from it to be loyal and to keep their promises.',
         'The Mahabharata is far longer, one of the longest poems in the world. It tells of two sets of cousins who go to war over a kingdom. There are no simple heroes in it. Good people make terrible choices, and duty is seldom clear.',
         'Then come the Puranas, which are full of stories about Vishnu, Shiva and the Goddess. The best loved is the Bhagavata Purana, with its tales of Krishna as a naughty child who steals butter, and as a young man whose flute calls people to leave everything and come.',
         'Read some of these, or watch a film of them with your friend. You will understand the festivals, the names and the jokes. You’ll also find things to talk about: a father’s promise, a rescue and a love that calls. Stories that people love often show you what their hearts are looking for.',
@@ -52,7 +52,7 @@ export const hinduScriptures: Topic = {
       heading: 'The Bhagavad Gita',
       keyLine: 'In the Gita, Krishna tells a warrior in despair to do his duty, to love God and to take refuge in him alone.',
       body: [
-        'If you read only one Hindu scripture, read the Bhagavad Gita, “the Song of the Lord.” It is a short part of the Mahabharata, about seven hundred verses long. Scholars differ on its date, but most put it somewhere between 200 BC and AD 200.',
+        'If you read only one Hindu scripture, read the Bhagavad Gita, “the Song of the Lord.” It is a short part of the Mahabharata, about seven hundred verses long. Scholars differ on its date. Many put it within a few centuries of the time of Christ, before or after.',
         'Two armies face each other. The warrior Arjuna sees his own cousins and teachers on the other side, and he drops his bow. His driver is Krishna, who turns out to be God in human form. Krishna tells him that the soul can’t be killed: “Even as man casts off worn-out clothes, and puts on others which are new, so the embodied casts off worn-out bodies, and enters into others which are new” (2.22). So he must do his duty and leave the result to God.',
         'As the talk goes on, it grows warmer. Krishna says that whoever offers him “a leaf, a flower, a fruit, water” with devotion, he accepts it (9.26). Near the end comes the verse that many Hindus love best: “take refuge in Me alone; I will liberate thee from all sins; grieve not” (18.66).',
         'Don’t be afraid to say that these are beautiful words. They show that the longing for a God who comes near, who loves and who frees us from sin isn’t only a Christian longing. The question is who can truthfully say them. Jesus also said, “Come to Me” (Matthew 11:28), and later lessons will compare the two.',
@@ -63,7 +63,7 @@ export const hinduScriptures: Topic = {
       heading: 'Two different kinds of book',
       keyLine: 'Many Hindus read scripture to awaken to a truth within, while the Bible tells what God has said and done in history.',
       body: [
-        'Now we come to the main difference. The Hindu American Foundation says that Hinduism is “premised on self-realization, not revelation.” Scripture, on this view, is a guide. It points to something that you must come to see for yourself. When you have seen it, you hardly need the book.',
+        'Now we come to a great difference. The Hindu American Foundation says that Hinduism is “premised on self-realization, not revelation.” Scripture, on this view, is a guide. It points to something that you must come to see for yourself. When you have seen it, you hardly need the book. Not every Hindu would say this. Many who worship Krishna believe that the Gita is God’s own word, spoken on a real battlefield. So ask your friend which is closer to what they think.',
         'The Bible is mostly another kind of book. It is a long story of what God has done with real people in real places, and what he has told them. It has advice in it, and poetry and wisdom. But at its heart is news. Luke says that he “carefully investigated everything from the beginning” and used the reports of eyewitnesses (Luke 1:2-3).',
         'Gandhi shows the difference clearly. He loved the Sermon on the Mount. But he said that he had never been interested in a historical Jesus. He said that he wouldn’t care if someone proved that Jesus had never lived, “For the Sermon on the Mount would still be true for me.”',
         'No apostle could have said that. Paul wrote, “if Christ has not been raised, your faith is futile; you are still in your sins” (1 Corinthians 15:17). If Jesus never lived, then there was no cross, nobody rose from the dead and there is no forgiveness to announce. Good advice would be left, but the good news would be gone.',
@@ -95,7 +95,7 @@ export const hinduScriptures: Topic = {
         'A Hindu friend may be glad to swap books with you. Read a chapter of the Gita with them, listen to what they love in it and ask real questions. You don’t have to agree with a book to understand why someone loves it. Then ask them to read a Gospel with you. Luke is a good choice. It is a story, and Jesus eats with everyone in it.',
         'Expect them to read it in their own way. They may say that the kingdom of God is a state of mind, or that Jesus was a man who realized that he was one with God. Don’t rush to correct them. Ask, “What do you think Jesus meant, when he said this to these people?” Let the story do its work.',
         'Be careful of one mistake. Some Christians say that the Vedas foretold Jesus, or that Prajapati, a creator who is linked with sacrifice in the Vedas, is really Christ. It sounds exciting. But a Hindu who knows the texts will tell you that they don’t say that, and will trust you less afterward.',
-        'You don’t need it. Paul quoted Greek poets in Athens to show that people were already reaching for God, and he never claimed that they were prophets. Say that the old prayers ask good questions, and that you believe Jesus is the answer. That is honest, and it’s enough.',
+        'You don’t need it. Paul quoted Greek poets in Athens to show that people were already reaching for God. He never claimed that they had foretold Christ. Say that the old prayers ask good questions, and that you believe Jesus is the answer. That is honest, and it’s enough.',
       ],
       references: ['Acts 17:27-28', 'Luke 24:27'],
     },
@@ -111,7 +111,7 @@ export const hinduScriptures: Topic = {
       followUps: [
         {
           reply: 'You test it with your mind. We know that the Vedas are true because the sages saw it, and we can come to see it too.',
-          answer: 'I want to take that seriously. But the sages’ followers have seen very different things. Shankara read the Upanishads and saw that you and God are one. Madhva read the same Upanishads and saw that you and God are different forever. Both were devoted and brilliant, and both said that the Vedas were on their side. So I have to ask which of them saw clearly, and seeing alone can’t tell me. That’s why it helps me that God did something in the open, where other people could see it too.',
+          answer: 'I want to take that seriously. But the sages’ followers have understood them in very different ways. Shankara read the Upanishads and concluded that you and God are one. Madhva read the same Upanishads and concluded that you and God are different forever. Both were devoted and brilliant. Christians have disagreed over the Bible too, so I’m not pointing a finger. But “the sages saw it” can’t tell me which reading is right. That’s why it helps me that God did something in the open, where other people could see it too.',
           followUps: [
             {
               reply: 'They saw different sides of the same truth. The Vedas are deep enough for both.',
@@ -125,8 +125,8 @@ export const hinduScriptures: Topic = {
       id: 'hns-2',
       objection: 'You say that your stories are history and ours are myths. Every religion says that. How is a man walking on water any different from Krishna lifting a hill?',
       response:
-        'That’s a fair challenge, and I don’t want to answer it by laughing at your stories. I’d ask the same questions about both. How long after the events was it written? Did the people who wrote it know those who were there? Paul’s letters were written about twenty years after Jesus died, and Paul had met Peter and Jesus’ own brother. The Gospels came within a lifetime. As far as I know, scholars don’t have anything like that for the stories of Krishna, and many Hindus tell me that they don’t need it. For me it matters very much. If it didn’t happen, I have no message for you.',
-      keyPoints: ['Don’t mock their stories.', 'Ask the same questions of both: how early, and who saw it?', 'Paul knew the eyewitnesses, and he wrote within about twenty years.'],
+        'That’s a fair challenge, and I don’t want to answer it by laughing at your stories. I’d ask the same questions about both. How long after the events was it written? Did the people who wrote it know those who were there? The earliest of Paul’s letters were written about twenty years after Jesus died, and Paul had met Peter and Jesus’ own brother. The Gospels came within a lifetime. As far as I know, scholars don’t have anything like that for the stories of Krishna, and many Hindus tell me that they don’t need it. For me it matters very much. If it didn’t happen, I have no message for you.',
+      keyPoints: ['Don’t mock their stories.', 'Ask the same questions of both: how early, and who saw it?', 'Paul knew the eyewitnesses, and he began to write within about twenty years.'],
       references: ['1 Corinthians 15:3-8', 'Galatians 1:18-19', 'Luke 1:1-4'],
       followUps: [
         {
@@ -165,17 +165,17 @@ export const hinduScriptures: Topic = {
       id: 'hns-4',
       objection: 'The Gita and the Bible say the same things. Krishna says to love God and do your duty. Jesus says the same.',
       response:
-        'I’ve read some of the Gita, and there are lines in it that move me. Krishna asks for a leaf or a flower given with love, and Jesus praised a widow for two small coins. So they do meet in places. But then I look at what each one is saying as a whole. Krishna tells Arjuna that nobody is really killed, because the soul only changes bodies, and so he should go and fight. Jesus stood at his friend’s grave and wept, and then he called him out of it. One says that death isn’t quite real. The other says that death is an enemy, and that he has come to beat it. Do you see that difference too?',
+        'I’ve read some of the Gita, and there are lines in it that move me. Krishna asks for a leaf or a flower given with love, and Jesus praised a widow for two small coins. So they do meet in places. But then I look at what each one is saying as a whole. Krishna tells Arjuna that nobody is really killed, because the soul only changes bodies, and so he should go and fight. Jesus stood at his friend’s grave and wept, and then he called him out of it. One says that death never touches who you really are. The other says that death is an enemy, and that he has come to beat it. Do you see that difference too?',
       keyPoints: ['Enjoy the places where they meet.', 'Compare the whole message, and not just single lines.', 'The Gita says that the soul only changes bodies. Jesus calls death an enemy and defeats it.'],
       references: ['John 11:33-44', '1 Corinthians 15:26', 'Mark 12:41-44'],
       followUps: [
         {
           reply: 'The battle isn’t to be taken literally. It’s a picture of the struggle inside each of us.',
-          answer: 'Gandhi read it that way, and I’m glad that he did, because it led him to peace. Other Hindus have read it as a real war and a soldier’s real duty. I’ll leave that for you to decide. But even if it’s a picture, the reason that Krishna gives is still there. He says that the wise don’t grieve for the living or the dead, because the soul is never born and never dies. When my friend died, I did grieve, and it helps me that Jesus did too. How do you grieve, when you lose somebody?',
+          answer: 'Gandhi read it that way, and I’m glad that he did, because it led him to peace. Other Hindus have read it as a real war and a soldier’s real duty. I’ll leave that for you to decide. But even if it’s a picture, the reason that Krishna gives is still there. He says that the wise don’t grieve for the living or the dead, because the soul is never born and never dies. When I’ve lost someone, I have grieved, and it helps me that Jesus did too. How do you grieve, when you lose somebody?',
           followUps: [
             {
               reply: 'We grieve like anyone. But it comforts us to know that the soul goes on.',
-              answer: 'Of course you do, and I’m sorry for whoever you’re thinking of. I also believe that death isn’t the end. What comforts me is that I’m not only told that some part of us goes on. Jesus says that he will raise the whole person, someone you can know and hold again: “I am the resurrection and the life” (John 11:25). He didn’t only say so. He came back from the grave himself. I’d like that for the people you’ve lost, as well as for mine.',
+              answer: 'Of course you do, and I’m sorry for whoever you’re thinking of. I also believe that death isn’t the end. What comforts me is that I’m not only told that the soul goes on. Jesus says that he will raise the whole person, someone you can know and hold again: “I am the resurrection and the life” (John 11:25). He didn’t only say so. He came back from the grave himself. I’d like that for the people you’ve lost, as well as for mine.',
             },
           ],
         },
@@ -191,7 +191,7 @@ export const hinduScriptures: Topic = {
       followUps: [
         {
           reply: 'Then you should admit that your Bible gets science wrong as well.',
-          answer: 'I don’t think that the Bible was written to teach science either. Christians have read its first chapter in different ways since long before Darwin. What I notice is what it does say. “In the beginning God created the heavens and the earth” (Genesis 1:1). It says that everything had a beginning, that the world isn’t God, and that God called it good. When scientists in the last century found evidence that the universe did begin, it surprised many of them. It didn’t surprise people who had read that line. But I wouldn’t rest my faith on that either.',
+          answer: 'I don’t think that the Bible was written to teach science either. Christians have read its first chapter in different ways since long before Darwin. What I notice is what it does say. “In the beginning God created the heavens and the earth” (Genesis 1:1). It says that everything had a beginning, that the world isn’t God, and that God called it good. When scientists in the last century found evidence that the universe hasn’t always been as it is now, and may have had a beginning, it surprised many of them. It didn’t surprise people who had read that line. But I wouldn’t rest my faith on that either.',
           followUps: [
             {
               reply: 'Then what do you rest it on, if it isn’t science?',
@@ -211,7 +211,7 @@ export const hinduScriptures: Topic = {
       followUps: [
         {
           reply: 'When the experience is deep enough, there’s no doubt left. You don’t ask whether the sun is shining.',
-          answer: 'I know what you mean, and I’ve had moments when God seemed very near. But I’ve also been completely certain and completely wrong. And I think of people who came out of deep meditation sure that there is no God and no self, as the Buddha’s followers said. Others came out sure that they were God. Their experiences were deep, and they can’t all be right about what they mean. So a feeling of certainty isn’t enough for me to build my life on. Would it be enough for you?',
+          answer: 'I know what you mean, and I’ve had moments when God seemed very near. But I’ve also been completely certain and completely wrong. And I think of people who came out of deep meditation sure that there is no Creator and no lasting self, as the Buddha’s followers said. Others came out sure that they were God. Their experiences were deep, and they can’t all be right about what they mean. So a feeling of certainty isn’t enough for me to build my life on. Would it be enough for you?',
           followUps: [
             {
               reply: 'Then you will never have more than words about God.',
@@ -357,15 +357,15 @@ export const hinduScriptures: Topic = {
     },
     {
       id: 'hns-q12',
-      question: 'What does the father teach his son Svetaketu?',
+      question: 'Which famous words does the father say to his son Svetaketu?',
       options: [
-        'That he should go into the forest and fast',
-        'That he will be born as a king in his next life',
-        'That he is the hidden source of all things',
-        'That he must learn the four Vedas by heart',
+        '“You are dust”',
+        '“You are a king”',
+        '“You are That”',
+        '“You are late”',
       ],
       answer: 2,
-      explanation: '“It is the Self, and thou, O Svetaketu, art it.” Hindu teachers have argued for centuries over what it means.',
+      explanation: 'In Sanskrit it’s Tat tvam asi. Hindu teachers have argued for centuries over what it means.',
     },
     {
       id: 'hns-q13',
@@ -444,7 +444,7 @@ export const hinduScriptures: Topic = {
       question: 'Who is Arjuna’s driver in the Gita?',
       options: [
         'Krishna, who is God in human form',
-        'Hanuman, who leads the monkeys',
+        'Hanuman, who served Rama',
         'Rama, who has returned from exile',
         'Shiva, who has come in disguise',
       ],
@@ -497,13 +497,13 @@ export const hinduScriptures: Topic = {
         '“Revelation, not self-realization”',
       ],
       answer: 2,
-      explanation: 'On this view scripture is a guide to something that you must see for yourself.',
+      explanation: 'Many Hindus hold this view, but not all. On it, scripture is a guide to something you must see for yourself.',
     },
     {
       id: 'hns-q24',
       question: 'What is at the heart of the Bible?',
       options: [
-        'Rules for a clean kitchen',
+        'Rules for the priests',
         'Steps for deep meditation',
         'News of what God has done',
         'A list of names for God',
@@ -629,11 +629,11 @@ export const hinduScriptures: Topic = {
         'Both of them said that there is no God at all behind the world',
       ],
       answer: 2,
-      explanation: 'So “the sages saw it” can’t settle which of them saw clearly.',
+      explanation: 'Both trusted the same sages. So “the sages saw it” can’t settle which reading is right.',
     },
     {
       id: 'hns-q35',
-      question: 'About how long after Jesus died did Paul write his letters?',
+      question: 'About how long after Jesus died did Paul begin to write his letters?',
       options: [
         'About five hundred years',
         'About a thousand years',
