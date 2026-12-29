@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { EdAnswerGroup, EdAnswerOption, EdIcon, type EdIconName } from 'editorial-ui';
 import { AUDIENCES, type Audience } from '../lib/profile';
 
-const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', witness: 'DoorOpen', saint: 'Mountain', hindu: 'FlameKindling', doubts: 'CloudRain', all: 'Library' };
+const ICON: Record<Audience, EdIconName> = { skeptic: 'MessageCircleQuestion', muslim: 'Moon', witness: 'DoorOpen', saint: 'Mountain', hindu: 'Flower2', doubts: 'CloudRain', all: 'Library' };
 
 /** Why it is asked, said wherever it is. */
 export const WHY = 'Different people ask different questions. Your choice puts the lessons you’ll need most at the front.';

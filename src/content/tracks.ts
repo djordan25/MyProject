@@ -247,7 +247,7 @@ export const tracks: Track[] = [
   {
     id: 'hindus',
     title: 'Hindus',
-    icon: '🪔',
+    icon: '🪷',
     summary: 'How to talk with Hindu friends: who they are, what their scriptures say about God, karma and rebirth, the thought that all paths lead to God, and the grace they already sing about.',
     intro: [
       'There is no single creed that every Hindu holds, so these lessons say who believes what. It is taken from their own scriptures, their teachers, and Hindu groups that explain their faith to others. The history comes from scholars and public records. The lessons give things as they stood at the end of 2026.',
