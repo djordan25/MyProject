@@ -28,7 +28,7 @@ export const muhammadTested: Topic = {
       keyLine: 'In Bukhari’s account of the first revelation, Muhammad’s assurance came from his wife and her cousin.',
       body: [
         'After the first revelation in the cave of Hira, Muhammad returned home trembling, saying “Cover me!” and telling Khadija that he was afraid for himself. It was Khadija who reassured him, and her Christian cousin Waraqa who told him that this was the Namus sent to Moses, a word Muslims understand as the angel Gabriel (Sahih al-Bukhari 3).',
-        'Fear at a divine encounter is not itself the problem: Isaiah and Daniel trembled too (Isaiah 6:5; Daniel 10:8-9). The difference is where the assurance came from. In Scripture the messenger himself gives the reassurance: “Do not be afraid” (Luke 1:11-13; Luke 1:28-30). In Bukhari’s account of that first night, Muhammad’s assurance came from his wife and her cousin.',
+        'Fear at a divine encounter is not itself the problem: Isaiah and Daniel trembled too (Isaiah 6:5; Daniel 10:8-9). The difference worth noticing is where the assurance came from. When Gabriel comes to Zechariah and to Mary, he himself says, “Do not be afraid” (Luke 1:11-13; Luke 1:28-30). In Bukhari’s account of that first night, Muhammad’s assurance came from his wife and her cousin. Do not press this too hard. Samuel needed Eli to tell him who was calling (1 Samuel 3:8-9), and Manoah’s wife calmed her husband after he had seen the angel (Judges 13:22-23).',
         'Bukhari also records that when the revelations paused, Muhammad became so sad that “he intended several times to throw himself” from a mountain top (Sahih al-Bukhari 6982); each time, the report says, Gabriel appeared and told him he was truly Allah’s Messenger. Muslim scholars point out that this part of the report comes from the narrator al-Zuhri without a full chain. The earliest surviving biography, by Ibn Ishaq as preserved by al-Tabari, reports a similar impulse straight after the first revelation, stopped by a voice from heaven telling him he was God’s messenger and that the speaker was Gabriel.',
       ],
       references: ['Sahih al-Bukhari 3', 'Sahih al-Bukhari 6982', 'Isaiah 6:5', 'Daniel 10:8-9', 'Luke 1:11-13', 'Luke 1:28-30'],
@@ -39,7 +39,7 @@ export const muhammadTested: Topic = {
       body: [
         'Early Muslim historians, among them Ibn Ishaq (as preserved by al-Tabari) and Ibn Sa‘d, report that Muhammad once recited words honoring three goddesses of Mecca as exalted beings whose intercession could be hoped for, and that the pagans of Mecca then bowed down together with the Muslims. Afterward, they say, he was told that Satan had put the words on his tongue, and the words were withdrawn.',
         'Bukhari confirms the bowing without giving the reason: when Muhammad bowed down at Surat an-Najm, the Muslims and the idolaters bowed down with him, and so, the report says, did jinn and humankind (Sahih al-Bukhari 4862). At that point the Quran now names the three goddesses and dismisses them (Quran 53:19-23). Another verse says that Satan interfered with every messenger and prophet before Muhammad when he “recited,” as Pickthall translates it, or “had a desire,” as ClearQuran does, and that Allah then abolished what Satan had put in (Quran 22:52). The Arabic verb, tamanna, is read both ways.',
-        'Be accurate about its standing. Muslims today almost universally reject the story, and their scholars call it poorly attested; yet Shahab Ahmed has shown that in Islam’s first two centuries it was almost universally accepted. The commentators themselves divide: the Tafsir al-Jalalayn tells the story as the explanation of Quran 22:52, while Ibn Kathir says that many commentators mention it but that its reports all have incomplete chains and none of them is sound. Present it as what early Muslim sources report, not as an agreed fact, and ask what else explains Quran 22:52 and the pagans bowing. A Muslim may fairly answer that, on the second reading, the verse is about a prophet’s hopes and not about his recitation.',
+        'Be accurate about its standing. Muslims today almost universally reject the story, and their scholars call it poorly attested; yet Shahab Ahmed has argued that in Islam’s first two centuries it was almost universally accepted. The commentators themselves divide: the Tafsir al-Jalalayn tells the story as the explanation of Quran 22:52, while Ibn Kathir says that many commentators mention it but that its reports all have incomplete chains and none of them is sound. Present it as what early Muslim sources report, not as an agreed fact, and ask what else explains Quran 22:52 and the pagans bowing. A Muslim may fairly answer that, on the second reading, the verse is about a prophet’s hopes and not about his recitation.',
         'The Bible’s test is direct: a prophet who speaks in God’s name what God did not command, or who speaks in the name of other gods, is condemned (Deuteronomy 18:20).',
       ],
       references: ['Sahih al-Bukhari 4862', 'Quran 53:19-23', 'Quran 22:52', 'Deuteronomy 18:20'],
@@ -59,7 +59,7 @@ export const muhammadTested: Topic = {
       body: [
         'The Quran sets its own test. If Muhammad had invented sayings and put them in God’s mouth, God would have “taken him by the right hand and then severed his life-artery” (Quran 69:44-46). The Arabic word is al-watin, and many translations have “aorta.”',
         'In his final illness, Muhammad told Aisha that the food he had eaten at Khaibar still hurt him, and he said, “I feel as if my aorta is being cut from that poison” (Sahih al-Bukhari 4428).',
-        'Be exact when you use this. The Arabic words differ: the Quran has al-watin and the hadith has abhar. Both name the great vessel of the heart, and some Muslim translators render both as “aorta,” but a Muslim who knows Arabic will point out the difference. Put it as a question, not a proof: of all the ways to describe his death, why did Muhammad choose this one?',
+        'Be exact when you use this. The Arabic words differ: the Quran has al-watin and the hadith has abhar. Both name the great vessel of the heart, and some Muslim translators render both as “aorta,” but a Muslim who knows Arabic will point out the difference. Your friend may also say that al-Bukhari quotes this report without his own full chain, and that is true. Put it as a question, not a proof: of all the ways to describe his death, why did Muhammad choose this one?',
         'The question to ask: by the Quran’s own stated criterion, what does Muhammad’s description of his death suggest?',
       ],
       references: ['Quran 69:44-47', 'Sahih al-Bukhari 4428'],
@@ -69,7 +69,7 @@ export const muhammadTested: Topic = {
       keyLine: 'The Quran tells Muhammad to ask forgiveness for his sin, and it has him say that he does not know what will be done with him.',
       body: [
         'The Quran tells Muhammad to “ask forgiveness for your sin” (Quran 47:19; 40:55; see 48:2). He said he sought Allah’s forgiveness over seventy times in a day (Sahih al-Bukhari 6307).',
-        'He also said, “nor know I what will be done with me or with you” (Quran 46:9). At the death of a companion he said that even he, Allah’s Messenger, did not know what would be done with him (Sahih al-Bukhari 1243). Bukhari notes that other narrators have “with him,” meaning the dead man, but the Quran verse is about Muhammad himself. Muslims reply that Quran 48:2 later promised Muhammad forgiveness. That promise was made to him. A few verses later the believers are promised Gardens and the removal of their evil deeds (Quran 48:5), but as a group. No ordinary Muslim is told that he himself is among them, and he is left with the scales (see Salvation: Scales or Grace?).',
+        'He also said, “nor know I what will be done with me or with you” (Quran 46:9). At the death of a companion he said that even he, Allah’s Messenger, did not know what would be done with him (Sahih al-Bukhari 1243). Bukhari notes that other narrators have “with him,” meaning the dead man, but the Quran verse is about Muhammad himself. Muslims reply that Quran 48:2 later promised Muhammad forgiveness. That promise was made to him. A few verses later the believers are promised Gardens and the removal of their evil deeds (Quran 48:5), but as a group. So ask your friend whether he can know that he is among them, or must wait for the scales (see Salvation: Scales or Grace?). The New Testament’s promise is also made to a group, those who believe. But it rests on what Christ has done, and it was written “so that you may know that you have eternal life” (1 John 5:13).',
         'Jesus, by contrast, challenged his enemies, “Which of you can prove Me guilty of sin?” (John 8:46), and spoke with certainty about where he was going (John 14:2-3). Even the hadith say only Mary and her son were untouched by Satan at birth (Sahih al-Bukhari 3431).',
       ],
       references: ['Quran 47:19', 'Quran 48:2', 'Quran 46:9', 'Sahih al-Bukhari 6307', 'Sahih al-Bukhari 1243', 'Sahih al-Bukhari 3431', 'John 8:46', 'Hebrews 4:15'],
@@ -81,6 +81,7 @@ export const muhammadTested: Topic = {
         'Quran 33:37 records that Muhammad married Zaynab, the former wife of his adopted son Zayd (the verse gives the reason: so that believers may marry the former wives of their adopted sons), and Quran 33:50 grants Muhammad marriage privileges “for thee only, not for the (rest of) believers.”',
         'When Quran 33:51 came, giving Muhammad freedom regarding his wives’ turns, Aisha, who had been jealous of the women who offered themselves to him, said, “I feel that your Lord hastens in fulfilling your wishes” (Sahih al-Bukhari 4788).',
         'Sahih al-Bukhari 5133 states that Muhammad married Aisha when she was six and consummated the marriage when she was nine. This is not an insult; it is what Islam’s most trusted hadith collection records. It matters because Muslims hold Muhammad as the perfect moral example for all time. Is this an example for all time?',
+        'A Muslim will answer that the same passage also binds him. Quran 33:37 reproves him for fearing what people would say, and Quran 33:52 forbids him to take more wives. Say so, though a report from Aisha says that this limit was lifted before he died (Jami at-Tirmidhi 3216).',
         'Contrast Jesus, who “did not come to be served, but to serve, and to give His life as a ransom for many” (Mark 10:45).',
       ],
       references: ['Quran 33:37', 'Quran 33:50-51', 'Sahih al-Bukhari 4788', 'Sahih al-Bukhari 5133', 'Mark 10:45', 'Philippians 2:5-8'],
@@ -100,7 +101,7 @@ export const muhammadTested: Topic = {
               followUps: [
                 {
                   reply: 'Those wars were defensive. The Quran says there is no compulsion in religion, and Quran 9:29 was revealed about the Byzantines, who were preparing to attack.',
-                  answer: 'Read the reason the verse itself gives. It commands fighting those People of the Scripture who “believe not in Allah nor the Last Day” and “follow not the Religion of Truth,” until they pay the tribute, the jizya (Quran 9:29). The ground is their unbelief. No attack is mentioned. Muhammad’s standing orders to his commanders were the same: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad as a Military Leader covers this.',
+                  answer: 'Read the reason the verse itself gives. It commands fighting those People of the Scripture who “believe not in Allah nor the Last Day” and “follow not the Religion of Truth,” until they pay the tribute, the jizya (Quran 9:29). It describes them by what they believe, and no attack is mentioned. Most of the classical jurists said that unbelief alone was not the reason to fight, though al-Shafi‘i said it was. Either way, Muhammad’s standing orders to his commanders were these: invite them to Islam; if they refuse, demand the jizya; if they refuse that, fight them (Sahih Muslim 1731). Within a century of his death Arab armies were in Spain and on the borders of India. The lesson Muhammad as a Military Leader covers this.',
                 },
               ],
             },
@@ -152,6 +153,10 @@ export const muhammadTested: Topic = {
             },
           ],
         },
+        {
+          reply: 'To follow his example does not mean to copy everything he did. Some things were for him alone, and some belonged to his time.',
+          answer: 'The Quran does say that some rules were for him alone (Quran 33:50). But it does not list this marriage among them, and al-Bukhari puts the report under the heading “Giving one’s young children in marriage.” So I ask how you decide which of his acts to follow. If the answer is that we judge them by something higher, then something other than his example is the standard.',
+        },
       ],
       objection: 'Aisha’s age was normal in that culture.',
       response:
@@ -172,7 +177,7 @@ export const muhammadTested: Topic = {
               followUps: [
                 {
                   reply: 'Jesus was baptized by John with a baptism of repentance, and he taught the prayer “forgive us our debts.” So he confessed sin as well.',
-                  answer: 'He taught that prayer to his disciples: “this is how you should pray” (Matthew 6:9). When he came to be baptized, John tried to stop him, and Jesus answered that it was fitting “to fulfill all righteousness” (Matthew 3:14-15). He was taking his place beside sinners, not confessing sin of his own. Those who lived with him say, “He committed no sin” (1 Peter 2:22). Islam’s sources agree. In the hadith of intercession the earlier prophets each give a reason that holds them back, as Moses names the man he killed, but “Jesus will not mention any sin” (Sahih al-Bukhari 4712).',
+                  answer: 'He taught that prayer to his disciples: “this is how you should pray” (Matthew 6:9). When he came to be baptized, John tried to stop him, and Jesus answered that it was fitting “to fulfill all righteousness” (Matthew 3:14-15). He was taking his place beside sinners, not confessing sin of his own. Those who lived with him say, “He committed no sin” (1 Peter 2:22). Islam’s sources point the same way. In the hadith of intercession the earlier prophets each give a reason that holds them back, as Moses names the man he killed, but Jesus mentions no sin (Sahih al-Bukhari 4712). Know how it goes on. Jesus sends the people to Muhammad, and it is Muhammad who pleads for them. But they come to him as the man whose sins Allah has forgiven. No such thing is said of Jesus.',
                 },
               ],
             },
@@ -184,7 +189,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'Those were small slips, or they happened before the prophet was called. They are nothing like adultery.',
-              answer: 'The Quran does not draw that line. Later theology does. And look at David in the Quran. Two men climb into his chamber with a case about a man who had ninety-nine ewes and demanded his brother’s one. David gives judgment, realizes that he is the one being tested, asks forgiveness, falls down and repents, and Allah forgives him (Quran 38:21-25). The Quran does not say what he had done. The Bible does: this is Nathan’s parable, told after David took Uriah’s wife (2 Samuel 12:1-7). The Quran alludes to the story that the Bible tells in full.',
+              answer: 'The Quran does not draw that line. Later theology does. And look at David in the Quran. Two men climb into his chamber with a case about a man who had ninety-nine ewes and demanded his brother’s one. David gives judgment, realizes that he is the one being tested, asks forgiveness, falls down and repents, and Allah forgives him (Quran 38:21-25). The Quran does not say what he had done. The Bible does: this is Nathan’s parable, told after David took Uriah’s wife (2 Samuel 12:1-7). It looks as if the Quran alludes to the story that the Bible tells in full. Ibn Kathir says that nothing sound from Muhammad explains it, so ask your friend what David was asking forgiveness for.',
             },
           ],
         },
@@ -227,8 +232,8 @@ export const muhammadTested: Topic = {
       ],
       objection: 'The magic hadith only affected his worldly matters, not the revelation.',
       response:
-        'That is an interpretation Muslim scholars added later; the hadith itself says he imagined doing things he had not done (Sahih al-Bukhari 5763). It doesn’t draw that line. If his perception of his own actions was affected, how do we know where the boundary was? Jesus had authority over every evil power.',
-      keyPoints: ['The hadith draws no such boundary.', 'Perception itself was affected.', 'Contrast Jesus’ authority over spirits.'],
+        'The hadith says he imagined doing things he had not done (Sahih al-Bukhari 5763). Scholars drew that line, and they have something to go on: one version says that what he imagined was being with his wives (Sahih al-Bukhari 5765). But no version says that nothing else was touched. If his perception of his own actions was affected, how do we know where the boundary was? Jesus had authority over every evil power.',
+      keyPoints: ['One version limits it to his wives. None says the revelation was safe.', 'Perception itself was affected.', 'Contrast Jesus’ authority over spirits.'],
       references: ['Sahih al-Bukhari 5763', 'Mark 1:27'],
     },
     {
@@ -240,7 +245,7 @@ export const muhammadTested: Topic = {
           followUps: [
             {
               reply: 'Then you cannot object to the Prophet’s wars. If God could command Moses to fight, he could command Muhammad. Use one standard.',
-              answer: 'One standard, then: in each case, did God command it? Moses’ commission was confirmed by signs done before the people (Exodus 4:30-31), and his wars were limited to one land and one time. Whether Muhammad was sent by that same God is the question we are testing, so his wars cannot be assumed to be God’s. The direction matters too. God spoke through the prophets and last of all by his Son (Hebrews 1:1-2), who told his people to love their enemies (Matthew 5:44). A later message that returns to holy war is going backward.',
+              answer: 'One standard, then: in each case, did God command it? Moses’ commission was confirmed by signs done before the people (Exodus 4:30-31), and his wars were against named peoples, not against unbelievers everywhere. Whether Muhammad was sent by that same God is the question we are testing, so his wars cannot be assumed to be God’s. The direction matters too. God spoke through the prophets and last of all by his Son (Hebrews 1:1-2), who told his people to love their enemies (Matthew 5:44). A later message that returns to holy war is going backward.',
               followUps: [
                 {
                   reply: 'Jesus said, “I have not come to bring peace, but a sword,” and, “bring them here and slay them in front of me.” And in Revelation he returns to strike down the nations.',
@@ -333,7 +338,7 @@ export const muhammadTested: Topic = {
         'Ibn Ishaq and Ibn Sa‘d, his biographers',
       ],
       answer: 1,
-      explanation: 'In Scripture the heavenly messenger gives the reassurance himself: “Do not be afraid” (Luke 1:11-13). In this report Muhammad’s came from his wife and her cousin.',
+      explanation: 'When Gabriel came to Zechariah he said, “Do not be afraid” (Luke 1:11-13). In this report Muhammad’s assurance came from his wife and her cousin.',
     },
     {
       id: 'mt-q7',
@@ -472,7 +477,7 @@ export const muhammadTested: Topic = {
         'That the spell had no effect on him at all',
       ],
       answer: 2,
-      explanation: 'The hadith draws no line between worldly matters and revelation. The Quran treats the charge that he was “a man bewitched” as a slander (Quran 17:47).',
+      explanation: 'This version does not say what the things were, though Sahih al-Bukhari 5765 speaks of his wives. The Quran treats the charge that he was “a man bewitched” as a slander (Quran 17:47).',
     },
     {
       id: 'mt-q20',
@@ -584,7 +589,7 @@ export const muhammadTested: Topic = {
     },
     {
       id: 'mt-q29',
-      question: 'Who, according to the lesson, has shown that the story was almost universally accepted in Islam’s first two centuries?',
+      question: 'Who, according to the lesson, has argued that the story was almost universally accepted in Islam’s first two centuries?',
       options: [
         'Ibn Kathir',
         'Shahab Ahmed',
@@ -592,7 +597,7 @@ export const muhammadTested: Topic = {
         'Joshua Little',
       ],
       answer: 1,
-      explanation: 'Muslims today almost universally reject the story, yet Shahab Ahmed has shown that in Islam’s first two centuries it was almost universally accepted.',
+      explanation: 'Muslims today almost universally reject the story, yet Shahab Ahmed has argued that in Islam’s first two centuries it was almost universally accepted.',
     },
     {
       id: 'mt-q30',
@@ -685,10 +690,10 @@ export const muhammadTested: Topic = {
         'It promised that same assurance to every single Muslim believer',
         'It was later withdrawn by a further revelation',
         'It applied only to the sins he committed before his call',
-        'It was made to him; no ordinary Muslim is told that he himself is safe',
+        'It was made to him, and other Muslims must still wait for the scales',
       ],
       answer: 3,
-      explanation: 'The verses after it promise Gardens to believers as a group (Quran 48:5). But no ordinary Muslim is told that he himself is among them.',
+      explanation: 'The verses after it promise Gardens to believers as a group (Quran 48:5). But an ordinary Muslim still has the scales ahead of him.',
     },
     {
       id: 'mt-q38',
@@ -808,7 +813,7 @@ export const muhammadTested: Topic = {
         'He names no sin of his own',
       ],
       answer: 3,
-      explanation: 'The earlier prophets each give a reason that holds them back, as Moses names the man he killed, but the hadith says that Jesus names no sin (Sahih al-Bukhari 4712).',
+      explanation: 'The earlier prophets each give a reason that holds them back, as Moses names the man he killed, but Jesus names no sin (Sahih al-Bukhari 4712). The hadith then sends the people to Muhammad, as the one whose sins Allah has forgiven.',
     },
     {
       id: 'mt-q48',

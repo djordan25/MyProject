@@ -40,7 +40,7 @@ export const quranConsistency: Topic = {
       keyLine: 'One Quran verse promises believing Jews and Christians their reward, while another says nothing but Islam will be accepted.',
       body: [
         'Quran 2:62 and 5:69 say that Jews, Christians and Sabeans who believe in Allah and the Last Day and do righteousness need have no fear and will not grieve; 2:62 adds that they “will have their reward with their Lord.”',
-        'But the Quran also says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). And Quran 5:72-73 says that those who say Allah is the Messiah, or that Allah is “the third of three,” have disbelieved.',
+        'But the Quran also says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85, ClearQuran). And Quran 5:72-73 says that those who say Allah is the Messiah, or that Allah is “the third of three,” have disbelieved.',
         'Muslims reconcile these by saying 2:62 refers only to people before Muhammad, or, in a view attributed to Ibn Abbas, was abrogated. Either way, the plain reading of the verses points in opposite directions. One thing should be said in fairness: the Arabic word islam also means surrender, and Pickthall translates 3:85 as “religion other than the Surrender (to Allah).” Read that way, the clash with 2:62 is softer, but 5:72-73 still condemns what Christians confess about Jesus.',
       ],
       references: ['Quran 2:62', 'Quran 5:69', 'Quran 3:85', 'Quran 5:72-73'],
@@ -103,7 +103,7 @@ export const quranConsistency: Topic = {
     {
       id: 'qcn-2',
       followUps: [
-        { reply: 'The Bible changed its laws too. Christians do not keep the Sabbath or the food laws.', answer: 'The Old Testament itself announced that a new covenant was coming (Jeremiah 31:31-34), and Jesus said he came to fulfill the law, not to abolish it (Matthew 5:17). That is one change, foretold centuries ahead. Abrogation is verses replacing verses within a single book over about twenty-three years.',
+        { reply: 'The Bible changed its laws too. Christians do not keep the Sabbath or the food laws.', answer: 'The Old Testament itself announced that a new covenant was coming (Jeremiah 31:31-34), and Jesus said he came to fulfill the law, not to abolish it (Matthew 5:17). There were other changes, and I grant them: God gave Noah meat to eat (Genesis 9:3), and Jesus said that Moses had allowed divorce because hearts were hard (Matthew 19:8). But the great change was foretold centuries ahead. Abrogation is verses replacing verses within a single book over about twenty-three years.',
           followUps: [
             {
               reply: 'Then you accept that God may give different commands at different times. That is all abrogation is. And when the Quran says that nothing can change His words, it means that no creature can, not that Allah cannot replace His own verse.',
@@ -243,7 +243,7 @@ export const quranConsistency: Topic = {
       question: 'Which verse says that a religion other than Islam will never be accepted?',
       options: ['Quran 2:62', 'Quran 5:69', 'Quran 2:256', 'Quran 3:85'],
       answer: 3,
-      explanation: '“Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85).',
+      explanation: '“Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85, ClearQuran).',
     },
     {
       id: 'qcn-q9',

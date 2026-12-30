@@ -5,6 +5,7 @@ import { topics, type Objection, type Topic } from '../content';
 import ObjectionSheet from '../components/ObjectionSheet';
 import { localDate, progress, useProgress } from '../lib/progress';
 import { quickAnswers } from '../lib/quickAnswer';
+import { holdUpdate } from '../lib/update';
 
 const BY_ID = new Map(topics.flatMap((topic) => topic.objections.map((objection) => [objection.id, { objection, topic }] as const)));
 const clip = (s: string) => (s.length > 48 ? `${s.slice(0, 48).replace(/\s+\S*$/, '')}…` : s);
@@ -20,7 +21,10 @@ export default function Journal() {
   const p = useProgress();
   const entries = p.conversations;
   const [draft, setDraft] = useState(() => (isEmpty(unsaved) ? blank() : unsaved));
-  useEffect(() => { unsaved = draft; }, [draft]);
+  useEffect(() => {
+    unsaved = draft;
+    holdUpdate('conversation', !isEmpty(draft));
+  }, [draft]);
   const edit = (part: Partial<Draft>) => setDraft((d) => ({ ...d, ...part }));
   const { open, who, date, notes, next, said, tagged } = draft;
   const empty = isEmpty(draft);

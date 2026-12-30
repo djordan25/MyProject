@@ -39,18 +39,18 @@ export const farthestMosque: Topic = {
       keyLine: 'The Quran never names Jerusalem, so the link between the “farthest mosque” and the city depends on tradition outside the Quran.',
       body: [
         'The Quran never names Jerusalem, here or anywhere else. That the “farthest mosque” is the Temple Mount is the teaching of the hadith and the commentators. It is a natural reading, since the verse speaks of a place “whose precincts We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed (Quran 21:71).',
-        'It has been questioned all the same. Since 1916 many Western scholars have argued that the verse first referred to a sanctuary in heaven, and that it was attached to Jerusalem later, perhaps under the Umayyad caliphs, who ruled from Syria and built the Dome of the Rock. They pointed out that the long inscriptions inside the Dome quote many passages that are in the Quran but do not quote this verse or mention the Night Journey. Other scholars, such as Uri Rubin and Angelika Neuwirth, have argued that Jerusalem was meant from the beginning, and the earliest Muslim commentaries that survive all read it so.',
-        'This is an open question among historians, and you should not claim more than that. What can be said is that the link between the verse and Jerusalem depends on tradition outside the Quran, and that the earliest great monument on the site does not make the link.',
+        'It has been questioned all the same. Since 1916 many Western scholars have argued that the verse first referred to a sanctuary in heaven, and that it was attached to Jerusalem later, perhaps under the Umayyad caliphs, who ruled from Syria and built the Dome of the Rock. They pointed out that the long original inscriptions inside the Dome quote many passages that are in the Quran but do not quote this verse or mention the Night Journey. Other scholars, such as Uri Rubin and Angelika Neuwirth, have argued that Jerusalem was meant from the beginning, and the earliest Muslim commentaries that survive all read it so.',
+        'This is an open question among historians, and you should not claim more than that. What can be said is that the link between the verse and Jerusalem depends on tradition outside the Quran, and that the inscriptions first put on the great monument there do not make the link.',
       ],
     },
     {
       heading: 'The forty years',
-      keyLine: 'Read beside the Quran, the plain sense of a trusted hadith puts the Kaaba and the temple forty years apart, which does not fit the history.',
+      keyLine: 'Read beside the Quran, the plain sense of a trusted hadith puts the Kaaba and the temple forty years apart. That fits history only if earlier foundations are meant.',
       body: [
         'A hadith in both of the most trusted collections raises a problem of its own. A companion named Abu Dharr asked Muhammad which mosque was set up first on earth. He answered that it was the Sacred Mosque. Abu Dharr asked which came next, and he said al-Aqsa. Asked how long there was between the two, he said, “Forty years” (Sahih al-Bukhari 3366; Sahih Muslim 520).',
         'The Quran says that Abraham and Ishmael raised the foundations of the house at Mecca (Quran 2:127). The temple in Jerusalem was built by Solomon, as the Bible records (1 Kings 6:1) and as another hadith also says (Sunan Ibn Majah 1408). Abraham and Solomon lived roughly a thousand years apart.',
         'Muslim scholars saw the difficulty long ago. Ibn al-Jawzi and Ibn Hajar answered that the hadith is speaking of the first foundations, not of Abraham’s and Solomon’s buildings. The Arabic verb means “set up,” which leaves room for that. On one view Adam founded the first, and he or one of his children the second, forty years later. On another, held by Ibn al-Qayyim, Jacob founded the sanctuary at Jerusalem forty years after his grandfather Abraham built the Kaaba, and Solomon only rebuilt it.',
-        'Weigh that answer fairly. It is possible, and it shows that Muslims have not ignored the problem. But nothing in the Quran or the Bible says that Adam or Jacob built a sanctuary at Jerusalem. Genesis has Jacob set up a stone pillar at Bethel, about ten miles to the north, and call it God’s house (Genesis 28:18-22). The plain sense of the hadith, read beside the Quran, is that the Kaaba and the temple were set up forty years apart, and that does not fit the history.',
+        'Weigh that answer fairly. It is possible, and it shows that Muslims have not ignored the problem. It has some support at Mecca. In the Quran, Abraham settles his family beside God’s “holy House” (Quran 14:37), and al-Bukhari puts that before he and Ishmael built it (Sahih al-Bukhari 3364). But nothing in the Quran or the Bible says that Adam or Jacob founded a sanctuary at Jerusalem. Genesis has Jacob set up a stone pillar at Bethel, about ten miles to the north, and call it God’s house (Genesis 28:18-22). The plain sense of the hadith, read beside the Quran, is that the Kaaba and the temple were set up forty years apart, and that does not fit the history.',
       ],
       references: ['Sahih al-Bukhari 3366', 'Quran 2:127', '1 Kings 6:1', 'Sunan Ibn Majah 1408'],
     },
@@ -69,7 +69,7 @@ export const farthestMosque: Topic = {
       keyLine: 'Make the fair points gently, then tell your Muslim friend that you believe God meets us in a person who called himself the temple.',
       body: [
         'Use the weak argument never and the stronger ones gently. The fair points are three. The Quran does not name Jerusalem, so the identification rests on later tradition. The hadith of the forty years does not fit the history of the two sanctuaries without help. And the journey itself, as the previous lesson showed, has no witness.',
-        'Then move to what matters. A Muslim friend honors Jerusalem because he believes God met his prophet there. Tell him where you believe God meets us: not at a place, but in a person who called himself the temple, was destroyed, and was raised in three days.',
+        'Then move to what matters. A Muslim friend may honor Jerusalem as the place where the prophets prayed and from which Muhammad was taken up. Say where you believe God meets us: not at a place, but in a person who called himself the temple, was destroyed, and was raised in three days.',
       ],
     },
   ],
@@ -96,11 +96,11 @@ export const farthestMosque: Topic = {
       id: 'fm-2',
       objection: 'The Quran itself names al-Masjid al-Aqsa. Muslims have always known that it is in Jerusalem, and the Prophet prayed there.',
       response:
-        'The Quran names al-Masjid al-Aqsa, the farthest place of prostration. It does not name Jerusalem, in that verse or in any other. That the two are the same is what the hadith and the commentators teach, and I grant that it is a reasonable reading, since the verse speaks of blessed surroundings. But it is tradition, not the text. Many Western historians have argued that the phrase first meant a sanctuary in heaven and was connected with Jerusalem later, perhaps under the caliphs who ruled from Syria. Others disagree, and the earliest Muslim commentaries that survive read it as Jerusalem. One fact is worth knowing whichever is right. The Dome of the Rock, built on the site in 691–2, is covered with words that match the Quran, and it does not quote this verse or mention the Night Journey at all.',
+        'The Quran names al-Masjid al-Aqsa, the farthest place of prostration. It does not name Jerusalem, in that verse or in any other. That the two are the same is what the hadith and the commentators teach, and I grant that it is a reasonable reading, since the verse speaks of blessed surroundings. But it is tradition, not the text. Many Western historians have argued that the phrase first meant a sanctuary in heaven and was connected with Jerusalem later, perhaps under the caliphs who ruled from Syria. Others disagree, and the earliest Muslim commentaries that survive read it as Jerusalem. One fact is worth knowing whichever is right. The Dome of the Rock was built on the site in 691–2. Its original inscriptions are full of words that match the Quran, and they do not quote this verse or mention the Night Journey. The band of tiles around the outside, just under the dome, does carry the verse, but it was added in the 1540s.',
       keyPoints: [
         'The Quran never names Jerusalem.',
         'The identification with the Temple Mount comes from hadith and commentary.',
-        'The Dome of the Rock’s inscriptions do not quote Quran 17:1 or mention the Night Journey.',
+        'The original inscriptions of the Dome of the Rock (691–2) do not quote Quran 17:1 or mention the Night Journey.',
       ],
       references: ['Quran 17:1'],
       followUps: [
@@ -124,7 +124,7 @@ export const farthestMosque: Topic = {
       followUps: [
         {
           reply: 'The scholars explained this long ago. The hadith speaks of the first foundations. Adam built both, forty years apart, and Abraham and Solomon only rebuilt them.',
-          answer: 'Ibn al-Jawzi says something close to that and Ibn Hajar says it outright, and I respect that they faced the problem. But see what it costs. The Quran says nothing of Adam building at Mecca or at Jerusalem. The answer has to bring in reports from outside both the Quran and the two great collections in order to rescue a hadith inside them. And it leaves a question. If the hadith needs that much help before it agrees with history, how much weight can I put on other reports in the same collections where nothing outside lets us check them?',
+          answer: 'Ibn al-Jawzi says something close to that and Ibn Hajar says it outright, and I respect that they faced the problem. But see what it costs. I grant that the Quran speaks of God’s House at Mecca before Abraham built there (Quran 14:37). But it says nothing of Adam, and nothing of anyone founding a house at Jerusalem forty years later. For that you have to bring in other reports to rescue this one. And it leaves a question. If the hadith needs that much help before it agrees with history, how much weight can I put on other reports in the same collections where nothing outside lets us check them?',
           followUps: [
             {
               reply: 'Others say it was Jacob who founded the house at Jerusalem, forty years after Abraham built the Kaaba. Your own Bible says Jacob built a house of God.',
@@ -156,11 +156,11 @@ export const farthestMosque: Topic = {
       id: 'fm-5',
       objection: 'When the Quraysh doubted him, the Prophet described Jerusalem to them exactly. He could only have known it if he had been there.',
       response:
-        'The hadith says that God showed him Jerusalem, and “I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says that they asked about things he had not fixed in his mind, and that he was more distressed than ever before until God raised the city for him to see (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who traveled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, neither report says that the description changed the minds of the Quraysh. A description whose effect on its hearers is not recorded cannot be offered as proof to us.',
+        'The hadith says that God showed him Jerusalem, and “I began describing it to them while I was looking at it” (Sahih al-Bukhari 3886). Notice first what that report itself says. He did not describe it from memory of a visit. Another version says that they asked about things he had not fixed in his mind, and that he was more distressed than ever before until God raised the city for him to see (Sahih Muslim 172). Second, the hadith do not record what he said about the city, so there is nothing to check. The early biography by Ibn Ishaq has Abu Bakr confirm the description part by part, but it gives no details either. Third, the Quraysh were merchants who traveled to Syria, and a description of Jerusalem was not beyond what could be learned in Mecca. And last, another report has the Quraysh admit that the description was right, but it does not say that they believed (Musnad Ahmad 2819). If it did not settle the matter for them, it cannot settle it for us.',
       keyPoints: [
         'By the hadith’s own account he described a vision shown to him then, not a memory of the visit.',
         'The description itself is not recorded, so it cannot be checked.',
-        'Neither hadith says the description convinced the Quraysh.',
+        'One report says the Quraysh admitted that he was right. It does not say that they believed.',
       ],
       references: ['Sahih al-Bukhari 3886', 'Sahih Muslim 172'],
       followUps: [
@@ -265,7 +265,7 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q9',
-      question: 'What is notable about the inscriptions of the Dome of the Rock (691–2) on this subject?',
+      question: 'What is notable about the original inscriptions of the Dome of the Rock (691–2) on this subject?',
       options: [
         'They quote Quran 17:1 and name the site as its farthest mosque',
         'They do not quote Quran 17:1 or mention the Night Journey',
@@ -273,7 +273,7 @@ export const farthestMosque: Topic = {
         'They tell the story of the Night Journey but leave out the verse',
       ],
       answer: 1,
-      explanation: 'The earliest great monument on the site does not connect it with the Night Journey.',
+      explanation: 'The earliest inscriptions on the site do not connect it with the Night Journey. The tiles outside that carry Quran 17:1 were added in the 1540s.',
     },
     {
       id: 'fm-q10',
@@ -486,7 +486,7 @@ export const farthestMosque: Topic = {
         'The verse names Jerusalem’s gates and walls',
         'The verse uses the name Aelia, as the hadith do',
         'The verse speaks of a place whose surroundings are blessed',
-        'The Dome of the Rock quotes the verse in full above the rock',
+        'The verse says that Solomon built the place',
       ],
       answer: 2,
       explanation: 'The verse speaks of a place “whose precincts We have blessed,” and the Quran elsewhere calls the land of the earlier prophets blessed.',
@@ -545,7 +545,7 @@ export const farthestMosque: Topic = {
       options: [
         '“The Quran never names Jerusalem, here or anywhere else.”',
         '“The link to Jerusalem rests on tradition from outside the Quran.”',
-        '“The Dome’s inscriptions do not make the link to the verse.”',
+        '“The Dome’s original inscriptions do not make the link to the verse.”',
         '“Historians have shown the verse first meant a place in heaven.”',
       ],
       answer: 3,
@@ -593,11 +593,11 @@ export const farthestMosque: Topic = {
       options: [
         'Impossible, and a sign that Muslims ignored the problem',
         'Proven, since Genesis has Jacob build at Jerusalem',
-        'Possible, but nothing in the Quran or Bible supports it',
+        'Possible, but neither book puts a first founding at Jerusalem',
         'Convincing, since the Quran says Adam built at Mecca',
       ],
       answer: 2,
-      explanation: 'The answer is possible and shows Muslims have not ignored the problem. But nothing in the Quran or the Bible says Adam or Jacob built a sanctuary at Jerusalem.',
+      explanation: 'The answer is possible, and the Quran speaks of God’s House at Mecca before Abraham built there (Quran 14:37). But neither book says that Adam or Jacob founded a sanctuary at Jerusalem.',
     },
     {
       id: 'fm-q37',
@@ -721,15 +721,15 @@ export const farthestMosque: Topic = {
     },
     {
       id: 'fm-q47',
-      question: 'Why, as the lesson puts it, does a Muslim friend honor Jerusalem?',
+      question: 'Why, as the lesson puts it, may a Muslim friend honor Jerusalem?',
       options: [
-        'He believes Muhammad was born there',
-        'He believes God met his prophet there',
-        'He believes the Kaaba was first built there',
-        'He believes the Quran names it many times',
+        'As the city where Muhammad was born and first preached',
+        'As the place where prophets prayed and Muhammad was taken up',
+        'As the place where the Kaaba was first built by Abraham',
+        'As a city that the Quran names many times over',
       ],
       answer: 1,
-      explanation: 'A Muslim friend honors Jerusalem because he believes God met his prophet there. That opens the way to say where Christians believe God meets us.',
+      explanation: 'The hadith say that he tied his mount where the prophets had, prayed there and was taken up. That opens the way to say where Christians believe God meets us.',
     },
     {
       id: 'fm-q48',
@@ -795,13 +795,13 @@ export const farthestMosque: Topic = {
       id: 'fm-q53',
       question: 'What does the lesson say the “Adam built both” answer costs?',
       options: [
-        'It must use reports from outside the Quran and both great collections',
+        'It needs other reports, since the Quran has no founding at Jerusalem',
         'It requires the Muslim to reject what the Quran says about Abraham and Ishmael',
         'It requires saying that Solomon never built anything at Jerusalem',
         'It contradicts what Ibn Hajar himself wrote about this hadith',
       ],
       answer: 0,
-      explanation: 'The Quran says nothing of Adam building at Mecca or Jerusalem, so the answer has to bring in reports from outside the Quran and the two great collections to rescue a hadith inside them.',
+      explanation: 'The Quran speaks of God’s House at Mecca before Abraham built (Quran 14:37), but says nothing of Adam, or of a sanctuary founded at Jerusalem forty years later.',
     },
     {
       id: 'fm-q54',

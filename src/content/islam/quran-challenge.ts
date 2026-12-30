@@ -16,9 +16,9 @@ export const quranChallenge: Topic = {
     },
     {
       heading: 'Why the challenge proves nothing',
-      keyLine: 'The Quran’s challenge has no objective criteria, and eloquence is not truth, since a beautiful statement can still be false.',
+      keyLine: 'The Quran’s challenge has no test that both sides accept, and eloquence is not truth, since a beautiful statement can still be false.',
       body: [
-        'No criteria: what counts as “like it”? Rhyme? Length? Rhetoric? Without objective criteria, the challenge can never be met, because the judge — a believing Muslim — decides. A test that cannot fail is not a test.',
+        'No agreed test: what counts as “like it”? Rhyme? Length? Rhetoric? Muslim scholars such as al-Jurjani, who died in 1078, did try to say what makes the Quran’s style matchless. But the judge is still a believing Muslim, who already holds that it cannot be matched. A test that cannot fail is not a test.',
         'Uniqueness is not divinity: every great author is unique. No one can produce another Shakespeare play “like it.” That shows genius, not revelation.',
         'Eloquence is not truth: a beautifully written statement can still be false. The real test is whether the Quran’s claims are true — about Jesus, about the Bible, about history.',
         'The hadith show recitation differed in seven modes (Sahih al-Bukhari 4992), and they describe verses once recited that are no longer in the text (see Uthman’s Standard Text and the Missing Verses). Which form is the inimitable one?',
@@ -41,9 +41,9 @@ export const quranChallenge: Topic = {
         '“The Romans have been defeated, In the nearer land, and they, after their defeat will be victorious, Within ten years” (Quran 30:2-4). The Romans here are the Byzantines. The Arabic for the time is bid‘, a word usually explained as three to nine years; ClearQuran has “In a few years.” Muslims point to Byzantium’s later victory over Persia as fulfillment.',
         'The hadith show how loose the timing was. Abu Bakr wagered with the Meccans that the Romans would win. In one report he set the term at five years, it ran out with no Roman victory, and Muhammad then asked why he had not set something under ten (Jami at-Tirmidhi 3193). In another, the Meccans themselves said the word means three to nine years and asked for a middle figure. Both sides settled on six. The six ran out, the Meccans took the stake, and Rome won in the seventh year (Jami at-Tirmidhi 3194). Be fair: the seventh year falls inside three to nine, and that report says many people became Muslims then. But the two reports tell the wager differently, and a range that wide is hard to call precise.',
         'This is a general prediction about an ongoing war between two superpowers that had traded victories for centuries. Predicting that one side would recover is not the kind of specific, unlikely prophecy that requires God.',
-        'Compare biblical prophecy: specific details given centuries in advance — the Messiah’s birthplace (Micah 5:2), his pierced hands and feet and divided garments (Psalm 22:16-18), his death for sins and burial with the rich (Isaiah 53:5-9).',
+        'Compare biblical prophecy: specific details given centuries in advance — the Messiah’s birthplace (Micah 5:2), the mocking and the clothes divided by lot (Psalm 22:7-8, 18), his death for sins and burial with the rich (Isaiah 53:5-9).',
       ],
-      references: ['Quran 30:2-4', 'Jami at-Tirmidhi 3193', 'Jami at-Tirmidhi 3194', 'Micah 5:2', 'Psalm 22:16-18', 'Isaiah 53:5-9'],
+      references: ['Quran 30:2-4', 'Jami at-Tirmidhi 3193', 'Jami at-Tirmidhi 3194', 'Micah 5:2', 'Psalm 22:7-8', 'Psalm 22:18', 'Isaiah 53:5-9'],
     },
   ],
   objections: [
@@ -62,7 +62,7 @@ export const quranChallenge: Topic = {
                   followUps: [
                     {
                       reply: 'Then stop arguing and try. Produce three lines to match the shortest surah.',
-                      answer: 'Tell me first what would count and who will judge. If I match the rhyme you will say the meaning is thin, and if I match the meaning you will say I copied. Every attempt from Musaylima’s day to ours has been dismissed, because the judge already believes it cannot be done. Yet by one sound hadith a human sentence did match: Umar says he warned the Prophet’s wives that if he divorced them, his Lord might give him better wives instead, and that the verse then came down (Sahih al-Bukhari 402). His sentence is almost word for word the opening of Surah 66, verse 5. Muslims see that as an honor God gave Umar. But if Umar’s words can stand in the Quran, the gap between human speech and the Quran is not what the challenge claims.',
+                      answer: 'Tell me first what would count and who will judge. If I match the rhyme you will say the meaning is thin, and if I match the meaning you will say I copied. Every attempt from Musaylima’s day to ours has been dismissed, because the judge already believes it cannot be done. Yet one sound hadith tells of a human sentence that did match: Umar says he warned the Prophet’s wives that if he divorced them, his Lord might give him better wives instead, and that the verse then came down (Sahih al-Bukhari 402). His sentence is almost word for word the opening of Surah 66, verse 5. It is only part of a verse, and the challenge asks for a surah, so I don’t say that it meets the challenge. Muslims see it as an honor God gave Umar. But if Umar’s words can stand in the Quran, the gap between human speech and the Quran is not what the challenge claims.',
                     },
                   ],
                 },
@@ -92,7 +92,7 @@ export const quranChallenge: Topic = {
               followUps: [
                 {
                   reply: 'Joseph Smith could read, and he had the English Bible to imitate. Muhammad could not read at all. The Quran calls him the unlettered prophet.',
-                  answer: 'Reading is not how the material reached him, as his critics said at the time (Quran 16:103). And the Arabic word, ummi, may not mean what you think. Pickthall translates “the Prophet who can neither read nor write,” and ClearQuran “the Unlettered Prophet” (Quran 7:157). One verse does use the word for people who know the Scripture only by hearsay (Quran 2:78), which fits your reading. But the Quran also uses it for the Arabs as a people, and sets them beside those who had been given a scripture (Quran 62:2; 3:20). Many scholars take the title to mean the prophet from a people without a scripture. Whichever it means, a man does not need letters to compose and recite. The poets of Arabia showed that.',
+                  answer: 'Reading is not how the material reached him, as his critics said at the time (Quran 16:103). I grant that the Quran says he had not read or written any scripture before this one (Quran 29:48), and that in the hadith he tells the angel he is no reader (Sahih al-Bukhari 3). The title itself, ummi, is less certain. Pickthall translates “the Prophet who can neither read nor write,” and ClearQuran “the Unlettered Prophet” (Quran 7:157). One verse does use the word for people who know the Scripture only by hearsay (Quran 2:78), which fits your reading. But the Quran also uses it for the Arabs as a people, and sets them beside those who had been given a scripture (Quran 62:2; 3:20). Many scholars take the title to mean the prophet from a people without a scripture. Whichever it means, a man does not need letters to compose and recite. The poets of Arabia showed that.',
                 },
               ],
             },
@@ -168,7 +168,7 @@ export const quranChallenge: Topic = {
       question: 'What is the biggest weakness of the literary challenge?',
       options: [
         'It is aimed only at the Arabs of Muhammad’s day',
-        'It has no objective criteria for success',
+        'It has no test that both sides accept',
         'It appears in only one late surah of the Quran',
         'It asks for a whole book, not a single surah',
       ],
@@ -305,7 +305,7 @@ export const quranChallenge: Topic = {
         'That a verse matching his warning was then revealed',
       ],
       answer: 3,
-      explanation: 'His sentence is almost word for word the opening of Surah 66, verse 5. By this sound hadith (Sahih al-Bukhari 402) a human sentence did match the Quran.',
+      explanation: 'His sentence is almost word for word the opening of Surah 66, verse 5. The report is Sahih al-Bukhari 402. The words are part of one verse, not a whole surah.',
     },
     {
       id: 'qc-q14',
@@ -501,15 +501,15 @@ export const quranChallenge: Topic = {
     },
     {
       id: 'qc-q30',
-      question: 'Which detail does the lesson say Psalm 22:16-18 gives in advance?',
+      question: 'Which detail does the lesson say Psalm 22 gives in advance?',
       options: [
         'The Messiah’s birthplace, centuries ahead',
         'His death for sins and burial with the rich',
-        'His pierced hands and feet, and divided garments',
+        'The mocking, and his clothes divided by lot',
         'His rising from the dead after three days in the tomb',
       ],
       answer: 2,
-      explanation: 'The lesson lists the Messiah’s pierced hands and feet and divided garments (Psalm 22:16-18). His birthplace is Micah 5:2, and his death for sins and burial with the rich is Isaiah 53:5-9.',
+      explanation: 'The mocking is in Psalm 22:7-8 and the lots in Psalm 22:18. The Messiah’s birthplace is Micah 5:2, and his death for sins and burial with the rich is Isaiah 53:5-9.',
     },
     {
       id: 'qc-q31',

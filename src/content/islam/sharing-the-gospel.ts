@@ -20,7 +20,7 @@ export const sharingTheGospel: Topic = {
       keyLine: 'God is holy, we have all sinned, God himself came to rescue us in Jesus, and salvation is a gift to be received.',
       body: [
         'God is holy and made us to know him. A Muslim already agrees that God is holy and that we will answer to him.',
-        'We have all sinned: “all have sinned and fall short of the glory of God” (Romans 3:23). Say this clearly. Islam teaches that people are weak and forgetful; the Bible says we are guilty, and that good deeds cannot remove guilt.',
+        'We have all sinned: “all have sinned and fall short of the glory of God” (Romans 3:23). Say this clearly. Islam agrees that people sin and must ask forgiveness. But it says we are born sound, and that repentance and good deeds take sins away (Quran 11:114). The Bible says the trouble goes deeper: our hearts themselves are bent, and good deeds cannot remove guilt.',
         'God himself came to rescue us. Jesus “came to seek and to save the lost” (Luke 19:10). He lived the life we have not lived, died in our place, and rose again. This is where the cross, the hardest point for a Muslim, becomes the best news.',
         'Salvation is a gift to be received, not a wage to be earned: “the gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23). “If you confess with your mouth, ‘Jesus is Lord,’ and believe in your heart that God raised Him from the dead, you will be saved” (Romans 10:9).',
       ],
@@ -40,7 +40,7 @@ export const sharingTheGospel: Topic = {
       keyLine: 'For many Muslims, following Jesus means losing family, community, marriage or work, and in some places facing violence.',
       body: [
         'For many Muslims, following Jesus means losing family, community, marriage or work, and in some places facing violence. In the hadith and in classical Islamic law, the penalty for leaving Islam and refusing to return is death (Sahih al-Bukhari 6922). Today only about ten states have that penalty in law and a growing number of Muslim scholars reject it, though many still uphold it. Do not treat a Muslim’s hesitation as mere stubbornness.',
-        'Jesus was honest about the cost (Luke 14:28), and equally honest about the reward: no one who has left home or family for his sake “will fail to receive a hundredfold in the present age… and in the age to come, eternal life” (Mark 10:29-30).',
+        'Jesus was honest about the cost (Luke 14:28), and equally honest about the reward: no one who has left home or family for his sake “will fail to receive a hundredfold in the present age—houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life” (Mark 10:29-30).',
         'That promise is kept partly through you. A Muslim who comes to Christ needs a new family at once: a place at your table, people to pray with, practical help. If your church is not ready to be that family, start preparing it now.',
       ],
       references: ['Sahih al-Bukhari 6922', 'Luke 14:28', 'Mark 10:29-30', 'Matthew 10:37'],
@@ -71,7 +71,7 @@ export const sharingTheGospel: Topic = {
           followUps: [
             {
               reply: 'It is worse than that. Where my family comes from, a man who leaves Islam can be killed.',
-              answer: 'I know, and I have never had to face that, so I will not speak lightly of it. Jesus did not hide it either. He said, “Do not be afraid of those who kill the body but cannot kill the soul” (Matthew 10:28), and then he went to the cross ahead of everyone who follows him. Nobody is asking you to announce anything today. Read, pray, and ask God to show you what is true. Whatever you decide, I am your friend.',
+              answer: 'I know, and I have never had to face that, so I will not speak lightly of it. Jesus did not hide it either. He said, “Do not be afraid of those who kill the body but cannot kill the soul” (Matthew 10:28). The next line says to fear God more than them, and the lines after it say how closely God cares for you. Then Jesus went to the cross ahead of everyone who follows him. Nobody is asking you to announce anything today. Read, pray, and ask God to show you what is true. Whatever you decide, I am your friend.',
               followUps: [
                 {
                   reply: 'If Islam is false, why did God let me be born into it?',
@@ -98,7 +98,7 @@ export const sharingTheGospel: Topic = {
       followUps: [
         {
           reply: 'It is arrogant to say that only your way is right.',
-          answer: 'Islam says the same of itself: “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). Some translate the word there as surrender to God, but Muslims have usually understood it of their own religion. So we agree that not every way can be right. The only question is which claim is true, and that is worth examining together.',
+          answer: 'Islam says the same of itself: “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85, ClearQuran). Some translate the word there as surrender to God, but Muslims have usually understood it of their own religion. So we agree that not every way can be right. The only question is which claim is true, and that is worth examining together.',
           followUps: [
             {
               reply: 'But we honor Jesus too. We believe in his virgin birth and his miracles, and that he is the Messiah. Muslims love Jesus more than many Christians do.',
@@ -132,7 +132,7 @@ export const sharingTheGospel: Topic = {
           followUps: [
             {
               reply: 'Would I have to eat pork and drink alcohol? Would I have to stop fasting and praying?',
-              answer: 'No. You never have to eat or drink anything you do not want to: “the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit” (Romans 14:17). You would still pray and fast, as Jesus expected his followers to do (Matthew 6:9, 16). What changes is the reason. You would pray to God as your Father, and fast out of love, not to add weight to a scale. And you would no longer confess Muhammad as God’s messenger, because you would be trusting Jesus alone.',
+              answer: 'No. You never have to eat or drink anything you do not want to: “the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit” (Romans 14:17). You would still pray and fast, as Jesus expected his followers to do (Matthew 6:9, 16). What changes is the reason. I know many Muslims pray and fast out of love for God. As a Christian you would pray to him as your Father, already forgiven, with no scale left to worry about. And you would no longer confess Muhammad as God’s messenger, because you would be trusting Jesus alone.',
               followUps: [
                 {
                   reply: 'Could I believe in secret, and keep going to the mosque so that my family does not find out?',
@@ -183,13 +183,13 @@ export const sharingTheGospel: Topic = {
         'The Quran quotes the whole Gospel word for word',
       ],
       answer: 1,
-      explanation: 'Offer a Gospel and read it together.',
+      explanation: 'Quran 5:47 tells the people of the Gospel to judge by what is in it. So offer one, and read it together.',
     },
     {
       id: 'sg-q3',
       question: 'What does Jesus promise those who lose family for his sake (Mark 10:29-30)?',
       options: [
-        'A hundredfold now, and eternal life in the age to come',
+        'A hundredfold now, with persecutions, and eternal life to come',
         'Eternal life, but nothing at all in this age',
         'Safety from every kind of persecution in this present life',
         'That their families will one day follow them',
@@ -230,15 +230,15 @@ export const sharingTheGospel: Topic = {
     },
     {
       id: 'sg-q7',
-      question: 'How does the Bible’s account of the human problem differ from Islam’s?',
+      question: 'How does the Bible’s account of sin differ from Islam’s?',
       options: [
-        'Islam says we are guilty; the Bible says we are only forgetful',
-        'Islam calls us weak and forgetful; the Bible calls us guilty',
-        'Both say we are weak, and good deeds can make up for it',
+        'Islam says nobody sins; the Bible says that everyone does',
+        'Islam says good deeds take sins away; the Bible says they cannot',
+        'Both say that good deeds can make up for our sins',
         'The Bible says only some of us have sinned and fallen short',
       ],
       answer: 1,
-      explanation: '“all have sinned and fall short of the glory of God” (Romans 3:23). Say this clearly.',
+      explanation: 'Both say that people sin. Islam says good deeds take away bad ones (Quran 11:114). The Bible says guilt remains until God deals with it, and that rescue is a gift (Romans 3:23; Ephesians 2:8-9).',
     },
     {
       id: 'sg-q8',
@@ -334,7 +334,7 @@ export const sharingTheGospel: Topic = {
         'To teach that salvation must be paid for by our own sacrifices and losses',
       ],
       answer: 2,
-      explanation: 'He was equally honest about the reward: a hundredfold now, and in the age to come eternal life (Mark 10:29-30).',
+      explanation: 'He wanted people to know the cost before they began. He was equally honest about the reward (Mark 10:29-30).',
     },
     {
       id: 'sg-q16',
@@ -736,13 +736,13 @@ export const sharingTheGospel: Topic = {
       id: 'sg-q49',
       question: 'A friend asks, “Would I have to stop fasting and praying?” Which reply follows the lesson?',
       options: [
-        'No: you would still pray and fast, but out of love',
+        'No: you would still pray and fast, but as one already forgiven',
         'Yes: prayer and fasting belong only to Islam',
         'Yes: Christians no longer pray or fast at all',
         'No: but you would have to eat whatever food is served to you',
       ],
       answer: 0,
-      explanation: 'You would still pray and fast, as Jesus expected his followers to do. What changes is the reason: you pray to God as Father and fast out of love.',
+      explanation: 'You would still pray and fast, as Jesus expected his followers to do. What changes is the footing: you pray to God as Father, already forgiven.',
     },
     {
       id: 'sg-q50',

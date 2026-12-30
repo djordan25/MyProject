@@ -82,9 +82,9 @@ export const oldTestamentApocrypha: Topic = {
       heading: 'How to use this',
       keyLine: 'Be accurate about the history: Rome did not add the Apocrypha at Trent, and Luther did not tear them out.',
       body: [
-        'With a Catholic or Orthodox friend, begin with what you share. You have the same twenty-seven New Testament books, the same Law, Prophets and Psalms, and the same Lord. Then be accurate about history. Do not say that Rome added these books at Trent. They had been in the Latin Bible for more than a thousand years. In return you may ask your friend not to say that Luther tore them out. He printed them, and the distinction he drew is as old as Jerome and Athanasius.',
-        'State your own position modestly. You might say: “I follow the Scriptures that Jesus and the apostles received from the Jewish people. These books were not in the Hebrew Bible. The New Testament never cites them as Scripture. Teachers as respected as Athanasius and Jerome set them apart. I read them and learn from them, but I do not build doctrine on them.” Admit the weak points before your friend has to raise them.',
-        'With a skeptic or a Muslim friend the point is different. Nothing has been hidden. These books are printed in every Catholic Bible and sold in ordinary bookshops, and the disagreement about them has been carried on in the open since the fourth century. It concerns Jewish books written before Jesus was born. It does not touch the four Gospels or the letters of Paul.',
+        'With a Catholic or Orthodox friend, begin with what you share. You have the same twenty-seven New Testament books, the same Law, Prophets and Psalms, and the same Lord. Then be accurate about history. Do not say that Rome added these books at Trent. They had been in the Latin Bible for more than a thousand years. (Baruch is the exception. Jerome left it out, and it came back into Latin Bibles later, though still centuries before Trent.) In return you may ask your friend not to say that Luther tore them out. He printed them, and the distinction he drew is as old as Jerome and Athanasius.',
+        'State your own position modestly. You might say: “I follow the Scriptures that Jesus and the apostles received from the Jewish people. These books were not in the Hebrew Bible. The New Testament never cites them as Scripture. Teachers as respected as Jerome and, for most of them, Athanasius set them apart. I read them and learn from them, but I do not build doctrine on them.” Admit the weak points before your friend has to raise them.',
+        'With a skeptic or a Muslim friend the point is different. Nothing has been hidden. These books are printed in every Catholic Bible and sold in ordinary bookshops, and the disagreement about them has been carried on in the open since the fourth century. It concerns Jewish books written before the time of Jesus or close to it. It does not touch the four Gospels or the letters of Paul.',
         'And read them. 1 Maccabees tells what happened between the Old Testament and the New. Sirach and Wisdom are full of thought about God, creation and the good life. You can say honestly that a book is not Scripture and still be glad of it, as Paul was glad to quote a Greek poet: “We are His offspring” (Acts 17:28).',
       ],
       argument: [
@@ -123,7 +123,7 @@ export const oldTestamentApocrypha: Topic = {
         {
           reply: 'Jerome himself translated Tobit and Judith, and the whole church went on reading them. In practice he accepted them.',
           answer:
-            'He did translate them, and he valued them, and so do I. But he was explicit about the difference. The church reads these books, he wrote, “for the edification of the people, not to give authority to doctrines of the Church.” That is very nearly what the Church of England said almost twelve hundred years later, and it is how Luther’s Bible and the King James Bible treated them. To read a book in church and to prove doctrine from it are two different things, and Jerome is the one who taught the West to tell them apart.',
+            'He did translate them, and he valued them, and so do I. In his preface to Judith he even says that the Council of Nicaea was thought to have counted it as Scripture, though no record of the council that we have says so. But he was explicit about the difference. The church reads these books, he wrote, “for the edification of the people, not to give authority to doctrines of the Church.” That is very nearly what the Church of England said almost twelve hundred years later, and it is how Luther’s Bible and the King James Bible treated them. To read a book in church and to prove doctrine from it are two different things, and Jerome is the one who taught the West to tell them apart.',
         },
       ],
     },
@@ -200,11 +200,11 @@ export const oldTestamentApocrypha: Topic = {
       id: 'ota-5',
       objection: 'Christians cannot even agree what the Bible is. Catholics have seventy-three books and Protestants sixty-six. Every Muslim in the world has the same Quran.',
       response:
-        'It is true that the lists differ, and I would sooner tell you so than hide it. But see where the difference lies. Every Christian church you named has the same four Gospels, the same letters of Paul, and the same twenty-seven New Testament books. All of them have the Law of Moses, the Psalms and the Prophets. The difference is a handful of Jewish books written before Jesus was born, which some Christians count as Scripture and others read as good books. Nothing Christians believe about Jesus, his death or his resurrection depends on them. Whichever Bible you pick up, the Gospel in it is the same.',
+        'It is true that the lists differ, and I would sooner tell you so than hide it. But see where the difference lies. Every Christian church you named has the same four Gospels, the same letters of Paul, and the same twenty-seven New Testament books. All of them have the Law of Moses, the Psalms and the Prophets. The difference is a handful of Jewish books from before the time of Jesus or close to it, which some Christians count as Scripture and others read as good books. Nothing Christians believe about Jesus, his death or his resurrection depends on them. Whichever Bible you pick up, the Gospel in it is the same.',
       keyPoints: [
         'Admit the difference plainly.',
         'All the main churches share the same twenty-seven New Testament books and the books of the Hebrew Bible.',
-        'The disputed books are Jewish writings from before Christ, and no teaching about Jesus rests on them.',
+        'The disputed books are Jewish writings from before Christ or close to his time, and no teaching about Jesus rests on them.',
       ],
       followUps: [
         {
@@ -365,7 +365,7 @@ export const oldTestamentApocrypha: Topic = {
         'Say the churches differ on some Gospels, but all of them accept every letter of Paul',
       ],
       answer: 0,
-      explanation: 'The disputed books are Jewish writings from before Christ. Catholic, Orthodox and Protestant Bibles have the same twenty-seven New Testament books.',
+      explanation: 'The disputed books are Jewish writings from before Christ or close to his time. Catholic, Orthodox and Protestant Bibles have the same twenty-seven New Testament books.',
     },
     {
       id: 'ota-q11',
@@ -653,7 +653,7 @@ export const oldTestamentApocrypha: Topic = {
         'That Jerome counted these books in the canon',
       ],
       answer: 2,
-      explanation: 'Many early Christians quoted these books alongside the others, and Protestants should grant it. But Athanasius and Jerome set them apart from the canon.',
+      explanation: 'Many early Christians quoted these books alongside the others, and Protestants should grant it. But Jerome, and for most of them Athanasius, set them apart from the canon.',
     },
     {
       id: 'ota-q35',
@@ -865,7 +865,7 @@ export const oldTestamentApocrypha: Topic = {
       options: [
         'That Rome added these books at Trent',
         'That you share the same New Testament',
-        'That Athanasius and Jerome set these books apart',
+        'That Jerome and Athanasius set most of these books apart',
         'That these books are not in the Hebrew Bible',
       ],
       answer: 0,

@@ -358,8 +358,8 @@ export const branches: Record<string, OtherWays> = {
     ask: 'If those people couldn’t be trusted with what he said, how do you know that they handed down the Quran correctly?',
   },
   'qro-3.0': {
-    short: 'How do you know that? Not from the Quran. You know it from the reports, and you’ve set those aside.',
-    ask: 'Where did you learn that thousands memorized it? Is it in the Quran?',
+    short: 'The Quran hints that it was being written. But it doesn’t say who gathered it, or that thousands knew it by heart. You know that from the reports.',
+    ask: 'Where did you learn that thousands memorized it? Who does the Quran say gathered it into a book?',
   },
   'qro-4': {
     short: 'It depends on what you choose to count. He had to take out two verses to make it work. And it led him to say he was a messenger too.',
@@ -403,7 +403,7 @@ export const branches: Record<string, OtherWays> = {
     ask: 'Then why do Sunnis and Shia pray differently? How would you find out from the Quran who’s right?',
   },
   'qra-3': {
-    short: 'You know those things from reports, not from the Quran. And the same reports say that one passage was found with only one man.',
+    short: 'The Quran hints at writing, but it doesn’t say who gathered it or how. You know that from reports. And the same reports say that one passage was found with only one man.',
     ask: 'Where does the Quran say how it was collected? If you know it from reports, haven’t you set those aside?',
   },
   'qra-3.0': {
@@ -713,7 +713,7 @@ export const branches: Record<string, OtherWays> = {
     ask: 'If you can’t remember your last life, how could you learn from it or be sorry for it?',
   },
   'alw-5': {
-    short: 'I’m so sorry. It was murder, and the killers will answer to God for it. Religious leaders had Jesus killed too. He isn’t on the killers’ side.',
+    short: 'I’m so sorry. It was murder, and the killers will answer to God for it. Religious leaders and a governor had Jesus killed. He isn’t on the killers’ side.',
     ask: 'I’m so sorry. Would you like to tell me what happened? I’d rather listen than argue.',
   },
   'alw-5.0': {
@@ -754,7 +754,7 @@ export const branches: Record<string, OtherWays> = {
     ask: 'You believe that burning the hotel at Sivas was wrong, and you’re right. Is it intolerant to say so? What did Jesus say to do with enemies?',
   },
   'alv-4': {
-    short: 'I share some of that. Jesus was hardest on religious leaders, and they had him killed. I’m not inviting you to an institution, but to him.',
+    short: 'I share some of that. Jesus was hardest on religious leaders, and some joined with the governor to have him killed. I’m not inviting you to an institution, but to him.',
     ask: 'Have you ever read what Jesus said, for yourself, as an adult? Do you know what he said to religious leaders?',
   },
   'alv-4.0': {

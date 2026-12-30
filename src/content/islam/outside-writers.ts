@@ -53,7 +53,7 @@ export const outsideWriters: Topic = {
       keyLine: 'The Quran says very little about Muhammad’s life, and for most of the detail the books we have begin generations after his death.',
       body: [
         'The Quran is early, as the lesson on its manuscripts explained. But it says very little about Muhammad’s life. It uses the name Muhammad only four times (Quran 3:144; 33:40; 47:2; 48:29), and it gives almost no names, dates or places for the events it alludes to. On its own it could not tell us where he was born, whom he married or how he died.',
-        'Those things come from the biography (sira) and the hadith. The earliest biography that survives is by Ibn Ishaq, who died in 767 and wrote for the Abbasid court in Iraq. His own book is lost. We have it in the edition of Ibn Hisham, who died about 833 and who says in his preface that he left out, among other things, matters that are disgraceful to discuss and reports that would distress certain people. The great hadith collections were made later still, in the ninth century.',
+        'Those things come from the biography (sira) and the hadith. The earliest full biography that survives is by Ibn Ishaq, who died in 767 and wrote for the Abbasid court in Iraq. His own book is lost. We have it in the edition of Ibn Hisham, who died about 833 and who says in his preface that he left out, among other things, matters that are disgraceful to discuss and reports that would distress certain people. The great hadith collections were made later still, in the ninth century.',
         'The tradition is not empty before that. The document called the Constitution of Medina, an agreement between Muhammad and the clans of Medina, is accepted as genuine by nearly all historians. And some scholars argue that a body of reports can be traced to Urwa ibn al-Zubayr, a nephew of Muhammad’s wife Aisha, who died about 712. Others doubt that it can be traced so far. But for the great mass of detail, the books we have begin four or five generations after his death.',
         'Patricia Crone, who was among the most skeptical historians of early Islam, summed it up in 2006. The evidence that a prophet was active among the Arabs in the early seventh century is “exceptionally good,” she wrote, and we can be “reasonably sure” that the Quran is a collection of his utterances. Everything else about him is “more uncertain,” though she added that a fair amount can still be said with reasonable assurance. Crone herself thought that we probably know more about Muhammad than about Jesus. The comparison drawn here is a narrower one, and it is not hers: how soon each life was written down. Paul’s letters were written within about thirty years of the crucifixion by a man who knew Jesus’ brother and his leading disciples (Galatians 1:18-19), and the Gospels within about forty to seventy years, when some who had seen Jesus could still have been alive.',
       ],
@@ -64,7 +64,7 @@ export const outsideWriters: Topic = {
       keyLine: 'Among historians of every faith and none, the view that Muhammad never lived is held by very few.',
       body: [
         'Since the 1970s a line of Western scholars has challenged the traditional story much more radically. John Wansbrough argued that the Quran took its final form about two centuries after Muhammad. Patricia Crone and Michael Cook, in a book called Hagarism (1977), tried to write the history of Islam’s origins from the outside sources alone. Later writers went further and proposed that Muhammad was not a historical person at all. You will meet that claim in popular books and videos.',
-        'Do not use it. Outside writers name Muhammad within a decade of his death. Leaves of the Quran have been dated by radiocarbon to the seventh century, which rules out a text that only reached its final form two hundred years later. The Constitution of Medina, which nearly all historians accept as genuine, names him. And the authors of Hagarism both later gave up parts of its reconstruction. Among historians of every faith and none, the view that Muhammad never lived is held by very few.',
+        'Do not use it. Outside writers name Muhammad within a decade of his death. Leaves of the Quran have been dated by radiocarbon to the seventh century, which makes a final form two hundred years later very hard to hold. The Constitution of Medina, which nearly all historians accept as genuine, names him. And the authors of Hagarism both later gave up parts of its reconstruction. Among historians of every faith and none, the view that Muhammad never lived is held by very few.',
         'A Christian who argues that Muhammad never existed is making the same mistake as the skeptic who argues that Jesus never existed, and he deserves the same answer.',
       ],
     },
@@ -74,8 +74,8 @@ export const outsideWriters: Topic = {
       body: [
         'The question between Christians and Muslims is not whether Muhammad lived. It is whether his message came from God. On that question the outside writers help in three ways.',
         'First, they show how thin the early record of his life is. Muslims are told to take Muhammad as their pattern (Quran 33:21), and the pattern is drawn almost entirely from books written generations after him. Confident statements about his character and his miracles rest on that late testimony.',
-        'Second, they show that from the beginning people tested him as a prophet, and that what they noticed first was the sword. The old man’s rule in the Teaching of Jacob is too simple as it stands, as an objection below explains. But the contrast with Jesus is real. Jesus said, “My kingdom is not of this world; if it were, My servants would fight” (John 18:36).',
-        'Third, they remind us that the Quran can be checked against history. It says of Jesus that “they did not kill him, nor did they crucify him” (Quran 4:157). That was first recited in Arabia six centuries after the event. The crucifixion is reported by Paul within about twenty-five years and by all four Gospels, the Roman historian Tacitus records his execution under Pilate, and no surviving writer of the first century, friend or enemy, says that Jesus escaped it.',
+        'Second, they show that from the beginning people tested him as a prophet, and that what they noticed first was the sword. The old man’s rule in the Teaching of Jacob is too simple as it stands. Moses led Israel in war, and Samuel and Elijah put men to death (1 Samuel 15:33; 1 Kings 18:40). But the contrast with Jesus is real. Jesus said, “My kingdom is not of this world; if it were, My servants would fight” (John 18:36).',
+        'Third, they remind us that the Quran can be checked against history. It says of Jesus that “they did not kill him, nor did they crucify him” (Quran 4:157, ClearQuran). That was first recited in Arabia six centuries after the event. The crucifixion is reported by Paul within about twenty-five years and by all four Gospels, the Roman historian Tacitus records his execution under Pilate, and no surviving writer of the first century, friend or enemy, says that Jesus escaped it.',
         'Scripture tells us to test every claim to speak for God: “do not believe every spirit, but test the spirits to see whether they are from God” (1 John 4:1). Do it without contempt. Many Muslims have never heard of these writers, and nobody enjoys learning that the story they love is less certain than they were taught.',
       ],
       references: ['Quran 33:21', 'John 18:36', 'Quran 4:157', '1 John 4:1', 'Galatians 1:8'],
@@ -99,7 +99,7 @@ export const outsideWriters: Topic = {
           followUps: [
             {
               reply: 'Sebeos says he appeared “as if by God’s command.” A Christian bishop saw the hand of God in it.',
-              answer: 'He did see the hand of God in it, and so did many Christian writers of that century. They thought God had raised up the Arabs to punish the Christian empire for its sins, as he once raised up Assyria against Israel. That is a judgment about who rules history. It is not a judgment that Muhammad’s teaching was true, and Sebeos never became a Muslim. Read the writers themselves and you will find them grieving over the conquests, not welcoming a new revelation.',
+              answer: 'He says even more than that. He says that the command came from on high, and that the Arabs left their idols and turned to the living God who had appeared to Abraham. I won’t hide that. But read on in the same book. He says that their kingdom is the fourth beast in Daniel’s vision, more wicked than all the others. And he quotes a letter in which their ruler tells the emperor to deny Jesus and turn to the God of Abraham. So he could see God’s hand in turning Arabs from idols and still not accept what they said about Jesus. He never became a Muslim.',
             },
           ],
         },
@@ -150,7 +150,7 @@ export const outsideWriters: Topic = {
       id: 'iw-4',
       objection: 'The Prophet’s biography was handed down by chains of trustworthy narrators. The date it was written down does not matter.',
       response:
-        'I think it matters, though I grant that the tradition is not empty. Nearly all historians accept the Constitution of Medina as a genuine document from Muhammad’s time, and some trace a body of reports back to Urwa ibn al-Zubayr, who died about 712. So the outline is firm: Mecca, the move to Medina, the battles, the return. But the detail is another matter. The earliest biography that survives was written by Ibn Ishaq more than a century after Muhammad died, and we have it mainly in the edition of Ibn Hisham, who tells us in his preface that he cut out matters that were disgraceful to discuss or would distress people. A chain of names tells me who is said to have passed a story on. It cannot tell me that the story did not change on the way. And where we have witnesses from outside, written generations earlier, they do not simply repeat the story.',
+        'I think it matters, though I grant that the tradition is not empty. Nearly all historians accept the Constitution of Medina as a genuine document from Muhammad’s time, and some trace a body of reports back to Urwa ibn al-Zubayr, who died about 712. So the outline is firm: Mecca, the move to Medina, the battles, the return. But the detail is another matter. The earliest full biography that survives was written by Ibn Ishaq more than a century after Muhammad died, and we have it mainly in the edition of Ibn Hisham, who tells us in his preface that he cut out matters that were disgraceful to discuss or would distress people. A chain of names tells me who is said to have passed a story on. It cannot tell me that the story did not change on the way. And where we have witnesses from outside, written generations earlier, they do not simply repeat the story.',
       keyPoints: [
         'The outline of Muhammad’s life is secure. The detail rests on books that begin four or five generations later.',
         'Ibn Ishaq’s biography survives mainly in an edition whose editor says he removed material.',
@@ -208,7 +208,7 @@ export const outsideWriters: Topic = {
       id: 'iw-7',
       objection: 'Whatever you say about the biography, the Quran itself is early, and you have admitted that it goes back to Muhammad. That is the revelation, and no outside source touches it.',
       response:
-        'I do admit it. The early manuscripts make it very likely that the Quran, in substance, is what Muhammad preached. But being early makes it good evidence for what he said. It does not make what he said true. And outside sources do touch the Quran at one point, because it makes a claim about a public event. It says of Jesus, “they did not kill him, nor did they crucify him” (Quran 4:157). That was first recited in Arabia about six hundred years after the event. Against it stand Paul, writing within about twenty-five years; the four Gospels; and the Roman historian Tacitus, who had no love for Christians and records the execution under Pilate. No surviving writer of the first century, friend or enemy, says that Jesus escaped the cross. So at the one place where the Quran can be checked against the history of Jesus, all the early evidence is on the other side.',
+        'I do admit it. The early manuscripts make it very likely that the Quran, in substance, is what Muhammad preached. But being early makes it good evidence for what he said. It does not make what he said true. And outside sources do touch the Quran at one point, because it makes a claim about a public event. It says of Jesus, “they did not kill him, nor did they crucify him” (Quran 4:157, ClearQuran). That was first recited in Arabia about six hundred years after the event. Against it stand Paul, writing within about twenty-five years; the four Gospels; and the Roman historian Tacitus, who had no love for Christians and records the execution under Pilate. No surviving writer of the first century, friend or enemy, says that Jesus escaped the cross. So at the one place where the Quran can be checked against the history of Jesus, all the early evidence is on the other side.',
       keyPoints: [
         'An early text is good evidence of what was preached, not that it is true.',
         'Quran 4:157 denies the crucifixion six centuries after the event.',
@@ -609,7 +609,7 @@ export const outsideWriters: Topic = {
     },
     {
       id: 'iw-q33',
-      question: 'When did Ibn Ishaq, author of the earliest surviving biography, die?',
+      question: 'When did Ibn Ishaq, author of the earliest surviving full biography, die?',
       options: [
         'About 712',
         'About 833',
@@ -705,7 +705,7 @@ export const outsideWriters: Topic = {
     },
     {
       id: 'iw-q41',
-      question: 'What evidence rules out a Quran that reached its final form only two hundred years after Muhammad?',
+      question: 'What evidence makes it very hard to hold that the Quran took shape only two hundred years after Muhammad?',
       options: [
         'Sebeos’s many quotations from the Quran in the 660s',
         'Leaves of the Quran radiocarbon-dated to the 600s',
@@ -785,7 +785,7 @@ export const outsideWriters: Topic = {
         'It was invented by later Christian legends about a monk',
       ],
       answer: 1,
-      explanation: 'The rule is too simple as it stands, as an objection explains, but the contrast with Jesus, whose kingdom is not of this world, is real.',
+      explanation: 'The rule is too simple, since Moses led Israel in war and Samuel killed a king (1 Samuel 15:33). But the contrast with Jesus, whose kingdom is not of this world, is real.',
     },
     {
       id: 'iw-q48',
@@ -793,11 +793,11 @@ export const outsideWriters: Topic = {
       options: [
         'Sebeos says nothing at all about God’s command',
         'Sebeos later became a Muslim, so he is biased',
-        'He saw God judging an empire, not a true teaching',
+        'He also calls their kingdom Daniel’s wicked beast',
         'Bishops of that age knew nothing about God’s ways',
       ],
       answer: 2,
-      explanation: 'Many Christian writers thought God raised up the Arabs to punish the empire. That is a judgment about who rules history, not that Muhammad’s teaching was true.',
+      explanation: 'Sebeos does say that God’s command turned the Arabs from idols, so grant it. But he also calls their kingdom Daniel’s fourth beast, and he never became a Muslim.',
     },
     {
       id: 'iw-q49',

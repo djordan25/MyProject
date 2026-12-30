@@ -8,7 +8,7 @@ export const ancientWriters: Topic = {
   lesson: [
     {
       heading: 'What outside sources can and cannot do',
-      keyLine: 'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshiped.',
+      keyLine: 'Writers outside the church, within about a century, confirm that Jesus was executed under Pilate and was soon worshiped.',
       body: [
         'Almost everything we know about Jesus comes from the New Testament, and that is no embarrassment: its books are the earliest and fullest sources there are. But people often ask whether anyone else noticed him. A handful of writers who were not Christians did, within about a century of the crucifixion. This lesson sets out what they say, what each is worth, and where writers outside the Bible seem to count against it.',
         'Keep the claim modest. These writers do not prove that Jesus rose from the dead or that he is the Son of God. What they do is confirm the frame of the story from the outside: that Jesus lived in Judea, was executed under Pontius Pilate in the reign of Tiberius, and was worshiped as divine within a lifetime. Several of them were hostile, which makes their agreement on these points worth more, not less.',
@@ -16,7 +16,7 @@ export const ancientWriters: Topic = {
       ],
       argument: [
         'Hostile or indifferent writers had no reason to invent facts that helped Christians.',
-        'Roman and Jewish writers within about a century confirm that Jesus was executed under Pilate and was soon worshiped.',
+        'Writers outside the church, within about a century, confirm that Jesus was executed under Pilate and was soon worshiped.',
         'So the outline of the Gospel story does not rest on Christian testimony alone.',
       ],
       references: ['Luke 1:1-4'],
@@ -40,7 +40,7 @@ export const ancientWriters: Topic = {
         'The short passage is the secure one. Josephus reports that in AD 62 the high priest Ananus had a man stoned whom he identifies as “the brother of Jesus, who was called Christ, whose name was James” (Antiquities 20.200). The passage is about the high priest, not about Jesus, and it takes no Christian line. Nearly all scholars accept it as genuine. Paul, writing about AD 50, says he met this same man: “James, the Lord’s brother” (Galatians 1:19).',
         'The longer passage (Antiquities 18.63-64) is a different matter. As it stands in the manuscripts it says “He was the Christ” and that he appeared alive on the third day, which a Jew who had not become a Christian would not have written. Most scholars conclude that Christian copyists touched up a paragraph that was originally neutral: that Jesus was a wise man and a teacher, that he won many followers, that Pilate condemned him to the cross when the leading men accused him, and that the “tribe of Christians” named after him had not died out. A minority think the whole paragraph was forged, and some now argue that nearly all of it is genuine. Do not quote the paragraph as it stands as though Josephus had confessed the faith. Use the James passage first.',
         'Josephus also describes John the Baptist as a good man who called the Jews to virtue and to baptism, and says that Herod Antipas had him put to death at the fortress of Machaerus because he feared John’s hold over the crowds (Antiquities 18.116-119). The Gospels give the occasion, which was John’s rebuke of Herod’s marriage to his brother’s wife (Mark 6:17-18). Josephus gives the politics. The reasons differ but can be fitted together, and neither writer is copying the other.',
-        'A much later Jewish source, the Babylonian Talmud, preserves a tradition that “on the eve of the Passover Yeshu was hanged,” for practicing sorcery and leading Israel astray (Sanhedrin 43a). It was written down centuries after the event and its details are confused, so it is not independent evidence. It is probably a reply to the Christian story and not a separate memory. Its interest lies in how it replies. It does not deny that Jesus lived, that he did remarkable things, or that he was put to death at Passover. It explains them another way.',
+        'A much later Jewish source, the Babylonian Talmud, preserves a tradition that “on the eve of the Passover Yeshu was hanged,” for practicing sorcery and leading Israel astray (Sanhedrin 43a). It was written down centuries after the event and its details are confused, so it is not independent evidence. It is probably a reply to the Christian story and not a separate memory. Some rabbis have said that this Yeshu was another man, because the Talmud elsewhere places him about a century before Jesus (Sotah 47a). Many scholars think that Jesus is meant and that the dates are confused. Its interest lies in how it replies. It does not deny that Jesus lived, that he did remarkable things, or that he was put to death at Passover. It explains them another way.',
       ],
       references: ['Galatians 1:19', 'Mark 6:17-18'],
     },
@@ -363,7 +363,7 @@ export const ancientWriters: Topic = {
       id: 'aw-q13',
       question: 'Which way of putting it claims more than these outside writers show?',
       options: [
-        'Roman writers confirm that Jesus was executed under Pilate',
+        'The Roman historian Tacitus confirms that Jesus was executed under Pilate',
         'Roman writers prove that Jesus rose from the dead',
         'Hostile writers had no reason to invent facts that helped Christians',
         'The outline of the story does not rest on Christian testimony alone',

@@ -6,6 +6,9 @@ class FakeAudio {
   static now: FakeAudio;
   onended: (() => void) | null = null;
   onerror: (() => void) | null = null;
+  onpause: (() => void) | null = null;
+  paused = false;
+  timer?: ReturnType<typeof setTimeout>;
   playbackRate = 1;
   defaultPlaybackRate = 1;
   constructor(public src = '') {
@@ -19,7 +22,13 @@ class FakeAudio {
   play() {
     if (this.src.startsWith('blob:')) {
       FakeAudio.played.push(this.src);
-      setTimeout(() => this.onended?.(), 5);
+      this.paused = false;
+      // At its end a browser says that it is paused, and then that it is over.
+      this.timer = setTimeout(() => {
+        this.paused = true;
+        this.onpause?.();
+        this.onended?.();
+      }, 5);
     }
     return Promise.resolve();
   }
@@ -48,6 +57,23 @@ describe('reading aloud from recordings', () => {
     vi.stubGlobal('URL', Object.assign(URL, { createObjectURL: () => `blob:${++n}`, revokeObjectURL: () => {} }));
   });
   afterEach(() => vi.unstubAllGlobals());
+
+  it('stops when something outside the app pauses it, such as a call', async () => {
+    vi.useFakeTimers();
+    vi.stubGlobal('fetch', async () => found());
+    const { speak } = await import('./speech');
+    const cut = vi.fn();
+    speak([{ text: 'One.' }, { text: 'Two.' }], { onCut: cut });
+    await vi.advanceTimersByTimeAsync(2);
+    FakeAudio.now.play = () => Promise.resolve();
+    clearTimeout(FakeAudio.now.timer);
+    FakeAudio.now.paused = true;
+    FakeAudio.now.onpause?.();
+    await vi.advanceTimersByTimeAsync(400);
+    expect(cut).toHaveBeenCalledTimes(1);
+    expect(FakeAudio.played).toHaveLength(1);
+    vi.useRealTimers();
+  });
 
   it('leaves nothing for the lock screen to start again, and can be stopped from there', async () => {
     const keys: Record<string, (() => void) | null> = {};

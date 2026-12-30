@@ -12,7 +12,7 @@ export const ahmadiyyaOverview: Topic = {
       body: [
         'The Ahmadiyya movement began in the village of Qadian in the Punjab, in British India. Its founder, Mirza Ghulam Ahmad (c. 1835-1908), first became known as a writer defending Islam against Christian missionaries and Hindu reformers. In 1889, at Ludhiana, he began to accept pledges of allegiance, and the community dates its founding from that year.',
         'Ahmadis regard themselves as Muslims. They recite the same confession of faith, pray the five prayers, fast in Ramadan and revere Muhammad and the Quran. What sets them apart is what they believe about their founder, and what he taught about Jesus.',
-        'The main body, the Ahmadiyya Muslim Community, says it has tens of millions of members in more than two hundred countries. Independent figures are hard to come by, and outside estimates vary widely: Human Rights Watch has suggested around twenty million, and the historian Adil Hussain Khan no more than two to five million. You are most likely to meet Ahmadis in Britain, Germany, Canada and the United States, in West and East Africa, and among people from Pakistan and India.',
+        'The main body, the Ahmadiyya Muslim Community, says it has tens of millions of members in more than two hundred countries. Independent figures are hard to come by, and outside estimates vary widely: Human Rights Watch suggested around twenty million in 2005, and the historian Adil Hussain Khan no more than two to five million. You are most likely to meet Ahmadis in Britain, Germany, Canada and the United States, in West and East Africa, and among people from Pakistan and India.',
       ],
     },
     {
@@ -103,7 +103,7 @@ export const ahmadiyyaOverview: Topic = {
         },
         {
           reply: 'God confirmed him with signs. The moon and the sun were both eclipsed in Ramadan of 1894, as foretold for the Mahdi, and plague and earthquakes followed his warnings.',
-          answer: 'Signs cannot settle it, because Jesus said the false claimants would have them: “false Christs and false prophets will appear and perform great signs and wonders” (Matthew 24:24). The eclipse sign rests on a report in the collection of al-Daraqutni, compiled in the tenth century. It is traced to a later figure, Muhammad ibn Ali, and not to Muhammad himself, and other Muslim scholars reject it as unreliable. By the reckoning of your own writers, a lunar and a solar eclipse have fallen together in Ramadan more than a hundred times since Muhammad’s day, though they add that only seven of those pairs could be seen from Qadian. Eclipses, plagues and earthquakes happen in every generation. The Bible’s tests are whether the message agrees with what God has already said (Galatians 1:8) and whether the prophet’s own predictions come to pass (Deuteronomy 18:21-22).',
+          answer: 'Signs cannot settle it, because Jesus said the false claimants would have them: “false Christs and false prophets will appear and perform great signs and wonders” (Matthew 24:24). The eclipse sign rests on a report in the collection of al-Daraqutni, compiled in the tenth century. It is traced to a later figure, Muhammad ibn Ali, and not to Muhammad himself, and other Muslim scholars reject it as unreliable. By the reckoning of your own writers, a lunar and a solar eclipse have fallen together in Ramadan more than a hundred times since Muhammad’s day, and seven of those pairs could be seen from Qadian. They add that from 1800 to 2000 only the pair of 1894 was seen there on the dates the report names. That makes it unusual, and I grant it. But an unusual eclipse cannot tell us whether a man’s message is true. Eclipses, plagues and earthquakes happen in every generation. The Bible’s tests are whether the message agrees with what God has already said (Galatians 1:8) and whether the prophet’s own predictions come to pass (Deuteronomy 18:21-22).',
         },
       ],
     },
@@ -901,7 +901,7 @@ export const ahmadiyyaOverview: Topic = {
         'Christian writers of the time accepted it as a sign of the Mahdi',
       ],
       answer: 0,
-      explanation: 'The report is in al-Daraqutni’s collection, traced to Muhammad ibn Ali rather than Muhammad, and Ahmadi writers count more than a hundred such pairs since Muhammad’s day.',
+      explanation: 'The report is in al-Daraqutni’s collection, traced to Muhammad ibn Ali, not to Muhammad. Ahmadi writers count more than a hundred such pairs, though they say that only 1894 fits the dates at Qadian.',
     },
     {
       id: 'ahm-q57',

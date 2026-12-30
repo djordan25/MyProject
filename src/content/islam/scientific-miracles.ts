@@ -65,7 +65,7 @@ export const scientificMiracles: Topic = {
               followUps: [
                 {
                   reply: 'Then explain how one book holds so many of these. The heaven was once smoke (Quran 41:11). Every living thing was made from water (Quran 21:30). No human could have known all that.',
-                  answer: 'Each was already said or easily seen. That life depends on water is plain to anyone in a desert, and Greek thinkers had called water the source of all things more than a thousand years earlier. And look at the order in the smoke passage: the earth is made and given its mountains and its food, and only then does Allah turn to the heaven while it is smoke, make seven heavens and set lamps in the nearest (Quran 41:9-12). The earth comes before the stars, when in fact the oldest stars are older than the earth by billions of years. Reading these verses as science does the Quran no favor.',
+                  answer: 'Each was already said or easily seen. That life depends on water is plain to anyone in a desert, and Greek thinkers had called water the source of all things more than a thousand years earlier. And look at the order in the smoke passage: the earth is made and given its mountains and its food, and only then does Allah turn to the heaven while it is smoke, make seven heavens and set lamps in the nearest (Quran 41:9-12). The earth comes before the stars, when in fact the oldest stars are older than the earth by billions of years. Genesis 1 also names the dry land before the stars (Genesis 1:9-16), and I do not read either passage as a lesson in astronomy. But if you read these verses as science, it does the Quran no favor.',
                 },
               ],
             },
@@ -73,7 +73,7 @@ export const scientificMiracles: Topic = {
         },
         {
           reply: 'Cosmology is not the strongest case. Embryology is. Quran 23:12-14 describes the drop, the clinging clot and the chewed lump in order, and Professor Keith Moore, a leading embryologist, said this could not have been known in the seventh century.',
-          answer: 'It was known in the second. The Greek physician Galen, in his book On Semen, divides the growth of the unborn child into four periods: first the form of semen, then a mass filled with blood that has the form of flesh, then an outline of the parts, then the limbs fully formed. He says nature “caused flesh to grow on and around all the bones.” That is close to the Quran’s sequence, more than four centuries earlier, and it shares the mistake: bones are not formed first and clothed with flesh afterward. As for Professor Moore, his statements appeared in a short paper in an Islamic medical journal in 1986 and in his foreword to a special edition of his textbook “with Islamic Additions” by Sheikh Abdul Majeed al-Zindani, published in Jeddah in 1983. His later standard editions give the Quran only a short paragraph in their history of embryology.',
+          answer: 'It was known in the second. The Greek physician Galen, in his book On Semen, divides the growth of the unborn child into four periods: first the form of semen, then a mass filled with blood that has the form of flesh, then an outline of the parts, then the limbs fully formed. He says nature “caused flesh to grow on and around all the bones.” That is close to the Quran’s sequence, more than four centuries earlier, and it shares the mistake: bones are not formed first and clothed with flesh afterward. As for Professor Moore, he did say it: in his foreword to a special edition of his textbook “with Islamic Additions” by Sheikh Abdul Majeed al-Zindani, published in Jeddah in 1983, in a short paper in an Islamic medical journal in 1986, and as one of several authors, al-Zindani among them, of a book called Human Development as Described in the Qur’an and Sunnah, published by Islamic organizations. But his later standard editions give the Quran only a short paragraph in their history of embryology.',
           followUps: [
             {
               reply: 'How would an unlettered man in Mecca have read a Greek medical book? And the Quran’s terms are more exact than Galen’s. Alaqah means a thing that clings, like a leech, which is what the early embryo looks like.',
@@ -283,12 +283,12 @@ export const scientificMiracles: Topic = {
       question: 'Where did Professor Keith Moore’s statements in support of Quranic embryology appear?',
       options: [
         'In every later standard edition of his embryology textbook',
-        'In a long book of his own on the Quran and embryology',
+        'In a commentary he wrote on the whole of the Quran',
         'In a paper in a leading secular journal of embryology',
         'In a special textbook edition “with Islamic Additions” from Jeddah',
       ],
       answer: 3,
-      explanation: 'He also wrote a short paper in 1986, and his later standard editions give the Quran only a short paragraph. The claim that no one could have known these stages overlooks Galen, who described them in the second century.',
+      explanation: 'He also wrote a short paper in 1986 and was one of several authors of a book on the subject. His later standard editions give the Quran only a short paragraph. The claim that no one could have known these stages overlooks Galen, who described them in the second century.',
     },
     {
       id: 'sm-q12',
@@ -340,15 +340,15 @@ export const scientificMiracles: Topic = {
     },
     {
       id: 'sm-q16',
-      question: 'Isaiah 40:22 says God “stretches out the heavens like a curtain.” How is that useful when a Muslim cites Quran 51:47 as the expanding universe?',
+      question: 'Isaiah 40:22 says God “stretches out the heavens like a curtain.” How does that help with Quran 51:47?',
       options: [
-        'It proves the Bible described the expanding universe long before the Quran did',
+        'It proves that the Bible described the expanding universe first',
         'It shows that Muhammad must have copied this verse directly from Isaiah',
         'It shows the same picture centuries earlier, where it means pitching a tent',
         'It shows the Bible holds a scientific miracle that the Quran lacks',
       ],
       answer: 2,
-      explanation: 'Christians do not claim a scientific miracle for Isaiah. The same plain reading fits Quran 51:47-48.',
+      explanation: 'Some Muslims find the expanding universe in Quran 51:47. Christians claim no scientific miracle for Isaiah, and the same plain reading fits Quran 51:47-48.',
     },
     {
       id: 'sm-q17',

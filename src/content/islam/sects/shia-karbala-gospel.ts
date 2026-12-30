@@ -12,7 +12,7 @@ export const shiaKarbalaGospel: Topic = {
       body: [
         'In 680 the caliph Mu‘awiya died and his son Yazid took his place. Husayn, the son of Ali and Fatima and the grandson of Muhammad, refused to give Yazid his allegiance. The people of Kufa in Iraq wrote inviting him to be their leader. He set out from Mecca with his family and a small band of followers. On the way he learned that Yazid’s governor had killed his envoy in Kufa and that the city would not rise.',
         'He went on. At Karbala, near the Euphrates, his party was surrounded by a far larger army. On the tenth day of the month of Muharram, October 10, 680, Husayn and his fighting men were killed. The Twelver scholar Tabataba’i puts them at fewer than ninety. Among the dead were boys of his family and, Shia tradition says, his infant son. The bodies were beheaded. The women and children, with Husayn’s sister Zaynab and his sick son Ali, who became the fourth Imam, were led as prisoners to Kufa and then to Yazid in Damascus.',
-        'Sunnis also regard this as a crime. Sahih al-Bukhari records that Husayn’s head was brought to the governor and set in a basin, and that the governor poked at it (Sahih al-Bukhari 3748). It also has Abdullah bin Umar answer a man who asked about the rules of pilgrimage, apparently about killing a fly. The people of Iraq ask about flies, he said, yet they killed the son of the Prophet’s daughter (Sahih al-Bukhari 3753). Hardly any Muslim you meet will defend what was done.',
+        'Sunnis also regard this as a crime. Sahih al-Bukhari records that Husayn’s head was brought to the governor and set in a basin, and that the governor poked at it (Sahih al-Bukhari 3748). It also has Abdullah ibn Umar answer a man who asked about the rules of pilgrimage, apparently about killing a fly. The people of Iraq ask about flies, he said, yet they killed the son of the Prophet’s daughter (Sahih al-Bukhari 3753). Hardly any Muslim you meet will defend what was done.',
       ],
       references: ['Sahih al-Bukhari 3748', 'Sahih al-Bukhari 3753'],
     },
@@ -54,7 +54,7 @@ export const shiaKarbalaGospel: Topic = {
         'Jesus gave his life by his own authority and took it back. “I lay down My life in order to take it up again. No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again” (John 10:17-18). He could have called on legions of angels and did not (Matthew 26:53-54). Three days later the tomb was empty. Husayn’s shrine at Karbala is visited because he is buried there. At Jesus’ tomb the angels asked, “Why do you look for the living among the dead?” (Luke 24:5).',
         'A martyr leaves an example. Jesus offered a sacrifice. “Christ also suffered for sins once for all, the righteous for the unrighteous, to bring you to God” (1 Peter 3:18). He appeared “to do away with sin by the sacrifice of Himself” (Hebrews 9:26). An example can stir me. It cannot remove my guilt. And because the sacrifice was made once, it needs no yearly renewal and leaves nothing for my tears to add (Hebrews 9:26-28).',
         'There is one mediator. Shia devotion hopes in many intercessors. Scripture says, “there is one God, and there is one mediator between God and men, the man Christ Jesus, who gave Himself as a ransom for all” (1 Timothy 2:5-6). He pleads on the ground of his own death, and “He always lives to intercede” (Hebrews 7:25). The believer may come to God directly and with confidence (Hebrews 4:14-16).',
-        'And he prayed for his killers. As they crucified him Jesus said, “Father, forgive them, for they do not know what they are doing” (Luke 23:34). Ashura remembers a wrong and calls down God’s curse on those who did it. The cross is the place where enemies are forgiven, which is why it can be good news for every kind of sinner.',
+        'And he prayed for his killers. As they crucified him Jesus said, “Father, forgive them, for they do not know what they are doing” (Luke 23:34). Husayn too could forgive. Al-Hurr, the officer who had blocked his road, came to him on the last morning and repented, and Husayn told him that God would forgive him. But Ashura still calls down God’s curse on the men who killed Husayn. Jesus prayed for the men who were killing him, before any of them had repented, and he died for them. That is why the cross can be good news for every kind of sinner.',
       ],
       references: ['John 10:17-18', 'Matthew 26:53-54', 'Luke 24:5-6', '1 Peter 3:18', 'Hebrews 9:26-28', '1 Timothy 2:5-6', 'Hebrews 7:25', 'Hebrews 4:14-16', 'Luke 23:34'],
     },
@@ -198,7 +198,7 @@ export const shiaKarbalaGospel: Topic = {
       id: 'shk-4',
       objection: 'We believe in the return of Jesus as you do. When the Mahdi appears, Jesus son of Mary will descend and pray behind him, and together they will fill the earth with justice. So Jesus himself will show that the truth is with the family of Muhammad.',
       response:
-        'I am glad that we both look for Jesus to return, and for justice. But ask where each of us learns what he will do when he comes. That he will pray behind the Mahdi is not in the Quran. It comes from hadith. A Sunni report has him decline to lead the Muslims in prayer and leave it to their commander (Sahih Muslim 156), and reports such as those al-Saduq collected in the tenth century name the Mahdi. The earliest witnesses to Jesus’ own words say something else. He comes as king and judge: “When the Son of Man comes in His glory, and all the angels with Him, He will sit on His glorious throne. All the nations will be gathered before Him” (Matthew 25:31-32).',
+        'I am glad that we both look for Jesus to return, and for justice. But ask where each of us learns what he will do when he comes. That he will pray behind the Mahdi is not in the Quran. It comes from hadith. A Sunni report has him decline to lead the Muslims in prayer and leave it to their commander (Sahih Muslim 156). Another in the same book says that he will come down and lead them (Sahih Muslim 2897). Reports such as those al-Saduq collected in the tenth century name the Mahdi. The earliest witnesses to Jesus’ own words say something else. He comes as king and judge: “When the Son of Man comes in His glory, and all the angels with Him, He will sit on His glorious throne. All the nations will be gathered before Him” (Matthew 25:31-32).',
       keyPoints: ['A shared hope: Jesus will return and justice will come.', 'His praying behind the Mahdi comes from hadith reports. The Quran does not say it.', 'In the Gospels he returns as king and judge of all nations.'],
       references: ['Matthew 25:31-32', 'Matthew 28:18', 'John 5:22-23', 'Hebrews 9:28', 'Revelation 21:4', 'Acts 17:31', 'Sahih Muslim 156'],
       followUps: [
@@ -250,7 +250,7 @@ export const shiaKarbalaGospel: Topic = {
         },
         {
           reply: 'Legends grow around every beloved martyr. In time the Christians did to Jesus what the extremists among us did to Ali.',
-          answer: 'That is a thoughtful comparison. Your Imams, as your own books report, disowned the extremists who made them more than servants of God, so the test is whether Jesus disowned it. When Thomas said to him, “My Lord and my God!” (John 20:28), Jesus accepted it and blessed those who would believe the same. And this was not centuries later. Paul’s letters, written within twenty to thirty years of the cross, already call Jesus Lord and say that every knee will bow to him (Philippians 2:10-11). There was no time for a legend to grow.',
+          answer: 'That is a thoughtful comparison. Your Imams, as your own books report, disowned the extremists who made them more than servants of God, so the test is whether Jesus disowned it. When Thomas said to him, “My Lord and my God!” (John 20:28), Jesus accepted it and blessed those who would believe the same. And this was not something added centuries later. Paul’s letters, written within twenty to thirty years of the cross, already call Jesus Lord and say that every knee will bow to him (Philippians 2:10-11). Your own books say that some men called Ali Lord to his face, and that he told them to repent. Jesus did not tell Thomas to repent.',
           followUps: [
             {
               reply: 'Paul is the one who invented all this. Jesus himself only called people to worship God.',
@@ -344,7 +344,7 @@ export const shiaKarbalaGospel: Topic = {
         'As a crime, as reports in Sahih al-Bukhari show',
       ],
       answer: 3,
-      explanation: 'Sahih al-Bukhari 3753 has Abdullah bin Umar condemn the people of Iraq for it.',
+      explanation: 'Sahih al-Bukhari 3753 has Abdullah ibn Umar condemn the people of Iraq for it.',
     },
     {
       id: 'shk-q5',
@@ -722,7 +722,7 @@ export const shiaKarbalaGospel: Topic = {
       id: 'shk-q36',
       question: 'What contrast does the lesson draw between Ashura and the cross?',
       options: [
-        'Ashura calls down God’s curse on the wrongdoers; at the cross enemies are forgiven',
+        'Ashura curses Husayn’s killers; Jesus prayed for his own killers and died for them',
         'Both forgive the killers, which is why both are good news for sinners',
         'Ashura forgives Husayn’s killers; the cross calls down judgment on Jesus’ killers',
         'Both call down God’s curse on those who did the wrong, as justice for the innocent requires',
@@ -1040,7 +1040,7 @@ export const shiaKarbalaGospel: Topic = {
         'About a century later',
       ],
       answer: 1,
-      explanation: 'Paul’s letters were written within twenty to thirty years of the cross, leaving no time for a legend to grow.',
+      explanation: 'Paul’s letters were written within twenty to thirty years of the cross. So the worship of Jesus was not something added centuries later.',
     },
     {
       id: 'shk-q63',

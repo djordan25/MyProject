@@ -45,7 +45,7 @@ export const trinity: Topic = {
       heading: 'Why it matters',
       keyLine: 'In the Trinity, love has existed eternally between Father, Son and Spirit, so God did not need to create in order to love.',
       body: [
-        '“God is love” (1 John 4:8). Love needs someone to love. Before creation, whom did a solitary God love? In the Trinity, love has existed eternally between Father, Son and Spirit (John 17:24). God didn’t need to create in order to be loving.',
+        '“God is love” (1 John 4:8). Love needs someone to love. Before creation, whom did a solitary God love? In the Trinity, love has existed eternally between Father, Son and Spirit (John 17:24). God didn’t need to create in order to be loving. Muslims answer that Allah was always loving, just as he was always the Creator, even before he created anything. But being able to love is not the same as loving someone.',
         'The Trinity also makes the gospel possible: the Father sends the Son, the Son dies for us, and the Spirit applies salvation to us (Galatians 4:4-6).',
       ],
       references: ['1 John 4:8', 'John 17:24', 'Galatians 4:4-6'],
@@ -61,7 +61,7 @@ export const trinity: Topic = {
           followUps: [
             {
               reply: 'The Quran still states God’s oneness in a single plain sentence (Quran 112:1). Show me one verse where Jesus or anyone else says that God is three persons in one being.',
-              answer: 'There is no single sentence, and I won’t pretend there is. The Bible teaches it the way it teaches most things, across many passages. There is one God (Deuteronomy 6:4). The Word “was with God” and “was God” (John 1:1). Lying to the Holy Spirit is lying to God (Acts 5:3-4). All three share one name (Matthew 28:19). Put those together and you have the doctrine. Islam works the same way: no verse of the Quran lists the five daily prayers, yet Muslims rightly hold them from their sources taken together.',
+              answer: 'There is no single sentence, and I won’t pretend there is. The Bible teaches it the way it teaches most things, across many passages. There is one God (Deuteronomy 6:4). The Word “was with God” and “was God” (John 1:1). Lying to the Holy Spirit is lying to God (Acts 5:3-4). All three share one name (Matthew 28:19). Put those together and you have the doctrine. Islam works the same way: no verse of the Quran says “pray five times a day,” yet Muslims rightly hold it from their sources taken together.',
               followUps: [
                 {
                   reply: 'Matthew 28:19 is a later addition. The church historian Eusebius quoted it without the three names, and in Acts the apostles baptize only in the name of Jesus (Acts 2:38).',
@@ -126,7 +126,7 @@ export const trinity: Topic = {
       ],
       objection: '1 + 1 + 1 = 3. You believe in three gods.',
       response:
-        'If we said three gods are one god, or three persons are one person, that would be a contradiction. We say one Being, three Persons: one “what,” three “whos.” You only reach three gods by adding beings, and there is only one divine being. I won’t offer an analogy, because everything in creation falls short of the Creator. I’d rather show you where Scripture teaches it, starting in the Old Testament with the Angel of the LORD, who is sent by God and yet is God (Exodus 3:2-6).',
+        'If we said three gods are one god, or three persons are one person, that would be a contradiction. We say one Being, three Persons: one “what,” three “whos.” You only reach three gods by adding beings, and there is only one divine being. I won’t offer an analogy for how God is one and three, because everything in creation falls short of the Creator. I’d rather show you where Scripture teaches it, starting in the Old Testament with the Angel of the LORD, who is sent by God and yet is God (Exodus 3:2-6).',
       keyPoints: ['One what, three whos.', 'Counting persons is not counting gods.', 'Skip analogies; go to the text.'],
       references: ['Deuteronomy 6:4', 'Exodus 3:2-6', 'Matthew 3:16-17'],
     },
@@ -203,7 +203,7 @@ export const trinity: Topic = {
         },
         {
           reply: 'You misread Quran 4:171. Jesus is called Allah’s word because he was created by the command “Be,” as Adam was (Quran 3:59). A spirit from him means a created soul, as with Adam (Quran 15:29).',
-          answer: 'That is the standard Muslim explanation, and I am not claiming that the Quran teaches the Trinity. It plainly denies it. My point is that the Quran keeps titles for Jesus that it gives to no one else, and explains them thinly. Adam was also made by the command “Be,” yet the Quran never calls Adam Allah’s word. Those titles were not new in Arabia. Christians had used them for centuries, and the Gospel says what they mean: “the Word was God … The Word became flesh” (John 1:1, 14).',
+          answer: 'That is the standard Muslim explanation, and I am not claiming that the Quran teaches the Trinity. It plainly denies it. My point is that the Quran keeps one title for Jesus, God’s word, that it gives to no one else, and explains it thinly. Adam was also made by the command “Be,” yet the Quran never calls Adam Allah’s word. That title was not new in Arabia. Christians had used it for centuries, and the Gospel says what it means: “the Word was God … The Word became flesh” (John 1:1, 14).',
           followUps: [
             {
               reply: 'Allah’s word is simply his command. There is nothing more to explain.',
@@ -224,9 +224,9 @@ export const trinity: Topic = {
       ],
       objection: 'Pure monotheism (tawhid) is simpler and more natural than the Trinity.',
       response:
-        'Simpler doesn’t mean truer — the question is what God has revealed. And notice the Quran itself speaks of God’s Word and Spirit in exalted ways: Jesus is “His word” and “a spirit from Him” (Quran 4:171), and God supported Jesus with “the Holy Spirit” (Quran 2:87), whom Muslims usually take to be the angel Gabriel. The Bible reveals who that Word and Spirit truly are: God himself.',
-      keyPoints: ['Simplicity isn’t the test; revelation is.', 'Quran 4:171 — Word and Spirit.', 'The Bible identifies them as God.'],
-      references: ['Quran 4:171', 'Quran 2:87', 'John 1:1', 'John 14:26'],
+        'Simpler doesn’t mean truer — the question is what God has revealed. And notice that the Quran itself calls Jesus God’s “word” (Quran 4:171), a title it gives to no one else. The Bible says who that Word is: “the Word was God … The Word became flesh” (John 1:1, 14).',
+      keyPoints: ['Simplicity isn’t the test; revelation is.', 'Quran 4:171 — God’s Word.', 'The Bible says the Word was God.'],
+      references: ['Quran 4:171', 'John 1:1', 'John 1:14'],
     },
     {
       id: 'tr-6',
@@ -664,15 +664,15 @@ export const trinity: Topic = {
     },
     {
       id: 'tr-q36',
-      question: 'Which Islamic practice does the lesson mention as held from the sources taken together, though no single verse lists it?',
+      question: 'Which Islamic practice does the lesson mention as held from the sources taken together, though no verse says it in so many words?',
       options: [
         'Refusing to say “Three” of God',
-        'The five daily prayers',
+        'Praying five times a day',
         'Calling God by the name Allah',
         'Confessing that God is one',
       ],
       answer: 1,
-      explanation: 'No verse of the Quran lists the five daily prayers, yet Muslims rightly hold them from their sources taken together.',
+      explanation: 'No verse of the Quran says “pray five times a day,” yet Muslims rightly hold it from their sources taken together.',
     },
     {
       id: 'tr-q37',
@@ -936,7 +936,7 @@ export const trinity: Topic = {
         '“The God who sees me”',
       ],
       answer: 1,
-      explanation: 'Jesus is “His word” and “a spirit from Him” (Quran 4:171). The Bible reveals who that Word and Spirit truly are.',
+      explanation: 'Both are in Quran 4:171. Rest the point on “His word,” a title the Quran gives to no one else.',
     },
     {
       id: 'tr-q59',

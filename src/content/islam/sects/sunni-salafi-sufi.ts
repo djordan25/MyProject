@@ -143,7 +143,7 @@ export const sunniSalafiSufi: Topic = {
         },
         {
           reply: 'All paths lead to the One. The lamps are many but the light is the same. You have your way and I have mine.',
-          answer: 'Neither of our faiths says that. The Quran says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85). Pickthall has “the Surrender (to Allah)” in place of “Islam,” but either way the verse does not say that every path will do. And Jesus says, “No one comes to the Father except through Me” (John 14:6). The paths also disagree about a matter of fact: did Jesus die on the cross and rise? Both answers cannot be true, and love wants to know the truth about the one it loves.',
+          answer: 'Neither of our faiths says that. The Quran says, “Whoever seeks other than Islam as a religion, it will not be accepted from him” (Quran 3:85, ClearQuran). Pickthall has “the Surrender (to Allah)” in place of “Islam,” but either way the verse does not say that every path will do. And Jesus says, “No one comes to the Father except through Me” (John 14:6). The paths also disagree about a matter of fact: did Jesus die on the cross and rise? Both answers cannot be true, and love wants to know the truth about the one it loves.',
           followUps: [
             {
               reply: 'The outward forms differ, but the inward reality is one. The cross is a picture of dying to self, and we teach that too.',

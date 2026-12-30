@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { EdRadio, EdRadioGroup, EdSwitch } from 'editorial-ui';
 import Back from '../components/Back';
 import ListenButton from '../components/ListenButton';
+import NotSaved from '../components/NotSaved';
 import { autoplay } from '../lib/cardSpeech';
 import ReminderCard from '../components/ReminderCard';
 import { CARDS_RECORDED, getReader, READERS, setReader, type Reader } from '../lib/clips';
@@ -10,6 +11,7 @@ import { clearAttempts } from '../lib/exam';
 import { clearFeed } from '../lib/feedState';
 import { buzz, setVibrates, vibrates } from '../lib/haptics';
 import { bridge, isNative } from '../lib/native';
+import { forgetful } from '../lib/browser';
 import { AUDIENCES, setAudience, useAudience, type Audience } from '../lib/profile';
 import { progress } from '../lib/progress';
 import { canSpeak, quiet } from '../lib/speech';
@@ -152,6 +154,12 @@ function Backup() {
           ? 'It is saved on this phone, and in the phone’s own backup if you have that turned on. Save a backup file to keep it safe or move it to another device.'
           : 'It is saved on this device only. Download a backup to keep it safe or move it to another device.'}
       </p>
+      {forgetful && (
+        <p className="muted">
+          Safari may clear what a website has saved after 7 days without a visit. Downloading a backup now and then guards against that. So does adding this site to your home screen: open it from there, then restore the backup in it once.
+        </p>
+      )}
+      <NotSaved className="muted" />
       <div className="list">
         <button type="button" className="list-row plain" onClick={save}><span className="list-row-title">{isNative ? 'Save backup' : 'Download backup'}</span></button>
         <button type="button" className="list-row plain" onClick={() => picker.current?.click()}><span className="list-row-title">Restore from backup</span></button>

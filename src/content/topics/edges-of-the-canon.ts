@@ -40,7 +40,7 @@ export const edgesOfTheCanon: Topic = {
       body: [
         'The fuzziness ran the other way too. Eusebius’s disputed list contains five books now in our New Testament: James, Jude, 2 Peter, and 2 and 3 John. Hebrews and Revelation were also questioned, each in a different half of the church. Jerome, writing in AD 414, said that the Latin churches did not receive Hebrews and the Greek churches did not receive Revelation. He accepted both, because ancient writers quoted them as Scripture.',
         'The doubts had reasons. Hebrews does not name its author, and Eusebius reports that the church at Rome disputed it because it was not written by Paul. Origen said, “who wrote the Epistle, in truth, God knows.” In the East, Dionysius of Alexandria argued from the style of Revelation that the apostle John did not write it. Jerome reports that many rejected Jude because it quotes the Book of Enoch, and that 2 and 3 John were said to be by another John, called the elder.',
-        'They were received because, over time, the churches judged that they did come from the apostles’ circle and taught the apostles’ faith. The writer of Hebrews had the message from “those who heard Him” (Hebrews 2:3) and was a companion of Timothy. Jerome says of Jude that “by age and use it has gained authority.” The slow acceptance shows that the churches did not take a book just because it carried a great name.',
+        'They were received because, over time, the churches judged that they did come from the apostles’ circle and taught the apostles’ faith. Hebrews was mostly received as a letter of Paul, which few scholars now think it is. But its writer had the message from “those who heard Him” (Hebrews 2:3) and knew Timothy. Jerome says of Jude that “by age and use it has gained authority.” The slow acceptance shows that the churches did not take a book just because it carried a great name.',
         'The lists took time to agree. The list of Athanasius in 367 is the first we have that matches our twenty-seven exactly. Synods at Hippo in 393 and Carthage in 397 gave the same books for North Africa. Even then not everyone followed. Gregory of Nazianzus left out Revelation, and the Syriac Bible, the Peshitta, had twenty-two books, without 2 Peter, 2 and 3 John, Jude and Revelation. The Ethiopian church counts more books still. No Christian teaching rests on the disputed books alone.',
       ],
       argument: [
@@ -100,11 +100,11 @@ export const edgesOfTheCanon: Topic = {
       id: 'eoc-1',
       objection: 'The canon was arbitrary. Books like the Shepherd of Hermas were in the Bible, and then bishops voted them out and voted others in.',
       response:
-        'There is some truth in that, and I would sooner say so. The edge of the New Testament was unsettled for a long time. The Shepherd was read as Scripture by some, and Hebrews and Revelation were doubted by others. But arbitrary is the wrong word. The reasons are on record. The oldest comment on the Shepherd says it should be read, but not in church with the prophets and apostles, because it was written recently, after their time. That is a judgment about date and origin, made in the open. And the center was never in question: the four Gospels, Acts and Paul’s letters were received everywhere well before any synod listed them.',
+        'There is some truth in that, and I would sooner say so. The edge of the New Testament was unsettled for a long time. The Shepherd was read as Scripture by some, and Hebrews and Revelation were doubted by others. But arbitrary is the wrong word. The reasons are on record. The oldest comment on the Shepherd says it should be read, but not in church with the prophets and apostles, because it was written recently, after their time. That is a judgment about date and origin, made in the open. And the center was firm early. Some small groups rejected John, or Paul, or all the Gospels but Luke. But the churches at large had received the four Gospels, Acts and Paul’s letters well before any synod listed them.',
       keyPoints: [
         'Grant that the edge was unsettled for centuries.',
         'The reasons given were date and origin, and they are on record.',
-        'The four Gospels, Acts and Paul’s letters were never among the disputed books.',
+        'The churches at large received the four Gospels, Acts and Paul’s letters early.',
       ],
       followUps: [
         {
@@ -113,7 +113,7 @@ export const edgesOfTheCanon: Topic = {
           followUps: [
             {
               reply: 'Then you admit that Christians disagreed for three hundred years about what God had said. If the result could have gone another way, how is it God’s word?',
-              answer: 'They disagreed about a few books, and for a long time. I do admit that. But look at what was in doubt. Had the Shepherd come in, or 2 Peter stayed out, no Christian teaching would be different, because none rests on those books alone. The message about Jesus is in the books nobody disputed. As for whether it could have gone another way, the tests were not random. They asked who wrote a book and when. Those are questions with answers, and you and I can still check their work. I also believe God guided his people in this, but you can weigh the history without sharing that belief.',
+              answer: 'They disagreed about a few books, and for a long time. I do admit that. But look at what was in doubt. Had 2 Peter stayed out, no Christian teaching would be lost, because none rests on it alone. Had the Shepherd come in, it would have mattered more. It allows a Christian only one repentance after baptism, and it speaks of the Son of God in ways that are hard to follow. So the churches had good reason to be careful. The message about Jesus is in the books the churches held in common. As for whether it could have gone another way, the tests were not random. They asked who wrote a book and when. Those are questions with answers, and you and I can still check their work. I also believe God guided his people in this, but you can weigh the history without sharing that belief.',
             },
           ],
         },
@@ -136,7 +136,7 @@ export const edgesOfTheCanon: Topic = {
       followUps: [
         {
           reply: 'Hebrews is anonymous, and most critical scholars say Peter did not write 2 Peter. If books that are not from apostles stay out, those two should go.',
-          answer: 'That is the hardest form of the question, and the early church felt it too. Hebrews names no author. Origen said that only God knows who wrote it. It was received because its writer stood close to the apostles: he had the message from “those who heard Him” (Hebrews 2:3) and knew Timothy. On 2 Peter you are right that most critical scholars doubt it, and Eusebius lists it as disputed. Conservative scholars have argued that Peter did write it, and I find the church’s final judgment reasonable. But I would never rest a doctrine on 2 Peter alone, and I don’t need to.',
+          answer: 'That is the hardest form of the question, and the early church felt it too. Hebrews names no author. Origen said that only God knows who wrote it. Most of the churches that received it took it as Paul’s, or as Paul’s thought in another’s words. Few scholars today think he wrote it. Jerome said that it did not much matter who the author was, since it was the work of a man of the church and was read in the churches every day. What you and I can check is this. The writer had the message from “those who heard Him” (Hebrews 2:3), he knew Timothy (Hebrews 13:23), and 1 Clement was already using the letter in the first century. On 2 Peter you are right that most critical scholars doubt it, and Eusebius lists it as disputed. Conservative scholars have argued that Peter did write it, and I find the church’s final judgment reasonable. But I would never rest a doctrine on 2 Peter alone, and I don’t need to.',
           followUps: [
             {
               reply: 'So in the end you are trusting the judgment of the church, the same church you say did not create the canon.',
@@ -225,7 +225,7 @@ export const edgesOfTheCanon: Topic = {
       id: 'eoc-6',
       objection: 'You throw out the Gospel of Barnabas for being late and written under a false name. Plenty of scholars say the same about books in your own New Testament. That is a double standard.',
       response:
-        'It would be, if I used a different test, so let me use the same one. Ask of any book when it was written and what evidence stands behind it. You are right that many scholars question who wrote 2 Peter and some of the letters under Paul’s name, and I should not pretend otherwise. But even those scholars place them in the first century or the first half of the second, and writers of the second century quote the New Testament books. The Gospel of Barnabas is first heard of some fifteen hundred years after Jesus. The test is the same for both. The results are very far apart.',
+        'It would be, if I used a different test, so let me use the same one. Ask of any book when it was written and what evidence stands behind it. You are right that many scholars question who wrote 2 Peter and some of the letters under Paul’s name, and I should not pretend otherwise. But even those scholars place them in the first century or the first half of the second, and writers of the second century quote most of the New Testament books, though none quotes 2 Peter by name. The Gospel of Barnabas is first heard of some fifteen hundred years after Jesus. The test is the same for both. The results are very far apart.',
       keyPoints: [
         'Apply one test to every book: date and evidence.',
         'Admit that scholars dispute the authorship of some New Testament letters.',
@@ -886,7 +886,7 @@ export const edgesOfTheCanon: Topic = {
         'That no book was ever questioned',
       ],
       answer: 1,
-      explanation: 'Grant that the edge was unsettled for centuries. But the reasons given were date and origin, and the four Gospels, Acts and Paul’s letters were never disputed.',
+      explanation: 'Grant that the edge was unsettled for centuries. But the reasons given were date and origin, and the churches at large had received the four Gospels, Acts and Paul’s letters long before.',
     },
     {
       id: 'eoc-q55',
@@ -902,15 +902,15 @@ export const edgesOfTheCanon: Topic = {
     },
     {
       id: 'eoc-q56',
-      question: 'If the Shepherd had come in, or 2 Peter stayed out, what does the lesson say would change?',
+      question: 'If 2 Peter had stayed out of the New Testament, what does the lesson say would be lost?',
       options: [
         'The teaching about Jesus’ resurrection',
         'The number of Gospels, which would be five',
         'The church’s teaching about the Law of Moses and the Prophets',
-        'No Christian teaching, since none rests on those alone',
+        'No Christian teaching, since none rests on it alone',
       ],
       answer: 3,
-      explanation: 'No Christian teaching would be different, because none rests on those books alone. The message about Jesus is in the books nobody disputed.',
+      explanation: 'No Christian teaching rests on 2 Peter alone. The message about Jesus is in the books the churches held in common.',
     },
     {
       id: 'eoc-q57',

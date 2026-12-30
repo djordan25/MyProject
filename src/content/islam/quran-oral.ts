@@ -103,7 +103,7 @@ export const quranOral: Topic = {
               followUps: [
                 {
                   reply: 'Zaid was the Prophet’s scribe and was present at the final review with Gabriel. That is why he was chosen, and why his collection matches it.',
-                  answer: 'Bukhari says Zaid used to write down the revelation (Sahih al-Bukhari 4986). It does not say he was at the final review. That comes from later writers such as al-Baghawi, in the twelfth century, who introduces it with the words “it is said” and cites one early reciter, al-Sulami. Musnad Ahmad 3422, with a chain graded sound, has Ibn Abbas say that the last recitation was Abdullah’s, meaning Ibn Mas’ud, and that this is how he knew which parts had been abrogated or altered. Yet Ibn Mas’ud recited one verse in words that are not in the text Zaid produced (Sahih al-Bukhari 4944), and he objected to Zaid being given the work (Jami at-Tirmidhi 3104). If both men stand for the final review, the final review did not leave one agreed text.',
+                  answer: 'Bukhari says Zaid used to write down the revelation (Sahih al-Bukhari 4986). It does not say he was at the final review. That comes from later writers such as al-Baghawi, in the twelfth century, who introduces it with the words “it is said” and cites one early reciter, al-Sulami. Ibn Hajar does collect early reports that the reading in Uthman’s text is the one from the last review. But he sets another report beside them that says the opposite, and has to look for a way to make them agree. That other report, Musnad Ahmad 3422, with a chain graded sound, has Ibn Abbas say that the last recitation was Abdullah’s, meaning Ibn Mas’ud, and that this is how he knew which parts had been abrogated or altered. Yet Ibn Mas’ud recited one verse in words that are not in the text Zaid produced (Sahih al-Bukhari 4944), and he objected to Zaid being given the work (Jami at-Tirmidhi 3104). If both men stand for the final review, the final review did not leave one agreed text.',
                 },
               ],
             },
@@ -436,7 +436,7 @@ export const quranOral: Topic = {
         'That the fear does not prove a loss, though it shows memory was not enough',
         'That nothing was lost, since every companion knew the whole Quran',
         'That the fear proves much of the Quran was in fact lost',
-        'Grant that Umar was wrong to worry, since the Quran was complete in writing',
+        'That Umar was wrong to worry, since the Quran was complete in writing',
       ],
       answer: 0,
       explanation: 'The lesson agrees the fear does not prove a loss, but it shows the leading companions believed memory was not enough.',
@@ -458,9 +458,9 @@ export const quranOral: Topic = {
       question: 'A friend says Zaid meant only that he found those verses in writing with one man. What does the lesson reply?',
       options: [
         'That this explanation has no support in any report about the collection',
-        'Grant it; then the written record hung on one man’s copy',
+        'That it may be so, but then the written record hung on one man’s copy',
         'That Zaid could not read, so he relied on memory',
-        'Grant it; so the verses were always safe in many copies',
+        'That it may be so, and the verses were always safe in many copies',
       ],
       answer: 1,
       explanation: 'For Quran 33:23 the report supports that reading. But then the written record of those verses hung on one man’s copy, which is not a guarantee.',

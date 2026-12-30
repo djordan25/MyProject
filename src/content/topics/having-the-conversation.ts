@@ -80,7 +80,7 @@ export const havingTheConversation: Topic = {
           followUps: [
             {
               reply: 'That’s kind. But underneath you think I’m going to hell, don’t you?',
-              answer: 'I think every one of us needs forgiving, and I include myself first. I am not looking down on you from anywhere. Jesus said, “It is not the healthy who need a doctor, but the sick” (Luke 5:31-32), and I am one of the sick. I would sooner tell you honestly what I believe than pretend I believe nothing.',
+              answer: 'I think every one of us needs forgiving, and I include myself first. I am not looking down on you from anywhere. Jesus said, “It is not the healthy who need a doctor, but the sick” (Luke 5:31-32), and I am one of the sick. I do believe what Jesus said about judgment, and that he is the way out of it for both of us. But I am not your judge, and I would sooner tell you that honestly than pretend I believe nothing.',
               followUps: [
                 {
                   reply: 'So I’m a project. You’re being nice to me so that you can convert me.',
@@ -226,7 +226,7 @@ export const havingTheConversation: Topic = {
     },
     {
       id: 'hc-q5',
-      question: 'Where should every such conversation be heading?',
+      question: 'Where should every conversation about the faith be heading?',
       options: [
         'To whatever they most enjoy discussing',
         'To winning the argument fairly',
@@ -600,7 +600,7 @@ export const havingTheConversation: Topic = {
     },
     {
       id: 'hc-q37',
-      question: 'The friend asks, “Underneath you think I’m going to hell, don’t you?” What does the lesson’s reply say first?',
+      question: 'A friend asks, “Underneath you think I’m going to hell, don’t you?” What does the lesson’s reply say first?',
       options: [
         'That nobody at all goes to hell in the end',
         'That it is not for us to talk about such things',

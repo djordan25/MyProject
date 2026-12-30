@@ -32,7 +32,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'The Quran tells Christians to judge by the Gospel. The Gospel says that Jesus died, and the Quran says he didn’t. How do you put those together?',
   },
   'ib-1.0': {
-    short: 'But the Quran tells Christians to judge by the Gospel, and says nobody can change Allah’s words.',
+    short: 'But the Quran tells Christians to judge by the Gospel that they had.',
     ask: 'If a teacher says one thing and the Quran says the opposite, which do you follow?',
   },
   'ib-2': {
@@ -98,8 +98,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'If it only means a relative, why does she also have the same father as Miriam, the sister of Moses?',
   },
   'qm-2.0': {
-    short: 'That could explain the brother. It doesn’t explain the father. Name, brother and father together look like two women mixed up.',
-    ask: 'That might explain one match. What explains all three: her name, her brother and her father?',
+    short: 'It could explain each name. But her name, her brother and her father together all fit Moses’ sister.',
+    ask: 'What do you think explains all three: her name, her brother and her father?',
   },
   'qm-3': {
     short: 'We agree that God has no wife. “Son” doesn’t mean biology. It means he shares the Father’s nature and always has.',
@@ -168,8 +168,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'Then why does the Quran tell Muhammad to ask forgiveness for his sin? Does it ever say that of Jesus?',
   },
   'mt-4': {
-    short: 'The hadith doesn’t draw that line. It says he imagined doing things he hadn’t done. So how would we know where it stopped?',
-    ask: 'Where does the hadith say that it stopped at worldly matters? If he imagined things he hadn’t done, how could we be sure?',
+    short: 'One version speaks only of his wives, I grant that. But no version says the revelation was safe from it.',
+    ask: 'If he imagined things he hadn’t done, how could we be sure where it stopped?',
   },
   'mt-4.0': {
     short: 'Bukhari says it made him imagine things he hadn’t done. So whatever protection he had, it didn’t cover that.',
@@ -185,8 +185,8 @@ export const islam: Record<string, OtherWays> = {
   },
   // Muhammad as a Military Leader
   'mw-1': {
-    short: 'Some early ones were. But Quran 9:29 says to fight People of the Book for what they believe, until they pay the tribute.',
-    ask: 'Does Quran 9:29 say to fight People of the Book because they attacked, or because they don’t believe?',
+    short: 'Some early ones were. But Quran 9:29 says to fight People of the Book until they pay the tribute, and it doesn’t mention an attack.',
+    ask: 'What does Quran 9:29 say about the people to be fought? Does it say they attacked?',
   },
   'mw-1.0': {
     short: 'The verse gives its own reason, and it isn’t an attack. It’s that they don’t follow “the Religion of Truth.”',
@@ -247,7 +247,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'If that verse was still being recited when Muhammad died, who had the right to take it out afterward?',
   },
   'qp-2.0': {
-    short: 'Aisha says people were still reciting it when he died. So it wasn’t canceled in his lifetime.',
+    short: 'Aisha says people were still reciting it as Quran when he died. She doesn’t say it had been canceled. Scholars explained it that way later.',
     ask: 'Then why does Aisha say it was still being recited when he died?',
   },
   'qp-3': {
@@ -354,8 +354,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'If Allah’s words can’t be changed, as Quran 6:115 says, how can one verse replace another?',
   },
   'qcn-2.0': {
-    short: 'That was one change, and the Old Testament promised it centuries before. It’s not verses replacing verses in one book.',
-    ask: 'Is one change that was promised centuries ahead the same as verses replacing verses within one book?',
+    short: 'The great change was the new covenant, and the Old Testament promised it centuries before. It’s not verses replacing verses in one book.',
+    ask: 'Is a change that was promised centuries ahead the same as verses replacing verses within one book?',
   },
   'qcn-3': {
     short: 'Show me one and we’ll look at it. But the Bible doesn’t rest its truth on that test. The Quran does.',
@@ -391,7 +391,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'If a few men in Medina said something, would you write “the Jews say”?',
   },
   'qh-4': {
-    short: 'Genesis names Isaac. The Quran’s own account never gives a name. The only texts that name the son say Isaac.',
+    short: 'Genesis names Isaac. The Quran’s own account never gives a name. So of the two books, only the Bible names the son.',
     ask: 'Which name does the Quran give for the son in that story? Have you looked for it?',
   },
   'qh-4.0': {
@@ -584,8 +584,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'Who saw it happen? If nobody did, can it be a sign for people who don’t already believe?',
   },
   'nj-1.0': {
-    short: 'That comes from the same tradition, written down much later. And it doesn’t claim that the Quraysh were convinced.',
-    ask: 'Were the people who questioned him convinced? If they weren’t, why should I be?',
+    short: 'One report says they agreed the description was right, but not that they believed. Some of them had been there themselves.',
+    ask: 'If they agreed he described it well and still didn’t believe, what does the description prove?',
   },
   'nj-2': {
     short: 'It isn’t impossible. But the apostles watched Jesus go, and Elisha saw Elijah go. Nobody saw Muhammad go.',
@@ -593,19 +593,19 @@ export const islam: Record<string, OtherWays> = {
   },
   'nj-2.0': {
     short: 'Fair. But Paul mentions it once and won’t rest anything on it. The five daily prayers are said to come from the Night Journey.',
-    ask: 'Did Paul build any teaching on what he saw? What does Islam build on the Night Journey?',
+    ask: 'Did Paul rest anything on that journey to heaven? What does Islam rest on the Night Journey?',
   },
   'nj-3': {
-    short: 'Most do. But in the earliest biography we still have, Aisha says that his body stayed where it was. Early Muslims didn’t all agree.',
-    ask: 'Did you know that the earliest biography we still have quotes Aisha saying that his body never left?',
+    short: 'Most do. But the earliest biography we still have quotes Aisha as saying that his body stayed. Your scholars call that report weak.',
+    ask: 'Why do you think the earliest biography we still have sets both views side by side?',
   },
   'nj-3.0': {
     short: 'Then it’s something one man saw and told. We’d have to trust him first, so it can’t prove that he’s a prophet.',
     ask: 'How do we know that a vision is from God? Shouldn’t we test what it says?',
   },
   'nj-4': {
-    short: 'In the hadith it starts at fifty, and Moses keeps sending him back to ask for fewer. Didn’t God already know what people could bear?',
-    ask: 'Why did it take Moses to say that fifty was too many? Didn’t God know that already?',
+    short: 'In the hadith it starts at fifty, and Moses keeps sending him back to ask for fewer. Why did he need Moses for that?',
+    ask: 'Why is it Moses who sees that fifty is too many? And who pleads for us now?',
   },
   'nj-4.0': {
     short: 'I see the mercy in that. But the story shows that we need someone to stand between us and God. We say that’s Jesus.',
@@ -649,8 +649,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'Who built each of them? How many years were there between Abraham and Solomon?',
   },
   'fm-3.0': {
-    short: 'Then you need reports from outside the Quran, and outside Bukhari and Muslim, to rescue a hadith that’s in both.',
-    ask: 'Where does the Quran say that Adam built them? If this hadith needs that much help, what about the ones we can’t check?',
+    short: 'The Quran may hint at an older House in Mecca. But it says nothing of Adam, or of one in Jerusalem forty years later.',
+    ask: 'Where does the Quran say that anyone founded a house at Jerusalem forty years after the Kaaba?',
   },
   'fm-4': {
     short: 'They did leave it empty. But for us the temple had done its work. Jesus’ sacrifice was once for all, and God came to live among us in him.',
@@ -666,7 +666,7 @@ export const islam: Record<string, OtherWays> = {
   },
   'fm-5.0': {
     short: 'Maybe so. But then the description can’t settle anything for me either. I’d rather look at what he taught about Jesus.',
-    ask: 'If the description didn’t convince them, can it be the reason I should believe? What else would you point me to?',
+    ask: 'If the description didn’t make them believe, can it be the reason I should? What else would you point me to?',
   },
   // Is Muhammad Foretold in the Bible?
   'mb-1': {
@@ -778,8 +778,8 @@ export const islam: Record<string, OtherWays> = {
   },
   // The Cross and Resurrection
   'cr-1': {
-    short: 'The servant in Isaiah suffers for the people, so he can’t be the people. And David was never pierced, or had his clothes gambled for.',
-    ask: 'If the servant is Israel, how can he suffer for Israel’s sins? When were David’s hands and feet pierced?',
+    short: 'The servant in Isaiah suffers for the people, so he can’t be the people. And we never read of anyone casting lots for David’s clothes.',
+    ask: 'If the servant is Israel, how can he suffer for Israel’s sins? When did David’s enemies cast lots for his clothes?',
   },
   'cr-1.0': {
     short: 'Many don’t. But the servant is innocent, and he dies for the people’s sins. The first Jews who followed Jesus read it as about him.',
@@ -876,7 +876,7 @@ export const islam: Record<string, OtherWays> = {
     ask: 'If you take that verse out, which part of the teaching disappears?',
   },
   'tr-5': {
-    short: 'Simpler isn’t always truer. What matters is what God has said about himself. Even the Quran speaks of his Word and his Spirit.',
+    short: 'Simpler isn’t always truer. What matters is what God has said about himself. Even the Quran calls Jesus God’s word.',
     ask: 'Should God be as simple as we’d expect, or should we listen to what he says? Why does the Quran call Jesus “His word”?',
   },
   'tr-5.0': {
@@ -901,8 +901,8 @@ export const islam: Record<string, OtherWays> = {
     ask: 'How does that fit with “I and the Father are one,” in the same Gospel? What was he about to leave?',
   },
   'do-2': {
-    short: 'As a man he grew and learned. But look at the order he gives there: the angels, the Son, the Father. He puts himself above the angels.',
-    ask: 'Who does Jesus put himself above in that verse? What kind of person is above the angels?',
+    short: 'As a man he grew and learned. But look at what he calls himself there: “the Son,” beside “the Father.” No other prophet talks like that.',
+    ask: 'What does Jesus call himself in that verse? Has any other prophet called himself “the Son”?',
   },
   'do-2.0': {
     short: 'Peter heard him say that, and later told him, “Lord, You know all things.” Jesus is truly man and truly God, so both are true.',

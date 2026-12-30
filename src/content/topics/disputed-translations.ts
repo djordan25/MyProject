@@ -140,7 +140,7 @@ export const disputedTranslations: Topic = {
       followUps: [
         {
           reply: 'But Paul calls Christ the wisdom of God, and the early Christians read Proverbs 8 as being about him.',
-          answer: 'They did, on both sides of the argument. Paul does call Christ “the power of God and the wisdom of God” (1 Corinthians 1:24), and the church fathers who opposed Arius also read Proverbs 8 of Christ. But a poem’s picture cannot be pressed line by line into a statement about his origin. The passage itself goes on to the language of birth, not of manufacture: “Before the mountains were settled, before the hills, I was brought forth” (Proverbs 8:25). That is why the creed that answered Arius says of the Son, “begotten, not made.”',
+          answer: 'They did, on both sides of the argument. Paul does call Christ “the power of God and the wisdom of God” (1 Corinthians 1:24), and the church fathers who opposed Arius also read Proverbs 8 of Christ. But a poem’s picture cannot be pressed line by line into a statement about his origin. The passage itself goes on to the language of birth, not of manufacture: “Before the mountains were settled, before the hills, I was brought forth” (Proverbs 8:25). Both sides quoted that line, so I would not rest the case on it. But the men who answered Arius heard birth in it, not manufacture, and their creed says the same of the Son: “begotten, not made.”',
         },
       ],
     },
@@ -148,7 +148,7 @@ export const disputedTranslations: Topic = {
       id: 'dt-5',
       objection: 'Hebrews 1:8 should read “God is your throne.” It does not call the Son God.',
       response:
-        'The Greek can be construed that way, but think about what it would mean: nowhere in the Bible is God said to be someone’s throne. The writer is quoting a psalm to show how far the Son is above the angels, and “Your throne, O God” does that, while “God is your throne” would be true of any king whom God upholds. And the chapter does not depend on this verse. The angels are told to worship the Son (Hebrews 1:6), and a psalm that praises the LORD as Creator is spoken to him: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10).',
+        'The Greek can be construed that way, but think about what it would mean: nowhere in the Bible is God said to be someone’s throne. The writer is quoting a psalm to show how far the Son is above the angels, and “Your throne, O God” does that, while “God is your throne” would be true of any king whom God upholds. And the chapter does not depend on this verse. The angels are told to worship the Son (Hebrews 1:6). Your Bible has “do obeisance” there, and the Greek word can mean either, so I would not rest everything on it. But a psalm that praises the LORD as Creator is spoken to him: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10).',
       keyPoints: [
         '“God is your throne” has no parallel in Scripture and would not set the Son above the angels.',
         'The angels worship the Son (Hebrews 1:6).',
@@ -798,7 +798,7 @@ export const disputedTranslations: Topic = {
         '“begotten, not made”',
       ],
       answer: 3,
-      explanation: 'Proverbs 8 itself goes on to the language of birth, not manufacture, which is why the creed says of the Son, “begotten, not made.”',
+      explanation: 'Proverbs 8 goes on to the language of birth, and those who answered Arius pointed to it. Their creed says of the Son, “begotten, not made.”',
     },
     {
       id: 'dt-q51',

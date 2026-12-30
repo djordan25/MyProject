@@ -35,6 +35,15 @@ export function setAudience(a: Audience): void {
   listeners.forEach((l) => l());
 }
 
+if (typeof window !== 'undefined') {
+  // Another tab may change it.
+  window.addEventListener('storage', (e) => {
+    if (e.key !== KEY && e.key !== null) return;
+    audience = load();
+    listeners.forEach((l) => l());
+  });
+}
+
 /** The current choice, for code outside React. */
 export const getAudience = (): Audience | null => audience;
 

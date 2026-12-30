@@ -41,6 +41,7 @@ export const nightJourney: Topic = {
       body: [
         'Most Sunni scholars teach that Muhammad traveled in his body and awake. The sources are less sure. One account in al-Bukhari says that he was “midway between sleep and wakefulness” when it began (Sahih al-Bukhari 3207). Another ends by saying that he woke up in the Sacred Mosque (Sahih al-Bukhari 7517). That account is unusual in other ways: it opens before his call and puts Moses, not Abraham, in the seventh heaven. The Quran’s word in 17:60, ru’ya, translated “vision,” is the ordinary Arabic word for what is seen in a dream. Commentators do not all apply that verse to the Night Journey, and Ibn Abbas is quoted as saying that this one was seen with the eye, on the night of the journey (Sahih al-Bukhari 4716).',
         'The earliest surviving biography sets the two views side by side. Ibn Ishaq quotes Muhammad’s wife Aisha as saying that his body stayed where it was and that God took his spirit by night, and he quotes the later caliph Mu‘awiya as calling it a true vision from God. Ibn Ishaq’s own comment is that, asleep or awake, it was true.',
+        'Be open about how strong these are. Ibn Ishaq has Aisha’s words from a member of her family whom he does not name. Al-Tabari quotes both reports and rejects them, because nobody would have called a dream a lie. And Sahih Muslim says that the narrator of the account that ends with waking added some things, left out others and changed the order.',
         'This matters for what kind of claim it is. A bodily journey to Jerusalem is an event in the world. A vision is an experience of one man. Early Muslims did not agree which it was.',
       ],
       references: ['Sahih al-Bukhari 3207', 'Sahih al-Bukhari 7517', 'Sahih al-Bukhari 4716'],
@@ -50,7 +51,7 @@ export const nightJourney: Topic = {
       keyLine: 'Nobody saw Muhammad go, so the only reason to believe the Night Journey is that Muhammad said so.',
       body: [
         'Nobody went with Muhammad and nobody saw him go. By the hadith’s own account the people of Mecca did not believe him: he begins one report by saying that Quraish called him a liar (Sahih al-Bukhari 3886). Ibn Ishaq adds that many who had become Muslims gave up their faith over it. What is offered as confirmation is that God showed him Jerusalem so that he could describe it to his questioners (Sahih al-Bukhari 3886; Sahih Muslim 172). We are not told what he said about Jerusalem. Ibn Ishaq adds that he described caravans on the road and that the details were checked. All these reports are part of the tradition written down generations later.',
-        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, or go up into the sky. The answer given is: “Glory be to my Lord. Am I anything but a human messenger?” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “Miracles are only with Allah, and I am only a clear warner” (Quran 29:50). The Arabic word translated “miracles” is the word for signs. The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
+        'The Quran makes this harder, not easier. In the same surah as the journey, the unbelievers demand signs: that he make a spring gush out, or bring God and the angels, or go up into the sky. They add that they would not believe in his going up even then, unless he brought down a book they could read. The answer given is: “Glory be to my Lord. Am I anything but a human messenger?” (Quran 17:93). Elsewhere, when they ask why no signs are sent down to him, he is told to say, “Miracles are only with Allah, and I am only a clear warner” (Quran 29:50). The Arabic word translated “miracles” is the word for signs. The next verse asks whether the Book is not enough for them (Quran 29:51). Muslims reply that the Night Journey was never offered as a sign to unbelievers, since the Quran says it was to show him God’s signs.',
         'So the Night Journey cannot do what a miracle is supposed to do. It is not evidence that Muhammad was a prophet, because the only reason to believe it is that Muhammad said so.',
       ],
       references: ['Sahih al-Bukhari 3886', 'Quran 17:90-93', 'Quran 29:50-51'],
@@ -71,7 +72,7 @@ export const nightJourney: Topic = {
       body: [
         'Do not mock. Jokes about a flying horse will end the conversation and they prove nothing: Christians believe that Elijah was taken up in a whirlwind and that Jesus ascended. The question is never whether God could do such a thing. The question is how we know that he did.',
         'On that question the contrast with the gospel is plain. Jesus’ resurrection had many witnesses. He appeared to more than five hundred people at once, most of whom were still alive when Paul wrote (1 Corinthians 15:6). His ascension was seen: “they watched as He was taken up” (Acts 1:9). Peter says, “God has raised this Jesus to life, to which we are all witnesses” (Acts 2:32). Paul did have a private vision of heaven, and he refused to build anything on it, “so no one will credit me with more than he sees in me or hears from me” (2 Corinthians 12:6).',
-        'And notice where the story places Jesus: in the second heaven, greeting Muhammad as he passes upward. The New Testament says that after making purification for sins the Son “sat down at the right hand of the Majesty on high” (Hebrews 1:3), and that “No one has ascended into heaven except the One who descended from heaven” (John 3:13). Both accounts cannot be true. One rests on witnesses who saw and touched the risen Jesus. The other rests on one man’s report of one night.',
+        'And notice where the story places Jesus: in the second heaven, greeting Muhammad as he passes upward. The New Testament says that after making purification for sins the Son “sat down at the right hand of the Majesty on high” (Hebrews 1:3), and that “No one has ascended into heaven except the One who descended from heaven” (John 3:13). A Muslim may say that the second heaven is only where they met. Even so, the story makes Jesus one prophet among several, whom Muhammad passes on his way up. The New Testament puts him at God’s right hand. Those are two different accounts of who he is. One rests on witnesses who saw and touched the risen Jesus. The other rests on one man’s report of one night.',
       ],
       references: ['1 Corinthians 15:6', 'Acts 1:9', 'Acts 2:32', 'Hebrews 1:3', 'John 3:13'],
     },
@@ -81,7 +82,7 @@ export const nightJourney: Topic = {
       id: 'nj-1',
       objection: 'The Night Journey is one of the Prophet’s greatest miracles. In a single night he traveled to Jerusalem and through the seven heavens.',
       response:
-        'I understand why it is precious to you, and I don’t say that God could not do it. My question is how anyone could know that it happened. The Quran gives it one verse, which mentions a journey by night between two places of worship and says nothing of the heavens (Quran 17:1). Nobody went with him and nobody saw him go. And in that same surah, when his opponents demand that he ascend into the sky, the answer he is given is, “Am I anything but a human messenger?” (Quran 17:93). A miracle is meant to be a sign to others. This one was seen by no one, so it cannot be a reason to believe in him. You have to believe in him first, and then you accept it on his word.',
+        'I understand why it is precious to you, and I don’t say that God could not do it. My question is how anyone could know that it happened. The Quran gives it one verse, which mentions a journey by night between two places of worship and says nothing of the heavens (Quran 17:1). Nobody went with him and nobody saw him go. And in that same surah, when his opponents demand that he ascend into the sky, the answer he is given is, “Am I anything but a human messenger?” (Quran 17:93). You may say that they were not asking honestly, since they said an ascent would not convince them either. That is so. But it was a good place to say that he had made such a journey, and the verse does not say it. A miracle is meant to be a sign to others. This one was seen by no one, so it cannot be a reason to believe in him. You have to believe in him first, and then you accept it on his word.',
       keyPoints: [
         'The Quran gives the journey one verse and does not describe an ascent.',
         'There were no witnesses, and the Meccans did not believe it.',
@@ -91,7 +92,7 @@ export const nightJourney: Topic = {
       followUps: [
         {
           reply: 'There was proof. The Quraysh questioned him about Jerusalem, and Allah let him see it, so he described it exactly. He also told them of caravans he had passed on the road.',
-          answer: 'That is what the hadith and the biography report (Sahih al-Bukhari 3886). But think about what kind of evidence it is. We are not told what he said about Jerusalem, and the caravan story comes from Ibn Ishaq. The reports come to us through the same tradition that tells the story, written down generations later. And that tradition does not claim that the proof won the Quraysh over, while Ibn Ishaq says that many Muslims left the faith over it. If those who could question him on the spot were not convinced, I don’t see how I can be asked to be.',
+          answer: 'That is what the hadith and the biography report (Sahih al-Bukhari 3886). But think about what kind of evidence it is. We are not told what he said about Jerusalem, and the caravan story comes from Ibn Ishaq. The reports come to us through the same tradition that tells the story, written down generations later. One report has the questioners admit that he described the place correctly (Musnad Ahmad 2819). It does not say that any of them believed, and Ibn Ishaq says that many Muslims left the faith over it. Some of those men had been to Jerusalem themselves. A correct description shows that he knew what the place looked like. It does not show how he knew.',
           followUps: [
             {
               reply: 'Abu Bakr believed at once. That is why he is called al-Siddiq, the one who affirms the truth.',
@@ -123,17 +124,21 @@ export const nightJourney: Topic = {
             },
           ],
         },
+        {
+          reply: 'Peter was alone on a roof when he was told to eat what the law forbade. Moses was alone on Sinai. Paul says he got his gospel by revelation. You build on all of those.',
+          answer: 'We do, and each was confirmed to others. While Peter was still thinking, the men he had been told about were at the door, and his companions saw the Holy Spirit fall on the Gentiles (Acts 10:44-45). At Sinai the people heard God’s voice for themselves (Deuteronomy 5:24). Paul set his gospel before the men who had known Jesus, and they gave him “the right hand of fellowship” (Galatians 2:9). What I am asking is whether anything like that stands behind the Night Journey.',
+        },
       ],
     },
     {
       id: 'nj-3',
       objection: 'It was a real journey in the body. Muslims have always believed that.',
       response:
-        'Most Muslims do believe that, but the earliest sources show that it was disputed from the start. Ibn Ishaq, whose biography is the earliest that survives, quotes Aisha as saying that Muhammad’s body stayed where it was and that God took his spirit by night, and he quotes Mu‘awiya as calling it a true vision. Al-Bukhari has one account in which it begins when he is half asleep and half awake (Sahih al-Bukhari 3207), and another which ends by saying that he woke in the Sacred Mosque (Sahih al-Bukhari 7517). The verse many commentators apply to it, 17:60, uses the usual word for something seen in a dream. I am not telling you which view is right. I am pointing out that early Muslims, Aisha among them as Ibn Ishaq reports her, did not agree on whether he left his bed.',
+        'Most Muslims do believe that, but the earliest sources show that it was disputed from the start. Ibn Ishaq, whose biography is the earliest that survives, quotes Aisha as saying that Muhammad’s body stayed where it was and that God took his spirit by night, and he quotes Mu‘awiya as calling it a true vision. Al-Bukhari has one account in which it begins when he is half asleep and half awake (Sahih al-Bukhari 3207), and another which ends by saying that he woke in the Sacred Mosque (Sahih al-Bukhari 7517). The verse many commentators apply to it, 17:60, uses the usual word for something seen in a dream. Your scholars will say that these reports are weak in their chains, and that is fair. I am not telling you which view is right. I am pointing out that early Muslims, Aisha among them as Ibn Ishaq reports her, did not agree on whether he left his bed.',
       keyPoints: [
         'Ibn Ishaq records Aisha and Mu‘awiya as treating it as a vision.',
         'Two accounts in al-Bukhari speak of sleep and of waking (3207, 7517).',
-        'A claim whose earliest witnesses disagree about its nature cannot serve as public proof.',
+        'Early reports differ about what kind of event it was, though most scholars prefer the bodily journey.',
       ],
       references: ['Sahih al-Bukhari 3207', 'Sahih al-Bukhari 7517', 'Quran 17:60'],
       followUps: [
@@ -147,11 +152,11 @@ export const nightJourney: Topic = {
       id: 'nj-4',
       objection: 'On that night Allah himself gave the Prophet the five daily prayers. No other community received its worship in such a way.',
       response:
-        'Let me tell the story as the hadith tell it, and you tell me if I have it wrong. God commands fifty prayers a day. On the way down Moses stops Muhammad and tells him to go back and ask for fewer, because the people will never manage it. Muhammad goes back, and the number is reduced, and Moses sends him back again, and again, until it is five. Moses says to ask for less still, and Muhammad answers that he is ashamed to go back (Sahih Muslim 162). I find that hard to fit with what both of us believe about God. Did God not know what the people could bear until Moses pointed it out? And why does the last and greatest prophet need Moses, who says he learned it from Israel, to show him the problem?',
+        'Let me tell the story as the hadith tell it, and you tell me if I have it wrong. God commands fifty prayers a day. On the way down Moses stops Muhammad and tells him to go back and ask for fewer, because the people will never manage it. Muhammad goes back, and the number is reduced, and Moses sends him back again, and again, until it is five. Moses says to ask for less still, and Muhammad answers that he is ashamed to go back (Sahih Muslim 162). In another report God ends the matter by saying that the five count as fifty and that his word does not change (Sahih al-Bukhari 349). I won’t say that God must not have known, because in my own Bible Moses pleads and “the LORD relented” (Exodus 32:14). My question is a different one. Why does the last and greatest prophet need Moses, who says he learned it from Israel, to see that the people cannot bear it and to send him back each time? And why does anyone have to plead for us at all?',
       keyPoints: [
         'The prayers go from fifty to five because Moses repeatedly sends Muhammad back.',
-        'The story has God’s command changed many times in one night on a prophet’s advice.',
-        'Ask what this implies about God’s knowledge and about Muhammad’s rank.',
+        'Don’t argue that God did not know. In Exodus 32:14 God relents when Moses pleads.',
+        'Ask about Muhammad’s rank, and why we need someone to plead for us.',
       ],
       references: ['Sahih Muslim 162'],
       followUps: [
@@ -269,7 +274,7 @@ export const nightJourney: Topic = {
         'By saying that the Book should be enough for them',
       ],
       answer: 2,
-      explanation: 'He is to ask, “Am I anything but a human messenger?” (Quran 17:93). The demand and the answer stand in the same surah as the verse about the journey.',
+      explanation: 'He is to ask, “Am I anything but a human messenger?” (Quran 17:93). The demand and the answer stand in the same surah as the verse about the journey. They had said that even his going up would not make them believe.',
     },
     {
       id: 'nj-q7',
@@ -717,7 +722,7 @@ export const nightJourney: Topic = {
     },
     {
       id: 'nj-q44',
-      question: 'Why does the lesson say the two accounts of where Jesus is cannot both be true?',
+      question: 'How do the hadith and the New Testament differ on where Jesus is?',
       options: [
         'The hadith deny that Jesus ever ascended to heaven at all',
         'The New Testament puts him in the third heaven with Paul',
@@ -745,11 +750,11 @@ export const nightJourney: Topic = {
       options: [
         'He described Jerusalem wrongly, as the hadith admit',
         'The Quraysh accepted it, and only later Muslims doubted',
-        'Those who could question him on the spot were not convinced',
+        'A right description shows what he knew, not how he knew it',
         'No description of a city can ever be checked by anyone',
       ],
       answer: 2,
-      explanation: 'The tradition does not claim the proof won the Quraysh over, and Ibn Ishaq says many Muslims left over it.',
+      explanation: 'One report has the questioners admit that the description was right (Musnad Ahmad 2819). It does not say that they believed, and Ibn Ishaq says many Muslims left over it.',
     },
     {
       id: 'nj-q47',
@@ -803,13 +808,13 @@ export const nightJourney: Topic = {
       id: 'nj-q51',
       question: 'Why does the lesson say this journey cannot serve as public proof?',
       options: [
-        'Its earliest witnesses disagree about its nature',
+        'Early reports disagree about what kind of event it was',
         'The Quran forbids using it as proof of anything',
         'It was first reported only after the move to Medina',
         'No hadith collection records it in any form',
       ],
       answer: 0,
-      explanation: 'Ibn Ishaq records Aisha and Mu‘awiya treating it as a vision, and two accounts in al-Bukhari speak of sleep and waking.',
+      explanation: 'Ibn Ishaq records words of Aisha and Mu‘awiya that treat it as a vision, and two accounts in al-Bukhari speak of sleep and waking. Muslim scholars question the chains.',
     },
     {
       id: 'nj-q52',
@@ -817,11 +822,11 @@ export const nightJourney: Topic = {
       options: [
         'Whether Muslims really pray five times a day',
         'Whether Moses was a true prophet of God',
-        'Whether God did not know what the people could bear',
+        'Why the greatest prophet needed Moses to see the problem',
         'Whether fifty prayers a day was ever possible',
       ],
       answer: 2,
-      explanation: 'The lesson asks whether God did not know what people could bear until Moses said so, and why the greatest prophet needed Moses.',
+      explanation: 'In the hadith it is Moses who sees that fifty is too many. The lesson does not argue that God did not know, since in Exodus 32:14 God relents when Moses pleads.',
     },
     {
       id: 'nj-q53',

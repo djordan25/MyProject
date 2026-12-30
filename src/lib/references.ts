@@ -13,7 +13,8 @@ const otherPattern = Object.keys(OTHER_COLLECTIONS).join('|');
 
 export interface ParsedRef {
   kind: RefKind;
-  url: string;
+  /** Where to read it in full. Absent when the site we link to does not carry this hadith. */
+  url?: string;
   /** For validation: chapter/surah and verse range, or hadith number. */
   book?: string;
   chapter?: number;
@@ -35,6 +36,11 @@ export const BIBLE_BOOKS: string[] = [
 
 export const canonicalBook = (book: string) => BOOK_ALIASES[book] ?? book;
 
+/** Numbers in Sahih Muslim that sunnah.com lists only with a letter (1731a, 1731b); the plain number is a dead link there. */
+const MUSLIM_LETTERED = new Set([969, 1731, 2816]);
+/** Reports in Musnad Ahmad that sunnah.com does not have, since it holds only part of that collection. */
+const AHMAD_NOT_ONLINE = new Set([2819, 3422]);
+
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const bookPattern = [...BIBLE_BOOKS].sort((a, b) => b.length - a.length).map(escape).join('|');
 
@@ -53,9 +59,16 @@ export function parseRef(ref: string): ParsedRef | null {
   m = ref.match(/^Sahih al-Bukhari (\d+)$/);
   if (m) return { kind: 'bukhari', url: `https://sunnah.com/bukhari:${m[1]}`, number: Number(m[1]) };
   m = ref.match(/^Sahih Muslim (\d+)$/);
-  if (m) return { kind: 'muslim', url: `https://sunnah.com/muslim:${m[1]}`, number: Number(m[1]) };
+  if (m) {
+    const number = Number(m[1]);
+    return { kind: 'muslim', url: `https://sunnah.com/muslim:${number}${MUSLIM_LETTERED.has(number) ? 'a' : ''}`, number };
+  }
   m = ref.match(new RegExp(`^(${otherPattern}) (\\d+)$`));
-  if (m) return { kind: 'hadith', url: `https://sunnah.com/${OTHER_COLLECTIONS[m[1]]}:${m[2]}`, number: Number(m[2]) };
+  if (m) {
+    const [slug, number] = [OTHER_COLLECTIONS[m[1]], Number(m[2])];
+    if (slug === 'ahmad' && AHMAD_NOT_ONLINE.has(number)) return { kind: 'hadith', number };
+    return { kind: 'hadith', url: `https://sunnah.com/${slug}:${number}`, number };
+  }
   m = ref.match(new RegExp(`^(${bookPattern}) (\\d+):(\\d+)(?:-(\\d+))?(?:, ?\\d+(?:-\\d+)?)*$`));
   if (m) {
     return {

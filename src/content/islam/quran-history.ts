@@ -72,7 +72,7 @@ export const quranHistory: Topic = {
       keyLine: 'The Quran says the stars are made into things thrown at devils, which fits the ancient world’s picture of the sky, not reality.',
       body: [
         'The Quran says Allah decorated the lowest heaven with lamps, the stars, and “made them missiles for the devils” (Quran 67:5), to stop the devils eavesdropping on the angels (Quran 37:6-10).',
-        'Shooting stars are small rocks burning up in our atmosphere; stars are distant suns. Ibn Kathir says it is meteors taken from the stars, not the stars themselves, that are thrown; even so, the description fits the ancient world’s picture of the sky, not reality.',
+        'Shooting stars are small rocks burning up in our atmosphere; stars are distant suns. Ibn Kathir says it is meteors taken from the stars, not the stars themselves, that are thrown; even so, the description fits the ancient world’s picture of the sky, not reality. Be ready for the reply that the Bible speaks of stars falling from the sky (Matthew 24:29; Revelation 6:13). Those verses use the picture language of prophecy. Quran 67:5 says what the stars are for.',
       ],
       references: ['Quran 67:5', 'Quran 37:6-10'],
     },
@@ -178,7 +178,7 @@ export const quranHistory: Topic = {
       id: 'qh-4',
       objection: 'Abraham was told to sacrifice Ishmael, not Isaac. The Jews changed the name.',
       response:
-        'Genesis names him: “Take your son… your only son Isaac” (Genesis 22:2), and the New Testament says the same (Hebrews 11:17; James 2:21). The Quran, by contrast, never names the son in its account (Quran 37:102). So the only texts that name him say Isaac. And the Quran tells Muhammad, if he is in doubt, to ask those who read the earlier Scripture (Quran 10:94). Every one of them would have answered: Isaac.',
+        'Genesis names him: “Take your son… your only son Isaac” (Genesis 22:2), and the New Testament says the same (Hebrews 11:17; James 2:21). The Quran, by contrast, never names the son in its account (Quran 37:102). So of the two books, only the Bible names him, and it says Isaac. And the Quran tells Muhammad, if he is in doubt, to ask those who read the earlier Scripture (Quran 10:94). Every one of them would have answered: Isaac.',
       keyPoints: ['Genesis 22:2 names Isaac.', 'The Quran never names the son.', 'Quran 10:94 sends Muhammad to the earlier Scripture.'],
       references: ['Genesis 22:2', 'Hebrews 11:17', 'James 2:21', 'Quran 37:102', 'Quran 10:94'],
       followUps: [

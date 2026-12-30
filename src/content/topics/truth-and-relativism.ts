@@ -50,7 +50,7 @@ export const truthAndRelativism: Topic = {
       body: [
         'They agree on some moral teaching. On the central questions they contradict one another. Is there one God, many, or none? Is Jesus God in the flesh, a prophet, or a teacher who has been misunderstood? Are we saved by grace, by our deeds, or by escaping the cycle of rebirth?',
         'These cannot all be right. They could all be wrong, but they cannot all be true. Saying they are “the same underneath” does not respect them; it tells every one of them that what it considers essential does not matter.',
-        'A popular story has blind men each touching a different part of an elephant and each describing something different. The story only works because the storyteller can see the whole elephant. It is a claim to know better than all the religions, which is the very thing it accuses them of.',
+        'A popular story has blind men each touching a different part of an elephant and each describing something different. The story only works because the storyteller can see the whole elephant. It is a claim to know better than all the religions, which is the very thing it accuses them of. Careful pluralists, such as John Hick, call it only a theory that best explains the religions. That is fairer. But it still says that each religion is mistaken about itself, and it needs evidence like any other theory.',
       ],
     },
     {
@@ -180,7 +180,7 @@ export const truthAndRelativism: Topic = {
       followUps: [
         {
           reply: 'Then how can anyone ever be sure?',
-          answer: 'By testing the claims, as we do everywhere else. Christianity invites that: it points to public events and living witnesses, and commends people who checked the message against the Scriptures (Acts 17:11).',
+          answer: 'By testing the claims, as we do everywhere else. Christianity invites that: it points to public events, and to witnesses who were still alive when it was first preached, and commends people who checked the message against the Scriptures (Acts 17:11).',
           followUps: [
             {
               reply: 'People in every religion say they have tested theirs and found it true. They cannot all have done it properly.',
@@ -196,7 +196,7 @@ export const truthAndRelativism: Topic = {
         },
         {
           reply: 'It still shows that religion is culture. Belief follows the map too neatly to be about truth.',
-          answer: 'Beliefs of every kind follow the map: about politics, about human rights, about the equality of women. We do not conclude that those are only local taste. And the map keeps changing. Christianity began as a Jewish movement in the Middle East, and today most Christians live in Africa, Asia and Latin America, where it mostly arrived as a foreign message, at times with colonial power behind it, and was taken up by people raised in something else, in Africa largely after the colonial powers had left.',
+          answer: 'Beliefs of every kind follow the map: about politics, about human rights, about the equality of women. We do not conclude that those are only local taste. And the map keeps changing. Christianity began as a Jewish movement in the Middle East, and today most Christians live in Africa, Asia and Latin America, where it mostly arrived as a foreign message, at times with colonial power behind it, and was taken up by people raised in something else. In Africa it kept growing after the colonial powers had left.',
           followUps: [
             {
               reply: 'A fair God would not make salvation depend on the accident of where a person was born.',
@@ -510,7 +510,7 @@ export const truthAndRelativism: Topic = {
     },
     {
       id: 'tr-rel-q26',
-      question: 'What is the aim of asking these questions, according to the lesson?',
+      question: 'When you ask a relativist questions about their view, what is the aim, according to the lesson?',
       options: [
         'To win the argument before the other person can reply',
         'To show that the other person has not thought hard',
@@ -522,7 +522,7 @@ export const truthAndRelativism: Topic = {
     },
     {
       id: 'tr-rel-q27',
-      question: 'How does the lesson say these questions should be asked?',
+      question: 'How does the lesson say you should put questions to a relativist?',
       options: [
         'Gently and with a smile',
         'Firmly, so the point is not missed',
@@ -752,7 +752,7 @@ export const truthAndRelativism: Topic = {
       id: 'tr-rel-q46',
       question: 'Someone says it is arrogant to think others are wrong. What does the lesson point out about their own view?',
       options: [
-        'They think you are mistaken, so they too hold some views wrong',
+        'They think you are mistaken, so they too think some views are wrong',
         'They are right, so all views should be treated as true',
         'They have no view of their own on the matter',
         'They are only repeating what they were taught',
@@ -782,7 +782,7 @@ export const truthAndRelativism: Topic = {
         'Because only experts should decide what is true',
       ],
       answer: 1,
-      explanation: 'Every view about religion says a great many people are wrong, whether atheist or ‘all the same underneath’, so numbers cannot settle it.',
+      explanation: 'Every view about religion says a great many people are wrong, whether it is atheism or “all the same underneath,” so numbers cannot settle it.',
     },
     {
       id: 'tr-rel-q49',

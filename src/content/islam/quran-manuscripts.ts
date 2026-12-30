@@ -67,8 +67,8 @@ export const quranManuscripts: Topic = {
       id: 'mq-1',
       objection: 'The Birmingham manuscript proves the Quran has not changed since the time of Muhammad.',
       response:
-        'It shows that the standard text of a few passages is very early, and that is worth acknowledging. But it is two leaves out of a whole book, and the dating is of the parchment, not the writing. From the same early period we also have the erased lower text from Sana‘a, which is a different form of the Quran. Early evidence cuts both ways.',
-      keyPoints: ['Two leaves, parts of three surahs.', 'The date is of the parchment.', 'Sana‘a’s lower text is just as early and different.'],
+        'It shows that the standard text of a few passages is very early, and that is worth acknowledging. But it is two leaves out of a whole book, and the dating is of the parchment, not the writing. From about the same early period we also have the erased lower text from Sana‘a, which is a different form of the Quran. (Its date, too, comes from a test of the parchment, and some scholars put it a little later.) Early evidence cuts both ways.',
+      keyPoints: ['Two leaves, parts of three surahs.', 'The date is of the parchment.', 'Sana‘a’s lower text is about as early, and different.'],
       followUps: [
         { reply: 'Two leaves that match exactly are still strong evidence.', answer: 'They are evidence for those passages. The claim Muslims make is about every word of every surah, and for that you would need the whole book, in many early copies, all agreeing. What we actually have includes a copy that disagrees and was erased.',
           followUps: [
@@ -106,7 +106,7 @@ export const quranManuscripts: Topic = {
               followUps: [
                 {
                   reply: 'Then there is nothing new here. The Prophet authorized the variants, and the companions later united on one text. That is our own tradition.',
-                  answer: 'Then that is what should be taught. Many Muslims are told that no copy of the Quran has ever differed from another by a dot, and this parchment shows otherwise. “Authorized” is a belief about the variants; what the manuscript itself shows is that the wording differed and that the differing copy was scraped clean. When Muslims find the same thing in a Bible manuscript, they call it corruption. I am asking for one word for both.',
+                  answer: 'Then that is what should be taught. Many Muslims are told that no copy of the Quran has ever differed from another by a dot, and this parchment shows otherwise. “Authorized” is a belief about the variants; what the manuscript itself shows is that the wording differed and that the differing copy was scraped clean. When some Muslims find the same thing in a Bible manuscript, they call it corruption. I am asking for one word for both.',
                 },
               ],
             },
@@ -122,7 +122,7 @@ export const quranManuscripts: Topic = {
       id: 'mq-3',
       objection: 'All the readings were revealed by Gabriel. They are a mercy, and they enrich the meaning.',
       response:
-        'That is what Muslims believe, and the hadith do speak of seven ways of reciting (Sahih al-Bukhari 4992). But notice what follows. If Hafs and Warsh are both revelation, then the Quran is not one text identical to the letter; it is a family of texts. And the list of accepted readings was drawn up by scholars centuries after Muhammad. That is a human process of selection, the very thing Muslims say disqualifies the Bible.',
+        'That is what Muslims believe, and the hadith do speak of seven ways of reciting (Sahih al-Bukhari 4992). But notice what follows. If Hafs and Warsh are both revelation, then the Quran is not one text identical to the letter; it is a family of texts. And the list of accepted readings was drawn up by scholars centuries after Muhammad. That is a human process of selection, the very thing many Muslims say disqualifies the Bible.',
       keyPoints: ['Several accepted texts, not one.', 'Selected by scholars centuries later.', 'Apply the same standard to the Bible.'],
       references: ['Sahih al-Bukhari 4992', 'Quran 3:146'],
       followUps: [
@@ -669,13 +669,13 @@ export const quranManuscripts: Topic = {
       id: 'mq-q44',
       question: 'Why does the lesson say that early evidence ‘cuts both ways’?',
       options: [
-        'The equally early Sana‘a lower text is a different form of the Quran',
+        'The Sana‘a lower text, about as early, is a different form of the Quran',
         'The Birmingham leaves differ greatly from the standard text',
         'Radiocarbon tests date the ink as well as the parchment',
         'The Topkapi codex turns out to be older than the Birmingham leaves',
       ],
       answer: 0,
-      explanation: 'From the same early period as Birmingham comes the erased lower text from Sana‘a, which is a different form of the Quran.',
+      explanation: 'From about the same early period as Birmingham comes the erased lower text from Sana‘a, which is a different form of the Quran.',
     },
     {
       id: 'mq-q45',
@@ -771,7 +771,7 @@ export const quranManuscripts: Topic = {
         'That he reject Bukhari’s report about Uthman',
       ],
       answer: 1,
-      explanation: 'When Muslims find the same thing in a Bible manuscript, they call it corruption. The lesson asks for one word for both.',
+      explanation: 'When some Muslims find the same thing in a Bible manuscript, they call it corruption. The lesson asks for one word for both.',
     },
     {
       id: 'mq-q53',

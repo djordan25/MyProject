@@ -61,7 +61,7 @@ export const druze: Topic = {
       keyLine: 'The Druze faith grew out of Islam, but many Muslims have not counted it as Islam.',
       body: [
         'The Druze faith grew out of Islam, but many Muslims have not counted it as Islam. It set aside the ritual observance of the pillars, it teaches rebirth, and it has a scripture besides the Quran. Many Druze do not call themselves Muslims. Others do, among them many of their religious leaders and scholars. Ask, and do not assume.',
-        'Lebanon shows the ambiguity. It recognizes eighteen religious communities and counts the Druze among the five Muslim ones, also when seats in parliament are divided equally between Christians and Muslims. Yet the Druze have their own religious courts and elect their own head, the Sheikh al-Aql.',
+        'Lebanon shows the ambiguity. It recognizes eighteen religious communities and counts the Druze among the five Muslim ones, also when seats in parliament are divided equally between Christians and Muslims. Yet the Druze there have their own religious courts and elect their own head, the Sheikh al-Aql. (In Syria several sheikhs hold that title at once.)',
         'For you the practical point is this. The main Islam track argues from the Quran and from the hadith collections of al-Bukhari and Muslim. A Druze does not treat the hadith as an authority, does not live under Islamic law, and reads the Quran for an inner meaning. Arguments about the preservation of the Quran or the life of Muhammad will mostly miss him. Begin somewhere else.',
       ],
     },
@@ -883,15 +883,15 @@ export const druze: Topic = {
     },
     {
       id: 'drz-q46',
-      question: 'Who is the Sheikh al-Aql?',
+      question: 'In Lebanon, who is the Sheikh al-Aql?',
       options: [
         'The Muslim judge over Druze cases',
         'The founder of the faith in Cairo',
-        'The religious head the Druze elect',
+        'The religious head whom the Druze elect',
         'The keeper of the shrine at Hittin',
       ],
       answer: 2,
-      explanation: 'The Druze have their own religious courts and elect their own head, the Sheikh al-Aql.',
+      explanation: 'In Lebanon the Druze have their own religious courts and elect their own head, the Sheikh al-Aql. In Syria several sheikhs hold the title at once.',
     },
     {
       id: 'drz-q47',

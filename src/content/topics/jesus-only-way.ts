@@ -10,7 +10,7 @@ export const jesusOnlyWay: Topic = {
       heading: 'It is Jesus’ claim, not ours',
       keyLine: 'Jesus himself said he is the only way to God, so the question is whether he was right.',
       body: [
-        'Christians did not invent the idea that Jesus is the only way to God. Jesus said it: “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). His apostles repeated it: “there is no other name under heaven given to men by which we must be saved” (Acts 4:12), and “there is one God, and there is one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5).',
+        'Christians did not invent the idea that Jesus is the only way to God. Jesus said it: “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6). He says much the same in Matthew: “no one knows the Father except the Son and those to whom the Son chooses to reveal Him” (Matthew 11:27). His apostles repeated it: “there is no other name under heaven given to men by which we must be saved” (Acts 4:12), and “there is one God, and there is one mediator between God and men, the man Christ Jesus” (1 Timothy 2:5).',
         'So the question is not whether Christians are narrow-minded. It is whether Jesus was right. If he is who he said he is, and rose from the dead, then what he says about the way to God carries an authority no one else has.',
       ],
       references: ['John 14:6', 'Acts 4:12', '1 Timothy 2:5'],
@@ -35,7 +35,7 @@ export const jesusOnlyWay: Topic = {
         'Everyone has some light. Creation shows God’s power (Romans 1:20), and conscience shows his law “written on their hearts” (Romans 2:14-15). People are judged by the light they had, not the light they lacked; Jesus spoke of greater and lesser accountability (Luke 12:47-48).',
         'God puts people where they can seek him. He set the times and places of the nations so that people “would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us” (Acts 17:26-27). Cornelius, a Gentile who already feared God, sought him with the light he had, and God sent him Peter (Acts 10:1-6; 10:34-35).',
         'No one is saved apart from Christ. Whoever is saved is saved because of what Jesus did. Christians differ on whether God ever applies that to someone who has not heard the name. Scripture’s emphasis is plain: people need to hear, which is why we are sent (Romans 10:14).',
-        'Say this, and then turn it round kindly: the person asking has heard. The question for them is what they will do with it.',
+        'Say this, and then turn it around kindly: the person asking has heard. The question for them is what they will do with it.',
       ],
       references: ['Genesis 18:25', '1 Timothy 2:3-4', 'Ezekiel 33:11', 'Romans 1:20', 'Romans 2:14-15', 'Luke 12:47-48', 'Acts 17:26-27', 'Acts 10:1-6', 'Acts 10:34-35', 'Romans 10:14'],
     },
@@ -45,7 +45,7 @@ export const jesusOnlyWay: Topic = {
       body: [
         'A God who did not care about evil would not be loving. We want judges to care about justice; we are right to be angry at cruelty. God’s judgment is his settled opposition to everything that destroys what he loves.',
         'Jesus, the kindest man who ever lived, spoke about judgment more plainly than anyone in the Bible. He described two destinations, “eternal punishment” and “eternal life” (Matthew 25:46), and told people who assumed they were safe, “unless you repent, you too will all perish” (Luke 13:3).',
-        'Hell is not God refusing people who want him. It is God finally giving people what they have insisted on: life without him. The light came into the world, and people preferred the darkness (John 3:16-19).',
+        'The Bible speaks of hell in two ways. It is God’s just sentence on evil: “Depart from Me” (Matthew 25:41). It is also God giving people what they insisted on, life without him. The light came into the world, and people preferred the darkness (John 3:16-19). Jesus warned of a day when the door will be shut and some will knock too late (Luke 13:25-28). But today it is open: “the one who comes to Me I will never drive away” (John 6:37).',
         'And the judge is the one who took the judgment. The cross shows that God would sooner bear the penalty himself than see us bear it. No one will be able to say that God did not care.',
       ],
       references: ['Matthew 25:46', 'Luke 13:3', 'John 3:16-19', '2 Peter 3:9', 'Acts 17:30-31'],
@@ -75,7 +75,7 @@ export const jesusOnlyWay: Topic = {
           followUps: [
             {
               reply: 'The medicine comparison assumes the religions differ. At bottom they all teach the same thing: love God and be good to people. They are different paths up one mountain.',
-              answer: 'They share a good deal of moral teaching, but on the central questions they contradict each other. Christianity says Jesus died on a cross and rose, while the Quran says “they did not kill him, nor did they crucify him” (Quran 4:157). Judaism says he was not the Messiah, and classical Buddhism has no creator at all. Those cannot all be right. To say they are really the same is not respect, because it tells every one of them that they have misunderstood their own faith.',
+              answer: 'They share a good deal of moral teaching, but on the central questions they contradict each other. Christianity says Jesus died on a cross and rose, while the Quran says “they did not kill him, nor did they crucify him” (Quran 4:157, ClearQuran). Judaism says he was not the Messiah, and classical Buddhism has no creator at all. Those cannot all be right. To say they are really the same is not respect, because it tells every one of them that they have misunderstood their own faith.',
               followUps: [
                 {
                   reply: 'It is like the blind men and the elephant. One feels the trunk, another the leg, and each thinks he has the whole animal. Every religion has hold of part of the truth. It is arrogant to say yours is the whole.',
@@ -128,8 +128,8 @@ export const jesusOnlyWay: Topic = {
           ],
         },
         {
-          reply: 'What about babies who die, or people with severe learning disabilities? They cannot believe anything.',
-          answer: 'The Bible says little directly, so I will not say more than it does. When David’s infant son died, David said, “I will go to him, but he will not return to me” (2 Samuel 12:23). Jesus was indignant when children were kept from him, and said the kingdom of God belongs to such as these (Mark 10:14). Many Christians have concluded from this, and from the justice of God, that he receives them, and others at least hope so. If he does, they too are saved by Christ and by no one else.',
+          reply: 'What about babies who die, or people with severe intellectual disabilities? They cannot believe anything.',
+          answer: 'The Bible says little directly, so I will not say more than it does. When David’s infant son died, David said, “I will go to him, but he will not return to me” (2 Samuel 12:23). (In that story the child’s death is tied to David’s sin, and I would never say that of anyone else’s child.) Jesus was indignant when children were kept from him, and said the kingdom of God belongs to such as these (Mark 10:14). Many Christians have concluded from this, and from the justice of God, that he receives them, and others at least hope so. If he does, they too are saved by Christ and by no one else.',
         },
       ],
     },
@@ -137,8 +137,8 @@ export const jesusOnlyWay: Topic = {
       id: 'ow-3',
       objection: 'A loving God would never send anyone to hell.',
       response:
-        'I’d ask what the alternative is. A God who shrugs at cruelty and injustice is not more loving; he just doesn’t care about the victims. And the Bible’s picture is not of God dragging people away who want to be with him. It is of people who prefer life without him getting what they chose. The remarkable thing is how far he went so that no one need go there: he took the judgment on himself. “The Lord… is patient with you, not wanting anyone to perish” (2 Peter 3:9).',
-      keyPoints: ['Love without justice abandons victims.', 'Hell is life without God, chosen.', 'God bore the judgment himself.'],
+        'I’d ask what the alternative is. A God who shrugs at cruelty and injustice is not more loving; he just doesn’t care about the victims. The Bible says two things about hell. It is God’s just sentence on evil (Matthew 25:46), and it is people who preferred life without him getting what they chose (John 3:19). One day the door will be shut (Luke 13:25), but it is open now. The remarkable thing is how far he went so that no one need go there: he took the judgment on himself. “The Lord… is patient with you, not wanting anyone to perish” (2 Peter 3:9).',
+      keyPoints: ['Love without justice abandons victims.', 'Hell is God’s just sentence, and the life without him that people chose.', 'God bore the judgment himself.'],
       references: ['2 Peter 3:9', 'John 3:16-19', 'Ezekiel 33:11'],
       followUps: [
         {
@@ -147,7 +147,7 @@ export const jesusOnlyWay: Topic = {
           followUps: [
             {
               reply: 'Nobody would choose hell. If people could see clearly what they were choosing, every one of them would choose God. So either God has not made it clear, or the choice is not really free.',
-              answer: 'People choose what ruins them all the time: a grudge over a marriage, pride over an apology. And the choice is not between pleasure and pain. It is whether I will have God as God, admit that I need forgiving, and let him rule my life, and plenty of people say frankly that they do not want that. In Jesus’ story the rich man in torment never asks to be with God; he is still trying to send Lazarus on errands (Luke 16:24). C. S. Lewis wrote that “the doors of hell are locked on the inside.”',
+              answer: 'People choose what ruins them all the time: a grudge over a marriage, pride over an apology. And the choice is not between pleasure and pain. It is whether I will have God as God, admit that I need forgiving, and let him rule my life, and plenty of people say frankly that they do not want that. In Jesus’ story the rich man in torment begs for relief, and for his brothers to be warned, but he never asks to be with God (Luke 16:24-28). C. S. Lewis wrote that “the doors of hell are locked on the inside.” That is only part of the picture, since the story also has a great chasm that nobody can cross (Luke 16:26).',
               followUps: [
                 {
                   reply: 'Then a God who is all-loving and all-powerful would keep working until everyone came around. Some Christians believe exactly that.',
@@ -182,8 +182,8 @@ export const jesusOnlyWay: Topic = {
           answer: 'Good deeds are what we owed in the first place, so they cannot pay off the bad. A judge does not acquit a thief because he was kind to his mother. What we need is forgiveness, and that is a gift: “the gift of God is eternal life in Christ Jesus our Lord” (Romans 6:23).',
           followUps: [
             {
-              reply: 'Then the standard is unreasonable. Nobody is perfect. A fair God would not demand perfection from creatures he made imperfect. He would set a pass mark.',
-              answer: 'Where would he set it, and how would you ever know you had reached it? A pass mark gives nobody any peace, and it favors people who had an easy start. The standard is God’s own goodness because the destination is life with him, and heaven with our selfishness still in it would not be heaven. So he does not lower the standard; he meets it for us: “God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God” (2 Corinthians 5:21). That is better than a pass mark, because it is free.',
+              reply: 'Then the standard is unreasonable. Nobody is perfect. A fair God would not demand perfection from creatures he made imperfect. He would set a passing grade.',
+              answer: 'Where would he set it, and how would you ever know you had reached it? A passing grade gives nobody any peace, and it favors people who had an easy start. The standard is God’s own goodness because the destination is life with him, and heaven with our selfishness still in it would not be heaven. So he does not lower the standard; he meets it for us: “God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God” (2 Corinthians 5:21). That is better than a passing grade, because it is free.',
               followUps: [
                 {
                   reply: 'Then it is too easy. A murderer says sorry on his deathbed and is let in, while a decent unbeliever is shut out. That is not justice.',
@@ -211,7 +211,7 @@ export const jesusOnlyWay: Topic = {
         'The apostle Peter',
       ],
       answer: 1,
-      explanation: 'John 14:6.',
+      explanation: 'John 14:6. Matthew 11:27 says much the same.',
     },
     {
       id: 'ow-q2',
@@ -313,8 +313,8 @@ export const jesusOnlyWay: Topic = {
       id: 'ow-q10',
       question: 'How does the lesson describe hell?',
       options: [
-        'God shutting out people who long to be with him and ask to come in',
-        'God finally giving people what they insisted on: life without him',
+        'God punishing people for never having heard of Jesus',
+        'God’s just sentence, and the life without him that people insisted on',
         'A place of correction that everyone leaves in the end',
         'An idea the church added long after Jesus’ own teaching',
       ],
@@ -422,7 +422,7 @@ export const jesusOnlyWay: Topic = {
         'That missionaries have by now reached every remote village on earth',
       ],
       answer: 1,
-      explanation: 'Answer the question honestly, then turn it round kindly. They are not the person in the remote village.',
+      explanation: 'Answer the question honestly, then turn it around kindly. They are not the person in the remote village.',
     },
     {
       id: 'ow-q20',
@@ -622,7 +622,7 @@ export const jesusOnlyWay: Topic = {
       options: [
         'His settled opposition to all that destroys what he loves',
         'His anger at people who ask him hard questions about suffering',
-        'His refusal of people who truly want to be with him',
+        'His disappointment that people did not do a little better',
         'His punishment of those born in the wrong place',
       ],
       answer: 0,
@@ -722,7 +722,7 @@ export const jesusOnlyWay: Topic = {
         'Classical Buddhism and Christianity agree there is a creator of all',
       ],
       answer: 1,
-      explanation: 'Christianity says Jesus died on a cross and rose, while the Quran says “they did not kill him, nor did they crucify him” (Quran 4:157). Both cannot be right.',
+      explanation: 'Christianity says Jesus died on a cross and rose, while the Quran says “they did not kill him, nor did they crucify him” (Quran 4:157, ClearQuran). Both cannot be right.',
     },
     {
       id: 'ow-q45',
@@ -870,7 +870,7 @@ export const jesusOnlyWay: Topic = {
     },
     {
       id: 'ow-q57',
-      question: 'Some Christians hope God will keep working until everyone comes round. Why does the lesson not promise this?',
+      question: 'Some Christians hope God will keep working until everyone comes around. Why does the lesson not promise this?',
       options: [
         'No Christian teacher in history has ever held this view',
         'God’s love must override every refusal in the end',
@@ -906,11 +906,11 @@ export const jesusOnlyWay: Topic = {
     },
     {
       id: 'ow-q60',
-      question: 'Why is the standard God’s own goodness rather than a pass mark?',
+      question: 'Why is the standard God’s own goodness and not a passing grade?',
       options: [
         'The destination is life with him, and selfishness would spoil heaven',
         'God wants to show that no one can be saved at all',
-        'A pass mark would be far too easy for religious people',
+        'A passing grade would be far too easy for religious people',
         'God made us perfect, so he expects perfection back',
       ],
       answer: 0,
@@ -926,7 +926,7 @@ export const jesusOnlyWay: Topic = {
         'He grades everyone on a curve',
       ],
       answer: 1,
-      explanation: 'He does not lower the standard; he meets it for us (2 Corinthians 5:21). That is better than a pass mark, because it is free.',
+      explanation: 'He does not lower the standard; he meets it for us (2 Corinthians 5:21). That is better than a passing grade, because it is free.',
     },
     {
       id: 'ow-q62',

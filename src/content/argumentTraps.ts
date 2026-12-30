@@ -158,9 +158,9 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'Hostile or indifferent writers had no reason to mention Christians at all.', why: 'This would explain silence. It gives no reason to trust what they do say, which is what the argument needs.' },
       ],
       [
-        { text: 'Roman and Jewish writers within about a century confirm that Jesus rose from the dead and is the Son of God.', why: 'The lesson says to keep the claim modest: they confirm the frame of the story, not the resurrection.' },
+        { text: 'Writers outside the church, within about a century, confirm that Jesus rose from the dead and is the Son of God.', why: 'The lesson says to keep the claim modest: they confirm the frame of the story, not the resurrection.' },
         { text: 'Christian writers within about a century, beginning with Paul, confirm that Jesus was executed under Pilate and was soon worshiped.', why: 'The conclusion is about testimony from outside the church. Christian writers cannot supply that.' },
-        { text: 'Roman and Jewish writers within about a century confirm that there were Christians in the empire.', why: 'Too weak: nobody denies that Christians existed. The step needs what they say about Jesus’ execution and worship.' },
+        { text: 'Writers outside the church, within about a century, confirm that there were Christians in the empire.', why: 'Too weak: nobody denies that Christians existed. The step needs what they say about Jesus’ execution and worship.' },
       ],
       [
         { text: 'So the whole of the Gospel story is proved by writers who were not Christians.', why: 'This goes further than the premises. Outside writers confirm the outline, not the whole story.' },
@@ -231,18 +231,18 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'The Quran speaks with respect of the Torah and Gospel possessed by Jews and Christians in Muhammad’s day.', why: 'Too weak: respect is not enough. The dilemma needs the Quran to affirm those books as God’s authoritative word.' },
       ],
       [
-        { text: 'Those scriptures were preserved in some parts and corrupted in others.', why: 'The next two steps each take one side of an either-or. This gives them no either-or to work on.' },
+        { text: 'Those scriptures were preserved in some parts and corrupted in others.', why: 'Many Muslims hold this, so be ready for it. But the Quran never says which parts to trust, so here a book changed in part counts as corrupted.' },
         { text: 'Either those scriptures were preserved, or the Quran is the word of God.', why: 'These are not the two possibilities the next steps examine. They ask: preserved, or corrupted?' },
         { text: 'Either those scriptures were preserved until Muhammad’s day, or they were corrupted after it.', why: 'Both halves could be true together, so it is no real choice. The question is their state in Muhammad’s day.' },
       ],
       [
-        { text: 'If preserved, the Quran is false, because it affirms them as reliable and says God’s words cannot be changed.', why: 'Affirming preserved books would be no fault. On this side the trouble is that the Quran contradicts them.' },
+        { text: 'If preserved, the Quran is false, because it affirms them as God’s word and sends people to judge by them.', why: 'Affirming preserved books would be no fault. On this side the trouble is that the Quran contradicts them.' },
         { text: 'If preserved, the Bible is true, because it was copied centuries before Muhammad and still exists.', why: 'Being well preserved does not make a book true, and the step needed here is about the Quran.' },
         { text: 'If preserved, the Quran is false, because it contradicts them on every point they teach.', why: 'Overstated: the clash the lesson names is on the central points, Jesus’ death, deity and resurrection, not on everything.' },
       ],
       [
         { text: 'If corrupted, the Quran is false, because it contradicts them on Jesus’ death, deity and resurrection.', why: 'Contradicting corrupted books would be no fault. On this side the trouble is that the Quran affirms them.' },
-        { text: 'If corrupted, the Bible is false, because God’s words cannot be changed.', why: 'Wrong subject: this step must say what follows for the Quran if the books it affirms were corrupted.' },
+        { text: 'If corrupted, the Bible is false, because the Quran sends people to judge by it.', why: 'Wrong subject: this step must say what follows for the Quran if the books it affirms were corrupted.' },
         { text: 'If corrupted, the Quran is harder to check, because the books that it tells people to consult can no longer be trusted.', why: 'Too weak: the Quran affirms those books, so their corruption would make it mistaken, not merely hard to check.' },
       ],
       [
@@ -503,7 +503,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'Hebrews and Revelation were never questioned, because every church had received them from the beginning.', why: 'The lesson says to be honest about the edge: both were questioned, each in a different half of the church.' },
-        { text: 'Hebrews was questioned, and was received because, over time, the churches became certain that Paul wrote it.', why: 'The lesson gives a different reason: its writer stood close to the apostles. Origen said only God knows who wrote it.' },
+        { text: 'Hebrews was questioned, and was received because a copy was found with its author’s name on it.', why: 'Hebrews has never carried its author’s name. Origen said that only God knows who wrote it.' },
         { text: 'Hebrews and Revelation were questioned, and were received because the synods at Hippo and Carthage voted them in.', why: 'The lesson says the synods recorded an agreement that had grown up. They did not create one.' },
       ],
       [

@@ -46,7 +46,7 @@ export default function ReminderCard({ offer = false, brief = false }: { offer?:
   );
   const help = blocked && (
     <p className="reminder-blocked" role="status">
-      Notifications are turned off for this app. Turn them on in your phone’s settings, then come back and switch the reminder on.
+      Notifications are turned off for this app. Turn them on in your phone’s settings, then come back and {offer ? 'tap “Remind me” again' : 'switch the reminder on'}.
     </p>
   );
 
@@ -58,10 +58,10 @@ export default function ReminderCard({ offer = false, brief = false }: { offer?:
         {help}
         <div className="row">
           {time}
-          {!s.on && !blocked && (
+          {!s.on && (
             <>
               <EdButton variant="primary" onClick={() => void turn(true)}>Remind me</EdButton>
-              {!brief && <EdButton variant="ghost" onClick={() => save({ ...s, asked: true })}>No thanks</EdButton>}
+              {!brief && !blocked && <EdButton variant="ghost" onClick={() => save({ ...s, asked: true })}>No thanks</EdButton>}
             </>
           )}
         </div>

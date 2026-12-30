@@ -12,7 +12,7 @@ export const islamicDilemma: Topic = {
       body: [
         'The Quran repeatedly affirms the Torah (Tawrat) and the Gospel (Injil) as revelations from God: “He revealed the Torah and the Gospel” (Quran 3:3). It says the Gospel contains “guidance and a light” (Quran 5:46).',
         'Crucially, it treats these scriptures as available and authoritative in Muhammad’s own day. “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47). Jews are asked why they come to Muhammad for judgment “when they have the Torah, wherein Allah hath delivered judgment” (Quran 5:43).',
-        'It even tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel” (Quran 5:68, ClearQuran). And it tells Muhammad, if in doubt, to “question those who read the Scripture (that was) before thee” (Quran 10:94).',
+        'It even tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel, and what is revealed to you from your Lord” (Quran 5:68, ClearQuran). And it tells Muhammad, if in doubt, to “question those who read the Scripture (that was) before thee” (Quran 10:94).',
         'And the Quran insists that no one can change God’s words (Quran 6:34, 6:115, 10:64, 18:27). Expect the reply that commentators such as Ibn Kathir read most of these verses as speaking of God’s decrees and promises, not of written scripture. Pickthall himself translates Quran 6:34 as “the decisions of Allah,” though the Arabic word in all four verses is the ordinary one for “words.”',
       ],
       references: ['Quran 3:3', 'Quran 5:43-48', 'Quran 5:68', 'Quran 10:94', 'Quran 6:115', 'Quran 18:27'],
@@ -36,13 +36,13 @@ export const islamicDilemma: Topic = {
         'The Bible that Christians possessed in the seventh century is in substance the same Bible we have today: Greek Bibles such as the fourth-century Codex Sinaiticus (the complete New Testament and about half the Old) and Codex Vaticanus (most of both) were copied centuries before Muhammad and still exist. And that Bible teaches that Jesus is the divine Son of God who died on the cross for sins and rose again (John 1:1-14; 1 Corinthians 15:3-4).',
         'So either the Torah and Gospel in Christian hands were reliable in Muhammad’s day, or they were not.',
         'If they were reliable, Islam is false — because the Quran contradicts them on the most central points (the crucifixion, Jesus’ deity, salvation).',
-        'If they were not reliable, Islam is false — because the Quran tells Christians to judge by a Gospel they supposedly don’t have, and tells Muhammad to check his revelation against corrupted books, and claims no one can change God’s words.',
+        'If they were not reliable, Islam is false — because the Quran tells Christians to judge by a Gospel they supposedly don’t have, and tells Muhammad to check his revelation against corrupted books.',
       ],
       argument: [
         'The Quran affirms that the Torah and Gospel possessed by Jews and Christians in Muhammad’s day were God’s inspired and authoritative word.',
         'Either those scriptures were preserved, or they were corrupted.',
         'If preserved, the Quran is false, because it contradicts them on Jesus’ death, deity and resurrection.',
-        'If corrupted, the Quran is false, because it affirms them as reliable and says God’s words cannot be changed.',
+        'If corrupted, the Quran is false, because it affirms them as God’s word and sends people to judge by them.',
         'Therefore, either way, the Quran is not the word of God.',
       ],
       references: ['John 1:1-14', '1 Corinthians 15:3-4', 'Isaiah 40:8', 'Matthew 24:35'],
@@ -86,7 +86,7 @@ export const islamicDilemma: Topic = {
               followUps: [
                 {
                   reply: 'They could tell by the Quran. To judge by the Gospel is to accept Muhammad, whom they find foretold in it (Quran 7:157). Ibn Kathir explains the verse that way.',
-                  answer: 'Ibn Kathir does give that reading: they are to believe all that is in it, including the news of Muhammad. (His other reading applies the verse to the Gospel’s people in their own time.) Notice what it grants. The book in Jewish and Christian hands in the seventh century is called the Torah and the Gospel, and Muhammad is said to be described in the Torah and the Gospel that are “with them” (Quran 7:157). So the book was sound enough to be evidence for Muhammad. That same book says Jesus was crucified and rose. It cannot be reliable when it is wanted as a witness and corrupt when it disagrees.',
+                  answer: 'Ibn Kathir does give that reading: they are to believe all that is in it, including the news of Muhammad. Notice what it grants. The book in Jewish and Christian hands in the seventh century is called the Torah and the Gospel, and Muhammad is said to be described in the Torah and the Gospel that are “with them” (Quran 7:157). So the book was sound enough to be evidence for Muhammad. That same book says Jesus was crucified and rose. It cannot be reliable when it is wanted as a witness and corrupt when it disagrees.',
                   followUps: [
                     {
                       reply: 'Allah preserved the prophecies of Muhammad in it and let the rest be changed. The Comforter whom Jesus promised in John is Muhammad.',
@@ -108,6 +108,10 @@ export const islamicDilemma: Topic = {
             },
           ],
         },
+        {
+          reply: 'In the reading of Hamza the verse says, “so that the People of the Gospel might judge.” It tells why Jesus was given the Gospel. It is not a command to Christians in Muhammad’s day.',
+          answer: 'That is an accepted reading, and Ibn Kathir gives that sense first. Most readers have it as a command, and al-Tabari says the two are close in meaning. But set the verse aside if you wish. The same surah tells the People of the Scripture that they have no basis until they uphold the Torah and the Gospel (Quran 5:68, ClearQuran), and it asks why the Jews come to Muhammad “when they have the Torah” (Quran 5:43). Those verses speak of his own day, so the question is still there.',
+        },
       ],
       objection: 'The Injil the Quran mentions was the original revelation given to Jesus, which is now lost.',
       response:
@@ -120,7 +124,7 @@ export const islamicDilemma: Topic = {
       followUps: [
         {
           reply: 'Then it was corrupted before Muhammad.',
-          answer: 'Then the Quran affirmed a corrupt book. It says it confirms what is “with” them (Quran 2:41) and that no one can change Allah’s words (Quran 6:115). Either way the Quran is mistaken.',
+          answer: 'Then the Quran affirmed a corrupt book. It says it confirms what is “with” them (Quran 2:41). Either way the Quran is mistaken.',
           followUps: [
             {
               reply: '“Confirming” means the Quran confirms that Allah once sent a Torah and a Gospel. It does not vouch for the copies the Jews and Christians had.',
@@ -252,7 +256,7 @@ export const islamicDilemma: Topic = {
                   followUps: [
                     {
                       reply: 'He used the Torah only to expose the Jews from their own book. That does not mean he accepted it.',
-                      answer: 'The Quran does not speak of it that way. It asks why they come to Muhammad “when they have the Torah, wherein Allah hath delivered judgment” (Quran 5:43). That is Allah’s description of the scroll in their hands. And the law Muhammad found in it is still there: Deuteronomy 22:22-24 prescribes death for adultery and names stoning. The Torah on that table is the Torah we read today.',
+                      answer: 'The Quran does not speak of it that way. It asks why they come to Muhammad “when they have the Torah, wherein Allah hath delivered judgment” (Quran 5:43). That is how the Quran itself describes the scroll in their hands. And the law Muhammad found in it is still there: Deuteronomy 22:22-24 prescribes death for adultery and names stoning. On that point the Torah they opened says what ours says today.',
                     },
                   ],
                 },
@@ -651,7 +655,7 @@ export const islamicDilemma: Topic = {
         'Islam is false, since the Quran told people to judge by them',
       ],
       answer: 3,
-      explanation: 'If they were not reliable, Islam is false, because the Quran tells Christians to judge by a Gospel they supposedly don’t have and claims no one can change God’s words.',
+      explanation: 'If they were not reliable, Islam is false, because the Quran tells Christians to judge by a Gospel they supposedly don’t have.',
     },
     {
       id: 'id-q33',
