@@ -298,6 +298,8 @@ export const ARGUMENTS: Argument[] = [
 export interface TimelineEvent {
   id: string;
   topicId: string;
+  /** Other lessons that date the same thing. */
+  also?: string[];
   /** What happened or was written. */
   label: string;
   /** Year for ordering: negative for BC. */

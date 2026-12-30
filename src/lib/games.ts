@@ -2,7 +2,8 @@ import type { FollowUp, Objection, Topic } from '../content';
 import type { TimelineEvent } from '../content/games';
 import { sentences } from './sentences';
 import { shuffle } from './shuffle';
-import { TRAPS } from '../content/argumentTraps';
+import { MORE_ARGUMENTS } from '../content/arguments';
+import { TRAPS, type Trap } from '../content/argumentTraps';
 import { OTHER_WAYS } from '../content/ways';
 
 /** One turn of a conversation: what the other person says, and the lesson's answer to it. */
@@ -126,11 +127,13 @@ export function drawHand(events: readonly TimelineEvent[], size = HAND): Timelin
   return hand.length === size ? hand : fitting([...events].sort((a, b) => a.year - b.year));
 }
 
-/** A lesson's numbered argument: premises, then the conclusion. */
+/** An argument a lesson makes, step by step: premises, then the conclusion. */
 export interface LessonArgument {
   topic: Topic;
   heading: string;
   steps: string[];
+  /** Near misses written for each step. */
+  traps?: Trap[][];
 }
 
 /** An argument with one step taken out, to be chosen from a list. */
@@ -145,9 +148,13 @@ export interface GapQuestion {
   whys: (string | undefined)[];
 }
 
-/** Every numbered argument in these topics' lessons. */
+/** Every argument in these topics' lessons: those the lessons number, and those they make in running text. */
 export const argumentsOf = (topics: Topic[]): LessonArgument[] =>
-  topics.flatMap((topic) => topic.lesson.flatMap((s) => (s.argument && s.argument.length >= 3 ? [{ topic, heading: s.heading, steps: s.argument }] : [])));
+  topics.flatMap((topic) => [
+    ...topic.lesson.flatMap(({ heading, argument: steps }) =>
+      (steps && steps.length >= 3 ? [{ topic, heading, steps, traps: TRAPS.find((t) => t.topicId === topic.id && t.heading === heading)?.traps }] : [])),
+    ...MORE_ARGUMENTS.filter((a) => a.topicId === topic.id).map(({ heading, steps, traps }) => ({ topic, heading, steps, traps })),
+  ]);
 
 /**
  * Takes one step out of an argument, `gap` or else any. Wrong options are steps from other arguments in the same role
@@ -162,7 +169,7 @@ export function gapQuestion(argument: LessonArgument, all: LessonArgument[], cou
   const sameRole = others.flatMap((a) => (conclusion ? [a.steps[a.steps.length - 1]] : a.steps.slice(0, -1)));
   const otherRole = others.flatMap((a) => (conclusion ? a.steps.slice(0, -1) : [a.steps[a.steps.length - 1]]));
   // Written near misses come first: they look like the missing step and fail as it. Steps from other arguments fill any gap.
-  const traps = shuffle(TRAPS.find((t) => t.topicId === argument.topic.id && t.heading === argument.heading)?.traps[gap] ?? []);
+  const traps = shuffle(argument.traps?.[gap] ?? []);
   const why = new Map(traps.map((t) => [t.text, t.why]));
   const wrong: string[] = [];
   for (const step of [...traps.map((t) => t.text), ...sameRole, ...otherRole]) {

@@ -36,8 +36,8 @@ export type Card = { key: string } & (
   | { kind: 'reply'; topicId: string; says: string; comeback: boolean; earlier?: string; options: string[]; answer: number; full: string }
   /** An argument with one step missing, and the steps that might fill it. */
   | { kind: 'build'; topicId: string; steps: string[]; gap: number; options: string[]; answer: number; whys: (string | undefined)[] }
-  /** A place marked on a lesson's map. */
-  | { kind: 'place'; topicId: string; view: MapView; options: string[]; answer: number }
+  /** A place on a lesson's map, marked there or told by a `clue`. The `fact` is what the lesson says of it, for afterward. */
+  | { kind: 'place'; topicId: string; view: MapView; clue?: string; fact?: string; options: string[]; answer: number }
   /** A key line with one word left out, to be typed. */
   | { kind: 'gap'; id: string; topicId: string; title: string; before: string; word: string; after: string }
   /** Things to put in order. `items` are in the right order; `shown` is the order they are laid out in. */
@@ -112,7 +112,7 @@ export function datesCard(events: readonly TimelineEvent[]): Card {
 
 /** What the games remember of an event, a place or a step: its card's key, or for events in order one key for each. */
 export const eventKey = (e: Pick<TimelineEvent, 'id'>): string => `d:${e.id}`;
-export const placeKey = (p: Pick<Place, 'name'>): string => `p:${p.name}`;
+export const placeKey = (p: Pick<Place, 'name'>, toldIn?: string): string => (toldIn ? `w:${toldIn}:${p.name}` : `p:${p.name}`);
 export const replyKey = (e: Pick<Exchange, 'id'>): string => `e:${e.id}`;
 export const stepKey = (a: LessonArgument, gap: number): string => `b:${a.topic.id}:${a.heading}:${gap}`;
 
@@ -124,7 +124,7 @@ export const buildCard = ({ argument, gap, options, answer, whys }: GapQuestion)
   key: stepKey(argument, gap), kind: 'build', topicId: argument.topic.id, steps: argument.steps, gap, options, answer, whys,
 });
 
-export const placeCard = ({ topicId, target, view, options, answer }: MapQuestion): Card => ({ key: placeKey(target), kind: 'place', topicId, view, options, answer });
+export const placeCard = ({ target, ...q }: MapQuestion): Card => ({ key: placeKey(target, q.clue && q.topicId), kind: 'place', ...q });
 
 /** Where to go from card `i` once it is dealt with: the first card after it that is not `done`, or past the last. */
 export function nextOpen(done: readonly boolean[], i: number): number {

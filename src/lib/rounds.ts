@@ -5,7 +5,7 @@ import {
 } from './cards';
 import { dueObjections, objectionsIn, type Drill } from './due';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, HAND } from './games';
-import { mapQuestion, placesIn } from './mapGame';
+import { factOf, mapQuestion, placesIn } from './mapGame';
 import { topicStarted } from './path';
 import { isDue, type Progress } from './progress';
 import { drawQuestions, dueIn } from './quizDraw';
@@ -44,8 +44,13 @@ export const praise = <T>(share: number, [all, most, fewer]: readonly [T, T, T])
 /* ---------- Games ---------- */
 
 const claimsOf = (t: Topic): Argument[] => ARGUMENTS.filter((a) => a.topicId === t.id);
-const eventsOf = (t: Topic): TimelineEvent[] => TIMELINE.filter((e) => e.topicId === t.id);
-const mappedIn = (t: Topic) => placesIn(t.id).map((place) => ({ place, topicId: t.id }));
+const eventsOf = (t: Topic): TimelineEvent[] => TIMELINE.filter((e) => e.topicId === t.id || e.also?.includes(t.id));
+/** Each place on a lesson's map, to be asked for by its mark and, where the lesson says what happened there, by that. */
+const mappedIn = ({ id: topicId }: Topic) =>
+  placesIn(topicId).flatMap((place) => [{ topicId, place, told: false }, ...(factOf(topicId, place) ? [{ topicId, place, told: true }] : [])]);
+
+/** The events these lessons date, each once. */
+const datedIn = (ts: Topic[]): TimelineEvent[] => [...new Set(ts.flatMap(eventsOf))];
 
 /** The games that ask about one kind of thing, which not every lesson has. */
 export type GameId = 'sort' | 'build' | 'map' | 'timeline';
@@ -55,7 +60,7 @@ const ENOUGH: Record<GameId, (lessons: Topic[]) => boolean> = {
   sort: (ts) => ts.flatMap(claimsOf).length >= 5,
   build: (ts) => argumentsOf(ts).length >= 3,
   map: (ts) => new Set(ts.flatMap(mappedIn).map((x) => x.place.name)).size >= 5,
-  timeline: (ts) => drawHand(ts.flatMap(eventsOf)).length === HAND,
+  timeline: (ts) => drawHand(datedIn(ts)).length === HAND,
 };
 
 /** How many more lessons of this scope the learner has to begin before a game can be played on what they have met: 0 when it is open. */
@@ -85,11 +90,12 @@ export function buildRound(scope: Topic[], p: Progress): Card[] {
 
 /** Up to eight places from the lessons' maps. One that several lessons name is asked about once. */
 export const mapRound = (scope: Topic[], p: Progress): Card[] =>
-  shuffle(firstOf(8, (x) => x.place.name, inTurn(lessonsFor('map', scope, p).flatMap(mappedIn), 8, (x) => placeKey(x.place), p))).map((x) => placeCard(mapQuestion(x.topicId, x.place)));
+  shuffle(firstOf(8, (x) => x.place.name, inTurn(lessonsFor('map', scope, p).flatMap(mappedIn), 8, (x) => placeKey(x.place, x.told ? x.topicId : undefined), p))).map((x) =>
+    placeCard(mapQuestion(x.topicId, x.place, x.told)));
 
 /** Up to three hands of events, none dealt twice. */
 export function timelineRound(scope: Topic[], p: Progress): Card[] {
-  const events = lessonsFor('timeline', scope, p).flatMap(eventsOf);
+  const events = datedIn(lessonsFor('timeline', scope, p));
   const count = HAND * Math.min(3, Math.floor(events.length / HAND));
   const ranked = inTurn(events, count, eventKey, p);
   // Those to be asked now are mixed first, so that what was missed together is not all dealt together again.

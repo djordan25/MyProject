@@ -1,4 +1,4 @@
-import { MAP_X_SCALE } from '../content/mapLand';
+import { OLD_WORLD, UNITED_STATES } from '../content/mapLand';
 import type { Place } from '../content/maps';
 
 export interface Pin {
@@ -19,13 +19,21 @@ export interface MapView {
   /** One hundredth of the view width: the unit for badge and line sizes. */
   u: number;
   pins: Pin[];
+  /** Drawn on the map of the United States, and not on the one from Europe to India. */
+  usa: boolean;
 }
 
 const ASPECT = 1.5;
 const MIN_H = 7;
 
-/** A place's position on the map, in the same units as the land. */
-export const onMap = (p: Place) => ({ x: p.lon * MAP_X_SCALE, y: -p.lat });
+/** Whether a place is on the map of the United States. */
+export const inUsa = (p: Pick<Place, 'lon'>): boolean => p.lon < -60;
+
+/** The land a view is drawn on. */
+export const landOf = (view: Pick<MapView, 'usa'>) => (view.usa ? UNITED_STATES : OLD_WORLD);
+
+/** A place's position on its map, in the same units as the land. */
+export const onMap = (p: Place) => ({ x: p.lon * landOf({ usa: inUsa(p) }).scale, y: -p.lat });
 
 /** Frames the places with a margin and spreads badges that would overlap. Coordinates match the land path. */
 export function layoutMap(places: Place[]): MapView {
@@ -60,5 +68,5 @@ export function layoutMap(places: Place[]): MapView {
     }
     if (!moved) break;
   }
-  return { x: cx - w / 2, y: cy - h / 2, w, h, u, pins };
+  return { x: cx - w / 2, y: cy - h / 2, w, h, u, pins, usa: places.some(inUsa) };
 }
