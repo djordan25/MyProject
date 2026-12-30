@@ -21,7 +21,7 @@ interface Props {
  * last one, in the phone app, says how the app is paid for.
  */
 export default function Intro({ start, onDone, onTip }: Props) {
-  const grounds: Ground[] = ['idea', 'objection', 'scripture', 'finish', ...(isNative ? ['recite' as const] : [])];
+  const grounds: Ground[] = ['idea', 'objection', 'scripture', 'finish', 'read', ...(isNative ? ['recite' as const] : [])];
   const [at, setAt] = useKept('intro', () => 0);
   const [from] = useState(at);
   const ground = grounds[at];
@@ -73,13 +73,20 @@ export default function Intro({ start, onDone, onTip }: Props) {
             <ReminderCard offer brief />
           </>
         ))}
-        {isNative && card(4, 'Free for everyone', (
+        {card(4, 'A tool, not a substitute', (
+          <>
+            <div className="intro-beyond" aria-hidden><i><EdIcon name="BookOpen" size="lg" /></i><i><EdIcon name="Users" size="lg" /></i><i><EdIcon name="MessagesSquare" size="lg" /></i></div>
+            <h2>A tool, not a substitute</h2>
+            <p className="flead">This app helps you practice. It can’t replace reading your Bible, praying, being part of a church, or talking with real people. Let it send you back to them.</p>
+          </>
+        ))}
+        {isNative && card(5, 'Free for everyone', (
           <>
             <Seal size={72} />
             <h2>Free for everyone</h2>
             <p className="flead">No ads, no account, and no lesson costs anything. If you’d like to help make projects like this possible, you can leave a tip. It’s never required.</p>
           </>
-        ), <>{next(4)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
+        ), <>{next(5)}<CardButton variant="secondary" onClick={onTip}>Leave a tip</CardButton></>)}
       </EdSwipeFeed>
     </div>
   );

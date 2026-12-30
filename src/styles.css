@@ -926,6 +926,10 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 @keyframes intro-swipe { 0%, 30% { transform: none; opacity: 1; } 55% { transform: translateY(-64px); opacity: 0; } 56% { transform: translateY(15px) scale(0.92); opacity: 0; } 80%, 100% { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .intro-swipe i:nth-child(3) { animation: none; } }
 /* Three stops of the road: one passed, the one to take now, and one still ahead. */
+/* What the app does not replace: a Bible, a church, and conversations. */
+.intro-beyond { align-self: center; display: flex; margin-bottom: var(--ed-space-6); }
+.intro-beyond i { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: #fff; color: var(--at-feed-idea); border: 4px solid var(--at-feed-idea); }
+.intro-beyond i + i { margin-left: -12px; }
 .intro-path { position: relative; align-self: center; display: flex; align-items: center; justify-content: space-between; width: min(260px, 74vw); margin-bottom: var(--ed-space-6); }
 .intro-path::before { content: ''; position: absolute; inset: 50% 20px auto; height: 4px; margin-top: -2px; border-radius: 2px; background: linear-gradient(90deg, var(--at-rubric) 50%, rgb(20 24 29 / 0.18) 50%); }
 .intro-path i { position: relative; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #fff; color: #5b6470; border: 4px solid rgb(20 24 29 / 0.18); }

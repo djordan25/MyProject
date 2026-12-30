@@ -56,6 +56,7 @@ export default function Play() {
       <div className="tiles">
         {GAMES.map((g) => <Tile key={g.to} to={g.to} icon={g.icon} on={g.on}>{g.title}</Tile>)}
       </div>
+      <p className="focus-line">The best practice is with a real person. Afterward, write down how it went in <Link to="/journal">Conversations</Link>.</p>
       <p className="focus-line">Every dated event in the lessons is on <Link to="/timeline">the whole timeline</Link>.</p>
       {bosses.length + exams.length > 0 && (
         <>

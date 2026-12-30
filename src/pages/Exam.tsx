@@ -121,7 +121,7 @@ function Paper({ track, attempt, onChange, onAgain, onReview }: { track: Track; 
       {card ? <CardView key={card.key} card={card} answer={undefined} blind onAnswer={answer} onNext={leave} /> : (
         <EndCard
           key="end" finale={passed && 'track'} title={passed ? 'Exam passed' : 'Not this time'}
-          line={`${passed ? 'You answered from the whole track.' : `You need ${Math.ceil(items.length * EXAM_PASS)} of ${items.length} to pass.`}${right < items.length ? ' The questions you missed will come back in your reviews.' : ''}`}
+          line={`${passed ? 'You answered from the whole track. Real people will ask more than this, so keep reading your Bible.' : `You need ${Math.ceil(items.length * EXAM_PASS)} of ${items.length} to pass.`}${right < items.length ? ' The questions you missed will come back in your reviews.' : ''}`}
           tally={[[`${right}/${items.length}`, 'right'], [pct(EXAM_PASS), 'to pass']]}
           actions={passed ? <>{done}{review}{again}</> : <>{review}{again}{done}</>}
         />

@@ -78,7 +78,7 @@
     button(/skeptical/i).click();
     check('answering it shows how the app works', await until(() => !document.querySelector('.welcome') && document.querySelector('.intro .fcard'), 10));
     await shot('1-how');
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 5; i++) {
       document.querySelectorAll('.intro .fcard')[i].querySelector('[data-next]').click();
       await sleep(1200);
       if (i > 0) await shot(`1-how-${i + 2}`);

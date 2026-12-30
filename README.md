@@ -47,6 +47,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 ## Lessons
 
 - **Its next cards** (`/learn/:topicId`, `src/pages/LessonRound.tsx`): Start or Continue the lesson deals its next cards full screen, as Today does: parts to read, a question on each, objections to answer. The round ends by saying what is still left to clear the lesson, and can go straight on. It writes to the same record as Today, which then leaves out the cards already done.
+- **A tool, not a substitute:** the app says that it does not replace reading the Bible, prayer, a church or real conversations, and points to them: in the introduction, when a day's practice is done (a different line each day, `src/lib/beyond.ts`), when a final exam is passed, on the Practice page and on the About page. These invite and never scold.
 - **The lesson page** (`/topic/:topicId`): how far along it is, the three things that clear it (read it, answer its objections, 80% on its questions), and what can be looked up: the whole text on one page, the objections with their full answers, a printable summary with room for notes, and the memory exercises.
 - **Go deeper:** on a card that has been read, opens the part it came from over the feed. “Read the whole lesson here” shows the rest of it in the same place, and closing it goes back to the card.
 - **Quotation cards:** a scripture quotation that ends its sentence is set apart as a card, colored by source (Bible, Quran, hadith).
