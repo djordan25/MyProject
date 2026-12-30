@@ -5,7 +5,6 @@ import { Directory, Filesystem } from '@capacitor/filesystem';
 import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
 import { LocalNotifications } from '@capacitor/local-notifications';
 import { Share } from '@capacitor/share';
-import { SplashScreen } from '@capacitor/splash-screen';
 import { KeepAwake } from '@capacitor-community/keep-awake';
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
 import { NativePurchases, PURCHASE_TYPE, type Product, type Transaction } from '@capgo/native-purchases';
@@ -16,6 +15,7 @@ import { currentProgress, onProgress } from '../lib/progress';
 import { getAudience } from '../lib/profile';
 import { ANDROID_PLAN_PRODUCT, loadSupport, PLANS, saveSupport, TIP_IDS, type IconId, type PlanId } from '../lib/support';
 import { visit } from '../lib/visit';
+import { leaveLaunchScreen } from './launch';
 import { flush } from './storage';
 
 const quiet = () => undefined;
@@ -298,5 +298,5 @@ export function connect(): void {
   });
   arrive();
   void useUpTips().catch(quiet);
-  requestAnimationFrame(() => requestAnimationFrame(() => void SplashScreen.hide().catch(quiet)));
+  leaveLaunchScreen();
 }

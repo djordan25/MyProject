@@ -889,6 +889,16 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
 .opening .flead { animation: reveal-in 0.5s var(--at-ease) 3.22s backwards; }
 .opening .fbtn { animation: reveal-in 0.5s var(--at-ease) 3.34s backwards; }
 .opening.lifting { animation: welcome-lift 0.6s cubic-bezier(0.5, 0, 0.15, 1) 0.06s forwards; }
+/* Every later time, the app's own copy of the launch screen goes away over the page (src/native/launch.ts). It looks as the
+   phone's does, so it goes by the phone's colors and not by the app's. */
+.launch { --mark: 22.58vmax; position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; background: #f8fafd; color: #c74c3d; pointer-events: none; }
+.launch.android { --mark: 164px; }
+@media (prefers-color-scheme: dark) { .launch { background: #0e1216; } }
+.launch svg { width: var(--mark); height: var(--mark); }
+.launch.leaving { mask: radial-gradient(circle, transparent var(--hole), #000 calc(var(--hole) + 1px)); animation: launch-open 0.56s cubic-bezier(0.5, 0, 0.4, 1) 0.36s forwards; }
+.launch.leaving svg { animation: opening-press 0.4s ease-in-out 0.12s; }
+@property --hole { syntax: '<length>'; inherits: false; initial-value: -1px; }
+@keyframes launch-open { to { --hole: 72vmax; } }
 @keyframes opening-page { from { background: #f8fafd; } }
 [data-theme='dark'] .opening:not(.lifting) { animation-name: opening-night; }
 @keyframes opening-night { from { background: #0e1216; } }
