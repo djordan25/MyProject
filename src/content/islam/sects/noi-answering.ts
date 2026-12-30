@@ -986,18 +986,6 @@ export const noiAnswering: Topic = {
       explanation: 'Deuteronomy 18:21-22: when a prophet’s message does not come to pass, the LORD has not spoken it. The dates 1914, 1965-66 and 1970 are long past.',
     },
     {
-      id: 'noa-q51',
-      question: 'What does the Nation’s statement of belief say about the resurrection?',
-      options: [
-        'It is a physical resurrection at the end of the age',
-        'It is a mental resurrection, not a physical one',
-        'It happens at death, when the soul goes to heaven',
-        'It is a raising of the body that comes with the mind',
-      ],
-      answer: 1,
-      explanation: 'The statement of belief says the resurrection is “not in physical resurrection but mental resurrection.”',
-    },
-    {
       id: 'noa-q52',
       question: 'What does the lesson say knowledge of self can and cannot do?',
       options: [

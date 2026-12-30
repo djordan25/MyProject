@@ -923,18 +923,6 @@ export const noiOverview: Topic = {
       explanation: 'They examined the Scriptures every day to see if Paul’s teaching was true. The Bible asks to be tested in the open, and the same test applies to Elijah Muhammad.',
     },
     {
-      id: 'noi-q49',
-      question: 'What does the lesson say about Jesus’ words on knowing a tree by its fruit?',
-      options: [
-        'They promise that good works prove a teaching true',
-        'They refer only to the fruit of the Spirit in believers',
-        'They show that clean living proves who God is',
-        'They warn about prophets, and go on to “I never knew you”',
-      ],
-      answer: 3,
-      explanation: 'Jesus said them as a warning about prophets (Matthew 7:15-16) and went on to say that many who did mighty works would hear, “I never knew you.”',
-    },
-    {
       id: 'noi-q50',
       question: 'What event of 1975 does the lesson cite to show that a teaching can help people and still be false?',
       options: [

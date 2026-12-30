@@ -713,18 +713,6 @@ export const quranistAnswering: Topic = {
       explanation: 'Khalifa added himself, Parwez handed open questions to the state, and others leave each reader to decide.',
     },
     {
-      id: 'qra-q38',
-      question: 'What did Ghulam Ahmad Parwez do with the questions the Quran leaves open?',
-      options: [
-        'Left them to each reader',
-        'Handed them to the state',
-        'Settled them by the code 19',
-        'Gave them to al-Azhar',
-      ],
-      answer: 1,
-      explanation: 'Parwez handed the open questions to the state. Others leave every reader to decide for himself.',
-    },
-    {
       id: 'qra-q39',
       question: 'On the Quran alone, how much does a Quran-only Muslim know about Muhammad, by the lesson’s comparison?',
       options: [

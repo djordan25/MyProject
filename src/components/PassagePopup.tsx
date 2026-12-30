@@ -103,6 +103,7 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
     window.addEventListener('pointerdown', onDown);
     window.addEventListener('resize', place);
     window.addEventListener('scroll', place, true);
+    box.current?.focus({ preventScroll: true });
     return () => {
       window.removeEventListener('keydown', onKey);
       window.removeEventListener('pointerdown', onDown);
@@ -110,10 +111,6 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
       window.removeEventListener('scroll', place, true);
     };
   }, [anchor, onClose, place]);
-
-  // On a wide screen it cannot take the keyboard until it has its place, because it is hidden before that.
-  const placed = pos !== null;
-  useEffect(() => box.current?.focus({ preventScroll: true }), [anchor, placed]);
 
   return (
     <>
