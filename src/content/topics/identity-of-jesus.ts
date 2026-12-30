@@ -770,7 +770,7 @@ export const identityOfJesus: Topic = {
     },
     {
       id: 'joj-q45',
-      question: 'To answer “no writer of his own lifetime mentions him,” what comparison does the lesson make?',
+      question: 'To answer “no writer of Jesus’ own lifetime mentions him,” what comparison does the lesson make?',
       options: [
         'No ancient writer ever mentions Tiberius at all',
         'Tiberius’s fullest accounts came eighty years after his death',

@@ -3,11 +3,15 @@ import { store } from './store';
 import { getTopic, subtracksOf, topLevelTracks, topicsInTrack, type Topic, type Track } from '../content';
 
 /** Who the learner is preparing to talk with; shapes the order of tracks, topics and daily practice. */
-export type Audience = 'skeptic' | 'muslim' | 'doubts' | 'all';
+export type Audience = 'skeptic' | 'muslim' | 'witness' | 'saint' | 'hindu' | 'doubts' | 'all';
 
-export const AUDIENCES: { id: Audience; label: string; detail: string; focus: string }[] = [
+/** `track` is the one that is put first. Those with one are a friend of another faith, and are chosen together under that name. */
+export const AUDIENCES: { id: Audience; label: string; detail: string; focus: string; track?: string }[] = [
   { id: 'skeptic', label: 'A skeptical friend', detail: 'Starts with truth, God and the Bible.', focus: 'a skeptical friend' },
-  { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'Starts with Islam, then the foundations.', focus: 'a Muslim friend or coworker' },
+  { id: 'muslim', label: 'A Muslim friend or coworker', detail: 'Starts with Islam, then the foundations.', focus: 'a Muslim friend or coworker', track: 'islam' },
+  { id: 'witness', label: 'A Jehovah’s Witness', detail: 'Starts with the people at your door.', focus: 'a Jehovah’s Witness', track: 'witnesses' },
+  { id: 'saint', label: 'A Latter-day Saint (Mormon)', detail: 'Starts with who they are and Joseph Smith.', focus: 'a Latter-day Saint', track: 'saints' },
+  { id: 'hindu', label: 'A Hindu friend or coworker', detail: 'Starts with who they are and what they read.', focus: 'a Hindu friend or coworker', track: 'hindus' },
   { id: 'doubts', label: 'My own questions and doubts', detail: 'Starts with suffering and hard passages.', focus: 'your own questions and doubts' },
   { id: 'all', label: 'Anyone who asks', detail: 'Not sure yet? Every lesson, in order.', focus: 'anyone who asks' },
 ];
@@ -47,8 +51,9 @@ export function useAudience(): Audience | null {
 
 /** Top-level tracks, the one that matters most for this audience first. */
 export function orderedTracks(a: Audience | null): Track[] {
-  if (a !== 'muslim') return topLevelTracks;
-  return [...topLevelTracks.filter((t) => t.id === 'islam'), ...topLevelTracks.filter((t) => t.id !== 'islam')];
+  const first = AUDIENCES.find((x) => x.id === a)?.track;
+  if (!first) return topLevelTracks;
+  return [...topLevelTracks.filter((t) => t.id === first), ...topLevelTracks.filter((t) => t.id !== first)];
 }
 
 /** Every track in the order the path takes them: the main ones, and after them their sub-tracks. */

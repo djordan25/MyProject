@@ -24,6 +24,14 @@ describe('quiz banks', () => {
     });
   }
 
+  // In the feed a question turns up on its own, among questions from other lessons.
+  it('says who “he” or “she” is', () => {
+    const opener = /^(What|Which|Who|Whom|Whose|Why|How|Where|When|In|At|On|Did|Does|According|After|Before|By|For|To|If|The|An?|And|At)$/;
+    const named = (q: string) => (q.match(/\p{Lu}[\p{L}’-]*/gu) ?? []).some((w) => !opener.test(w)) || /\b(who|friend|person|people|someone|man|woman|judge|servant|companion|skeptic|scholar|jurist|priest|God)\b/i.test(q);
+    const lost = topics.flatMap((t) => t.quiz).filter((q) => /\b(he|him|his|she|her)\b/.test(q.question) && !named(q.question));
+    expect(lost.map((q) => `${q.id}: ${q.question}`)).toEqual([]);
+  });
+
   it('across all lessons, length and position give nothing away', () => {
     const all = topics.flatMap((t) => t.quiz);
     expect(all.filter(longestIsRight).length / all.length).toBeLessThanOrEqual(0.3);

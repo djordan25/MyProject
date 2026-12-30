@@ -105,7 +105,7 @@ export default function Search() {
           prefix={<EdIcon name="Search" size="sm" />}
         />
       </div>
-      {mode === 'said' ? <QuickAnswers q={q} onPick={setQ} /> : (
+      {mode === 'said' ? <QuickAnswers q={q} onPick={setQ} elsewhere={results.length} onAll={() => setMode('all')} /> : (
         <>
       {!words.length && (
         <div className="filters" aria-label="Try searching for">

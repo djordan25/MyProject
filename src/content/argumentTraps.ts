@@ -539,4 +539,449 @@ export const TRAPS: ArgumentTraps[] = [
       ],
     ],
   },
+  {
+    topicId: 'jw-governing-body',
+    heading: 'The math behind 1914',
+    traps: [
+      [
+        { text: 'The Governing Body’s authority rests on words that its members receive from God.', why: 'They say the opposite: “neither inspired nor infallible.” What they claim is to have been appointed.' },
+        { text: 'The Governing Body has no authority of any kind over what Witnesses believe and do.', why: 'That is not the step, and it is not so. The argument begins from what the authority is said to rest on.' },
+        { text: 'The Governing Body’s authority rests on its being chosen by a vote of the members.', why: 'Witnesses do not vote for it. They believe that Christ appointed it in 1919.' },
+      ],
+      [
+        { text: 'That appointment depends on Christ having risen from the dead in the first century.', why: 'True, but it would not lead to 1919. In their account he inspected his people after he became King in 1914.' },
+        { text: 'That appointment was announced by an angel to the first president in 1914.', why: 'Nobody claims this. The appointment is worked out from a date and not from a message.' },
+        { text: 'That appointment depends on a world war having broken out in 1914.', why: 'The war is offered as a sign. What the appointment needs is that Christ became King that year.' },
+      ],
+      [
+        { text: 'The date 1914 depends on the war that broke out in the summer of that year.', why: 'The date was announced decades before the war. It comes from counting years, beginning in 607 BC.' },
+        { text: 'The count to 1914 begins with the Jews’ return from exile in 537 BC.', why: 'The return is used to find 607. The count itself begins when Jerusalem fell.' },
+        { text: 'The date 1914 depends on Jerusalem having fallen in AD 70 to the Romans.', why: 'That is a different fall of the city. The count begins with the fall to Babylon.' },
+      ],
+      [
+        { text: 'The Babylonian records are useless, and only the Bible can tell us when the city fell.', why: 'The lesson uses both, and they fit together.' },
+        { text: 'The Bible contradicts the records, and historians have shown that it is wrong about the exile.', why: 'The lesson says the opposite: Jeremiah’s own words fit the dates from Babylon.' },
+        { text: 'The Babylonian records show that Jerusalem was never destroyed at all.', why: 'The records tell of Jerusalem’s capture. The question is the year.' },
+      ],
+      [
+        { text: 'So everything that the Governing Body has ever taught about the Bible is false.', why: 'Too much. The argument reaches the claim about 1919, not each thing that is taught.' },
+        { text: 'So Jehovah’s Witnesses do not love God or take the Bible seriously.', why: 'The argument is about a date and a claim. It says nothing about how sincere anyone is.' },
+        { text: 'So Christ has never ruled as King, in 1914 or at any other time.', why: 'He was given “all authority” when he rose. What fails is the date, not his rule.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-new-world-translation',
+    heading: 'Two verses later',
+    traps: [
+      [
+        { text: 'Some of the things that came into existence came into existence through the Word (John 1:3).', why: '“Some” leaves a gap. John says “not even one thing” was made without him.' },
+        { text: 'All other things came into existence through the Word, who had come into existence first (John 1:3).', why: 'That puts in the word “other.” John 1:3 does not have it, even in the New World Translation.' },
+        { text: 'Everything that came into existence came into existence with the Word beside it (John 1:3).', why: '“Beside” is too weak. John says that all things were made through him.' },
+      ],
+      [
+        { text: 'Nothing can come into existence through someone else.', why: 'This would deny what John has just said. The point is that nothing can bring itself into being.' },
+        { text: 'Nothing can come into existence at all.', why: 'Then there would be no world. The step is only about a thing being its own maker.' },
+        { text: 'God cannot come into existence through himself.', why: 'True, but the step has to hold for everything, or it does not yet touch the Word.' },
+      ],
+      [
+        { text: 'So the Word came into existence before the others.', why: 'That still puts him among the things that were made, and John leaves nothing there without a maker.' },
+        { text: 'So the Word came into existence in some other way.', why: 'John closes that gap: nothing that was made was made without him.' },
+        { text: 'So the Word does not exist.', why: 'The step says that he had no beginning, not that he is not there.' },
+      ],
+      [
+        { text: 'Only God and the angels have always been.', why: 'Angels were made. If they had always been, this step would not lead to God alone.' },
+        { text: 'Only God is stronger than the angels.', why: 'That is about strength. The argument turns on who had no beginning.' },
+        { text: 'Only God knows the future.', why: 'True, but the argument is about having no beginning.' },
+      ],
+      [
+        { text: 'So the Word is the Father, as John 1:1 says.', why: 'John says that the Word was with God. He is not the same person as the Father.' },
+        { text: 'So the Word is a second god beside the Father.', why: 'That makes two gods. The Bible allows only one.' },
+        { text: 'So the Word is like God in many ways, as John 1:1 says.', why: 'Too weak. One who had no beginning is not only like God.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-jesus-michael',
+    heading: '“To which of the angels?”',
+    traps: [
+      [
+        { text: 'God never spoke to any angel at all (Hebrews 1:5 and 1:13).', why: 'Too much. God speaks to angels in the same chapter. He never spoke to one as he speaks to the Son.' },
+        { text: 'God spoke to only one of the angels as he speaks to the Son (Hebrews 1:5 and 1:13).', why: 'This lets Michael in, and it is what the chapter denies. The answer expected is “None.”' },
+        { text: 'God never sent any angel as he sent the Son (Hebrews 1:5 and 1:13).', why: 'Angels are sent too. The verses are about what God says to the Son.' },
+      ],
+      [
+        { text: 'Michael is a prince, and one of several (Daniel 10:13).', why: 'True, but the argument needs him to be an angel.' },
+        { text: 'Michael is above the angels and is not one of them.', why: 'An archangel is a chief angel, as a head coach is a coach.' },
+        { text: 'Michael is an angel, the only one with a name (Jude 9).', why: 'The Bible names Gabriel as well.' },
+      ],
+      [
+        { text: 'So God never spoke to Michael at all.', why: 'Goes beyond the first step. It only says that God never spoke to him as he speaks to the Son.' },
+        { text: 'So God spoke to Michael as he speaks to the Son.', why: 'This is the step turned around.' },
+        { text: 'So Michael never spoke to God as the Son speaks to him.', why: 'The verses are about what God says, not about what is said to him.' },
+      ],
+      [
+        { text: 'So the Son is greater than Michael.', why: 'He is, but the steps reach further: they are not the same person.' },
+        { text: 'So Michael is not an angel.', why: 'The second step says that he is one.' },
+        { text: 'So the Son has no angels.', why: 'The angels are his. The question was whether he is one of them.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-trinity-spirit',
+    heading: 'What the Bible says, piece by piece',
+    traps: [
+      [
+        { text: 'The Bible teaches that there is one God who is above all the other gods (Deuteronomy 6:4).', why: 'This lets lesser gods back in. The Bible says that there are no others.' },
+        { text: 'The Bible teaches that the Father alone is God (Deuteronomy 6:4).', why: 'The verse says that God is one. It does not say that only the Father is that God.' },
+        { text: 'The Bible teaches that God has one name (Deuteronomy 6:4).', why: 'The step is about how many Gods there are, not about names.' },
+      ],
+      [
+        { text: 'It teaches that the Father is God, that the Son is like God and that the Spirit comes from God.', why: 'Too weak. Thomas calls Jesus “my God,” and a lie to the Spirit is a lie to God.' },
+        { text: 'It teaches that the Father, the Son and the Holy Spirit are three Gods.', why: 'That breaks the first step.' },
+        { text: 'It teaches that the Father, the Son and the Holy Spirit are three parts of God.', why: 'Each of them is God, and not a third of God.' },
+      ],
+      [
+        { text: 'It teaches that the Father, the Son and the Spirit are three names for the same person.', why: 'At his baptism the Son stood in the water while the Father spoke and the Spirit came down.' },
+        { text: 'It teaches that the Father, the Son and the Spirit do not have the same nature.', why: 'This gives up the second step. What differs is the person, not the nature.' },
+        { text: 'It teaches that the Father, the Son and the Spirit do not agree with one another.', why: 'They always act together. The step is only that one is not the other.' },
+      ],
+      [
+        { text: 'So the one God is one person with three masks.', why: 'The third step rules this out: they are not the same person.' },
+        { text: 'So there are three gods who act as one.', why: 'The first step rules this out.' },
+        { text: 'So the Trinity is a contradiction.', why: 'One being and three persons is not a contradiction. One being and three beings would be.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'jw-hope-death',
+    heading: '“You must be born again”',
+    traps: [
+      [
+        { text: 'Everyone who has been baptized as a Witness has been born of God (1 John 5:1).', why: 'The verse does not mention baptism. It says, “Everyone who believes that Jesus is the Christ.”' },
+        { text: 'Everyone who will rule with Christ in heaven has been born of God (1 John 5:1).', why: 'That is how Witnesses limit it. John’s word is “everyone who believes.”' },
+        { text: 'Everyone has been born of God, whatever they believe (1 John 5:1).', why: 'Too wide. John says it of those who believe that Jesus is the Christ.' },
+      ],
+      [
+        { text: 'Witnesses teach that nobody is ever born again.', why: 'They teach that it is for the 144,000 and not for most believers.' },
+        { text: 'Millions of Witnesses do not know that the Bible speaks of being born again.', why: 'They know it well. They are taught that it is for somebody else.' },
+        { text: 'Millions of Witnesses do not believe that Jesus is the Christ.', why: 'They would say that they do. That is what makes the verse so hopeful for them.' },
+      ],
+      [
+        { text: 'So nobody who is a Witness can ever be born of God, whatever they believe.', why: 'The verse says the opposite. Whoever believes has been born of God.' },
+        { text: 'So John was writing only about a small number of people, and not about believers in general.', why: 'He writes “everyone who believes,” and he gives no hint of a second group.' },
+        { text: 'So being born again is not important, because Witnesses serve God faithfully without it.', why: 'Jesus says that no one can see the kingdom without it.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-first-vision',
+    heading: 'How the Bible tests a prophet',
+    traps: [
+      [
+        { text: 'So far God has told nobody who he is, and that is why a prophet is needed to tell us.', why: 'This would throw away the Bible. The argument begins from what God has already said.' },
+        { text: 'God told Moses who he is, but what he said was forgotten by the time of the apostles.', why: 'The apostles quote Moses again and again. Nothing had been forgotten.' },
+        { text: 'God has told us who he is, but only through what each of us feels when we pray.', why: 'The step is about what God said openly, through people whose words we can still read.' },
+      ],
+      [
+        { text: 'A later prophet must be tested by whether a great number of sincere people believe in him.', why: 'Many prophets in many faiths have had sincere followers. Moses gives another test.' },
+        { text: 'A later prophet must be tested by whether he can show us a sign or tell of a vision.', why: 'Deuteronomy 13 says that even if the sign comes about, we must not follow him to another god.' },
+        { text: 'A later prophet can’t be tested, because he alone knows what God has said to him.', why: 'God told his people to test prophets, and he told them how.' },
+      ],
+      [
+        { text: 'The Bible says that God became God before the mountains were made and the earth was formed.', why: 'Psalm 90 says that he was God already, “from everlasting to everlasting.”' },
+        { text: 'The Bible says that God is the greatest of many gods who have lived in many different worlds.', why: 'Isaiah says that there is no other. God says that he knows of none.' },
+        { text: 'The Bible doesn’t tell us whether God had a beginning, so that we have to wait and see.', why: 'It does tell us, more than once, and in plain words.' },
+      ],
+      [
+        { text: 'Joseph Smith taught that God is a spirit and that nobody has ever been able to see him.', why: 'He said that he had seen the Father, and later that the Father has a body.' },
+        { text: 'Joseph Smith taught that there is no God, and that people have to be their own gods.', why: 'He never taught that. He believed in God and prayed to him.' },
+        { text: 'Joseph Smith taught that God has always been God, but that Jesus was once only a man.', why: 'It was of the Father that he said this, in the sermon of April 1844.' },
+      ],
+      [
+        { text: 'So Joseph Smith never prayed in the woods and made up the whole story to become rich.', why: 'The argument says nothing about what he did or why. It is about what he taught.' },
+        { text: 'So nothing that Joseph Smith ever said or wrote about any subject could possibly be true.', why: 'Too much. The argument is about one question, though it is the most important one.' },
+        { text: 'So Latter-day Saints don’t love God, and it is of no use to talk with them about him.', why: 'It does not follow, and it is unkind. The test is for the prophet and not for your friend.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-abraham',
+    heading: 'How Latter-day Saints answer',
+    traps: [
+      [
+        { text: 'Joseph Smith said that he dreamed the book of Abraham and never told anyone about any papyri.', why: 'He pointed to the papyri, and the book’s heading calls it a translation of them.' },
+        { text: 'Joseph Smith said that a scholar from Egypt had read the papyri to him and explained the pictures.', why: 'He never said this. Hardly anyone in America could read Egyptian at that time.' },
+        { text: 'Joseph Smith said that he had copied the book of Abraham out of an old Hebrew Bible he had bought.', why: 'He said that it came from the Egyptian papyri that the Saints bought in Ohio.' },
+      ],
+      [
+        { text: 'All of the papyri were burned in the Chicago fire, so none of them can be read today by anyone.', why: 'People thought so for a long time. But some had survived, and the church has had them since 1967.' },
+        { text: 'All of the papyri that he had can be read today, and not one piece of them is missing.', why: 'Part of the collection is certainly missing. It is fair to say so.' },
+        { text: 'Some of those papyri still exist, but nobody has ever learned to read the language on them.', why: 'Egyptian has been read since the 1820s, and these have been translated and published.' },
+      ],
+      [
+        { text: 'In the third picture he said that certain characters name Pharaoh, and Egyptologists have found that he was right.', why: 'Those who have published a reading of them found the name of the goddess Isis.' },
+        { text: 'In the third picture he never said what the characters mean, so there is nothing for anyone to compare.', why: 'He said that Pharaoh’s name “is given in the characters above his head.”' },
+        { text: 'In the third picture the writing was never printed, so nobody today can know what was in it.', why: 'It was printed in 1842, with his explanation beside it.' },
+      ],
+      [
+        { text: 'So everything in the book of Abraham was copied by him from another book that he owned.', why: 'The argument doesn’t show where the book came from. It shows only that the papyri don’t say it.' },
+        { text: 'So he knew the whole time that the papyri said something else, and he hid it from the Saints.', why: 'The papyri can’t show what he knew. A sincere person can be mistaken.' },
+        { text: 'So there is no way of telling whether he could translate, because nothing of his can be checked.', why: 'This is the place where something can best be checked.' },
+      ],
+      [
+        { text: 'That proves that the gold plates never existed and that every one of the witnesses was lying.', why: 'The argument can’t reach that far. It gives a reason for caution, and not a proof.' },
+        { text: 'That is a good reason to give up on God, because no one who speaks of him can be trusted.', why: 'It is about one man’s translating. Jesus doesn’t stand or fall with it.' },
+        { text: 'That makes no difference, because each of his translations has to be judged by itself alone.', why: 'If a man’s reading fails where we can check it, that does bear on the places where we can’t.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-god',
+    heading: 'What their own scriptures say',
+    traps: [
+      [
+        { text: 'The Bible says that God was the first of the gods, and that other gods were formed after him.', why: 'Isaiah 43:10 rules out both: none before him, and none after him.' },
+        { text: 'The Bible says that God has been God since the day on which he made the heavens and the earth.', why: 'That gives him a beginning. The psalm says that he was God before the world was made.' },
+        { text: 'The Bible says that no one can know whether there was ever a time before God was God.', why: 'It says so plainly: “from everlasting to everlasting You are God.”' },
+      ],
+      [
+        { text: 'The Book of Mormon and the revelation of 1830 say that God was once a man who lived on an earth.', why: 'That comes from the sermon of 1844. These earlier books say the opposite.' },
+        { text: 'The Book of Mormon and the revelation of 1830 say nothing at all about what God is like.', why: 'They say a good deal, and that is why they are so useful with a friend who trusts them.' },
+        { text: 'The Book of Mormon says that God never changes, but the revelation of 1830 says that he does.', why: 'Both say the same. The revelation calls him “the same unchangeable God.”' },
+      ],
+      [
+        { text: 'In 1844 Joseph Smith taught that God is a spirit, who has no body and has never been a man.', why: 'That is closer to what his church printed in 1835. The sermon says something else.' },
+        { text: 'In 1844 Joseph Smith taught that people can never become like God, whatever they may do.', why: 'He told his hearers that they must learn to be gods themselves.' },
+        { text: 'In 1844 Joseph Smith taught that the Book of Mormon had been wrong, and he took it back.', why: 'He never said that. This is why the two are left standing side by side.' },
+      ],
+      [
+        { text: 'If he came to be God, then he can still be called unchangeable, because he has not changed since then.', why: 'The words are “from all eternity.” And becoming God is the greatest change that there could be.' },
+        { text: 'If he came to be God, then it makes no difference to us, because he is our God today in any case.', why: 'God himself treats it as important: “Before Me no god was formed.”' },
+        { text: 'If he came to be God, then each one of us must have been God from the beginning as well.', why: 'That doesn’t follow, and nobody teaches it. The sermon says that people must learn to be gods.' },
+      ],
+      [
+        { text: 'So every Latter-day Saint believes the sermon and doesn’t care what the Bible has to say.', why: 'Many have never thought about it, and some would say no. That is why you ask.' },
+        { text: 'So the Book of Mormon must be the word of God, since it agrees with the Bible on this point.', why: 'A book can be right about one thing without being from God. The argument doesn’t go there.' },
+        { text: 'So Latter-day Saints have never believed anything true about God in all of their history.', why: 'Too much. Their own earlier books say true things about him, and that’s the bridge.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'lds-grace',
+    heading: 'What the gospel says',
+    traps: [
+      [
+        { text: 'Wages are owed for work, and a gift is owed to those who have worked harder than all the rest.', why: 'A gift is never owed. If it were, it would be wages.' },
+        { text: 'Wages and gifts are the same thing, because both of them come to us from someone else’s hand.', why: 'Paul sets them against each other: one is an obligation, and the other isn’t.' },
+        { text: 'Wages are given by people, but a gift can come only from God, and never from anyone else.', why: 'People give gifts too. The point is that a gift isn’t earned.' },
+      ],
+      [
+        { text: 'If I must do something first to deserve grace, then it is worth more to me when I receive it.', why: 'It may feel so. But what I’ve deserved is pay, and no longer a gift.' },
+        { text: 'If I must do something first to deserve grace, then God helps me to do it, and it is still a gift.', why: 'Help to earn something is kind. But a thing that’s earned, even with help, is owed.' },
+        { text: 'If I do nothing first to deserve grace, then God has no reason to care about how I live.', why: 'He cares very much. The good works come after, as the fruit.' },
+      ],
+      [
+        { text: 'Paul says that we are saved by grace after we have done all that we can do for ourselves.', why: 'Those words are from 2 Nephi. Paul says, “not by works, so that no one can boast.”' },
+        { text: 'Paul says that we are saved by works, and that grace is only for those who have fallen behind.', why: 'He says the reverse: by grace, through faith, and not by works.' },
+        { text: 'Paul says that we are raised by grace, but that we must earn our place with the Father ourselves.', why: 'He says that we are saved by grace, and he keeps back nothing for us to earn.' },
+      ],
+      [
+        { text: 'So nothing that I do matters to God, and I can live in any way that seems good to me.', why: 'Paul says, “Certainly not!” We’re created in Christ Jesus to do good works.' },
+        { text: 'So I must do more than other people do if I want to be sure of my place with the Father.', why: 'Then it would rest on me again, and I could never be sure.' },
+        { text: 'So nobody can ever know whether he will have a place with the Father until the last day.', why: 'John wrote so that those who believe “may know” that they have eternal life.' },
+      ],
+      [
+        { text: 'Good works are of no use to anybody, and a person who has been saved has no need of them.', why: 'They are of great use, and God prepared them for us. They just aren’t the price.' },
+        { text: 'Good works are the price of being saved, but God is so kind that he asks for only a small one.', why: 'A small price is still a price. Paul calls it a gift.' },
+        { text: 'Good works are what keep a person saved, and one who stops doing them is lost once again.', why: 'Christians differ over falling away. But the argument is that works are fruit and not payment.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-scriptures',
+    heading: 'Why it matters whether it happened',
+    traps: [
+      [
+        { text: 'Advice about how to live is wise only if the person who gave it really lived long ago.', why: 'Good advice is good advice, whoever gave it. That’s where the argument begins.' },
+        { text: 'Advice about how to live is never wise unless it comes from a book that is holy.', why: 'Wise advice turns up in many places. The step admits that freely.' },
+        { text: 'Advice about how to live is the greatest gift that any religion could ever give us.', why: 'If that were so, it wouldn’t matter whether anything had happened. The gospel offers more.' },
+      ],
+      [
+        { text: 'But the gospel is first of all a set of rules that Jesus gave us for a good life.', why: 'Rules are advice. The gospel is news of something that has been done.' },
+        { text: 'But the gospel is first of all a feeling of peace that Jesus can put in our hearts.', why: 'He does give peace. But the gospel tells us what he did, whether we feel it or not.' },
+        { text: 'But the gospel is first of all a story that shows us how much one man could suffer.', why: 'It says more than that. It says that God did something for us there.' },
+      ],
+      [
+        { text: 'News is true whenever the people who bring it are sincere and believe it with all their hearts.', why: 'Sincere people can be mistaken. News is about what took place.' },
+        { text: 'News is true as long as it helps the people who hear it to live better than before.', why: 'A false report may cheer people up. It’s still false.' },
+        { text: 'News is true in its own way, even if the event that it tells of never took place.', why: 'A story can be like that, but not a report. If nothing happened, there’s no news.' },
+      ],
+      [
+        { text: 'So the gospel depends on whether people who believe it are better than other people.', why: 'Christians often fail. The gospel stands or falls with Jesus, and not with us.' },
+        { text: 'So the gospel depends on whether each of us can feel in the heart that it’s true.', why: 'Feelings come and go. It depends on something that took place.' },
+        { text: 'So the gospel depends on whether the Sermon on the Mount is the best teaching of all.', why: 'It may be, and it still wouldn’t show that Jesus died and rose.' },
+      ],
+      [
+        { text: 'And because it happened so long ago, nobody can find out any more whether it’s true.', why: 'We know a great deal about that time, and some who wrote about it had been there.' },
+        { text: 'And because it speaks of God, it would be wrong to look for any evidence of it.', why: 'The apostles pointed to witnesses. They invited people to ask.' },
+        { text: 'And because it speaks of a real time and place, it must be true, and we needn’t look.', why: 'A real time and place makes it possible to check. It doesn’t do the checking for us.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-one-god',
+    heading: 'If everything is God',
+    traps: [
+      [
+        { text: 'On this view Brahman made the world, and he is a person who knows and loves each one of us.', why: 'That is nearer to Ramanuja and Madhva. This argument is about Shankara’s view.' },
+        { text: 'On this view many things are real, and Brahman is only the greatest and the oldest of them.', why: 'Shankara’s school says that Brahman alone is real in the end.' },
+        { text: 'On this view only Brahman is real, but Brahman knows as little about it as we do.', why: 'His school says that Brahman is perfect knowledge. The question comes from that.' },
+      ],
+      [
+        { text: 'Our trouble is said to be sin, because we have turned away from the God who made us.', why: 'That’s what the Bible says. On this view the trouble is ignorance.' },
+        { text: 'Our trouble is said to be bad luck, because we were born in the wrong time and place.', why: 'It isn’t luck. It’s said to be ignorance of who we really are.' },
+        { text: 'Our trouble is said to be the body, because Brahman should never have made anything.', why: 'The teaching is that we take ourselves for something other than Brahman.' },
+      ],
+      [
+        { text: 'But ignorance is a good thing, because nobody could be happy who knew the whole truth.', why: 'On this view ignorance is just what keeps us unhappy.' },
+        { text: 'But ignorance belongs to nobody at all, because it’s only a word and not a real thing.', why: 'If nobody is ignorant, then nobody needs to be set free.' },
+        { text: 'But ignorance can be cured, and so there’s no need to ask where it could have come from.', why: 'Curing it is one matter. The argument asks how it could be there in the first place.' },
+      ],
+      [
+        { text: 'It belongs to each one of us, because we really are separate from Brahman and always were.', why: 'Madhva would say so. But on this view nothing is separate from Brahman.' },
+        { text: 'It belongs to Brahman, who is perfect knowledge and is also ignorant at the very same time.', why: 'Perfect knowledge that doesn’t know is a contradiction.' },
+        { text: 'It belongs to the world around us, which has always been real in the same way as Brahman is.', why: 'On this view the world isn’t finally real, so it can’t hold the ignorance.' },
+      ],
+      [
+        { text: 'So Shankara was a foolish man, and nothing that he wrote is worth the time it takes to read.', why: 'He was one of the great thinkers. A hard question about a view isn’t an insult.' },
+        { text: 'So nobody in the world is ever really ignorant, and everyone knows already that they are God.', why: 'Then there would be nothing to teach. The point is that the view leaves this unexplained.' },
+        { text: 'So it has been proved that there is only one God, and that he is the Father of Jesus Christ.', why: 'It’s too soon for that. The argument only shows a problem in one view.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-karma',
+    heading: 'Questions that karma leaves open',
+    traps: [
+      [
+        { text: 'Karma says that suffering is an accident, and that it has nothing to do with what we did.', why: 'It says the opposite. Nothing that we suffer is without a cause in what we did.' },
+        { text: 'Karma says that God is angry, and that he sends suffering to whomever he happens to choose.', why: 'Hindus say that it’s the fruit of our own deeds, and not God’s anger.' },
+        { text: 'Karma says that people suffer now so that they’ll be given something better in heaven.', why: 'It looks back, and not forward. Suffering now comes from what was done before.' },
+      ],
+      [
+        { text: 'But in that life everyone was happy, and nobody had yet done anything that was wrong.', why: 'Then why did they do wrong? The teaching says that every life had one before it.' },
+        { text: 'But that life can be remembered, so each of us can find out what it was that we did.', why: 'Hardly any of us remembers one. And that life would still have needed another before it.' },
+        { text: 'But that life was the first one of all, and it was God who decided how it should begin.', why: 'Shankara says that there was no first one. The world has no beginning.' },
+      ],
+      [
+        { text: 'The chain goes back to one first deed, and that deed explains all the suffering there is.', why: 'On this teaching there is no first deed. The chain has no beginning.' },
+        { text: 'The chain goes back to Adam, who was the first person to be born a second time.', why: 'Adam belongs to the Bible, and the Bible says that people die once.' },
+        { text: 'The chain goes back only a few lives, so there isn’t very much that has to be explained.', why: 'It goes back without end. That’s why the question never gets an answer.' },
+      ],
+      [
+        { text: 'Each step explains one life by another, and once there are enough steps nothing is left to ask.', why: 'Adding steps doesn’t help if each one raises the same question.' },
+        { text: 'Each step shows that somebody else is to blame for the things that we are suffering now.', why: 'Karma says that each of us is to blame for our own.' },
+        { text: 'Each step makes the suffering smaller, so in the end there’s nothing left to be explained.', why: 'Nothing in the teaching says that it shrinks as you go back.' },
+      ],
+      [
+        { text: 'So karma is cruel, and the people who believe in it can’t care about those who suffer.', why: 'Many Hindus are very kind to people who suffer. The argument is about the explanation.' },
+        { text: 'So karma has been proved false, and nobody has any reason to think that deeds matter.', why: 'It hasn’t been proved false, and deeds do matter. The argument shows what it leaves open.' },
+        { text: 'So karma explains why there is suffering, but it can’t tell me where my own came from.', why: 'It’s the other way around. It offers a source for mine, but no reason for it all.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-all-paths',
+    heading: 'Everybody draws a line somewhere',
+    traps: [
+      [
+        { text: 'The claim that all paths lead to God is only a way of being polite, and it says nothing about God.', why: 'It says a great deal: that God can be reached in every way, and that he doesn’t mind which.' },
+        { text: 'The claim that all paths lead to God is a claim about which religion has the best people in it.', why: 'It’s about God and how we reach him, and not about whose people are better.' },
+        { text: 'The claim that all paths lead to God is a feeling, so it can’t be either true or false.', why: 'If it’s true, it matters. It tells us something about how things are.' },
+      ],
+      [
+        { text: 'Many religions accept it, and it’s only Christians who have ever had any trouble with it.', why: 'Many Jews, Muslims and Buddhists would deny it too, and so did Madhva.' },
+        { text: 'Many religions deny it, but only because they haven’t yet understood what they teach.', why: 'That may be said, but it already means telling them that they’re wrong.' },
+        { text: 'Many religions have never said anything about how a person can come to God.', why: 'Most of them have a great deal to say about it, and they say different things.' },
+      ],
+      [
+        { text: 'If the claim is true, then all of those religions are also true in everything that they say.', why: 'They say that the claim is false. They can’t be right about that if it’s true.' },
+        { text: 'If the claim is true, then all of those religions should be closed down by the government.', why: 'Nothing like that follows. Being wrong isn’t a crime.' },
+        { text: 'If the claim is true, then nobody has ever been wrong about anything that concerns God.', why: 'People who deny the claim would be wrong about it. So somebody is.' },
+      ],
+      [
+        { text: 'So it says that every religious belief is true, and that none of them could ever be false.', why: 'It has to say that “not every path leads to God” is false.' },
+        { text: 'So it says that religious beliefs don’t matter, and that people should give up all of them.', why: 'People who make the claim often love their own faith very much.' },
+        { text: 'So it says nothing that anyone could disagree with, whatever religion they belong to.', why: 'Jews, Christians and Muslims have disagreed with it from the start.' },
+      ],
+      [
+        { text: 'It’s more open than the others are, so it doesn’t need to give reasons as they have to do.', why: 'It draws a line too. So it needs reasons like everyone else.' },
+        { text: 'It has now been shown to be false, and so Christianity must be the one that is true.', why: 'The argument only says that the claim needs reasons. Christianity needs them too.' },
+        { text: 'It isn’t worth talking about, because people who believe it will never listen to reasons.', why: 'Many of them listen very well. That’s a reason to talk, and to do it kindly.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-jesus',
+    heading: 'What Jesus said about himself',
+    traps: [
+      [
+        { text: 'Jesus taught among Greeks, who believed in many gods and thought that they often came down.', why: 'He taught among Jews. That is why his words meant what they did.' },
+        { text: 'Jesus taught among sages, who believed that God is hidden in the heart of every person.', why: 'He taught in Galilee and Jerusalem, and not in the forests of India.' },
+        { text: 'Jesus taught among Jews, who believed that God and everything he made are really one.', why: 'They believed that God made everything and isn’t a part of it.' },
+      ],
+      [
+        { text: 'In that place, to say that you are one with God meant only that you were a very good man.', why: 'Nobody picks up stones to kill someone for being good.' },
+        { text: 'In that place, to say that you are one with God was something that every teacher used to say.', why: 'No other Jewish teacher said it. That’s why they were so shocked.' },
+        { text: 'In that place, to say that you are one with God had no meaning that anyone could understand.', why: 'They understood it very well, and they told him what they thought he meant.' },
+      ],
+      [
+        { text: 'His hearers understood him to say that they were God too, and they were very glad to hear it.', why: 'They were angry. They said, “You, who are a man, declare Yourself to be God.”' },
+        { text: 'His hearers understood him to claim to be a prophet, and they had no quarrel with that.', why: 'Many did think that he was a prophet. But here they said that it was blasphemy.' },
+        { text: 'His hearers didn’t understand him, and so they went home and never spoke of it again.', why: 'They picked up stones, and at his trial it was the charge against him.' },
+      ],
+      [
+        { text: 'He took it back at once, and told them that he was only a man like everybody else.', why: 'He never did that, though it would have saved his life.' },
+        { text: 'He didn’t take it back, but he refused to let anyone worship him or call him Lord.', why: 'He let them. Thomas called him “My Lord and my God!”' },
+        { text: 'He didn’t take it back, because he had come to teach a secret that only a few could know.', why: 'He told the high priest openly, “I am.”' },
+      ],
+      [
+        { text: 'So he claimed to be one avatar among many, and his Jewish hearers simply didn’t know the word.', why: 'They knew nothing of many comings down. He claimed to be the one God’s only Son.' },
+        { text: 'So he claimed to be God, and that is enough to show that it must be true.', why: 'It shows what he claimed. Whether it’s true is the next question, and he rose to answer it.' },
+        { text: 'So he claimed to be a teacher and no more, and it was his followers who made him God.', why: 'His words came first. They are the reason why he was condemned.' },
+      ],
+    ],
+  },
+  {
+    topicId: 'hin-sharing',
+    heading: 'How can mercy be just?',
+    traps: [
+      [
+        { text: 'What we have done wrong isn’t real, because our true self was never touched by any of it.', why: 'The people whom we hurt were really hurt.' },
+        { text: 'What we have done wrong is real, but a kind God would act as though it had never happened.', why: 'Then the people who were hurt wouldn’t count. That isn’t kind to them.' },
+        { text: 'What we have done wrong is real, and so a just God could never forgive any of us at all.', why: 'He can, if he bears the cost himself. That’s where the argument is going.' },
+      ],
+      [
+        { text: 'We can undo it ourselves, as long as we do more good things than bad ones from now on.', why: 'Good done today doesn’t take back what was done yesterday.' },
+        { text: 'We can undo it ourselves, but it will take each of us a great many lives to do it.', why: 'We’d go on adding to it in every life.' },
+        { text: 'We can’t undo it ourselves, because God has decided that he never wants us to be free.', why: 'He wants it very much. That’s why he came.' },
+      ],
+      [
+        { text: 'So if we are to be forgiven, someone has to persuade God to stop caring about what is right.', why: 'He never stops caring about it. He pays the cost of it himself.' },
+        { text: 'So if we are to be forgiven, we have to bear the cost of it first, and then ask for mercy.', why: 'If we had paid, we wouldn’t need mercy.' },
+        { text: 'So if we are to be forgiven, it can only be because what we did was never very serious.', why: 'It was serious. That’s why it cost him so much.' },
+      ],
+      [
+        { text: 'The gospel says that he did this in Jesus for those who were pure enough to deserve it.', why: '“While we were still sinners, Christ died for us.”' },
+        { text: 'The gospel says that he will do this one day, when the world has become good enough for it.', why: 'It says that it’s done. He didn’t wait for us to be good.' },
+        { text: 'The gospel says that he does this again in every age, whenever evil has grown too strong.', why: 'It says that he did it once for all.' },
+      ],
+      [
+        { text: 'So his mercy is kind but it isn’t just, and we have to hope that nobody will ever notice.', why: 'He bore the cost openly. That’s how it can be both.' },
+        { text: 'So his mercy is just as well as kind, but we can’t be sure of it until the day that we die.', why: 'It rests on what he has already done, so we can be sure of it now.' },
+        { text: 'So his mercy is just as well as kind, and it no longer matters how we live after that.', why: 'We’re made new so that we can do good. Love like that changes people.' },
+      ],
+    ],
+  },
 ];

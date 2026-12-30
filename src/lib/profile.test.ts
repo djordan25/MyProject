@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { orderedTopics, orderedTracks } from './profile';
+import { topLevelTracks } from '../content';
+import { AUDIENCES, orderedTopics, orderedTracks } from './profile';
 import { forSpeech } from './speech';
 import { buildFeed } from './feed';
 import { emptyProgress, type Progress } from './progress';
@@ -11,6 +12,17 @@ describe('audience ordering', () => {
     expect(orderedTracks('muslim')[0].id).toBe('islam');
     expect(orderedTracks('skeptic')[0].id).toBe('foundations');
     expect(orderedTopics('muslim')[0].id).toBe('islam-understanding');
+  });
+
+  it('puts a faith’s own track first, and still has every track once', () => {
+    for (const { id, track } of AUDIENCES) {
+      const ids = orderedTracks(id).map((t) => t.id);
+      expect(ids[0]).toBe(track ?? 'foundations');
+      expect([...ids].sort()).toEqual(topLevelTracks.map((t) => t.id).sort());
+    }
+    expect(buildFeed(empty, 'witness')[0]).toHaveProperty('topicId', 'jw-understanding');
+    expect(buildFeed(empty, 'saint')[0]).toHaveProperty('topicId', 'lds-understanding');
+    expect(buildFeed(empty, 'hindu')[0]).toHaveProperty('topicId', 'hin-understanding');
   });
 
   it('starts doubts with the hardest questions and keeps every topic once', () => {

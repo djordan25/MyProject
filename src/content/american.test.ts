@@ -16,6 +16,10 @@ const KEPT = [
   'An Historical Enquiry',
   'Reliance of the Traveller',
   'arg-every-fulfilment',
+  'the power, and the glory, for ever', // King James wording of Matthew 6:13
+  'do I fulfil their desires', // Bhagavad Gita 4.11, Swarupananda
+  'worshippers of Devas', // Bhagavad Gita 7.23, Swarupananda
+  'one’s own path towards God', // Hindu American Foundation
 ];
 
 const BRITISH = new RegExp(

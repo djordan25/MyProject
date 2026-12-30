@@ -177,4 +177,105 @@ export const tracks: Track[] = [
       { title: 'Alawites and Alevis', description: 'Who each group is, what it believes, and where to begin.', topicIds: ['alawites', 'alevis'] },
     ],
   },
+  {
+    id: 'witnesses',
+    title: 'Jehovah’s Witnesses',
+    icon: '🚪',
+    summary: 'How to talk with the people who come to your door: what Witnesses believe, whom they trust, who Jesus is in their Bible and yours, and how to share the gospel with them.',
+    intro: [
+      'What Witnesses believe is taken here from their own publications: their website, jw.org, their online library, their Bible and their books. Each is named with its date, so that you, or a Witness friend, can look it up. Their teaching changes from time to time, and these lessons give it as it stood at the end of 2026.',
+      'Bible quotations follow the Berean Standard Bible. Where the wording of the Witnesses’ own New World Translation matters, a lesson says so and quotes it.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who the Witnesses are, what they believe, and what their faith costs them.',
+        topicIds: ['jw-understanding'],
+      },
+      {
+        title: 'Whom do they trust?',
+        description: 'The Governing Body and its record, and the Bible that Witnesses use.',
+        topicIds: ['jw-governing-body', 'jw-new-world-translation'],
+      },
+      {
+        title: 'Who is Jesus?',
+        description: 'Whether he is the archangel Michael, and what Christians mean by Father, Son and Holy Spirit.',
+        topicIds: ['jw-jesus-michael', 'jw-trinity-spirit'],
+      },
+      {
+        title: 'Hope and grace',
+        description: 'The 144,000, the soul and hell, and the good news that a Witness may never have heard.',
+        topicIds: ['jw-hope-death', 'jw-sharing'],
+      },
+    ],
+  },
+  {
+    id: 'saints',
+    title: 'Latter-day Saints',
+    icon: '🏔',
+    summary: 'How to talk with the friends many people call Mormons: who they are, how their church began, what their scriptures say about God, and the good news of grace.',
+    intro: [
+      'What Latter-day Saints believe is taken here from their own church: its scriptures, its essays, its handbook, talks by its leaders and the Joseph Smith Papers, which it publishes. Where history or the Egyptian papyri come in, the lessons use scholars’ work and say whose it is. The lessons give things as they stood at the end of 2026.',
+      'The church asks people not to call its members Mormons, so these lessons say Latter-day Saints. You may hear both.',
+      'Bible quotations follow the Berean Standard Bible. Your friend will probably use the King James Bible, and nearly everywhere it says the same thing.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who Latter-day Saints are, what they have been through, and what they believe.',
+        topicIds: ['lds-understanding'],
+      },
+      {
+        title: 'Joseph Smith and his books',
+        description: 'The First Vision, the Book of Mormon, and the book of Abraham.',
+        topicIds: ['lds-first-vision', 'lds-book-of-mormon', 'lds-abraham'],
+      },
+      {
+        title: 'Who is God?',
+        description: 'Whether God was once a man, and whether we can become gods.',
+        topicIds: ['lds-god'],
+      },
+      {
+        title: 'Grace and rest',
+        description: 'What it takes to live with the Father, and how to share good news with a friend.',
+        topicIds: ['lds-grace', 'lds-sharing'],
+      },
+    ],
+  },
+  {
+    id: 'hindus',
+    title: 'Hindus',
+    icon: '🪷',
+    summary: 'How to talk with Hindu friends: who they are, what their scriptures say about God, karma and rebirth, the thought that all paths lead to God, and the grace they already sing about.',
+    intro: [
+      'There is no single creed that every Hindu holds, so these lessons say who believes what. It is taken from their own scriptures, their teachers, and Hindu groups that explain their faith to others. The history comes from scholars and public records. The lessons give things as they stood at the end of 2026.',
+      'Your friend is the expert on what your friend believes. Use these lessons to ask better questions, and not to tell people what they think.',
+      'Bible quotations follow the Berean Standard Bible. The Bhagavad Gita is quoted from the translation by Swami Swarupananda, a Hindu monk, unless a lesson says otherwise.',
+      '“But respond with gentleness and respect” (1 Peter 3:15). We critique ideas, never people.',
+    ],
+    sections: [
+      {
+        title: 'Meet your neighbor',
+        description: 'Who Hindus are, how varied they are, and what they read.',
+        topicIds: ['hin-understanding', 'hin-scriptures'],
+      },
+      {
+        title: 'God and the soul',
+        description: 'Whether God is one, many or everything, and whether we live once or many times.',
+        topicIds: ['hin-one-god', 'hin-karma'],
+      },
+      {
+        title: 'Jesus and the other paths',
+        description: 'Whether all paths lead to God, and whether Jesus is one avatar among many.',
+        topicIds: ['hin-all-paths', 'hin-jesus'],
+      },
+      {
+        title: 'Grace and friendship',
+        description: 'The longing for grace, what it can cost to follow Jesus, and how to share good news.',
+        topicIds: ['hin-sharing'],
+      },
+    ],
+  },
 ];

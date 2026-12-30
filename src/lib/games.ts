@@ -1,7 +1,9 @@
 import type { FollowUp, Objection, Topic } from '../content';
 import { TIMELINE, type TimelineEvent } from '../content/games';
+import { sentences } from './sentences';
 import { shuffle } from './shuffle';
 import { TRAPS } from '../content/argumentTraps';
+import { OTHER_WAYS } from '../content/ways';
 
 /** One turn of a conversation: what the other person says, and the lesson's answer to it. */
 export interface Exchange {
@@ -15,7 +17,7 @@ export interface Exchange {
   root: string;
 }
 
-/** A turn posed as a choice: the opening of the right answer among the openings of others. */
+/** A turn posed as a choice: the right answer among others, each in a sentence or two. */
 export interface Question {
   exchange: Exchange;
   options: string[];
@@ -25,13 +27,11 @@ export interface Question {
 
 /** The opening of an answer: whole sentences until it is long enough to recognize, cut short if it runs on. */
 export function snippet(text: string, min = 70, max = 170): string {
-  const sentences = text.match(/[^.!?]+[.!?]+[”’"')\]]*(?:\s+|$)/g) ?? [text];
   let out = '';
-  for (const s of sentences) {
+  for (const s of sentences(text)) {
     if (out.length >= min) break;
-    out += s;
+    out += `${out && ' '}${s}`;
   }
-  out = out.trim() || text.trim();
   return out.length > max ? `${out.slice(0, max).replace(/\s+\S*$/, '')}…` : out;
 }
 
@@ -62,15 +62,38 @@ export function chainOf(objection: Objection, topic: Topic): Exchange[] {
   return chain;
 }
 
-/** Poses a turn as a choice among `count` openings. Wrong options come from the same topic first, which makes them plausible. */
+/** The words that carry a text's meaning, near enough: those of four letters or more, by their stems, and numbers. */
+const stemsOf = (text: string): Set<string> => new Set((text.toLowerCase().match(/[\p{L}’]{4,}|\d+/gu) ?? []).map((w) => w.slice(0, 6)));
+
+const GISTS = new Map<string, string>();
+/**
+ * An answer in a sentence or two, to be told from others: the short way of saying it, or where it has none the
+ * sentences that share the fewest words with the lesson's other answers. Its opening will not do, because so many
+ * open with the same courtesy: “I understand,” or “That’s a fair question.”
+ */
+export function gist(e: Exchange): string {
+  const short = OTHER_WAYS[e.id]?.short ?? GISTS.get(e.id);
+  if (short) return short;
+  const others = exchangesOf(e.topic).filter((x) => x.id !== e.id).map((x) => stemsOf(x.answer));
+  const rare = (text: string) => [...stemsOf(text)].reduce((sum, w) => sum + 1 / (1 + others.filter((o) => o.has(w)).length), 0);
+  const all = sentences(e.answer);
+  // A run may start anywhere but inside a quotation or at the reference that follows one.
+  const whole = (r: string) => r.length >= 70 && !/^\(|…$/.test(r) && r.split('“').length === r.split('”').length;
+  const runs = all.map((_, i) => snippet(all.slice(i).join(' ')));
+  const best = runs.filter(whole).reduce((a, b) => (a && rare(a) >= rare(b) ? a : b), '') || runs[0];
+  GISTS.set(e.id, best);
+  return best;
+}
+
+/** Poses a turn as a choice among `count` answers. Wrong options come from the same topic first, which makes them plausible. */
 export function ask(exchange: Exchange, pool: Exchange[], count = 3): Question {
-  const right = snippet(exchange.answer);
+  const right = gist(exchange);
   const others = shuffle(pool.filter((e) => e.id !== exchange.id));
   const near = others.filter((e) => e.topic.id === exchange.topic.id);
   const far = others.filter((e) => e.topic.id !== exchange.topic.id);
   const wrong: string[] = [];
   for (const e of [...near, ...far]) {
-    const s = snippet(e.answer);
+    const s = gist(e);
     if (s !== right && !wrong.includes(s)) wrong.push(s);
     if (wrong.length === count - 1) break;
   }

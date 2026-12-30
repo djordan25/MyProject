@@ -8,7 +8,9 @@ const GLYPHS: Record<string, EdIconName> = {
   '✝': 'Cross', '✦': 'Sparkles', '✶': 'Sparkle', '➤': 'Send', '⭐': 'Star', '🎶': 'Music', '🏛': 'Landmark',
   '💬': 'MessageCircle', '📖': 'BookOpen', '📚': 'Library', '📜': 'ScrollText', '🔍': 'Search', '🔎': 'SearchCheck',
   '🔥': 'Flame', '🔬': 'Microscope', '🕊': 'Bird', '🕌': 'Landmark', '🗣': 'Megaphone', '🗺': 'Map', '🛡': 'Shield',
-  '🧭': 'Compass',
+  '🧭': 'Compass', '🚪': 'DoorOpen', '⌛': 'Hourglass', '📗': 'BookMarked', '🌅': 'Sunrise', '🎁': 'Gift',
+  '🏔': 'Mountain', '🌲': 'TreePine', '📙': 'NotebookText', '🏺': 'Amphora', '🌌': 'Orbit', '🤲': 'HandHeart', '🤝': 'Handshake',
+  '🪔': 'Flame', '🪷': 'Flower2', '🔁': 'Repeat',
 };
 
 export const iconFor = (glyph: string): EdIconName => GLYPHS[glyph] ?? 'BookOpen';

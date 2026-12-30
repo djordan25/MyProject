@@ -52,6 +52,12 @@ describe('reading aloud', () => {
     expect(onEnd).toHaveBeenCalledOnce();
   });
 
+  it('does not stop inside a number or after an initial', () => {
+    speak([{ text: 'More than 20.6 million came. N. V. Tilak wrote “Come!” in A.D. 1914.' }]);
+    vi.runAllTimers();
+    expect(said).toEqual(['More than 20.6 million came.', 'N. V. Tilak wrote “Come!” in A.D. 1914.']);
+  });
+
   it('gives way to whatever is read next, and does not carry on after it', () => {
     const first = { onEnd: vi.fn(), onCut: vi.fn() };
     const second = { onEnd: vi.fn(), onCut: vi.fn() };
@@ -110,6 +116,10 @@ describe('recordings', () => {
   it('say numbers, names and signs as a person would', () => {
     expect(forSpeech('1 Peter 3:15. Success ≠ truth. Variants = evidence. 1 + 1 = 2. The LORD said')).toBe('First Peter 3, verse 15. Success is not truth. Variants: evidence. 1 + 1 = 2. The Lord said');
     expect(every.filter((t) => /[≠→<>[\]{}|*_#]/.test(t))).toEqual([]);
+    expect(forSpeech('Try 2 Nephi 2 and 3 Nephi 11:1. In 1 Peter 2:3 Peter agrees.')).toBe('Try Second Nephi 2 and Third Nephi 11, verse 1. In First Peter 2, verse 3 Peter agrees.');
+    expect(forSpeech('“Grieve not” (18.66). It says so (Rig Veda 1.164.46). See Bhagavad Gita 4.7 and Chandogya Upanishad 5.10.7.')).toBe('“Grieve not”. It says so. See Bhagavad Gita 4, verse 7 and Chandogya Upanishad 5, 10, 7.');
+    expect(forSpeech('West Virginia v. Barnette')).toBe('West Virginia versus Barnette');
+    expect(every.filter((t) => /\d\.\d+\.\d|\([^)]*\d\.\d+(?:-\d+)?\)|[1-4] Nephi|verse (?:First|Second|Third) /.test(t) && !/Antiquities|Annals|Celsus|War |Letters |Church History/.test(t))).toEqual([]);
   });
 
   it('are Philippa’s unless the learner chooses otherwise', () => {

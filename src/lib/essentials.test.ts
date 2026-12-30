@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { topics } from '../content';
 import { ESSENTIALS } from '../content/essentials';
 import passages from '../content/data/passages.json';
-import { essentialsOf, sentences, unitsOf } from './essentials';
+import { essentialsOf, unitsOf } from './essentials';
+import { sentences } from './sentences';
 import { segmentCitations } from './references';
 
 const texts = passages as unknown as Record<string, { v?: [string, string][]; note?: string }>;

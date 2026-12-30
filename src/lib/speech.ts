@@ -1,5 +1,6 @@
 import { canPlayClips, getClip, playClip, readyPlayer, stopClip } from './clips';
 import { bridge, isNative } from './native';
+import { sentences } from './sentences';
 
 /**
  * Reads aloud: each segment from its recording in the chosen voice, or with the device's own voice where there is no
@@ -16,26 +17,30 @@ export interface Segment {
   id?: string;
 }
 
-const ORDER = { 1: 'First', 2: 'Second', 3: 'Third' };
+const ORDER = { 1: 'First', 2: 'Second', 3: 'Third', 4: 'Fourth' };
 const BOOKS = 'Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Enoch|Clement|Esdras';
+/** Scriptures cited with a full stop, as in Gita 18.66. */
+const DOTTED = '(?:Rig Veda|Gita|Upanishad|Brihadaranyaka|Chandogya)';
 
 /** Reads naturally: drops citations in parentheses and says chapter, verse, and the number of a book as words. */
 export function forSpeech(text: string): string {
   return text
     .replace(/\s*\((?:[^()]*\d+:\d+[^()]*|Sahih [^()]*\d+[^()]*)\)/g, '')
+    .replace(new RegExp(`\\s*\\((?:[^()]*${DOTTED} )?\\d+(?:\\.\\d+)+(?:-\\d+)?\\)`, 'g'), '')
+    // Before chapter and verse, so that “2:3 Peter” does not become “Third Peter.”
+    .replace(new RegExp(`(?<![:\\d-])\\b(?:([123]) (?=(?:${BOOKS})\\b)|([1-4]) (?=Nephi\\b))`, 'g'), (_, a?: keyof typeof ORDER, b?: keyof typeof ORDER) => `${ORDER[(a ?? b)!]} `)
+    .replace(/(Gita \d+)\.(\d+)/g, '$1, verse $2')
+    .replace(new RegExp(`(${DOTTED} \\d+(?:\\.\\d+)+)`, 'g'), (ref) => ref.replace(/\./g, ', '))
     .replace(/(\d+):(\d+)\s*[-–]\s*(\d+)/g, '$1, verses $2 to $3')
     .replace(/(\d+):(\d+)/g, '$1, verse $2')
-    .replace(new RegExp(`\\b([123]) (?=(?:${BOOKS})\\b)`, 'g'), (_, n: '1' | '2' | '3') => `${ORDER[n]} `)
     .replace(/\bLORD\b(?! OF)/g, 'Lord')
     .replace(/\[([^\]]*)\]/g, '$1')
+    .replace(/ v\. (?=[A-Z])/g, ' versus ')
     .replace(/ ≠ /g, ' is not ')
     .replace(/([^\d\s]) = /g, '$1: ')
     .replace(/\s+/g, ' ')
     .trim();
 }
-
-/** Sentences, so long passages are not cut off by browsers that stop long utterances. */
-const sentences = (text: string) => text.match(/[^.!?…]+[.!?…]+["”’)]*|[^.!?…]+$/g)?.map((s) => s.trim()).filter(Boolean) ?? [text];
 
 let voice: SpeechSynthesisVoice | null | undefined;
 function pickVoice(): SpeechSynthesisVoice | null {
@@ -110,7 +115,7 @@ export function speak(segments: Segment[], handlers: { onSegment?: (i: number) =
     const next = () => {
       if (!stopped) timer = setTimeout(() => play(i + 1), segments[i].pauseAfter ?? 400);
     };
-    const parts = sentences(words);
+    const parts = sentences(words); // because some browsers stop halfway through anything long
     const say = (j: number) => {
       if (stopped) return;
       if (j >= parts.length) next();
