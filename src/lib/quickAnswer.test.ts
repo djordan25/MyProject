@@ -14,6 +14,12 @@ describe('they just said', () => {
     expect(quickAnswers('ok but who made God then')[0].line).toBe('If everything needs a cause, then who caused God?');
   });
 
+  it('knows the short names people use, and keeps a large number whole', () => {
+    expect(quickAnswers('JW').some((r) => r.topicId.startsWith('jw-'))).toBe(true);
+    expect(quickAnswers('LDS')[0].topicId).toMatch(/^lds-/);
+    expect(terms('144,000 people, 3 or 4, and 1914')).toEqual(['14400', 'peopl', '1914']);
+  });
+
   it('returns an answer for every example, and nothing for filler words', () => {
     for (const e of SAID_EXAMPLES) expect(quickAnswers(e).length, e).toBeGreaterThan(0);
     expect(quickAnswers('but you just do not')).toEqual([]);

@@ -26,6 +26,7 @@ const STOP = new Set(
 const SAME: Record<string, string> = {
   made: 'cause', make: 'cause', makes: 'cause', created: 'cause', create: 'cause', creates: 'cause', creator: 'cause',
   koran: 'quran', changed: 'corrupted', altered: 'corrupted', tampered: 'corrupted', edited: 'corrupted',
+  jw: 'jehovah', jws: 'jehovah', lds: 'mormon',
   pain: 'suffering', suffer: 'suffering', myth: 'legend', myths: 'legend', fairytale: 'legend',
 };
 
@@ -34,6 +35,8 @@ export function terms(text: string): string[] {
   return text
     .toLowerCase()
     .replace(/[’']/g, '')
+    // 144,000 is one number.
+    .replace(/(\d),(?=\d{3}\b)/g, '$1')
     .split(/[^\p{L}\p{N}]+/u)
     .filter((w) => w.length > 1 && !STOP.has(w))
     .map((w) => SAME[w] ?? w)

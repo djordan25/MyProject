@@ -12,6 +12,11 @@ describe('searching everything', () => {
     expect(wordsOf('a "')).toEqual([]);
   });
 
+  it('looks for the full name behind a short one', () => {
+    expect(wordsOf('JW 1914')).toEqual(["jehovah's witness", '1914']);
+    expect(wordsOf('LDS')).toEqual(['latter-day saint']);
+  });
+
   it('keeps every text its length, so that matches can be marked', () => {
     for (const t of topics) for (const s of t.lesson) for (const line of s.body) expect(fold(line).length).toBe(line.length);
   });

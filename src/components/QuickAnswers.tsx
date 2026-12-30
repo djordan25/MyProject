@@ -33,8 +33,11 @@ function AnswerBody({ r }: { r: SaidLine }) {
   );
 }
 
-/** In-the-moment help: type roughly what someone said and read the closest answer right away. */
-export default function QuickAnswers({ q, onPick }: { q: string; onPick: (text: string) => void }) {
+/**
+ * In-the-moment help: type roughly what someone said and read the closest answer right away. If nobody in the lessons
+ * says anything like it, `elsewhere` counts the places that do mention it, and `onAll` goes to them.
+ */
+export default function QuickAnswers({ q, onPick, elsewhere, onAll }: { q: string; onPick: (text: string) => void; elsewhere: number; onAll: () => void }) {
   const results = useMemo(() => quickAnswers(q), [q]);
 
   if (!q.trim()) {
@@ -48,7 +51,9 @@ export default function QuickAnswers({ q, onPick }: { q: string; onPick: (text: 
   if (!results.length) {
     return (
       <section className="card">
-        <EdEmptyState icon={<EdIcon name="SearchX" size="xl" />} title="Nothing close to that" body="Try their main point in a few plain words." />
+        <EdEmptyState icon={<EdIcon name="SearchX" size="xl" />} title="Nothing close to that" body="Try their main point in a few plain words."
+          actions={elsewhere > 0 && <EdButton onClick={onAll}>See {elsewhere === 1 ? 'the one place that mentions it' : `the ${elsewhere} places that mention it`}</EdButton>}
+        />
       </section>
     );
   }
