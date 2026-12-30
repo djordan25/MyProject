@@ -9,7 +9,8 @@ describe('spaced repetition', () => {
     expect(a).toEqual({ due: dayStart(0, 1), streak: 1 });
     const b = nextReview(a, 'got', 0);
     expect(b).toEqual({ due: dayStart(0, 3), streak: 2 });
-    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(dayStart(0, 30));
+    expect(nextReview({ due: 0, streak: 4 }, 'got', 0).due).toBe(dayStart(0, 30));
+    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(dayStart(0, 120));
     expect(nextReview(b, 'review', 5)).toEqual({ due: 5, streak: 0 });
   });
 
@@ -102,7 +103,7 @@ describe('confidence ratings', () => {
     expect(nextReview({ due: 0, streak: 3 }, 'shaky', 0)).toEqual({ due: dayStart(0, 1), streak: 0 });
     expect(nextReview({ due: 0, streak: 1 }, 'solid', 0)).toEqual({ due: dayStart(0, 3), streak: 2 });
     expect(nextReview(undefined, 'teach', 0)).toEqual({ due: dayStart(0, 14), streak: 4 });
-    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 30), streak: 6 });
+    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 60), streak: 6 });
     expect(daysTo(reviewAfter(emptyProgress(), 'a', 'solid').due)).toBe(1);
   });
 

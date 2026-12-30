@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { EdIcon, EdProgressSegmented, EdSwipeFeed } from 'editorial-ui';
 import { getTopic, topics } from '../content';
 import { beyondToday } from '../lib/beyond';
-import { minutesFor, planFor } from '../lib/feed';
+import { minutesFor, planFor, REVIEWS } from '../lib/feed';
 import { ahead, behind, firstLeft, left, newRound, onOtherTab, openRound, rightIn, savedRound, saveRound, type Round } from '../lib/feedState';
 import { nextUp } from '../lib/nextUp';
 import type { Audience } from '../lib/profile';
@@ -100,7 +100,7 @@ function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; r
       {tomorrow && (
         <p className="ftomorrow">
           <strong>Tomorrow, about {count(tomorrow.minutes, 'minute')}</strong>
-          {tomorrow.reviews > 0 && <>{count(tomorrow.reviews, 'card')} to review{tomorrow.fresh ? ', then ' : '.'}</>}
+          {tomorrow.reviews > 0 && <>{count(tomorrow.reviews, 'card')} {tomorrow.reviews > REVIEWS.few ? 'to keep what you have learned' : 'to review'}{tomorrow.fresh ? ', then ' : '.'}</>}
           {tomorrow.fresh && (next?.kind === 'topic' ? <>{tomorrow.reviews ? 'more' : 'More'} of <Link to={`/topic/${next.topic.id}`}>your lesson</Link>.</> : `${tomorrow.reviews ? 'something' : 'Something'} new.`)}
         </p>
       )}

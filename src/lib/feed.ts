@@ -25,7 +25,14 @@ export const ROUND = 18;
 export const ASKING = 12;
 /** Parts of lessons read in a round. */
 export const PARTS = 2;
-const REVIEWS = 4;
+/**
+ * Reviews in a round. A few on most days, and up to three in four of its questions while many are waiting: a lesson gives
+ * thirty things to remember, each to be asked again half a dozen times, so with only a few a day they would pile up faster
+ * than they are asked. The rest is left for an objection with its comeback, and a part of the lesson with its question.
+ */
+export const REVIEWS = { few: 4, most: 9 };
+/** The days it would take to go through all that is waiting, if no more came due. */
+const SPREAD = 4;
 /** How many cards later a missed one returns. */
 const RETURN_AFTER = 4;
 /** Different questions a lesson must have been asked before the feed can clear it: as many as its quiz asks. */
@@ -63,22 +70,31 @@ export function answered(q: QuizQuestion, topic: Topic, section: number): boolea
 
 const isPassage = (r: RecallItem): r is Extract<RecallItem, { kind: 'verse' }> => r.kind === 'verse';
 
-/** Cards seen before that are due again, up to four: objections and questions first, then the lighter kinds. */
+/**
+ * Cards seen before that are due again, those waiting longest first: an objection and a question by turns. The more there
+ * are waiting, the more of them there are in a round.
+ */
 export function feedReviews(p: Progress, audience: Audience | null, now = Date.now()): Card[] {
   const topics = orderedTopics(audience);
-  const objections = dueObjections(topics, p, now).slice(0, 2).map((d) => objectionCard(d.objection, d.topic));
-  const questions = dueIn(topics.flatMap((t) => t.quiz), p, now).slice(0, 2).map((q) => quizCard(q));
-  const [verse] = dueVerses(p, now);
-  const lighter: Card[] = [
-    ...(verse ? [reciteCard(verse)] : []),
-    ...dueIn(ARGUMENTS, p, now).slice(0, 1).map(judgeCard),
-    ...dueRecallItems(topics, p, now).filter(isPassage).slice(0, 1).map(recallCard),
-    ...dueIn(GAPS, p, now).slice(0, 1).map(verseCard),
-  ];
-  const mixed = [objections[0], questions[0], objections[1], questions[1]].filter(Boolean);
-  // A verse the learner chose to memorize always has a place; the other light ones fill what is left.
-  return [...mixed.slice(0, verse ? REVIEWS - 1 : REVIEWS), ...lighter].slice(0, REVIEWS);
+  const objections = dueObjections(topics, p, now);
+  const quiz = dueIn(topics.flatMap((t) => t.quiz), p, now);
+  const passages = dueRecallItems(topics, p, now).filter(isPassage);
+  const judged = dueIn(ARGUMENTS, p, now);
+  const gaps = dueIn(GAPS, p, now);
+  const verses = dueVerses(p, now);
+  const waiting = [objections, quiz, passages, judged, gaps, verses].reduce((n, xs) => n + xs.length, 0);
+  const room = Math.min(REVIEWS.most, Math.max(REVIEWS.few, Math.ceil(waiting / SPREAD)));
+  const some = <T>(xs: readonly T[], card: (x: T) => Card): Card[] => xs.slice(0, room).map(card);
+
+  // Every other question is from a quiz, since most are. The lighter kinds take turns at the rest.
+  const questions = inTurn(some(quiz, quizCard), inTurn(some(judged, judgeCard), some(passages, recallCard), some(gaps, verseCard)));
+  // A verse the learner chose to memorize always has a place.
+  const said = some(verses, reciteCard).slice(0, room > REVIEWS.few ? 2 : 1);
+  return [...inTurn(some(objections, (d) => objectionCard(d.objection, d.topic)), questions).slice(0, room - said.length), ...said];
 }
+
+/** The first of each list, then the second of each, and so on until all are used up. */
+const inTurn = (...lists: Card[][]): Card[] => Array.from({ length: Math.max(...lists.map((l) => l.length)) }, (_, i) => lists.flatMap((l) => l.slice(i, i + 1))).flat();
 
 /**
  * New cards from one lesson, in blocks that must stay together: a part of the lesson with its question, an objection with
@@ -103,7 +119,10 @@ function lessonBlocks(topic: Topic, p: Progress, now: number, alone = false): Ca
   const judge = fresh(ARGUMENTS.filter((a) => a.topicId === topic.id)).slice(0, 1).map((a) => [judgeCard(a)]);
   const passage = fresh(recallItems(topic).filter(isPassage)).slice(0, 1).map((r) => [recallCard(r)]);
   const gap = alone ? [] : GAPS.filter((g) => p.quizLog[g.id] === undefined).slice(0, 1).map((g) => [verseCard(g)]);
-  const more = Array.from({ length: ROUND }, () => question(topic.quiz));
+  // Those of the lesson's own that are due come first. But with nothing left to read or to answer, one is asked that
+  // never was, so that every day goes on with the lesson.
+  const onward = parts.length || objections.length ? [] : question(fresh(topic.quiz));
+  const more = [onward, ...Array.from({ length: ROUND }, () => question(topic.quiz))];
   return [objections[0], parts[0], judge[0], parts[1], objections[1], gap[0], passage[0], ...(alone ? objections.slice(2, 4) : []), ...more].filter((b): b is Card[] => Boolean(b?.length));
 }
 
@@ -132,7 +151,7 @@ export function buildFeed(p: Progress, audience: Audience | null, now = Date.now
 /** The next cards of one lesson, for a learner who goes further than the day's own: those that the days to come would bring. */
 export const buildLesson = (p: Progress, topic: Topic, now = Date.now()): Card[] => deal(lessonBlocks(topic, p, now, true), [], ROUND);
 
-/** As many of the blocks as a round has room for, with a review to open it and one after each block. */
+/** As many of the blocks as a round has room for besides its reviews, which open it and come after each block. */
 function deal(blocks: Card[][], reviews: Card[], room: number): Card[] {
   const cards: Card[] = [];
   const has = new Set<string>();
@@ -151,8 +170,8 @@ function deal(blocks: Card[][], reviews: Card[], room: number): Card[] {
   const kept = () => waiting.reduce((n, c) => n + (has.has(c.key) ? 0 : 1), 0);
   if (waiting.length) add([waiting.shift()!]);
   for (const block of blocks) {
-    if (cards.length + block.length + kept() <= room) add(block);
-    if (waiting.length) add([waiting.shift()!]);
+    if (cards.length + block.length + kept() <= room && asking(cards) + asking(block) + kept() <= ASKING) add(block);
+    waiting.splice(0, reviews.length > REVIEWS.few ? 2 : 1).forEach((c) => add([c]));
     if (full()) break;
   }
   for (const c of waiting) add([c]);

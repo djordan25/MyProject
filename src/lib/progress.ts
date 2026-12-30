@@ -48,7 +48,7 @@ export interface Progress {
   games: Record<string, number>;
   /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
   quizLog: Record<string, number>;
-  /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, then 30 days. */
+  /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, 30, 60, then 120 days. */
   quizDue: Record<string, ReviewState>;
   /** Lesson ideas met in the daily feed, keyed topicId:section. */
   ideas: Record<string, boolean>;
@@ -79,7 +79,7 @@ export interface ReviewState {
 
 const DAY = 24 * 60 * 60 * 1000;
 /** Days until the next review after 1, 2, 3… correct answers in a row. */
-const INTERVALS = [1, 3, 7, 14, 30];
+const INTERVALS = [1, 3, 7, 14, 30, 60, 120];
 
 export function localDate(t: number): string {
   const d = new Date(t);
@@ -109,7 +109,7 @@ function nextStep(prev: ReviewState | undefined, rating: DrillRating | Confidenc
 }
 
 /**
- * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30 days.
+ * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30, 60, 120 days.
  * Could teach it: skips ahead to at least 14 days. A plain 'got' / 'review' counts as Solid / Again. It is due from the
  * start of its day, so that what was practiced in the evening is there the next morning.
  */
@@ -119,7 +119,7 @@ export function nextReview(prev: ReviewState | undefined, rating: DrillRating | 
 }
 
 /** Whether a review's date has come. One further off than any wait can be was set while the phone's clock was ahead, and is due too. */
-const dateCome = (r: ReviewState | undefined, now: number): boolean => !r || r.due <= now || r.due > now + 31 * DAY;
+const dateCome = (r: ReviewState | undefined, now: number): boolean => !r || r.due <= now || r.due > now + (INTERVALS.at(-1)! + 1) * DAY;
 
 /**
  * An objection's review after a rating. One known already that is said well again before its date keeps that date, so that
@@ -226,7 +226,7 @@ let gainEvent: GainEvent | null = null;
 
 /**
  * The quiz record after one answer. A miss is due again at once and restarts the run. A right answer moves the
- * question to its next step (1, 3, 7, 14, 30 days) only when it was due or new, so repeating it early does not rush it.
+ * question to its next step (1, 3, 7, 14, 30, 60, 120 days) only when it was due or new, so repeating it early does not rush it.
  */
 export function answerRecorded(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, right: boolean, now: number): Pick<Progress, 'quizLog' | 'quizDue'> {
   const prev = p.quizDue?.[questionId];
