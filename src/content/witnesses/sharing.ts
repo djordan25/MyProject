@@ -23,7 +23,7 @@ export const sharingWithWitnesses: Topic = {
       body: [
         'Your friend may know this teaching well, or may be surprised by it. Read 1 Timothy 2:5 together: “For there is one God, and there is one mediator between God and men, the man Christ Jesus.” A mediator stands between two sides that are at odds and makes peace. Then ask, “Is Jesus your mediator?”',
         'Their books say that he is not, unless they are among the anointed. A 1986 book, Worldwide Security Under the “Prince of Peace,” said that Jesus Christ “is not the Mediator between Jehovah God and all mankind.” He is the mediator, it said, between God and a nation “which is limited to only 144,000 members.” The note on this verse in their study Bible today says that the new covenant is “between God and the 144,000 spirit-anointed Christians.”',
-        'They do believe that the rest have the benefit of his ransom, and you should say so. They pray to God through Jesus, and they call him their High Priest. But they are taught that the new covenant is not made with them. And on March 15, 2012, The Watchtower said that “their salvation depends on their active support of Christ’s anointed ‘brothers’ still on earth.” Paul puts no such step in between. In the very next verse he says that Christ gave himself “as a ransom for all” (1 Timothy 2:6).',
+        'Witnesses do believe that those outside the 144,000 have the benefit of his ransom, and you should say so. They pray to God through Jesus, and they call him their High Priest. But they are taught that the new covenant is not made with them. And on March 15, 2012, The Watchtower said that “their salvation depends on their active support of Christ’s anointed ‘brothers’ still on earth.” Paul puts no such step in between. In the very next verse he says that Christ gave himself “as a ransom for all” (1 Timothy 2:6).',
         'Whoever you are, you may come to God through Jesus himself, today, and with nobody in between. “Therefore He is able to save completely those who draw near to God through Him, since He always lives to intercede for them” (Hebrews 7:25).',
       ],
       references: ['1 Timothy 2:5-6', 'Hebrews 7:25'],
@@ -49,7 +49,7 @@ export const sharingWithWitnesses: Topic = {
         'John 9 is a chapter for them. A man whom Jesus has healed tells the truth about it, and he is thrown out of the synagogue. “When Jesus heard that they had thrown him out, He found the man” (John 9:35). Jesus went looking for him. The man had lost his place among his people, and he met the one who had healed him, and he worshiped him.',
         'Jesus did not hide the price. But he promised that whoever leaves home or family for him will receive “a hundredfold in the present age” (Mark 10:30). He meant his church. That is us. Before you ask someone to walk away from every friend they have, be the friend who will be there. Give them a chair at your table, and not only a verse.',
       ],
-      references: ['John 9:22', 'John 9:34-38', 'Mark 10:29-30', 'Psalms 27:10'],
+      references: ['John 9:22', 'John 9:34-38', 'Mark 10:29-30', 'Psalm 27:10'],
     },
     {
       heading: 'At the door',
@@ -68,7 +68,7 @@ export const sharingWithWitnesses: Topic = {
       keyLine: 'The first Christians were known as people who call on the name of Jesus. Invite a Witness to speak to him.',
       body: [
         'Witnesses pray only to Jehovah, in Jesus’ name. They have been taught that to pray to Jesus would be wrong. But the first Christians did it. As they stoned him, Stephen said, “Lord Jesus, receive my spirit” (Acts 7:59). Paul asked the Lord three times to take his trouble away, and the answer shows who it was: “My grace is sufficient for you” (2 Corinthians 12:9). Paul says that he will boast in his weakness, “so that the power of Christ may rest on me.”',
-        'It was even a name for them. Paul writes to “all those everywhere who call on the name of our Lord Jesus Christ” (1 Corinthians 1:2). To call on the Lord’s name, in the Bible, usually means to pray. Witnesses answer that here it may only mean to confess Jesus as Lord. But Luke uses the same word when Stephen prays. And the last prayer in the Bible is, “Come, Lord Jesus!” (Revelation 22:20).',
+        'To call on Jesus was even a name for Christians. Paul writes to “all those everywhere who call on the name of our Lord Jesus Christ” (1 Corinthians 1:2). To call on the Lord’s name, in the Bible, usually means to pray. Witnesses answer that here it may only mean to confess Jesus as Lord. But Luke uses the same word when Stephen prays. And the last prayer in the Bible is, “Come, Lord Jesus!” (Revelation 22:20).',
         'So here is something that a Witness can do at home, with no one watching. They need not say that they have settled every question. They can say, “Lord Jesus, if you hear me, show me who you are.” An angel or a dead man could not answer that prayer. He can.',
         'You cannot open anyone’s eyes, and it does not depend on how clever you are. Paul says that the Lord’s servant should teach gently, in the hope that “God may grant them repentance leading to a knowledge of the truth” (2 Timothy 2:25). Some who were once Witnesses have come to know Christ, and it can take years. Pray, stay a friend, and leave the rest with him.',
       ],
@@ -86,7 +86,7 @@ export const sharingWithWitnesses: Topic = {
       followUps: [
         {
           reply: 'We also say that works only prove our faith. We don’t believe that we can earn salvation. So where is the difference?',
-          answer: 'I’m glad to hear you say so, and I know that it’s what your website says. Let me ask it in another way, then. If you stopped going from door to door, and left the organization, but still trusted Jesus with all your heart, would you be saved? The Watchtower in 1983 said that to receive everlasting life we must “identify that organization and serve God as part of it.” If that’s needed, then it isn’t only a proof of faith. It’s a condition. And then I can never be sure that I’ve met it.',
+          answer: 'I’m glad to hear you say so, and I know that it’s what your website says. Let me ask it in another way, then. If you stopped going from door to door, and left the organization, but still trusted Jesus with all your heart, would you be saved? The Watchtower in 1983 said that to receive everlasting life we must “identify that organization and serve God as part of it.” If that’s needed, then it isn’t only a proof of faith. It’s a condition. And if I must also keep serving well enough, how can I ever know that I have?',
           followUps: [
             {
               reply: 'Someone who truly loves Jehovah wouldn’t leave. Leaving would show that the faith wasn’t real.',
@@ -580,7 +580,7 @@ export const sharingWithWitnesses: Topic = {
         '“If you had been born in another country, would you be a Witness?”',
       ],
       answer: 2,
-      explanation: 'If the answer is no, then belonging is a condition, and nobody can be sure of having met it.',
+      explanation: 'If the answer is no, then belonging is a condition, and not only a proof of faith.',
     },
     {
       id: 'jws-q33',

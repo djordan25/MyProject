@@ -10,7 +10,7 @@ export const hopeAndDeath: Topic = {
       heading: 'Two groups, two hopes',
       keyLine: 'Witnesses teach that 144,000 people will go to heaven, and that all other faithful people will live forever on a paradise earth.',
       body: [
-        'Witnesses divide God’s people in two. The first group is the “anointed,” exactly 144,000 of them, gathered since the day of Pentecost. They are born again, and they will reign with Christ in heaven. The second group is the “great crowd” of “other sheep.” They are not born again and do not expect to be. They hope to live through Armageddon, or to be raised after it, and to enjoy a perfect life on earth.',
+        'Witnesses divide God’s people in two. The first group is the “anointed,” exactly 144,000 of them, gathered since the day of Pentecost. They are born again, and they will reign with Christ in heaven. The second group is the “other sheep.” They are not born again and do not expect to be. They hope to live through Armageddon as the “great crowd,” or to be raised after it if they die first, and to enjoy a perfect life on earth.',
         'This was not taught at first. In 1935, at a convention in Washington, D.C., Joseph Rutherford explained that the “great multitude” of Revelation 7 would live on the earth. After that, most new Witnesses took the earthly hope as their own. For a long time they were told that the calling to heaven had in general come to an end about then. On May 1, 2007, The Watchtower said that “we cannot set a specific date” for that.',
         'You can see the two groups at the Memorial, the yearly evening when they remember the death of Jesus. The bread and the wine are passed from hand to hand, and nearly everyone passes them on without eating or drinking. In 2025 more than 20.6 million people came. Of these, 24,576 took the bread and the wine.',
         'Think about that for a moment. Jesus said, “Drink from it, all of you. This is My blood of the covenant, which is poured out for many for the forgiveness of sins” (Matthew 26:27-28). Witnesses answer that he was speaking to the apostles, who would reign with him. But he says that the blood was poured out for many, and he does not say that only a few may drink. Millions of sincere people hold the cup in their hands every year and are taught that it is not for them.',
@@ -23,7 +23,7 @@ export const hopeAndDeath: Topic = {
       body: [
         'Witnesses find their second group in the words of Jesus, “I have other sheep that are not of this fold.” But read on: “I must bring them in as well, and they will listen to My voice. Then there will be one flock and one shepherd” (John 10:16). Jesus was speaking to Jews. The others are the Gentiles, people like most of us. He brings them in so that there will no longer be two.',
         'Paul says the same. “There is one body and one Spirit, just as you were called to one hope when you were called” (Ephesians 4:4). Their Bible also has “the one hope.” He tells the Galatians, Jews and Gentiles, slaves and free, men and women, “You are all sons of God through faith in Christ Jesus” (Galatians 3:26). All of them, and by faith.',
-        'There is no letter in the New Testament for a second kind of Christian. Witnesses hold that most of it was written to the anointed, though they say that everyone else can learn a great deal from it. So when one of them reads, “Therefore, there is now no condemnation for those who are in Christ Jesus” (Romans 8:1), or, “The Spirit Himself testifies with our spirit that we are God’s children” (Romans 8:16), they are taught that it speaks about someone else. Ask gently, “Which verses in Romans 8 are for you?”',
+        'There is no letter in the New Testament for a second kind of Christian. Witnesses hold that most of the New Testament was written to the anointed, though they say that everyone else can learn a great deal from it. So when one of them reads, “Therefore, there is now no condemnation for those who are in Christ Jesus” (Romans 8:1), or, “The Spirit Himself testifies with our spirit that we are God’s children” (Romans 8:16), they are taught that it speaks about someone else. Ask gently, “Which verses in Romans 8 are for you?”',
       ],
       references: ['John 10:16', 'Ephesians 4:4', 'Galatians 3:26-28', 'Romans 8:1', 'Romans 8:16'],
     },
@@ -32,7 +32,7 @@ export const hopeAndDeath: Topic = {
       keyLine: 'Revelation puts the great crowd before God’s throne and in his temple, and in Revelation those are in heaven.',
       body: [
         'John hears a number, 144,000, sealed “from all the tribes of Israel,” twelve thousand from each. Then he looks, and he sees “a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb” (Revelation 7:9). Witnesses take these to be two groups, one in heaven and the other on earth.',
-        'Look at where the crowd stands. “They are before the throne of God and serve Him day and night in His temple” (Revelation 7:15). In Revelation the throne and the temple are in heaven. Then turn to chapter 19. In the New World Translation John hears “what seemed to be a loud voice of a great crowd in heaven.” The words “great crowd” are the same in Greek as in chapter 7. Witnesses answer that this second crowd is made up of angels, and that the first one stands before the throne only in the sense that God looks on it with favor. Ask whether the chapter itself says so.',
+        'Look at where the crowd stands. “They are before the throne of God and serve Him day and night in His temple” (Revelation 7:15). In Revelation the throne and the temple are in heaven. Then turn to chapter 19. In the New World Translation John hears “what seemed to be a loud voice of a great crowd in heaven.” The words “great crowd” are the same in Greek as in chapter 7. Witnesses answer that this second crowd is made up of angels, and that the first one stands before the throne only in the sense that God looks on it with favor. They also say that the temple in 7:15 means its courtyard, which they place on the earth. But Revelation uses the same word for God’s temple in heaven (Revelation 11:19). Ask whether the chapter itself says any of this.',
         'Many readers think that the two pictures in chapter 7 show one people. John often hears one thing and sees another. In chapter 5 he hears of a lion, and he looks and sees a lamb, and they are the same person. Here he hears the number of God’s army, full and complete, twelve times twelve times a thousand, and he looks and sees a crowd that nobody can count. Christians do not all agree about this, and you need not press it.',
         'But ask one question. Witnesses do not believe that the 144,000 all come from the twelve tribes of Israel, or that they are all men who have never married, though the text says both. They take those things as pictures. Why, then, must the number be exact? Their answer is that it is set beside a crowd that nobody could count, so it must be a real number itself. That is a fair point, and some evangelical scholars agree with it. But it does not put the crowd on the earth.',
       ],
@@ -44,7 +44,7 @@ export const hopeAndDeath: Topic = {
       body: [
         'Ask a Witness, “Have you been born again?” Most will say no, and it may not trouble them. Their website lists it as a mistake to think that “a person must be born again to gain salvation.” They hold that it is only for those who will rule in heaven, and that God decides who they are.',
         'Jesus put it differently. “Truly, truly, I tell you, no one can see the kingdom of God unless he is born again” (John 3:3). He was not speaking about a small number of rulers. In the same talk he says that God loved the world, and that “everyone who believes in Him” will have eternal life (John 3:16).',
-        'Then show them 1 John 5:1, from their own Bible. It says that everyone who believes that Jesus is the Christ “has been born from God.” Everyone. Do they believe that Jesus is the Christ? They do, with all their heart. Then what does John say has happened to them, or could happen? Their magazine has answered that John was writing to people who all had the heavenly hope. But he says “everyone,” and he gives no hint that there is any other kind of believer. This may be the most hopeful verse that you can put into a Witness’s hands.',
+        'Then show them 1 John 5:1, from their own Bible. It says that everyone who believes that Jesus is the Christ “has been born from God.” Everyone. Do they believe that Jesus is the Christ? They do, with all their heart. Then what does John say has happened to them, or could happen? Awake! of August 22, 1974, answered that John was writing to people who all had the heavenly hope, and that he only meant that no one is born again without believing. But he says “everyone,” and he gives no hint that there is any other kind of believer. This may be the most hopeful verse that you can put into a Witness’s hands.',
         'Paul adds a warning. “And if anyone does not have the Spirit of Christ, he does not belong to Christ” (Romans 8:9). Witnesses with the earthly hope say that they do have God’s spirit, though they have not been born again. Then ask them to read a little further. “For all who are led by the Spirit of God are sons of God” (Romans 8:14). Paul knows of nobody who has the Spirit and is not God’s child.',
       ],
       argument: [
@@ -60,7 +60,7 @@ export const hopeAndDeath: Topic = {
       body: [
         'Witnesses say that a person does not have a soul but is one. When we die, nothing goes on. God remembers us and will make us again. They have a point that many Christians need to hear. In the Bible the word “soul” often does mean the whole living person, and our hope is not to float about as spirits. It is to be raised, body and all, on the last day.',
         'Still, that is not all the Bible says. Jesus told his disciples not to fear “those who kill the body but cannot kill the soul” (Matthew 10:28). The verse goes on to say that God can destroy both soul and body in hell, and Witnesses take “soul” here to mean the hope of living again. But men can kill the body and leave the soul untouched, so the two are not the same. John saw “the souls of those who had been slain,” and they were crying out to God (Revelation 6:9-10). Witnesses say that these souls are a picture of blood poured out at the altar. Yet they speak, and they are answered, and they are told to rest a little longer.',
-        'Paul had thought about his own death. “I desire to depart and be with Christ, which is far better indeed” (Philippians 1:23). He says that we “would prefer to be away from the body and at home with the Lord” (2 Corinthians 5:8). If death were the end of him until the last day, it would not be “far better” than serving Christ here. He would have nothing at all.',
+        'Paul had thought about his own death. “I desire to depart and be with Christ, which is far better indeed” (Philippians 1:23). He says that we “would prefer to be away from the body and at home with the Lord” (2 Corinthians 5:8). If death were the end of him until the last day, it would not be “far better” than serving Christ here. He would have nothing at all. Their Bible has “the releasing and the being with Christ,” and they say that Paul meant his being raised later to life in heaven. But he sets two things side by side, staying here and being with Christ, and he says nothing of a long wait in between.',
         'So the Bible gives comfort in two steps. Those who die in Christ are with him now. And when he comes, God will raise their bodies, and there will be a new heaven and a new earth. A Witness who grieves has only the second.',
       ],
       references: ['Matthew 10:28', 'Revelation 6:9-10', 'Philippians 1:21-23', '2 Corinthians 5:6-8', '1 Thessalonians 4:14'],
@@ -80,7 +80,7 @@ export const hopeAndDeath: Topic = {
       heading: 'Speaking of hell',
       keyLine: 'Speak of hell soberly. It is as serious as Jesus made it, and he is the one who came to save us from it.',
       body: [
-        'Charles Russell turned from the church of his youth because it taught predestination and a hell of endless torment. Many Witnesses feel as he did, and some have heard hell preached without tears. They say that a God of love would not torment anyone, that “the wages of sin is death” and not torture, and that the words behind “hell” in old Bibles often mean only the grave. On that last point they are partly right. “Sheol” and “Hades” often do mean the place of the dead, and most newer Bibles say so.',
+        'Charles Russell turned from the church of his youth because it taught predestination and a hell of endless torment. Many Witnesses feel as he did, and some have heard hell preached without tears. They say that a God of love would not torment anyone, that “the wages of sin is death” and not torture, and that the words behind “hell” in old Bibles often mean only the grave. Witnesses are partly right about the words behind “hell.” “Sheol” and “Hades” often do mean the place of the dead, and most newer Bibles say so.',
         'But Jesus uses another word too, Gehenna, and he speaks of it more than anyone else in the Bible does. Witnesses know this word. They teach that Gehenna means being destroyed forever, and not suffering forever. Yet he warns of “eternal punishment” and sets it beside “eternal life,” with the same word “eternal” for both (Matthew 25:46). The New World Translation has “everlasting cutting-off.” The Greek word there is the ordinary word for punishment.',
         'Be honest that Christians who love the Bible have understood the pictures of fire and darkness in different ways. Some believe that the lost are finally destroyed. Most have believed that the punishment has no end. You do not have to settle this at the door, and it is not the place to begin.',
         'What you can say is this. Sin is worse than we think, God’s judgment is real and just, and nobody will be punished more than is right. And God did not stand far off from it. In Christ he came and bore the judgment himself. Whoever thinks that hell shows a lack of love should look at the cross and see who was on it.',
@@ -115,7 +115,7 @@ export const hopeAndDeath: Topic = {
       response:
         'I’m with you there, more than you might expect. The end of the Bible isn’t people going up to clouds. It’s “a new heaven and a new earth,” and the holy city coming down, and God living with us (Revelation 21:1-3). If you’ve met Christians who had forgotten that, I’m sorry, and you’re right to remind us. But notice for whom it is. It isn’t for a second class while the others live somewhere else. When the city comes down, a voice says, “the dwelling place of God is with man.” Heaven and earth come together. All God’s people inherit the earth, and all of them are with Christ.',
       keyPoints: ['Agree: the Bible’s final hope is a new heaven and a new earth.', 'Heaven and earth come together, and God lives with his people.', 'The promise is for all of them alike.'],
-      references: ['Psalms 37:29', 'Matthew 5:5', '2 Peter 3:13', 'Revelation 21:1-4'],
+      references: ['Psalm 37:29', 'Matthew 5:5', '2 Peter 3:13', 'Revelation 21:1-4'],
       followUps: [
         {
           reply: 'But if some reign with Christ, there must be others for them to reign over. Kings need subjects.',
@@ -133,9 +133,9 @@ export const hopeAndDeath: Topic = {
       id: 'jwh-3',
       objection: 'The Bible says plainly that the dead know nothing at all. Ezekiel says that the soul who sins will die. The immortal soul came from Greek philosophy, not from the Bible.',
       response:
-        'Those verses are in my Bible too, so let’s see what each is talking about. Ecclesiastes tells how life looks “under the sun,” and the next verse says it: the dead have no more share “in all that is done under the sun” (Ecclesiastes 9:6). That’s true. They’ve left this world. The same book says that at death “the spirit returns to God who gave it” (Ecclesiastes 12:7). And Ezekiel is saying that each person answers for their own sins, and not for their father’s. I don’t follow Plato. I don’t think that the soul lives by its own power. I think that God keeps those who are his. Jesus said that the Lord is “not the God of the dead, but of the living, for to Him all are alive” (Luke 20:38).',
+        'Those verses are in my Bible too, so let’s see what each is talking about. Ecclesiastes tells how life looks “under the sun,” and the next verse says it: the dead have no more share “in all that is done under the sun” (Ecclesiastes 9:6). That’s true. They’ve left this world. He goes on to say that there’s no work or knowledge in Sheol, the place of the dead (Ecclesiastes 9:10). He wants us to use our days while we have them. But the same book says that at death “the spirit returns to God who gave it” (Ecclesiastes 12:7). And Ezekiel is saying that each person answers for their own sins, and not for their father’s. I don’t follow Plato. I don’t think that the soul lives by its own power. I think that God keeps those who are his. Jesus said that the Lord is “not the God of the dead, but of the living, for to Him all are alive” (Luke 20:38).',
       keyPoints: ['Ecclesiastes speaks of life “under the sun.”', 'Ezekiel is speaking about who bears the guilt.', 'Christians trust in God’s keeping, not in Greek philosophy.'],
-      references: ['Ecclesiastes 9:5-6', 'Ecclesiastes 12:7', 'Ezekiel 18:4', 'Luke 20:37-38'],
+      references: ['Ecclesiastes 9:5-10', 'Ecclesiastes 12:7', 'Ezekiel 18:4', 'Luke 20:37-38'],
       followUps: [
         {
           reply: 'Jesus meant that they’re as good as alive to God, because he is certain to raise them. He was talking about the resurrection. And he said that Lazarus was asleep.',
@@ -173,9 +173,9 @@ export const hopeAndDeath: Topic = {
       id: 'jwh-5',
       objection: 'Jesus was dead for three days. On Sunday he told Mary that he hadn’t yet ascended to the Father. So he couldn’t have been in Paradise that Friday, and the comma must go after “today.”',
       response:
-        'You’ve put your finger on a real question. But let’s see what each verse says. On Sunday Jesus says that he hasn’t yet ascended to the Father, and that is about his going up, risen, in his body. On Friday he says to the man, “today you will be with Me in Paradise” (Luke 23:43). Paradise is where God keeps those who have died in his care. Later that same afternoon he says, “Father, into Your hands I commit My Spirit” (Luke 23:46). His body went into the tomb, and his spirit went into his Father’s hands. So he could be with the man that same day, and still not have ascended. And as for the comma, he says “Truly I tell you” some seventy-five times. Can you find one where he adds the day?',
+        'You’ve put your finger on a real question. But let’s see what each verse says. On Sunday Jesus says that he hasn’t yet ascended to the Father, and that is about his going up, risen, in his body. On Friday he says to the man, “today you will be with Me in Paradise” (Luke 23:43). Acts 2 says that he wasn’t left in Hades, the place of the dead, and Christians explain that in more than one way. But he says “with Me,” and he says “today.” Later that same afternoon he says, “Father, into Your hands I commit My Spirit” (Luke 23:46). His body went into the tomb, and his spirit went into his Father’s hands. So he could be with the man that same day, and still not have ascended. And as for the comma, he says “Truly I tell you” some seventy-five times. Can you find one where he adds the day?',
       keyPoints: ['Jesus gave his spirit into the Father’s hands that Friday.', 'The ascension is about his going up, risen, in the body.', '“Truly I tell you” never has the day added to it.'],
-      references: ['Luke 23:43', 'Luke 23:46', 'John 20:17', '2 Corinthians 12:3-4'],
+      references: ['Luke 23:43', 'Luke 23:46', 'John 20:17', 'Acts 2:27-31'],
       followUps: [
         {
           reply: 'Hebrew has that way of speaking. Moses says, “I tell you today” many times in Deuteronomy.',
@@ -213,15 +213,15 @@ export const hopeAndDeath: Topic = {
   quiz: [
     {
       id: 'jwh-q1',
-      question: 'Who do Witnesses believe will go to heaven?',
+      question: 'Since when, in Witness teaching, have the “anointed” been gathered?',
       options: [
-        'Every person who has lived a good life',
-        'Exactly 144,000 people',
-        'Only the twelve apostles',
-        'Every baptized Witness',
+        'Since the days of Abraham',
+        'Since the day of Pentecost',
+        'Since the year 1914',
+        'Since the meeting in 1935',
       ],
       answer: 1,
-      explanation: 'They call them the “anointed,” gathered since the day of Pentecost.',
+      explanation: 'They hope to reign with Christ in heaven, exactly 144,000 of them.',
     },
     {
       id: 'jwh-q2',
@@ -405,15 +405,15 @@ export const hopeAndDeath: Topic = {
     },
     {
       id: 'jwh-q17',
-      question: 'What do most Witnesses say if you ask whether they have been born again?',
+      question: 'What did Awake! answer in 1974 about 1 John 5:1, “everyone who believes”?',
       options: [
-        'Yes, on the day they were baptized',
-        'No, that is for those going to heaven',
-        'They do not know what the words mean',
-        'Not yet, but they expect it very soon',
+        'That John had made a mistake about new birth',
+        'That John wrote only to people with the heavenly hope',
+        'That the verse is missing from the oldest copies',
+        'That everyone who believes has been born again',
       ],
       answer: 1,
-      explanation: 'They are taught that it is only for those who will rule in heaven.',
+      explanation: 'But John says “everyone,” and he gives no hint that there is any other kind of believer.',
     },
     {
       id: 'jwh-q18',
@@ -720,7 +720,7 @@ export const hopeAndDeath: Topic = {
       question: 'How could Jesus be with the man that Friday, and not yet have ascended on Sunday?',
       options: [
         'He had meant another Friday, many years after the resurrection',
-        'His spirit went to the Father’s hands, and he ascended later in his body',
+        'His spirit was in the Father’s hands, and he ascended later in his body',
         'He was mistaken about how soon he himself was going to die',
         'His body went to heaven on Friday and came back again on Sunday',
       ],

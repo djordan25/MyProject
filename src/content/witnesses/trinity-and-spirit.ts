@@ -20,7 +20,7 @@ export const trinityAndSpirit: Topic = {
       heading: 'What the Bible says, piece by piece',
       keyLine: 'There is one God. The Father is God, the Son is God, the Spirit is God, and they are not the same person. The Trinity holds all of this together.',
       body: [
-        'Nobody invented the Trinity because they liked puzzles. Christians came to it because they would not throw away any part of what the Bible says. Lay the pieces on the table one by one, and let your friend say which of them is not true.',
+        'Nobody invented the Trinity because they liked puzzles. Christians came to the Trinity because they would not throw away any part of what the Bible says. Lay the pieces on the table one by one, and let your friend say which of them is not true.',
         'There is one God. “Hear, O Israel: The LORD our God, the LORD is One” (Deuteronomy 6:4). On this Christians and Witnesses agree, and it is where we start.',
         'The Father is God. No one doubts it. The Son is God. The last two lessons looked at this: “the Word was God,” “My Lord and my God,” the First and the Last. The Spirit is God, and the rest of this lesson will look at it.',
         'And they are not one another. When Jesus was baptized, the Son stood in the water, the Spirit came down like a dove, and the Father spoke from heaven (Matthew 3:16-17). Jesus was not throwing his voice, and he was not praying to himself in the garden.',
@@ -38,7 +38,7 @@ export const trinityAndSpirit: Topic = {
       heading: 'What they teach about the holy spirit',
       keyLine: 'To a Witness the holy spirit is not a someone. It is God’s power at work, something like electricity.',
       body: [
-        'On jw.org the holy spirit is “God’s power in action, his active force.” God “sends out his spirit by projecting his energy to any place to accomplish his will.” At the start of the Bible, where other versions say that the Spirit of God was hovering over the waters, the New World Translation has “God’s active force was moving about.”',
+        'On jw.org the holy spirit is “God’s power in action, his active force.” A booklet of theirs from 1989 says that to a certain extent it “can be likened to electricity.” God “sends out his spirit by projecting his energy to any place to accomplish his will.” At the start of the Bible, where other versions say that the Spirit of God was hovering over the waters, the New World Translation has “God’s active force was moving about.”',
         'They give reasons, and you should know them. The Bible calls the spirit God’s “finger” (Luke 11:20 with Matthew 12:28). It is poured out, and people are filled with it, which is not how we speak of a person. It is named together with things such as faith, water and fire. It has no name of its own. And when Stephen looked into heaven, he saw God and Jesus, and no third person (Acts 7:55-56).',
         'They also say that where the spirit seems to speak or feel, it is only a way of talking, as when wisdom has “children” or sin “deceives.” That is a fair point to raise, and it deserves an answer. Sometimes the Bible does speak of a thing as if it were a person. How can we tell when it does not?',
         'Some of this is common ground. The Spirit is God’s power at work in the world, and he does fill people. The word “spirit” also means wind or breath. The question is whether he is only a power. Can you lie to a power? Can you grieve one?',
@@ -50,9 +50,9 @@ export const trinityAndSpirit: Topic = {
       keyLine: 'In plain accounts of what happened, the Spirit says “I” and “me,” gives orders, makes choices and can be hurt.',
       body: [
         'Turn to Acts, a book of history and not of poetry. In Antioch, “the Holy Spirit said, ‘Set apart for Me Barnabas and Saul for the work to which I have called them’” (Acts 13:2). It is the same in the New World Translation: “for me,” and, “I have called.” A force does not say “I.” To Peter the Spirit says, “accompany them without hesitation, because I have sent them” (Acts 10:20).',
-        'He chooses. Paul lists the gifts of God’s people and says that they are the work of one Spirit, “who apportions them to each one as He determines” (1 Corinthians 12:11). Their Bible has “just as it wills.” He decides who receives which gift.',
-        'He knows. “No one knows the thoughts of God except the Spirit of God” (1 Corinthians 2:11). He prays for us (Romans 8:26-27). He can be grieved (Ephesians 4:30). People can speak against him, and Jesus calls it a sin that will not be forgiven (Mark 3:29). Can you insult a force?',
-        'And he is God. Peter asked Ananias why he had lied “to the Holy Spirit,” and in the next breath he said, “You have not lied to men, but to God!” (Acts 5:3-4). First, notice that you can lie only to a person. Then notice which person Peter says it was. A Witness may answer that a lie to God’s spirit is a lie to the God who sent it. But that would be an odd way to speak of a force, and it stands beside everything else that the Spirit says and does.',
+        'The Spirit chooses. Paul lists the gifts of God’s people and says that they are the work of one Spirit, “who apportions them to each one as He determines” (1 Corinthians 12:11). Their Bible has “just as it wills.” He decides who receives which gift.',
+        'The Spirit knows. “No one knows the thoughts of God except the Spirit of God” (1 Corinthians 2:11). He prays for us (Romans 8:26-27). He can be grieved (Ephesians 4:30). People can speak against him, and Jesus calls it a sin that will not be forgiven (Mark 3:29). He even sets it beside speaking against himself, the Son of Man (Matthew 12:32).',
+        'And the Spirit is God. Peter asked Ananias why he had lied “to the Holy Spirit,” and in the next breath he said, “You have not lied to men, but to God!” (Acts 5:3-4). First, notice that you can lie only to a person. Then notice which person Peter says it was. A Witness may answer that a lie to God’s spirit is a lie to the God who sent it. But that would be an odd way to speak of a force, and it stands beside everything else that the Spirit says and does.',
       ],
       references: ['Acts 13:2', 'Acts 10:19-20', '1 Corinthians 12:11', '1 Corinthians 2:10-11', 'Romans 8:26-27', 'Ephesians 4:30', 'Mark 3:29', 'Acts 5:3-4'],
     },
@@ -71,7 +71,7 @@ export const trinityAndSpirit: Topic = {
       keyLine: 'Jesus told his disciples to baptize in one name, and it is the name of the Father, and of the Son, and of the Holy Spirit.',
       body: [
         'Nearly every Christian is baptized with these words: “in the name of the Father, and of the Son, and of the Holy Spirit” (Matthew 28:19). Witnesses believe that Jesus said this too. Look at how it is built. It says “the name,” and not “the names.” A Witness may answer that “in the name of” can mean “by the authority of,” as in “the name of the law.” So look most of all at how it puts three side by side. Suppose that it said, “in the name of Jehovah, and of his archangel, and of his energy.” That would be a strange name to give your life to. But this is what it comes to if the Son is an angel and the Spirit is a force.',
-        'Paul ends a letter in the same way: “The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you” (2 Corinthians 13:14). You can have fellowship with someone. And see where he puts them, all three together, as the one source of every blessing.',
+        'Paul ends a letter in the same way: “The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you” (2 Corinthians 13:14). See where he puts them, all three together, as the one source of every blessing.',
         'This is not a riddle to be solved. It is the way in which we are saved. “For through Him we both have access to the Father by one Spirit” (Ephesians 2:18). The Father loved us and sent the Son. The Son died for us. The Spirit brings us home, and lives in us. From first to last it is God who does it, and he did not hand the work to anyone else.',
       ],
       references: ['Matthew 28:19', '2 Corinthians 13:14', 'Ephesians 2:18'],
@@ -134,7 +134,7 @@ export const trinityAndSpirit: Topic = {
       response:
         'That’s a fair question. But the Bible does talk about people in just that way. David says, “I am poured out like water” (Psalm 22:14). Paul says, “I am already being poured out like a drink offering” (2 Timothy 4:6). He tells us to “clothe yourselves with the Lord Jesus Christ” (Romans 13:14), and says that Christ fills all things. Nobody thinks that Christ is a coat. These are pictures of how a person gives himself or comes near to us. So pouring and filling don’t settle it. What does settle it is that he speaks, sends, chooses, prays and grieves. Water does none of those.',
       keyPoints: ['Scripture says that David and Paul were poured out.', 'We are told to put on Christ like clothing.', 'Pictures do not settle it. What the Spirit does, settles it.'],
-      references: ['Psalms 22:14', '2 Timothy 4:6', 'Romans 13:14', 'Ephesians 4:10', 'Acts 13:2'],
+      references: ['Psalm 22:14', '2 Timothy 4:6', 'Romans 13:14', 'Ephesians 4:10', 'Acts 13:2'],
       followUps: [
         {
           reply: 'Jesus calls the spirit “the finger of God.” A finger isn’t another person. It’s how a person does something.',
@@ -388,11 +388,11 @@ export const trinityAndSpirit: Topic = {
         'He is another word for the Scriptures',
       ],
       answer: 1,
-      explanation: 'Jesus speaks of it in Mark 3:29. It makes no sense to insult a force.',
+      explanation: 'Jesus speaks of it in Mark 3:29. In Matthew 12:32 he sets it beside speaking against himself.',
     },
     {
       id: 'jwt-q16',
-      question: 'Why does the book of Acts matter in this question?',
+      question: 'Is the Holy Spirit a person? Why does the book of Acts matter in this question?',
       options: [
         'It was written by one of the Twelve',
         'It tells what happened, and it is not a poem',
@@ -680,19 +680,19 @@ export const trinityAndSpirit: Topic = {
     },
     {
       id: 'jwt-q40',
-      question: 'Peter tells Ananias, “You have not lied to men.” What had he just said that Ananias had lied to?',
+      question: 'In Matthew 12:32, what does Jesus set beside speaking against the Holy Spirit?',
       options: [
-        'The Holy Spirit',
-        'The twelve apostles',
-        'The church treasurer',
-        'The high priest',
+        'Speaking against the Son of Man',
+        'Working on the day of rest',
+        'Forgetting to pay the temple tax',
+        'Eating without washing your hands',
       ],
       answer: 0,
-      explanation: 'In the next breath he says that it was God. To lie to the Spirit is to lie to God.',
+      explanation: 'He puts the Spirit side by side with himself, as someone who can be sinned against.',
     },
   ],
   furtherReading: [
-    'What Is the Holy Spirit? and Is God a Trinity?, on jw.org',
+    'What Is the Holy Spirit? and Is God a Trinity?, on jw.org; Should You Believe in the Trinity? (Watch Tower, 1989), pages 20–23',
     'The Athanasian Creed, in the Book of Common Prayer',
     'Ignatius of Antioch, To the Ephesians, chapters 7 and 18; Athenagoras, A Plea for the Christians, chapter 10; Theophilus of Antioch, To Autolycus, book 2, chapter 15 (translations at newadvent.org)',
     'Fred Sanders, The Triune God (Zondervan, 2016)',

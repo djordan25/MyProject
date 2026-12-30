@@ -22,7 +22,7 @@ export const understandingHindus: Topic = {
       keyLine: 'Hinduism has no founder, no creed and no single book that everyone must accept, so ask what your friend believes.',
       body: [
         '“Hindu” began as a Persian word for the people who lived by the Indus River. It was a name for a place long before it was a name for a religion. Many Hindus prefer an older phrase, Sanatana Dharma, which means something like “the eternal way.”',
-        'The Hindu American Foundation says that their tradition has no beginning in history that can be named, no single founder, no central authority and no single book that alone has authority. In 1966 India’s Supreme Court had to say what a Hindu is, and it found the question very hard. It wrote that the Hindu religion “does not claim any one prophet” and “does not subscribe to any one dogma.” It named a few marks, such as reverence for the Vedas and the belief that there are many ways to salvation. But it said that Hinduism might broadly be described “as a way of life and nothing more.”',
+        'The Hindu American Foundation says that their tradition has no beginning in history that can be named, no single founder, no central authority and no single book that alone has authority. In 1966 India’s Supreme Court had to say what a Hindu is, and it found the question very hard. It wrote that the Hindu religion “does not claim any one prophet” and “does not subscribe to any one dogma.” The Supreme Court named a few marks of a Hindu, such as reverence for the Vedas and the belief that there are many ways to salvation. But it said that Hinduism might broadly be described “as a way of life and nothing more.”',
         'That is why the usual questions don’t fit. “What do Hindus believe?” is a little like asking, “What do Europeans eat?” One Hindu loves Krishna and prays to him as the one true God. Another says that God is beyond all names and that, deep down, we are God. A third doesn’t believe in God at all and still lights the lamps at Diwali.',
         'So don’t tell a Hindu friend what Hindus believe. You will probably be wrong about them. Ask instead: “What does it mean to you?” These lessons describe what many Hindus believe. Only your friend can tell you what they believe.',
       ],
@@ -459,7 +459,7 @@ export const understandingHindus: Topic = {
       id: 'hnu-q21',
       question: 'How would many Hindus explain the way they treat the cow?',
       options: [
-        'They honor it as a gentle giver, but don’t worship it',
+        'They honor it as a gentle giver, but not as God',
         'They keep it because an old king once made it a law',
         'They believe that it carries their prayers up to heaven',
         'They worship it because it is the highest of the gods',
@@ -597,7 +597,7 @@ export const understandingHindus: Topic = {
         'It had put him to sleep',
       ],
       answer: 1,
-      explanation: 'Many Hindus honor Jesus already and have never read a whole Gospel. Offer to read one together.',
+      explanation: 'He loved it, though he never called Jesus the only Son of God.',
     },
     {
       id: 'hnu-q33',

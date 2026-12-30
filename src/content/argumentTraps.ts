@@ -555,7 +555,7 @@ export const TRAPS: ArgumentTraps[] = [
       ],
       [
         { text: 'The date 1914 depends on the war that broke out in the summer of that year.', why: 'The date was announced decades before the war. It comes from counting years, beginning in 607 BC.' },
-        { text: 'The date 1914 depends on the Jews having returned from exile in 537 BC.', why: 'The return is used to find 607. The count to 1914 itself begins when Jerusalem fell.' },
+        { text: 'The count to 1914 begins with the Jews’ return from exile in 537 BC.', why: 'The return is used to find 607. The count itself begins when Jerusalem fell.' },
         { text: 'The date 1914 depends on Jerusalem having fallen in AD 70 to the Romans.', why: 'That is a different fall of the city. The count begins with the fall to Babylon.' },
       ],
       [
@@ -911,7 +911,7 @@ export const TRAPS: ArgumentTraps[] = [
         { text: 'If the claim is true, then nobody has ever been wrong about anything that concerns God.', why: 'People who deny the claim would be wrong about it. So somebody is.' },
       ],
       [
-        { text: 'So it says that every religious belief is true, and that none of them could ever be false.', why: 'It has to say that “there is only one way” is false.' },
+        { text: 'So it says that every religious belief is true, and that none of them could ever be false.', why: 'It has to say that “not every path leads to God” is false.' },
         { text: 'So it says that religious beliefs don’t matter, and that people should give up all of them.', why: 'People who make the claim often love their own faith very much.' },
         { text: 'So it says nothing that anyone could disagree with, whatever religion they belong to.', why: 'Jews, Christians and Muslims have disagreed with it from the start.' },
       ],

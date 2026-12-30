@@ -150,7 +150,7 @@ export const saints: Record<string, OtherWays> = {
   },
   // The Book of Abraham and Later Scripture
   'lda-1': {
-    short: 'Some of it is lost. But the third picture was printed with its Egyptian writing. He said that it named Pharaoh, and it names the goddess Isis. A missing scroll doesn’t explain that.',
+    short: 'Some of it is lost. But the third picture was printed with its Egyptian writing. He said that it named Pharaoh, and those who have read it find Isis. A missing scroll doesn’t explain that.',
     ask: 'What do you make of the third picture, whose writing we can still read?',
   },
   'lda-1.0': {
@@ -203,7 +203,7 @@ export const saints: Record<string, OtherWays> = {
     ask: 'How do you understand what Jesus said to the woman at the well?',
   },
   'ldg-1.0': {
-    short: 'Look at why Jesus said it. She had asked which place was right for worship. He told her that the place no longer mattered, because of what God is.',
+    short: 'Look at why Jesus said it. She had brought up which place was right for worship. He told her that the place no longer mattered, because of what God is.',
     ask: 'If the highest heaven can’t contain God, how could a body?',
   },
   'ldg-2': {

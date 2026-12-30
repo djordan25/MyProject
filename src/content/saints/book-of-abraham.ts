@@ -30,19 +30,20 @@ export const bookOfAbraham: Topic = {
       keyLine: 'Egyptologists, Latter-day Saints among them, agree that the papyri we have do not say what the book of Abraham says.',
       body: [
         'You don’t have to take a critic’s word for this. The church’s own essay says that “none of the characters on the papyrus fragments mentioned Abraham’s name or any of the events recorded in the book of Abraham.” It says that Egyptologists inside and outside the church “agree that the characters on the fragments do not match the translation.”',
-        'So what are they? The essay calls them “standard funerary texts that were deposited with mummified bodies.” It dates them between the third century BC and the first century AD, long after Abraham. The one with the opening picture was made for an Egyptian priest named Hor. Scholars call it a “breathing permit.” It was buried with him to help him live on after death. Klaus Baer of the University of Chicago published a translation of it in 1968.',
-        'The third picture can be tested too, because the Egyptian writing in it was printed. Joseph Smith said that one figure was “King Pharaoh, whose name is given in the characters above his head.” Two Egyptologists have published a reading of those characters: Robert Ritner, also of Chicago, and Michael Rhodes, a Latter-day Saint. Both found the name of the goddess Isis. In Ritner’s reading they say “Isis the great, the god’s mother.” Some scholars at Brigham Young University answer that the signs were copied too badly to be read for certain. But they grant that there is good reason to see Isis in that figure.',
-        'This matters more than horses or steel. It is the clearest place where he told us what certain characters say, and we can compare.',
+        'So what are they? The essay calls them “standard funerary texts that were deposited with mummified bodies.” It dates them between the third century BC and the first century AD, long after Abraham. The one with the opening picture was made for an Egyptian priest named Hor. Scholars call this papyrus a “breathing permit.” It was buried with him to help him live on after death. Klaus Baer of the University of Chicago published a translation of it in 1968.',
+        'The third picture can be tested too, because the Egyptian writing in it was printed. Joseph Smith said that one figure was “King Pharaoh, whose name is given in the characters above his head.” Two Egyptologists have published a reading of those characters: Robert Ritner, also of Chicago, and Michael Rhodes, a Latter-day Saint. Both found the name of the goddess Isis. In Ritner’s reading the characters say “Isis the great, the god’s mother.” Some scholars at Brigham Young University answer that the signs were copied too badly to be read for certain. But they grant that there is good reason to see Isis in that figure.',
+        'The third picture matters more than horses or steel. It is the clearest place where Joseph Smith told us what certain characters say, and we can compare.',
       ],
     },
     {
       heading: 'How Latter-day Saints answer',
-      keyLine: 'They answer that the right scroll may be lost, or that the papyri only prompted a revelation, and both answers have a cost.',
+      keyLine: 'They answer that the right scroll may be lost, that the papyri only prompted a revelation, or that the book fits the ancient world.',
       body: [
-        'Know the answers before you raise the question. The essay offers two. The first is that much of what Joseph Smith had is gone. People who saw the collection spoke of “a long roll,” and what we have may not be the part he translated.',
-        'That’s possible, and part of the collection is certainly missing. But it doesn’t help with the third picture, whose writing we can read. And the book itself says that the first picture stands at the beginning of Abraham’s record. The writing that follows that picture on the papyrus is the breathing permit.',
+        'Know the answers before you raise the question. The essay offers three. The first is that much of what Joseph Smith had is gone. People who saw the collection spoke of “a long roll,” and what we have may not be the part he translated.',
+        'The papyrus that he used may be lost, and part of the collection is certainly missing. But that doesn’t help with the third picture, whose writing we can read. And the book itself says that the first picture stands at the beginning of Abraham’s record. The writing that follows that picture on the papyrus is the breathing permit.',
         'The second answer is that he didn’t translate in the usual sense. Studying the papyri was the occasion on which God gave him a revelation about Abraham, whatever the characters said. A number of Latter-day Saint scholars hold this view.',
         'Nobody can disprove that, but look at what it gives up. Joseph Smith thought that he was reading Abraham’s own writing, and he told his people so. Days before he died he spoke of something that he had learned “by translating the papyrus now in my house.” If he was mistaken about that, then when he said that he was translating, he could be wrong and not know it. Then what about the Book of Mormon, where we can’t check?',
+        'The third answer is that the book fits the ancient world. The essay points to a place in it called Olishem, which sounds like a town named in an old inscription, and to old stories about Abraham that aren’t in the Bible. Listen to this with respect. The essay itself says that some of those stories could be found in books of Joseph Smith’s day, and that others were unknown to Americans then. But even a good match wouldn’t change what the characters say.',
       ],
       argument: [
         'Joseph Smith said that he translated the book of Abraham from Egyptian papyri, and he explained what the pictures and their characters meant.',
@@ -69,8 +70,8 @@ export const bookOfAbraham: Topic = {
       body: [
         'In 1833 his church printed his early revelations in a book called the Book of Commandments. One of them, from March 1829, says that God gave him a gift to translate the book, and “that he shall pretend to no other gift, for I will grant him no other gift.” In the Doctrine and Covenants today, section 5 says that he should claim no other gift “until my purpose is fulfilled in this; for I will grant unto you no other gift until it is finished.” By the time the change was made he was doing much more than translating.',
         'There was also a change in what was taught. From 1835 the Doctrine and Covenants opened with seven Lectures on Faith. The fifth said that the Father is “a personage of spirit.” Scholars think that Sidney Rigdon wrote most of them, but the church’s history page says that Joseph Smith seems to have approved of what they say. In 1843 Joseph Smith taught that the Father “has a body of flesh and bones as tangible as man’s,” and this is now in section 130. For many years both were printed in the same book. In 1921 the lectures were taken out. The church explained that they had never been accepted as revelations, only as lessons.',
-        'Latter-day Saints see no scandal here. A prophet, they say, may add to what he has written as he learns more. Jeremiah’s scroll was written again and “many similar words were added” (Jeremiah 36:32). And no one is hiding it. You can read every early version on the church’s own Joseph Smith Papers website.',
-        'That is a fair reply. The question is what kind of change it is. Adding words is one thing. “No other gift” and “no other gift until it is finished” don’t mean the same thing, and neither do “spirit” and “flesh and bones.”',
+        'Latter-day Saints see no scandal in this. A prophet, they say, may add to what he has written as he learns more. Jeremiah’s scroll was written again and “many similar words were added” (Jeremiah 36:32). And no one is hiding it. You can read every early version on the church’s own Joseph Smith Papers website.',
+        'It is fair to say that a prophet may add to his words. The question is what kind of change it is. Adding words is one thing. “No other gift” and “no other gift until it is finished” don’t mean the same thing, and neither do “spirit” and “flesh and bones.”',
       ],
       references: ['Jeremiah 36:32'],
     },
@@ -100,7 +101,7 @@ export const bookOfAbraham: Topic = {
       id: 'lda-1',
       objection: 'We have only a few scraps of the papyri. Witnesses described a long roll. The part with Abraham’s writings was probably lost in the Chicago fire.',
       response:
-        'Some of it is lost, and I can’t tell you what was on the missing pieces. But two things keep me from resting on that. The book itself says that the picture of the altar is “at the commencement of this record.” We have that picture, and the writing that goes with it is a burial text for a priest named Hor. And the third picture was printed with its Egyptian writing, so we can still read it. Joseph Smith said that the characters above one figure give the name of Pharaoh. They give the name of the goddess Isis. That doesn’t depend on any missing scroll. How do you understand that part?',
+        'Some of it is lost, and I can’t tell you what was on the missing pieces. But two things keep me from resting on that. The book itself says that the picture of the altar is “at the commencement of this record.” We have that picture, and the writing that goes with it is a burial text for a priest named Hor. And the third picture was printed with its Egyptian writing, so we can still read it. Joseph Smith said that the characters above one figure give the name of Pharaoh. Two Egyptologists, one of them from your own church, have published a reading, and both found the name of the goddess Isis. That doesn’t depend on any missing scroll. How do you understand that part?',
       keyPoints: ['Agree that part of the collection is lost.', 'The book of Abraham ties itself to the first picture, which we have.', 'The writing on the third picture can be read and does not match.'],
       followUps: [
         {
@@ -315,7 +316,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q9',
-      question: 'What was thought to have happened to the papyri?',
+      question: 'What was thought to have happened to Joseph Smith’s papyri?',
       options: [
         'They had been buried with Joseph Smith in 1844',
         'They had been lost at sea on the way to England',
@@ -363,7 +364,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q13',
-      question: 'What are the papyri, according to the essay?',
+      question: 'What are Joseph Smith’s papyri, according to the church’s essay?',
       options: [
         '“Standard funerary texts”',
         '“An early copy of Genesis”',
@@ -375,7 +376,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q14',
-      question: 'How old are the papyri, compared with Abraham?',
+      question: 'How old are Joseph Smith’s papyri, compared with Abraham?',
       options: [
         'Nobody has ever tried to date them',
         'Much older than Abraham',
@@ -399,7 +400,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q16',
-      question: 'Joseph Smith said one figure in the third picture was King Pharaoh. What do the characters above it say?',
+      question: 'Joseph Smith said one figure in the third picture was King Pharaoh. What did Robert Ritner read in the characters above it?',
       options: [
         '“Abraham, the friend of the king”',
         '“Pharaoh, lord of the two lands”',
@@ -407,7 +408,7 @@ export const bookOfAbraham: Topic = {
         '“Hor, the servant of the temple”',
       ],
       answer: 2,
-      explanation: 'This is Robert Ritner’s reading. Michael Rhodes, a Latter-day Saint, also found the name of Isis.',
+      explanation: 'Michael Rhodes, a Latter-day Saint, also found the name of Isis.',
     },
     {
       id: 'lda-q17',
@@ -423,7 +424,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q18',
-      question: 'What is the first of the two answers that the church’s essay offers?',
+      question: 'The papyri we have don’t mention Abraham. What is the first answer that the church’s essay offers?',
       options: [
         'The Egyptologists have not read the text yet',
         'The museum gave the church the wrong papyri',
@@ -435,7 +436,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q19',
-      question: 'What is the second answer that the essay offers?',
+      question: 'Which of these is another answer that the church’s essay offers about Joseph Smith’s papyri?',
       options: [
         'Studying the papyri prompted a revelation from God',
         'A later scribe changed the characters to hide the truth',
@@ -543,7 +544,7 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q28',
-      question: 'What did he add to Genesis 50?',
+      question: 'What did Joseph Smith add to Genesis 50 in his version of the Bible?',
       options: [
         'A command to build a temple in the state of Missouri',
         'A prophecy of a seer who would be named Joseph',
@@ -591,15 +592,15 @@ export const bookOfAbraham: Topic = {
     },
     {
       id: 'lda-q32',
-      question: 'What did the fifth Lecture on Faith, printed in 1835, call the Father?',
+      question: 'Your friend says that the book of Abraham fits the ancient world. What is a fair reply?',
       options: [
-        '“A personage of flesh”',
-        '“The Eternal Mother”',
-        '“An exalted man”',
-        '“A personage of spirit”',
+        'That can’t be so, because nothing in it is about old times',
+        'That settles it, because no one could have guessed so well',
+        'That doesn’t count, because the essay never mentions it',
+        'That’s worth hearing, but it can’t change what the characters say',
       ],
       answer: 3,
-      explanation: 'In 1843 he taught that the Father has a body of flesh and bones.',
+      explanation: 'The essay calls this the better measure of the book. Listen to it with respect.',
     },
     {
       id: 'lda-q33',

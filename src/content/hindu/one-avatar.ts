@@ -22,7 +22,7 @@ export const oneAvatarAmongMany: Topic = {
       keyLine: 'An avatar is a coming down of God, above all of Vishnu, who is said to enter the world again and again when evil grows strong.',
       body: [
         'The word means “coming down.” It’s used above all of Vishnu. In the Gita Krishna explains it. “Whenever… there is decline of Dharma, and rise of Adharma, then I body Myself forth.” He says why: “For the protection of the good, for the destruction of the wicked, and for the establishment of Dharma, I come into being in every age” (4.7-8). Adharma is the opposite of dharma, evil and disorder.',
-        'A well-known list has ten avatars of Vishnu. They begin with a fish, a tortoise and a boar. Later come Rama and Krishna. Many lists include the Buddha. The last, Kalki, is still to come. But the Bhagavata Purana says that there is no end to them. They are “innumerable, like rivulets flowing from inexhaustible sources of water” (1.3.26).',
+        'A well-known list has ten avatars of Vishnu. They begin with a fish, a tortoise and a boar. Later come Rama and Krishna. Many lists include the Buddha. The last, Kalki, is still to come. But the Bhagavata Purana says that there is no end to them. They are “innumerable, like rivulets flowing from inexhaustible sources of water” (1.3.26). Many who love Krishna say that he isn’t one of them. He is God himself, they say, and the others come from him (1.3.28).',
         'You can see how natural it is for a Hindu to add Jesus. If God comes down again and again, why shouldn’t he have come down in Galilee? It’s meant as an honor.',
         'And you may have something in common here. A Muslim friend finds it shocking that God should become a man. Many Hindu friends don’t, because they already believe that God cares enough to come. Not all of them do. Many who worship Shiva say that God is never born. So ask first. If your friend agrees, you can say, “We both believe that God has come down to us. May I tell you how I think he did it?”',
       ],
@@ -34,8 +34,8 @@ export const oneAvatarAmongMany: Topic = {
       body: [
         'The likeness is real, and so are the differences. Think of three of them.',
         'First, how often? An avatar comes in every age. The New Testament keeps saying “once.” Christ “has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself” (Hebrews 9:26). He didn’t need to come again and again, because the first time was enough.',
-        'Second, how fully did he become one of us? Hindus answer in two ways. Most worshipers of Krishna say that his body is real, but that it’s eternal and divine, and not like ours. Others follow Shankara. One of them, the monk whose Gita we’ve quoted, has Krishna say, “My embodiment is only apparent and does not touch My true nature.” Either way, he isn’t one of us as Jesus was. Jesus was a baby who had to be fed. He was tired, he wept, he bled and he died. “He had to be made like His brothers in every way” (Hebrews 2:17). And he’s still a man now. He didn’t put his body on and take it off again.',
-        'Third, what did he come for? Krishna says that he comes to protect the good and destroy the wicked. Be fair about this. Hindus say that it’s a mercy even to the wicked, and that some whom Krishna killed were united with him. The same monk says that God comes “to destroy their wickedness, and give them life eternal.” And the Bible says that Jesus will come back one day as Judge. But first he came for the wicked in another way. “Christ died for the ungodly” (Romans 5:6). He didn’t kill his enemies. He let them kill him, and he prayed for them.',
+        'Second, how fully did he become one of us? Hindus answer in two ways. Most worshipers of Krishna say that his body is real, but that it’s eternal and divine, and not like ours. Others follow Shankara. One of them, the monk whose Gita we’ve quoted, has Krishna say, “My embodiment is only apparent and does not touch My true nature.” However Hindus explain Krishna’s body, he isn’t one of us as Jesus was. Jesus was a baby who had to be fed. He was tired, he wept, he bled and he died. “He had to be made like His brothers in every way” (Hebrews 2:17). And he’s still a man now. He didn’t put his body on and take it off again.',
+        'Third, what did he come for? Krishna says that he comes to protect the good and destroy the wicked. Be fair about this. Hindus say that it’s a mercy even to the wicked, and that some whom Krishna killed were united with him. One Hindu monk says that God comes “to destroy their wickedness, and give them life eternal.” And the Bible says that Jesus will come back one day as Judge. But first he came for the wicked in another way. “Christ died for the ungodly” (Romans 5:6). He didn’t kill his enemies. He let them kill him, and he prayed for them.',
       ],
       references: ['Hebrews 9:26-28', 'Hebrews 2:14-17', 'Romans 5:6-10', 'Luke 23:34'],
     },
@@ -45,7 +45,7 @@ export const oneAvatarAmongMany: Topic = {
       body: [
         'You’ll often hear that when Jesus said, “I and the Father are one” (John 10:30), he meant what the sages meant. An Upanishad does say, “I am Brahman” (Brihadaranyaka 1.4.10). Vivekananda told people that they too should find in their hearts that “I and my Father are one.”',
         'But words get their meaning from the people who use them. Jesus wasn’t talking to forest sages. He was standing in the temple in Jerusalem, among people who said every day that the LORD is one, and that he made everything and is not to be mixed up with anything that he made. In that place nobody could think that he was saying, “I’m divine, and so are you.” They picked up stones, and they told him why: “because You, who are a man, declare Yourself to be God” (John 10:33).',
-        'He did answer them, and a friend may point to it: “Is it not written in your Law: ‘I have said you are gods’?” (John 10:34). That comes from Psalm 82, where God says it to unjust rulers, and tells them that they will die like other men. Jesus argues from the lesser to the greater. If even they could be called that, how much more the One “whom the Father sanctified and sent into the world” (John 10:36)? He didn’t say, “So we’re all God.” He said it about himself, and they tried again to seize him.',
+        'He did answer them, and a friend may point to it: “Is it not written in your Law: ‘I have said you are gods’?” (John 10:34). That comes from Psalm 82, where God says it to some who have judged unfairly, and tells them that they will die like other men. Jesus argues from the lesser to the greater. If even they could be called that, how much more the One “whom the Father sanctified and sent into the world” (John 10:36)? He didn’t say, “So we’re all God.” He said it about himself, and they tried again to seize him.',
         'Look at the rest of what he did, too. He forgave people’s sins, and some of them asked in their hearts who could do that “but God alone” (Mark 2:7). He said that he would judge everyone. He let people worship him, as his own apostles later refused to let anyone worship them.',
         'And he always kept a difference between himself and us. He said “My Father and your Father” (John 20:17). He told people to pray, “forgive us our debts,” and he never asked for forgiveness himself. We become God’s children through him. He was always the Son.',
       ],
@@ -74,7 +74,7 @@ export const oneAvatarAmongMany: Topic = {
       keyLine: 'The cross is where the two stories are most unlike, because God wins there by suffering and not by striking down his enemies.',
       body: [
         'To many Hindus the cross is a puzzle. Why would God let himself be killed? Some say that Jesus didn’t really suffer, because someone who knows the truth is beyond pain. Prabhupada, who honored him, said that he was never really killed. In the stories of Krishna, his death comes when his work is over. A hunter named Jara takes his foot for a deer and shoots him with an arrow. Krishna forgives him, sends him to heaven, and then leaves this world himself.',
-        'It’s a gentle story, and you can say so. But in it his death isn’t what saves anyone. In the Gospels everything is moving toward the cross. Jesus says over and over that he must die. He says why: “the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many” (Mark 10:45). Nobody took his life from him. “I lay it down of My own accord” (John 10:18).',
+        'The story of Krishna’s death is a gentle one, and you can say so. But in it his death isn’t what saves anyone. In the Gospels everything is moving toward the cross. Jesus says over and over that he must die. He says why: “the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many” (Mark 10:45). Nobody took his life from him. “I lay it down of My own accord” (John 10:18).',
         'Paul knew how foolish it sounded. People in his day also wanted a god who was strong or wise. He told them that here, in this weakness, was “the power of God and the wisdom of God” (1 Corinthians 1:24). Evil isn’t beaten by a bigger blow. It’s beaten by love that takes the worst and doesn’t strike back.',
         'This is the thing to talk about. You may never settle what Jesus meant by a certain word. But ask your friend, “What kind of God would do this for his enemies?” That question has brought some Hindus to their knees.',
       ],
@@ -336,12 +336,12 @@ export const oneAvatarAmongMany: Topic = {
     },
     {
       id: 'hna-q10',
-      question: 'What do Christians and many Hindus have in common here?',
+      question: 'What do Christians and many Hindus both believe about God?',
       options: [
-        'Both believe that Jesus studied with the yogis in India',
-        'Both believe that God cares enough to come down to us',
-        'Both believe that God comes down again in every age',
-        'Both believe that God could never become a human being',
+        'That God sent Jesus to study in India',
+        'That God cares enough to come down to us',
+        'That God comes down again in every age',
+        'That God could never become a human being',
       ],
       answer: 1,
       explanation: 'Not every Hindu does. Many who worship Shiva say that God is never born. So ask first.',
@@ -435,7 +435,7 @@ export const oneAvatarAmongMany: Topic = {
       question: 'A friend says, “Jesus told them, ‘You are gods.’” What was he quoting?',
       options: [
         'A saying that he had learned from a teacher in India',
-        'A psalm that warns unjust rulers that they will die',
+        'A psalm that warns unfair judges that they will die',
         'A promise that everybody will find God within himself',
         'A song that Israel’s priests sang to the rising sun',
       ],
@@ -652,7 +652,7 @@ export const oneAvatarAmongMany: Topic = {
       options: [
         'It means that there will never be any kingdom except in our minds',
         'Jesus never said it, because it was added a thousand years later',
-        'Jesus said it to some Pharisees, and it can mean “among you”',
+        'Jesus said it to some Pharisees, and it can mean “in your midst”',
         'It means that God is hidden in the heart of every living creature',
       ],
       answer: 2,
@@ -708,15 +708,15 @@ export const oneAvatarAmongMany: Topic = {
     },
     {
       id: 'hna-q41',
-      question: 'How does Paul say that God proves his love for us?',
+      question: 'What do many who love Krishna say about the list of avatars?',
       options: [
-        'He makes sure that nothing bad ever happens to us',
-        'Christ died for us while we were still sinners',
-        'He sends us back for as many lives as we need',
-        'He gives us a warm feeling whenever we sing',
+        'He wrote the list himself before the great war',
+        'He isn’t one of them, because he is God himself',
+        'He took the place that had belonged to Rama',
+        'He comes last on it, after the Buddha and Kalki',
       ],
       answer: 1,
-      explanation: 'It’s a fact that you can come back to on days when you feel nothing (Romans 5:8).',
+      explanation: 'They say that the others come from him. The Bhagavata Purana has a verse for this (1.3.28).',
     },
   ],
   furtherReading: [
@@ -724,6 +724,7 @@ export const oneAvatarAmongMany: Topic = {
     'M. K. Gandhi, What Jesus Means to Me, compiled by R. K. Prabhu, on mkgandhi.org',
     'A. C. Bhaktivedanta Swami Prabhupada, Christ Is Our Guru, Back to Godhead, December 1985',
     'Srimad-Bhagavad-Gita, translated with notes by Swami Swarupananda, on 4.5-8 and 18.66',
+    'The Bhagavata Purana, 1.3.26 and 1.3.28, with translations on vedabase.io',
     'Vishnupuranam, translated by Manmatha Nath Dutt (1896), 4.15 and 5.37',
     'F. Max Müller, The Alleged Sojourn of Christ in India, The Nineteenth Century 36 (1894)',
     'J. Archibald Douglas, The Chief Lama of Himis on the Alleged Unknown Life of Christ, The Nineteenth Century 39 (1896)',

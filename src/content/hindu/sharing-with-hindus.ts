@@ -22,7 +22,7 @@ export const sharingWithHindus: Topic = {
       keyLine: 'A Hindu song can ask God to bear our load, but the gospel tells us when, where and how he did it.',
       body: [
         'Here is the question under all of those songs. If every deed must have its fruit, how can God forgive? If he forgives, what becomes of justice? If he’s just, what becomes of us?',
-        'Vivekananda told the crowd in Chicago that God’s mercy “comes on the pure. So purity is the condition of His mercy.” Many Hindus would say something kinder than that. But it’s the honest answer if nobody has paid. Then we have to be clean before he can take us in.',
+        'Vivekananda told the crowd in Chicago that God’s mercy “comes on the pure. So purity is the condition of His mercy.” Many Hindus would say something kinder than that. But if nobody has paid for our sins, then purity does have to come first. We have to be clean before God can take us in.',
         'The gospel turns it around. “God proves His love for us in this: While we were still sinners, Christ died for us” (Romans 5:8). He didn’t wait until we were pure. And he didn’t pretend that our sins were nothing. Tukaram asked God to bear his load. Isaiah had said that he would: “the LORD has laid upon Him the iniquity of us all” (Isaiah 53:6).',
         'Paul says that God did it this way “so as to be just and to justify the one who has faith in Jesus” (Romans 3:26). The debt was real, and it has been paid. So we can be sure. We don’t have to hope that God will be in a good mood, or wonder how many lives are left to go.',
       ],
@@ -40,7 +40,7 @@ export const sharingWithHindus: Topic = {
       keyLine: 'A Brahmin woman who was famous for her knowledge of the Sanskrit books found in Jesus a God who had come for women, for outcasts and for her.',
       body: [
         'Ramabai was born in 1858. Her father did something that shocked the other Brahmins: he taught his wife Sanskrit, and she taught their daughter. The family walked from shrine to shrine all over India, reciting the sacred books. Then came a famine. Her father, her mother and her sister died in it. She and her brother walked on from shrine to shrine, more than four thousand miles in all. They kept every rule, but they were losing their faith in the gods.',
-        'In Calcutta the scholars were so amazed by her learning that they gave her the title Pandita. But she was troubled by what she’d read. The books disagreed about many things, she said, but they agreed that women were “very bad, worse than demons.” Some Hindu reformers thought so too, and they were kind to her. She married a man of a lower caste, and he died within two years. She was left with a baby girl.',
+        'In Calcutta the scholars were so amazed by her learning that they gave her the title Pandita. But she was troubled by what she’d read. The books disagreed about many things, she said, but they agreed that women were “very bad, worse than demons.” But some Hindus wanted things to change, and she says that later, in Poona, the leaders of the reform party treated her “with great kindness.” She married a man of a lower caste, and he died within two years. She was left with a baby girl.',
         'In England some Christian sisters took her to see their work with women whom others called “fallen.” She asked why they cared for such people. One of them read her the story of Jesus and the woman at the well. “He did not despise them but came to save them,” Ramabai wrote. “I had never read or heard anything like this in the religious books of the Hindus.” She was baptized in 1883.',
         'She went home and opened a house for widows. But she says that so far she had found the Christian religion, and not Christ himself. That came about eight years after she was baptized. “God does not wait for me to merit His love,” she wrote, “but heaps it upon me without my deserving it.” Later she opened her doors to girls who were starving. Thousands of them lived because of her.',
       ],
@@ -208,7 +208,7 @@ export const sharingWithHindus: Topic = {
       id: 'hnw-6',
       objection: 'We already have grace in Hinduism. In bhakti, God saves the one who loves him. So what is new in Christianity?',
       response:
-        'You’re right, and I wish that more Christians knew it. I’ve read some of Tukaram’s songs, and I could pray them. So I don’t want to say that you’ve never heard of grace. What’s new isn’t the longing, or even the word. It’s that something happened. Tukaram asked God to take him as he was, and to bear his load for him. I believe that God did it, on a hill outside Jerusalem, when Pontius Pilate was the governor. So now I don’t only hope that he’s merciful. I can point to the place. And he didn’t do it for people who loved him. He did it for people who didn’t. Would Tukaram have been glad to hear that, do you think?',
+        'You’re right, and I wish that more Christians knew it. I’ve read some of Tukaram’s songs, and I could pray them. So I don’t want to say that you’ve never heard of grace. What’s new isn’t the longing, or even the word. It’s that something happened. Tukaram asked God to take him as he was, and to bear his load for him. I believe that God did it, on a cross outside Jerusalem, when Pontius Pilate was the governor. So now I don’t only hope that he’s merciful. I can point to what he did. And he didn’t do it for people who loved him. He did it for people who didn’t. Would Tukaram have been glad to hear that, do you think?',
       keyPoints: ['Agree that bhakti sings about grace.', 'What’s new is that something happened, at a place and a time.', 'Christ died for people who didn’t love him yet.'],
       references: ['Romans 5:6-8', '1 Corinthians 15:3-4', '1 John 4:9-10'],
       followUps: [
@@ -408,15 +408,15 @@ export const sharingWithHindus: Topic = {
     },
     {
       id: 'hnw-q16',
-      question: 'Which part of the Bible could Tilak not tear himself away from?',
+      question: 'When would Vivekananda be right that God’s mercy can come only to the pure?',
       options: [
-        'The letter to the Romans',
-        'The Sermon on the Mount',
-        'The visions of Daniel',
-        'The book of Leviticus',
+        'If there were more than one God',
+        'If nobody had paid for our sins',
+        'If all of us had been born pure',
+        'If God had never seen what we do',
       ],
       answer: 1,
-      explanation: 'He spoke of its “burning words of love and tenderness and truth.”',
+      explanation: 'But “while we were still sinners, Christ died for us” (Romans 5:8).',
     },
     {
       id: 'hnw-q17',
@@ -528,15 +528,15 @@ export const sharingWithHindus: Topic = {
     },
     {
       id: 'hnw-q26',
-      question: 'What have the Catholic bishops of India confessed about their own church?',
+      question: 'How did the leaders of the Hindu reform party in Poona treat Ramabai?',
       options: [
-        'That it has never cared for the sick',
-        'That it no longer believes the Bible',
-        'That caste has been kept alive in it',
-        'That it was wrong to preach to anyone',
+        'They wouldn’t speak to a widow',
+        'They took her baby from her',
+        'With great kindness, she says',
+        'They sent her out of the city',
       ],
       answer: 2,
-      explanation: 'That was in 2016. It’s to our shame, and we should say so.',
+      explanation: 'Some Hindus wanted things to change for women, and we should say so.',
     },
     {
       id: 'hnw-q27',

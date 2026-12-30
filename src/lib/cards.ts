@@ -31,7 +31,7 @@ export type Card = { key: string } & (
   /** An argument to judge: use it, overstated, or leave it alone. */
   | { kind: 'judge'; id: string; topicId: string; claim: string; verdict: Verdict; why: string }
   | { kind: 'verse'; id: string; ref: string; text: string; options: string[]; answer: number }
-  /** What they say, and the openings of several replies. A comeback met on its own also says what came `earlier`. */
+  /** What they say, and several replies in short. A comeback met on its own also says what came `earlier`. */
   | { kind: 'reply'; topicId: string; says: string; comeback: boolean; earlier?: string; options: string[]; answer: number; full: string }
   /** An argument with one step missing, and the steps that might fill it. */
   | { kind: 'build'; topicId: string; steps: string[]; gap: number; options: string[]; answer: number; whys: (string | undefined)[] }

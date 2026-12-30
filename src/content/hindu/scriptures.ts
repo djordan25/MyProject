@@ -20,8 +20,8 @@ export const hinduScriptures: Topic = {
       heading: 'The Vedas',
       keyLine: 'The Vedas are hymns and prayers more than three thousand years old at their oldest, handed down with astonishing care.',
       body: [
-        'There are four Vedas, and the Rig Veda is the oldest. It holds a little over a thousand hymns. Scholars usually say that the Vedas were made over many centuries, from about 1500 to 600 BC. For a long time they weren’t written down. Priests learned them by heart, sound by sound, and some still do. Be impressed by that, because it is impressive.',
-        'Most of the hymns praise gods who are linked with fire, storm, dawn and the sky. But some of them reach further. One tells of a single Lord of everything who made firm the earth and heaven. It asks again and again, “What God shall we adore with our oblation?” (Rig Veda 10.121). An oblation is an offering. The last verse gives him a name, Prajapati, the lord of all creatures.',
+        'There are four Vedas, and the Rig Veda is the oldest. It holds a little over a thousand hymns. Scholars usually say that most of the Vedas were made over many centuries, from about 1500 to 600 BC. The last parts came later still. For a long time they weren’t written down. Priests learned them by heart, sound by sound, and some still do. Be impressed by that, because it is impressive.',
+        'Most of the hymns praise gods who are linked with fire, storm, dawn and the sky. But some of them reach further. One old hymn tells of a single Lord of everything who made firm the earth and heaven, and it asks again and again, “What God shall we adore with our oblation?” (Rig Veda 10.121). An oblation is an offering. The last verse gives him a name, Prajapati, the lord of all creatures.',
         'Another asks how everything began, and it ends with a question. “Who verily knows and who can here declare it?” Perhaps the one who looks down from the highest heaven knows, “or perhaps he knows not” (Rig Veda 10.129). That is an honest and moving line from people who wanted to know who made them.',
         'Paul found an altar in Athens “TO AN UNKNOWN GOD” (Acts 17:23). He didn’t mock the people who had built it. He said that he had come to tell them who that God is. You can read that old hymn in the same spirit.',
       ],
@@ -273,7 +273,7 @@ export const hinduScriptures: Topic = {
     },
     {
       id: 'hns-q5',
-      question: 'When do scholars usually say the Vedas were made?',
+      question: 'When do scholars usually say that most of the Vedas were made?',
       options: [
         'From about 1500 to 600 BC',
         'From about 5000 to 4000 BC',
@@ -281,7 +281,7 @@ export const hinduScriptures: Topic = {
         'From about 200 BC to AD 200',
       ],
       answer: 0,
-      explanation: 'They were made over many centuries.',
+      explanation: 'They were made over many centuries, and the last parts came later still.',
     },
     {
       id: 'hns-q6',

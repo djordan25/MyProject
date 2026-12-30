@@ -11,7 +11,7 @@ export const newWorldTranslation: Topic = {
       keyLine: 'The New World Translation was made by Witnesses, for Witnesses, and the translators asked that their names not be given.',
       body: [
         'For seventy years the Witnesses used other people’s Bibles, mostly the King James Version and the American Standard Version. In 1950 the Watch Tower Society published its own New Testament, and the whole Bible followed by 1961. It was revised in 1984 and again in 2013. It is free, clearly printed, easy to read, and available in hundreds of languages. A Witness is proud of it and knows it well.',
-        'The translators asked to remain anonymous, and said that they wanted the honor to go to God. The Society’s book Reasoning From the Scriptures (1989) says that the question of their qualifications “cannot here be answered in terms of their educational background.” It asks readers to judge the translation on its merits. That is a fair request, and this lesson does so.',
+        'The translators asked to remain anonymous, and said that they wanted the honor to go to God. The Society’s book Reasoning From the Scriptures (1989) says that the question of the translators’ qualifications “cannot here be answered in terms of their educational background.” It asks readers to judge the translation on its merits. That is a fair request, and this lesson does so.',
         'Be fair in return. Most of it is accurate, and you can preach the gospel from it. Jason BeDuhn, a scholar of religion who does not write as a defender of the Trinity, compared nine versions in Truth in Translation (2003) and called it “the most accurate of the translations compared.” He even sides with it at John 1:1, though he faults it in other places. Many scholars judge it very differently, and this lesson looks at the reasons. The trouble lies in a small number of places, and many of these are the places that speak of who Jesus is.',
         'So do not begin by telling a Witness that their Bible is bad. Begin by reading it with them. Several of the strongest verses about Christ say in their Bible just what they say in yours.',
       ],
@@ -22,7 +22,7 @@ export const newWorldTranslation: Topic = {
       body: [
         'Here is the verse in the Berean Standard Bible: “In the beginning was the Word, and the Word was with God, and the Word was God” (John 1:1). The New World Translation ends it with the words “and the Word was a god.” Witnesses explain that the Greek has the word “the” before the first “God” and not before the second. So the second, they say, only describes what the Word is like. He is godlike, a mighty being, but not Almighty God.',
         'It is true that “the” is missing. John could not well have put it in, because “the Word was the God” would have meant that the Word is the same person as the Father, whom he had just been with. A noun that stands before the verb without “the,” as this one does, usually tells what something is, its nature. John wanted to say two things: that the Word is not the Father, and that the Word is everything that God is.',
-        'Philip Harner studied sentences built this way in the Journal of Biblical Literature in 1973. He agreed that such a noun describes a nature. What nature is it? He suggested, “the Word had the same nature as God.” Witnesses quote that sentence too. But he also wrote that the Word, “no less than” God the Father, “had the nature of” God. That is what Christians believe. It is not what Witnesses mean by “a god.”',
+        'Philip Harner studied sentences built this way in the Journal of Biblical Literature in 1973. He agreed that such a noun describes a nature. What nature is it? Harner suggested, “the Word had the same nature as God.” Witnesses quote that sentence too. But he also wrote that the Word, “no less than” God the Father, “had the nature of” God. That is what Christians believe. It is not what Witnesses mean by “a god.”',
         'Nor can a missing “the” settle it by itself. The same Greek word stands without “the” in John 1:6, 1:12 and 1:13. In each of those verses the New World Translation has “God,” with a capital letter. No one would think of writing that John the Baptist was sent from “a god.” Those sentences are not built just like John 1:1, but they show that a missing “the” does not by itself mean “a.”',
         'There is a larger problem. The Bible allows only one God. If the Word is a second, lesser god, then there are two. In Isaiah God says, “Before Me no god was formed, and after Me none will come” (Isaiah 43:10). That is the very verse from which the Witnesses take their name.',
       ],
@@ -33,7 +33,7 @@ export const newWorldTranslation: Topic = {
       keyLine: 'The third verse of John puts all that was ever made on one side and the Word on the other, in every Bible, even theirs.',
       body: [
         'You do not need to know Greek to settle this. Turn the page of a Witness’s own Bible to the third verse of John. It says that all things came into existence through him, “and apart from him not even one thing came into existence.”',
-        'Ask your friend to draw two columns on a sheet of paper. In one, write “things that came into existence.” In the other write “things that never came into existence.” Everything in the first column came into existence through the Word. Now, where does the Word himself belong? If he came into existence, then he came into existence through himself, and that makes no sense. He must stand in the other column. And who else is there? Only God.',
+        'Ask your friend to draw two columns on a sheet of paper. In one, write “things that came into existence.” In the other write “things that never came into existence.” Everything in the first column came into existence through the Word. Now, where does the Word himself belong? If he came into existence, then he came into existence through himself, and that makes no sense. So the Word must stand with the things that never came into existence. And who else is there? Only God.',
         'Notice how carefully John puts it. He might have stopped after saying that all things were made through him. He went on to close the gap: not even one thing was made without him. It is hard to see how he could have said more plainly that the Word is not one of the things that were made.',
       ],
       argument: [
@@ -47,12 +47,12 @@ export const newWorldTranslation: Topic = {
     },
     {
       heading: 'One small word: “other”',
-      keyLine: 'In Colossians 1 their Bible adds the word “other” four times, and its own notes say that the Greek has only “all things.”',
+      keyLine: 'In Colossians 1 their Bible adds the word “other” four times, and its own note says that the literal Greek is “all things.”',
       body: [
         'Paul writes of Christ, “For in Him all things were created, things in heaven and on earth, visible and invisible” (Colossians 1:16). In the New World Translation this becomes “all other things.” The word “other” is put in four times in two verses. With it, Jesus becomes one of the created things, the first of them, who was then used to make the rest.',
         'The word is not in the Greek. The 1984 edition printed it in brackets, [other], to show that it had been supplied. The 2013 edition took the brackets away, so a reader now sees nothing unusual.',
-        'The Society’s own study Bible, on jw.org, is open about the reason. Its note says, “A literal rendering of the Greek text would be ‘all things.’” It goes on, “However, such a rendering could give the impression that Jesus was not created but was the Creator himself.” Read that with your friend, slowly. Paul’s words, as he wrote them, give the impression that Jesus is the Creator. The translators thought that this could not be right, and so they changed what the reader sees.',
-        'To be fair, “other” can sometimes be supplied in English. In Luke 13:2 many Bibles have “all the other Galileans,” where the Greek has only “all.” BeDuhn defends the word here on those grounds. But in Luke nobody doubts that the men in question were Galileans. In Colossians, whether Christ belongs among the created things is the very point at issue. A translation should not settle it by adding a word.',
+        'The Society’s own study Bible, on jw.org, is open about the reason. Its note says, “A literal rendering of the Greek text would be ‘all things.’” It goes on, “However, such a rendering could give the impression that Jesus was not created but was the Creator himself.” The note gives its reasons. It points to “the firstborn of all creation” in the verse before, and it says that the Greek word for “all” can sometimes mean “all other.” Read that note with your friend, slowly. Paul’s words, as he wrote them, give the impression that Jesus is the Creator. The translators thought that this could not be right, and so they changed what the reader sees.',
+        'To be fair, “other” can sometimes be supplied in English. In Luke 13:2 many Bibles have “all the other Galileans,” where the Greek has only “all.” BeDuhn defends the word here on those grounds. But in Luke nobody doubts that the men in question were Galileans. In Colossians, whether Christ belongs among the created things is the very point at issue, and a translation should not settle it by adding a word.',
       ],
       references: ['Colossians 1:16-17', 'Luke 13:2'],
     },
@@ -65,7 +65,7 @@ export const newWorldTranslation: Topic = {
         'It makes a difference to what the reader learns about Jesus. In Romans 10 Paul says that if you confess that “Jesus is Lord” you will be saved (Romans 10:9). A few lines later he quotes the prophet Joel: “Everyone who calls on the name of the Lord will be saved” (Romans 10:13). In Joel, the Lord is God himself. Paul uses the same word for Jesus and for the God of Joel, and that is his point: to call on Jesus is to call on him. In the New World Translation verse 9 has “Lord” and verse 13 has “Jehovah,” and the link is gone.',
         'Look also at where their Bible does not put the name. “Taste and see that the LORD is good,” says Psalm 34:8, and the Hebrew there has the name. In 1 Peter 2:3 Peter borrows those words and says them of Jesus, and there the New World Translation has “Lord.” In Hebrews, God speaks words from Psalm 102 to the Son: “In the beginning, O Lord, You laid the foundations of the earth” (Hebrews 1:10). The Witnesses’ note says that this fits, because God made the earth through Jesus. But the psalm is a prayer to Jehovah, and the maker in it is Jehovah himself.',
       ],
-      references: ['Romans 10:9', 'Romans 10:13', 'Joel 2:32', '1 Peter 2:3', 'Psalms 34:8', 'Hebrews 1:10', 'Psalms 102:25'],
+      references: ['Romans 10:9', 'Romans 10:13', 'Joel 2:32', '1 Peter 2:3', 'Psalm 34:8', 'Hebrews 1:10', 'Psalm 102:25'],
     },
     {
       heading: 'Other places to compare',
@@ -73,7 +73,7 @@ export const newWorldTranslation: Topic = {
       body: [
         'Second Peter opens with “the righteousness of our God and Savior Jesus Christ” (2 Peter 1:1). Their Bible has “our God and the Savior Jesus Christ,” as if two persons were meant. But ten verses later Peter uses the same form of words, with “Lord” in the place of “God,” and there it has “our Lord and Savior Jesus Christ,” one person. The Greek is built the same way in both. Titus 2:13 is treated like the first of these.',
         'In John 8 Jesus says, “before Abraham was born, I am!” (John 8:58). Their Bible has “I have been.” Greek can use a present tense in that way, so this is not absurd. But it makes it hard to see why his hearers at once picked up stones to kill him.',
-        'In John 14 Jesus says, “If you ask Me for anything in My name, I will do it” (John 14:14). The word “me” shows the disciples praying to him. Their Bible leaves it out, and a note explains that some old manuscripts do so too, while others have it. Yet the Society’s own Kingdom Interlinear, a Greek New Testament with an English word under each Greek one, prints it: “If ever anything you should ask me.”',
+        'In John 14 Jesus says, “If you ask Me for anything in My name, I will do it” (John 14:14). The word “me” shows the disciples praying to him. Their Bible leaves out the word “me” in John 14:14, and a note explains that some old manuscripts do so too, while others have it. Yet the Society’s own Kingdom Interlinear, a Greek New Testament with an English word under each Greek one, prints it: “If ever anything you should ask me.”',
         'In Hebrews God says of the Son, “Let all God’s angels worship Him” (Hebrews 1:6). Their Bible has “do obeisance.” It did not always. The Watchtower of May 15, 1954, quoted the verse from the New World Translation of that time with the word “worship.”',
         'None of these proves bad faith, and a few older Bibles share some of them. The American Standard Version reads much like theirs in 2 Peter 1:1 and John 14:14. But taken together they lean one way. The translators believed that Jesus is not God, and so they looked for wording that would not say that he is. A Witness may have been told that only other Bibles lean. It is worth showing them, kindly, that theirs does too.',
       ],
@@ -95,7 +95,7 @@ export const newWorldTranslation: Topic = {
       id: 'jwn-1',
       objection: 'The Greek has “the” before the first “God” in John 1:1, but not before the second. John did that on purpose. So “the Word was a god” is the exact translation.',
       response:
-        'You’re right that “the” isn’t there, and right that John meant something by it. But Greek has no word for “a,” so a missing “the” does not mean that “a” must go in. Look at your own Bible: in John 1:6, 1:12 and 1:13 the same word has no “the,” and it is translated “God” every time. When a noun like this comes before the verb, it usually tells what something is. Philip Harner, who made a study of such sentences, suggested “the Word had the same nature as God.” John is telling us two things: the Word was with God, so he is not the Father, and the Word was God, so he is all that God is.',
+        'You’re right that “the” isn’t there, and right that John meant something by it. But Greek has no word for “a,” so a missing “the” does not mean that “a” must go in. Look at your own Bible: in John 1:6, 1:12 and 1:13 the same word has no “the,” and it is translated “God” every time. Those sentences aren’t built just like this one, I know, but they show that a missing “the” doesn’t mean “a” by itself. When a noun like this comes before the verb, it usually tells what something is. Philip Harner, who made a study of such sentences, suggested “the Word had the same nature as God.” John is telling us two things: the Word was with God, so he is not the Father, and the Word was God, so he is all that God is.',
       keyPoints: ['Greek has no word for “a,” and it often leaves out “the.”', 'The New World Translation has “God” for the same word in John 1:6, 1:12 and 1:13.', 'The sentence describes the Word’s nature, and that nature is God’s.'],
       references: ['John 1:1', 'John 1:6', 'John 1:12-13'],
       followUps: [
@@ -105,7 +105,7 @@ export const newWorldTranslation: Topic = {
           followUps: [
             {
               reply: 'Eve and Adam were two humans. By your own example, the Father and the Word would be two Gods.',
-              answer: 'That is where every example breaks down, and I’m glad you see it. There can be many humans, but the Bible says that there is only one God. So John can’t mean that there are two. But that is the trouble with “a god” as well: it leaves you with a big God and a small one. Isaiah says that no god was formed before Jehovah and none after him. If the Word is truly divine, and if there is only one God, then the Father and the Word are that one God together. This is what we mean by the Trinity.',
+              answer: 'That is where every example breaks down, and I’m glad you see it. There can be many humans, but the Bible says that there is only one God. So John can’t mean that there are two. But that is the trouble with “a god” as well: it leaves you with a big God and a small one. Isaiah says that no god was formed before Jehovah and none after him. If the Word is truly divine, and if there is only one God, then the Father is that one God, and so is the Word. With the Holy Spirit, that’s what we mean by the Trinity.',
             },
           ],
         },
@@ -137,7 +137,7 @@ export const newWorldTranslation: Topic = {
       response:
         'I’ll grant that “other” can be supplied when it’s plain that the person belongs to the group. In Luke 13 everyone knows that those men were Galileans. But here the question is whether Christ belongs to creation at all, and the added word answers it before I can ask. Your study Bible says so. Its note on Colossians 1:16 says that the literal Greek is “all things,” and that this “could give the impression that Jesus was not created but was the Creator himself.” I’m just asking you to let Paul give the impression that he gave. As for “firstborn,” the next verse explains it. He is over all creation, because all of it was made through him and for him.',
       keyPoints: ['“Other” may be supplied only where the group is not in doubt.', 'Their own study note says that the Greek is “all things.”', '“Firstborn” is explained by the words “for in Him all things were created.”'],
-      references: ['Colossians 1:15-17', 'Psalms 89:27'],
+      references: ['Colossians 1:15-17', 'Psalm 89:27'],
       followUps: [
         {
           reply: 'A firstborn is the first one born. The word always means the first of a group. It can’t mean someone outside the group.',
@@ -181,7 +181,7 @@ export const newWorldTranslation: Topic = {
       followUps: [
         {
           reply: 'Metzger was a Trinitarian, so of course he said that. The translators kept their names out of it so that people would look at the text and not at men.',
-          answer: 'I respect the wish to stay out of sight. But if I were going to have an operation, I would want to know who the surgeon was and where they had trained, and it wouldn’t be to flatter them. When a translation differs from nearly all others at the most important verse, it’s fair to ask who made that decision and how well they knew Greek. The Society’s own book says that the question can’t be answered in terms of their education.',
+          answer: 'I respect the wish to stay out of sight. But if I were going to have an operation, I would want to know who the surgeon was and where they had trained, and it wouldn’t be to flatter them. When a translation differs from nearly all others at the most important verse, it’s fair to ask who made that decision and how well they knew Greek. I know that other translators have kept their names back too. But when a translation stands nearly alone at such a verse, the question matters more.',
           followUps: [
             {
               reply: 'Other translations have “divine” or “a god” as well. Moffatt has “the Logos was divine.” And your own Bibles put “a” in sentences like it. Judas is “a devil” in John 6:70.',
@@ -415,7 +415,7 @@ export const newWorldTranslation: Topic = {
         'It could make Paul seem to forget the earth',
       ],
       answer: 0,
-      explanation: 'That is the impression Paul’s own words give.',
+      explanation: 'The note also gives reasons, such as “the firstborn of all creation” in the verse before.',
     },
     {
       id: 'jwn-q18',
@@ -503,7 +503,7 @@ export const newWorldTranslation: Topic = {
     },
     {
       id: 'jwn-q25',
-      question: 'Where does their Bible keep “Lord,” though Peter is borrowing words that a psalm says about Jehovah?',
+      question: 'Where does the Witnesses’ Bible keep “Lord,” though Peter is borrowing words that a psalm says about Jehovah?',
       options: [
         'In 2 Peter 2:16, which speaks of a donkey',
         'In 1 Peter 5:8, which speaks of a roaring lion',

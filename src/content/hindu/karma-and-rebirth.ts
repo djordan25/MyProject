@@ -31,12 +31,12 @@ export const karmaAndRebirth: Topic = {
       heading: 'The person who is suffering',
       keyLine: 'If all suffering is earned, then the one who suffers must have deserved it, and that is what Jesus refused to say.',
       body: [
-        'Here is the hard side. If karma explains everything, then it explains the blind child too. An Upanishad says that people whose conduct was good will soon attain a good birth, as a priest, a ruler or a merchant. But those whose conduct was evil will attain an evil birth, “the birth of a dog, or a hog, or a Kandala” (Chandogya 5.10.7). A Kandala was a person of the lowest and most despised kind.',
+        'Here is the hard side. If karma explains everything, then it explains the blind child too. An Upanishad says that people whose conduct was good will soon attain a good birth, as a priest, a ruler or a merchant. But those whose conduct was evil will attain an evil birth, “the birth of a dog, or a hog, or a Kandala” (Chandogya 5.10.7). A Kandala was someone of the lowest and most despised kind.',
         'Most Hindus don’t look at a sick child and think, “You deserve it.” They bring food and pay the doctor. Many say that helping is their own dharma, and that nobody should judge another person’s karma. Be glad of that, and never suggest that Hindus don’t care.',
         'But hear what the idea itself says. A group of Hindu monks in Hawaii, who wrote a booklet to answer common questions, put it like this. When something unfair happens to us, “it is not God punishing us. It is the result of our own past actions.” Think of saying that to someone whose child has died.',
-        'Jesus was once asked this very question. His disciples saw a man who had been blind from birth, and they said, “Rabbi, who sinned, this man or his parents, that he was born blind?” He answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him” (John 9:2-3). That’s a hard saying too, but he showed at once what he meant by it. He healed the man. When a tower fell and killed eighteen people, he said that they weren’t worse sinners than anyone else, and he told everybody to turn to God (Luke 13:4-5). So we can’t look at someone’s pain and work out what they did.',
+        'Jesus was once asked this very question. His disciples saw a man who had been blind from birth, and they said, “Rabbi, who sinned, this man or his parents, that he was born blind?” He answered, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him” (John 9:2-3). What Jesus said about the blind man is a hard saying too, but he showed at once what he meant by it. He healed him. When a tower fell and killed eighteen people, he said that they weren’t worse sinners than anyone else, and he told everybody to turn to God (Luke 13:4-5). Jesus did once tell a man whom he had healed to stop sinning, “or something worse may happen to you” (John 5:14). So our sins can hurt us. But he wouldn’t let people look at someone’s pain and work out what they had done.',
       ],
-      references: ['John 9:1-7', 'Luke 13:1-5', 'Job 42:7'],
+      references: ['John 9:1-7', 'Luke 13:1-5', 'John 5:14', 'Job 42:7'],
     },
     {
       heading: 'Questions that karma leaves open',
@@ -44,8 +44,8 @@ export const karmaAndRebirth: Topic = {
       body: [
         'Philosophers in India and in the West have asked careful questions about karma. Here are two of them. The first is about memory. If I’m punished for something, I should know what it was. A judge who sent someone to prison and wouldn’t say why would be a bad judge. But hardly anyone remembers a past life. So how can we learn from it?',
         'A Hindu may answer that we don’t remember being babies either, and yet those years shaped us. That’s true. But nobody punishes a grown man for what he did in his crib. Or your friend may say that a drunk driver who can’t remember the crash is still guilty. That’s a better answer. But a court can show him what he did, and nobody can show us. Others say that karma isn’t a punishment at all, but a teacher. Then ask what we can learn if nobody ever tells us what the lesson was for.',
-        'The second question goes deeper. Why do people suffer at all? Because of what they did in an earlier life. And why did they suffer in that one? Because of the life before it. And so on, back and back. Shankara saw this, and he gave the usual answer: the round of lives has no beginning, so there never was a first one.',
-        'That is an honest answer. But notice what it does. It doesn’t tell us why there is suffering. It says that there always has been, and always for a reason that lies one step further back. The Bible says something quite different. The world was made good. Suffering came into it, and it doesn’t belong here. And one day it will be gone.',
+        'The second question about karma goes deeper. Why do people suffer at all? Because of what they did in an earlier life. And why did they suffer in that one? Because of the life before it. And so on, back and back. Shankara saw this, and he gave the usual answer: the round of lives has no beginning, so there never was a first one.',
+        'To say that there never was a first life is an honest answer. But notice what it does. It doesn’t tell us why there is suffering. It says that there always has been, and always for a reason that lies one step further back. The Bible says something quite different. The world was made good. Suffering came into it, and it doesn’t belong here. We can’t say why God let it in, and we should admit that. But we can say that God hates it, that he came to end it and that one day it will be gone.',
       ],
       argument: [
         'Karma says that suffering which I haven’t earned in this life was earned in an earlier one.',
@@ -63,7 +63,7 @@ export const karmaAndRebirth: Topic = {
         'Many Hindus have heard that the first Christians believed in rebirth, and that the church cut it out later. One popular booklet says that Christianity taught it until the twelfth century. It isn’t so, and you can show why without being sharp about it.',
         'The usual proof is Elijah. Jesus said that John the Baptist “is the Elijah who was to come” (Matthew 11:14). But when people asked John himself, “Are you Elijah?” he said, “I am not” (John 1:21). An angel had explained it before he was born. John would come “in the spirit and power of Elijah” (Luke 1:17). We say the same when we call someone a second Einstein. And the Bible says that Elijah never died (2 Kings 2:11), so there was no death for him to be reborn from. After John was dead, he appeared with Moses, as himself (Matthew 17:3).',
         'The other proof is the blind man. The disciples did ask whether he might have sinned before he was born. But Jesus said no.',
-        'Hebrews says it straight out: “man is appointed to die once, and after that to face judgment” (Hebrews 9:27). And about the year 250 Origen, a teacher who is often named as a believer in rebirth, wrote that the idea of souls passing from body to body “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” He did have some strange ideas about souls living before birth, and the church later rejected those. Jerome says that he once played with the idea of rebirth too, as a guess. But when he wrote about John and Elijah he turned it down flatly.',
+        'Hebrews says it straight out: “man is appointed to die once, and after that to face judgment” (Hebrews 9:27). And about the year 250 Origen, a teacher who is often named as a believer in rebirth, wrote that the idea of souls passing from body to body “is foreign to the church of God, and not handed down by the Apostles, nor anywhere set forth in the Scriptures.” Origen did have some strange ideas about souls living before birth, and the church later rejected those. Jerome says that he once played with the idea of rebirth too, as a guess. But when he wrote about John and Elijah he turned it down flatly.',
       ],
       references: ['Hebrews 9:27', 'Matthew 11:14', 'Luke 1:17', 'John 1:21', 'Matthew 17:1-13'],
     },
@@ -85,7 +85,7 @@ export const karmaAndRebirth: Topic = {
         'In the Gita the body is like a worn-out shirt. The soul drops it and puts on another. Many Hindus find this comforting. But think of what it means for love. If your mother has been born again, then she is someone else’s child now, and she doesn’t know you. Many Hindus feel that sorrow too. They make offerings for their dead, and some hope that the person has gone to be with God. So ask gently, “What do you hope for her?”',
         'The Bible’s hope is different. Your body isn’t a costume. God made it, and he means to raise it. “What is sown is perishable; it is raised imperishable” (1 Corinthians 15:42). What is planted and what comes up are the same life, as with a seed and its flower. You will still be you, and those you love will still be themselves.',
         'We don’t say this because it’s a nice idea. We say it because it has happened once. Christ has been raised, “the firstfruits of those who have fallen asleep” (1 Corinthians 15:20). The first ripe fruit tells the farmer that the rest is coming.',
-        'And look at the end of the two stories. In one the best that can happen, after a great many lives, is not to come back to this world. Those who love Krishna or Vishnu hope to be with him forever, and you can say how close that is to your own hope. But the Bible promises more: not a way out of the world, but the world made new. “There will be no more death or mourning or crying or pain” (Revelation 21:4), and God himself will live here with his people.',
+        'And look at the end of the two stories, rebirth and resurrection. In the first the best that can happen, after a great many lives, is not to come back to this world. Those who love Krishna or Vishnu hope to be with him forever, and you can say how close that is to your own hope. But the Bible promises more: not a way out of the world, but the world made new. “There will be no more death or mourning or crying or pain” (Revelation 21:4), and God himself will live here with his people.',
       ],
       references: ['1 Corinthians 15:20-23, 42-44', 'Philippians 3:20-21', 'Revelation 21:3-5'],
     },
@@ -146,7 +146,7 @@ export const karmaAndRebirth: Topic = {
       id: 'hnk-3',
       objection: 'Jesus himself taught reincarnation. He said that John the Baptist was Elijah. The church took it out of the Bible later.',
       response:
-        'I’ve heard that too, and I looked into it. Jesus did say that John was “the Elijah who was to come” (Matthew 11:14). But when people asked John, “Are you Elijah?” he told them, “I am not” (John 1:21). The angel who announced his birth explained what was meant. He would come “in the spirit and power of Elijah” (Luke 1:17). It’s like calling a girl who’s good at science “another Marie Curie.” The Bible says that Elijah never died, so he had no death to be reborn from. And later, when John was already dead, three of the disciples saw Elijah standing with Moses. He was still Elijah. So I don’t think that Jesus meant rebirth. Did you hear of any other verse?',
+        'I’ve heard that too, and I looked into it. Jesus did say that John was “the Elijah who was to come” (Matthew 11:14). But when people asked John, “Are you Elijah?” he told them, “I am not” (John 1:21). The angel who announced his birth explained what was meant. He would come “in the spirit and power of Elijah” (Luke 1:17). It’s like calling a girl who’s good at science “another Marie Curie.” The Bible says that Elijah never died, so he had no death to be reborn from. And later, when John was already dead, three of the disciples saw Elijah standing with Moses. He was still Elijah. So I don’t think that Jesus meant rebirth. Is there another verse that made you think so?',
       keyPoints: ['John himself said that he wasn’t Elijah.', 'He came “in the spirit and power of Elijah.”', 'Elijah later appeared as himself, not as John.'],
       references: ['Matthew 11:14', 'John 1:21', 'Luke 1:17', 'Matthew 17:1-13', '2 Kings 2:11'],
       followUps: [
@@ -226,15 +226,15 @@ export const karmaAndRebirth: Topic = {
   quiz: [
     {
       id: 'hnk-q1',
-      question: 'How does the Hindu American Foundation describe karma?',
+      question: 'What picture shows how karma is said to bring each deed its result?',
       options: [
-        'A “gift that the gods may take away”',
-        'A “story that teaches us to be kind”',
-        'A “feeling of peace after meditation”',
-        'A “universal law of cause and effect”',
+        'A river that carries everything to the sea',
+        'A lamp that burns until the oil has run out',
+        'A bird that comes back to its nest at night',
+        'A seed that grows into its own kind of tree',
       ],
       answer: 3,
-      explanation: 'A deed grows into its own kind of result, as a seed grows into its own kind of tree.',
+      explanation: 'To a Hindu, karma means much more than the joke about getting what you deserve.',
     },
     {
       id: 'hnk-q2',
@@ -558,7 +558,7 @@ export const karmaAndRebirth: Topic = {
         'That the child must have lived before in another body',
       ],
       answer: 2,
-      explanation: 'There are other possible explanations, and the Bible warns us not to trust every spirit.',
+      explanation: 'Being that person once is only one of the possible explanations.',
     },
     {
       id: 'hnk-q29',

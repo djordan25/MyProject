@@ -179,7 +179,7 @@ export const sharingWithSaints: Topic = {
           followUps: [
             {
               reply: 'All right, then. What is it that you think I am missing?',
-              answer: 'Thank you for asking. Maybe nothing. But if God asked you tonight why he should receive you, what would you say? If you’d say, “Because of the merits of Christ,” as your own scripture does, then we’re saying the same thing, and we can both rest there. If you’d say, “Because I tried my best,” then I’d want you to have something better to lean on. Paul said it like this: “not having my own righteousness from the law, but that which is through faith in Christ” (Philippians 3:9). That’s all I wanted to tell you. Now, how’s your family?',
+              answer: 'Thank you for asking. Two things, I think. The first is a God who has always been God, with no one before him. The second is rest. If God asked you tonight why he should receive you, what would you say? If you’d say, “Because of the merits of Christ,” as your own scripture does, I’d be so glad, and I’d ask whether his merits are enough by themselves. If you’d say, “Because I tried my best,” then I’d want you to have something better to lean on. Paul said it like this: “not having my own righteousness from the law, but that which is through faith in Christ” (Philippians 3:9). That’s all I wanted to tell you. Now, how’s your family?',
             },
           ],
         },
@@ -469,11 +469,11 @@ export const sharingWithSaints: Topic = {
         'They’re not allowed to read the Bible alone',
       ],
       answer: 2,
-      explanation: 'The church has forbidden new plural marriages for more than a century.',
+      explanation: 'So don’t treat a doubt as a win. Listen, and point to Jesus.',
     },
     {
       id: 'lds-q23',
-      question: 'What’s a good test for anything you’re about to say about their beliefs?',
+      question: 'What’s a good test for anything you’re about to say about Latter-day Saint beliefs?',
       options: [
         'Would someone who had left the church agree with it?',
         'Would your friend say, “Yes, that’s what we believe”?',

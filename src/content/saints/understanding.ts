@@ -45,7 +45,7 @@ export const understandingSaints: Topic = {
         'Here is their message in their own terms. After the apostles died, God’s authority was taken from the earth. Reformers did good, but they could not bring it back. Through Joseph Smith God restored it, with new scripture, new prophets and a new priesthood. So theirs, they say, is “restored,” not a “reformed,” Christianity.',
         'They have four books of scripture: the Bible, the Book of Mormon, the Doctrine and Covenants, and the Pearl of Great Price. They believe the Bible to be the word of God “as far as it is translated correctly.” They also believe that God still speaks through a living prophet.',
         'They believe in God the Father, in Jesus Christ and in the Holy Ghost, but as three separate beings who are one in purpose. The Father, they say, has a body of flesh and bones. All of us lived with him as his spirit children before we were born.',
-        'Jesus is the Son of God who suffered for our sins in Gethsemane and on the cross and rose from the dead. Because of him, everyone will be raised, and nearly everyone will receive some degree of glory. The highest is to live forever with God as families and to become like him. This is called exaltation, and it is reached through faith, repentance, ordinances such as baptism, promises made in a temple, and a life of obedience.',
+        'Jesus is the Son of God who suffered for our sins in Gethsemane and on the cross and rose from the dead. Because of him, everyone will be raised, and nearly everyone will receive some degree of glory. The highest glory is to live forever with God as families and to become like him. This is called exaltation, and it is reached through faith, repentance, ordinances such as baptism, promises made in a temple, and a life of obedience.',
       ],
     },
     {
@@ -65,7 +65,7 @@ export const understandingSaints: Topic = {
         'Begin with what you share, because it is real. Latter-day Saints pray to the Father in the name of Jesus. They believe that he was born of Mary, worked miracles, died for sins and rose bodily from the grave. They love their families and want to please God. In one official statement their apostles call Jesus “the Great Jehovah of the Old Testament” and “the Redeemer of the world.”',
         'But listen for what the words carry. When you say “God,” you mean the one who was always God and made everything else. When they say “Heavenly Father,” they mean the literal father of our spirits, who has a body and who, Joseph Smith taught, was once a man. When you say “Jesus is God’s only Son,” you mean that he shares the Father’s eternal being. They mean that he is the firstborn of the Father’s spirit children and the only one begotten in the flesh.',
         '“Saved” can mean only being raised from the dead, which comes to everyone. “Eternal life” means exaltation, which does not. “The gospel” includes the ordinances and the temple. So when your friend says, “We believe that too,” ask kindly, “Could you tell me what you mean by it?”',
-        'Are they Christians? They say yes, without any doubt, and they are hurt when others say no. The church itself says that it is not Catholic, Orthodox or Protestant, and that it does not accept the creeds. It baptizes those who come to it from other churches. Many churches, the Roman Catholic Church among them, do not accept its baptism as Christian baptism either. So both sides see that the difference is deep. You will get further by asking who God is, who Jesus is and how we are saved than by arguing over a label.',
+        'Are they Christians? They say yes, without any doubt, and they are hurt when others say no. The church itself says that it is not Catholic, Orthodox or Protestant, and that it does not accept the creeds. It baptizes those who come to it from other churches. Many churches, the Roman Catholic Church among them, do not accept its baptism as Christian baptism either. So both your friend’s church and yours see that the difference is deep. You will get further by asking who God is, who Jesus is and how we are saved than by arguing over a label.',
       ],
     },
     {
@@ -91,7 +91,7 @@ export const understandingSaints: Topic = {
       followUps: [
         {
           reply: 'You are leaving us out because of creeds written hundreds of years after the Bible. The first Christians never heard of the Trinity.',
-          answer: 'You’re right that the creeds came later, and if they said something the Bible doesn’t say, I’d let them go. So let’s set them aside and use only what the first Christians wrote. Paul said that for us “there is but one God, the Father, from whom all things came,” and one Lord, Jesus Christ, “through whom all things came” (1 Corinthians 8:6). If all things came from the Father, was there ever anything before him? That’s the question I’m asking, and it needs no creed.',
+          answer: 'You’re right that the creeds came later, and if they said something the Bible doesn’t say, I’d let them go. So let’s set them aside and use only what the first Christians wrote. Paul said that for us “there is but one God, the Father, from whom all things came,” and one Lord, Jesus Christ, “through whom all things came” (1 Corinthians 8:6). Just before that he speaks of “so-called gods,” and he has been talking about idols. If all things came from the Father, was there ever anything before him? That’s the question I’m asking, and it needs no creed.',
           followUps: [
             {
               reply: 'Even so, Jesus never said that you must understand God perfectly. He said that people would know his disciples by their love.',
@@ -105,7 +105,7 @@ export const understandingSaints: Topic = {
       id: 'ldu-2',
       objection: 'Look at our families, our youth and the way we take care of each other. Jesus said, “By their fruits ye shall know them.”',
       response:
-        'I have looked, and there’s a lot that I admire. Churches like mine could learn from how you look after one another. But Jesus said those words about prophets: “Beware of false prophets” (Matthew 7:15). So what a prophet teaches must be part of the fruit. And there are good families in every faith. I know Muslims and Hindus who would put me to shame. If good lives proved that a religion is true, they would prove several that can’t all be true. So I’m glad for the fruit I see, and I’d still like to ask whether what Joseph Smith taught about God is so.',
+        'I have looked, and there’s a lot that I admire. Churches like mine could learn from how you look after one another. But Jesus said those words about prophets: “Beware of false prophets” (Matthew 7:15). So what a prophet teaches must be part of the fruit. And there are good families in every faith. There are Muslims and Hindus who would put me to shame. Many faiths have grown quickly, too. If good lives proved that a religion is true, they would prove several that can’t all be true. So I’m glad for the fruit I see, and I’d still like to ask whether what Joseph Smith taught about God is so.',
       keyPoints: ['Admire what is good, and mean it.', 'Jesus spoke of testing prophets, so their teaching must be tested.', 'Good lives are found in many religions that disagree with each other.'],
       references: ['Matthew 7:15-20', 'Deuteronomy 13:1-3'],
       followUps: [
@@ -385,7 +385,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q16',
-      question: 'What had led to his arrest in June 1844?',
+      question: 'What had led to Joseph Smith’s arrest in June 1844?',
       options: [
         'He and his council had a newspaper’s press destroyed',
         'He had refused to pay his taxes to the state of Illinois',
@@ -433,7 +433,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q20',
-      question: 'How do they describe their church in one word?',
+      question: 'How do Latter-day Saints describe their church in one word?',
       options: [
         'Reformed',
         'Evangelical',
@@ -445,7 +445,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q21',
-      question: 'Which of these is one of their four books of scripture?',
+      question: 'Which of these is one of the Latter-day Saints’ four books of scripture?',
       options: [
         'The Apocalypse of Abraham',
         'The Doctrine and Covenants',
@@ -457,7 +457,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q22',
-      question: 'How do they describe the Bible?',
+      question: 'How do Latter-day Saints describe the Bible?',
       options: [
         'As God’s word “as far as it is translated correctly”',
         'As a book that only the president of the church may explain',
@@ -469,7 +469,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q23',
-      question: 'What do they believe about the Father, the Son and the Holy Ghost?',
+      question: 'What do Latter-day Saints believe about the Father, the Son and the Holy Ghost?',
       options: [
         'They are three names for one person at different times',
         'They are three separate beings who are one in purpose',
@@ -481,7 +481,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q24',
-      question: 'What do they believe about us before we were born?',
+      question: 'What do Latter-day Saints believe about us before we were born?',
       options: [
         'We were angels who had been sent away from heaven',
         'We lived with God as his spirit children',
@@ -493,7 +493,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q25',
-      question: 'What do they call the highest reward, living with God forever as families and becoming like him?',
+      question: 'What do Latter-day Saints call the highest reward, living with God forever as families and becoming like him?',
       options: [
         'Restoration',
         'Exaltation',
@@ -529,7 +529,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q28',
-      question: 'How much of their income do members give to the church?',
+      question: 'How much of their income do Latter-day Saints give to the church?',
       options: [
         'A fixed sum that is the same for everyone',
         'Half',
@@ -709,7 +709,7 @@ export const understandingSaints: Topic = {
     },
     {
       id: 'ldu-q43',
-      question: 'What do Latter-day Saints and other Christians both say about Jesus?',
+      question: 'What do Latter-day Saints say about Jesus that you say too?',
       options: [
         'He died for sins and rose bodily from the grave',
         'He was never seen again after he left Jerusalem',

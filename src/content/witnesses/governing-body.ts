@@ -12,7 +12,7 @@ export const governingBody: Topic = {
       body: [
         'In Matthew 24 Jesus tells of a servant who is put in charge of his master’s household, “to give the others their food at the proper time” (Matthew 24:45). Most readers take this as a call to every Christian, and leaders above all, to be found faithful when the Lord comes. Jehovah’s Witnesses read it as a prophecy about a particular group.',
         'The Watchtower of July 15, 2013, explains their view. After Christ became King in 1914, it says, he inspected his people, and in 1919 he appointed “one organized channel to dispense spiritual food.” The slave “is made up of a small group of anointed brothers” who prepare that food, and in recent decades it “has been closely identified with the Governing Body.” Until that year Witnesses had been taught that the slave was the whole body of anointed Christians on earth.',
-        'This belief carries great weight. It is why a Witness may not teach others, “I read the passage and I think it means something else.” In 1983 The Watchtower listed what God requires of those who would live forever on earth. The third requirement was “that we be associated with God’s channel, his organization,” and it added that “Jehovah is using only one organization today to accomplish his will.” In November 2013 the magazine spoke of a coming attack on God’s people. It said that the direction from the organization “may not appear practical from a human standpoint,” and it went on, “All of us must be ready to obey any instructions we may receive, whether these appear sound from a strategic or human standpoint or not.”',
+        'This belief carries great weight. It is why a Witness may not teach others, “I read the passage and I think it means something else.” In 1983 The Watchtower listed what God requires of those who would live forever on earth. The third of these requirements was “that we be associated with God’s channel, his organization,” and it added that “Jehovah is using only one organization today to accomplish his will.” In November 2013 the magazine spoke of a coming attack on God’s people. It said that the direction from the organization “may not appear practical from a human standpoint,” and it went on, “All of us must be ready to obey any instructions we may receive, whether these appear sound from a strategic or human standpoint or not.”',
         'So for a Witness, behind every question about the Trinity or the soul stands another: who has the right to say what the Bible means? If you never touch that question, the others may seem settled before you begin.',
       ],
       references: ['Matthew 24:45-47'],
@@ -22,7 +22,7 @@ export const governingBody: Topic = {
       keyLine: 'The Governing Body says it is “neither inspired nor infallible,” yet it also asks to be trusted as God’s one channel.',
       body: [
         'Be fair here. The Governing Body does not claim to be a prophet who receives new words from heaven. The Watchtower of February 2017 said, “The Governing Body is neither inspired nor infallible. Therefore, it can err in doctrinal matters or in organizational direction.” The magazine had said as much many times since 1883. In 1993 Awake! admitted that Witnesses “have suggested dates that turned out to be incorrect,” and said that they never presumed “to originate predictions ‘in the name of Jehovah.’”',
-        'Other statements sound different. On April 1, 1972, The Watchtower asked whether God had a prophet to warn people today, and answered that he did: “This ‘prophet’ was not one man, but was a body of men and women.” It went on to name them as Jehovah’s Christian witnesses. It also invited a test: “Of course, it is easy to say that this group acts as a ‘prophet’ of God. It is another thing to prove it. The only way that this can be done is to review the record.”',
+        'Other statements sound different. On April 1, 1972, The Watchtower asked whether God had a prophet to warn people today, and answered that he did: “This ‘prophet’ was not one man, but was a body of men and women.” It went on to name them as Jehovah’s Christian witnesses. The Watchtower of April 1, 1972, also invited a test: “Of course, it is easy to say that this group acts as a ‘prophet’ of God. It is another thing to prove it. The only way that this can be done is to review the record.”',
         'That is a fair offer, and this lesson takes it up. Every failed date below comes from the Witnesses’ own books and magazines, most of which can be read on their website. The purpose is not to embarrass anyone. A person who has given a lifetime to an organization deserves to know whether it can bear that weight.',
       ],
     },
@@ -31,7 +31,7 @@ export const governingBody: Topic = {
       keyLine: 'Before 1914 the books called it an “established truth” that this world’s kingdoms would end that year. Some later printings moved it to 1915.',
       body: [
         'In 1889 Charles Russell published The Time Is at Hand. It said, “we consider it an established truth that the final end of the kingdoms of this world, and the full establishment of the Kingdom of God, will be accomplished by the end of A.D. 1914.” It said that the battle of Armageddon had already begun and would “end in A.D. 1914 with the complete overthrow of earth’s present rulership.”',
-        'Some printings of the same book, from 1911 on, read, “near the end of A.D. 1915.” The words “an established truth” were left as they were. Cautions were printed too. On January 1, 1914, The Watch Tower said, “we are by no means confident that this year, 1914, will witness as radical and swift changes of dispensation as we have expected.” Then October 1914 came, and after it the end of 1915, and the governments of the earth went on.',
+        'Some printings of The Time Is at Hand, from 1911 on, moved the date and read, “near the end of A.D. 1915.” The words “an established truth” were left as they were. Cautions were printed too. On January 1, 1914, The Watch Tower said, “we are by no means confident that this year, 1914, will witness as radical and swift changes of dispensation as we have expected.” Then October 1914 came, and after it the end of 1915, and the governments of the earth went on.',
         'Witnesses today are taught that 1914 was right after all. It was the year when Jesus began to rule in heaven, unseen, and a world war did break out. But that is not what the book had promised. It had promised that human government would be over.',
         'Then came 1925. In a booklet of 1920, Millions Now Living Will Never Die, Joseph Rutherford wrote, “we may confidently expect that 1925 will mark the return of Abraham, Isaac, Jacob and the faithful prophets of old.” The Witnesses’ own history quotes him and says, “The year 1925 came and went. Some abandoned their hope. But the vast majority of the Bible Students remained faithful.”',
       ],
@@ -54,7 +54,7 @@ export const governingBody: Topic = {
         'How do Witnesses arrive at 1914? They start from Daniel 4, where King Nebuchadnezzar loses his mind for “seven times.” They take these as seven prophetic years of 360 days, 2,520 days in all, and count each day as a year, as in Numbers 14:34 and Ezekiel 4:6. They link this with “the times of the Gentiles” in Luke 21:24. They begin from the fall of Jerusalem to Babylon, which they date to 607 BC, and arrive at 1914.',
         'Daniel says what the dream was about. It was fulfilled in the king himself: “All this happened to King Nebuchadnezzar” (Daniel 4:28). The chapter says nothing about a second fulfillment, or about days that stand for years. And Luke says nothing about Nebuchadnezzar’s dream.',
         'The starting date is wrong too. Historians place the fall of Jerusalem in 587 or 586 BC, and The Watchtower of November 1, 2011, grants that “the majority of secular historians” hold to 587. The evidence is good. A clay tablet in the British Museum, the Babylonian Chronicle, records that Nebuchadnezzar took Jerusalem’s king captive in the seventh year of his reign. We know when that was, because another tablet records where the moon and planets stood in his thirty-seventh year, and astronomers can date that sky to 568 BC. The seventh year was therefore 598/597, and the city was destroyed about ten years after that.',
-        'Witnesses answer that the Bible speaks of seventy years of exile, and that seventy years before the return in 537 is 607. They point to Daniel 9:2, which speaks of seventy years for the desolation of Jerusalem. But Daniel says that he learned this from Jeremiah, and Jeremiah says, “this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). It is the nations that serve for seventy years. God promises to act “when Babylon’s seventy years are complete” (Jeremiah 29:10). Their own Bible has “at Babylon” there, but most newer translations have “for Babylon.” The seventy years are Babylon’s time of power, which ended when the city fell in 539, and Jerusalem lay in ruins for the last part of them. If Jerusalem fell in 587, the count does not come to 1914, and with it go the invisible enthronement and the appointment of 1919.',
+        'Witnesses answer that the Bible speaks of seventy years of exile, and that seventy years before the return in 537 is 607. They point to Daniel 9:2, which speaks of seventy years for the desolation of Jerusalem. But Daniel says that he learned this from Jeremiah, and Jeremiah says, “this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). It is the nations that serve for seventy years. God promises to act “when Babylon’s seventy years are complete” (Jeremiah 29:10). Their own Bible has “at Babylon” there, but most newer translations have “for Babylon.” The seventy years are Babylon’s time of power. They began about 609, when Babylon finished off Assyria, the great power before it, and they ended when Babylon fell in 539. Jerusalem lay in ruins for the last part of them. If Jerusalem fell in 587, the count does not come to 1914, and with it go the invisible enthronement and the appointment of 1919.',
       ],
       argument: [
         'The Governing Body’s authority rests on its appointment by Christ in 1919.',
@@ -80,7 +80,7 @@ export const governingBody: Topic = {
       keyLine: 'The Bereans tested even Paul by the Scriptures, and were praised for it. A Witness has the same right.',
       body: [
         'When Paul preached in Berea, his hearers “examined the Scriptures every day to see if these teachings were true” (Acts 17:11). Luke calls them noble for it. They were testing an apostle. Paul himself told the Galatians to reject a different gospel “even if we or an angel from heaven” should bring it (Galatians 1:8). No teacher stands above that test, neither a governing body nor a pastor.',
-        'So do not ask a Witness to swap their authority for yours. Their own magazine tells them to be like the Bereans and to “examine the Scriptures daily,” so encourage them to do it. Then ask what happens when the Bible and the magazine do not agree. “If the Governing Body can be mistaken, how would you find out? What would you do if you read a passage and it plainly said something else?” These are questions a person can carry home.',
+        'So do not ask a Witness to swap their authority for yours. The Watchtower of December 1, 2006, tells them to be like the Bereans and to “examine the Scriptures daily,” so encourage them to do it. Then ask what happens when the Bible and the magazine do not agree. “If the Governing Body can be mistaken, how would you find out? What would you do if you read a passage and it plainly said something else?” These are questions a person can carry home.',
         'Then point beyond every human teacher. In the past God spoke through prophets, “But in these last days He has spoken to us by His Son” (Hebrews 1:2). There is one mediator between God and us, and he does not need a second channel. Jesus did not say, “Come to my organization.” He said, “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28).',
       ],
       references: ['Acts 17:11', 'Galatians 1:8', 'Hebrews 1:2', 'Matthew 11:28', '1 Timothy 2:5'],
@@ -151,7 +151,7 @@ export const governingBody: Topic = {
       id: 'jwg-4',
       objection: 'The Bible says the land lay desolate for seventy years. The Jews came home in 537. Count back, and Jerusalem fell in 607. I trust God’s Word over secular historians.',
       response:
-        'I want to trust God’s Word too, so let’s see what it says about the seventy years. “And this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). The land is ruined, yes. But the seventy years are how long the nations serve. “When Babylon’s seventy years are complete, I will attend to you” (Jeremiah 29:10). They are Babylon’s seventy years, the time when it ruled the nations, and they ended when Babylon fell in 539. Judah served Babylon for nearly the whole of that time, years before the city was burned. So I don’t have to choose between the Bible and the historians. The dates that come from Babylon’s own records fit what Jeremiah wrote.',
+        'I want to trust God’s Word too, so let’s see what it says about the seventy years. “And this whole land will become a desolate wasteland, and these nations will serve the king of Babylon for seventy years” (Jeremiah 25:11). The land is ruined, yes. But the seventy years are how long the nations serve. “When Babylon’s seventy years are complete, I will attend to you” (Jeremiah 29:10). They are Babylon’s seventy years, the time when it ruled the nations. They began about 609, when Assyria was finished, and they ended when Babylon fell in 539. Judah served Babylon for nearly the whole of that time, years before the city was burned. So I don’t have to choose between the Bible and the historians. The dates that come from Babylon’s own records fit what Jeremiah wrote.',
       keyPoints: ['Jeremiah says the seventy years are Babylon’s.', 'Judah served Babylon for years before Jerusalem was destroyed.', 'Scripture and the Babylonian records agree. The date 607 is the odd one out.'],
       references: ['Jeremiah 25:11-12', 'Jeremiah 29:10', '2 Chronicles 36:20-21', 'Daniel 1:1-2'],
       followUps: [
@@ -177,7 +177,7 @@ export const governingBody: Topic = {
       followUps: [
         {
           reply: 'Jesus fed thousands through the hands of a few, his apostles. In Acts 15 the apostles and elders in Jerusalem decided for all the congregations. He has always worked through a small group.',
-          answer: 'He did use the apostles, and we still eat what they served, because we have it in the New Testament. Their letter from that meeting is in there too. But they talked it through from the Scriptures, and they chose what to do “with the whole church” (Acts 15:22). And when they died, they did not name a small group in one city to replace them. They appointed elders in every town, and told them to guard what they had received (2 Timothy 1:13-14). The faith was “entrusted once for all to the saints” (Jude 1:3). It has been given. We don’t need a new channel. We need to read what the first one left us.',
+          answer: 'He did use the apostles, and we still eat what they served, because we have it in the New Testament. Their letter from that meeting is in there too. But they talked it through from the Scriptures, and the whole church was there to hear it and to choose the men who carried the letter (Acts 15:12 and 15:22). And I can’t find that they left a small group in one city to take their place. They had elders appointed in every town (Titus 1:5). When Paul said goodbye to the elders of Ephesus, he left them with God and “the word of His grace” (Acts 20:32). The faith was “entrusted once for all to the saints” (Jude 1:3). It has been given. We don’t need a new channel. We need to read what the first one left us.',
           followUps: [
             {
               reply: 'Without direction everyone would have their own interpretation. Look at the thousands of denominations. Jehovah is a God of order.',
@@ -351,7 +351,7 @@ export const governingBody: Topic = {
         'The dead began to rise in that year',
       ],
       answer: 2,
-      explanation: 'But the book had promised that human government would be over.',
+      explanation: 'But The Time Is at Hand had promised in 1889 that human government would be over.',
     },
     {
       id: 'jwg-q13',
@@ -555,7 +555,7 @@ export const governingBody: Topic = {
         'When Babylon fell in 539 BC',
       ],
       answer: 3,
-      explanation: 'The seventy years are the time when Babylon ruled the nations.',
+      explanation: 'The seventy years are the time when Babylon ruled the nations, from about 609.',
     },
     {
       id: 'jwg-q30',
@@ -669,13 +669,13 @@ export const governingBody: Topic = {
       id: 'jwg-q39',
       question: 'A Witness says that something did happen in 1914, for the war broke out. What is the best answer?',
       options: [
-        'The book had foretold the end of human government, not a war',
+        'Their book had foretold the end of human government, not a war',
         'Nobody before 1914 had ever spoken about that year at all',
         'The war did not really begin until several years after that',
         'A war in Europe has nothing to do with the rest of the world',
       ],
       answer: 0,
-      explanation: 'By the measure of the prediction, 1914 was a year like others.',
+      explanation: 'The book is The Time Is at Hand (1889). It had said that every human government would be gone by the end of 1914.',
     },
     {
       id: 'jwg-q40',
@@ -758,7 +758,7 @@ export const governingBody: Topic = {
     'Jehovah’s Witnesses—Proclaimers of God’s Kingdom (Watch Tower, 1993), chapters 5–8',
     'Why Are You Looking Forward to 1975?, The Watchtower, August 15, 1968; Choosing the Best Way of Life, The Watchtower, March 15, 1980, pages 16–20',
     'When Was Ancient Jerusalem Destroyed?, parts one and two, The Watchtower, October 1 and November 1, 2011',
-    'The Chronicle Concerning the Early Years of Nebuchadnezzar II (ABC 5), translated at livius.org after A. K. Grayson, Assyrian and Babylonian Chronicles',
+    'The Fall of Nineveh Chronicle (ABC 3) and the Chronicle Concerning the Early Years of Nebuchadnezzar II (ABC 5), translated at livius.org after A. K. Grayson, Assyrian and Babylonian Chronicles',
     'Carl Olof Jonsson, The Gentile Times Reconsidered (4th ed., 2004)',
   ],
 };

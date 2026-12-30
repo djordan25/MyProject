@@ -10,7 +10,7 @@ export const understandingWitnesses: Topic = {
       heading: 'The people at your door',
       keyLine: 'Witnesses are sincere people who study, pray, give up their free time and expect to be turned away.',
       body: [
-        'You probably already know one. In 2025 the Witnesses reported a peak of about 9.2 million active members in 241 lands, meeting in nearly 120,000 congregations. More than 20 million people came to their yearly Memorial of Jesus’ death. They count as members only those who take part in the preaching work, so the number is of active people, not of names on a roll.',
+        'You probably already know one. In 2026 the Witnesses reported about 9.3 million active members in 241 lands, meeting in more than 120,000 congregations. The year before, more than 20 million people had come to their yearly Memorial of Jesus’ death. They count as members only those who take part in the preaching work, so the number is of active people, not of names on a roll.',
         'Many of them chose this. When the Pew Research Center studied American Witnesses, it found that about two-thirds of the adults had been raised in another faith. It also found that about two-thirds of those raised as Witnesses no longer called themselves that. So the person at your door may once have sat in a church like yours, and may have family who left the Witnesses or who never joined.',
         'They meet twice a week, study set lessons before they come, and are taught to speak in front of others. Their elders are not paid, no collection plate is passed, and people of different races sit together. Most have been turned away at many doors. If you offer a chair, a drink and a fair hearing, you may be the first person that day who did.',
         'They are also people for whom Christ died. The aim of these lessons is not to win at the doorstep. It is to understand a neighbor well enough to speak to what they really believe, and to share the gospel with them clearly and kindly: “respond with gentleness and respect” (1 Peter 3:15).',
@@ -22,8 +22,8 @@ export const understandingWitnesses: Topic = {
       keyLine: 'The movement began with Charles Taze Russell’s Bible classes near Pittsburgh in the 1870s and took its present name in 1931.',
       body: [
         'In the 1870s a young businessman named Charles Taze Russell began a Bible study group near Pittsburgh, Pennsylvania. He had been troubled by the teaching of eternal torment and had learned from Adventist preachers who were working out dates for Christ’s return. In July 1879 he began a magazine called Zion’s Watch Tower and Herald of Christ’s Presence. It is still published, as The Watchtower.',
-        'Its first title tells you something. By then Russell had been persuaded that Christ had already returned, invisibly, in 1874. The Witnesses’ own history, Jehovah’s Witnesses—Proclaimers of God’s Kingdom (1993), says so plainly. They now teach that his invisible presence began in 1914.',
-        'Russell died in 1916. Joseph F. Rutherford became president the next year, and under him the work was drawn together under one direction. Some groups of Bible Students would not follow and went their own way, and a few of these still exist. In July 1931, at a convention in Columbus, Ohio, the Bible Students who had stayed with the Society took the name Jehovah’s witnesses, from Isaiah 43:10, partly to mark themselves off from the others.',
+        'Its first title tells you something. By 1879 Russell had been persuaded that Christ had already returned, invisibly, in 1874. The Witnesses’ own history, Jehovah’s Witnesses—Proclaimers of God’s Kingdom (1993), says so plainly. They now teach that his invisible presence began in 1914.',
+        'Russell died in 1916. Joseph F. Rutherford became president the next year, and under him the work was drawn together under one direction. Some groups of Bible Students would not follow Rutherford and went their own way, and a few of these still exist. In July 1931, at a convention in Columbus, Ohio, the Bible Students who had stayed with the Society took the name Jehovah’s witnesses, from Isaiah 43:10, partly to mark themselves off from the others.',
         'On January 1, 1976, the work of the Watch Tower Society and of the congregations came under six committees of a Governing Body. That small group of men at world headquarters, now in Warwick, New York, still directs what Witnesses teach and do.',
         'Witnesses today do not call Russell their founder. Their website says he “was not the founder of a new religion,” and that they look to Jesus as the founder of their organization. It is fair to say that he started the movement, and courteous to know that they would not put it that way.',
       ],
@@ -32,10 +32,10 @@ export const understandingWitnesses: Topic = {
       heading: 'What they believe',
       keyLine: 'Witnesses believe in one God named Jehovah, in Jesus as his first creation, in a kingdom that began in 1914, and in a paradise earth.',
       body: [
-        'These points come from their own website, jw.org, in their own terms. The one true God is Jehovah, the Father, and he alone is Almighty. The Bible is God’s inspired message, all sixty-six books of it. They use their own translation of it, the New World Translation.',
-        'Jesus is the Son of God and the Savior, but “not Almighty God.” They hold that he was God’s first creation, that he is the same person as the archangel Michael, and that God created all other things through him. There is no Trinity. The holy spirit, which they write without capital letters, is not a person but “God’s power in action, his active force.”',
-        'God’s kingdom is a real government in heaven, and Jesus began ruling as its King in 1914. We live in the last days. Soon God will end the present world and its governments and make the earth a paradise.',
-        'The dead do not go anywhere. They are out of existence until God raises them. There is no hell of fire. Exactly 144,000 people will be raised to life in heaven to rule with Christ. Everyone else who is saved will live forever on the earth.',
+        'These points come from their own website, jw.org, in their own terms. They hold that the one true God is Jehovah, the Father, and that he alone is Almighty. The Bible is God’s inspired message, all sixty-six books of it. They use their own translation of it, the New World Translation.',
+        'Jesus is the Son of God and the Savior, but “not Almighty God.” They hold that he was God’s first creation, that he is the same person as the archangel Michael, and that God created all other things through him. They say that there is no Trinity. The holy spirit, which they write without capital letters, is to them not a person but “God’s power in action, his active force.”',
+        'They teach that God’s kingdom is a real government in heaven, and that Jesus began ruling as its King in 1914. They believe that we live in the last days. Soon, they say, God will end the present world and its governments and make the earth a paradise.',
+        'They say that the dead do not go anywhere. They are out of existence until God raises them. Witnesses do not believe in a hell of fire. They believe that exactly 144,000 people will be raised to life in heaven to rule with Christ, and that everyone else who is saved will live forever on the earth.',
         'Salvation comes through the sacrifice of Jesus. A person must have faith in him, change their way of life, be baptized and go on obeying. Their website says that “salvation cannot be earned” and that it comes by “undeserved kindness,” which is their Bible’s phrase for grace. Whether the rest of the teaching leaves room for that is a question for the last lesson of this path.',
       ],
     },
@@ -57,7 +57,7 @@ export const understandingWitnesses: Topic = {
         'They have also won freedoms that everyone enjoys. In 1943 the United States Supreme Court ruled, in West Virginia State Board of Education v. Barnette, that children cannot be forced to salute the flag. The families who brought the case were Jehovah’s Witnesses.',
         'They do not keep Christmas, Easter or birthdays, because they believe these come from pagan worship or have no support in the Bible. A Witness child may sit out a classroom party. The one religious day that they keep each year is the Memorial of Jesus’ death.',
         'They hold that a Christian must abstain from blood (Acts 15:20). By 1945 The Watchtower had applied this to blood transfusion, and for most of the years since, a Witness was expected to refuse whole blood and its four main parts, red cells, white cells, platelets and plasma, even at the risk of death.',
-        'That changed in 2026. In March the Governing Body said that each Witness may decide about the storing and use of their own blood. On September 18 it said the same about the four main parts of another person’s blood. Whole blood is still refused. A Witness you know may be relieved, or may be grieving someone who obeyed the older rule. This is not a point to score. Listen first.',
+        'That changed in 2026. In March the Governing Body said that each Witness may decide about the storing and use of their own blood. On September 18 it said the same about the four main parts of another person’s blood. Whole blood is still refused. A Witness you know may be relieved, or may be grieving someone who obeyed the older rule on blood. This is not a point to score. Listen first.',
       ],
       references: ['Acts 15:20'],
     },
@@ -198,15 +198,15 @@ export const understandingWitnesses: Topic = {
   quiz: [
     {
       id: 'jwu-q1',
-      question: 'About how many active members did the Witnesses report at their peak in 2025?',
+      question: 'About how many active members did the Witnesses report in 2026?',
       options: [
         'About 45 million',
         'About 20.6 million',
-        'About 9.2 million',
+        'About 9.3 million',
         'About 900,000',
       ],
       answer: 2,
-      explanation: 'The 2025 report gives a peak of 9,205,326 in 241 lands. More than 20 million came to the yearly Memorial, many of them guests.',
+      explanation: 'The 2026 report gives 9,306,730 in 241 lands. More than 20 million people had come to the Memorial in 2025, many of them guests.',
     },
     {
       id: 'jwu-q2',
@@ -426,7 +426,7 @@ export const understandingWitnesses: Topic = {
     },
     {
       id: 'jwu-q20',
-      question: 'What does their Bible’s phrase “undeserved kindness” stand for?',
+      question: 'What does the phrase “undeserved kindness” stand for in the Witnesses’ Bible?',
       options: [
         'The word most Bibles translate as “grace”',
         'The help Witnesses give after a disaster',
@@ -752,7 +752,7 @@ export const understandingWitnesses: Topic = {
   furtherReading: [
     'What Do Jehovah’s Witnesses Believe?, on jw.org (their own summary)',
     'Jehovah’s Witnesses—Proclaimers of God’s Kingdom (Watch Tower, 1993), their own history',
-    '2025 Grand Totals, 2025 Service Year Report, on jw.org',
+    'How Many of Jehovah’s Witnesses Are There Worldwide? (2026 report) and 2025 Grand Totals, on jw.org',
     'Each Witness Now Decides Whether to Accept or Donate Main Blood Components, jw.org news release, September 18, 2026',
     'Questions From Readers, The Watchtower, June 15, 2000, pages 29–31',
     'Nazi Persecution of Jehovah’s Witnesses, Holocaust Encyclopedia, United States Holocaust Memorial Museum',

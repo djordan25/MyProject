@@ -23,7 +23,7 @@ export const graceAndTemple: Topic = {
       body: [
         'Don’t tell your friend, “You don’t believe in grace.” They do. The Book of Mormon says that no one can live in God’s presence except “through the merits, and mercy, and grace of the Holy Messiah” (2 Nephi 2:8). It speaks of “relying wholly upon the merits of him who is mighty to save” (2 Nephi 31:19). They sing about grace and thank God for it.',
         'But listen to how it is put. The best-known verse is 2 Nephi 25:23: “it is by grace that we are saved, after all we can do.” Moroni 10:32 says that if you “deny yourselves of all ungodliness, and love God with all your might, mind and strength, then is his grace sufficient for you.” The Bible Dictionary in their Bibles is a study help and not an official statement. It says that grace gives people “strength and assistance to do good works,” and that it lets them reach eternal life “after they have expended their own best efforts.” It adds that grace “cannot suffice without total effort on the part of the recipient.”',
-        'Some of their leaders say that this verse has been misread. In April 2015 Dieter F. Uchtdorf, then in the First Presidency, said, “We cannot earn our way into heaven,” and that “after” in that verse does not mean “because.” He asked, “Does God wait until we’ve expended every effort before He will intervene in our lives with His saving grace?” Be glad of this. Your friend may believe just what he said.',
+        'Some of their leaders say that this verse has been misread. In April 2015 Dieter F. Uchtdorf, then in the First Presidency, said, “Salvation cannot be bought with the currency of obedience,” and that “after” in that verse does not mean “because.” He asked, “Does God wait until we’ve expended every effort before He will intervene in our lives with His saving grace?” Be glad of this. Your friend may believe just what he said.',
         'So ask, “When you’ve done all that you can do, how will you know that it’s enough?” Paul says, “it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast” (Ephesians 2:8-9). He puts grace first. The good works come after it, as its fruit (Ephesians 2:10).',
       ],
       references: ['Ephesians 2:8-10', 'Romans 11:6'],
@@ -108,7 +108,7 @@ export const graceAndTemple: Topic = {
           followUps: [
             {
               reply: 'I would want to hear about mercy. But I’d still wish that I had done more.',
-              answer: 'So would I. I think that everyone would. That’s why I love the thief on the cross. He had no time to be baptized, pay a tithe or make anything right. He only asked Jesus to remember him. And Jesus said, “today you will be with Me in Paradise” (Luke 23:43). I know that Joseph Smith took that to mean the world of spirits. But Jesus says “with Me,” and he says “today.” He didn’t say, “after all you can do.” If that was enough for him, it’s enough for you and me, and then whatever years we have left are for saying thank you.',
+              answer: 'So would I. I think that everyone would. That’s why I love the thief on the cross. He had no time to be baptized, pay a tithe or make anything right. He only asked Jesus to remember him. And Jesus said, “today you will be with Me in Paradise” (Luke 23:43). I know that Joseph Smith took that to mean the world of spirits. But wherever it was, look at who was promised it, and when. The man had done nothing to deserve it, and Jesus didn’t say, “after all you can do.” If that was enough for him, it’s enough for you and me, and then whatever years we have left are for saying thank you.',
             },
           ],
         },
@@ -178,7 +178,7 @@ export const graceAndTemple: Topic = {
       id: 'ldw-5',
       objection: 'I will be with my husband and children for eternity. What does your heaven offer? “Till death do you part” is a terrible thing to say at a wedding.',
       response:
-        'I can hear how much you love them, and I’d never want to take that hope away. I believe that we’ll be together too, everyone who belongs to Christ. Paul comforts people at a funeral with those very words: we’ll be “caught up together with them” (1 Thessalonians 4:17). What Jesus says is that marriage itself won’t go on: “people will neither marry nor be given in marriage” (Matthew 22:30). I don’t think that’s because we’ll love each other less. I think it’s because we’ll love each other more, with nothing left out. But may I ask one thing? What gives you confidence that you’ll be there?',
+        'I can hear how much you love them, and I’d never want to take that hope away. I believe that we’ll be together too, everyone who belongs to Christ. When Paul comforts people who have lost someone they love, he says that we’ll be “caught up together with them” (1 Thessalonians 4:17). What Jesus says is that marriage itself won’t go on: “people will neither marry nor be given in marriage” (Matthew 22:30). I don’t think that’s because we’ll love each other less. I think it’s because we’ll love each other more, with nothing left out. But may I ask one thing? What gives you confidence that you’ll be there?',
       keyPoints: ['Answer the love before the text.', 'Christians expect to be together with Christ.', 'Jesus says that marriage does not continue, and love does.'],
       references: ['1 Thessalonians 4:13-18', 'Matthew 22:30', 'Revelation 21:3-4'],
       followUps: [
@@ -590,7 +590,7 @@ export const graceAndTemple: Topic = {
     },
     {
       id: 'ldw-q32',
-      question: 'Which verse do they use for baptism for the dead?',
+      question: 'Which verse do Latter-day Saints use for baptism for the dead?',
       options: [
         'Acts 2:38',
         'Matthew 28:19',
@@ -730,7 +730,7 @@ export const graceAndTemple: Topic = {
         '“If you had more time, I could help you”',
       ],
       answer: 0,
-      explanation: 'Latter-day Saints take Paradise to be the world of spirits. But Jesus says that he will be “with Me.”',
+      explanation: 'The thief had no time to be baptized or make anything right. He only asked Jesus to remember him.',
     },
     {
       id: 'ldw-q44',

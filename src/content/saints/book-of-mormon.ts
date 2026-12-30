@@ -54,7 +54,7 @@ export const bookOfMormon: Topic = {
       body: [
         'Open 2 Nephi 12 and you will find Isaiah 2, and it goes on for thirteen chapters. In 3 Nephi 12 to 14 Jesus gives the Sermon on the Mount again. Both follow the English of the King James Bible of 1611 very closely, with some changes.',
         'Your friend may say that God gave Joseph Smith the words in the scripture language that people knew. That would explain the style. It doesn’t explain everything as easily. In the King James Bible the Lord’s Prayer ends, “For thine is the kingdom, and the power, and the glory, for ever.” The earliest copies of Matthew don’t have those words, and most modern Bibles leave them out or put them in a note. They seem to have been added in worship. But they are there in 3 Nephi 13.',
-        'The same thing happens with the ending of Mark. The verses about taking up serpents and drinking poison (Mark 16:17-18) are not in the earliest copies we have. In Mormon 9 they are given as the words of Jesus to his disciples in the Americas.',
+        'The Book of Mormon also repeats some of the ending of Mark. The verses about taking up serpents and drinking poison (Mark 16:17-18) are not in the earliest copies we have. In Mormon 9 they are given as the words of Jesus to his disciples in the Americas.',
         'A Latter-day Saint can answer that Jesus may have said such things there as well, and nobody can prove that he didn’t. But the simplest explanation is that whoever dictated the book knew the King James Bible. Put it as a question. “How do you think those lines came to be there?”',
       ],
       references: ['Matthew 6:13', 'Mark 16:17-18'],
@@ -251,7 +251,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q4',
-      question: 'What does the book say happened after Jesus rose from the dead?',
+      question: 'What does the Book of Mormon say happened after Jesus rose from the dead?',
       options: [
         'He told Lehi to leave Jerusalem and build a ship',
         'He appeared to Joseph Smith’s own great-grandfather',
@@ -263,7 +263,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q5',
-      question: 'According to the book, who buried the plates about AD 421?',
+      question: 'According to the Book of Mormon, who buried the plates about AD 421?',
       options: [
         'Amulek',
         'Nephi',
@@ -299,7 +299,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q8',
-      question: 'According to the church’s essay, how did he dictate much of the book?',
+      question: 'According to the church’s essay, how did Joseph Smith dictate much of the Book of Mormon?',
       options: [
         'He turned the open plates over one at a time',
         'He read aloud from a page that he had written',
@@ -311,7 +311,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q9',
-      question: 'What had he used such a stone for as a young man?',
+      question: 'What had Joseph Smith used a seer stone for as a young man?',
       options: [
         '“To look for lost objects and buried treasure”',
         '“To teach his brothers how to read and write”',
@@ -323,7 +323,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q10',
-      question: 'Where were the plates while he dictated?',
+      question: 'Where were the gold plates while Joseph Smith dictated?',
       options: [
         'Locked up in a bank in the nearest town',
         'Always open on his knees, in plain view',
@@ -335,7 +335,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q11',
-      question: 'Where are the plates today, according to Latter-day Saints?',
+      question: 'Where are the gold plates today, according to Latter-day Saints?',
       options: [
         'The angel took them back',
         'Lost on the way to Missouri',
@@ -359,7 +359,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q13',
-      question: 'How many witnesses signed the two statements printed in the book?',
+      question: 'How many witnesses signed the two statements printed in the Book of Mormon?',
       options: [
         'Seven',
         'Eleven',
@@ -371,7 +371,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q14',
-      question: 'Did any of the witnesses take back his statement, as far as is known?',
+      question: 'Did any of the Book of Mormon witnesses take back his statement, as far as is known?',
       options: [
         'Yes, all of them did so within ten years',
         'No, not even those who left the church',
@@ -407,7 +407,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q17',
-      question: 'At the most, what can the witnesses show?',
+      question: 'At the most, what can the witnesses to the gold plates show?',
       options: [
         'That the English book is a correct translation of it',
         'That the plates had been written in the days of Moses',
@@ -419,7 +419,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q18',
-      question: 'What has been found outside the book to confirm the Nephites?',
+      question: 'What has been found outside the Book of Mormon to confirm the Nephites?',
       options: [
         'No site, inscription or people that has been confirmed',
         'A stone in Mexico that has the name of Nephi carved on it',
@@ -479,7 +479,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q23',
-      question: 'What changed in the book’s introduction in 2006?',
+      question: 'What changed in the introduction to the Book of Mormon in 2006?',
       options: [
         '“The principal ancestors” became “among the ancestors”',
         '“Gold plates” became “plates of brass and of silver”',
@@ -491,7 +491,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q24',
-      question: 'Which Bible do long parts of the book follow very closely?',
+      question: 'Which Bible do long parts of the Book of Mormon follow very closely?',
       options: [
         'The King James Bible',
         'The Revised Version',
@@ -599,7 +599,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q33',
-      question: 'What does the introduction say that the Book of Mormon contains?',
+      question: 'What does the Book of Mormon’s own introduction say that it contains?',
       options: [
         '“Every word that God has ever spoken”',
         '“A short history of the state of Utah”',
@@ -671,7 +671,7 @@ export const bookOfMormon: Topic = {
     },
     {
       id: 'ldb-q39',
-      question: 'What about the idea that Joseph Smith copied the book from a novel by Solomon Spalding?',
+      question: 'What about the idea that Joseph Smith copied the Book of Mormon from a novel by Solomon Spalding?',
       options: [
         'Don’t use it, because Spalding was a member of the church himself',
         'Don’t use it, because the novel has almost nothing in common with it',

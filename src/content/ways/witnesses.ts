@@ -93,7 +93,7 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'When the apostles died, whom did they tell people to listen to?',
   },
   'jwg-6': {
-    short: 'Please don’t take my word for it. It’s all in your own magazines, on your own website. Read the whole articles, and tell me if I’ve been unfair.',
+    short: 'Please don’t take my word for it. It’s in your own books and magazines, and most of it is on your own website. Read it all, and tell me if I’ve been unfair.',
     ask: 'Would you read the article of March 15, 1980, for yourself, and tell me what you think that it says?',
   },
   'jwg-6.0': {
@@ -103,7 +103,7 @@ export const witnesses: Record<string, OtherWays> = {
 
   // Their Bible: “The Word Was a God”
   'jwn-1': {
-    short: 'The word “the” is missing, you’re right. But Greek has no word for “a.” In John 1:6 “the” is missing too, and your Bible has “God” there, not “a god.”',
+    short: 'The word “the” is missing, you’re right. But Greek has no word for “a.” In John 1:6 “the” is missing too, and your Bible has “God” there. So a missing “the” doesn’t settle it.',
     ask: 'Could we look at John 1:6 and 1:12 in your Bible? “The” is missing there too. Why isn’t it “a god”?',
   },
   'jwn-1.0': {
@@ -307,7 +307,7 @@ export const witnesses: Record<string, OtherWays> = {
     ask: 'Do you serve God so that he’ll accept you, or because he already has?',
   },
   'jws-1.0': {
-    short: 'If I have to belong to the organization to be saved, that’s more than a proof of faith. It’s a condition, and I could never be sure that I had met it.',
+    short: 'If I have to belong to the organization to be saved, that’s more than a proof of faith. It’s a condition. And have I served well enough? How would I ever know?',
     ask: 'If you left the organization but still trusted Jesus with all your heart, would you be saved?',
   },
   'jws-2': {

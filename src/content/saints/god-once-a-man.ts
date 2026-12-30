@@ -21,9 +21,9 @@ export const godOnceAMan: Topic = {
       keyLine: 'Less than three months before he died, Joseph Smith preached that God was once a man and that people must learn to be gods.',
       body: [
         'On April 7, 1844, Joseph Smith spoke to a conference of the church in Nauvoo. A member named King Follett had died in an accident, and he preached about the dead. Several people took notes. It is known as the King Follett sermon.',
-        'He began with God. As a church magazine printed it in 1971, he said, “God himself was once as we are now, and is an exalted man, and sits enthroned in yonder heavens!” Then he said, “We have imagined and supposed that God was God from all eternity. I will refute that idea.” Notes taken that day by Willard Richards have the same words: “refute the Idea that God was God from all eternity.” Wilford Woodruff wrote down that the Father “was once on an earth like us.” The notes don’t agree word for word, but they say much the same.',
+        'He began with God. As a church magazine printed it in 1971, he said, “God himself was once as we are now, and is an exalted man, and sits enthroned in yonder heavens!” Then he said, “We have imagined and supposed that God was God from all eternity. I will refute that idea.” Notes taken that day by Willard Richards have the same words: “refute the Idea that God was God from all eternity.” Wilford Woodruff wrote down that the Father “was once on an earth like us.” The notes don’t agree word for word. The fourth man who took them, Thomas Bullock, has a line at this point that isn’t clear, and a Latter-day Saint scholar has leaned on it. But he too wrote that the Father once lived on an earth.',
         'He told his hearers that they must learn how to be gods themselves, going from one small step to the next, as all gods had done before them. Lorenzo Snow, who later became president of the church, had already put it in a line that many Latter-day Saints know by heart: “As man now is, God once was: As God now is, man may be.”',
-        'Many who heard it were overwhelmed with joy. Others were horrified. In June some who had broken with him printed a newspaper against this teaching, and also against plural marriage and his political power. It was their press that was destroyed, and the arrests that followed took him to Carthage.',
+        'We know little about how most people took it. But some, even in the church, thought that the teaching was blasphemy. In June some who had broken with him printed a newspaper against this teaching, and also against plural marriage and his political power. It was their press that was destroyed, and the arrests that followed took him to Carthage.',
       ],
     },
     {
@@ -41,8 +41,8 @@ export const godOnceAMan: Topic = {
       keyLine: 'In the Bible God never became God: he has always been God, and he alone made everything else.',
       body: [
         'This is the heart of it. God speaks through Isaiah to people who are tempted by other gods, and he says it again and again. “Before Me no god was formed, and after Me none will come” (Isaiah 43:10). “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). “Is there any God but Me? There is no other Rock; I know not one” (Isaiah 44:8).',
-        'Read those slowly with your friend. If God had once been a man on another world, with a God of his own, then a god was formed before him. If faithful people become gods, then others come after him. And if there were other gods, God would know about them.',
-        'Latter-day Saints believe that the one speaking here, Jehovah, is Jesus before he was born. They may say that he is only comparing himself with idols. You can ask, “If he says that no god was formed before him, where does that leave the Father?”',
+        'Read those slowly with your friend. Then set beside them what Joseph Smith said about the Father in June 1844: “you may suppose that he had a Father also.” If God had once been a man on another world, with a God of his own, then a god was formed before him. If faithful people become gods, then others come after him. And if there were other gods, God would know about them.',
+        'Latter-day Saints believe that the one speaking here, Jehovah, is Jesus before he was born. They may say that he is only comparing himself with idols. You can ask, “If he says that no god was formed before him, where does that leave the Father?” They may also show you that Babylon says, “I am, and there is none besides me” (Isaiah 47:8), when she only means that she has no rival. That’s a good point. But God says more than that. He says that no god was formed before him or after him, and that he knows of no other.',
         'Moses says it as a prayer: “Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God” (Psalm 90:2). There’s no point in the past at which he began. And everything else did begin. Paul says it even of the Son: “All things were created through Him and for Him. He is before all things” (Colossians 1:16-17).',
         'So he isn’t one of us who has gone further. He is the reason that there is anyone at all. “God is not a man, that He should lie, or a son of man, that He should change His mind” (Numbers 23:19). That is why you can trust him with everything.',
       ],
@@ -53,7 +53,7 @@ export const godOnceAMan: Topic = {
       keyLine: 'God is spirit and fills heaven and earth, and the Son took a body for our sake when he became a man.',
       body: [
         'Your friend will point out that the Bible speaks of God’s face, hands and arm. It does. It also speaks of his wings and feathers (Psalm 91:4). These are pictures that help us know him. When the Bible speaks plainly, it says that he can’t be contained: “Even heaven, the highest heaven, cannot contain You” (1 Kings 8:27). “Do I not fill the heavens and the earth?” (Jeremiah 23:24).',
-        'Jesus told a woman at a well, “God is Spirit, and His worshipers must worship Him in spirit and in truth” (John 4:24). She had asked which mountain was the right one. His answer is that the Father can be worshiped anywhere, because he isn’t in one place as a man is. After he rose, Jesus said, “a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
+        'Jesus told a woman at a well, “God is Spirit, and His worshipers must worship Him in spirit and in truth” (John 4:24). She had brought up the old quarrel over which mountain was the right one. His answer is that the Father can be worshiped anywhere, because he isn’t in one place as a man is. After he rose, Jesus said, “a spirit does not have flesh and bones, as you see I have” (Luke 24:39).',
         'What about being made in God’s image? Genesis says that both male and female were made in his image, and what it goes on to talk about is ruling the earth for him (Genesis 1:26-28). Your friend may say that both are in his image because we also have a Heavenly Mother. Genesis doesn’t speak of one. A statue has the shape of a man but isn’t like him in the ways that matter. We are like God because we can know him, love, choose and answer him.',
         'And here is the wonder. The one who has no body took one. “The Word became flesh and made His dwelling among us” (John 1:14). God didn’t climb up from being a man. He came down and became one, for us.',
       ],
@@ -67,7 +67,7 @@ export const godOnceAMan: Topic = {
         'In the revelation given when the church was organized, God is “infinite and eternal, from everlasting to everlasting the same unchangeable God,” and “the only living and true God” (Doctrine and Covenants 20:17-19). The lectures printed with the revelations in 1835 called the Father “a personage of spirit.”',
         'Then compare two accounts of creation. In the book of Moses, from 1830, one God speaks. He says, “I created the heaven, and the earth,” and he does it by his Only Begotten. In the book of Abraham, published in 1842, “the Gods” do it together: they “organized and formed the heavens and the earth.”',
         'A Latter-day Saint has an answer. The one God is the Godhead, perfectly united, and “from all eternity” may mean from before this world. One revelation even says of people who are exalted that they shall be “from everlasting to everlasting” (Doctrine and Covenants 132:20). God, they say, teaches us step by step. You can grant that people learn step by step. But these steps don’t go in one direction. The first says that he never changes, and the last says that he once wasn’t God.',
-        'Your friend may also say that the Father was once a man in the way that Jesus was, who was God before he was born. That’s a fair point to raise. But Joseph Smith said more than that. He said that he would tell “how God came to be God.”',
+        'Your friend may show you the next lines of the sermon. Joseph Smith said that the Father “dwelt on an earth, the same as Jesus Christ Himself did.” Jesus was God before he was born, they may say, so perhaps the Father was too. That’s a fair point, and those are his words. But in the same sermon he said that he would tell “how God came to be God.” Jesus never came to be God. He always was.',
       ],
       argument: [
         'The Bible says that God has been God from everlasting and that no god was formed before him.',
@@ -81,10 +81,10 @@ export const godOnceAMan: Topic = {
       heading: 'Can we become gods?',
       keyLine: 'God makes his people like his Son in holiness and glory, by adoption and grace, and we never become what he is.',
       body: [
-        'Your friend can quote real verses. “I have said, ‘You are gods’” (Psalm 82:6). We will “become partakers of the divine nature” (2 Peter 1:4). “We will be like Him” (1 John 3:2). And early Christians did say striking things. Athanasius wrote that the Son of God “was made man that we might be made God.” Don’t brush these aside. They’re part of our own faith.',
+        'Your friend can quote real verses. “I have said, ‘You are gods; you are all sons of the Most High’” (Psalm 82:6). We will “become partakers of the divine nature” (2 Peter 1:4). “We will be like Him” (1 John 3:2). And early Christians did say striking things. Athanasius wrote that the Son of God “was made man that we might be made God.” Don’t brush these aside. They’re part of our own faith.',
         'But look at what they meant. Athanasius spent his life defending the truth that the Son is the eternal God, while we are creatures. Irenaeus, who also spoke of people becoming gods, wrote that “in this respect God differs from man, that God indeed makes, but man is made.” For them, being made like God is a gift to creatures. God shares his life, holiness and immortality with us. It never means that God was once a creature, or that we will be what he is.',
         'As for Psalm 82, read the next verse. “But like mortals you will die” (Psalm 82:7). God is judging rulers or powers that had failed, and he isn’t promising anyone a throne. Some early Christians, Irenaeus among them, did use this psalm of believers. But he said that it comes to them by adoption, as a gift. Jesus quotes it to people who wanted to stone him (John 10:34-36). His point is that if Scripture could use the word of them, they had no right to call it blasphemy when the one whom the Father had sent said that he was God’s Son.',
-        'Paul’s word for what we become is children, by adoption (Galatians 4:4-7). That’s far better than it sounds. We don’t have to become gods in order to come home. And the first time that someone in the Bible said, “you will be like God,” it was the serpent (Genesis 3:5).',
+        'Paul’s word for what we become is children, by adoption (Galatians 4:4-7). That’s far better than it sounds. We don’t have to become gods in order to come home.',
       ],
       references: ['Psalm 82:6-7', 'John 10:34-36', '2 Peter 1:4', 'Galatians 4:4-7'],
     },
@@ -93,7 +93,7 @@ export const godOnceAMan: Topic = {
       keyLine: 'If God became God, someone or something stands behind him, but if he always was, you can rest your whole weight on him.',
       body: [
         'This isn’t a puzzle for scholars. If God was once a man who had to learn and obey, then there is a law or another God above him that he had to obey. Then he isn’t the last word on good, or on you. But if he is from everlasting to everlasting, then nothing came before him, nothing can surprise him and nothing can take you out of his hand.',
-        'It also changes who Jesus is. In the Bible the one who washed his friends’ feet and died for them is God the Son, who was always with the Father. “Without Him nothing was made that has been made” (John 1:3). That’s how much God loves us. He didn’t send the best of his children. He came himself.',
+        'If God was once a man, that also changes who Jesus is. In the Bible the one who washed his friends’ feet and died for them is God the Son, who was always with the Father. “Without Him nothing was made that has been made” (John 1:3). That’s how much God loves us. The Father didn’t send the best of his creatures. He sent his own Son, who has always been God with him.',
         'So say it warmly. Don’t start with “Your God is just a man.” Start with a question: “Have you ever wondered whether there was a time before Heavenly Father was God?” Then read Isaiah 43 to 46 together, and let God speak for himself.',
       ],
       references: ['John 1:3', 'Isaiah 46:9'],
@@ -110,7 +110,7 @@ export const godOnceAMan: Topic = {
       followUps: [
         {
           reply: '“God is spirit” doesn’t mean that he has no body. We are spirits too, and we have bodies. Joseph Smith corrected that verse.',
-          answer: 'He did change it, but no Greek copy has what he put there. And look at why Jesus said it. The woman asked whether to worship on her mountain or in Jerusalem. He told her that the place no longer mattered, because of what God is. If the Father were in one place, with a body as solid as ours, the question of where would still make sense. Solomon knew this when he built the temple: “Even heaven, the highest heaven, cannot contain You” (1 Kings 8:27). Isn’t that a bigger God, and a nearer one?',
+          answer: 'He did change it, but no Greek copy has what he put there. And look at why Jesus said it. The woman had brought up an old quarrel, whether to worship on her mountain or in Jerusalem. He told her that the place no longer mattered, because of what God is. If the Father were in one place, with a body as solid as ours, the question of where would still make sense. Solomon knew this when he built the temple: “Even heaven, the highest heaven, cannot contain You” (1 Kings 8:27). Isn’t that a bigger God, and a nearer one?',
           followUps: [
             {
               reply: 'A God without a body or feelings seems so cold and distant. How can you love something like that?',
@@ -296,7 +296,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q7',
-      question: 'How long before his death did Joseph Smith preach that sermon?',
+      question: 'How long before his death did Joseph Smith preach that God was once a man?',
       options: [
         'More than ten years',
         'Less than three months',
@@ -308,7 +308,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q8',
-      question: 'What did he say that sermon would refute?',
+      question: 'What did Joseph Smith say that his sermon of April 1844 would refute?',
       options: [
         'The idea “that God was God from all eternity”',
         'The idea “that Jesus was born of a virgin”',
@@ -320,7 +320,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q9',
-      question: 'In that sermon, how did he describe God?',
+      question: 'How did Joseph Smith describe God in his sermon of April 1844?',
       options: [
         'As “an exalted man”',
         'As “a spirit without form”',
@@ -344,7 +344,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q11',
-      question: 'What happened after some who had broken with him published their objections to teachings like these?',
+      question: 'What happened after some who had broken with Joseph Smith published their objections to his teaching on God?',
       options: [
         'The press that had printed them was destroyed',
         'The church voted to withdraw the sermon at once',
@@ -404,15 +404,15 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q16',
-      question: 'What does the church’s essay say about people getting their own planets?',
+      question: 'Your friend shows you that Babylon also says, “there is none besides me.” What does God say in Isaiah that goes further?',
       options: [
-        'It is a promise in the Bible',
-        'It is taught only to missionaries',
-        'It is a caricature',
-        'It is the heart of the temple',
+        'That Babylon had been a goddess before he was',
+        'That he would one day have many sons like him',
+        'That no god was formed before him or after him',
+        'That he had learned to be God from his Father',
       ],
       answer: 2,
-      explanation: 'So don’t use it. Ask what your friend believes about becoming like God.',
+      explanation: 'Babylon only means that she has no rival (Isaiah 47:8). God says that there never was another (Isaiah 43:10).',
     },
     {
       id: 'ldg-q17',
@@ -500,7 +500,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q24',
-      question: 'What had the woman at the well asked Jesus about?',
+      question: 'What old quarrel had the woman at the well brought up with Jesus?',
       options: [
         'How many wives a prophet is allowed to have',
         'Which place was the right one for worship',
@@ -632,7 +632,7 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q35',
-      question: 'What comes right after “You are gods” in Psalm 82?',
+      question: 'Psalm 82:6 says, “You are gods; you are all sons of the Most High.” What does the next verse say?',
       options: [
         '“So worship one another in the temple”',
         '“But like mortals you will die”',
@@ -668,15 +668,15 @@ export const godOnceAMan: Topic = {
     },
     {
       id: 'ldg-q38',
-      question: 'Who in the Bible first said, “You will be like God”?',
+      question: 'Joseph Smith said that the Father “dwelt on an earth, the same as Jesus Christ Himself did.” What is still different?',
       options: [
-        'Isaiah',
-        'The angel Gabriel',
-        'Abraham',
-        'The serpent',
+        'Jesus lived in a town, but the Father lived in the hills',
+        'Jesus was seen by many people, but the Father by only one',
+        'Jesus was a carpenter, but the Father was a great king',
+        'Jesus was always God, but the sermon says God “came to be God”',
       ],
       answer: 3,
-      explanation: 'This is Genesis 3:5.',
+      explanation: 'He said in the same sermon that he would tell “how God came to be God.”',
     },
     {
       id: 'ldg-q39',

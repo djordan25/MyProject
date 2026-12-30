@@ -1,4 +1,5 @@
 import type { Topic } from '../content';
+import { KEY_PASSAGES } from '../content/keyPassages';
 import { questionDue, type Progress } from './progress';
 import { dueIn } from './quizDraw';
 import { shuffle } from './shuffle';
@@ -15,7 +16,7 @@ export type RecallItem =
   | { kind: 'verse'; id: string; heading: string; keyLine: string; options: string[]; answer: number };
 
 const STOP = new Set(
-  'about above after again against because before being below between could does doing during every first from have having into itself just more most never only other ought over same should since some still such than that their them then there these they this those through under until very were what when where which while whom whose will with without would your yours'.split(' '),
+  'about above after again against already always another anybody anyone anything because before behind being below between cannot could does doing during every everybody everyone everything first from have having into itself just more most never nobody nothing only other ought over people same should since some somebody someone something still such than that their them then there these they thing things this those through under until very were what when where whether which while whom whose will with without would your yours'.split(' '),
 );
 
 /** Words worth blanking: five letters or more, not common words. Each is [start, end] in the line. */
@@ -65,9 +66,11 @@ export function recallItems(topic: Topic): RecallItem[] {
     if (s.argument && s.argument.length >= 3 && new Set(s.argument).size === s.argument.length) {
       items.push({ kind: 'order', id: `recall:${topic.id}:${i}:order`, heading: s.heading, steps: s.argument });
     }
-    const own = s.references ?? [];
+    const cited = s.references ?? [];
+    const known = KEY_PASSAGES[topic.id];
+    const own = known ? known[i]?.fits ?? [] : cited;
     if (s.keyLine && own.length) {
-      const chapters = new Set(own.map(chapterOf));
+      const chapters = new Set([...cited.map(chapterOf), ...(known?.[i].also ?? [])]);
       const others = [...new Set(topic.lesson.flatMap((o, j) => (j === i ? [] : o.references ?? [])))].filter(
         (r) => !chapters.has(chapterOf(r)),
       );

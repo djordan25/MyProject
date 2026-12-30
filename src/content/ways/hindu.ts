@@ -167,7 +167,7 @@ export const hindu: Record<string, OtherWays> = {
   },
   'hnk-3': {
     short: 'He did say that John was the Elijah to come. But John himself said, “I am not.” The angel had said that he’d come in the spirit and power of Elijah.',
-    ask: 'Did you hear of any other verse where Jesus is said to teach it?',
+    ask: 'Is there another verse that made you think that Jesus taught it?',
   },
   'hnk-3.0': {
     short: 'Origen wrote about this very question. He said that the idea is foreign to the church of God. And we have Gospels older than that council, with nothing about rebirth missing.',
@@ -260,7 +260,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'If he only meant that everyone is God, why were they so angry?',
   },
   'hna-2.0': {
-    short: 'He was quoting a psalm. In it God says “You are gods” to unjust rulers, and tells them that they’ll die like anyone else. It’s a warning to them, and not a secret about us.',
+    short: 'He was quoting a psalm. In it God says “You are gods” to some who judged unfairly, and tells them that they’ll die like anyone else. It’s a warning to them, and not a secret about us.',
     ask: 'When Thomas called him “My Lord and my God,” why didn’t he say, “So are you”?',
   },
   'hna-3': {
@@ -309,7 +309,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Couldn’t that be real faith?',
   },
   'hnw-2.0': {
-    short: 'People have always said that about the poor, and it’s a way of not listening to them. Dalits who become Christians lose jobs that are kept for them. They know what they’re choosing.',
+    short: 'People have always said that about the poor, and it’s a way of not listening. Dalits who become Christians lose their right to the jobs kept for them. They know what they’re choosing.',
     ask: 'Could they have seen something that the rest of us have missed?',
   },
   'hnw-3': {
@@ -337,7 +337,7 @@ export const hindu: Record<string, OtherWays> = {
     ask: 'Would you like to know more about them?',
   },
   'hnw-6': {
-    short: 'You’re right, and I could pray Tukaram’s songs. What’s new isn’t the longing. It’s that something happened: God bore the load, on a hill outside Jerusalem.',
+    short: 'You’re right, and I could pray Tukaram’s songs. What’s new isn’t the longing. It’s that something happened: God bore the load, on a cross outside Jerusalem.',
     ask: 'Would Tukaram have been glad to hear that, do you think?',
   },
   'hnw-6.0': {

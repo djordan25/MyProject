@@ -501,7 +501,7 @@ function GapCard(props: CardProps<CardOf<'gap'>>) {
   );
 }
 
-/** What they say, and which of several openings leads to the best answer. Answered, the reply itself takes the place of the choices. */
+/** What they say, and which of several replies answers it. Answered, the reply itself takes the place of the choices. */
 function ReplyCard(props: CardProps<CardOf<'reply'>>) {
   const asked = useId();
   const { card, answer, onAnswer } = props;
@@ -511,7 +511,7 @@ function ReplyCard(props: CardProps<CardOf<'reply'>>) {
     <Shell {...props} actions={<Foot {...props} />}>
       {card.earlier && !done && <p className="fearlier">Earlier they said: “{card.earlier}”</p>}
       <p data-ed-glide="resize" className={`fbubble${done || card.says.length > 70 ? ' small' : ' long'}`}><span>{card.says}</span></p>
-      {!done && <p id={asked} className="fask">Which reply opens the best answer?</p>}
+      {!done && <p id={asked} className="fask">Which is the best reply?</p>}
       {!(done && (right || answer === -1)) && (
         <EdAnswerGroup aria-labelledby={asked} aria-label="Replies">
           {card.options.map((o, n) => (!done || n === answer) && <EdAnswerOption key={o} label={o} state={done ? 'wrong' : 'open'} onClick={() => onAnswer(n)} />)}

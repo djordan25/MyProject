@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { topics } from '../content';
+import { getTopic, topics } from '../content';
+import { KEY_PASSAGES } from '../content/keyPassages';
 import { recallItems, recallRound, sectionOf, wordMatches } from './recall';
 
 describe('recall practice', () => {
@@ -21,6 +22,28 @@ describe('recall practice', () => {
         }
       }
     }
+  });
+
+  it('asks for a passage only where one fits the key line, and offers no other that does', () => {
+    const chapter = (ref: string) => ref.replace(/:.*$/, '');
+    for (const [id, parts] of Object.entries(KEY_PASSAGES)) {
+      const topic = getTopic(id)!;
+      for (const [i, { fits, also = [] }] of Object.entries(parts)) {
+        const part = topic.lesson[Number(i)];
+        for (const ref of fits) expect(part.references, `${id} ${i}`).toContain(ref);
+        const elsewhere = topic.lesson.filter((s) => s !== part).flatMap((s) => s.references ?? []).map(chapter);
+        for (const c of also) expect(elsewhere, `${id} ${i}`).toContain(c);
+      }
+      const verses = recallItems(topic).filter((r) => r.kind === 'verse');
+      expect(verses.map((r) => r.id), id).toEqual(Object.keys(parts).map((i) => `recall:${id}:${i}:verse`));
+      for (const r of verses) {
+        const { fits, also = [] } = parts[Number(r.id.split(':')[2])];
+        expect(fits).toContain(r.options[r.answer]);
+        for (const [k, o] of r.options.entries()) if (k !== r.answer) expect(also, `${r.id} ${o}`).not.toContain(chapter(o));
+      }
+    }
+    // Every lesson about another faith but Islam has been gone through.
+    expect(topics.filter((t) => /^(jw|lds|hin)-/.test(t.id) && !KEY_PASSAGES[t.id])).toEqual([]);
   });
 
   it('never tells the missing word in the heading, the lesson’s title or the rest of the line', () => {

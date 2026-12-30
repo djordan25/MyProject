@@ -11,7 +11,7 @@ export const firstVision: Topic = {
       keyLine: 'Latter-day Saints believe the Father and the Son appeared to Joseph Smith in 1820 and told him to join no church.',
       body: [
         'Every Latter-day Saint child learns this story. In early spring of 1820 Joseph Smith was fourteen. Preachers of several churches were competing for his family and neighbors, and he didn’t know whom to believe. He read James 1:5, that anyone who lacks wisdom should ask God, and he went into the woods to pray.',
-        'In the account that is now scripture for his church, he tells what happened. A dark power seized him and he cried out to God. A pillar of light came down, and he saw “two Personages” standing above him in the air. One of them called him by name, pointed to the other and said, “This is My Beloved Son. Hear Him!”',
+        'In the account that is now scripture for his church, he tells what happened. As he prayed, a dark power seized him and he cried out to God. A pillar of light came down, and he saw “two Personages” standing above him in the air. One of them called him by name, pointed to the other and said, “This is My Beloved Son. Hear Him!”',
         'He asked which church he should join. He was told to join none of them, “for they were all wrong.” The one who spoke said that “all their creeds were an abomination in his sight” and that those who professed them “were all corrupt.”',
         'It is hard to say too much about what this means to your friend. If it happened, God has a body, the churches had gone wrong and Joseph Smith was called to be a prophet. In 2002 their president, Gordon B. Hinckley, said, “Our whole strength rests on the validity of that vision,” and that if it did not happen, “then this work is a fraud.” So it is fair to look at it closely, and right to do it gently.',
       ],
@@ -24,7 +24,7 @@ export const firstVision: Topic = {
         'Joseph Smith wrote or dictated four accounts that we still have. The church now prints them all on its website, with an essay that explains them. It says that the first two were “generally forgotten” until historians found and published them in the 1960s.',
         'The first dates from 1832, twelve years after the event. It is the only one partly in his own handwriting. He says that he grieved over his sins and that by reading the Bible he had found that no church was true to the New Testament. In what the text calls the sixteenth year of his age, he prayed. “The Lord opened the heavens upon me and I saw the Lord,” he wrote. The Lord told him that his sins were forgiven and said, “I was crucified for the world.” (His spelling is corrected here.) The Lord also said that people had “turned aside from the gospel.” But he mentions no second person, and he doesn’t ask which church to join.',
         'The second dates from 1835. A figure appears in a pillar of flame, then another like the first. One tells him that his sins are forgiven and that Jesus Christ is the Son of God. He adds that he saw many angels. He does not say who the two figures were.',
-        'The third was begun in 1838 and is the one that Latter-day Saints know. Here the Father and the Son both appear, and the question is which church is right. The fourth is short, was written for a newspaper editor and was printed in 1842. It also has two personages.',
+        'The third account was begun in 1838 and is the one that Latter-day Saints know. Here the Father and the Son both appear, and the question is which church is right. The fourth account is short, was written for a newspaper editor and was printed in 1842. It also has two personages.',
       ],
     },
     {
@@ -33,7 +33,7 @@ export const firstVision: Topic = {
       body: [
         'Be fair here. Honest people tell the same event in different ways. Their church’s essay compares the three accounts in Acts of how Paul met Christ, which also differ in detail. It points out that three of the four accounts have two personages. And it says that the 1832 account doesn’t say that only one appeared.',
         'It is still a fair question to ask. If God the Father stood before you in a body, would you leave him out the first time you wrote it down? The historians who edit Joseph Smith’s papers, and who work for his church, say in a note that in the 1832 history he “recorded seeing only Jesus Christ.”',
-        'The setting matters too. In 1835 his church printed a set of lectures at the front of its book of doctrine. They called the Father “a personage of spirit” and the Son “a personage of tabernacle,” that is, one with a body. It was later that Joseph Smith taught that the Father too has a body of flesh and bones. James B. Allen, a Latter-day Saint historian, has shown that in the 1830s few members seem to have used the vision to teach what God is like.',
+        'The setting matters too. In 1835 his church printed a set of lectures at the front of its book of doctrine. They called the Father “a personage of spirit, glory and power” and the Son “a personage of tabernacle,” that is, one with a body. The words “flesh and bones” come from 1843. Your friend may answer that the idea is older, because in the book of Moses, from 1830, God makes man “in the image of his own body” (Moses 6:9). So don’t say that he had never thought of it. James B. Allen, a Latter-day Saint historian, has shown that in the 1830s few members seem to have used the vision to teach what God is like.',
         'So don’t say, “He changed his story, so he lied.” You can’t prove that. Say what you can show: the earliest account doesn’t teach what the later one is used to prove. Leave aside the old argument that there was no revival in 1820. There is evidence of Methodist meetings in the area between 1818 and 1820.',
       ],
     },
@@ -42,7 +42,7 @@ export const firstVision: Topic = {
       keyLine: 'Jesus promised that the gates of Hades would not prevail against his church, and that he would be with it always.',
       body: [
         'The whole message rests on this. If Christ’s church was never lost, it never had to be restored. Latter-day Saints teach that after the apostles were killed, “the Lord withdrew the authority of the priesthood from the earth.” They point to verses that foretell a falling away.',
-        'Those verses are real. Paul warned the elders of Ephesus that wolves would come in among the flock (Acts 20:29-30). He wrote that “some will abandon the faith” (1 Timothy 4:1). There have been dark times in the church’s history, and Christians should admit it.',
+        'The verses about a falling away are real. Paul warned the elders of Ephesus that wolves would come in among the flock (Acts 20:29-30). He wrote that “some will abandon the faith” (1 Timothy 4:1). There have been dark times in the church’s history, and Christians should admit it.',
         'But some is not all. Jesus said, “on this rock I will build My church, and the gates of Hades will not prevail against it” (Matthew 16:18). He said, “surely I am with you always, even to the end of the age” (Matthew 28:20). Paul prayed that God would have glory in the church “throughout all generations, forever and ever” (Ephesians 3:21). There is no room in those words for a gap of seventeen hundred years.',
         'And the apostles did make plans for what came after them. They chose elders and laid hands on them, and some churches trace a line of bishops back to them. But look at where their letters put the weight. It is on a message. Paul told Timothy to entrust what he had heard to “faithful men who will be qualified to teach others as well” (2 Timothy 2:2). Jude calls it “the faith entrusted once for all to the saints” (Jude 1:3). We still have that message, in the very letters the apostles wrote.',
       ],
@@ -80,10 +80,10 @@ export const firstVision: Topic = {
       heading: 'The painful parts',
       keyLine: 'Plural marriage and the old limits on Black members are real wounds, so speak of them rarely and never to score a point.',
       body: [
-        'The church’s own essays now tell these stories, and they are worth reading before you say anything. In secret Joseph Smith was married, or “sealed,” to many women. The essay says that the exact number is unknown. Most were between twenty and forty. The youngest was a girl a few months short of fifteen. Some already had husbands. The essay says that some of these sealings, the youngest girl’s among them, were said to be “for eternity alone,” that is, for the next life only. For others we can’t know. It says that this was an “excruciating ordeal” for his wife Emma. The church ended new plural marriages after 1890, though not all at once.',
+        'The church’s own essays now tell these stories, and they are worth reading before you say anything. In secret Joseph Smith was married, or “sealed,” to many women. The essay says that the exact number is unknown. Most were between twenty and forty. The youngest was a girl a few months short of fifteen. Some already had husbands. The essay says that he took part in two kinds of sealing. Some of the women later said that theirs were for this life and the next. Others, the youngest girl among them, said that theirs were “for eternity alone,” that is, for the next life only. About some we can’t know. The essay says that plural marriage was an “excruciating ordeal” for his wife Emma. The church ended new plural marriages after 1890, though not all at once.',
         'His own scripture points two ways. In the Book of Mormon the Lord calls David’s and Solomon’s many wives “abominable,” though it leaves room for God to command otherwise. In the revelation on plural marriage, David’s wives “were given unto him” by God. But don’t lean on this. Your friend may point out that in the Bible God tells David that he gave him Saul’s wives (2 Samuel 12:8).',
         'From 1852 until 1978 the church did not ordain men of Black African descent, and it did not let Black men or women receive the endowment or be sealed in its temples. Leaders gave many reasons for this. The church now says that it “disavows” those theories, and it condemns all racism.',
-        'Many Latter-day Saints have wept over these things. Christians have no room to boast, because churches of every kind defended slavery and segregation from the Bible. So don’t bring this up to win. If your friend raises it, listen. If it leads anywhere, it should lead to this question: how can we know when a prophet is speaking for God and when he isn’t?',
+        'Many Latter-day Saints have wept over plural marriage and over those limits. Christians have no room to boast, because churches of every kind defended slavery and segregation from the Bible. So don’t bring this up to win. If your friend raises it, listen. If it leads anywhere, it should lead to this question: how can we know when a prophet is speaking for God and when he isn’t?',
       ],
     },
     {
@@ -92,9 +92,9 @@ export const firstVision: Topic = {
       body: [
         'Your friend may love Joseph Smith the way you love Paul. If you call him a con man, the conversation is over. You also can’t see into his heart, and you don’t need to. A sincere man can be wrong.',
         'Good questions help. “What does the First Vision mean to you?” “Have you read the 1832 account? What did you think?” “How would you test someone who said today that God had appeared to him and that all the churches were wrong?” That last question lets your friend see why you can’t simply take his word for it.',
-        'Then turn to Jesus. Many people saw him after he rose. They were together, they ate with him, and they agreed on what they had seen (1 Corinthians 15:3-8). When people asked how they knew, they pointed to what they had seen together and to what the Scriptures had said.',
+        'Then turn to Jesus. Many people saw him after he rose. More than five hundred saw him at one time (1 Corinthians 15:6), and some ate with him (Acts 10:41). They told it in different ways, but they all preached the same thing: that he died for our sins and was raised (1 Corinthians 15:11). When people asked how they knew, they pointed to what they had seen and to what the Scriptures had said.',
       ],
-      references: ['1 Corinthians 15:3-8'],
+      references: ['1 Corinthians 15:3-8', 'Acts 10:41'],
     },
   ],
   objections: [
@@ -234,7 +234,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q2',
-      question: 'Which verse did he say had sent him to pray?',
+      question: 'Which verse did Joseph Smith say had sent him to pray?',
       options: [
         'Revelation 22:18, about adding to the book',
         'James 1:5, about asking God for wisdom',
@@ -246,7 +246,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q3',
-      question: 'In the account that is now scripture, whom did he see?',
+      question: 'In the account of the First Vision that is now scripture, whom did Joseph Smith see?',
       options: [
         'Two personages, the Father and the Son',
         'Peter, James and John, dressed in white',
@@ -258,7 +258,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q4',
-      question: 'What was he told when he asked which church to join?',
+      question: 'What was Joseph Smith told when he asked which church to join?',
       options: [
         'To wait until his brothers had also seen a vision',
         'To join the Methodists until a better one was begun',
@@ -270,7 +270,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q5',
-      question: 'What did Gordon B. Hinckley say about the vision in 2002?',
+      question: 'What did Gordon B. Hinckley say about the First Vision in 2002?',
       options: [
         'Members are free to think of it as only a dream',
         'It matters less than the building of new temples',
@@ -294,7 +294,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q7',
-      question: 'What does the 1832 account say that he saw?',
+      question: 'What does Joseph Smith’s account of 1832 say that he saw?',
       options: [
         '“The Lord”',
         '“An angel named Moroni”',
@@ -318,7 +318,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q9',
-      question: 'In 1832, what did he say that the Lord told him?',
+      question: 'In 1832, what did Joseph Smith say that the Lord told him?',
       options: [
         'That the Father has a body',
         'That his sins were forgiven',
@@ -390,7 +390,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q15',
-      question: 'How does the essay explain that the accounts differ?',
+      question: 'How does the church’s essay explain that the First Vision accounts differ?',
       options: [
         'It asks members not to read any of them except for the last one',
         'It says that he had four different visions in four different years',
@@ -402,12 +402,12 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q16',
-      question: 'What do the editors of the Joseph Smith Papers note about the 1832 history?',
+      question: 'What do the editors of the Joseph Smith Papers say that Joseph Smith did in his 1832 history?',
       options: [
-        'It “recorded seeing only Jesus Christ”',
-        'It was “never meant to be read by anyone”',
-        'It “clearly names the Father and the Son”',
-        'It was “copied from another man’s diary”',
+        'He “recorded seeing only Jesus Christ”',
+        'He told people “never to read it aloud”',
+        'He “clearly named the Father and the Son”',
+        'He “copied it from another man’s diary”',
       ],
       answer: 0,
       explanation: 'They work for his church, so this isn’t the word of a critic.',
@@ -422,7 +422,7 @@ export const firstVision: Topic = {
         '“A personage of spirit”',
       ],
       answer: 3,
-      explanation: 'It was later that he taught that the Father has a body of flesh and bones.',
+      explanation: 'The same lecture called the Son “a personage of tabernacle,” that is, one with a body.',
     },
     {
       id: 'ldf-q18',
@@ -450,7 +450,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q20',
-      question: 'What about the old argument that there was no revival near his home in 1820?',
+      question: 'What about the old argument that there was no revival near Joseph Smith’s home in 1820?',
       options: [
         'Use it first, because even the church now says that it is correct',
         'Leave it aside, because there is evidence of Methodist meetings then',
@@ -630,7 +630,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q35',
-      question: 'What does the church’s own essay say about when the public learned of Joseph Smith’s plural marriages?',
+      question: 'What does the church’s own essay say about how open Joseph Smith was about his plural marriages?',
       options: [
         'He asked every member to vote on them in 1835',
         'He printed a list of his wives in the newspaper',
@@ -642,7 +642,7 @@ export const firstVision: Topic = {
     },
     {
       id: 'ldf-q36',
-      question: 'What do the church’s essays say about his wife Emma and plural marriage?',
+      question: 'What do the church’s essays say about Emma Smith and her husband’s plural marriages?',
       options: [
         'She never heard anything about it at all',
         'She was the first person to suggest it',

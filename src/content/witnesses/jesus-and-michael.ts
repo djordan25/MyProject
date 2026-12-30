@@ -11,7 +11,7 @@ export const jesusAndMichael: Topic = {
       keyLine: 'To a Witness, Jesus is Michael: the first being God made, who became a man, died, and was raised as a mighty spirit.',
       body: [
         'Listen first to how high they place him. They say that Jesus was with God before the world began. He is the only one whom God created directly, and that is what they understand by “only-begotten Son.” God then made everything else through him. He gave up his place in heaven to be born of Mary, and he died in our place. He is the King of God’s kingdom and the head of the congregation. A Witness loves him, and thanks Jehovah for him.',
-        'But he is not God. Their website says that Michael “is evidently a name given to Jesus before and after his life on earth.” In this view the archangel’s life was moved to the womb of Mary. For some thirty-three years he was a perfect man and no more. When he died, he ceased to exist. On the third day God raised him as a spirit, and he took up his place in heaven and his name again.',
+        'But to a Witness he is not God. Their website says that Michael “is evidently a name given to Jesus before and after his life on earth.” In this view the archangel’s life was moved to the womb of Mary. For some thirty-three years he was a perfect man and no more. When he died, he ceased to exist. On the third day God raised him as a spirit, and he took up his place in heaven and his name again.',
         'So this is not a side question. If Jesus is Michael, then a creature died for us, and we would have to thank God for sending someone else. If Jesus is God the Son, then God himself came. “For God so loved the world that He gave His one and only Son” (John 3:16).',
       ],
       references: ['John 3:16'],
@@ -20,7 +20,7 @@ export const jesusAndMichael: Topic = {
       heading: 'Why they say so',
       keyLine: 'No verse says that Jesus is Michael. The teaching is put together from what a few verses have in common.',
       body: [
-        'Here are the reasons, as they give them on jw.org. Jude calls Michael “the archangel,” and the Bible never speaks of archangels in the plural. When the Lord comes down from heaven, it is with “the voice of an archangel” (1 Thessalonians 4:16). Michael has angels under him (Revelation 12:7), and so does Jesus (2 Thessalonians 1:7). God would not set two commanders over one army. And Daniel says that Michael will “rise up” in the time of distress (Daniel 12:1), when Christ too will act.',
+        'Here are the reasons, as they give them on jw.org. Jude calls Michael “the archangel,” and the Bible never speaks of archangels in the plural. When the Lord comes down from heaven, it is with “the voice of an archangel” (1 Thessalonians 4:16). Michael has angels under him (Revelation 12:7), and so does Jesus (2 Thessalonians 1:7). God, they say, would not set two commanders over one army. And they point out that Daniel says that Michael will “rise up” in the time of distress (Daniel 12:1), when Christ too will act.',
         'They are not the first to have such a thought. Some Christians have also taken Michael in Daniel to stand for Christ, and John Calvin was one who favored it. But they meant that Christ is the Lord and head of the angels, and they worshiped him as God. The Witnesses’ teaching is a different thing.',
         'Look at each reason. The Lord comes with the voice of an archangel, and also “with the trumpet of God.” The trumpet does not make him a trumpet player. A king may come with the shout of his herald. As for the angels, an officer has soldiers under him, and so does the king whom the officer serves. Nobody thinks that they are the same man, or that they are rivals.',
         'And Daniel, who tells us most about Michael, does not say that he stands alone. He calls him “one of the chief princes” (Daniel 10:13). The New World Translation has “one of the foremost princes.” One of them! No one in the Bible ever says that Jesus is one of a number of chief princes. He is “King of kings and Lord of lords.”',
@@ -48,8 +48,8 @@ export const jesusAndMichael: Topic = {
       heading: 'Side by side',
       keyLine: 'Michael did not dare to rebuke the devil on his own authority. Jesus rebuked demons in his own name, and they obeyed.',
       body: [
-        'Jude tells of Michael disputing with the devil. He “did not presume to bring a slanderous charge against him, but said, ‘The Lord rebuke you!’” (Jude 1:9). The New World Translation says that he “did not dare.” Michael knew that this judgment was not his to give. He left it to the Lord.',
-        'Now watch Jesus. “But Jesus rebuked the demon. ‘Be silent!’ He said. ‘Come out of him!’” (Luke 4:35). The people were amazed: “With authority and power He commands the unclean spirits, and they come out!” (Luke 4:36). He does not say, “The Lord rebuke you.” He is the Lord. And this was while he was a man on earth, lower for a time than the angels. Was he bolder as a man than he had been as the archangel? A Witness may answer that the Father had not yet given him all judgment, or that in Zechariah the LORD himself says, “The LORD rebukes you, Satan!” (Zechariah 3:2). So do not rest everything on this one verse.',
+        'Jude tells of Michael disputing with the devil. He “did not presume to bring a slanderous charge against him, but said, ‘The Lord rebuke you!’” (Jude 1:9). The New World Translation says that he “did not dare,” and it ends, “May Jehovah rebuke you.” Michael knew that this judgment was not his to give. He left it to the Lord.',
+        'Now watch Jesus. “But Jesus rebuked the demon. ‘Be silent!’ He said. ‘Come out of him!’” (Luke 4:35). The people were amazed: “With authority and power He commands the unclean spirits, and they come out!” (Luke 4:36). Jesus does not say, “The Lord rebuke you,” or, “May Jehovah rebuke you.” He gives the order himself. And this was while he was a man on earth, lower for a time than the angels. Was Jesus bolder as a man than he had been as the archangel? A Witness may answer that the Father had not yet given him all judgment, or that in Zechariah the LORD himself says, “The LORD rebukes you, Satan!” (Zechariah 3:2). So do not rest everything on this one verse.',
         'There is more. The Father “has assigned all judgment to the Son” (John 5:22). Every one of us will stand before him. The Bible speaks of Michael five times by name, always with respect, and never once says that he will judge the world, forgive sins, hear prayers or save anyone.',
       ],
       references: ['Jude 1:9', 'Luke 4:35-36', 'Zechariah 3:2', 'John 5:22'],
@@ -70,7 +70,7 @@ export const jesusAndMichael: Topic = {
       body: [
         'In Isaiah, God says, “I am the first and I am the last, and there is no God but Me” (Isaiah 44:6). In Revelation John falls down before someone who says, “Do not be afraid. I am the First and the Last, the Living One. I was dead, and behold, now I am alive forever and ever!” (Revelation 1:17-18). There can be no doubt who this is. Only one has been dead and now lives forever. It is in their Bible too. Ask your friend, “How many Firsts and Lasts can there be?”',
         'Then turn to Revelation 5. John hears every creature in heaven and on earth and under the earth, “and all that is in them,” giving one song of praise to two: “To Him who sits on the throne and to the Lamb be praise and honor and glory and power forever and ever!” (Revelation 5:13). Look where the Lamb is. Every creature is singing, and he is not among the singers. He is the one they are singing to.',
-        'Jesus said that this is what the Father wants: “that all may honor the Son just as they honor the Father” (John 5:23). Twice in Revelation John falls before an angel, and both times the angel stops him: “Worship God!” Jesus is worshiped by the women at the tomb, by the eleven, and by a man born blind, and he never stops anyone. In those places the New World Translation says that they “did obeisance,” but the Greek word is the same one.',
+        'Jesus said that this is what the Father wants: “that all may honor the Son just as they honor the Father” (John 5:23). Twice in Revelation John falls before an angel, and both times the angel stops him: “Worship God!” Jesus is worshiped by the women at the tomb, by the eleven, and by a man born blind, and he never stops anyone. In those places the New World Translation says that they “did obeisance.” The Greek word is the same one, though it can also be used of bowing to a king or a master (Matthew 18:26), so do not rest everything on the word. Look at who is honored, and how. In Revelation 5 every creature gives the Lamb the same praise, forever, that it gives to God. No king in the Bible is given that.',
       ],
       references: ['Isaiah 44:6', 'Revelation 1:17-18', 'Revelation 5:13', 'John 5:23', 'Revelation 22:8-9', 'Matthew 28:9'],
     },
@@ -79,9 +79,9 @@ export const jesusAndMichael: Topic = {
       keyLine: 'Jesus said that he would raise up the temple of his body, and he showed them his hands and feet to prove that he was no spirit.',
       body: [
         'Witnesses say that Jesus was raised as a spirit. What became of his body? Their reference work, Insight on the Scriptures, says that God “evidently disposed of Jesus’ fleshly body in his own way.” When the disciples saw him, they saw bodies that he had put on for the moment. Their website says that these “were not identical from one appearance to the next,” and that the wounds he showed to Thomas were made to help him believe.',
-        'See what Jesus says. The disciples thought “they had seen a spirit” (Luke 24:37). That is just what Witnesses say they had seen. He answers, “Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have” (Luke 24:39). Then he ate a piece of fish in front of them. If he was in fact a spirit wearing a body for the evening, his words would have misled them.',
-        'He had foretold it. “Destroy this temple, and in three days I will raise it up again,” he said, and John explains, “But Jesus was speaking about the temple of His body” (John 2:19-21). The thing destroyed is the thing raised up. Peter preached that his body did not see decay (Acts 2:31). And Paul, writing years after the ascension, calls our mediator “the man Christ Jesus” (1 Timothy 2:5). He is a man still.',
-        'It matters for your hope. Paul says that he “will transform our lowly bodies to be like His glorious body” (Philippians 3:21). If God did away with his body, that promise has nothing to stand on.',
+        'See what Jesus says. The disciples thought “they had seen a spirit” (Luke 24:37). Witnesses say that he really was a spirit, in a body of flesh that he had put on for the moment. But see how he answers: “Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have” (Luke 24:39). Then Jesus ate a piece of fish in front of them. If he was in fact a spirit wearing a body for the evening, his words would have misled them.',
+        'Jesus had foretold it. “Destroy this temple, and in three days I will raise it up again,” he said, and John explains, “But Jesus was speaking about the temple of His body” (John 2:19-21). The thing destroyed is the thing raised up. Peter preached that his body did not see decay (Acts 2:31). And Paul, writing years after the ascension, calls our mediator “the man Christ Jesus” (1 Timothy 2:5). He is a man still.',
+        'It matters for your hope. Paul says that Jesus “will transform our lowly bodies to be like His glorious body” (Philippians 3:21). If God did away with his body, that promise has nothing to stand on.',
       ],
       references: ['Luke 24:37-43', 'John 2:19-22', 'Acts 2:31', '1 Timothy 2:5', 'Philippians 3:21'],
     },
@@ -113,7 +113,7 @@ export const jesusAndMichael: Topic = {
       response:
         'Let’s take the clearest of them. “The firstborn over all creation. For in Him all things were created” (Colossians 1:15-16). Paul gives his reason: he is called firstborn because everything was made in him, through him and for him. In the Bible that word is often about rank. God makes David his “firstborn,” and he was the youngest. The word for “beginning” in Revelation 3:14 is one that God uses of himself in Revelation 21:6, “the Beginning and the End.” It means the one from whom things begin. And Proverbs 8 is a poem about wisdom. If God had to create his own wisdom, was there a time when he was without it?',
       keyPoints: ['“Firstborn” is explained by the next verse: all things were created in him.', 'God calls himself “the Beginning,” with the same Greek word.', 'If wisdom had been created, then God was once without wisdom.'],
-      references: ['Colossians 1:15-16', 'Psalms 89:27', 'Revelation 3:14', 'Revelation 21:6', 'Proverbs 8:22'],
+      references: ['Colossians 1:15-16', 'Psalm 89:27', 'Revelation 3:14', 'Revelation 21:6', 'Proverbs 8:22'],
       followUps: [
         {
           reply: 'You explain away three clear verses. The simplest meaning of “firstborn” and “beginning” is that he came first and was made by God.',
@@ -131,9 +131,9 @@ export const jesusAndMichael: Topic = {
       id: 'jwm-3',
       objection: 'Jesus himself said, “The Father is greater than I.” And he said that not even the Son knew the day or the hour. How can he be God if someone is greater than he is and knows more?',
       response:
-        'Those are his words, and Christians have always believed them. We also believe what Paul says: that he was “existing in the form of God,” and yet “emptied Himself, taking the form of a servant” (Philippians 2:6-7). He said “the Father is greater than I” on the night before he died, as a man on his way back to his glory. The president is greater than I am in office, but not more human. As a man, Jesus grew tired, was hungry and learned things. So as a man he could say that there was something he did not know. What you won’t find is Jesus saying, “I am a creature.”',
+        'Those are his words, and Christians have always believed them. We also believe what Paul says: that he was “existing in the form of God,” and yet “emptied Himself, taking the form of a servant” (Philippians 2:6-7). He said “the Father is greater than I” on the night before he died, as a man on his way back to his glory. The president is greater than I am in office, but not more human. As a man, Jesus grew tired, was hungry and learned things. So as a man he could say that there was something he did not know. And when he asked a man, “Why do you call Me good?” he didn’t say that he wasn’t good (Mark 10:18). He wanted the man to think about what he had just said. Then he told him, “come, follow Me.”',
       keyPoints: ['The Son took the form of a servant, and in that place he is under the Father.', '“Greater” can speak of position without speaking of nature.', 'Fully man, he could truly say what he said.'],
-      references: ['John 14:28', 'Mark 13:32', 'Philippians 2:5-8'],
+      references: ['John 14:28', 'Mark 13:32', 'Philippians 2:5-8', 'Mark 10:17-21'],
       followUps: [
         {
           reply: 'After he went back to heaven he still has a head over him. “The head of Christ is God.” So it is not only about his time on earth.',
@@ -141,7 +141,7 @@ export const jesusAndMichael: Topic = {
           followUps: [
             {
               reply: 'You say that he has two natures, so whenever a verse shows that he isn’t God you say, “That was as a man.” Nothing could ever prove you wrong.',
-              answer: 'I see why it looks like that. But I didn’t invent it to get out of trouble. John says it in his first chapter: “the Word was God,” and “The Word became flesh” (John 1:14). If both are true, we should expect to find both kinds of verses, and we do. He’s asleep in the boat, and then he tells the sea to be still. And there is something that would prove me wrong: one verse where he refuses worship, or says that he was made. Do you know of one?',
+              answer: 'I see why it looks like that. But I didn’t invent it to get out of trouble. John says it in his first chapter: “the Word was God,” and “The Word became flesh” (John 1:14). If both are true, we should expect to find both kinds of verses, and we do. He’s asleep in the boat, and then he tells the sea to be still. So don’t take my word for it. Try it on a whole Gospel. Would you read John with me, and mark both kinds of verses as we go?',
             },
           ],
         },
@@ -161,7 +161,7 @@ export const jesusAndMichael: Topic = {
           followUps: [
             {
               reply: 'But where does the Bible say that he had no beginning?',
-              answer: 'Look at Hebrews 7. It says that Melchizedek, who comes into Genesis with no word about his birth or his death, is “without beginning of days or end of life, like the Son of God” (Hebrews 7:3). The Son of God is the one who has no beginning of days, and Melchizedek is a picture of him. And in John 17 Jesus speaks of the glory he had with the Father “before the world existed.” John doesn’t say, “In the beginning the Word came to be.” He says that the Word already was.',
+              answer: 'The clearest place is in John. Jesus speaks of the glory that he had with the Father “before the world existed” (John 17:5). And John doesn’t say, “In the beginning the Word came to be.” He says that the Word already was. Hebrews 7 may point the same way. Melchizedek comes into Genesis with no word about his birth or his death, and Hebrews says that in this he is like the Son of God (Hebrews 7:3). I wouldn’t rest it all on that verse, but I would on John’s.',
             },
           ],
         },
@@ -399,7 +399,7 @@ export const jesusAndMichael: Topic = {
         '“Get behind me, Satan!”',
       ],
       answer: 2,
-      explanation: 'He did not presume to pass judgment himself. He left it to the Lord.',
+      explanation: 'He left it to the Lord. The Witnesses’ Bible has “May Jehovah rebuke you.”',
     },
     {
       id: 'jwm-q17',
@@ -679,15 +679,15 @@ export const jesusAndMichael: Topic = {
     },
     {
       id: 'jwm-q40',
-      question: 'What does Hebrews 7:3 say about the Son of God?',
+      question: 'Which words of Jesus speak of him before the world was made?',
       options: [
-        'He became the Son at his baptism',
-        'He was born before the angels',
-        'He has no beginning of days',
-        'He was the brother of Melchizedek',
+        'The throne that he was given after he rose',
+        'The name that he was given at his baptism',
+        'The glory that he had with the Father',
+        'The crown that he will wear when he comes',
       ],
       answer: 2,
-      explanation: 'Melchizedek is a picture of him, “without beginning of days or end of life, like the Son of God.”',
+      explanation: 'He says it in John 17:5. John also says that in the beginning the Word already was.',
     },
     {
       id: 'jwm-q41',

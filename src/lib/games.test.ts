@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getTopic, topics } from '../content';
 import { ARGUMENTS, TIMELINE, VERDICTS } from '../content/games';
 import { TRAPS } from '../content/argumentTraps';
-import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, HAND, missesAllowed, snippet } from './games';
+import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, gist, HAND, missesAllowed, snippet } from './games';
 
 describe('game material', () => {
   it('ties every argument to a real topic, with a known verdict and a unique id', () => {
@@ -50,7 +50,7 @@ describe('conversation games', () => {
         const q = ask(e, pool, 3);
         expect(q.options, e.id).toHaveLength(3);
         expect(new Set(q.options).size, e.id).toBe(3);
-        expect(q.options[q.answer], e.id).toBe(snippet(e.answer));
+        expect(q.options[q.answer], e.id).toBe(gist(e));
       }
     }
   });

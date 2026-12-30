@@ -12,7 +12,7 @@ export const oneGodOrMany: Topic = {
       body: [
         'Walk into a Hindu temple and you may see a dozen gods. There is Ganesha with his elephant’s head, Lakshmi on her lotus and Shiva with a crescent moon in his hair. So Christians often begin, “You believe in many gods.” Many Hindus will answer, “No, we don’t.”',
         'One group of Hindu monks explains it like this: Hindus “all believe in one Supreme God who created the universe,” and he made many gods, “highly advanced spiritual beings, to be His helpers.” The Hindu American Foundation puts it another way. Most Hindus, it says, believe in one divine reality that is in everything. Swami Vivekananda told an audience in Chicago in 1893 that “there is no polytheism in India.”',
-        'Those three answers aren’t quite the same, and that is worth noticing. In the first, as they put it there, God is a person, and the other gods are his servants. In another the gods are faces of a single reality. And many worshipers simply pray to the god or goddess whom their family has always loved.',
+        'Those answers aren’t quite the same, and that is worth noticing. For the monks, as they put it there, God is a person, and the other gods are his servants. For others the gods are faces of a single reality. And many worshipers simply pray to the god or goddess whom their family has always loved.',
         'So don’t open with “You have too many gods.” Ask, “When you pray, who are you talking to?” Then listen to which answer you get. The rest of this lesson will help you to understand it.',
       ],
       references: ['Deuteronomy 6:4', '1 Corinthians 8:4-6'],
@@ -54,10 +54,10 @@ export const oneGodOrMany: Topic = {
       heading: 'If everything is God',
       keyLine: 'If all is God and nothing else is real, it is very hard to say who is ignorant, who suffers and why anything is wrong.',
       body: [
-        'Take the first of the three answers, the one that says you are Brahman and have forgotten it. It is a great idea, and clever people have held it. But ask one question kindly: “Who has forgotten?”',
+        'Take Shankara’s answer, the one that says you are Brahman and have forgotten it. It is a great idea, and clever people have held it. But ask one question kindly: “Who has forgotten?”',
         'This isn’t a Christian trick. Ramanuja asked it nine hundred years ago. If the individual soul is the one who is ignorant, that won’t do, because on this view the separate soul only seems to exist because of ignorance. If Brahman is ignorant, that won’t do either, because Brahman is perfect knowledge. Vivekananda raised the same question himself in Chicago. How can the perfect soul think that it is imperfect? The Hindu’s honest answer, he said, is “I do not know.”',
         'A follower of Shankara has answers. Ignorance, he’ll say, is neither quite real nor quite unreal, and when you wake up you won’t ask where the dream came from. If you still ask who is ignorant, Shankara himself replies, “You yourself who ask this question!” That’s clever, and it’s worth thinking about. But it asks us to stop asking the question, and doesn’t answer it.',
-        'It touches right and wrong as well. Shankara says that until you wake up, this world counts, and so do right and wrong. Hindus are angry at cruelty, as they should be. But if the difference between the cruel man and the child he hurts is gone once you wake up, was it ever really wrong? The anger makes more sense if people are really different from one another, and if God is good and not evil.',
+        'The idea that all is one touches right and wrong as well. Shankara says that until you wake up, this world counts, and so do right and wrong. Hindus are angry at cruelty, as they should be. But if the difference between the cruel man and the child he hurts is gone once you wake up, was it ever really wrong? The anger makes more sense if people are really different from one another, and if God is good and not evil.',
       ],
       argument: [
         'On this view only Brahman is real, and Brahman is perfect knowledge.',
@@ -74,7 +74,7 @@ export const oneGodOrMany: Topic = {
       body: [
         'Nobody likes being told that they pray to a rock. The Hindu monks we quoted say, “Hindus do not worship a stone or metal ‘idol’ as God. We worship God through the image.” To many it’s more than a reminder. They ask God to be present in it, and they believe that he is really there to meet them. Vivekananda said of the ordinary worshiper, “He knows as well as you do that the image is not God.” Take them at their word.',
         'So why does the Bible forbid it? “You shall not make for yourself an idol,” God said at Sinai. “You shall not bow down to them or worship them” (Exodus 20:4-5). Moses gave Israel the reason: “you saw no form of any kind on the day the LORD spoke to you” (Deuteronomy 4:15). Even when Aaron called the feast of the golden calf “a feast to the LORD” (Exodus 32:5), God didn’t accept it. The trouble with an image isn’t only that it’s made of stone. It’s that it tells us something untrue about God, because he isn’t like that.',
-        'Paul put it gently in Athens. Since we are God’s children, “we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination” (Acts 17:29). We made the image. God made us. It’s the wrong way around.',
+        'Paul put it gently in Athens. Since we come from God, “we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination” (Acts 17:29). We made the image. God made us. It’s the wrong way around.',
         'And here is the good news about images. God has already given us one. The Son “is the image of the invisible God” (Colossians 1:15). If you want to see what God is like, you don’t have to carve anything. Look at Jesus, as he washes feet, touches lepers and forgives the men who nail him to a cross.',
       ],
       references: ['Exodus 20:3-5', 'Deuteronomy 4:15-16', 'Acts 17:29', 'Colossians 1:15'],
@@ -444,15 +444,15 @@ export const oneGodOrMany: Topic = {
     },
     {
       id: 'hng-q20',
-      question: 'Why does saying “everything is God” make it hard to call cruelty wrong?',
+      question: 'Shankara says that right and wrong count until you wake up. What can you still ask?',
       options: [
-        'Hindus are not allowed to say that anything is ever wrong',
-        'The cruel man, the child and the hurting would all be God',
-        'Only a priest would then be allowed to judge what people do',
-        'God would have to be far away and unable to see the cruelty',
+        'Which of the many gods was the first to say what is right and what is wrong?',
+        'If the cruel man and the child aren’t two in the end, was it really wrong?',
+        'Why did he write so many long books, if the world is only a kind of dream?',
+        'How long will it be until everybody in the whole world has woken up at last?',
       ],
       answer: 1,
-      explanation: 'Most Hindus are rightly angry at cruelty. That makes more sense if God is good and not evil.',
+      explanation: 'Hindus are rightly angry at cruelty. That makes more sense if people are really different from one another.',
     },
     {
       id: 'hng-q21',
