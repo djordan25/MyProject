@@ -527,6 +527,8 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .map-land { fill: var(--ed-color-surface-1); stroke: var(--ed-color-hairline-strong); stroke-linejoin: round; }
 .map-route { fill: none; stroke: var(--at-rubric); stroke-linecap: round; }
 .map-leader { stroke: var(--ed-color-text-secondary); }
+.map-land.border { fill: none; }
+.map-land.lake { fill: var(--ed-color-brand-bg-strong); }
 .map-dot { fill: var(--at-rubric); }
 .map-badge { fill: var(--ed-color-brand); stroke: var(--ed-color-surface-1); }
 .map-num { fill: var(--ed-color-brand-contrast, #fff); font-family: var(--ed-font-mono); font-weight: var(--ed-font-weight-semibold); }

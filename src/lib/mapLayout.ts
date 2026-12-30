@@ -1,4 +1,4 @@
-import { OLD_WORLD, UNITED_STATES } from '../content/mapLand';
+import { OLD_WORLD, UNITED_STATES, type Land } from '../content/mapLand';
 import type { Place } from '../content/maps';
 
 export interface Pin {
@@ -30,7 +30,7 @@ const MIN_H = 7;
 export const inUsa = (p: Pick<Place, 'lon'>): boolean => p.lon < -60;
 
 /** The land a view is drawn on. */
-export const landOf = (view: Pick<MapView, 'usa'>) => (view.usa ? UNITED_STATES : OLD_WORLD);
+export const landOf = (view: Pick<MapView, 'usa'>): Land => (view.usa ? UNITED_STATES : OLD_WORLD);
 
 /** A place's position on its map, in the same units as the land. */
 export const onMap = (p: Place) => ({ x: p.lon * landOf({ usa: inUsa(p) }).scale, y: -p.lat });

@@ -6,7 +6,6 @@ import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
 import { isReturn, placed, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { openingSpeech, say, sayCard, type Speech } from '../lib/cardSpeech';
-import { landOf } from '../lib/mapLayout';
 import { snippet } from '../lib/games';
 import { showField } from '../lib/keyboard';
 import { loadPassages, type Passage } from '../lib/passages';
@@ -19,6 +18,7 @@ import ArgumentDiagram from './ArgumentDiagram';
 import CardVoice from './CardVoice';
 import Emblem from './Emblem';
 import Finale from './Finale';
+import MapGround from './MapGround';
 import NotSaved from './NotSaved';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
@@ -569,17 +569,16 @@ function PlaceCard(props: CardProps<CardOf<'place'>>) {
   return (
     <Shell {...props} actions={actions}>
       <h2 id={asked}>{clue ? 'Which place is this?' : 'Which place is marked?'}</h2>
-      {(done ? fact : clue) && <p className="flead">{fact}</p>}
+      {clue && <p className="flead">{clue}</p>}
       <figure className="lesson-map fmap">
         <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="img" aria-label={mark ? 'A map of the region with one place marked' : 'A map of the region'}>
-          <rect className="map-sea" x={view.x} y={view.y} width={view.w} height={view.h} />
-          <path className="map-land" d={landOf(view).path} strokeWidth={0.25 * u} />
+          <MapGround view={view} />
           {view.pins.filter((pin) => pin !== mark).map((pin) => <circle key={pin.place.name} className="map-other" cx={pin.x} cy={pin.y} r={1.1 * u} />)}
           {mark && <circle className="map-ring" cx={mark.x} cy={mark.y} r={4.2 * u} strokeWidth={0.7 * u} />}
           {mark && <circle className="map-dot" cx={mark.x} cy={mark.y} r={1.8 * u} />}
         </svg>
       </figure>
-      <p className="fnote">{mark ? 'The gray dots are other places in the same lesson.' : 'It is one of the gray dots, each a place in the same lesson.'}</p>
+      {done && fact ? !clue && <p className="fwhy">{fact}</p> : <p className="fnote">{mark ? 'The gray dots are other places in the same lesson.' : 'It is one of the gray dots, each a place in the same lesson.'}</p>}
     </Shell>
   );
 }
