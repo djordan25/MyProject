@@ -3,6 +3,7 @@ import { getTopic, topics } from '../content';
 import { ARGUMENTS, TIMELINE, VERDICTS } from '../content/games';
 import { OTHER_WAYS } from '../content/ways';
 import { TRAPS } from '../content/argumentTraps';
+import { shuffle } from './shuffle';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, gist, HAND, missesAllowed, snippet } from './games';
 
 describe('game material', () => {
@@ -28,10 +29,16 @@ describe('game material', () => {
 
   it('deals timeline hands whose dates are clearly apart', () => {
     for (let n = 0; n < 50; n++) {
-      const years = drawHand().map((e) => e.year).sort((a, b) => a - b);
+      const years = drawHand(shuffle(TIMELINE)).map((e) => e.year).sort((a, b) => a - b);
       expect(years).toHaveLength(HAND);
       for (let i = 1; i < years.length; i++) expect(years[i] - years[i - 1]).toBeGreaterThanOrEqual(5);
     }
+  });
+
+  it('finds a hand wherever there is one, whatever order the events come in', () => {
+    const events = [1, 4, 6, 9, 11, 14, 16, 19, 21].map((year) => ({ ...TIMELINE[0], id: `e${year}`, year }));
+    for (let n = 0; n < 50; n++) expect(drawHand(shuffle(events))).toHaveLength(HAND);
+    expect(drawHand(events.slice(0, 7))).toHaveLength(4);
   });
 });
 

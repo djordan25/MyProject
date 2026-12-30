@@ -6,8 +6,7 @@ import { LessonOption, useOptions } from '../components/RoundOptions';
 import { openTopic } from '../lib/path';
 import { orderedTopics, useAudience } from '../lib/profile';
 import { progress, useProgress, XP } from '../lib/progress';
-import { begunIn, praise, volleyRound, volleyScore } from '../lib/rounds';
-import { shuffle } from '../lib/shuffle';
+import { begunIn, praise, volleyLesson, volleyRound, volleyScore } from '../lib/rounds';
 import { store } from '../lib/store';
 
 const SECONDS = 30;
@@ -19,10 +18,10 @@ export default function Volley() {
   const audience = useAudience();
   const [params, set] = useOptions();
   const lessons = begunIn(orderedTopics(audience), p);
-  const [any] = useState(() => shuffle(lessons)[0]);
+  const [any] = useState(() => volleyLesson(lessons, p));
   const topic = openTopic(p, params.get('topic')) ?? any;
   const [timed, setTimed] = useState(() => store.get(TIMER_KEY) !== 'off');
-  const [cards, again] = useDraw(() => volleyRound(topic), topic.id);
+  const [cards, again] = useDraw(() => volleyRound(topic, p), topic.id);
   const key = `volley:${topic.id}`;
   return (
     <Round

@@ -10,18 +10,18 @@ import { examNote, examStatus } from '../lib/exam';
 import { bossNote, nextStep, stepLink, stepTitle, topicStarted } from '../lib/path';
 import { orderedTopics, useAudience } from '../lib/profile';
 import { useProgress } from '../lib/progress';
-import { begunIn, drawObjections } from '../lib/rounds';
+import { begunIn, drawObjections, lessonsUntil, opensIn, type GameId } from '../lib/rounds';
 
-/** What can be practiced by itself, each in the color of the cards it is played on. */
-const GAMES: { to: string; icon: EdIconName; title: string; on: Ground }[] = [
+/** What can be practiced by itself, each in the color of the cards it is played on. Some open only once the lessons begun hold enough of what they ask about. */
+const GAMES: { to: string; icon: EdIconName; title: string; on: Ground; needs?: GameId }[] = [
   { to: '/practice', icon: 'MessagesSquare', title: 'Answer objections', on: 'objection' },
   { to: '/play/volley', icon: 'Swords', title: 'Volley', on: 'reply' },
   { to: '/quiz', icon: 'ListChecks', title: 'Mixed quiz', on: 'choice' },
-  { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', on: 'judge' },
-  { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', on: 'build' },
+  { to: '/play/sound-or-weak', icon: 'Scale', title: 'Sound or weak?', on: 'judge', needs: 'sort' },
+  { to: '/play/build', icon: 'Puzzle', title: 'Build the argument', on: 'build', needs: 'build' },
   { to: '/recall', icon: 'Brain', title: 'From memory', on: 'gap' },
-  { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', on: 'order' },
-  { to: '/play/where', icon: 'MapPin', title: 'Where was it?', on: 'place' },
+  { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', on: 'order', needs: 'timeline' },
+  { to: '/play/where', icon: 'MapPin', title: 'Where was it?', on: 'place', needs: 'map' },
   { to: '/verses', icon: 'Bookmark', title: 'Memory verses', on: 'recite' },
 ];
 
@@ -31,7 +31,8 @@ const SHORT = 140;
 /** More practice, for when today’s cards are done: a round of everything on one big card, then each kind by itself. */
 export default function Play() {
   const p = useProgress();
-  const lessons = begunIn(orderedTopics(useAudience()), p);
+  const scope = orderedTopics(useAudience());
+  const lessons = begunIn(scope, p);
   const due = dueTotal(dueItems(lessons, p));
   const what = due ? `${due} due from your lessons` : !topicStarted(p, lessons[0]) ? 'From your first lesson' : lessons.length === 1 ? 'From the lesson you’ve started' : `From the ${lessons.length} lessons you’ve started`;
   const [{ objection }] = useState(() => {
@@ -54,7 +55,10 @@ export default function Play() {
       </StartCard>
       <div className="section-head"><h2>One thing at a time</h2></div>
       <div className="tiles">
-        {GAMES.map((g) => <Tile key={g.to} to={g.to} icon={g.icon} on={g.on}>{g.title}</Tile>)}
+        {GAMES.map((g) => {
+          const wait = g.needs ? lessonsUntil(g.needs, scope, p) : 0;
+          return <Tile key={g.to} to={g.to} icon={g.icon} on={g.on} shut={wait > 0} note={wait ? opensIn(wait) : undefined}>{g.title}</Tile>;
+        })}
       </div>
       <p className="focus-line">The best practice is with a real person. Afterward, write down how it went in <Link to="/journal">Conversations</Link>.</p>
       <p className="focus-line">Every dated event in the lessons is on <Link to="/timeline">the whole timeline</Link>.</p>

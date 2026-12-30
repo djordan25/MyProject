@@ -7,12 +7,12 @@ import { placed, type Card, type CardOf } from '../lib/cards';
 import { HAND } from '../lib/games';
 import { orderedTopics, useAudience } from '../lib/profile';
 import { progress, useProgress, XP, type Progress } from '../lib/progress';
-import { buildRound, mapRound, praise, sortRound, timelineRound } from '../lib/rounds';
+import { buildRound, lessonsUntil, mapRound, opensIn, praise, sortRound, timelineRound, type GameId } from '../lib/rounds';
 import NotFound from './NotFound';
 
 interface GameRules {
-  /** Where its best score is kept. */
-  key: string;
+  /** Its name in the rounds, and where its best score is kept. */
+  key: GameId;
   label: string;
   draw: (scope: Topic[], p: Progress) => Card[];
   praise: [all: string, most: string, fewer: string];
@@ -45,10 +45,12 @@ export default function Game() {
 function GameRound({ game }: { game: GameRules }) {
   const p = useProgress();
   const audience = useAudience();
-  const [cards, again] = useDraw(() => game.draw(orderedTopics(audience), p));
+  const scope = orderedTopics(audience);
+  const [cards, again] = useDraw(() => game.draw(scope, p));
   return (
     <Round
       label={game.label} parent="/play" cards={cards} named
+      empty={{ title: 'Not open yet', line: `This game asks only about lessons you’ve started. ${opensIn(lessonsUntil(game.key, scope, p))}.` }}
       onDone={({ turns }) => {
         const { got, of, best } = scoreOf(game, turns);
         // Cards that are scheduled for review have already paid for each right answer.

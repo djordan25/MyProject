@@ -1,9 +1,10 @@
 import { topics, type Objection, type QuizQuestion, type Topic } from '../content';
 import type { Argument, TimelineEvent, Verdict } from '../content/games';
+import type { Place } from '../content/maps';
 import type { VerseGap } from '../content/verseGaps';
 import { yearsBetween } from './eras';
 import type { Essential } from './essentials';
-import { chainOf, type GapQuestion, type Question } from './games';
+import { chainOf, type Exchange, type GapQuestion, type LessonArgument, type Question } from './games';
 import type { MapQuestion } from './mapGame';
 import type { MapView } from './mapLayout';
 import { progress, XP, type Confidence } from './progress';
@@ -106,18 +107,24 @@ export function datesCard(events: readonly TimelineEvent[]): Card {
     const since = i ? yearsBetween(sorted[i - 1].year, e.year) : 0;
     return { text: e.label, note: since ? `${e.when} · ${since.toLocaleString('en-US')} years later` : e.when };
   });
-  return { key: `d:${sorted.map((e) => e.id).join()}`, kind: 'order', ask: 'Put these in order, earliest first', items, shown: mixedUp(items.length) };
+  return { key: sorted.map(eventKey).join(), kind: 'order', ask: 'Put these in order, earliest first', items, shown: mixedUp(items.length) };
 }
 
+/** What the games remember of an event, a place or a step: its card's key, or for events in order one key for each. */
+export const eventKey = (e: Pick<TimelineEvent, 'id'>): string => `d:${e.id}`;
+export const placeKey = (p: Pick<Place, 'name'>): string => `p:${p.name}`;
+export const replyKey = (e: Pick<Exchange, 'id'>): string => `e:${e.id}`;
+export const stepKey = (a: LessonArgument, gap: number): string => `b:${a.topic.id}:${a.heading}:${gap}`;
+
 export const replyCard = ({ exchange: e, options, answer }: Question, alone = false): Card => ({
-  key: `e:${e.id}`, kind: 'reply', topicId: e.topic.id, says: e.prompt, comeback: e.depth > 0, ...(alone && e.depth > 0 && { earlier: e.root }), options, answer, full: e.answer,
+  key: replyKey(e), kind: 'reply', topicId: e.topic.id, says: e.prompt, comeback: e.depth > 0, ...(alone && e.depth > 0 && { earlier: e.root }), options, answer, full: e.answer,
 });
 
 export const buildCard = ({ argument, gap, options, answer, whys }: GapQuestion): Card => ({
-  key: `b:${argument.topic.id}:${argument.heading}`, kind: 'build', topicId: argument.topic.id, steps: argument.steps, gap, options, answer, whys,
+  key: stepKey(argument, gap), kind: 'build', topicId: argument.topic.id, steps: argument.steps, gap, options, answer, whys,
 });
 
-export const placeCard = ({ topicId, target, view, options, answer }: MapQuestion): Card => ({ key: `p:${topicId}:${target.name}`, kind: 'place', topicId, view, options, answer });
+export const placeCard = ({ topicId, target, view, options, answer }: MapQuestion): Card => ({ key: placeKey(target), kind: 'place', topicId, view, options, answer });
 
 /** Where to go from card `i` once it is dealt with: the first card after it that is not `done`, or past the last. */
 export function nextOpen(done: readonly boolean[], i: number): number {
@@ -155,7 +162,14 @@ export function wasRight(c: Card, a: Answer | undefined): boolean {
 /** The rating to suggest from how many of the key points the learner says they made. */
 export const suggestFromPoints = (made: number, of: number): Confidence | undefined => (made === 0 ? undefined : made === of ? 'solid' : 'shaky');
 
-/** Records an answer in the learner's progress, where it is scheduled to come back. Cards without an id only count in their game's score. */
+/** Each thing a card without an id asked about, and whether that was right. */
+function playedIn(c: Card, a: Answer): Record<string, boolean> {
+  if (c.kind !== 'order') return { [c.key]: wasRight(c, a) };
+  const order = String(a).split(',');
+  return Object.fromEntries(c.key.split(',').map((id, i) => [id, order[i] === String(i)]));
+}
+
+/** Records an answer in the learner's progress, where it is scheduled to come back. What a card without an id asked is only remembered for its game. */
 export function record(c: Card, a: Answer): void {
   if (isRated(c)) progress.rateDrill(c.id, a as Confidence);
   else if ('id' in c && c.id) {
@@ -163,7 +177,7 @@ export function record(c: Card, a: Answer): void {
     progress.recordAnswer(c.id, right);
     if (right) progress.award(XP.quizCorrect);
     else progress.recordPractice();
-  }
+  } else progress.recordPlayed(playedIn(c, a));
 }
 
 const RETURNED = '~';

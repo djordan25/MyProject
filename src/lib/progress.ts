@@ -50,6 +50,8 @@ export interface Progress {
   quizLog: Record<string, number>;
   /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, 30, 60, then 120 days. */
   quizDue: Record<string, ReviewState>;
+  /** What the games have asked and no schedule covers (replies, argument steps, places, events): when it was last answered, and whether it was right. */
+  played: Record<string, Played>;
   /** Lesson ideas met in the daily feed, keyed topicId:section. */
   ideas: Record<string, boolean>;
   /** Rounds of the daily feed finished with every card answered. */
@@ -75,6 +77,11 @@ export interface Conversation {
 export interface ReviewState {
   due: number;
   streak: number;
+}
+
+export interface Played {
+  at: number;
+  right: boolean;
 }
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -252,7 +259,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, ideas: {}, rounds: 0, recovered: 0,
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, played: {}, ideas: {}, rounds: 0, recovered: 0,
 };
 
 const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ? 'null' : typeof x);
@@ -260,10 +267,11 @@ const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ?
 const isNumber = (x: unknown): boolean => Number.isFinite(x);
 const isText = (x: unknown): x is string => typeof x === 'string';
 const isReview = (x: unknown): boolean => kindOf(x) === 'object' && isNumber((x as ReviewState).due) && isNumber((x as ReviewState).streak);
+const isPlayed = (x: unknown): boolean => kindOf(x) === 'object' && isNumber((x as Played).at) && typeof (x as Played).right === 'boolean';
 /** What each entry of a list or a table in the record must be. */
 const ENTRY: Partial<Record<keyof Progress, (x: unknown) => boolean>> = {
   lessonsRead: (x) => x === true, ideas: (x) => x === true, notes: isText, awards: isText, days: isText, frozen: isText, verses: isText,
-  quizBest: isNumber, xpDays: isNumber, bosses: isNumber, exams: isNumber, games: isNumber, quizLog: isNumber, review: isReview, quizDue: isReview,
+  quizBest: isNumber, xpDays: isNumber, bosses: isNumber, exams: isNumber, games: isNumber, quizLog: isNumber, review: isReview, quizDue: isReview, played: isPlayed,
   drills: (x) => x === 'got' || x === 'review', confidence: (x) => CONFIDENCE.some((c) => c.id === x), conversations: (x) => kindOf(x) === 'object',
 };
 /** What the learner wrote about a conversation is worth keeping even where some of it is missing. */
@@ -355,6 +363,9 @@ export const progress = {
     const recovered = state.recovered + (right && state.quizLog[questionId] === 0 ? 1 : 0);
     set({ ...state, ...answerRecorded(state, questionId, right, now), recovered });
   },
+  /** Records what a game's card asked, and whether each part of it was right, so that the next round can ask something else. */
+  recordPlayed: (results: Record<string, boolean>, at = Date.now()) =>
+    set({ ...state, played: { ...state.played, ...Object.fromEntries(Object.entries(results).map(([id, right]) => [id, { at, right }])) } }),
   /** Marks one idea from a lesson as met in the feed. */
   meetIdea: (key: string) => {
     if (!state.ideas[key]) set(touch({ ...state, ideas: { ...state.ideas, [key]: true } }));

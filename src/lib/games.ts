@@ -1,5 +1,5 @@
 import type { FollowUp, Objection, Topic } from '../content';
-import { TIMELINE, type TimelineEvent } from '../content/games';
+import type { TimelineEvent } from '../content/games';
 import { sentences } from './sentences';
 import { shuffle } from './shuffle';
 import { TRAPS } from '../content/argumentTraps';
@@ -48,13 +48,13 @@ export const exchangesOf = (topic: Topic): Exchange[] =>
     ...followUpExchanges(o.followUps, topic, o.id, 1, o.objection),
   ]);
 
-/** One line of conversation: the objection, then one comeback at each level, chosen at random. */
-export function chainOf(objection: Objection, topic: Topic): Exchange[] {
+/** One line of conversation: the objection, then one comeback at each level, the one `pick` names or else any. */
+export function chainOf(objection: Objection, topic: Topic, pick = (ids: string[]): number => Math.floor(Math.random() * ids.length)): Exchange[] {
   const chain: Exchange[] = [{ id: objection.id, prompt: objection.objection, answer: objection.response, topic, depth: 0, root: objection.objection }];
   let level = objection.followUps;
   let id = objection.id;
   while (level?.length) {
-    const i = Math.floor(Math.random() * level.length);
+    const i = pick(level.map((_, n) => `${id}.${n}`));
     id = `${id}.${i}`;
     chain.push({ id, prompt: level[i].reply, answer: level[i].answer, topic, depth: chain.length, root: objection.objection });
     level = level[i].followUps;
@@ -114,14 +114,16 @@ export const HAND = 5;
 /** Events in one hand are at least this many years apart, so the order is never a coin toss. */
 const MIN_GAP = 5;
 
-/** Draws a hand of events with clearly different dates, in random order. */
-export function drawHand(events: TimelineEvent[] = TIMELINE, size = HAND): TimelineEvent[] {
-  const hand: TimelineEvent[] = [];
-  for (const e of shuffle(events)) {
-    if (hand.every((h) => Math.abs(h.year - e.year) >= MIN_GAP)) hand.push(e);
-    if (hand.length === size) break;
-  }
-  return hand;
+/** Draws a hand of events with clearly different dates, taking the first in the list that fit together. If those leave no room for a whole hand, it takes whichever do. */
+export function drawHand(events: readonly TimelineEvent[], size = HAND): TimelineEvent[] {
+  const fitting = (from: readonly TimelineEvent[]): TimelineEvent[] => {
+    const hand: TimelineEvent[] = [];
+    for (const e of from) if (hand.length < size && hand.every((h) => Math.abs(h.year - e.year) >= MIN_GAP)) hand.push(e);
+    return hand;
+  };
+  const hand = fitting(events);
+  // Earliest first is the order that fits the most of them in.
+  return hand.length === size ? hand : fitting([...events].sort((a, b) => a.year - b.year));
 }
 
 /** A lesson's numbered argument: premises, then the conclusion. */
@@ -148,11 +150,10 @@ export const argumentsOf = (topics: Topic[]): LessonArgument[] =>
   topics.flatMap((topic) => topic.lesson.flatMap((s) => (s.argument && s.argument.length >= 3 ? [{ topic, heading: s.heading, steps: s.argument }] : [])));
 
 /**
- * Takes one step out of an argument. Wrong options are steps from other arguments in the same role
+ * Takes one step out of an argument, `gap` or else any. Wrong options are steps from other arguments in the same role
  * (a conclusion for a missing conclusion, a premise for a missing premise), so each one reads as a possible step.
  */
-export function gapQuestion(argument: LessonArgument, all: LessonArgument[], count = 4, near: (a: LessonArgument) => boolean = () => false): GapQuestion {
-  const gap = Math.floor(Math.random() * argument.steps.length);
+export function gapQuestion(argument: LessonArgument, all: LessonArgument[], count = 4, near: (a: LessonArgument) => boolean = () => false, gap = Math.floor(Math.random() * argument.steps.length)): GapQuestion {
   const conclusion = gap === argument.steps.length - 1;
   const right = argument.steps[gap];
   // Arguments on a nearby subject come first: their steps are the harder ones to rule out.
