@@ -33,6 +33,12 @@ export const good = (c: Card): Answer => {
 
 const GAMES = { sort: sortRound, build: buildRound, map: mapRound, timeline: timelineRound };
 
+/** Everything asked is in a lesson begun. An event may be dated in several, and one of them is enough. */
+const expectOnly = (begun: Set<string>, game: string, cards: Card[]) => {
+  if (game === 'timeline') for (const e of cards.flatMap(eventsOf)) expect([e.topicId, ...(e.also ?? [])].some((id) => begun.has(id)), e.id).toBe(true);
+  else for (const id of lessonsOf(cards)) expect(begun, game).toContain(id);
+};
+
 describe('what a round draws on', () => {
   it('stays inside the lessons begun once they hold enough', () => {
     const p = after(20);
@@ -40,7 +46,7 @@ describe('what a round draws on', () => {
     times(20, () => {
       for (const [name, make] of Object.entries(GAMES)) {
         const cards = make(path, p);
-        for (const id of name === 'timeline' ? cards.flatMap(eventsOf).map((e) => e.topicId) : lessonsOf(cards)) expect(begun, name).toContain(id);
+        expectOnly(begun, name, cards);
       }
       expect(sortRound(path, p)).toHaveLength(8);
       expect(buildRound(path, p)).toHaveLength(6);
@@ -60,7 +66,7 @@ describe('what a round draws on', () => {
         if (n < opens) expect(cards, `${name} after ${n}`).toEqual([]);
         else expect(cards.length, `${name} after ${n}`).toBeGreaterThanOrEqual(name === 'timeline' ? 1 : name === 'build' ? 3 : 5);
         expect(new Set(cards.map((c) => c.key)).size, name).toBe(cards.length);
-        for (const id of name === 'timeline' ? cards.flatMap(eventsOf).map((e) => e.topicId) : lessonsOf(cards)) expect(begun, `${name} after ${n}`).toContain(id);
+        expectOnly(begun, name, cards);
       }
     }
   });

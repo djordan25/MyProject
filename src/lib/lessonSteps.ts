@@ -1,7 +1,7 @@
 import type { LessonSection, QuizQuestion, Topic } from '../content';
 import { TIMELINE, type TimelineEvent } from '../content/games';
 import { chartsFor, type Chart } from '../content/charts';
-import { MAPS, placeNamed } from '../content/maps';
+import { GAME_ONLY, MAPS, placeNamed } from '../content/maps';
 
 /** Text of a section, for matching other material to it. */
 export const sectionText = (s: LessonSection): string => [s.heading, ...s.body, ...(s.argument ?? [])].join(' ');
@@ -56,7 +56,7 @@ export interface Visuals {
 
 /** Puts each of a lesson's pictures with the section that talks about it most. */
 export function placeVisuals(topic: Topic): Visuals {
-  const places = (MAPS[topic.id] ?? []).map(placeNamed).filter(Boolean).flatMap((p) => [p!.name, ...(p!.also ?? [])]);
+  const places = (GAME_ONLY.includes(topic.id) ? [] : MAPS[topic.id] ?? []).map(placeNamed).filter(Boolean).flatMap((p) => [p!.name, ...(p!.also ?? [])]);
   const events = TIMELINE.filter((e) => e.topicId === topic.id);
   return {
     map: places.length ? bestSection(topic, (t) => places.filter((n) => t.includes(n)).length) : undefined,

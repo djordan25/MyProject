@@ -293,6 +293,460 @@ export const ARGUMENTS: Argument[] = [
   { id: 'arg-hin-no-grace', topicId: 'hin-sharing', verdict: 'avoid', claim: 'Hindus know nothing about grace.', why: 'Tukaram and many others sang about it for centuries. What is new in the gospel is that something happened.' },
   { id: 'arg-hin-while', topicId: 'hin-sharing', verdict: 'sound', claim: 'Christ died for us while we were still sinners, and not after we had become pure.', why: 'It is in Romans 5:8, and it is the heart of what you have to share.' },
   { id: 'arg-hin-western', topicId: 'hin-sharing', verdict: 'avoid', claim: 'To follow Jesus you have to leave your culture behind.', why: 'The apostles settled that in Acts 15. The worship of other gods has to go, but not the language, the music or the food.' },
+
+  // More from: Is There Such a Thing as Truth?
+  { id: 'arg-you-can-only-tolerate', topicId: 'truth-and-relativism', verdict: 'sound', claim: 'You can only tolerate a view that you think is wrong.', why: 'In its classic sense, tolerance means putting up with views you think are wrong. It assumes disagreement, since nobody “tolerates” a view they share.' },
+  { id: 'arg-relativism-refutes-itself-one', topicId: 'truth-and-relativism', verdict: 'overstated', claim: 'Relativism refutes itself, so one good question is enough to answer any relativist.', why: 'The everyday slogans do undo themselves. But a careful relativist may say that the view covers only morals and religion, and that takes a longer conversation.' },
+  { id: 'arg-i-would-not-say', topicId: 'truth-and-relativism', verdict: 'avoid', claim: 'I would not say that Christianity is true for you, only that it works for me.', why: 'Christianity does not offer itself as something that works. Paul said that if Christ has not been raised, Christians are “to be pitied more than all men” (1 Corinthians 15:19).' },
+
+  // More from: The Existence of God
+  { id: 'arg-even-if-universe-had', topicId: 'existence-of-god', verdict: 'sound', claim: 'Even if the universe had always existed, we would still have to ask why there is a universe at all.', why: 'This argument does not depend on a beginning. A chain of causes stretching back forever would still leave the question of why there is a chain.' },
+  { id: 'arg-borde-guth-vilenkin-settled', topicId: 'existence-of-god', verdict: 'overstated', claim: 'Borde, Guth and Vilenkin have settled it: the universe had an absolute beginning.', why: 'Their theorem is real support, but others reply that it covers only classical spacetime, and Guth suspects there was no beginning. Say that the evidence we have points to a beginning.' },
+  { id: 'arg-if-you-looked-god', topicId: 'existence-of-god', verdict: 'avoid', claim: 'If you looked for God and did not find him, you were not really looking.', why: 'The lesson would never tell people that their search was insincere. Admit that you do not know God’s timing, and point to Jesus, who came at a place and time that can be examined.' },
+
+  // More from: Science, Miracles and Faith
+  { id: 'arg-medieval-church-did-not', topicId: 'science-and-faith', verdict: 'sound', claim: 'The medieval church did not teach that the earth was flat.', why: 'Bede and Thomas Aquinas took a round earth for granted. The story that churchmen opposed Columbus on that ground owes much to Washington Irving’s biography of 1828.' },
+  { id: 'arg-galileos-trial-about-politics', topicId: 'science-and-faith', verdict: 'overstated', claim: 'Galileo’s trial was about politics and personalities, not about his science.', why: 'Those played a part. But church leaders made him take back his view that the earth moves, and they were wrong. Say so plainly, then point to the wider record.' },
+  { id: 'arg-you-cannot-take-bible', topicId: 'science-and-faith', verdict: 'avoid', claim: 'You cannot take the Bible seriously and also believe that the earth is old.', why: 'Christians who take the Bible seriously hold different views on this. Do not let it become the barrier. Keep to the central question: did Jesus rise from the dead?' },
+
+  // More from: Reliability of the New Testament
+  { id: 'arg-manuscripts-new-testament-more', topicId: 'reliability-of-scripture', verdict: 'sound', claim: 'The manuscripts of the New Testament have more differences among them than the New Testament has words.', why: 'They do, because there are so many copies to compare. Most differences are spelling, word order or plain slips, and no core doctrine depends on a disputed reading.' },
+  { id: 'arg-matthew-mark-luke-give', topicId: 'reliability-of-scripture', verdict: 'overstated', claim: 'Matthew, Mark and Luke give us three independent witnesses to whatever all three report.', why: 'Most scholars think Matthew and Luke used Mark, so where they follow him, do not count three. Point to the lines that are independent, such as Mark, John and Paul’s letters.' },
+  { id: 'arg-bart-ehrman-just-angry', topicId: 'reliability-of-scripture', verdict: 'avoid', claim: 'Bart Ehrman is just an angry unbeliever, so his arguments can be set aside.', why: 'The lesson calls him a serious scholar, and he is firm that Jesus lived and was crucified under Pilate. Ask which claim is meant, and answer that one.' },
+
+  // More from: How We Got the Bible
+  { id: 'arg-king-james-bible-some', topicId: 'how-we-got-the-bible', verdict: 'sound', claim: 'The King James Bible has some verses that the much older manuscripts do not have.', why: 'Its translators worked from a printed text based on a handful of late manuscripts. Modern Bibles move those verses to the footnotes, and no teaching rests on them.' },
+  { id: 'arg-constantine-never-had-anything', topicId: 'how-we-got-the-bible', verdict: 'overstated', claim: 'Constantine never had anything to do with the making of Bibles.', why: 'Around AD 330 he ordered fifty copies of the Scriptures for Constantinople. But his letter names no books. Say that he paid for the copying and chose nothing.' },
+  { id: 'arg-if-isaiah-714-not', topicId: 'how-we-got-the-bible', verdict: 'avoid', claim: 'If Isaiah 7:14 is not translated “virgin,” Christians lose the virgin birth.', why: 'The virgin birth does not hang on how Isaiah is translated. Matthew and Luke each say directly that Mary conceived before she had been with a man.' },
+
+  // More from: Disputed Translations
+  { id: 'arg-bible-this-app-quotes', topicId: 'disputed-translations', verdict: 'sound', claim: 'In the Bible that this app quotes, Wisdom says that the LORD “created” her (Proverbs 8:22).', why: 'The Berean Standard Bible has “created me,” though the Hebrew verb usually means to get or acquire. Say so freely: the chapter is a poem that pictures wisdom as a woman.' },
+  { id: 'arg-start-word-pierced-psalm', topicId: 'disputed-translations', verdict: 'avoid', claim: 'Start with the word “pierced” in Psalm 22:16 when you want to show that the cross was foretold.', why: 'The wording of that line is disputed, and the New Testament never quotes it, so do not build on it. It quotes the psalm for the cry from the cross and the dividing of the clothes.' },
+  { id: 'arg-rest-case-john-858', topicId: 'disputed-translations', verdict: 'avoid', claim: 'Rest the case for John 8:58 on Exodus 3:14, where God gives his name as “I am.”', why: 'In Greek the name there is “I am the One who is,” and the weight falls on the second half. The closer parallels are in Isaiah, where the LORD says “I am He” (Isaiah 41:4; 43:10).' },
+
+  // More from: Whose Bible? The Canons Compared
+  { id: 'arg-jewish-bible-counts-only', topicId: 'canons-compared', verdict: 'sound', claim: 'The Jewish Bible counts only 24 books, but nothing in the Protestant Old Testament is missing from it.', why: 'The content is the same. The count is lower because books are joined: Samuel is one book, Ezra and Nehemiah are one, and so are the twelve shorter prophets.' },
+  { id: 'arg-every-christian-church-always', topicId: 'canons-compared', verdict: 'overstated', claim: 'Every Christian church has always had the same twenty-seven books in its New Testament.', why: 'Nearly so. But the old Syriac New Testament had twenty-two books, and one Ethiopian count adds books of church order. In neither case is a Gospel or a letter of Paul in question.' },
+  { id: 'arg-muslims-ten-qurans-they', topicId: 'canons-compared', verdict: 'avoid', claim: 'Muslims have ten Qurans, so they are in no position to talk about our different Bibles.', why: 'The ten accepted readings are a different kind of difference, and the lesson says not to score points with either. Say that the four Gospels are the same in every Christian Bible.' },
+
+  // More from: The Apocrypha: Books Between the Testaments
+  { id: 'arg-no-council-rabbis-at', topicId: 'old-testament-apocrypha', verdict: 'sound', claim: 'No council of rabbis at Jamnia fixed the Hebrew canon in about AD 90.', why: 'Older books say that one did, but scholars no longer hold that view. The Mishnah records rabbis debating a few books, and no council drawing up a list.' },
+  { id: 'arg-athanasius-had-same-old', topicId: 'old-testament-apocrypha', verdict: 'overstated', claim: 'Athanasius had the same Old Testament that Protestants have today.', why: 'He did put Tobit, Judith, Wisdom and Sirach outside the canon. But he counted Baruch and left Esther out. Call on him for one point: the distinction is far older than Luther.' },
+  { id: 'arg-tobit-cannot-be-from', topicId: 'old-testament-apocrypha', verdict: 'avoid', claim: 'Tobit cannot be from God, because it says that giving to the poor purges away sin.', why: 'The undisputed books can speak in a similar way (Proverbs 16:6; 1 Peter 4:8). Say how the New Testament orders the two: grace first, and good works as its fruit.' },
+
+  // More from: The Other Gospels
+  { id: 'arg-some-serious-scholars-think', topicId: 'other-gospels', verdict: 'sound', claim: 'Some serious scholars think that part of the Gospel of Thomas may go back to the first century.', why: 'Helmut Koester and April DeConick are among them, and you should say so. Most scholars still date the book as we have it to the second century, and it is silent about the cross.' },
+  { id: 'arg-monks-buried-nag-hammadi', topicId: 'other-gospels', verdict: 'overstated', claim: 'Monks buried the Nag Hammadi books after Athanasius warned against apocryphal books.', why: 'That is a common suggestion, and it may be right, but nobody knows who buried them or why. Say that the churches had set such books aside about two hundred years earlier.' },
+  { id: 'arg-best-steer-people-away', topicId: 'other-gospels', verdict: 'avoid', claim: 'It is best to steer people away from the other gospels, since reading them only sows doubt.', why: 'The lesson says the opposite: encourage people to read them. They are short and in print. Then invite them to read Mark or Luke in the same week and compare.' },
+
+  // More from: Books at the Edge of the Bible
+  { id: 'arg-irenaeus-quoted-shepherd-hermas', topicId: 'edges-of-the-canon', verdict: 'sound', claim: 'Irenaeus quoted the Shepherd of Hermas as Scripture, though it is not in our New Testament.', why: 'So did Clement of Alexandria, for the edge of the canon was fuzzy. An early list says that the Shepherd ought to be read, but that it came after the time of the apostles.' },
+  { id: 'arg-jude-does-no-more', topicId: 'edges-of-the-canon', verdict: 'overstated', claim: 'Jude does no more with Enoch than Paul does when he quotes a Greek poet.', why: 'Both quote a line as true. But Jude says that Enoch “prophesied,” which is stronger. Say that one quotation cannot settle the standing of the whole book.' },
+  { id: 'arg-hebrews-belongs-new-testament', topicId: 'edges-of-the-canon', verdict: 'avoid', claim: 'Hebrews belongs in the New Testament because the apostle Paul wrote it.', why: 'The letter names no author, and few scholars now think that Paul wrote it. Say that its writer had the message from “those who heard Him” (Hebrews 2:3) and knew Timothy.' },
+
+  // More from: Ancient Writers Outside the Bible
+  { id: 'arg-paul-had-met-james', topicId: 'ancient-writers', verdict: 'sound', claim: 'Paul had met James, “the Lord’s brother,” and was writing within about twenty-five years of the crucifixion.', why: 'Paul says so himself (Galatians 1:19). People do not meet the brother of a myth, and most figures of the ancient world have no sources so close to them.' },
+  { id: 'arg-pliny-suetonius-lucian-give', topicId: 'ancient-writers', verdict: 'overstated', claim: 'Pliny, Suetonius and Lucian give us independent evidence for the life of Jesus.', why: 'They are evidence about the first Christians, not about his life. What they do show is how early and how widely Christ was being worshiped.' },
+  { id: 'arg-letter-from-pontius-pilate', topicId: 'ancient-writers', verdict: 'avoid', claim: 'A letter from Pontius Pilate describing Jesus has come down to us.', why: 'The letters said to be from Pilate are later inventions, like those between Jesus and King Abgar. For Jesus’ execution under Pilate, quote Tacitus.' },
+
+  // More from: Archaeology and the Bible
+  { id: 'arg-luke-uses-unusual-title', topicId: 'archaeology-and-the-bible', verdict: 'sound', claim: 'Luke uses an unusual title for the officials of Thessalonica, and inscriptions have shown that he was right.', why: 'The title is politarchs (Acts 17:6). It is almost unknown in other ancient literature, but it has turned up on inscriptions from the city and the region.' },
+  { id: 'arg-cyrus-cylinder-records-king', topicId: 'archaeology-and-the-bible', verdict: 'overstated', claim: 'The Cyrus Cylinder records that the king of Persia sent the Jews home to Jerusalem.', why: 'It does not mention the Jews. It says that he sent exiled peoples and their gods home, which is the same kind of act that Ezra describes (Ezra 1:1-4).' },
+  { id: 'arg-court-israel-shown-bone', topicId: 'archaeology-and-the-bible', verdict: 'avoid', claim: 'A court in Israel has shown that the bone box naming James, the brother of Jesus, is genuine.', why: 'Its owner was acquitted of forgery, but the judge said that this did not prove it genuine. It came from the antiquities market, and scholars are divided. Use the Pilate stone.' },
+
+  // More from: Who Is Jesus?
+  { id: 'arg-even-bart-ehrman-skeptic', topicId: 'identity-of-jesus', verdict: 'sound', claim: 'Even Bart Ehrman, a skeptic, grants that Paul thought of Christ as divine before he became human.', why: 'He says so in How Jesus Became God (2014), though he thinks that an older view lies behind Paul. Paul is our earliest source.' },
+  { id: 'arg-virtually-all-historians-agree', topicId: 'identity-of-jesus', verdict: 'overstated', claim: 'Virtually all historians agree that Jesus was crucified under Pilate and that he claimed to be God.', why: 'They agree that he lived and was crucified under Pilate. What he claimed is argued over, so make that case from Mark and from Paul’s letters.' },
+  { id: 'arg-creeds-phrase-one-substance', topicId: 'identity-of-jesus', verdict: 'avoid', claim: 'The creed’s phrase “of one substance” is taken word for word from the New Testament.', why: 'The word the council used, homoousios, is not in the Bible, and the bishops knew it. They chose it to guard what Scripture says: “the Word was God” (John 1:1).' },
+
+  // More from: Prophecy Fulfilled in Jesus
+  { id: 'arg-synagogues-own-aramaic-paraphrase', topicId: 'fulfilled-prophecy', verdict: 'sound', claim: 'The synagogue’s own Aramaic paraphrase of Micah 5:2 names the Messiah as the ruler from Bethlehem.', why: 'So the hope of a Messiah from Bethlehem was a Jewish one. Christians did not have to read it into the verse.' },
+  { id: 'arg-standard-hebrew-text-psalm', topicId: 'fulfilled-prophecy', verdict: 'avoid', claim: 'The standard Hebrew text of Psalm 22:16 says that the sufferer’s hands and feet were “pierced.”', why: 'It reads “like a lion.” The Greek translation and an early Hebrew manuscript have “they dug,” which most English Bibles give as “pierced.” Do not rest the argument on that word.' },
+  { id: 'arg-daniel-9-lets-us', topicId: 'fulfilled-prophecy', verdict: 'overstated', claim: 'Daniel 9 lets us work out the exact year in which the Messiah would begin to preach.', why: 'Christians do not agree on where the count starts, so do not press a year. Point to the order: an anointed one is cut off, and then the city and the temple are destroyed.' },
+
+  // More from: The Resurrection
+  { id: 'arg-paul-wrote-down-list', topicId: 'resurrection', verdict: 'sound', claim: 'Paul wrote down his list of people who saw the risen Jesus years before Mark wrote his Gospel.', why: 'So the appearances cannot have been added after Mark. On the dating most scholars accept, Paul received the list within a few years of the event.' },
+  { id: 'arg-nearly-all-scholars-skeptics', topicId: 'resurrection', verdict: 'overstated', claim: 'Nearly all scholars, skeptics included, now accept that the tomb of Jesus was empty.', why: 'Many do, but not nearly all: about three quarters of the publications that Gary Habermas surveyed. That is why it is not strictly one of the minimal facts.' },
+  { id: 'arg-matthew-luke-john-describe', topicId: 'resurrection', verdict: 'avoid', claim: 'Matthew, Luke and John describe the moment when Jesus rose and left the tomb.', why: 'None of the Gospels describes the resurrection itself. Their plainness is worth pointing out. For real legend, read the second-century Gospel of Peter.' },
+
+  // More from: Is Jesus the Only Way?
+  { id: 'arg-say-no-religion-sees', topicId: 'jesus-only-way', verdict: 'sound', claim: 'To say that no religion sees the whole is itself a claim to see the whole.', why: 'In the story of the blind men and the elephant, the teller can see the whole animal. The story claims for its teller what it denies to everyone else.' },
+  { id: 'arg-hell-only-ever-what', topicId: 'jesus-only-way', verdict: 'overstated', claim: 'Hell is only ever what people choose for themselves; it is not a sentence that God passes.', why: 'Choice is part of what the Bible says (John 3:16-19). It also calls hell God’s just sentence on evil, and Jesus says, “Depart from Me” (Matthew 25:41). Say both.' },
+  { id: 'arg-people-who-never-heard', topicId: 'jesus-only-way', verdict: 'avoid', claim: 'People who have never heard of Jesus have been given no light from God at all.', why: 'Everyone has some light. Creation shows God’s power (Romans 1:20), and conscience shows his law (Romans 2:14-15). People are judged by the light they had.' },
+
+  // More from: The Problem of Evil
+  { id: 'arg-best-thing-jobs-friends', topicId: 'problem-of-evil', verdict: 'sound', claim: 'The best thing that Job’s friends did for him was to sit with him and say nothing.', why: 'They sat with him for seven days, and “no one spoke a word to him” (Job 2:13). Their mistakes began when they started explaining. With someone in pain, be there and listen.' },
+  { id: 'arg-one-bibles-own-prayers', topicId: 'problem-of-evil', verdict: 'sound', claim: 'One of the Bible’s own prayers ends in the dark, with no comfort at all.', why: 'It is a psalm (Psalm 88:18). Prayers like it are there so that we have words when we have none of our own. God can bear a person’s anger.' },
+  { id: 'arg-anyone-who-calls-something', topicId: 'problem-of-evil', verdict: 'overstated', claim: 'Anyone who calls something evil has already admitted that there is a God.', why: 'To call something truly evil does assume a standard that points to God. But a skeptic may answer, “I am only using your standard, not mine.” That is fair, so have more to say.' },
+
+  // More from: Violence and Slavery in the Bible
+  { id: 'arg-pharaoh-egypt-boasted-israels', topicId: 'hard-passages', verdict: 'sound', claim: 'A pharaoh of Egypt boasted that Israel’s seed was no more, although Israel was still there.', why: 'His inscription is from the end of the thirteenth century BC. It shows how kings of that time wrote up a victory, which may bear on “leaving no survivors” in Joshua.' },
+  { id: 'arg-slavery-ancient-israel-debt', topicId: 'hard-passages', verdict: 'overstated', claim: 'Slavery in ancient Israel was debt service, and slaves went free in the seventh year.', why: 'Much of it was, and those servants did go free. But foreign slaves could be held for life (Leviticus 25:44-46). Say both, and do not dress up the hard texts.' },
+  { id: 'arg-if-nation-wicked-enough', topicId: 'hard-passages', verdict: 'avoid', claim: 'If a nation is wicked enough, Christians may act today on the commands given to Joshua.', why: 'Those commands named particular nations, in one land, in Israel’s early history. The church has nothing like them, and Jesus told his followers to love their enemies (Matthew 5:44).' },
+
+  // More from: Having the Conversation
+  { id: 'arg-you-can-admit-church', topicId: 'having-the-conversation', verdict: 'sound', claim: 'You can admit that the church has done wrong without weakening the case for Jesus.', why: 'Concede what is true, and say so when they make a good point. Nothing commends the truth like honesty about small things.' },
+  { id: 'arg-paul-always-began-from', topicId: 'having-the-conversation', verdict: 'overstated', claim: 'Paul always began from the Scriptures, whoever his hearers were.', why: 'With Jews he did. In Athens he began with an altar that he had seen in their city, and with creation and their own poets. Start where the person is, and walk toward Jesus.' },
+  { id: 'arg-if-you-lose-argument', topicId: 'having-the-conversation', verdict: 'avoid', claim: 'If you lose the argument, you have lost the person too.', why: 'People often forget who won, and remember how they were treated. If you were honest and kind when you were stuck, you can come back next week with a better answer.' },
+
+  // More from: Understanding Islam
+  { id: 'arg-if-jesus-did-not', topicId: 'islam-understanding', verdict: 'sound', claim: 'If Jesus did not die and rise again, I should not be a Christian.', why: 'Paul says that if Christ has not been raised, “your faith is futile” (1 Corinthians 15:17). The faith rests on a claim that can be tested, and it is honest to say so.' },
+  { id: 'arg-muslims-value-ibn-ishaqs', topicId: 'islam-understanding', verdict: 'overstated', claim: 'Muslims value Ibn Ishaq’s biography of Muhammad, so a report from it will settle a question with them.', why: 'They value it for the story of his life, but they hold it to a lower standard than the hadith and may reject a report from it. Say which source you are quoting.' },
+  { id: 'arg-whatever-stands-pickthalls-english', topicId: 'islam-understanding', verdict: 'avoid', claim: 'Whatever stands in Pickthall’s English Quran, words in parentheses included, is in the Arabic.', why: 'Words in parentheses are his own additions. They sometimes soften a difficulty or settle a question the Arabic leaves open, so notice them and compare a second translation.' },
+
+  // More from: Sunni, Shia and Others
+  { id: 'arg-catholics-orthodox-protestants-all', topicId: 'islam-branches', verdict: 'sound', claim: 'Catholics, Orthodox and Protestants all have the same twenty-seven books in the New Testament.', why: 'They differ at the edge of the Old Testament, over several Jewish books written before Christ. Nothing they confess about who Jesus is and what he did rests on those.' },
+  { id: 'arg-nation-islam-druze-alawites', topicId: 'islam-branches', verdict: 'overstated', claim: 'The Nation of Islam, the Druze, the Alawites and the Alevis are not Muslims at all.', why: 'They stand apart from mainstream Sunni and Twelver Shia Islam, but many of their members count themselves Muslims. Say how the teaching differs, and ask how your friend sees it.' },
+  { id: 'arg-answer-ahmadi-you-would', topicId: 'islam-branches', verdict: 'avoid', claim: 'Answer an Ahmadi as you would a Sunni, since both say that Jesus was never put on a cross.', why: 'Ahmadis teach that Jesus was crucified but survived, and later died a natural death in the East. With them you are answering the “swoon” theory instead.' },
+
+  // More from: The Islamic Dilemma
+  { id: 'arg-muhammad-once-called-torah', topicId: 'islam-dilemma', verdict: 'sound', claim: 'Muhammad once called for the Torah and gave his judgment by what was written in it.', why: 'Sahih al-Bukhari 7543 reports it. A couple was accused of adultery, the Torah was brought and read, and he judged by it. He treated the book in front of him as genuine.' },
+  { id: 'arg-quran-548-quran-calls', topicId: 'islam-dilemma', verdict: 'overstated', claim: 'In Quran 5:48 the Quran calls itself muhaymin over the earlier scripture, and the word can only mean “guardian.”', why: 'Guardian, overseer or witness is its main sense. But early commentators also gave “judge” as one of its senses, and translators differ. The same verse begins by saying that the Quran confirms that scripture.' },
+  { id: 'arg-quran-never-accuses-anyone', topicId: 'islam-dilemma', verdict: 'avoid', claim: 'The Quran never accuses anyone of writing false scripture.', why: 'Quran 2:79 condemns some who “write the Scripture with their hands.” Say instead that it reads most naturally as forgery by some, not as the rewriting of every copy.' },
+
+  // More from: The Quran Misunderstands Christianity
+  { id: 'arg-christians-reject-idea-god', topicId: 'islam-misunderstands-christianity', verdict: 'sound', claim: 'Christians reject the idea of a God with a wife as firmly as Muslims do.', why: 'The idea is blasphemous to Christians too. “Son of God” is about sharing the same nature and an eternal relationship, and it has nothing to do with biology.' },
+  { id: 'arg-quran-took-story-jesus', topicId: 'islam-misunderstands-christianity', verdict: 'overstated', claim: 'The Quran took the story of Jesus speaking in the cradle from the Arabic Infancy Gospel.', why: 'There is a parallel, but that book in its present form may be later than the Quran. Say that the Quran’s stories match legends that were in circulation.' },
+  { id: 'arg-title-mother-god-given', topicId: 'islam-misunderstands-christianity', verdict: 'avoid', claim: 'The title “Mother of God” was given to Mary to say that she is divine.', why: 'The Council of Ephesus used it in 431 to say that the child she bore is God the Son. It is a statement about Jesus and never made Mary divine.' },
+
+  // More from: Denying the Crucifixion
+  { id: 'arg-if-jesus-not-crucified', topicId: 'islam-crucifixion', verdict: 'sound', claim: 'If Jesus was not crucified, then he was wrong about his own death.', why: 'He said more than once that he would be killed and rise again (Mark 8:31; 9:31; 10:33-34). To deny the cross is to say that he was a false prophet on this point.' },
+  { id: 'arg-muslims-all-believe-another', topicId: 'islam-crucifixion', verdict: 'overstated', claim: 'Muslims all believe that another man was made to look like Jesus and was crucified in his place.', why: 'Many do, but some Muslim writers read Quran 4:157 in other ways, and the verse mentions no other man. Ask how your friend understands it before you answer.' },
+  { id: 'arg-no-one-before-muhammads', topicId: 'islam-crucifixion', verdict: 'avoid', claim: 'No one before Muhammad’s time ever said that another man was crucified in Jesus’ place.', why: 'Irenaeus reports it of Basilides, a second-century teacher in Egypt. Point out that no eyewitness is cited, and that Basilides denied that Christ was truly human.' },
+
+  // More from: Testing Muhammad’s Prophethood
+  { id: 'arg-bible-records-davids-sin', topicId: 'islam-muhammad-tested', verdict: 'sound', claim: 'That the Bible records David’s sin so openly is a point in its favor.', why: 'A people that invents its own scriptures makes its heroes look good. The Bible never presents David as the perfect example, and its point is that every prophet needs a Savior.' },
+  { id: 'arg-quran-muhammad-told-say', topicId: 'islam-muhammad-tested', verdict: 'sound', claim: 'In the Quran, Muhammad is told to say that he does not know what will be done with him.', why: 'The words are in Quran 46:9. Expect the reply that Quran 48:2 later promised him forgiveness, and ask what assurance your friend has.' },
+  { id: 'arg-muhammads-words-about-aorta', topicId: 'islam-muhammad-tested', verdict: 'overstated', claim: 'Muhammad’s words about his aorta prove that he failed the test the Quran sets for him.', why: 'The Quran and the hadith use different Arabic words, and al-Bukhari quotes the report without his own full chain. Put it as a question and not as a proof.' },
+  { id: 'arg-muhammad-terrified-first-revelation', topicId: 'islam-muhammad-tested', verdict: 'avoid', claim: 'Muhammad was terrified by the first revelation, and a true prophet would not have been afraid.', why: 'Isaiah and Daniel trembled too (Isaiah 6:5; Daniel 10:8-9). If you raise that night at all, ask where his assurance came from, and do not press it hard.' },
+  { id: 'arg-bible-says-mary-about', topicId: 'islam-muhammad-tested', verdict: 'avoid', claim: 'The Bible says that Mary was about twelve when she was betrothed to Joseph.', why: 'The Bible gives no age for her. The number comes from the Protevangelium of James, a second-century legend that the church never accepted as Scripture.' },
+
+  // More from: Muhammad as a Military Leader
+  { id: 'arg-jews-were-often-safer', topicId: 'islam-muhammad-warfare', verdict: 'sound', claim: 'Jews were often safer under Muslim rulers than they were in medieval Europe.', why: 'Christians should be ashamed of that, and it is right to say so. It is also fair to add that the terms were those of Quran 9:29, tribute paid while “being brought low.”' },
+  { id: 'arg-we-know-between-six', topicId: 'islam-muhammad-warfare', verdict: 'overstated', claim: 'We know that between six and nine hundred men of Banu Qurayza were put to death.', why: 'Those figures come from Ibn Ishaq, and one sound hadith says four hundred. The number is uncertain, but the Quran and Bukhari both speak of the event (Quran 33:26).' },
+  { id: 'arg-quran-95-tells-muslims', topicId: 'islam-muhammad-warfare', verdict: 'avoid', claim: 'Quran 9:5 tells Muslims to kill any unbeliever they come across.', why: 'It is about the polytheists of Arabia. The verse before it exempts those who kept their treaties, and the verse after it protects any who ask. Read all three together.' },
+
+  // More from: From Recitation to Book
+  { id: 'arg-most-new-testament-written', topicId: 'islam-quran-oral', verdict: 'sound', claim: 'Most of the New Testament was written down while people who had seen the events were still alive.', why: 'Its writers point to eyewitnesses (Luke 1:1-4; 1 John 1:1-3). The books were then copied so widely that no one could control or destroy the variants.' },
+  { id: 'arg-only-four-men-muhammads', topicId: 'islam-quran-oral', verdict: 'overstated', claim: 'Only four men in Muhammad’s lifetime had learned the whole Quran.', why: 'Anas says so in Sahih al-Bukhari 5004, but “none but four” can hardly be a full count. Say that the sources name only a handful, and that they did not all recite alike.' },
+  { id: 'arg-seven-ways-reciting-quran', topicId: 'islam-quran-oral', verdict: 'avoid', claim: 'The seven ways of reciting the Quran were only seven dialects of Arabic.', why: 'Umar and Hisham were both of Quraish, and still they recited Surah 25 differently. The Muslim scholar Ibn al-Jazari made that very point against the dialect theory.' },
+
+  // More from: Uthman’s Standard Text and the Missing Verses
+  { id: 'arg-umar-said-verse-stoning', topicId: 'islam-quran-preservation', verdict: 'sound', claim: 'Umar said that a verse on stoning was sent down to Muhammad, and it is not in the Quran today.', why: 'Sahih Muslim 1691 reports it, and says that they recited the verse and learned it. Many Muslims answer that its wording was abrogated and its ruling kept.' },
+  { id: 'arg-verses-quran-were-lost', topicId: 'islam-quran-preservation', verdict: 'overstated', claim: 'Verses of the Quran were lost for good because an animal ate the only sheet they were on.', why: 'There is such a report from Aisha, graded hasan. But some scholars reject it, and others say these verses had already been withdrawn. Sahih Muslim 1452 is better ground.' },
+  { id: 'arg-every-printed-quran-world', topicId: 'islam-quran-preservation', verdict: 'avoid', claim: 'Every printed Quran in the world today is word for word the same.', why: 'The Hafs and Warsh readings, both accepted by Muslims, differ in some words and letters. In Quran 43:19 one calls the angels “servants to” God and the other says they are “with” him.' },
+
+  // More from: What the Manuscripts Show
+  { id: 'arg-no-complete-quran-survives', topicId: 'islam-quran-manuscripts', verdict: 'sound', claim: 'No complete Quran survives from the lifetime of Muhammad or of Uthman.', why: 'Scholars date the famous copies in Istanbul and Tashkent after Uthman’s death, and the Birmingham find is only two leaves.' },
+  { id: 'arg-corrections-early-quran-manuscripts', topicId: 'islam-quran-manuscripts', verdict: 'overstated', claim: 'The corrections in early Quran manuscripts show that the text was still being changed after Uthman.', why: 'Daniel Brubaker argues for something like this, but his reviewer Hythem Sidky calls it unproven. Many of the corrections are ordinary slips being fixed.' },
+  { id: 'arg-text-underneath-sanaa-page', topicId: 'islam-quran-manuscripts', verdict: 'avoid', claim: 'The text underneath the Sana‘a page was scraped off to hide it from other Muslims.', why: 'Why it was erased is not known. The parchment may have been worn or damaged, or the text may have become obsolete. Speak of what the writing says, not of motives.' },
+  { id: 'arg-our-earliest-piece-gospel', topicId: 'islam-quran-manuscripts', verdict: 'avoid', claim: 'Our earliest piece of a Gospel is closer in years to Jesus than any Quran leaf is to Muhammad.', why: 'In years the Quran’s earliest fragments stand closer to its beginning, and it is right to grant that. Say instead that many uncontrolled copies can be checked against each other.' },
+
+  // More from: One Quran? The Readings in Print Today
+  { id: 'arg-even-written-copies-quran', topicId: 'islam-quran-readings', verdict: 'sound', claim: 'Even the written copies of the Quran sent out to the different cities were not identical to the letter.', why: 'Early Muslim scholars recorded about forty places where they differed by a letter or a short word. Many hold that this was done on purpose; either way, the copies differed.' },
+  { id: 'arg-seven-readings-quran-seven', topicId: 'islam-quran-readings', verdict: 'avoid', claim: 'The seven readings of the Quran are the seven ways that Muhammad speaks of in the hadith.', why: 'Muslim scholars say firmly that they are not. The seven readers had not been born when the Prophet spoke, and Ibn Mujahid was the first to gather them together.' },
+  { id: 'arg-hafs-text-one-most', topicId: 'islam-quran-readings', verdict: 'overstated', claim: 'The Hafs text is the one most Muslims know only because it was chosen for the Cairo edition of 1924.', why: 'Print carried it much further, but the great change came earlier, when the Ottoman empire adopted Hafs in the sixteenth century. Credit both the empire and the printed edition.' },
+
+  // More from: Does the Quran Contradict Itself?
+  { id: 'arg-stoning-adultery-hadith-islamic', topicId: 'islam-quran-consistency', verdict: 'sound', claim: 'Stoning for adultery is in the hadith and in Islamic law, but it is not in the Quran.', why: 'The Quran’s stated penalty is a hundred lashes (Quran 24:2). Umar himself feared that people would look for a verse of stoning in the Quran and not find it.' },
+  { id: 'arg-muslim-scholars-agree-verse', topicId: 'islam-quran-consistency', verdict: 'overstated', claim: 'Muslim scholars agree that the verse “There is no compulsion in religion” was abrogated by later verses.', why: 'Some classical commentators said so. Others, al-Tabari among them, held that it was never abrogated and covers the People of the Scripture. Say “some,” not all.' },
+  { id: 'arg-when-muslims-harmonize-two', topicId: 'islam-quran-consistency', verdict: 'avoid', claim: 'When Muslims harmonize two verses that seem to clash, they are only making excuses.', why: 'Harmonizing is legitimate, and Christians do it with the Gospels. Ask instead whether an explanation comes from the text or has to be added to it, and use one rule for both books.' },
+
+  // More from: History in the Quran: Hard Questions
+  { id: 'arg-quran-says-gospel-promises', topicId: 'islam-quran-history', verdict: 'sound', claim: 'The Quran says that the Gospel promises Paradise to those who fight for Allah, and the Gospel has no such promise.', why: 'That is Quran 9:111. Jesus told Peter to put away his sword and taught, “Love your enemies” (Matthew 5:44). Paradise is promised to those who trust in Christ.' },
+  { id: 'arg-early-muslim-commentators-all', topicId: 'islam-quran-history', verdict: 'overstated', claim: 'The early Muslim commentators all held that Isaac was the son whom Abraham was told to sacrifice.', why: 'They were divided. Al-Tabari sets out both views and judges that Isaac fits the plain sense of the Quran better. Most Muslims today hold that it was Ishmael.' },
+  { id: 'arg-muslims-never-had-answer', topicId: 'islam-quran-history', verdict: 'avoid', claim: 'Muslims have never had an answer to why the Quran calls Mary “sister of Aaron.”', why: 'A hadith gives Muhammad’s own answer: people used to be named after earlier prophets and righteous men. State it fairly, then ask whether it also covers “daughter of Imran.”' },
+
+  // More from: Stories the Quran Shares with Older Writings
+  { id: 'arg-muhammad-took-some-what', topicId: 'islam-quran-sources', verdict: 'avoid', claim: 'Muhammad took some of what he taught about Jesus from the Gospel of Barnabas.', why: 'That book is a much later forgery. Its only manuscripts date from the late 1500s and after, and it contradicts the Quran by having Jesus deny that he is the Messiah.' },
+  { id: 'arg-raven-teaches-cain-how', topicId: 'islam-quran-sources', verdict: 'overstated', claim: 'The raven that teaches Cain how to bury Abel shows that the Quran drew on an older Jewish book.', why: 'A raven does teach burial in Jewish legend, but the book that records it was completed after Islam began. The saying in Quran 5:32 is the stronger example.' },
+  { id: 'arg-qurans-own-words-prove', topicId: 'islam-quran-sources', verdict: 'overstated', claim: 'The Quran’s own words prove that a foreigner taught Muhammad his message.', why: 'The Quran records that his opponents made this charge (Quran 16:103), and it denies it. That is testimony from his own time that stories were heard around him, not proof of one teacher.' },
+  { id: 'arg-muhammad-did-not-need', topicId: 'islam-quran-sources', verdict: 'sound', claim: 'Muhammad did not need to be able to read to know stories that are found in older Jewish and Christian books.', why: 'The stories circulated by word of mouth among Jews and Christians in Arabia. The differences in detail are what retelling by word of mouth produces.' },
+  { id: 'arg-only-muslims-tell-story', topicId: 'islam-quran-sources', verdict: 'avoid', claim: 'Only Muslims tell the story of Mary growing up in the temple. No Christian has ever believed it.', why: 'Catholic and Orthodox Christians keep a feast of Mary’s entry into the temple. Say only that the story comes from a later book and not from the New Testament.' },
+
+  // More from: Can the Hadith Be Trusted?
+  { id: 'arg-muslim-scholars-themselves-say', topicId: 'islam-hadith-reliability', verdict: 'sound', claim: 'Muslim scholars themselves say that false hadith were made up in large numbers.', why: 'They acknowledge it openly, and give political, sectarian and personal reasons for it. That is why they built a whole discipline to sift out forgeries.' },
+  { id: 'arg-muslim-who-set-aside', topicId: 'islam-hadith-reliability', verdict: 'sound', claim: 'A Muslim who set aside every hadith would not know from the Quran how many times a day to pray.', why: 'The Quran commands prayer without giving the number or the form. The details of the five daily prayers come from the hadith, so their reliability is no side issue.' },
+  { id: 'arg-nobody-wrote-down-any', topicId: 'islam-hadith-reliability', verdict: 'overstated', claim: 'Nobody wrote down any of Muhammad’s sayings until two centuries after his death.', why: 'Some companions kept notes, and smaller collections came earlier. Say that most hadith were passed on by word of mouth, and that the authoritative collections came about two centuries later.' },
+  { id: 'arg-albukhari-looked-at-600000', topicId: 'islam-hadith-reliability', verdict: 'overstated', claim: 'Al-Bukhari looked at 600,000 reports about Muhammad and found that nearly all of them were false.', why: 'Muslim tradition does give that figure, but it counts each chain as a separate narration. He did not claim that everything he left out was false.' },
+  { id: 'arg-muslim-study-chains-narrators', topicId: 'islam-hadith-reliability', verdict: 'avoid', claim: 'The Muslim study of chains of narrators was only for show, and we need not take it seriously.', why: 'It was a serious effort, and Muslim scholars deserve credit for it. Say instead that a chain shows who claimed to pass a report on, not that the report is true.' },
+
+  // More from: Early Writers Outside Islam
+  { id: 'arg-decades-no-outside-writer', topicId: 'islam-outside-writers', verdict: 'overstated', claim: 'For decades no outside writer mentions a Muslim holy book, so there was no Quran yet.', why: 'The silence is real, but arguments from what a writer leaves out are weak. Leaves of the Quran have been dated by radiocarbon to the seventh century.' },
+  { id: 'arg-christian-monk-who-had', topicId: 'islam-outside-writers', verdict: 'avoid', claim: 'A Christian monk who had left the true faith taught Muhammad and wrote the Quran for him.', why: 'That comes from later Christian legends. They are polemic, just as the Muslim story of the monk Bahira is praise, and the lesson does not rely on either.' },
+
+  // More from: Archaeology and the Origins of Islam
+  { id: 'arg-dome-rock-words-some', topicId: 'islam-archaeology', verdict: 'overstated', claim: 'The Dome of the Rock words some verses differently, which proves that the Quran was not yet fixed.', why: 'The wording does differ in places. Some scholars see a text not yet fixed, while others think the builders adapted a text they knew. Say that the question is open.' },
+  { id: 'arg-quran-does-not-say', topicId: 'islam-archaeology', verdict: 'sound', claim: 'The Quran does not say that Pharaoh’s body would be lost and then found again in modern times.', why: 'Quran 10:92 says that his body is saved as a sign to those who come later. Classical commentators took this to mean that the sea cast it up, so that Israel could see he was dead.' },
+
+  // More from: The Night Journey
+  { id: 'arg-night-journey-not-quran', topicId: 'islam-night-journey', verdict: 'overstated', claim: 'The Night Journey is not in the Quran. It is known only from the hadith and the biography.', why: 'The Quran does give it one verse (Quran 17:1). Say that the verse does not name Jerusalem or mention an ascent, and that the other details come from the hadith and the biography.' },
+  { id: 'arg-even-within-sahih-albukhari', topicId: 'islam-night-journey', verdict: 'sound', claim: 'Even within Sahih al-Bukhari, the accounts of the Night Journey begin in different places.', why: 'In one Muhammad is lying beside the Kaaba, and in another he is in his house when the roof is opened. The usual Muslim answer is to fit the accounts together as one journey.' },
+
+  // More from: The Farthest Mosque
+  { id: 'arg-first-inscriptions-dome-rock', topicId: 'islam-farthest-mosque', verdict: 'overstated', claim: 'The first inscriptions in the Dome of the Rock leave out the Night Journey, so Muslims had not yet linked it to Jerusalem.', why: 'They do leave it out, and some scholars draw that conclusion. Others disagree, and the earliest surviving Muslim commentaries read the verse as Jerusalem. Call it an open question.' },
+  { id: 'arg-muslim-scholars-no-answer', topicId: 'islam-farthest-mosque', verdict: 'avoid', claim: 'Muslim scholars have no answer to the hadith that puts forty years between the Kaaba and al-Aqsa.', why: 'Ibn al-Jawzi and Ibn Hajar answered long ago that it speaks of the first foundations. The answer is possible. Say instead that it needs help from outside the Quran.' },
+
+  // More from: Is Muhammad Foretold in the Bible?
+  { id: 'arg-holy-spirit-came-into', topicId: 'islam-muhammad-in-bible', verdict: 'overstated', claim: 'The Holy Spirit came into the world for the first time on the day of Pentecost.', why: 'Pentecost was new, but the Spirit was active in the Old Testament. What Jesus promised was a new indwelling: “He abides with you and will be in you” (John 14:17).' },
+  { id: 'arg-hebrew-word-some-read', topicId: 'islam-muhammad-in-bible', verdict: 'sound', claim: 'The Hebrew word that some read as Muhammad’s name is used elsewhere in the Bible for treasures carried off by enemies.', why: 'It is an ordinary noun for something desirable or precious, as in 1 Kings 20:6 and Lamentations 1:10. In the Song of Songs it describes a bridegroom.' },
+  { id: 'arg-muslim-no-good-reason', topicId: 'islam-muhammad-in-bible', verdict: 'avoid', claim: 'A Muslim has no good reason to look for Muhammad in the Bible, so the question is not worth answering.', why: 'The Quran itself says that he is found in the Torah and the Gospel (Quran 7:157), so the question is fair. Open the passages together and read them in context.' },
+
+  // More from: The Quran’s Literary Challenge & Prophecy
+  { id: 'arg-quran-itself-records-some', topicId: 'islam-quran-challenge', verdict: 'sound', claim: 'The Quran itself records that some of its opponents said they could produce something like it.', why: 'It is in Quran 8:31: “We have heard. If we wish we can speak the like of this.” So it is not true that its first hearers all admitted that they could not match it.' },
+  { id: 'arg-sentence-umars-now-surah', topicId: 'islam-quran-challenge', verdict: 'overstated', claim: 'A sentence of Umar’s is now in Surah 66, almost word for word, so a human being has met the Quran’s challenge.', why: 'The hadith does tell this (Sahih al-Bukhari 402). But his sentence is only part of a verse, and the challenge asks for a surah. Say that the gap is smaller than claimed.' },
+  { id: 'arg-verses-about-romans-came', topicId: 'islam-quran-challenge', verdict: 'avoid', claim: 'The verses about the Romans came down after their victory, so they were never a prediction at all.', why: 'One report says so (Jami at-Tirmidhi 3192), but it rests on an unusual reading, so do not lean on it. Grant the usual dating and show how loose the numbers are.' },
+
+  // More from: Scientific Miracles in the Quran?
+  { id: 'arg-quran-41912-earth-made', topicId: 'islam-scientific-miracles', verdict: 'sound', claim: 'In Quran 41:9-12 the earth is made before the stars, though the oldest stars are billions of years older than the earth.', why: 'The passage sets lamps in the heaven only after the earth has its mountains and food. Be fair: Genesis 1 also names the dry land first, and neither is a lesson in astronomy.' },
+  { id: 'arg-quran-8667-plainly-wrong', topicId: 'islam-scientific-miracles', verdict: 'overstated', claim: 'Quran 86:6-7 is plainly wrong about where semen comes from, however the verse is translated.', why: '“Loins” is a looser reading that makes the mistake less plain, so do not press this verse hard. It is enough to say that on neither reading is it exact science.' },
+  { id: 'arg-story-professor-keith-moore', topicId: 'islam-scientific-miracles', verdict: 'avoid', claim: 'The story that Professor Keith Moore vouched for the Quran’s account of the embryo was made up.', why: 'He did say that it could not have been known in the seventh century, as in the 1983 edition of his textbook “with Islamic Additions.” But his later standard editions give the Quran only a short paragraph.' },
+
+  // More from: Jesus: More Than a Prophet
+  { id: 'arg-jesus-accepted-worship-though', topicId: 'islam-jesus-more-than-prophet', verdict: 'sound', claim: 'Jesus accepted worship, though Peter and an angel each refused it.', why: 'The disciples worshiped him, and he did not correct Thomas (John 20:28). The Greek word can also mean bowing to a king, so it is the contrast that carries the point.' },
+  { id: 'arg-all-peoples-serve-son', topicId: 'islam-jesus-more-than-prophet', verdict: 'overstated', claim: 'All peoples “serve” the Son of Man in Daniel 7:14, and that one word proves that he is divine.', why: 'It is the word Daniel uses for serving God. But some translations have the saints served with the same word in verse 27. The clouds of heaven are the stronger point.' },
+  { id: 'arg-isaiah-96-calls-promised', topicId: 'islam-jesus-more-than-prophet', verdict: 'avoid', claim: 'Isaiah 9:6 calls the promised child “Everlasting Father,” so Jesus and God the Father are the same person.', why: 'The title describes how he cares for his people, as a king is a father to his nation. The Son is not the Father. Point to “Mighty God” in the same verse.' },
+
+  // More from: The Cross and Resurrection
+  { id: 'arg-if-jesus-not-crucified-2', topicId: 'islam-cross-resurrection', verdict: 'sound', claim: 'If Jesus was not crucified, then he was wrong about the central fact of his own mission.', why: 'He told his disciples again and again that he would be killed and rise (Mark 8:31; 9:31; 10:33-34). It is a fair question to put to Muslims, who honor him as a prophet.' },
+  { id: 'arg-when-daniel-926-says', topicId: 'islam-cross-resurrection', verdict: 'overstated', claim: 'When Daniel 9:26 says that “the Messiah will be cut off,” every scholar agrees that it means Jesus.', why: 'Christians do read it of Jesus, but critical scholars and the notes of the New American Bible apply it to the high priest Onias III. Be ready for that reply.' },
+  { id: 'arg-none-jesus-own-followers', topicId: 'islam-cross-resurrection', verdict: 'avoid', claim: 'None of Jesus’ own followers saw him die. The only witnesses of the crucifixion were his enemies.', why: 'Most of the disciples had fled, but not all. The disciple Jesus loved, Mary his mother and other women stood by the cross (John 19:25-27), and John writes as an eyewitness (John 19:35).' },
+
+  // More from: Salvation: Scales or Grace?
+  { id: 'arg-quran-tells-muhammad-say', topicId: 'islam-gospel-of-grace', verdict: 'sound', claim: 'The Quran tells Muhammad to say that he does not know what will be done with him.', why: 'It is in Quran 46:9. Be fair when you use it: Muslims reply that Quran 48:2 later promised him forgiveness. But that promise was made to Muhammad, not to every Muslim.' },
+  { id: 'arg-islam-gives-muslim-no', topicId: 'islam-gospel-of-grace', verdict: 'overstated', claim: 'Islam gives a Muslim no promise of Paradise at all.', why: 'Quran 4:122 promises gardens to those who believe and do righteous deeds. Say instead that no Muslim today can know in advance which way the scales will fall, or whether mercy will be given.' },
+  { id: 'arg-martin-luther-troubled-letter', topicId: 'islam-gospel-of-grace', verdict: 'avoid', claim: 'Martin Luther was so troubled by the letter of James that he left it out of his Bible.', why: 'In 1522 he did call it “an epistle of straw” beside books like Romans, and he was wrong to put it that way. But every edition of his Bible included James.' },
+
+  // More from: Answering: “The Trinity Is Polytheism”
+  { id: 'arg-word-trinity-not-bible', topicId: 'islam-trinity', verdict: 'sound', claim: 'The word “Trinity” is not in the Bible, and a Christian can say so without giving anything up.', why: 'The word tawhid is not in the Quran either, yet it sums up what the Quran teaches. What matters is whether the teaching is there, not the word.' },
+  { id: 'arg-sunni-muslims-also-confess', topicId: 'islam-trinity', verdict: 'sound', claim: 'Sunni Muslims also confess something eternal that is distinct from God’s essence and yet is not a second god.', why: 'Sunni teaching is that Allah’s speech is uncreated, and that his attributes are “not He, nor other than He.” The two doctrines are not the same, but distinction within one God is not in itself polytheism.' },
+  { id: 'arg-quran-5116-defines-trinity', topicId: 'islam-trinity', verdict: 'overstated', claim: 'Quran 5:116 defines the Trinity as God, Jesus and Mary, so the Quran is attacking something no Christian believes.', why: 'Grant that the verse need not be defining the Trinity. Say instead that nowhere does the Quran mention the Father, the Son and the Holy Spirit as one God.' },
+  { id: 'arg-king-james-version-1', topicId: 'islam-trinity', verdict: 'avoid', claim: 'The King James Version of 1 John 5:7 names the Father, the Word and the Holy Spirit, and that proves the Trinity.', why: 'That wording is a late addition, missing from every early Greek manuscript. Use Matthew 28:19, 2 Corinthians 13:14 and John 1:1, which are secure.' },
+  { id: 'arg-best-way-explain-how', topicId: 'islam-trinity', verdict: 'avoid', claim: 'The best way to explain how God is one and three is to find something in nature that is like it.', why: 'The lesson offers no such picture, because everything in creation falls short of the Creator. Show where Scripture teaches it, starting with the Angel of the LORD.' },
+
+  // More from: Answering: “Jesus Never Claimed to Be God”
+  { id: 'arg-when-jesus-said-i', topicId: 'islam-deity-objections', verdict: 'sound', claim: 'When Jesus said, “I and the Father are one,” those who heard him took it as a claim to be God.', why: 'They picked up stones “because You, who are a man, declare Yourself to be God” (John 10:33). He did not withdraw it, and they tried again to seize him (John 10:39).' },
+  { id: 'arg-father-greater-than-son', topicId: 'islam-deity-objections', verdict: 'overstated', claim: 'The Father is greater than the Son as a president is greater than a citizen, and that picture explains the Trinity.', why: 'The picture shows only that rank and nature are different things, and there it stops. A president and a citizen are two beings, while the Father and the Son are one God.' },
+  { id: 'arg-mark-1332-jesus-puts', topicId: 'islam-deity-objections', verdict: 'avoid', claim: 'In Mark 13:32 Jesus puts himself above the angels, and that shows a Muslim that he is more than a man.', why: 'In the Quran the angels bow to Adam (Quran 2:34), so do not rest the point there. Point to what he calls himself in that verse: “the Son,” beside “the Father.”' },
+
+  // More from: Answering: “No One Can Bear Another’s Sins”
+  { id: 'arg-islams-own-sources-use', topicId: 'islam-atonement', verdict: 'sound', claim: 'Islam’s own sources use the language of ransom: a hadith in Sahih Muslim speaks of a ransom from the Fire.', why: 'It is Sahih Muslim 2767. Use it only to show that ransom is not unjust in itself. Muslim scholars read it to mean that the disbeliever is in Hell for his own disbelief, and nobody carries another’s sin.' },
+  { id: 'arg-judge-who-steps-down', topicId: 'islam-atonement', verdict: 'overstated', claim: 'A judge who steps down and pays a guilty man’s fine is an exact picture of what happened at the cross.', why: 'The picture helps, but it breaks down: guilt cannot pass between strangers. The Bible rests on something closer, Christ as the head of a new humanity (Romans 5:19).' },
+  { id: 'arg-because-jesus-god-god', topicId: 'islam-atonement', verdict: 'avoid', claim: 'Because Jesus is God, God ceased to exist from the cross until the resurrection.', why: 'Death in the Bible is the separation of soul and body, not ceasing to exist. God the Son died in his human nature, and the divine nature did not perish.' },
+
+  // More from: Answering: “The Bible Has Been Corrupted”
+  { id: 'arg-catholics-protestants-orthodox-all', topicId: 'islam-bible-corruption', verdict: 'sound', claim: 'Catholics, Protestants and Orthodox all have the same twenty-seven books in the New Testament.', why: 'The difference is a handful of Jewish writings from before Jesus. None of the disputed books changes who Jesus is or what he did.' },
+  { id: 'arg-differences-among-new-testament', topicId: 'islam-bible-corruption', verdict: 'overstated', claim: 'The differences among the New Testament manuscripts are all slips of the pen that change no verse’s meaning.', why: 'Most variants are completely immaterial, as Bart Ehrman himself has written. But some do change the sense of a particular verse, and Bibles note those in the margin.' },
+  { id: 'arg-no-companion-muhammad-ever', topicId: 'islam-bible-corruption', verdict: 'avoid', claim: 'No Companion of Muhammad ever said that Jews and Christians had changed the scripture itself.', why: 'Ibn Abbas said it (Sahih al-Bukhari 7363), so do not hide it. Set beside it what Muhammad did: he had the Torah read and judged a case by it (Sahih al-Bukhari 6841).' },
+
+  // More from: Sharing the Gospel with a Muslim
+  { id: 'arg-one-survey-muslims-who', topicId: 'islam-sharing-the-gospel', verdict: 'sound', claim: 'In one survey of Muslims who had come to Christ, what influenced them most was how the Christians they knew lived.', why: 'About 750 people were asked, and they ranked this highest. So eat together, ask about their family, and keep your word.' },
+  { id: 'arg-jesus-asks-followers-confess', topicId: 'islam-sharing-the-gospel', verdict: 'overstated', claim: 'Jesus asks his followers to confess him openly, so a new believer from Islam must tell the family on the first day.', why: 'Many begin quietly, and Jesus told his followers to be wise about danger (Matthew 10:16). But it cannot stay hidden forever (Matthew 10:32). Work out each step together.' },
+  { id: 'arg-become-christian-muslim-take', topicId: 'islam-sharing-the-gospel', verdict: 'avoid', claim: 'To become a Christian, a Muslim has to take a new name and live as people do in the West.', why: 'The first Christians were Middle Eastern, and God’s people come from every nation (Revelation 7:9). A believer gives up what dishonors God and keeps what is good.' },
+
+  // More from: Sunni Islam: Beliefs and Authorities
+  { id: 'arg-no-sunni-scholar-ever', topicId: 'sunni-overview', verdict: 'avoid', claim: 'No Sunni scholar has ever questioned a single report in Sahih al-Bukhari.', why: 'Al-Daraqutni, who died in 995, criticized about two hundred narrations in the two Sahihs, nearly all on points about their chains. Say so, and add that most were answered.' },
+  { id: 'arg-sahih-albukhari-muhammad-says', topicId: 'sunni-overview', verdict: 'sound', claim: 'In Sahih al-Bukhari, Muhammad says that even he would not be saved by his own deeds.', why: 'He made one exception: if Allah wrapped him in mercy (Sahih al-Bukhari 6463). Your friend relies on mercy too, so ask on what ground it is given and whether it can be known.' },
+  { id: 'arg-saying-community-will-never', topicId: 'sunni-overview', verdict: 'overstated', claim: 'The saying that the community will never agree on an error is graded weak, so Sunnis have no case for consensus.', why: 'Its separate chains are graded weak. But Sunni scholars reply that the many chains support one another, and they cite Quran 4:115 as well. Ask whose agreement counts.' },
+
+  // More from: The Companions and the First Caliphs
+  { id: 'arg-sahih-albukhari-says-fatima', topicId: 'sunni-companions', verdict: 'sound', claim: 'Sahih al-Bukhari says that Fatima broke with Abu Bakr over her father’s lands and never spoke to him again.', why: 'It is in Sahih al-Bukhari 6725. Be fair and give the Sunni answer too: many cite a report, outside the six books, that the two were reconciled before she died.' },
+  { id: 'arg-we-know-certain-how', topicId: 'sunni-companions', verdict: 'overstated', claim: 'We know for certain how each of the apostles died for the faith.', why: 'The deaths of James, Peter and Paul are well attested. The traditions about most of the others are later and less sure, so speak of those three.' },
+  { id: 'arg-when-sunnis-call-companions', topicId: 'sunni-companions', verdict: 'avoid', claim: 'When Sunnis call the companions upright, they mean that the companions never sinned.', why: 'That is not what Sunnis teach. Uprightness means that the companions did not lie about the Prophet. Answer the belief that your friend really holds.' },
+  { id: 'arg-companions-killed-one-another', topicId: 'sunni-companions', verdict: 'overstated', claim: 'Companions killed one another in battle, so nothing they reported about Muhammad can be true.', why: 'They did fight, but a sinner can tell the truth. Say instead that their reports should be weighed, as a historian weighs any report.' },
+
+  // More from: Salafis, Sufis and Traditionalists
+  { id: 'arg-sufism-fringe-movement-great', topicId: 'sunni-salafi-sufi', verdict: 'avoid', claim: 'Sufism is a fringe movement that the great Sunni scholars have always rejected.', why: 'Al-Ghazali, among the most influential of all Sunni scholars, took the Sufi path himself. For centuries a Sunni scholar very often belonged to a Sufi order.' },
+  { id: 'arg-sufis-care-about-loving', topicId: 'sunni-salafi-sufi', verdict: 'overstated', claim: 'Sufis care about loving God, and not about doctrine or law.', why: 'A Sufi does long to know and love God, and that longing deserves honor. But many Sufis are strict, so do not assume that they are relaxed about doctrine or law.' },
+  { id: 'arg-hadith-bukhari-adam-noah', topicId: 'sunni-salafi-sufi', verdict: 'sound', claim: 'In a hadith in Bukhari, Adam, Noah, Abraham and Moses each name a fault of their own, and Jesus names none.', why: 'It is the hadith of the intercession (Sahih al-Bukhari 4712). Do not rest the deity of Christ on it. Use it to ask why one man stands apart.' },
+
+  // More from: Shia Islam: Beliefs and Authorities
+  { id: 'arg-sahih-albukhari-records-shia', topicId: 'shia-overview', verdict: 'avoid', claim: 'Sahih al-Bukhari records it, so a Shia Muslim has to accept it.', why: 'A Shia does not accept Bukhari as an authority. Reason from the Quran, and quote such reports only as Sunni testimony to facts that both sides admit.' },
+  { id: 'arg-sunnis-shia-differ-over', topicId: 'shia-overview', verdict: 'overstated', claim: 'Sunnis and Shia differ over politics, and not over religion.', why: 'It did begin with who should lead. But Twelvers count the Imamate among the five roots of religion, so do not treat it as a small difference.' },
+  { id: 'arg-some-shia-muslims-follow', topicId: 'shia-overview', verdict: 'sound', claim: 'Some Shia Muslims follow an Imam who is alive and can be seen today.', why: 'The Nizaris, the larger group of Ismailis, follow the Aga Khan. It is Twelvers, the large majority of Shia, who hold that the Imam is hidden.' },
+
+  // More from: Ali, Ghadir Khumm and the Imamate
+  { id: 'arg-much-shia-case-ali', topicId: 'shia-imamate', verdict: 'sound', claim: 'Much of the Shia case for Ali comes from books that Sunnis themselves accept.', why: 'Sunni collections record the words about Ali at Ghadir Khumm and the comparison with Aaron. Learn the case properly before you ask your questions.' },
+  { id: 'arg-sunni-books-admit-at', topicId: 'shia-imamate', verdict: 'overstated', claim: 'Sunni books admit that at Ghadir Khumm Muhammad named Ali as the ruler who would come after him.', why: 'They do record that he called Ali mawla there. But the word can mean master, patron, ally or friend, and Sunnis read it as “friend.” Learn both readings, and take no side.' },
+  { id: 'arg-shia-kept-dividing-over', topicId: 'shia-imamate', verdict: 'overstated', claim: 'The Shia kept dividing over the next Imam, so no Imam can ever have named his successor.', why: 'The divisions are real, but Twelvers answer that successors often had to be named privately. Say that this is far from public, unmistakable guidance.' },
+
+  // More from: The Shia, the Companions and the Quran
+  { id: 'arg-famous-shia-commentator-almajlisi', topicId: 'shia-sources', verdict: 'sound', claim: 'A famous Shia commentator, al-Majlisi, graded about half of the chains in al-Kafi weak, unknown or incomplete.', why: 'A count of his gradings gives a little over half. Add what Shia scholars rightly say: a weak chain does not prove a report false, and others grade differently.' },
+  { id: 'arg-historians-settled-early-shia', topicId: 'shia-sources', verdict: 'overstated', claim: 'Historians have settled that the early Shia thought the official Quran was falsified.', why: 'Amir-Moezzi argues this and many specialists side with him, but Twelver scholars reject his reading. Say only that some early Shia reports speak of alteration.' },
+  { id: 'arg-sunni-shia-books-agree', topicId: 'shia-sources', verdict: 'sound', claim: 'Sunni and Shia books agree that Muhammad at one time allowed temporary marriage.', why: 'Sahih Muslim says that his herald announced the permission. The two sides differ over whether he later ended it, so the question is not one for the Shia alone.' },
+
+  // More from: Karbala and the Cross
+  { id: 'arg-shia-muslims-believe-husayn', topicId: 'shia-karbala-gospel', verdict: 'overstated', claim: 'Shia Muslims believe that Husayn died to pay for their sins.', why: 'Later devotion can speak of a ransom for sins. But the scholar Mahmoud Ayoub places this strand within intercession, so ask what your friend believes.' },
+  { id: 'arg-follow-christ-shia-stop', topicId: 'shia-karbala-gospel', verdict: 'avoid', claim: 'To follow Christ, a Shia has to stop honoring Husayn.', why: 'Your friend may go on honoring a man who would not bow to injustice. What has to be laid down is the hope that his death, or tears for it, can make us right with God.' },
+  { id: 'arg-quran-leaves-no-room', topicId: 'shia-karbala-gospel', verdict: 'avoid', claim: 'The Quran leaves no room for anyone to intercede on the Day of Judgment.', why: 'It does speak of intercession by God’s permission (Quran 2:255). What it never says is that the Imams have that permission, so make that point instead.' },
+
+  // More from: Quran-only Muslims: Who They Are
+  { id: 'arg-modern-quranonly-movement-product', topicId: 'quranist-overview', verdict: 'overstated', claim: 'The modern Quran-only movement is a product of Western attacks on the hadith.', why: 'Western critics were attacking the hadith when it began, but it grew from within Islam. In Punjab it started as a breakaway from a group devoted to the hadith.' },
+  { id: 'arg-without-tradition-no-one', topicId: 'quranist-overview', verdict: 'sound', claim: 'Without tradition, no one can show from the Quran’s text alone which of its verses about fighting came later.', why: 'The Quran is not arranged in the order it was given, and the dates of its surahs come from tradition. So a Quran-only Muslim cannot settle from the text which verse governs which.' },
+  { id: 'arg-quranonly-muslim-there-no', topicId: 'quranist-overview', verdict: 'avoid', claim: 'With a Quran-only Muslim there are no hard teachings to discuss, since those are found only in the hadith.', why: 'Put away stoning and death for apostasy, which come from the hadith. But the Quran itself speaks of striking a wife (Quran 4:34) and of fighting until tribute is paid (Quran 9:29).' },
+
+  // More from: Can the Quran Stand Alone?
+  { id: 'arg-quranonly-muslims-doing-islam', topicId: 'quranist-answering', verdict: 'overstated', claim: 'Quran-only Muslims are doing for Islam exactly what the Reformers did for Christianity.', why: 'There is something in the comparison. But the Reformers did not reject the historical testimony about where the Bible came from, and the Gospels carry their own setting.' },
+  { id: 'arg-quran-itself-mentions-guidance', topicId: 'quranist-answering', verdict: 'sound', claim: 'The Quran itself mentions guidance from God to Muhammad that is not found in the Quran.', why: 'God told him that a wife had passed on a secret (Quran 66:3), and appointed the first direction of prayer (Quran 2:143). Neither message is itself in the Quran.' },
+  { id: 'arg-quran-4157-says-another', topicId: 'quranist-answering', verdict: 'avoid', claim: 'Quran 4:157 says that another man was made to look like Jesus and was crucified in his place.', why: 'That story comes from the commentaries. In Pickthall’s translation the verse says only that “it appeared so unto them.” Ask what the text alone says happened.' },
+
+  // More from: The Ahmadiyya Movement and Its Founder
+  { id: 'arg-nothing-mirza-ghulam-ahmad', topicId: 'ahmadiyya-overview', verdict: 'overstated', claim: 'Nothing that Mirza Ghulam Ahmad foretold ever came about.', why: 'Muhammadi Begum’s father did die within the time named, and Ahmad’s opponent Dowie did die first. Say instead that predictions on which he staked his mission failed.' },
+  { id: 'arg-ahmad-prayed-print-god', topicId: 'ahmadiyya-overview', verdict: 'sound', claim: 'Ahmad prayed in print that God would let the liar die first, and he died decades before the critic he had in view.', why: 'In April 1907 he published the prayer against Maulvi Sanaullah. Ahmad died thirteen months later, and Sanaullah lived another forty years.' },
+  { id: 'arg-eclipses-moon-sun-ramadan', topicId: 'ahmadiyya-overview', verdict: 'avoid', claim: 'The eclipses of the moon and the sun in Ramadan of 1894 were nothing out of the ordinary.', why: 'The lesson grants that the pair was unusual. Say instead that an unusual eclipse cannot tell us whether a man’s message is true.' },
+
+  // More from: Did Jesus Die in Kashmir?
+  { id: 'arg-nobody-ancient-world-ever', topicId: 'ahmadiyya-jesus-in-india', verdict: 'overstated', claim: 'Nobody in the ancient world ever survived being put on a cross.', why: 'Josephus tells of three men taken down and given the best care, and one of them lived. Say instead that survival was very hard even with every help, and that none of the three had been speared.' },
+  { id: 'arg-arabic-quran-gives-ahmadis', topicId: 'ahmadiyya-jesus-in-india', verdict: 'avoid', claim: 'The Arabic of the Quran gives Ahmadis no support at all for saying that Jesus has died.', why: 'The word in Quran 3:55 gives them a real point against the usual Muslim view. The better question is when and how Jesus died.' },
+  { id: 'arg-every-gospel-detail-used', topicId: 'ahmadiyya-jesus-in-india', verdict: 'sound', claim: 'Every Gospel detail used to show that Jesus survived the cross comes from writers who say that he died and rose.', why: 'Pilate’s surprise, the unbroken legs, the blood and water: the witnesses are trusted for the small points and rejected on the main one.' },
+
+  // More from: The Nation of Islam: History and Beliefs
+  { id: 'arg-nation-islam-very-large', topicId: 'noi-overview', verdict: 'overstated', claim: 'The Nation of Islam is a very large movement, as the crowd at the Million Man March shows.', why: 'The Nation today is small. In a 2017 survey only 3 percent of American-born black Muslims identified with it. Say instead that its influence is far wider than its membership.' },
+  { id: 'arg-fbis-file-fard-settles', topicId: 'noi-overview', verdict: 'avoid', claim: 'The FBI’s file on Fard settles who he was, so start by showing it to your friend.', why: 'The Nation rejects that file, and the FBI was no friend of the Nation. Leave it to one side and work from the Nation’s own books.' },
+  { id: 'arg-nations-own-teaching-resurrection', topicId: 'noi-overview', verdict: 'sound', claim: 'In the Nation’s own teaching, the resurrection of the dead is not the raising of anyone’s body.', why: 'Its statement of belief calls it a mental resurrection. Elijah Muhammad wrote that “there is not any life beyond the grave.”' },
+
+  // More from: Answering the Nation of Islam
+  { id: 'arg-bible-condemns-slavery-every', topicId: 'noi-answering', verdict: 'overstated', claim: 'The Bible condemns slavery in every form from beginning to end.', why: 'It makes kidnapping a capital crime and lists slave traders among the lawless. But the law of Moses allowed foreign slaves to be bought and kept (Leviticus 25:44-46). Say both.' },
+  { id: 'arg-muhammad-bought-owned-slaves', topicId: 'noi-answering', verdict: 'sound', claim: 'Muhammad bought and owned slaves, and Jesus owned no one.', why: 'The hadith record slaves whom Muhammad owned, bought and gave in payment. Jesus took “the form of a servant” (Philippians 2:6-8). Say too that the Quran praises freeing a slave.' },
+  { id: 'arg-yes-christians-held-slaves', topicId: 'noi-answering', verdict: 'avoid', claim: 'Yes, Christians held slaves, but Muslims did too, so let us call it even and move on.', why: 'Do not follow the admission with “but.” Let it stand. Slavery in the Muslim world is raised only when the comparison has been made, and never as an excuse.' },
+
+  // More from: The Druze
+  { id: 'arg-druze-follow-aldarazi-preacher', topicId: 'druze-overview', verdict: 'avoid', claim: 'The Druze follow al-Darazi, the preacher they are named after.', why: 'Outsiders took the name from him, but the Druze regard him as a heretic. They look to Hamza ibn Ali, and call themselves the Muwahhidun, the Unitarians.' },
+  { id: 'arg-druze-hide-their-scriptures', topicId: 'druze-overview', verdict: 'overstated', claim: 'The Druze hide their scriptures from outsiders, though they know them well themselves.', why: 'The scriptures are not given to outsiders, but most Druze have not read them either. Your friend may know less Druze theology than you expect, so ask.' },
+  { id: 'arg-jethro-fatherinlaw-moses-special', topicId: 'druze-overview', verdict: 'sound', claim: 'Jethro, the father-in-law of Moses, has a special place in the Druze faith.', why: 'The Druze know him as the prophet Shu‘ayb, and his shrine is often called their most sacred site. He is in the Bible too, which gives you a place to begin.' },
+
+  // More from: The Alawites
+  { id: 'arg-arguments-christian-uses-sunni', topicId: 'alawites', verdict: 'sound', claim: 'The arguments a Christian uses with Sunni Muslims mostly miss an Alawite.', why: 'He does not take the Sunni hadith as an authority, and his tradition reads the Quran for an inner meaning. Many Alawites are also secular.' },
+  { id: 'arg-alawite-family-keeps-christmas', topicId: 'alawites', verdict: 'overstated', claim: 'An Alawite family that keeps Christmas already believes what Christians believe about Jesus.', why: 'The feast is a natural bridge, but a custom is not the same as knowing Christ. Ask what the family does, and then read Luke’s account together.' },
+  { id: 'arg-no-part-christian-gospel', topicId: 'alawites', verdict: 'sound', claim: 'No part of the Christian gospel is a secret kept for an inner circle.', why: 'Jesus said, “I have spoken openly to the world” (John 18:20). The gospel has depths, but there is not one message for the simple and another for the advanced.' },
+
+  // More from: The Alevis
+  { id: 'arg-alevis-turkish-branch-alawites', topicId: 'alevis', verdict: 'avoid', claim: 'Alevis are the Turkish branch of the Alawites of Syria.', why: 'Both names come from Ali, but the communities are distinct. Alevi faith took shape in Anatolia out of Sufism, devotion to Ali and village tradition.' },
+  { id: 'arg-alevis-say-seek-god', topicId: 'alevis', verdict: 'overstated', claim: 'Alevis say to seek God in your own heart and not in a holy city, and Jesus taught the same.', why: 'About the holy city he said nearly the same (John 4:21-24). But he also said that evil thoughts come from the heart, so we need one who comes to us from God.' },
+  { id: 'arg-alevi-who-follows-jesus', topicId: 'alevis', verdict: 'avoid', claim: 'An Alevi who follows Jesus has to leave behind the saz, the language and the memory of the dead.', why: 'Following him does not mean despising where you come from. What changes is whom a person trusts for forgiveness and for life.' },
+
+  // More from: Understanding Jehovah’s Witnesses
+  { id: 'arg-most-adult-witnesses-america', topicId: 'jw-understanding', verdict: 'sound', claim: 'Most adult Witnesses in America were raised in some other faith.', why: 'The Pew Research Center found this to be so for about two-thirds of them. The person at your door may once have sat in a church like yours.' },
+  { id: 'arg-differences-between-witnesses-other', topicId: 'jw-understanding', verdict: 'overstated', claim: 'The differences between Witnesses and other Christians are mostly a matter of words.', why: 'The same words often do carry other meanings, so ask what is meant. But whether the one who died for us is God the Son or a creature is a real disagreement.' },
+  { id: 'arg-american-children-cannot-be', topicId: 'jw-understanding', verdict: 'sound', claim: 'American children cannot be forced to salute the flag, and we have Jehovah’s Witnesses to thank for it.', why: 'The Supreme Court ruled so in 1943, in a case brought by Witness families. They won a freedom that everyone enjoys.' },
+  { id: 'arg-charles-taze-russell-started', topicId: 'jw-understanding', verdict: 'overstated', claim: 'Charles Taze Russell started the movement, and Witnesses today honor him as its founder.', why: 'The first half is fair to say. But their website says that he “was not the founder of a new religion,” and that they look to Jesus as their founder.' },
+  { id: 'arg-someone-who-will-not', topicId: 'jw-understanding', verdict: 'avoid', claim: 'Someone who will not keep Christmas cannot really love Jesus.', why: 'The Bible does not command Christmas, and Paul lets believers differ over special days (Romans 14:5-6). Tell a Witness why you keep it, not that they must.' },
+
+  // More from: Who Speaks for God? The Governing Body
+  { id: 'arg-watchtower-once-said-god', topicId: 'jw-governing-body', verdict: 'sound', claim: 'The Watchtower once said that God had a “prophet” today, and invited people to test this by the record.', why: 'The issue of April 1, 1972, meant Jehovah’s Witnesses, and said that the way to prove it is “to review the record.” To look at the failed dates is to take up that offer.' },
+  { id: 'arg-witnesses-promised-world-would', topicId: 'jw-governing-body', verdict: 'overstated', claim: 'The Witnesses promised that the world would end in 1975.', why: 'The Watchtower said, “Possibly, but we wait to see…” What you can say is that hopes were raised, and that the magazine looked back on it with regret in 1980.' },
+  { id: 'arg-setting-dates-end-mistake', topicId: 'jw-governing-body', verdict: 'avoid', claim: 'Setting dates for the end is a mistake that only Jehovah’s Witnesses have made.', why: 'Christians have done it too, to their shame, and had to explain afterward why the date was wrong. Say so, and the talk will be fairer.' },
+  { id: 'arg-bible-itself-not-only', topicId: 'jw-governing-body', verdict: 'sound', claim: 'The Bible itself, and not only the historians, counts against 607 BC for the fall of Jerusalem.', why: 'Jeremiah says that the nations will serve Babylon for seventy years (Jeremiah 25:11). That fits Babylon’s rule, from about 609 to 539.' },
+
+  // More from: Their Bible: “The Word Was a God”
+  { id: 'arg-scholars-agree-new-world', topicId: 'jw-new-world-translation', verdict: 'overstated', claim: 'Scholars agree that the New World Translation is a poor translation.', why: 'Many judge it harshly, but Jason BeDuhn called it the most accurate of the nine he compared. Do not trade scholars. Take one verse and look at the words.' },
+  { id: 'arg-we-thousands-greek-copies', topicId: 'jw-new-world-translation', verdict: 'sound', claim: 'We have thousands of Greek copies of the New Testament or parts of it, and not one has God’s full name.', why: 'Yet the New World Translation puts “Jehovah” there 237 times. The copies have “Lord” or “God” there. Only the short form “Jah” is found, inside “Hallelujah.”' },
+  { id: 'arg-translators-kept-their-names', topicId: 'jw-new-world-translation', verdict: 'avoid', claim: 'The translators kept their names secret because they had something to hide.', why: 'They said that they wanted the honor to go to God, and other translators have done the same. Ask how well they knew Greek, but do not accuse them.' },
+
+  // More from: Is Jesus the Archangel Michael?
+  { id: 'arg-what-michael-says-devil', topicId: 'jw-jesus-michael', verdict: 'overstated', claim: 'What Michael says to the devil in Jude is enough by itself to show that he is not Jesus.', why: 'The contrast is worth seeing, but Witnesses have answers to it, such as Zechariah 3:2. Do not rest everything on one verse. Read Hebrews 1 together.' },
+  { id: 'arg-no-verse-bible-says', topicId: 'jw-jesus-michael', verdict: 'sound', claim: 'No verse in the Bible says that Jesus is Michael.', why: 'The teaching is put together from what a few verses have in common. Daniel calls Michael “one of the chief princes” (Daniel 10:13), one of a number.' },
+  { id: 'arg-witness-jesus-only-good', topicId: 'jw-jesus-michael', verdict: 'avoid', claim: 'To a Witness, Jesus is only a good man who taught people about God.', why: 'They honor him as God’s first creation, through whom all else was made, and as King of God’s kingdom. Begin with how high they place him.' },
+  { id: 'arg-jesus-only-seemed-be', topicId: 'jw-jesus-michael', verdict: 'avoid', claim: 'Jesus only seemed to be tired or not to know something, because he was God all along.', why: 'He had become truly human. As a man he grew tired, was hungry and learned things. Christians have always believed his own words about this.' },
+
+  // More from: The Trinity and the Holy Spirit
+  { id: 'arg-first-christians-already-had', topicId: 'jw-trinity-spirit', verdict: 'overstated', claim: 'The first Christians already had the whole doctrine of the Trinity worked out as we have it.', why: 'The careful wording took centuries, and some early writers sound clumsy to us. Say what is true: they worshiped Jesus as God and baptized in the threefold name.' },
+  { id: 'arg-even-witnesses-own-bible', topicId: 'jw-trinity-spirit', verdict: 'sound', claim: 'Even in the Witnesses’ own Bible, the holy spirit says “for me” and “I have called.”', why: 'It is in Acts 13:2, where the Spirit sends out Barnabas and Saul. Acts is a history and not a poem, and a force does not say “I.”' },
+  { id: 'arg-trinity-means-one-god', topicId: 'jw-trinity-spirit', verdict: 'avoid', claim: 'The Trinity means that one God plays three parts: sometimes Father, sometimes Son, sometimes Spirit.', why: 'That would be one person with three masks. At the Jordan the Son is in the water, the Spirit comes down and the Father speaks, all at once.' },
+  { id: 'arg-1-john-58-says', topicId: 'jw-trinity-spirit', verdict: 'overstated', claim: '1 John 5:8 says that the Spirit testifies, and that is enough by itself to show that he is a person.', why: 'The water and the blood testify in the same verse, and they are not persons. Rest on the many places where the Spirit speaks, sends, prays and grieves.' },
+
+  // More from: The 144,000, the Soul and Hell
+  { id: 'arg-word-soul-bible-often', topicId: 'jw-hope-death', verdict: 'sound', claim: 'The word “soul” in the Bible often means the whole living person, just as Witnesses say.', why: 'They have a point that many Christians need to hear. But it is not all the Bible says: men can kill the body and cannot kill the soul (Matthew 10:28).' },
+  { id: 'arg-believer-who-dies-already', topicId: 'jw-hope-death', verdict: 'overstated', claim: 'A believer who dies has already received everything that God has promised.', why: 'Those who die in Christ are with him now. But the great hope is still ahead: God will raise their bodies, and there will be a new heaven and a new earth.' },
+  { id: 'arg-witnesses-wrong-hope-life', topicId: 'jw-hope-death', verdict: 'avoid', claim: 'Witnesses are wrong to hope for life on the earth, since the Bible promises us only heaven.', why: 'The Bible ends with a new heaven and a new earth, and God living with his people. Agree with that hope, and say that it is for all who belong to Christ.' },
+  { id: 'arg-christians-all-agree-144000', topicId: 'jw-hope-death', verdict: 'overstated', claim: 'Christians all agree that the 144,000 and the great crowd are the same people.', why: 'Many readers think so, but not all, and you need not press it. What you can show is where the crowd stands: before the throne, in God’s temple.' },
+
+  // More from: Grace, and Sharing the Gospel
+  { id: 'arg-most-witnesses-taught-jesus', topicId: 'jw-sharing', verdict: 'sound', claim: 'Most Witnesses are taught that Jesus is not their mediator.', why: 'Their books say that he is mediator only for the 144,000. Your friend may be surprised by it. Read 1 Timothy 2:5 together and ask, “Is Jesus your mediator?”' },
+  { id: 'arg-first-christians-prayed-jesus', topicId: 'jw-sharing', verdict: 'sound', claim: 'The first Christians prayed to Jesus as well as to the Father.', why: 'Stephen did so as he died: “Lord Jesus, receive my spirit” (Acts 7:59). Paul calls Christians people who “call on the name of our Lord Jesus Christ” (1 Corinthians 1:2).' },
+  { id: 'arg-witness-who-stops-going', topicId: 'jw-sharing', verdict: 'overstated', claim: 'A Witness who stops going to the meetings is cut off by the whole family.', why: 'That is not usual for someone who only stops attending. It is those who reject the teaching and are removed who may lose friends and most of their family.' },
+  { id: 'arg-witness-who-sees-truth', topicId: 'jw-sharing', verdict: 'avoid', claim: 'A Witness who sees the truth should simply walk away. It is not that hard.', why: 'It may cost them their friends and most of their family. Never speak as if it were easy. Be the friend who will be there, with a chair at your table.' },
+  { id: 'arg-now-i-know-i', topicId: 'jw-sharing', verdict: 'avoid', claim: 'Now that I know I am saved, it makes no difference how I live.', why: 'James is right that a faith that changes nothing is not faith. Good works do not earn God’s gift, but they follow it, as fruit comes to a living tree.' },
+
+  // More from: Understanding Latter-day Saints
+  { id: 'arg-they-will-not-mind', topicId: 'lds-understanding', verdict: 'avoid', claim: 'They will not mind being called Mormons, since their church used the name itself for years.', why: 'It did, but in October 2018 its president asked everyone to stop. Say “Latter-day Saint.” It is a small courtesy, and your friend will notice it.' },
+  { id: 'arg-church-jesus-christ-latterday', topicId: 'lds-understanding', verdict: 'sound', claim: 'The Church of Jesus Christ of Latter-day Saints does not itself claim to be Protestant.', why: 'It says that it is not Catholic, Orthodox or Protestant, and it does not accept the creeds. It calls itself “restored,” not “reformed.”' },
+  { id: 'arg-we-use-same-words', topicId: 'lds-understanding', verdict: 'overstated', claim: 'We use the same words about God, Jesus and heaven, so we believe the same things.', why: 'Much is really shared, and it is good to begin there. But words such as “saved” and “God’s only Son” can carry other meanings. Ask kindly what is meant.' },
+  { id: 'arg-latterday-saints-next-door', topicId: 'lds-understanding', verdict: 'avoid', claim: 'The Latter-day Saints next door may well be practicing plural marriage.', why: 'Their church does not practice it, and puts people out for it. Some smaller groups that also go back to Joseph Smith still do. Do not mix them up.' },
+  { id: 'arg-latterday-saints-think-they', topicId: 'lds-understanding', verdict: 'overstated', claim: 'Latter-day Saints think that they reach the highest heaven by good works alone.', why: 'They say that Jesus suffered for our sins, and they begin with faith. What you can say is that they add ordinances, temple promises and a life of obedience.' },
+  { id: 'arg-mob-killed-joseph-smith', topicId: 'lds-understanding', verdict: 'sound', claim: 'The mob that killed Joseph Smith committed murder, whatever we think of his teaching.', why: 'Say so plainly. The governor had promised to protect him. His death does not settle whether he was a prophet, but nothing excuses what was done.' },
+
+  // More from: Joseph Smith and the First Vision
+  { id: 'arg-someone-who-truly-seen', topicId: 'lds-first-vision', verdict: 'sound', claim: 'Someone who has truly seen an angel may still be bringing a message that is not from God.', why: 'Paul says so: “even if we or an angel from heaven” should preach another gospel, it is to be refused (Galatians 1:8). Weigh the message.' },
+  { id: 'arg-bring-up-joseph-smiths', topicId: 'lds-first-vision', verdict: 'avoid', claim: 'Bring up Joseph Smith’s many wives early. It is the strongest thing that you can say.', why: 'These are real wounds, and Christians have no room to boast. If your friend raises it, listen. Ask instead whether what he taught about God is true.' },
+
+  // More from: The Book of Mormon
+  { id: 'arg-joseph-smith-dictated-much', topicId: 'lds-book-of-mormon', verdict: 'sound', claim: 'Joseph Smith dictated much of the Book of Mormon while looking at a stone in his hat.', why: 'His own church says so in its essay on the translation. Do not mock it. The useful point is that the plates are gone, so nobody can check the English.' },
+  { id: 'arg-lines-from-king-james', topicId: 'lds-book-of-mormon', verdict: 'overstated', claim: 'The lines from the King James Bible prove that someone made the Book of Mormon up.', why: 'The simplest explanation is that whoever dictated it knew that Bible. But your friend has an answer that nobody can disprove. Put it as a question.' },
+
+  // More from: The Book of Abraham and Later Scripture
+  { id: 'arg-revelation-2218-shows-god', topicId: 'lds-abraham', verdict: 'avoid', claim: 'Revelation 22:18 shows that God would never add another book to the Bible.', why: 'John is speaking there of “this book,” the book of Revelation, and Latter-day Saints know it. Go instead to Hebrews 1:1-2, where God has spoken by his Son.' },
+  { id: 'arg-latterday-saint-churchs-own', topicId: 'lds-abraham', verdict: 'sound', claim: 'The Latter-day Saint church’s own essay says that the writing on the papyrus pieces does not match the book of Abraham.', why: 'It says that Egyptologists inside and outside the church agree on this. So read the essay together, and leave the angry websites alone.' },
+  { id: 'arg-we-whole-papyrus-collection', topicId: 'lds-abraham', verdict: 'overstated', claim: 'We have the whole papyrus collection that Joseph Smith used, and Abraham is not in it.', why: 'Part of the collection is lost. Say that the pieces we have do not mention Abraham, and that the third picture was printed with its Egyptian writing.' },
+  { id: 'arg-latterday-saint-church-hides', topicId: 'lds-abraham', verdict: 'avoid', claim: 'The Latter-day Saint church hides the fact that Joseph Smith’s printed revelations were later changed.', why: 'You can read every early version on the church’s own Joseph Smith Papers website. A better question is what kind of change it was.' },
+
+  // More from: Was God Once a Man?
+  { id: 'arg-best-way-begin-say', topicId: 'lds-god', verdict: 'avoid', claim: 'The best way to begin is to say, “Your God is just a man.”', why: 'Say it warmly, and start with a question. Some will say that God was once a man, some will say no, and some have never thought about it.' },
+  { id: 'arg-book-mormon-itself-teaches', topicId: 'lds-god', verdict: 'sound', claim: 'The Book of Mormon itself teaches that God has never changed.', why: 'It says that he is “unchangeable from all eternity to all eternity” (Moroni 8:18). That is hard to fit with the sermon that Joseph Smith preached in 1844.' },
+  { id: 'arg-latterday-saint-church-teaches', topicId: 'lds-god', verdict: 'overstated', claim: 'The Latter-day Saint church teaches today, as scripture, that God was once a man like us.', why: 'The sermon is not scripture, and the church’s essay says that “little has been revealed” about this. But the teaching has not been taken back, so ask.' },
+  { id: 'arg-bible-never-uses-word', topicId: 'lds-god', verdict: 'avoid', claim: 'The Bible never uses the word “gods” of anyone but idols.', why: 'Psalm 82:6 uses it of rulers or powers that God is judging. Grant that, and read the next verse, which says that they will die like mortals.' },
+
+  // More from: Grace, Works and the Temple
+  { id: 'arg-best-tell-latterday-saint', topicId: 'lds-grace', verdict: 'avoid', claim: 'It is best to tell a Latter-day Saint, “You’re trying to earn your salvation.”', why: 'They will say no, and they will feel judged. Try a question, such as “Do you ever feel that you’ve done enough?” Then say how you would answer it.' },
+  { id: 'arg-latterday-saint-teaching-nearly', topicId: 'lds-grace', verdict: 'sound', claim: 'In Latter-day Saint teaching, nearly everyone will be saved in some degree.', why: 'They speak of three kingdoms of glory, and even the lowest is said to be glorious. Living with the Father forever is something more.' },
+  { id: 'arg-latterday-saints-worn-out', topicId: 'lds-grace', verdict: 'overstated', claim: 'Latter-day Saints are worn out and afraid that they will never be worthy.', why: 'Some are, as people are in many churches. Others are happy and secure, and they will tell you so. Believe them, and listen before you speak.' },
+  { id: 'arg-jesus-taught-we-will', topicId: 'lds-grace', verdict: 'avoid', claim: 'Jesus taught that we will lose the people we love when we are raised from the dead.', why: 'He said that people will not marry there, not that they will be parted. Those who belong to Christ will be “caught up together” (1 Thessalonians 4:17).' },
+
+  // More from: Sharing the Gospel with Latter-day Saints
+  { id: 'arg-person-who-stops-trusting', topicId: 'lds-sharing', verdict: 'sound', claim: 'A person who stops trusting Joseph Smith may stop trusting God as well.', why: 'People who have been told that this is the one true church may think that nothing else can be true. So lead them toward Jesus, and not merely out.' },
+  { id: 'arg-anyone-who-leaves-latterday', topicId: 'lds-sharing', verdict: 'overstated', claim: 'Anyone who leaves the Latter-day Saint church is cut off by their family.', why: 'The church does not tell families to do this, and its leaders ask them to go on loving. But leaving can cost a person dearly, so never ask for it lightly.' },
+  { id: 'arg-you-need-know-about', topicId: 'lds-sharing', verdict: 'overstated', claim: 'You need to know about papyri and seer stones before you can talk with a Latter-day Saint.', why: 'It helps to know them if someone asks, but you will seldom need most of it. Keep to two truths: who God is, and that Jesus finished the work.' },
+  { id: 'arg-when-friend-bears-their', topicId: 'lds-sharing', verdict: 'sound', claim: 'When a friend bears their testimony, the first thing to say is “Thank you.”', why: 'They are telling you what matters most to them. Ask what they mean by “know,” and then tell them what you know and why.' },
+
+  // More from: Understanding Hindus
+  { id: 'arg-hinduism-no-founder-no', topicId: 'hin-understanding', verdict: 'sound', claim: 'Hinduism has no founder, no creed and no single book that everyone must accept.', why: 'The Hindu American Foundation says much the same, and so did India’s Supreme Court. That is why it is better to ask your friend than to tell them.' },
+  { id: 'arg-hindus-believe-deep-down', topicId: 'hin-understanding', verdict: 'overstated', claim: 'Hindus believe that, deep down, we are all God.', why: 'Some do. Others pray to Krishna as the one true God, and some do not believe in God at all. Only your friend can tell you what they believe.' },
+  { id: 'arg-clearest-thing-say-hindu', topicId: 'hin-understanding', verdict: 'avoid', claim: 'The clearest thing to say to a Hindu friend is, “You must be born again.”', why: 'To a Hindu it can sound like the very thing they hope to escape. Say that God can give a person a new heart, now, in this life.' },
+  { id: 'arg-christian-faith-reached-india', topicId: 'hin-understanding', verdict: 'sound', claim: 'The Christian faith reached India long before it reached many parts of Europe.', why: 'A trader from Egypt wrote in the sixth century of a church in the south of India. Following Jesus is not only for people in the West.' },
+  { id: 'arg-hindu-who-says-i', topicId: 'hin-understanding', verdict: 'overstated', claim: 'A Hindu who says, “I believe in Jesus,” has turned from all the other gods.', why: 'They may well mean it, and simply add him to the others. That is not dishonest. Explain your own words, and ask what they mean by theirs.' },
+
+  // More from: The Hindu Scriptures
+  { id: 'arg-hindus-bhagavad-gita-what', topicId: 'hin-scriptures', verdict: 'overstated', claim: 'For Hindus the Bhagavad Gita is what the Bible is for Christians.', why: 'It is among the best loved of their books, and many who worship Krishna call it God’s own word. But there are hundreds of others, and the Vedas stand highest.' },
+  { id: 'arg-gita-krishna-promises-free', topicId: 'hin-scriptures', verdict: 'sound', claim: 'In the Gita Krishna promises to free from all sins those who take refuge in him alone.', why: 'It is near the end (18.66), and many Hindus love it best. Say that the words are beautiful, and then ask who can truthfully say them.' },
+  { id: 'arg-your-stories-only-myths', topicId: 'hin-scriptures', verdict: 'avoid', claim: 'Your stories are only myths, and ours are history.', why: 'It mocks what your friend loves, and some Hindus believe firmly that Krishna walked the earth. Say what is different about yours, and offer your reasons.' },
+  { id: 'arg-hindus-see-their-scriptures', topicId: 'hin-scriptures', verdict: 'overstated', claim: 'Hindus see their scriptures only as a guide, and not as the word of God.', why: 'Some do see them as a guide. But many who worship Krishna believe that the Gita is God’s own word, so ask your friend which is closer.' },
+
+  // More from: One God, Many Gods, or All Is God?
+  { id: 'arg-trinity-same-idea-brahma', topicId: 'hin-one-god', verdict: 'avoid', claim: 'The Trinity is the same idea as Brahma, Vishnu and Shiva.', why: 'Those are three gods, or three jobs. The Father, the Son and the Spirit are the one God, and they do everything together.' },
+  { id: 'arg-some-greatest-hindu-teachers', topicId: 'hin-one-god', verdict: 'sound', claim: 'Some of the greatest Hindu teachers taught that we are not God.', why: 'Ramanuja said that souls depend on God but are not the same as he is. Madhva said that God and souls are different, and always will be.' },
+  { id: 'arg-god-much-greater-than', topicId: 'hin-one-god', verdict: 'overstated', claim: 'God is so much greater than our words that nothing true can be said about him.', why: 'He is greater than our words, and Hindus are right about that. But he has not stayed silent. The Son has made him known (John 1:18).' },
+
+  // More from: Karma and Rebirth, or Resurrection?
+  { id: 'arg-what-hindus-call-karma', topicId: 'hin-karma', verdict: 'avoid', claim: 'What Hindus call karma is really just another word for fate.', why: 'Most Hindu teachers say that you cannot change what is already ripe, but that what you do next is up to you. Ask what your friend means by it.' },
+  { id: 'arg-bible-agrees-hindus-people', topicId: 'hin-karma', verdict: 'sound', claim: 'The Bible agrees with Hindus that people reap what they sow.', why: 'Paul says so in Galatians 6:7, and God will call everyone to account. The question is whether anything is stronger than what we deserve.' },
+  { id: 'arg-jesus-taught-our-sins', topicId: 'hin-karma', verdict: 'overstated', claim: 'Jesus taught that our sins never have anything to do with our suffering.', why: 'He warned one man to stop sinning, “or something worse may happen to you” (John 5:14). But he would not let people work out a sufferer’s guilt.' },
+
+  // More from: “All Paths Lead to God”
+  { id: 'arg-religions-world-nothing-common', topicId: 'hin-all-paths', verdict: 'overstated', claim: 'The religions of the world have nothing in common.', why: 'They agree about much that is good, such as being honest and kind. It is over God, our trouble and the cure that they part ways.' },
+  { id: 'arg-quran-new-testament-cannot', topicId: 'hin-all-paths', verdict: 'sound', claim: 'The Quran and the New Testament cannot both be right about whether Jesus died on a cross.', why: 'Either he died or he didn’t. If we say that both are true, we have not shown respect to either. We have stopped listening to them.' },
+  { id: 'arg-look-at-what-hindu', topicId: 'hin-all-paths', verdict: 'avoid', claim: 'Look at what Hindu mobs have done, and then look at the lives of our saints.', why: 'That sets our best beside their worst. Hinduism has saints, and Christianity has had crusaders. If you compare lives, be fair.' },
+  { id: 'arg-gita-krishna-says-makes', topicId: 'hin-all-paths', verdict: 'overstated', claim: 'In the Gita Krishna says that it makes no difference which god a person worships.', why: 'He does say that he meets people in whatever way they come. But he also says that those who worship other gods do it “by the wrong method” (9.23).' },
+
+  // More from: Is Jesus One Avatar Among Many?
+  { id: 'arg-jesus-taught-others-ask', topicId: 'hin-jesus', verdict: 'sound', claim: 'Jesus taught others to ask God for forgiveness, but he never asked for it himself.', why: 'He told people to pray, “forgive us our debts.” He always kept a difference between himself and us. We become God’s children through him, but he was always the Son.' },
+  { id: 'arg-hindus-all-believe-god', topicId: 'hin-jesus', verdict: 'overstated', claim: 'Hindus all believe that God comes down to earth as an avatar.', why: 'The word is used above all of Vishnu. Many who worship Shiva say that God is never born. So ask your friend first.' },
+  { id: 'arg-hindu-throw-out-their', topicId: 'hin-jesus', verdict: 'avoid', claim: 'A Hindu has to throw out their idols before they can meet Jesus.', why: 'Don’t begin there. Open a Gospel together. Tilak was won by reading the Sermon on the Mount, and it took him about two years to come to baptism.' },
+  { id: 'arg-gita-krishna-says-comes', topicId: 'hin-jesus', verdict: 'overstated', claim: 'In the Gita Krishna says that he comes only to destroy the wicked.', why: 'He says that he comes to protect the good as well, and Hindus say that it is a mercy even to the wicked. Put it fairly, and then speak of the cross.' },
+
+  // More from: Grace, Family, and Sharing the Gospel
+  { id: 'arg-hindus-believe-gods-mercy', topicId: 'hin-sharing', verdict: 'overstated', claim: 'Hindus believe that God’s mercy comes only to people who are already pure.', why: 'Vivekananda said so in Chicago, but many Hindus would say something kinder. In the Gita Krishna speaks well even of the very wicked who worship him (9.30).' },
+  { id: 'arg-offer-person-money-or', topicId: 'hin-sharing', verdict: 'sound', claim: 'To offer a person money or a job for becoming a Christian is an insult to God.', why: 'Peter was horrified when a man tried to buy the gift of God (Acts 8:20). Help people because they need help, and go on if they say no.' },
+  { id: 'arg-paul-says-christian-may', topicId: 'hin-sharing', verdict: 'overstated', claim: 'Paul says that a Christian may eat whatever a host puts on the table.', why: 'He says it of an ordinary meal. But if someone tells us that the food was offered to an idol, we should leave it (1 Corinthians 10:27-28).' },
 ];
 
 export interface TimelineEvent {
@@ -309,77 +763,77 @@ export interface TimelineEvent {
 }
 
 export const TIMELINE: TimelineEvent[] = [
-  { id: 'tl-merneptah', topicId: 'archaeology-and-the-bible', year: -1208, when: 'about 1208 BC', label: 'Pharaoh Merneptah’s monument names Israel' },
+  { id: 'tl-merneptah', topicId: 'archaeology-and-the-bible', also: ['hard-passages'], year: -1208, when: 'about 1208 BC', label: 'Pharaoh Merneptah’s monument names Israel' },
   { id: 'tl-mesha', topicId: 'archaeology-and-the-bible', year: -840, when: 'about 840 to 830 BC', label: 'Mesha, king of Moab, sets up his monument' },
   { id: 'tl-sennacherib', topicId: 'archaeology-and-the-bible', year: -701, when: '701 BC', label: 'Sennacherib of Assyria invades Judah' },
   { id: 'tl-ration', topicId: 'archaeology-and-the-bible', year: -591, when: 'about 591 BC', label: 'Babylonian ration tablets list Jehoiachin, king of Judah' },
-  { id: 'tl-paul', topicId: 'ancient-writers', year: 50, when: 'about AD 50', label: 'Paul writes of meeting James, the Lord’s brother' },
-  { id: 'tl-temple', topicId: 'fulfilled-prophecy', year: 70, when: 'AD 70', label: 'Rome destroys Jerusalem and its temple' },
+  { id: 'tl-paul', topicId: 'ancient-writers', also: ['reliability-of-scripture'], year: 50, when: 'about AD 50', label: 'Paul writes of meeting James, the Lord’s brother' },
+  { id: 'tl-temple', topicId: 'fulfilled-prophecy', also: ['edges-of-the-canon', 'islam-farthest-mosque', 'islam-muhammad-in-bible', 'islam-cross-resurrection'], year: 70, when: 'AD 70', label: 'Rome destroys Jerusalem and its temple' },
   { id: 'tl-josephus', topicId: 'ancient-writers', year: 93, when: 'about AD 93', label: 'Josephus writes his Antiquities of the Jews' },
-  { id: 'tl-pliny', topicId: 'ancient-writers', year: 112, when: 'about AD 112', label: 'Pliny writes to the emperor Trajan about the Christians' },
+  { id: 'tl-pliny', topicId: 'ancient-writers', also: ['identity-of-jesus', 'islam-trinity'], year: 112, when: 'about AD 112', label: 'Pliny writes to the emperor Trajan about the Christians' },
   { id: 'tl-tacitus', topicId: 'ancient-writers', year: 116, when: 'about AD 116', label: 'Tacitus writes his Annals' },
-  { id: 'tl-nicaea', topicId: 'identity-of-jesus', year: 325, when: 'AD 325', label: 'The Council of Nicaea meets' },
+  { id: 'tl-nicaea', topicId: 'identity-of-jesus', also: ['how-we-got-the-bible', 'other-gospels', 'islam-dilemma', 'islam-quran-sources', 'islam-trinity', 'sunni-salafi-sufi', 'jw-trinity-spirit'], year: 325, when: 'AD 325', label: 'The Council of Nicaea meets' },
   { id: 'tl-himyar', topicId: 'islam-archaeology', year: 380, when: 'about AD 380', label: 'Inscriptions to the old gods stop in Himyar, in Yemen' },
   { id: 'tl-abraha', topicId: 'islam-archaeology', year: 552, when: 'AD 552', label: 'Abraha records a campaign into central Arabia' },
-  { id: 'tl-persians', topicId: 'islam-farthest-mosque', year: 614, when: 'AD 614', label: 'The Persians capture Jerusalem' },
+  { id: 'tl-persians', topicId: 'islam-farthest-mosque', also: ['islam-quran-challenge'], year: 614, when: 'AD 614', label: 'The Persians capture Jerusalem' },
   { id: 'tl-hijra', topicId: 'islam-archaeology', year: 622, when: 'AD 622', label: 'Muhammad’s migration to Medina, from which Muslims count their years' },
-  { id: 'tl-muhammad-death', topicId: 'islam-outside-writers', year: 632, when: 'AD 632, on the traditional date', label: 'Muhammad dies' },
+  { id: 'tl-muhammad-death', topicId: 'islam-outside-writers', also: ['islam-quran-oral', 'islam-hadith-reliability', 'islam-farthest-mosque', 'sunni-companions', 'shia-overview'], year: 632, when: 'AD 632, on the traditional date', label: 'Muhammad dies' },
   { id: 'tl-thomas', topicId: 'islam-outside-writers', year: 640, when: 'about AD 640', label: 'Thomas the Presbyter writes of “the Arabs of Muhammad”' },
   { id: 'tl-uthman', topicId: 'sunni-companions', year: 656, when: 'AD 656', label: 'The caliph Uthman is killed in Medina' },
   { id: 'tl-arculf', topicId: 'islam-farthest-mosque', year: 680, when: 'around AD 680', label: 'The pilgrim Arculf sees the Arabs’ house of prayer in Jerusalem' },
-  { id: 'tl-dome', topicId: 'islam-archaeology', year: 691, when: 'AD 691–2', label: 'The Dome of the Rock is built' },
+  { id: 'tl-dome', topicId: 'islam-archaeology', also: ['islam-farthest-mosque'], year: 691, when: 'AD 691–2', label: 'The Dome of the Rock is built' },
   { id: 'tl-ibn-ishaq', topicId: 'islam-outside-writers', year: 767, when: 'AD 767', label: 'Ibn Ishaq, author of the earliest surviving full biography of Muhammad, dies' },
   { id: 'tl-ibn-hisham', topicId: 'islam-outside-writers', year: 833, when: 'about AD 833', label: 'Ibn Hisham, editor of the biography, dies' },
-  { id: 'tl-bukhari', topicId: 'islam-hadith-reliability', year: 870, when: 'AD 870', label: 'Al-Bukhari, compiler of Sahih al-Bukhari, dies' },
+  { id: 'tl-bukhari', topicId: 'islam-hadith-reliability', also: ['sunni-overview', 'sunni-salafi-sufi'], year: 870, when: 'AD 870', label: 'Al-Bukhari, compiler of Sahih al-Bukhari, dies' },
   { id: 'tl-merneptah-found', topicId: 'archaeology-and-the-bible', year: 1896, when: '1896', label: 'Merneptah’s monument is found at Thebes' },
-  { id: 'tl-cairo', topicId: 'islam-quran-manuscripts', year: 1924, when: '1924', label: 'The Cairo edition of the Quran is printed' },
-  { id: 'tl-pilate-found', topicId: 'archaeology-and-the-bible', year: 1961, when: '1961', label: 'The Pilate stone is found at Caesarea' },
+  { id: 'tl-cairo', topicId: 'islam-quran-manuscripts', also: ['islam-quran-readings'], year: 1924, when: '1924', label: 'The Cairo edition of the Quran is printed' },
+  { id: 'tl-pilate-found', topicId: 'archaeology-and-the-bible', also: ['ancient-writers'], year: 1961, when: '1961', label: 'The Pilate stone is found at Caesarea' },
   { id: 'tl-sanaa', topicId: 'islam-quran-manuscripts', year: 1972, when: '1972', label: 'Old Quran fragments are found in the Great Mosque of Sana‘a' },
   { id: 'tl-tel-dan', topicId: 'archaeology-and-the-bible', year: 1993, when: '1993 and 1994', label: 'Fragments of the Tel Dan monument are found' },
   // Foundations lessons
   { id: 'tl-ezra-decree', topicId: 'fulfilled-prophecy', label: 'Artaxerxes gives Ezra his decree', year: -458, when: 'about 458 BC' },
-  { id: 'tl-onias', topicId: 'fulfilled-prophecy', label: 'The high priest Onias III is murdered', year: -171, when: 'about 171 BC' },
-  { id: 'tl-gallio', topicId: 'reliability-of-scripture', label: 'Gallio serves as proconsul of Achaia', year: 51, when: 'about AD 51' },
+  { id: 'tl-onias', topicId: 'fulfilled-prophecy', also: ['islam-cross-resurrection'], label: 'The high priest Onias III is murdered', year: -171, when: 'about 171 BC' },
+  { id: 'tl-gallio', topicId: 'reliability-of-scripture', also: ['archaeology-and-the-bible'], label: 'Gallio serves as proconsul of Achaia', year: 51, when: 'about AD 51' },
   { id: 'tl-marcion', topicId: 'how-we-got-the-bible', label: 'Marcion draws up the earliest known list of Christian books', year: 140, when: 'around AD 140' },
-  { id: 'tl-irenaeus', topicId: 'how-we-got-the-bible', label: 'Irenaeus writes that there are four Gospels and only four', year: 180, when: 'around AD 180' },
+  { id: 'tl-irenaeus', topicId: 'how-we-got-the-bible', also: ['reliability-of-scripture', 'other-gospels', 'islam-dilemma', 'islam-quran-sources', 'islam-trinity', 'islam-bible-corruption'], label: 'Irenaeus writes that there are four Gospels and only four', year: 180, when: 'around AD 180' },
   { id: 'tl-toleration', topicId: 'fulfilled-prophecy', label: 'Constantine grants toleration', year: 313, when: 'AD 313' },
   { id: 'tl-fifty-bibles', topicId: 'how-we-got-the-bible', label: 'Constantine orders fifty copies of the Scriptures for Constantinople', year: 330, when: 'around AD 330' },
-  { id: 'tl-athanasius', topicId: 'how-we-got-the-bible', label: 'Athanasius lists exactly the 27 books of the New Testament', year: 367, when: 'AD 367' },
+  { id: 'tl-athanasius', topicId: 'how-we-got-the-bible', also: ['canons-compared', 'old-testament-apocrypha', 'other-gospels', 'edges-of-the-canon', 'islam-trinity', 'islam-bible-corruption'], label: 'Athanasius lists exactly the 27 books of the New Testament', year: 367, when: 'AD 367' },
   { id: 'tl-bruno', topicId: 'science-and-faith', label: 'Giordano Bruno is burned', year: 1600, when: '1600' },
   { id: 'tl-germantown', topicId: 'hard-passages', label: 'Four Quakers at Germantown protest against slavery', year: 1688, when: '1688' },
   { id: 'tl-slave-trade-society', topicId: 'hard-passages', label: 'A British society is set up to end the slave trade', year: 1787, when: '1787' },
   { id: 'tl-france-slavery', topicId: 'hard-passages', label: 'France votes to abolish slavery in its colonies', year: 1794, when: '1794' },
   { id: 'tl-irving', topicId: 'science-and-faith', label: 'Washington Irving’s biography of Columbus appears', year: 1828, when: '1828' },
-  { id: 'tl-joseph-smith', topicId: 'resurrection', label: 'Joseph Smith is killed by a mob that storms his jail', year: 1844, when: '1844' },
+  { id: 'tl-joseph-smith', topicId: 'resurrection', also: ['lds-understanding', 'lds-first-vision', 'lds-abraham'], label: 'Joseph Smith is killed by a mob that storms his jail', year: 1844, when: '1844' },
   { id: 'tl-draper', topicId: 'science-and-faith', label: 'John William Draper’s History of the Conflict between Religion and Science', year: 1874, when: '1874' },
   { id: 'tl-lake', topicId: 'resurrection', label: 'Kirsopp Lake suggests the women went to the wrong tomb', year: 1907, when: '1907' },
   { id: 'tl-russell-copleston', topicId: 'existence-of-god', label: 'Bertrand Russell debates Frederick Copleston on the radio', year: 1948, when: '1948' },
-  { id: 'tl-crucified-bones', topicId: 'resurrection', label: 'Bones of a crucified man are found in a Jerusalem tomb', year: 1968, when: '1968' },
+  { id: 'tl-crucified-bones', topicId: 'resurrection', also: ['archaeology-and-the-bible'], label: 'Bones of a crucified man are found in a Jerusalem tomb', year: 1968, when: '1968' },
   { id: 'tl-mackie', topicId: 'problem-of-evil', label: 'J. L. Mackie concedes that evil does not make theism inconsistent', year: 1982, when: '1982' },
   { id: 'tl-larson-witham', topicId: 'science-and-faith', label: 'Larson and Witham report in Nature on elite scientists’ belief', year: 1998, when: '1998' },
   { id: 'tl-bgv', topicId: 'existence-of-god', label: 'Borde, Guth and Vilenkin prove their theorem about expanding universes', year: 2003, when: '2003' },
   // Islam sub-tracks
-  { id: 'tl-shafii', topicId: 'sunni-overview', label: 'Death of al-Shafi‘i, the jurist credited with ordering Sunni law’s sources', year: 820, when: '820' },
-  { id: 'tl-ibn-hanbal', topicId: 'sunni-overview', label: 'Death of Ahmad ibn Hanbal, whom the Hanbali school follows', year: 855, when: '855' },
-  { id: 'tl-muslim-compiler', topicId: 'sunni-overview', label: 'Death of Muslim, compiler of the second of the two Sahihs', year: 875, when: '875' },
-  { id: 'tl-rome-letter', topicId: 'sunni-companions', label: 'Letter from the church at Rome on Peter’s and Paul’s deaths', year: 95, when: 'about AD 95' },
-  { id: 'tl-umar-stabbed', topicId: 'sunni-companions', label: 'The caliph Umar is stabbed at prayer', year: 644, when: '644' },
-  { id: 'tl-ali-murdered', topicId: 'sunni-companions', label: 'Ali, the fourth caliph, is murdered', year: 661, when: '661' },
+  { id: 'tl-shafii', topicId: 'sunni-overview', also: ['quranist-overview'], label: 'Death of al-Shafi‘i, the jurist credited with ordering Sunni law’s sources', year: 820, when: '820' },
+  { id: 'tl-ibn-hanbal', topicId: 'sunni-overview', also: ['sunni-salafi-sufi'], label: 'Death of Ahmad ibn Hanbal, whom the Hanbali school follows', year: 855, when: '855' },
+  { id: 'tl-muslim-compiler', topicId: 'sunni-overview', also: ['islam-hadith-reliability'], label: 'Death of Muslim, compiler of the second of the two Sahihs', year: 875, when: '875' },
+  { id: 'tl-rome-letter', topicId: 'sunni-companions', also: ['resurrection'], label: 'Letter from the church at Rome on Peter’s and Paul’s deaths', year: 95, when: 'about AD 95' },
+  { id: 'tl-umar-stabbed', topicId: 'sunni-companions', also: ['islam-archaeology'], label: 'The caliph Umar is stabbed at prayer', year: 644, when: '644' },
+  { id: 'tl-ali-murdered', topicId: 'sunni-companions', also: ['shia-overview'], label: 'Ali, the fourth caliph, is murdered', year: 661, when: '661' },
   { id: 'tl-ibn-hajar', topicId: 'sunni-companions', label: 'Death of Ibn Hajar, who defined who counts as a companion', year: 1449, when: '1449' },
   { id: 'tl-ghazali', topicId: 'sunni-salafi-sufi', label: 'Death of al-Ghazali, the Sunni theologian who took the Sufi path', year: 1111, when: '1111' },
-  { id: 'tl-ibn-taymiyya', topicId: 'sunni-salafi-sufi', label: 'Ibn Taymiyya dies in prison in Damascus', year: 1328, when: '1328' },
+  { id: 'tl-ibn-taymiyya', topicId: 'sunni-salafi-sufi', also: ['alawites'], label: 'Ibn Taymiyya dies in prison in Damascus', year: 1328, when: '1328' },
   { id: 'tl-saud-pact', topicId: 'sunni-salafi-sufi', label: 'Ibn Abd al-Wahhab makes a pact with the house of Saud', year: 1744, when: '1744' },
   { id: 'tl-amman-message', topicId: 'sunni-salafi-sufi', label: 'The Amman Message forbids calling Sufis or Salafis apostates', year: 2005, when: '2005' },
   { id: 'tl-grozny', topicId: 'sunni-salafi-sufi', label: 'Sunni scholars’ conference at Grozny leaves out Salafi theology', year: 2016, when: '2016' },
   { id: 'tl-zayd-revolt', topicId: 'shia-overview', label: 'Zayd, a grandson of Husayn, leads a failed revolt at Kufa', year: 740, when: '740' },
-  { id: 'tl-jafar-sadiq', topicId: 'shia-overview', label: 'Ja‘far al-Sadiq dies and the Ismailis part from other Shia', year: 765, when: '765' },
-  { id: 'tl-askari', topicId: 'shia-overview', label: 'The eleventh Imam, Hasan al-Askari, dies in Samarra', year: 874, when: '874' },
-  { id: 'tl-greater-occultation', topicId: 'shia-overview', label: 'The fourth deputy dies and the greater occultation begins', year: 941, when: '941' },
+  { id: 'tl-jafar-sadiq', topicId: 'shia-overview', also: ['shia-imamate'], label: 'Ja‘far al-Sadiq dies and the Ismailis part from other Shia', year: 765, when: '765' },
+  { id: 'tl-askari', topicId: 'shia-overview', also: ['shia-imamate', 'alawites'], label: 'The eleventh Imam, Hasan al-Askari, dies in Samarra', year: 874, when: '874' },
+  { id: 'tl-greater-occultation', topicId: 'shia-overview', also: ['shia-imamate', 'shia-sources'], label: 'The fourth deputy dies and the greater occultation begins', year: 941, when: '941' },
   { id: 'tl-nizari-mustali', topicId: 'shia-overview', label: 'The Ismailis divide into Nizaris and Musta‘lis', year: 1094, when: '1094' },
   { id: 'tl-fatimids-end', topicId: 'shia-overview', label: 'Fatimid rule over Egypt ends', year: 1171, when: '1171' },
   { id: 'tl-iran-revolution', topicId: 'shia-overview', label: 'Revolution in Iran, led by Ayatollah Khomeini', year: 1979, when: '1979' },
-  { id: 'tl-ibn-babawayh', topicId: 'shia-sources', label: 'Death of Ibn Babawayh, who taught the Quran is complete', year: 991, when: '991' },
-  { id: 'tl-tusi', topicId: 'shia-sources', label: 'Death of al-Tusi, compiler of two of the Four Books', year: 1067, when: '1067' },
+  { id: 'tl-ibn-babawayh', topicId: 'shia-sources', also: ['shia-overview'], label: 'Death of Ibn Babawayh, who taught the Quran is complete', year: 991, when: '991' },
+  { id: 'tl-tusi', topicId: 'shia-sources', also: ['shia-overview'], label: 'Death of al-Tusi, compiler of two of the Four Books', year: 1067, when: '1067' },
   { id: 'tl-majlisi', topicId: 'shia-sources', label: 'Death of al-Majlisi, who graded the reports of al-Kafi', year: 1699, when: '1699' },
   { id: 'tl-fasl-al-khitab', topicId: 'shia-sources', label: 'Fasl al-Khitab, arguing the Quran suffered omissions, printed in Tehran', year: 1881, when: '1881' },
   { id: 'tl-sidqi-article', topicId: 'quranist-overview', label: 'Sidqi’s article “Islam is the Quran alone” appears in Cairo', year: 1906, when: '1906' },
@@ -394,17 +848,17 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-ahmadiyya-split', topicId: 'ahmadiyya-overview', label: 'The Ahmadiyya movement divides after its first caliph dies', year: 1914, when: '1914' },
   { id: 'tl-zia-ordinance', topicId: 'ahmadiyya-overview', label: 'Pakistani ordinance makes it a crime for Ahmadis to preach', year: 1984, when: '1984' },
   { id: 'tl-lahore-attack', topicId: 'ahmadiyya-overview', label: 'Militants attack two Ahmadi mosques in Lahore, killing at least 86', year: 2010, when: 'May 28, 2010' },
-  { id: 'tl-notovitch', topicId: 'ahmadiyya-jesus-in-india', label: 'Notovitch publishes his “unknown life” of Jesus', year: 1894, when: '1894' },
-  { id: 'tl-douglas-hemis', topicId: 'ahmadiyya-jesus-in-india', label: 'J. Archibald Douglas questions the chief lama at Hemis', year: 1895, when: '1895' },
-  { id: 'tl-jesus-in-india', topicId: 'ahmadiyya-jesus-in-india', label: 'Mirza Ghulam Ahmad writes Jesus in India', year: 1899, when: '1899' },
+  { id: 'tl-notovitch', topicId: 'ahmadiyya-jesus-in-india', also: ['hin-jesus'], label: 'Notovitch publishes his “unknown life” of Jesus', year: 1894, when: '1894' },
+  { id: 'tl-douglas-hemis', topicId: 'ahmadiyya-jesus-in-india', also: ['hin-jesus'], label: 'J. Archibald Douglas questions the chief lama at Hemis', year: 1895, when: '1895' },
+  { id: 'tl-jesus-in-india', topicId: 'ahmadiyya-jesus-in-india', also: ['islam-crucifixion'], label: 'Mirza Ghulam Ahmad writes Jesus in India', year: 1899, when: '1899' },
   { id: 'tl-lang', topicId: 'ahmadiyya-jesus-in-india', label: 'David Marshall Lang’s The Wisdom of Balahvar examines the Kashmir material', year: 1957, when: '1957' },
-  { id: 'tl-noi-begins', topicId: 'noi-overview', label: 'The Nation of Islam begins in Detroit', year: 1930, when: '1930' },
-  { id: 'tl-fard-disappears', topicId: 'noi-overview', label: 'Wallace D. Fard disappears', year: 1934, when: '1934' },
+  { id: 'tl-noi-begins', topicId: 'noi-overview', also: ['islam-branches'], label: 'The Nation of Islam begins in Detroit', year: 1930, when: '1930' },
+  { id: 'tl-fard-disappears', topicId: 'noi-overview', also: ['noi-answering'], label: 'Wallace D. Fard disappears', year: 1934, when: '1934' },
   { id: 'tl-elijah-arrested', topicId: 'noi-overview', label: 'Elijah Muhammad is arrested for resisting the wartime draft', year: 1942, when: '1942' },
   { id: 'tl-malcolm-leaves', topicId: 'noi-overview', label: 'Malcolm X leaves the Nation of Islam', year: 1964, when: 'March 1964' },
   { id: 'tl-malcolm-shot', topicId: 'noi-overview', label: 'Malcolm X is shot dead in New York', year: 1965, when: 'February 21, 1965' },
-  { id: 'tl-elijah-dies', topicId: 'noi-overview', label: 'Death of Elijah Muhammad', year: 1975, when: 'February 25, 1975' },
-  { id: 'tl-million-man-march', topicId: 'noi-overview', label: 'Louis Farrakhan leads the Million Man March in Washington', year: 1995, when: 'October 16, 1995' },
+  { id: 'tl-elijah-dies', topicId: 'noi-overview', also: ['islam-branches', 'sunni-overview', 'noi-answering'], label: 'Death of Elijah Muhammad', year: 1975, when: 'February 25, 1975' },
+  { id: 'tl-million-man-march', topicId: 'noi-overview', also: ['noi-answering'], label: 'Louis Farrakhan leads the Million Man March in Washington', year: 1995, when: 'October 16, 1995' },
   { id: 'tl-malcolm-men-cleared', topicId: 'noi-overview', label: 'Two men convicted of killing Malcolm X are cleared', year: 2021, when: '2021' },
   { id: 'tl-english-mission', topicId: 'noi-answering', label: 'The first missionaries reach the English', year: 597, when: '597' },
   { id: 'tl-zanj', topicId: 'noi-answering', label: 'Enslaved East Africans in southern Iraq rise in the Zanj rebellion', year: 869, when: '869 to 883' },
@@ -414,7 +868,7 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-saudi-abolition', topicId: 'noi-answering', label: 'Saudi Arabia abolishes slavery', year: 1962, when: '1962' },
   { id: 'tl-druze-proclaimed', topicId: 'druze-overview', label: 'The Druze teaching is proclaimed openly in Cairo', year: 1017, when: '1017' },
   { id: 'tl-hakim-vanishes', topicId: 'druze-overview', label: 'The caliph al-Hakim rides out from Cairo and does not return', year: 1021, when: '1021' },
-  { id: 'tl-druze-call-closed', topicId: 'druze-overview', label: 'The Druze call is closed; no one may join afterward', year: 1043, when: '1043, the date usually given' },
+  { id: 'tl-druze-call-closed', topicId: 'druze-overview', also: ['islam-branches'], label: 'The Druze call is closed; no one may join afterward', year: 1043, when: '1043, the date usually given' },
   { id: 'tl-golan', topicId: 'druze-overview', label: 'Israel takes the Golan Heights from Syria', year: 1967, when: '1967' },
   { id: 'tl-mufti-ruling', topicId: 'alawites', label: 'The Mufti of Jerusalem rules that the Alawites are Muslims', year: 1936, when: '1936' },
   { id: 'tl-hafez-assad', topicId: 'alawites', label: 'Hafez al-Assad, an Alawite officer, takes power in Syria', year: 1970, when: '1970' },
@@ -428,37 +882,37 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-dersim-apology', topicId: 'alevis', label: 'Turkey’s prime minister apologizes for the Dersim killings', year: 2011, when: '2011' },
   { id: 'tl-austria-alevis', topicId: 'alevis', label: 'Alevis become a legally recognized religious society in Austria', year: 2013, when: '2013' },
   // Islam track
-  { id: 'tl-paul-one-lord', topicId: 'islam-jesus-more-than-prophet', label: 'Paul writes that all things came through “one Lord, Jesus Christ”', year: 55, when: 'about AD 55' },
-  { id: 'tl-ignatius', topicId: 'islam-trinity', label: 'Ignatius, bishop of Antioch, calls Jesus “our God”', year: 110, when: 'about AD 110' },
+  { id: 'tl-paul-one-lord', topicId: 'islam-jesus-more-than-prophet', also: ['identity-of-jesus'], label: 'Paul writes that all things came through “one Lord, Jesus Christ”', year: 55, when: 'about AD 55' },
+  { id: 'tl-ignatius', topicId: 'islam-trinity', also: ['jw-trinity-spirit'], label: 'Ignatius, bishop of Antioch, calls Jesus “our God”', year: 110, when: 'about AD 110' },
   { id: 'tl-ephesus', topicId: 'islam-misunderstands-christianity', label: 'The Council of Ephesus uses the title “Mother of God”', year: 431, when: 'AD 431' },
   { id: 'tl-chalcedon', topicId: 'islam-deity-objections', label: 'The Council of Chalcedon states its formula: two natures, one person', year: 451, when: 'AD 451' },
   { id: 'tl-revelation-begins', topicId: 'islam-understanding', label: 'Muhammad’s revelations begin, as Muslims believe', year: 610, when: 'roughly AD 610' },
   { id: 'tl-nineveh', topicId: 'islam-quran-challenge', label: 'Heraclius breaks Persia at the battle of Nineveh', year: 627, when: 'the end of AD 627' },
   { id: 'tl-al-biruni', topicId: 'islam-quran-history', label: 'Al-Biruni records the Samaritans’ other name, al-lamasasiyya', year: 1000, when: 'about the year 1000' },
-  { id: 'tl-ibn-hazm', topicId: 'islam-bible-corruption', label: 'Ibn Hazm, who argued the Bible’s text was corrupted, dies', year: 1064, when: 'AD 1064' },
+  { id: 'tl-ibn-hazm', topicId: 'islam-bible-corruption', also: ['islam-dilemma'], label: 'Ibn Hazm, who argued the Bible’s text was corrupted, dies', year: 1064, when: 'AD 1064' },
   { id: 'tl-crusade-proclaimed', topicId: 'islam-muhammad-warfare', label: 'A pope proclaims the Crusade', year: 1095, when: '1095' },
   { id: 'tl-crusaders-jerusalem', topicId: 'islam-muhammad-warfare', label: 'The crusader army takes Jerusalem and massacres its people', year: 1099, when: '1099' },
   { id: 'tl-luther-james', topicId: 'islam-gospel-of-grace', label: 'Luther writes that James is “an epistle of straw”', year: 1522, when: '1522' },
-  { id: 'tl-king-james', topicId: 'islam-bible-corruption', label: 'The King James Version of the Bible appears', year: 1611, when: '1611' },
+  { id: 'tl-king-james', topicId: 'islam-bible-corruption', also: ['old-testament-apocrypha', 'noi-answering', 'lds-book-of-mormon'], label: 'The King James Version of the Bible appears', year: 1611, when: '1611' },
   { id: 'tl-book-of-mormon', topicId: 'islam-quran-challenge', label: 'Joseph Smith dictates the Book of Mormon', year: 1829, when: '1829' },
   { id: 'tl-arafat', topicId: 'islam-muhammad-warfare', label: 'W. N. Arafat argues the Banu Qurayza account cannot be trusted', year: 1976, when: '1976' },
-  { id: 'tl-farrakhan', topicId: 'islam-branches', label: 'Louis Farrakhan begins rebuilding the Nation of Islam', year: 1977, when: 'late 1977' },
+  { id: 'tl-farrakhan', topicId: 'islam-branches', also: ['noi-overview'], label: 'Louis Farrakhan begins rebuilding the Nation of Islam', year: 1977, when: 'late 1977' },
   { id: 'tl-moore-edition', topicId: 'islam-scientific-miracles', label: 'Keith Moore’s textbook “with Islamic Additions” is published in Jeddah', year: 1983, when: '1983' },
   { id: 'tl-kister', topicId: 'islam-muhammad-warfare', label: 'M. J. Kister answers Arafat on Banu Qurayza in detail', year: 1986, when: '1986' },
   // Books outside the Bible, and the readings of the Quran
   { id: 'tl-first-maccabees', topicId: 'old-testament-apocrypha', label: '1 Maccabees is written', year: -100, when: 'about 100 BC' },
   { id: 'tl-jerome-preface', topicId: 'old-testament-apocrypha', label: 'Jerome writes that Tobit and Judith “are not in the canon”', year: 391, when: 'about 391' },
   { id: 'tl-carthage-419', topicId: 'old-testament-apocrypha', label: 'A council at Carthage again lists the books of Scripture', year: 419, when: '419' },
-  { id: 'tl-florence', topicId: 'old-testament-apocrypha', label: 'The Council of Florence lists Tobit, Judith and Maccabees as Scripture', year: 1442, when: '1442' },
+  { id: 'tl-florence', topicId: 'old-testament-apocrypha', also: ['canons-compared'], label: 'The Council of Florence lists Tobit, Judith and Maccabees as Scripture', year: 1442, when: '1442' },
   { id: 'tl-leipzig', topicId: 'old-testament-apocrypha', label: 'Luther disputes at Leipzig whether 2 Maccabees is canonical', year: 1519, when: '1519' },
   { id: 'tl-ximenes', topicId: 'old-testament-apocrypha', label: 'Pope Leo X approves Cardinal Ximenes’s Spanish edition of the Bible', year: 1520, when: '1520' },
   { id: 'tl-luther-bible', topicId: 'old-testament-apocrypha', label: 'Luther’s complete German Bible prints the Apocrypha between the Testaments', year: 1534, when: '1534' },
-  { id: 'tl-trent', topicId: 'old-testament-apocrypha', label: 'The Council of Trent names the disputed books as sacred', year: 1546, when: 'April 8, 1546' },
+  { id: 'tl-trent', topicId: 'old-testament-apocrypha', also: ['canons-compared'], label: 'The Council of Trent names the disputed books as sacred', year: 1546, when: 'April 8, 1546' },
   { id: 'tl-deuterocanonical', topicId: 'old-testament-apocrypha', label: 'The term “deuterocanonical” is coined', year: 1566, when: '1566' },
   { id: 'tl-westminster', topicId: 'old-testament-apocrypha', label: 'The Westminster Confession calls the Apocrypha no part of the canon', year: 1647, when: '1647' },
-  { id: 'tl-jerusalem-synod', topicId: 'old-testament-apocrypha', label: 'An Orthodox synod at Jerusalem calls the disputed books genuine Scripture', year: 1672, when: '1672' },
+  { id: 'tl-jerusalem-synod', topicId: 'old-testament-apocrypha', also: ['canons-compared'], label: 'An Orthodox synod at Jerusalem calls the disputed books genuine Scripture', year: 1672, when: '1672' },
   { id: 'tl-bible-society', topicId: 'old-testament-apocrypha', label: 'The British and Foreign Bible Society rules against circulating the Apocrypha', year: 1826, when: '1826' },
-  { id: 'tl-diatessaron', topicId: 'other-gospels', label: 'Tatian weaves the four Gospels into one story, the Diatessaron', year: 170, when: 'around AD 170' },
+  { id: 'tl-diatessaron', topicId: 'other-gospels', also: ['how-we-got-the-bible'], label: 'Tatian weaves the four Gospels into one story, the Diatessaron', year: 170, when: 'around AD 170' },
   { id: 'tl-serapion', topicId: 'other-gospels', label: 'Serapion of Antioch reads and rejects the Gospel of Peter', year: 200, when: 'around AD 200' },
   { id: 'tl-akhmim', topicId: 'other-gospels', label: 'A portion of the Gospel of Peter is found at Akhmim', year: 1886, when: 'the winter of 1886 to 1887' },
   { id: 'tl-peter-published', topicId: 'other-gospels', label: 'The Akhmim portion of the Gospel of Peter is published', year: 1892, when: '1892' },
@@ -466,13 +920,13 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-nag-hammadi', topicId: 'other-gospels', label: 'The complete Coptic Gospel of Thomas is found near Nag Hammadi', year: 1945, when: 'late 1945' },
   { id: 'tl-secret-mark', topicId: 'other-gospels', label: 'Morton Smith reports finding a letter quoting a “secret” Mark', year: 1958, when: '1958' },
   { id: 'tl-judas-published', topicId: 'other-gospels', label: 'The Gospel of Judas is published', year: 2006, when: '2006' },
-  { id: 'tl-gathercole-goodacre', topicId: 'other-gospels', label: 'Gathercole and Goodacre argue that Thomas knew Matthew and Luke', year: 2012, when: '2012' },
-  { id: 'tl-hippo', topicId: 'edges-of-the-canon', label: 'A synod at Hippo lists the twenty-seven New Testament books', year: 393, when: '393' },
-  { id: 'tl-carthage-397', topicId: 'edges-of-the-canon', label: 'A synod at Carthage lists the twenty-seven New Testament books', year: 397, when: '397' },
+  { id: 'tl-gathercole-goodacre', topicId: 'other-gospels', also: ['how-we-got-the-bible'], label: 'Gathercole and Goodacre argue that Thomas knew Matthew and Luke', year: 2012, when: '2012' },
+  { id: 'tl-hippo', topicId: 'edges-of-the-canon', also: ['old-testament-apocrypha'], label: 'A synod at Hippo lists the twenty-seven New Testament books', year: 393, when: '393' },
+  { id: 'tl-carthage-397', topicId: 'edges-of-the-canon', also: ['old-testament-apocrypha'], label: 'A synod at Carthage lists the twenty-seven New Testament books', year: 397, when: '397' },
   { id: 'tl-jerome-hebrews', topicId: 'edges-of-the-canon', label: 'Jerome writes that Latins doubt Hebrews and Greeks doubt Revelation', year: 414, when: 'AD 414' },
   { id: 'tl-didache-copy', topicId: 'edges-of-the-canon', label: 'The surviving copy of the Didache is made', year: 1056, when: '1056' },
-  { id: 'tl-boniface-jubilee', topicId: 'edges-of-the-canon', label: 'Pope Boniface VIII proclaims a jubilee', year: 1300, when: '1300' },
-  { id: 'tl-barnabas-amsterdam', topicId: 'edges-of-the-canon', label: 'The Italian Gospel of Barnabas comes to light in Amsterdam', year: 1709, when: '1709' },
+  { id: 'tl-boniface-jubilee', topicId: 'edges-of-the-canon', also: ['islam-quran-sources'], label: 'Pope Boniface VIII proclaims a jubilee', year: 1300, when: '1300' },
+  { id: 'tl-barnabas-amsterdam', topicId: 'edges-of-the-canon', also: ['islam-quran-sources'], label: 'The Italian Gospel of Barnabas comes to light in Amsterdam', year: 1709, when: '1709' },
   { id: 'tl-sale-barnabas', topicId: 'edges-of-the-canon', label: 'George Sale describes the Spanish text of the Gospel of Barnabas', year: 1734, when: '1734' },
   { id: 'tl-didache-published', topicId: 'edges-of-the-canon', label: 'The Didache is published', year: 1883, when: '1883' },
   { id: 'tl-aqqad', topicId: 'edges-of-the-canon', label: 'Al-Aqqad writes that the Gospel of Barnabas has later language', year: 1959, when: '1959' },
@@ -483,7 +937,7 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-ibn-shanabudh', topicId: 'islam-quran-readings', label: 'Ibn Shanabudh is tried and flogged for reciting other readings', year: 935, when: '935' },
   { id: 'tl-ibn-mujahid', topicId: 'islam-quran-readings', label: 'Ibn Mujahid, who set out the seven readings, dies', year: 936, when: '936' },
   { id: 'tl-al-dani', topicId: 'islam-quran-readings', label: 'Al-Dani, who fixed two transmitters for each reading, dies', year: 1053, when: '1053' },
-  { id: 'tl-ibn-al-jazari', topicId: 'islam-quran-readings', label: 'Ibn al-Jazari, the great authority on the readings, dies', year: 1429, when: '1429' },
+  { id: 'tl-ibn-al-jazari', topicId: 'islam-quran-readings', also: ['islam-quran-manuscripts'], label: 'Ibn al-Jazari, the great authority on the readings, dies', year: 1429, when: '1429' },
   { id: 'tl-qalun-printed', topicId: 'islam-quran-readings', label: 'The Qalun reading of the Quran is printed in Tunisia', year: 1981, when: '1981' },
   { id: 'tl-peshitta-nt', topicId: 'canons-compared', label: 'The Syriac Peshitta New Testament is made, with 22 books', year: 400, when: 'about AD 400' },
   { id: 'tl-jw-jerusalem', topicId: 'jw-governing-body', label: 'Jerusalem falls to Nebuchadnezzar of Babylon', year: -587, when: '587 or 586 BC' },
@@ -505,7 +959,7 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-lds-commandments', topicId: 'lds-abraham', label: 'Joseph Smith’s early revelations are printed as the Book of Commandments', year: 1833, when: '1833' },
   { id: 'tl-lds-mummies', topicId: 'lds-abraham', label: 'Latter-day Saints buy four mummies and some rolls of papyrus in Ohio', year: 1835, when: 'summer of 1835' },
   { id: 'tl-lds-missouri', topicId: 'lds-understanding', label: 'The governor of Missouri orders that the Latter-day Saints be driven out', year: 1838, when: 'October 27, 1838' },
-  { id: 'tl-lds-abraham', topicId: 'lds-abraham', label: 'The book of Abraham is published in the church’s newspaper', year: 1842, when: '1842' },
+  { id: 'tl-lds-abraham', topicId: 'lds-abraham', also: ['lds-god'], label: 'The book of Abraham is published in the church’s newspaper', year: 1842, when: '1842' },
   { id: 'tl-lds-utah', topicId: 'lds-understanding', label: 'The first Latter-day Saints reach the valley of the Great Salt Lake', year: 1847, when: '1847' },
   { id: 'tl-lds-lectures', topicId: 'lds-abraham', label: 'The Lectures on Faith are taken out of the Doctrine and Covenants', year: 1921, when: '1921' },
   { id: 'tl-lds-uchtdorf', topicId: 'lds-grace', label: 'Dieter F. Uchtdorf tells Latter-day Saints, “We cannot earn our way into heaven”', year: 2015, when: 'April 2015' },
@@ -517,4 +971,137 @@ export const TIMELINE: TimelineEvent[] = [
   { id: 'tl-hin-ramabai', topicId: 'hin-sharing', label: 'Pandita Ramabai, the Sanskrit scholar, is born', year: 1858, when: '1858' },
   { id: 'tl-hin-ambedkar', topicId: 'hin-understanding', label: 'B. R. Ambedkar leaves Hinduism for Buddhism, and hundreds of thousands go with him', year: 1956, when: '1956' },
   { id: 'tl-hin-court', topicId: 'hin-understanding', label: 'India’s Supreme Court describes Hinduism as “a way of life and nothing more”', year: 1966, when: 'January 14, 1966' },
+
+  // More from: Science, Miracles and Faith
+  { id: 'tl-church-leaders-make-galileo', topicId: 'science-and-faith', year: 1633, when: '1633', label: 'Church leaders make Galileo take back his view that the earth moves' },
+  { id: 'tl-copernicuss-book-comes-off', topicId: 'science-and-faith', year: 1835, when: '1835', label: 'Copernicus’s book comes off the list of banned books' },
+
+  // More from: Ancient Writers Outside the Bible
+  { id: 'tl-james-brother-jesus-stoned', topicId: 'ancient-writers', year: 62, when: 'AD 62', label: 'James, the brother of Jesus, is stoned under the high priest Ananus' },
+  { id: 'tl-rome-burns-nero-blames', topicId: 'ancient-writers', year: 64, when: 'AD 64', label: 'Rome burns, and Nero blames the Christians' },
+
+  // More from: Archaeology and the Bible
+  { id: 'tl-ahab-israel-among-opponents', topicId: 'archaeology-and-the-bible', year: -853, when: '853 BC', label: 'Ahab of Israel is among the opponents of Assyria at the battle of Qarqar' },
+  { id: 'tl-nebuchadnezzar-captures-jerusalem-first', topicId: 'archaeology-and-the-bible', year: -597, when: '597 BC', label: 'Nebuchadnezzar captures Jerusalem for the first time and takes its king' },
+
+  // More from: Who Is Jesus?
+  { id: 'tl-justin-martyr-writes-emperor', topicId: 'identity-of-jesus', also: ['resurrection'], year: 155, when: 'around AD 155', label: 'Justin Martyr writes to the emperor in defense of the Christians' },
+
+  // More from: Prophecy Fulfilled in Jesus
+  { id: 'tl-census-taken-judea-under', topicId: 'fulfilled-prophecy', also: ['ancient-writers'], year: 6, when: 'AD 6', label: 'A census is taken in Judea under the Roman governor Quirinius' },
+
+  // More from: Understanding Islam
+  { id: 'tl-marmaduke-pickthalls-english-translation', topicId: 'islam-understanding', also: ['islam-scientific-miracles'], year: 1930, when: '1930', label: 'Marmaduke Pickthall’s English translation of the Quran comes out' },
+
+  // More from: Testing Muhammad’s Prophethood
+  { id: 'tl-more-than-hundred-muslim', topicId: 'islam-muhammad-tested', year: 2014, when: '2014', label: 'More than a hundred Muslim scholars tell ISIS that slavery must not return' },
+
+  // More from: What the Manuscripts Show
+  { id: 'tl-birmingham-quran-leaves-make', topicId: 'islam-quran-manuscripts', year: 2015, when: '2015', label: 'The Birmingham Quran leaves make headlines when their parchment is dated' },
+
+  // More from: Stories the Quran Shares with Older Writings
+  { id: 'tl-rabbis-teachings-compiled-mishnah', topicId: 'islam-quran-sources', year: 200, when: 'about AD 200', label: 'The rabbis’ teachings are compiled in the Mishnah' },
+
+  // More from: Early Writers Outside Islam
+  { id: 'tl-romans-arabs-muhammad-fight', topicId: 'islam-outside-writers', year: 634, when: 'February 4, 634', label: 'The Romans and “the Arabs of Muhammad” fight a battle east of Gaza' },
+  { id: 'tl-monk-john-bar-penkaye', topicId: 'islam-outside-writers', year: 687, when: 'about 687', label: 'The monk John bar Penkaye calls Muhammad the Arabs’ “guide”' },
+
+  // More from: Archaeology and the Origins of Islam
+  { id: 'tl-receipt-sheep-oldest-dated', topicId: 'islam-archaeology', year: 643, when: 'AD 643', label: 'A receipt for sheep, the oldest dated document in Arabic, is written in Egypt' },
+  { id: 'tl-coin-struck-persia-calls', topicId: 'islam-archaeology', year: 685, when: '685–6', label: 'A coin struck in Persia calls Muhammad “the messenger of God”' },
+
+  // More from: The Farthest Mosque
+  { id: 'tl-arabs-take-jerusalem', topicId: 'islam-farthest-mosque', year: 637, when: 'about 637', label: 'The Arabs take Jerusalem' },
+  { id: 'tl-building-now-called-alaqsa', topicId: 'islam-farthest-mosque', year: 700, when: 'around the year 700', label: 'The building now called the al-Aqsa Mosque is put up in Jerusalem' },
+
+  // More from: The Quran’s Literary Challenge & Prophecy
+  { id: 'tl-alnadr-who-claimed-match', topicId: 'islam-quran-challenge', year: 624, when: '624', label: 'Al-Nadr, who claimed to match Muhammad’s stories, is captured at Badr' },
+  { id: 'tl-aljurjani-who-wrote-what', topicId: 'islam-quran-challenge', year: 1078, when: '1078', label: 'Al-Jurjani, who wrote on what makes the Quran’s style matchless, dies' },
+
+  // More from: Answering: “The Trinity Is Polytheism”
+  { id: 'tl-tertullian-writes-three-persons', topicId: 'islam-trinity', year: 200, when: 'soon after 200', label: 'Tertullian writes of three persons of one substance' },
+
+  // More from: Sunni Islam: Beliefs and Authorities
+  { id: 'tl-death-aldaraqutni-who-criticized', topicId: 'sunni-overview', year: 995, when: '995', label: 'Death of al-Daraqutni, who criticized some reports in the two Sahihs' },
+  { id: 'tl-lebanon-takes-census-last', topicId: 'sunni-overview', year: 1932, when: '1932', label: 'Lebanon takes a census, the last it has taken' },
+
+  // More from: Ali, Ghadir Khumm and the Imamate
+  { id: 'tl-muhammad-halts-caravan-at', topicId: 'shia-imamate', year: 632, when: 'March 632', label: 'Muhammad halts the caravan at Ghadir Khumm and speaks about Ali' },
+
+  // More from: The Shia, the Companions and the Quran
+  { id: 'tl-death-alkhoei-najaf-who', topicId: 'shia-sources', year: 1992, when: '1992', label: 'Death of al-Khoei of Najaf, who wrote to prove that the Quran is complete' },
+
+  // More from: Karbala and the Cross
+  { id: 'tl-husayn-grandson-muhammad-killed', topicId: 'shia-karbala-gospel', also: ['alevis', 'sunni-companions', 'shia-overview'], year: 680, when: 'October 10, 680', label: 'Husayn, the grandson of Muhammad, is killed at Karbala' },
+
+  // More from: Did Jesus Die in Kashmir?
+  { id: 'tl-mirza-ghulam-ahmad-announces', topicId: 'ahmadiyya-jesus-in-india', year: 1898, when: '1898', label: 'Mirza Ghulam Ahmad announces that a tomb in Srinagar is the tomb of Jesus' },
+  { id: 'tl-american-medical-journal-publishes', topicId: 'ahmadiyya-jesus-in-india', year: 1986, when: '1986', label: 'An American medical journal publishes a study of the crucifixion of Jesus' },
+
+  // More from: The Druze
+  { id: 'tl-alhakim-begins-reign-sixth', topicId: 'druze-overview', year: 996, when: '996', label: 'Al-Hakim begins his reign as the sixth Fatimid caliph' },
+  { id: 'tl-aldarazi-from-whom-outsiders', topicId: 'druze-overview', year: 1019, when: 'about 1019', label: 'Al-Darazi, from whom outsiders took the name “Druze,” is killed' },
+
+  // More from: The Alevis
+  { id: 'tl-mob-sets-fire-hotel', topicId: 'alevis', year: 1993, when: 'July 2, 1993', label: 'A mob sets fire to a hotel in Sivas during an Alevi festival' },
+
+  // More from: Understanding Jehovah’s Witnesses
+  { id: 'tl-six-committees-governing-body', topicId: 'jw-understanding', year: 1976, when: 'January 1, 1976', label: 'Six committees of the Governing Body take charge of the Witnesses’ work' },
+
+  // More from: Who Speaks for God? The Governing Body
+  { id: 'tl-babylon-falls-time-power', topicId: 'jw-governing-body', year: -539, when: '539 BC', label: 'Babylon falls, and its time of power over the nations ends' },
+  { id: 'tl-charles-russells-book-sets', topicId: 'jw-governing-body', year: 1889, when: '1889', label: 'Charles Russell’s book sets a year for the end of this world’s kingdoms' },
+
+  // More from: Their Bible: “The Word Was a God”
+  { id: 'tl-revised-witness-bible-appears', topicId: 'jw-new-world-translation', year: 1984, when: '1984', label: 'A revised Witness Bible appears, with its added word “other” in brackets' },
+  { id: 'tl-new-edition-witnesses-bible', topicId: 'jw-new-world-translation', year: 2013, when: '2013', label: 'A new edition of the Witnesses’ Bible drops the brackets around “other”' },
+
+  // More from: The Trinity and the Holy Spirit
+  { id: 'tl-theophilus-antioch-writes-trinity', topicId: 'jw-trinity-spirit', year: 180, when: 'about 180', label: 'Theophilus of Antioch writes of “the Trinity”: God, his Word and his wisdom' },
+  { id: 'tl-witness-booklet-says-holy', topicId: 'jw-trinity-spirit', year: 1989, when: '1989', label: 'A Witness booklet says the holy spirit is to some extent like electricity' },
+
+  // More from: The 144,000, the Soul and Hell
+  { id: 'tl-more-than-twenty-million', topicId: 'jw-hope-death', year: 2025, when: '2025', label: 'More than twenty million people come to the Witnesses’ yearly Memorial' },
+
+  // More from: Grace, and Sharing the Gospel
+  { id: 'tl-witness-book-limits-contact', topicId: 'jw-sharing', year: 2008, when: '2008', label: 'A Witness book limits contact with expelled relatives outside the home' },
+  { id: 'tl-witnesses-soften-their-rules', topicId: 'jw-sharing', year: 2024, when: '2024', label: 'The Witnesses soften their rules about people removed from a congregation' },
+
+  // More from: Understanding Latter-day Saints
+  { id: 'tl-joseph-smith-organizes-church', topicId: 'lds-understanding', also: ['lds-god'], year: 1830, when: 'April 1830', label: 'Joseph Smith organizes a church in New York' },
+  { id: 'tl-latterday-saints-leave-nauvoo', topicId: 'lds-understanding', year: 1846, when: '1846', label: 'The Latter-day Saints leave Nauvoo, their city in Illinois' },
+
+  // More from: Joseph Smith and the First Vision
+  { id: 'tl-latterday-saints-driven-from', topicId: 'lds-first-vision', year: 1833, when: '1833', label: 'The Latter-day Saints are driven from their chosen county in Missouri' },
+  { id: 'tl-joseph-smiths-account-vision', topicId: 'lds-first-vision', year: 1842, when: '1842', label: 'Joseph Smith’s account of his vision for a newspaper editor is printed' },
+  { id: 'tl-latterday-saints-begin-ordain', topicId: 'lds-first-vision', year: 1978, when: '1978', label: 'Latter-day Saints begin to ordain men of Black African descent' },
+
+  // More from: The Book of Mormon
+  { id: 'tl-joseph-smith-receives-gold', topicId: 'lds-book-of-mormon', year: 1827, when: '1827', label: 'Joseph Smith receives gold plates from a hill, by his own account' },
+  { id: 'tl-joseph-smith-publishes-book', topicId: 'lds-book-of-mormon', year: 1830, when: '1830', label: 'Joseph Smith publishes the Book of Mormon' },
+  { id: 'tl-new-edition-book-mormon', topicId: 'lds-book-of-mormon', year: 1837, when: '1837', label: 'A new edition of the Book of Mormon changes some lines about God and Mary' },
+  { id: 'tl-book-mormons-introduction-rewords', topicId: 'lds-book-of-mormon', year: 2006, when: '2006', label: 'The Book of Mormon’s introduction rewords a line on American Indian origins' },
+
+  // More from: The Book of Abraham and Later Scripture
+  { id: 'tl-latterday-saint-church-accepts', topicId: 'lds-abraham', year: 1880, when: '1880', label: 'The Latter-day Saint church accepts the book of Abraham as scripture' },
+  { id: 'tl-new-york-museum-gives', topicId: 'lds-abraham', year: 1967, when: '1967', label: 'A New York museum gives surviving Joseph Smith papyri to his church' },
+
+  // More from: Was God Once a Man?
+  { id: 'tl-joseph-smith-teaches-god', topicId: 'lds-god', year: 1843, when: 'April 1843', label: 'Joseph Smith teaches that God the Father has a body of flesh and bones' },
+  { id: 'tl-joseph-smith-preaches-at', topicId: 'lds-god', year: 1844, when: 'April 7, 1844', label: 'Joseph Smith preaches at Nauvoo that God was once as we are now' },
+  { id: 'tl-reporters-ask-latterday-saint', topicId: 'lds-god', year: 1997, when: '1997', label: 'Reporters ask the Latter-day Saint church’s president if God was once a man' },
+
+  // More from: Sharing the Gospel with Latter-day Saints
+  { id: 'tl-latterday-saints-told-bibles', topicId: 'lds-sharing', year: 2025, when: 'the end of 2025', label: 'Latter-day Saints are told that Bibles besides the King James may help them' },
+
+  // More from: Understanding Hindus
+  { id: 'tl-united-states-changes-immigration', topicId: 'hin-understanding', year: 1965, when: '1965', label: 'The United States changes its immigration law, and many Hindu families come' },
+  { id: 'tl-indias-catholic-bishops-admit', topicId: 'hin-understanding', year: 2016, when: '2016', label: 'India’s Catholic bishops admit that untouchability goes on in the church' },
+
+  // More from: “All Paths Lead to God”
+  { id: 'tl-vivekananda-hindu-says-chicago', topicId: 'hin-all-paths', also: ['hin-one-god'], year: 1893, when: '1893', label: 'Vivekananda, a Hindu, says in Chicago, “we accept all religions as true”' },
+
+  // More from: Grace, Family, and Sharing the Gospel
+  { id: 'tl-pandita-ramabai-sanskrit-scholar', topicId: 'hin-sharing', also: ['hin-understanding'], year: 1883, when: '1883', label: 'Pandita Ramabai, the Sanskrit scholar, is baptized as a Christian' },
+  { id: 'tl-marathi-poet-narayan-vaman', topicId: 'hin-sharing', also: ['hin-understanding'], year: 1895, when: 'February 10, 1895', label: 'The Marathi poet Narayan Vaman Tilak is baptized as a Christian' },
 ];

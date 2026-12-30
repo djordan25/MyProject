@@ -77,7 +77,7 @@ export const quranChallenge: Topic = {
       ],
       objection: 'No one in 1,400 years has met the Quran’s challenge.',
       response:
-        'Who decides whether it’s been met? If the judge is a Muslim who already believes it can’t be done, it never will be. Every great work of literature is “unmatched” in some sense — that shows genius, not divine origin. The more important question is whether the Quran’s content is true. If it denies that Jesus died on the cross — something every first-century source affirms — its beauty doesn’t make it right.',
+        'Who decides whether it’s been met? If the judge is a Muslim who already believes it can’t be done, it never will be. Every great work of literature is “unmatched” in some sense — that shows genius, not divine origin. The more important question is whether the Quran’s content is true. If it denies that Jesus died on the cross — something every first-century source that speaks of his death affirms — its beauty doesn’t make it right.',
       keyPoints: ['No objective criteria.', 'Uniqueness ≠ divinity.', 'Truth matters more than style.'],
       references: ['Quran 2:23', 'Quran 4:157', '1 Corinthians 15:3-4'],
     },

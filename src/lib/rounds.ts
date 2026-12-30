@@ -1,5 +1,6 @@
 import { topics, trackForTopic, type QuizQuestion, type Topic } from '../content';
 import { ARGUMENTS, TIMELINE, type Argument, type TimelineEvent } from '../content/games';
+import { GAME_ONLY } from '../content/maps';
 import {
   buildCard, conversationCards, datesCard, eventKey, judgeCard, objectionCard, placeCard, placeKey, quizCard, recallCard, replyCard, replyKey, rootOf, stepKey, type Card,
 } from './cards';
@@ -45,9 +46,10 @@ export const praise = <T>(share: number, [all, most, fewer]: readonly [T, T, T])
 
 const claimsOf = (t: Topic): Argument[] => ARGUMENTS.filter((a) => a.topicId === t.id);
 const eventsOf = (t: Topic): TimelineEvent[] => TIMELINE.filter((e) => e.topicId === t.id || e.also?.includes(t.id));
-/** Each place on a lesson's map, to be asked for by its mark and, where the lesson says what happened there, by that. */
+/** Each place on a lesson's map, to be asked for by its mark, if the lesson shows the map, and by what the lesson says happened there. */
 const mappedIn = ({ id: topicId }: Topic) =>
-  placesIn(topicId).flatMap((place) => [{ topicId, place, told: false }, ...(factOf(topicId, place) ? [{ topicId, place, told: true }] : [])]);
+  placesIn(topicId).flatMap((place) =>
+    [false, true].filter((told) => (told ? factOf(topicId, place) : !GAME_ONLY.includes(topicId))).map((told) => ({ topicId, place, told })));
 
 /** The events these lessons date, each once. */
 const datedIn = (ts: Topic[]): TimelineEvent[] => [...new Set(ts.flatMap(eventsOf))];

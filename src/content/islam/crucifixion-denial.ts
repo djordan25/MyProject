@@ -295,7 +295,7 @@ export const crucifixionDenial: Topic = {
         'In Medina in the 620s, about 600 years after the event',
       ],
       answer: 3,
-      explanation: 'It stands against every first-century source: the four Gospels, Acts, Paul, Peter, Hebrews and Revelation.',
+      explanation: 'It stands against every first-century source that speaks of his death: the four Gospels, Acts, Paul, Peter, Hebrews and Revelation.',
     },
     {
       id: 'cd-q9',

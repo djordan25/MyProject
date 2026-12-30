@@ -1,3 +1,4 @@
+import { trackForTopic } from '../content';
 import { MAPS, PLACES, placeNamed, type Place } from '../content/maps';
 import { FACTS } from '../content/placeFacts';
 import { inUsa, layoutMap, onMap, type MapView } from './mapLayout';
@@ -34,14 +35,16 @@ export const factOf = (topicId: string, place: Pick<Place, 'name'>): string | un
 
 /**
  * Asks for one place on a lesson's map, marked there or `told` by what the lesson says of it, and offers four names. The
- * wrong names are other places on the same map, so the choice is between places the lesson itself names. For a marked
- * place they are far enough from it to be told apart.
+ * wrong names are other places on the same map, so the choice is between places the lesson itself names, and where there
+ * are too few of those, places from the same path. For a marked place they are far enough from it to be told apart.
  */
 export function mapQuestion(topicId: string, target: Place, told = false, count = 4): MapQuestion {
   const places = placesIn(topicId);
   const view = layoutMap(places);
+  const path = trackForTopic(topicId);
+  const nearby = Object.keys(MAPS).filter((id) => trackForTopic(id) === path).flatMap(placesIn);
   const wrong: string[] = [];
-  for (const p of [...shuffle(places), ...shuffle(PLACES.filter((x) => inUsa(x) === view.usa))]) {
+  for (const p of [...shuffle(places), ...[...shuffle(nearby), ...shuffle(PLACES)].filter((x) => inUsa(x) === view.usa)]) {
     if (wrong.length === count - 1) break;
     if (p.name !== target.name && !wrong.includes(p.name) && (told || apart(p, target, view))) wrong.push(p.name);
   }

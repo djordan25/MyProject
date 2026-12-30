@@ -139,7 +139,7 @@ export const understandingIslam: Topic = {
       ],
       objection: 'We only follow the Quran; the hadith are not reliable.',
       response:
-        'Some Muslims take that position, but the Quran itself repeatedly commands obedience to the Messenger as well as to Allah (Quran 3:32). Without the hadith, you couldn’t know how to perform the five daily prayers — the Quran doesn’t give the details. That’s why Sunni Muslims, the great majority, have for many centuries accepted Sahih al-Bukhari and Sahih Muslim as authentic.',
+        'Some Muslims take that position, but the Quran itself repeatedly commands obedience to the Messenger as well as to Allah (Quran 3:32). It commands prayer, for instance, but it doesn’t give the details of the five daily prayers. Those come from the hadith and from the practice handed down with them. That’s why Sunni Muslims, the great majority, have for many centuries accepted Sahih al-Bukhari and Sahih Muslim as authentic.',
       keyPoints: ['Quran commands obeying the Messenger.', 'Core practice depends on hadith.', '“Quran-only” is a small minority view.'],
       references: ['Quran 3:32', 'Sahih al-Bukhari 8'],
     },

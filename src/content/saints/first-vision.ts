@@ -100,9 +100,9 @@ export const firstVision: Topic = {
   objections: [
     {
       id: 'ldf-1',
-      objection: 'The differences are small. Paul told his Damascus story three ways in the book of Acts, and nobody says that he made it up.',
+      objection: 'The differences are small. The book of Acts tells Paul’s Damascus story three ways, and nobody says that he made it up.',
       response:
-        'That’s a fair comparison, and I don’t say that Joseph Smith made it up because he told it differently. In Acts the details vary: who heard the voice, who fell down. But every time Paul tells it, the one he met is Jesus, and that is the point of the story. In the 1832 account the point is that the Lord forgave him, and only “the Lord” is mentioned. In the 1838 account the point is that the Father and the Son both stood there and said that the churches were wrong. If I had seen God the Father, I think I would have said so the first time. How do you understand it?',
+        'That’s a fair comparison, and I don’t say that Joseph Smith made it up because he told it differently. In Acts the details vary: who heard the voice, who fell down. But every time it is told, the one he met is Jesus, and that is the point of the story. In the 1832 account the point is that the Lord forgave him, and only “the Lord” is mentioned. In the 1838 account the point is that the Father and the Son both stood there and said that the churches were wrong. If I had seen God the Father, I think I would have said so the first time. How do you understand it?',
       keyPoints: ['Grant that honest people vary the details.', 'Paul’s accounts agree on whom he met.', 'The 1832 account does not mention the Father appearing.'],
       references: ['Acts 9:3-7', 'Acts 22:6-11', 'Acts 26:12-18'],
       followUps: [

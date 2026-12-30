@@ -3,6 +3,7 @@ import { getTopic, topics } from '../content';
 import { ARGUMENTS, TIMELINE, VERDICTS } from '../content/games';
 import { OTHER_WAYS } from '../content/ways';
 import { TRAPS } from '../content/argumentTraps';
+import { MORE_ARGUMENTS } from '../content/arguments';
 import { shuffle } from './shuffle';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, gist, HAND, missesAllowed, snippet } from './games';
 
@@ -21,10 +22,14 @@ describe('game material', () => {
     for (const v of VERDICTS) expect(ARGUMENTS.filter((a) => a.verdict === v.id).length / ARGUMENTS.length, v.id).toBeGreaterThan(0.2);
   });
 
-  it('ties every timeline event to a real topic, with a unique id and year', () => {
-    for (const e of TIMELINE) expect(getTopic(e.topicId), e.id).toBeDefined();
+  it('ties every timeline event to a real topic, with a unique id and label', () => {
+    for (const e of TIMELINE) {
+      const lessons = [e.topicId, ...(e.also ?? [])];
+      for (const id of lessons) expect(getTopic(id), e.id).toBeDefined();
+      expect(new Set(lessons).size, e.id).toBe(lessons.length);
+    }
     expect(new Set(TIMELINE.map((e) => e.id)).size).toBe(TIMELINE.length);
-    expect(new Set(TIMELINE.map((e) => e.year)).size).toBe(TIMELINE.length);
+    expect(new Set(TIMELINE.map((e) => e.label)).size).toBe(TIMELINE.length);
   });
 
   it('deals timeline hands whose dates are clearly apart', () => {
@@ -93,6 +98,10 @@ describe('build the argument', () => {
     for (const a of all) expect(a.steps.length, a.heading).toBeGreaterThanOrEqual(3);
   });
 
+  it('has one in every lesson', () => {
+    for (const topic of topics) expect(argumentsOf([topic]).length, topic.id).toBeGreaterThan(0);
+  });
+
   it('removes one step and offers four distinct options, none of them another step of the same argument', () => {
     for (const a of all) {
       for (let n = 0; n < 20; n++) {
@@ -108,19 +117,21 @@ describe('build the argument', () => {
 
 describe('near misses for build the argument', () => {
   const all = argumentsOf(topics);
+  /** The near misses for arguments numbered in a lesson, and for those set out in steps for the game. */
+  const WRITTEN = [...TRAPS, ...MORE_ARGUMENTS];
 
   it('belong to a real argument, with three for every step', () => {
-    for (const t of TRAPS) {
+    for (const t of WRITTEN) {
       const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading);
       expect(arg, `${t.topicId}: ${t.heading}`).toBeDefined();
       expect(t.traps, t.heading).toHaveLength(arg!.steps.length);
       for (const step of t.traps) expect(step, t.heading).toHaveLength(3);
     }
-    expect(new Set(TRAPS.map((t) => `${t.topicId}|${t.heading}`)).size).toBe(TRAPS.length);
+    expect(new Set(WRITTEN.map((t) => `${t.topicId}|${t.heading}`)).size).toBe(WRITTEN.length);
   });
 
   it('never repeat a real step or each other, and give a short reason', () => {
-    for (const t of TRAPS) {
+    for (const t of WRITTEN) {
       const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading)!;
       const texts = t.traps.flat().map((x) => x.text);
       expect(new Set(texts).size, t.heading).toBe(texts.length);
@@ -134,7 +145,7 @@ describe('near misses for build the argument', () => {
   });
 
   it('do not leave the right step to be found by its length', () => {
-    const steps = TRAPS.flatMap((t) => {
+    const steps = WRITTEN.flatMap((t) => {
       const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading)!;
       return t.traps.map((list, i) => list.every((x) => x.text.length < arg.steps[i].length));
     });
@@ -142,7 +153,7 @@ describe('near misses for build the argument', () => {
   });
 
   it('are offered as the wrong options, each with its reason', () => {
-    for (const t of TRAPS) {
+    for (const t of WRITTEN) {
       const arg = all.find((a) => a.topic.id === t.topicId && a.heading === t.heading)!;
       for (let n = 0; n < 12; n++) {
         const q = gapQuestion(arg, all);
