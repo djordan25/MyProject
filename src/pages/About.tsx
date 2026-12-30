@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import Back from '../components/Back';
 import Motto from '../components/Motto';
+import RefText from '../components/RefText';
 import { READERS } from '../lib/clips';
 import { isNative } from '../lib/native';
 
@@ -30,6 +31,21 @@ export default function About() {
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,
           Quran-only Muslims, the Ahmadiyya, the Nation of Islam, the Druze, and Alawites and Alevis. Jehovah’s Witnesses,
           Latter-day Saints and Hindus each have a track of their own.
+        </p>
+      </section>
+      <section className="card lesson">
+        <h2>What this is not</h2>
+        <p>
+          It is a tool, and only one of them. It is no substitute for reading the Bible itself, for prayer, or for a church
+          where people know you. The verses here are short pieces, chosen to answer a question. Read them where they stand,
+          in your own Bible, with what comes before and after.
+        </p>
+        <p>
+          Nor is it the only way to practice. Talk with a friend who disagrees with you, and listen more than you speak. Read
+          a good book on one question. Ask a pastor or an older Christian how they would answer.
+        </p>
+        <p>
+          <RefText text="And a person is not a quiz to get right. Paul said that with all knowledge, but without love, he would be nothing (1 Corinthians 13:1-2)." />
         </p>
       </section>
       <section className="card lesson">

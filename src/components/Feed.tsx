@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdIcon, EdProgressSegmented, EdSwipeFeed } from 'editorial-ui';
 import { getTopic, topics } from '../content';
+import { beyondToday } from '../lib/beyond';
 import { minutesFor, planFor } from '../lib/feed';
 import { ahead, behind, firstLeft, left, newRound, onOtherTab, openRound, rightIn, savedRound, saveRound, type Round } from '../lib/feedState';
 import { nextUp } from '../lib/nextUp';
@@ -91,7 +92,7 @@ function Finish({ seen, round, p, audience, onBack, onMore }: { seen: boolean; r
   return (
     <EndCard
       title={skipped ? `${count(skipped, 'card')} left` : round.extra ? 'Extra round done' : 'Done for today'}
-      line={skipped ? 'You swiped past some. Go back to them to finish today’s practice.' : 'That is all of today’s practice. There is nothing more you need to do.'}
+      line={skipped ? 'You swiped past some. Go back to them to finish today’s practice.' : `That is all of today’s practice. ${beyondToday()}`}
       tally={[[rightIn(round), 'right or solid'], [solid, 'objections solid so far'], [streak, `day${streak === 1 ? '' : 's'} in a row`]]}
       actions={actions} sealed={sealed} finale={skipped ? false : undefined}
     >
