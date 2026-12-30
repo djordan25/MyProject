@@ -44,7 +44,7 @@ export const reliabilityOfScripture: Topic = {
       keyLine: 'The Gospels keep details that make their own heroes look bad, which people inventing a story would have left out.',
       body: [
         'People who invent a story make their heroes look good. The Gospels do the opposite. The disciples are slow to understand and quick to quarrel. Peter, the leading apostle, denies Jesus three times. Jesus’ own family at one point says, “He is out of His mind” (Mark 3:21-22). The first witnesses of the empty tomb are women, whose word carried little weight in that society.',
-        'The Gospels also keep sayings that are hard to explain, such as Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment on the cross (Mark 15:34). A church making up a divine Savior would have left these out. They are there because they happened.',
+        'The Gospels also keep sayings that are hard to explain, such as Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment on the cross (Mark 15:34). A church making up a divine Savior would have left these out. The simplest reason they are there is that they happened.',
       ],
       references: ['Mark 3:21-22', 'Mark 14:66-72', 'Mark 13:32', 'Mark 15:34'],
     },
@@ -53,7 +53,7 @@ export const reliabilityOfScripture: Topic = {
       keyLine: 'Writers who are careful about what we can check have earned a hearing on what we cannot.',
       body: [
         'The Gospels and Acts are full of the kind of detail that is easy to get wrong from a distance: the names of villages, the layout of Jerusalem, local customs, and the exact titles of officials, which differed from city to city and changed over time.',
-        'Luke dates the start of John the Baptist’s ministry by five rulers at once (Luke 3:1). He calls Gallio “proconsul of Achaia” (Acts 18:12), and an inscription found at Delphi confirms the title and dates his term to about AD 51. Even the personal names in the Gospels match the names that were most common among Jews in Palestine at that time, which differ from those common among Jews elsewhere.',
+        'Luke dates the start of John the Baptist’s ministry by five rulers at once (Luke 3:1). He calls Gallio “proconsul of Achaia” (Acts 18:12), and an inscription found at Delphi confirms the title and dates his term to about AD 51. Even the personal names in the Gospels match the names that were most common among Jews in Palestine at that time, which differ from those common among Jews elsewhere. Scholars still argue over how much this proves, so offer it as one small sign among others.',
         'Writers who are careful about what we can check have earned a hearing on what we cannot.',
       ],
       references: ['Luke 3:1', 'Acts 18:12', 'Luke 1:1-4'],
@@ -111,7 +111,7 @@ export const reliabilityOfScripture: Topic = {
           followUps: [
             {
               reply: 'Some changes are not trivial. The Trinity verse in 1 John was added, and so were the ending of Mark and the story of the woman caught in adultery.',
-              answer: 'You are right about all three, and it was Christian scholars who identified them. The words about “the Father, the Word, and the Holy Spirit” that older Bibles print in 1 John 5:7 are absent from the early Greek manuscripts and came in from the Latin tradition, and modern Bibles leave them out. Mark 16:9-20 and John 8:1-11 are bracketed or footnoted. That we can name these passages shows the method works: additions can be detected. And nothing rests on them. The Trinity is taught in Matthew 28:19 and John 1:1, and the resurrection is announced in Mark 16:6, which every copy has.',
+              answer: 'You are right about all three, and it was Christian scholars who identified them. The words about “the Father, the Word, and the Holy Spirit” that older Bibles print in 1 John 5:7 are absent from the early Greek manuscripts and came in from the Latin tradition, and modern Bibles leave them out. Mark 16:9-20 and John 7:53–8:11 are bracketed or footnoted. That we can name these passages shows the method works: additions can be detected. And nothing rests on them. The Trinity is taught in Matthew 28:19 and John 1:1, and the resurrection is announced in Mark 16:6, which every copy has.',
               followUps: [
                 {
                   reply: 'Scribes also changed verses on purpose, to make Jesus look more divine. That is Ehrman’s “orthodox corruption of Scripture.”',
@@ -340,7 +340,7 @@ export const reliabilityOfScripture: Topic = {
         'They were added later so the church would seem humble',
       ],
       answer: 2,
-      explanation: 'Peter’s denial and the family’s doubts are there because they happened.',
+      explanation: 'The simplest reason for Peter’s denial and the family’s doubts to be there is that they happened.',
     },
     {
       id: 'ros-q6',
@@ -688,7 +688,7 @@ export const reliabilityOfScripture: Topic = {
         'Jesus not knowing the day of his return',
       ],
       answer: 3,
-      explanation: 'Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment (Mark 15:34) are there because they happened.',
+      explanation: 'A church making up a divine Savior would have left out Jesus not knowing the day of his return (Mark 13:32) and his cry of abandonment (Mark 15:34).',
     },
     {
       id: 'ros-q35',
@@ -863,7 +863,7 @@ export const reliabilityOfScripture: Topic = {
       question: 'Which passages does the lesson say are bracketed or footnoted in modern Bibles?',
       options: [
         'Mark 16:6 and John 1:1',
-        'Mark 16:9-20 and John 8:1-11',
+        'Mark 16:9-20 and John 7:53–8:11',
         'Matthew 28:19 and John 20:28',
         'Luke 1:1-4 and Acts 18:12',
       ],

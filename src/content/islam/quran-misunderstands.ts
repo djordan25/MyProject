@@ -17,7 +17,7 @@ export const quranMisunderstands: Topic = {
       heading: 'Mistake 1: A Trinity that includes Mary',
       keyLine: 'No Christian creed has ever taught that the Trinity is Allah, Jesus and Mary.',
       body: [
-        'Quran 5:116 pictures Allah asking Jesus: “Didst thou say unto mankind: Take me and my mother for two gods beside Allah?” In plain words, did you tell people to worship you and your mother as gods? Those who say “Allah is the third of three” are condemned in Quran 5:73, and Quran 5:75 adds that Jesus and his mother “both used to eat food” — as if both were being worshiped as gods.',
+        'Quran 5:116 pictures Allah asking Jesus: “Didst thou say unto mankind: Take me and my mother for two gods beside Allah?” In plain words, did you tell people to worship you and your mother as gods? Those who say “Allah is the third of three” are condemned in Quran 5:73, and Quran 5:75 adds that Jesus and his mother “both used to eat food” — as if both were being worshiped as gods. In fairness, the verse before them condemns those who say that Allah is the Messiah, son of Mary (Quran 5:72), and Christians do confess that Jesus is God. What the Quran never describes is how they say it: one God, Father, Son and Holy Spirit.',
         'No Christian creed has ever taught that the Trinity is Allah, Jesus and Mary. The Trinity is Father, Son and Holy Spirit (Matthew 28:19). As these verses are often read, the Quran denies a Trinity Christians never believed. Scholars differ on why: some see a mistake, some a rebuke of excessive devotion to Mary, and others (such as Sidney Griffith and Gabriel Said Reynolds) deliberate polemical exaggeration.',
       ],
       references: ['Quran 5:116', 'Quran 5:73-75', 'Matthew 28:19', '2 Corinthians 13:14'],
@@ -37,7 +37,7 @@ export const quranMisunderstands: Topic = {
       body: [
         'The Quran calls Mary the mother of Jesus “sister of Aaron” (Quran 19:28) and “daughter of Imran” (Quran 66:12). In the Bible, Amram (Imran) was the father of Aaron, Moses and their sister Miriam (Numbers 26:59) — well over a thousand years before Jesus. In Arabic, Mary and Miriam are the same name (Maryam).',
         'This exact problem was raised in Muhammad’s time. Sahih Muslim 2135 records that people in Najran, a Christian center in Arabia, asked how Mary could be the sister of Aaron when Moses lived long before Jesus. Muhammad replied that people used to be named after earlier prophets and righteous people.',
-        'Even granting that explanation for “sister of Aaron,” the Quran also gives her the father of the biblical Miriam, Imran. The cluster of names — Miriam, sister of Aaron, daughter of Amram — matches Moses’ sister exactly. Some scholars read this as deliberate typology (Mary as a new Miriam), and Muslim commentators take “sister of Aaron” as likening her to a later man named Aaron or as a title of descent from Aaron. So raise it as a question rather than as a proven error.',
+        'The same explanation could cover her father’s name, and Muslims use it so. But the Quran gives her the brother and the father of the biblical Miriam as well as the name, and no known source before the Quran calls Mary’s father Imran. The cluster of names — Miriam, sister of Aaron, daughter of Amram — matches Moses’ sister exactly. Some scholars read this as deliberate typology (Mary as a new Miriam), and Muslim commentators take “sister of Aaron” as likening her to a later man named Aaron or as a title of descent from Aaron. So raise it as a question rather than as a proven error.',
       ],
       references: ['Quran 19:28', 'Quran 66:12', 'Numbers 26:59', 'Exodus 15:20', 'Sahih Muslim 2135'],
     },
@@ -45,7 +45,7 @@ export const quranMisunderstands: Topic = {
       heading: 'Mistake 3: The Gospel as a book given to Jesus',
       keyLine: 'The Quran treats the Gospel as a book given to Jesus, but the gospel is the good news about him proclaimed by his apostles.',
       body: [
-        'The Quran presents the Injil as a book God “gave” to Jesus, as the Torah was given to Moses (Quran 5:46, 57:27). But Jesus did not bring a book. The gospel is the good news about Jesus — his life, death and resurrection — proclaimed by his apostles (Mark 1:1; 1 Corinthians 15:1-4).',
+        'The Quran presents the Injil as a book God “gave” to Jesus, as the Torah was given to Moses (Quran 5:46, 57:27). But Jesus did not bring a book. The gospel is the good news about Jesus — his life, death and resurrection — proclaimed by his apostles (Mark 1:1; 1 Corinthians 15:1-4). This fits with the lesson The Islamic Dilemma. The Quran takes the book that Christians had to be a book given to Jesus. It affirms the book and mistakes what kind of book it is.',
       ],
       references: ['Quran 5:46', 'Quran 57:27', 'Mark 1:1', '1 Corinthians 15:1-4'],
     },
@@ -128,7 +128,7 @@ export const quranMisunderstands: Topic = {
       ],
       objection: '“Sister of Aaron” just links her to a later man named after Aaron, or to Aaron’s line — Muhammad explained it.',
       response:
-        'I know Sahih Muslim 2135 gives that explanation. But notice that people in Najran, a Christian center in Arabia, saw the problem in Muhammad’s own day. And the Quran doesn’t stop at “sister of Aaron” — it also calls her “daughter of Imran” (Quran 66:12), the name of Miriam’s father. Mary’s name, her brother and her father all line up with Moses’ sister. That’s a strong sign of confusion between two women.',
+        'I know Sahih Muslim 2135 gives that explanation. But notice that people in Najran, a Christian center in Arabia, saw the problem in Muhammad’s own day. And the Quran doesn’t stop at “sister of Aaron” — it also calls her “daughter of Imran” (Quran 66:12), the name of Miriam’s father. Mary’s name, her brother and her father all line up with Moses’ sister. That is why I ask whether two women have been run together.',
       keyPoints: ['The objection was raised in Muhammad’s time.', 'Three identifiers match Miriam, not just one.', 'Explaining one doesn’t explain the cluster.'],
       references: ['Sahih Muslim 2135', 'Quran 66:12', 'Numbers 26:59'],
     },
@@ -145,7 +145,7 @@ export const quranMisunderstands: Topic = {
               followUps: [
                 {
                   reply: 'The Quran rejects sonship of every kind, not only the physical kind. It says that it does not befit Allah to take a son (Quran 19:35).',
-                  answer: 'Look at the reasons the Quran gives. “How can He have a child, when there is for Him no consort?” (Quran 6:101). He “hath taken neither wife nor son” (Quran 72:3). Those are arguments against a child fathered through a consort, a wife. The Arabic also speaks of God “taking” a son (Quran 19:35; 39:4), where ClearQuran has only “have.” That is the language of adoption, of God choosing a son from among his creatures (Quran 39:4). Christians deny that as well. The Son was not fathered through a wife and was not adopted. He is God’s eternal Word (John 1:1). The Quran refutes two ideas, and neither is the Christian one.',
+                  answer: 'Look at the reasons the Quran gives. “How can He have a child, when there is for Him no consort?” (Quran 6:101). He “hath taken neither wife nor son” (Quran 72:3). Those are arguments against a child fathered through a consort, a wife. The Arabic also speaks of God “taking” a son (Quran 19:35; 39:4), where ClearQuran has only “have.” That is the language of adoption, of God choosing a son from among his creatures (Quran 39:4). Christians deny that as well. The Son was not fathered through a wife and was not adopted. He is God’s eternal Word (John 1:1). So those two arguments miss what Christians believe. The Quran does give a third reason: God needs nothing, and all that is in the heavens and the earth is his (Quran 4:171). Christians agree with every word of that. The Son is not something God lacked and then acquired. He is on the Creator’s side of the line, for “Through Him all things were made” (John 1:3).',
                   followUps: [
                     {
                       reply: 'Those verses answer the pagan Arabs, who said the angels were Allah’s daughters. They are not about Christians.',
@@ -271,7 +271,7 @@ export const quranMisunderstands: Topic = {
         'Aaron was still alive in the time of Jesus and was her brother',
       ],
       answer: 1,
-      explanation: 'The explanation covers “sister of Aaron.” It does not explain why the Quran also names her father Imran (Quran 66:12).',
+      explanation: 'It is a general explanation. The lesson still asks why her name, her brother and her father all match Moses’ sister (Quran 66:12).',
     },
     {
       id: 'qm-q10',
@@ -517,13 +517,13 @@ export const quranMisunderstands: Topic = {
       id: 'qm-q30',
       question: 'Why does Muhammad’s explanation in Sahih Muslim 2135 not settle the matter for the lesson?',
       options: [
-        'It covers “sister of Aaron” but not the father’s name, Imran',
+        'No known source before the Quran calls Mary’s father Imran',
         'It was given by a later commentator, and not by Muhammad himself',
         'It denies that Mary had any brother called Aaron',
         'It admits openly that the Quran made a mistake',
       ],
       answer: 0,
-      explanation: 'Even granting the explanation for “sister of Aaron,” the Quran also gives Mary the father of the biblical Miriam, Imran.',
+      explanation: 'The custom of naming people after prophets could cover both names. But early Christian tradition calls her father Joachim, and all three names together match Moses’ sister.',
     },
     {
       id: 'qm-q31',
@@ -707,7 +707,7 @@ export const quranMisunderstands: Topic = {
     },
     {
       id: 'qm-q46',
-      question: 'The lesson says the Quran refutes two ideas of sonship, physical fathering and adoption. Which is true of them?',
+      question: 'The lesson says two of the Quran’s arguments are aimed at physical fathering and at adoption. Which is true of those ideas?',
       options: [
         'Both are what Christians believe',
         'Only adoption is what Christians believe',
@@ -715,7 +715,7 @@ export const quranMisunderstands: Topic = {
         'Only fathering is what Christians believe',
       ],
       answer: 2,
-      explanation: 'The Son was not fathered through a wife and was not adopted. The Quran refutes two ideas, and neither is the Christian one.',
+      explanation: 'The Son was not fathered through a wife and was not adopted. The Quran’s third reason, that God needs nothing, Christians accept.',
     },
     {
       id: 'qm-q47',

@@ -65,7 +65,12 @@ export function chainOf(objection: Objection, topic: Topic): Exchange[] {
 /** The words that carry a text's meaning, near enough: those of four letters or more, by their stems, and numbers. */
 const stemsOf = (text: string): Set<string> => new Set((text.toLowerCase().match(/[\p{L}’]{4,}|\d+/gu) ?? []).map((w) => w.slice(0, 6)));
 
-const GISTS = new Map<string, string>();
+const GISTS = new Map<string, string>([
+  // Chosen by hand, where the rule below picks a courtesy or stops inside a quotation.
+  ['hc-1.1', 'You don’t need to answer it now. If it turned out to be true, would you want to know?'],
+  ['sg-1.1', 'When you stand before God, do you know what he will say to you? I do not ask it to unsettle you.'],
+  ['id-5.1', 'Nobody is told to uphold a book that has been replaced.'],
+]);
 /**
  * An answer in a sentence or two, to be told from others: the short way of saying it, or where it has none the
  * sentences that share the fewest words with the lesson's other answers. Its opening will not do, because so many

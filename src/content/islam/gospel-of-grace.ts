@@ -39,7 +39,7 @@ export const gospelOfGrace: Topic = {
       heading: 'God’s love',
       keyLine: 'The Bible says God loved us first, while we were his enemies, and many Muslims have been drawn to Christ by that love.',
       body: [
-        'The Quran calls Allah the Loving One (al-Wadud), and speaks of him loving those who follow the Messenger (Quran 3:31) and the doers of good (Quran 2:195), and not liking the disbelievers (Quran 3:32). In these verses his love is a response to obedience.',
+        'The Quran calls Allah the Loving One (al-Wadud), and speaks of him loving those who follow the Messenger (Quran 3:31) and the doers of good (Quran 2:195), and not liking the disbelievers (Quran 3:32). In these verses his love is a response to obedience. One verse names Allah’s love first, a people “whom He loveth and who love Him” (Quran 5:54), and Sufis make much of it. But those people are believers who strive in his way, not his enemies.',
         'The Bible says “God is love” (1 John 4:8) and that he loved us first, while we were his enemies (Romans 5:8-10; 1 John 4:10, 19). “For God so loved the world that He gave His one and only Son” (John 3:16).',
         'Many Muslims have been drawn to Christ not first by an argument, but by this love and by the assurance it brings. Share it personally.',
       ],
@@ -92,7 +92,7 @@ export const gospelOfGrace: Topic = {
           followUps: [
             {
               reply: 'You forgive people who wrong you without demanding blood, and Jesus told you to. Is God less merciful than you are?',
-              answer: 'When I forgive someone, I bear the cost of the wrong myself instead of making him pay. That is what God does at the cross, for all sin. And I am not the judge of the world. Scripture tells me not to take revenge for the very reason that God will do justice: “leave room for God’s wrath. For it is written: ‘Vengeance is Mine; I will repay, says the Lord’” (Romans 12:19). I can let a wrong go because the Judge will not overlook it. Either it was paid for at the cross or it will be answered for on the last day.',
+              answer: 'When I forgive someone, I bear the cost of the wrong myself instead of making him pay. That is what God does at the cross. And I am not the judge of the world. Scripture tells me not to take revenge for the very reason that God will do justice: “leave room for God’s wrath. For it is written: ‘Vengeance is Mine; I will repay, says the Lord’” (Romans 12:19). I can let a wrong go because the Judge will not overlook it. Either it was paid for at the cross or it will be answered for on the last day.',
               followUps: [
                 {
                   reply: 'In Jesus’ own parable the father forgives the prodigal son the moment he comes home. There is no sacrifice, no mediator and no cross (Luke 15:11-32). That is the Islamic view of forgiveness.',
@@ -144,7 +144,7 @@ export const gospelOfGrace: Topic = {
           followUps: [
             {
               reply: 'The Prophet said that whoever dies believing there is no god but Allah will enter Paradise, even if he has committed adultery and theft (Sahih al-Bukhari 5827). That is assurance.',
-              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe people who worshiped Allah being brought out of Hell charred, with all but the marks of their prostration burned (Sahih al-Bukhari 806), and others who are taken out by Muhammad’s intercession and are known in Paradise as the people of Hell (Sahih al-Bukhari 6566). So the most a Muslim can be sure of is Paradise eventually, perhaps by way of Hell. Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
+              answer: 'It says he will enter in the end. It does not say he will escape the Fire first. Other reports describe people who worshiped Allah being brought out of Hell charred, with all but the marks of their prostration burned (Sahih al-Bukhari 806), and others who are taken out by Muhammad’s intercession and are known in Paradise as the people of Hell (Sahih al-Bukhari 6566). So even that promise is of Paradise eventually, perhaps by way of Hell. And it is for those who die believing, which no one can be sure of beforehand (Sahih al-Bukhari 6594). Jesus promises that the one who believes “will not come under judgment” (John 5:24).',
             },
           ],
         },
@@ -168,7 +168,7 @@ export const gospelOfGrace: Topic = {
               followUps: [
                 {
                   reply: 'The real followers of Jesus were the Jerusalem believers under James, and they were “zealous for the law” (Acts 21:20). Paul was the one who threw the law away.',
-                  answer: 'Jewish believers went on keeping their customs, and Paul joined them in a temple vow (Acts 21:23-26). But in that same passage James and the elders repeat the council’s decision for Gentile believers, which lays only four abstentions on them (Acts 21:25). That ruling was first given by Peter and James at the Jerusalem council (Acts 15:10-11, 19). So the decision came from Jesus’ own disciples. And Islam does not keep that law either: the Torah forbids camel meat (Leviticus 11:4), which Muslims eat.',
+                  answer: 'Jewish believers went on keeping their customs, and Paul joined them in a temple vow (Acts 21:23-26). But in that same passage James and the elders repeat the council’s decision for Gentile believers, which asks only four things of them: to keep from food offered to idols, blood, strangled meat and sexual immorality (Acts 21:25). Some Christians still keep the rules on blood. Many see them as care for Jewish believers at the same table, since Paul says that no food is unclean in itself (Romans 14:14). That ruling was first given by Peter and James at the Jerusalem council (Acts 15:10-11, 19). So the decision came from Jesus’ own disciples. And Islam does not keep that law either: the Torah forbids camel meat (Leviticus 11:4), which Muslims eat.',
                 },
               ],
             },
@@ -302,7 +302,7 @@ export const gospelOfGrace: Topic = {
         'Only the prophets, and no one else among mankind',
       ],
       answer: 2,
-      explanation: 'The Bible says God loved us first, while we were still sinners (Romans 5:8; 1 John 4:19).',
+      explanation: 'The verses name those who follow the Messenger and those who do good. The Bible says God loved us first, while we were still sinners (Romans 5:8; 1 John 4:19).',
     },
     {
       id: 'gg-q9',

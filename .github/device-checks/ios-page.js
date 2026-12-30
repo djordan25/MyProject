@@ -1,6 +1,6 @@
 // Runs inside a test copy of the iPhone app; see ios.sh. Never part of the real app.
 (async () => {
-  const { Preferences, LocalNotifications, TextToSpeech } = Capacitor.Plugins;
+  const { Preferences, LocalNotifications, SplashScreen, TextToSpeech } = Capacitor.Plugins;
   const log = (s) => console.log(`CHECK ${s}`);
   const check = (name, ok, detail = '') => log(`${ok ? 'ok' : 'FAIL'} ${name}${detail === '' ? '' : ` (${detail})`}`);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -27,6 +27,10 @@
   const button = (re) => [...document.querySelectorAll('button')].find((b) => re.test(b.textContent));
   const within = (p, seconds) => Promise.race([p, sleep(seconds * 1000).then(() => 'no answer')]);
 
+  // The app's own copy of the launch screen is there for a moment only, so it is caught as it comes.
+  let launch;
+  new MutationObserver(() => { launch ??= document.querySelector('.launch:not(.leaving)')?.cloneNode(true); }).observe(document.documentElement, { childList: true, subtree: true });
+
   try {
     // Second half, after the page has been loaded again with its storage emptied.
     if ((await Preferences.get({ key: 'check-half' })).value) {
@@ -34,6 +38,14 @@
       await until(() => text(), 60);
       check('brings back lost progress', localStorage['apologetics-audience'] === 'skeptic' && /"xp":45/.test(localStorage['apologetics-progress-v1'] ?? ''));
       check('brings back the reminder setting', /"on":true/.test(localStorage['apologetics-reminders'] ?? ''));
+      check('the launch screen moves away', launch && await until(() => !document.querySelector('.launch'), 20));
+      // The two must look the same, or the shield jumps as one takes over from the other.
+      await within(SplashScreen.show({ autoHide: false, fadeInDuration: 0 }), 10);
+      await shot('6-launch-phone');
+      await within(SplashScreen.hide({ fadeOutDuration: 0 }), 10);
+      document.body.append(launch);
+      await shot('6-launch-app');
+      launch.remove();
       log('done');
       return;
     }
@@ -42,6 +54,8 @@
     // It has the whole screen, and keeps clear of the phone's own bars. It is given a moment to come in first: a slow
     // machine can ask while the screen is still being put together, and then measures a screen nobody sees.
     const tabs = () => getComputedStyle(document.querySelector('.tabbar')).display !== 'none';
+    // A slow simulator says how much room they take only after the page has been drawn.
+    await until(() => insets()[0] > 0, 20);
     const [top, bottom] = insets();
     const first = (last) => {
       const card = document.querySelector('.welcome article').getBoundingClientRect();

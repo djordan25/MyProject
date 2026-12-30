@@ -55,7 +55,7 @@ export const muhammadInBible: Topic = {
           followUps: [
             {
               reply: 'Deuteronomy itself calls the Edomites Israel’s brothers (Deuteronomy 2:4; 23:7). So the word reaches beyond Israel to Abraham’s other descendants, and Ishmael was Isaac’s brother.',
-              answer: 'You are right that Edom is called a brother there, and I grant it. But where Deuteronomy means Edom it says so, and it never calls the Ishmaelites Israel’s brothers. The promise itself is tied to Israel. The Hebrew of verse 15 says the prophet comes “from your midst, from your brothers.” And he is promised because Israel at Horeb begged not to hear God’s voice directly, so God undertook to speak to them through a prophet (Deuteronomy 18:16-18). A prophet who stands for Israel where the voice at Horeb stood is a prophet raised up in Israel.',
+              answer: 'You are right that Edom is called a brother there, and I grant it. Genesis also speaks of Isaac’s family as Ishmael’s “brothers” (Genesis 16:12; 25:18), and I grant that too. The question is what the word means in this promise. Where Deuteronomy means Edom it says so, and it never calls the Ishmaelites Israel’s brothers. The Hebrew of verse 15 says the prophet comes “from your midst, from your brothers.” Verse 18, the old Greek translation and Acts 3:22 have only “brothers,” so I rest more on how Deuteronomy uses the word (Deuteronomy 17:15; 18:2). And he is promised because Israel at Horeb begged not to hear God’s voice directly, so God undertook to speak to them through a prophet (Deuteronomy 18:16-18). A prophet who stands for Israel where the voice at Horeb stood is a prophet raised up in Israel.',
               followUps: [
                 {
                   reply: 'Deuteronomy 34:10 says no prophet like Moses ever arose in Israel. So the prophet like Moses had to come from outside Israel.',
@@ -63,7 +63,7 @@ export const muhammadInBible: Topic = {
                   followUps: [
                     {
                       reply: 'Muhammad did work miracles. The moon was split for the people of Mecca, and the Quran itself is his greatest sign.',
-                      answer: 'The hadith do report the splitting of the moon (Sahih al-Bukhari 3637), and the Quran’s surah The Moon opens by saying the moon has split. But when the Quran records people asking him for a sign, its answer is that he is only a warner (Quran 13:7; 29:50). Those two do not sit easily together. And Deuteronomy’s measure is more than a wonder. It is a man with whom God speaks face to face (Numbers 12:8), while the Quran says Allah speaks to no human being except by revelation, from behind a veil or through a messenger (Quran 42:51). Jesus said of Moses, “he wrote about Me” (John 5:46), and Peter named Jesus as that prophet soon after the resurrection (Acts 3:22-26).',
+                      answer: 'The hadith do report the splitting of the moon (Sahih al-Bukhari 3637), and the Quran’s surah The Moon opens by saying the moon has split. But when the Quran records people asking him for a sign, its answer is that he is only a warner (Quran 13:7; 29:50). Those two do not sit easily together. And Deuteronomy’s measure is more than a wonder. It is a man with whom God speaks face to face (Numbers 12:8), while the Quran says Allah speaks to no human being except by revelation, from behind a veil or through a messenger (Quran 42:51). Muslims may answer that Allah spoke to Muhammad on the Night Journey, when the prayers were given (Sahih al-Bukhari 349). That is in the hadith and not in the Quran, and nobody else was there. What Moses did was done “in the sight of all Israel” (Deuteronomy 34:12). Jesus said of Moses, “he wrote about Me” (John 5:46), and Peter named Jesus as that prophet soon after the resurrection (Acts 3:22-26).',
                     },
                   ],
                 },
@@ -190,7 +190,7 @@ export const muhammadInBible: Topic = {
       ],
       objection: 'Isaiah 42 speaks of a servant connected to Kedar (Arabia) — that is Muhammad.',
       response:
-        'Kedar is mentioned among many places called to praise God (Isaiah 42:11), not as the servant’s origin. The servant brings justice to the nations gently: “a bruised reed he will not break” (Isaiah 42:3). Matthew 12:15-21 quotes this passage about Jesus. Isaiah’s servant also suffers and dies for others (Isaiah 53), which the Quran denies happened to Jesus and never claims for Muhammad.',
+        'Kedar is mentioned among many places called to praise God (Isaiah 42:11), not as the servant’s origin. The servant brings justice to the nations gently: “A bruised reed He will not break” (Isaiah 42:3). Matthew 12:15-21 quotes this passage about Jesus. Isaiah’s servant also suffers and dies for others (Isaiah 53), which the Quran denies happened to Jesus and never claims for Muhammad.',
       keyPoints: ['Kedar is one of many praising nations.', 'Matthew 12:18-21 applies it to Jesus.', 'The servant suffers for sins (Isaiah 53).'],
       references: ['Isaiah 42:1-11', 'Matthew 12:15-21', 'Isaiah 53:4-6'],
     },

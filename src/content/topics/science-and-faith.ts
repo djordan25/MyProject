@@ -109,7 +109,7 @@ export const scienceAndFaith: Topic = {
       followUps: [
         {
           reply: 'It’s always more likely that the witnesses were wrong than that a miracle happened.',
-          answer: 'Only if you already know that miracles almost never happen, which is the thing in question. We should weigh each case. For the resurrection we have multiple early witnesses who gained nothing by it but suffering, and no better explanation of the facts (1 Corinthians 15:3-8).',
+          answer: 'Part of that is right. Miracles are rare, and people do make mistakes, so a report of one needs strong evidence. But rare is not never. How likely a miracle is depends on whether there is a God who might have a reason to act, and that is the thing in question. So we should weigh each case. For the resurrection we have multiple early witnesses who gained nothing by it but suffering, and no better explanation of the facts (1 Corinthians 15:3-8).',
           followUps: [
             {
               reply: 'The uniform experience of mankind is that dead men stay dead. Against that, a handful of ancient reports weighs nothing.',
@@ -167,11 +167,11 @@ export const scienceAndFaith: Topic = {
         },
         {
           reply: 'Evolution shows that Genesis is false. If the first chapters are wrong, why trust the rest?',
-          answer: 'That assumes Genesis 1 must be read as a scientific report of six ordinary days, and that every other reading is a retreat forced on Christians by Darwin. It is not. Augustine, early in the fifth century, argued in The Literal Meaning of Genesis that the days were not ordinary days at all, and he warned Christians against making confident claims about nature that would bring Scripture into ridicule. Christians disagreed about the days long before modern science. What Genesis plainly teaches no discovery has touched: one God made everything, made it good, and made us in his image.',
+          answer: 'That assumes Genesis 1 must be read as a scientific report of six ordinary days, and that every other reading is a retreat forced on Christians by Darwin. It is not. Augustine, early in the fifth century, argued in The Literal Meaning of Genesis that the days were not ordinary days at all, and he warned Christians against making confident claims about nature that would bring Scripture into ridicule. He did not believe in long ages; he thought God made everything at once, less than 6,000 years before. But it shows that Christians disagreed about the days long before modern science. What Genesis plainly teaches no discovery has touched: one God made everything, made it good, and made us in his image.',
           followUps: [
             {
               reply: 'Genetics shows there was never a single first couple. No Adam means no fall, and no fall means no need of a savior.',
-              answer: 'Christians are working on that question, and there is more than one answer on the table. Some dispute the genetic argument. Others accept it and point out that it concerns our genes, not our family tree: the biologist S. Joshua Swamidass has argued in The Genealogical Adam and Eve (2019) that one couple living some six thousand years ago could be ancestors of everyone alive by the time of Christ, without contradicting the genetic evidence. But the need for a savior does not wait on genetics. That “all have sinned” (Romans 3:23) is the Christian doctrine anyone can check, beginning with himself.',
+              answer: 'Christians are working on that question, and there is more than one answer on the table. Some dispute the genetic argument. Others accept it and point out that it concerns our genes, not our family tree: the biologist S. Joshua Swamidass has argued in The Genealogical Adam and Eve (2019) that one couple living some six thousand years ago could be ancestors of everyone alive by the time of Christ, without contradicting the genetic evidence. His model supposes that there were already other people outside the garden, whom their descendants married, and some Christians cannot accept that. But the need for a savior does not wait on genetics. That “all have sinned” (Romans 3:23) is the Christian doctrine anyone can check, beginning with himself.',
             },
           ],
         },
@@ -216,7 +216,7 @@ export const scienceAndFaith: Topic = {
       id: 'sf-5',
       objection: 'The church has always held science back. Look at Galileo.',
       response:
-        'Galileo’s case was real, and the church leaders of his day were wrong. But it was one dispute, tangled up with politics and personalities, and Galileo himself remained a believer to the end. Against it stand the monasteries and universities where science was nursed for centuries, and the long list of scientists who were Christians. One bad episode does not make a war.',
+        'Galileo’s case was real, and the church leaders of his day were wrong. In 1633 they made him take back his view that the earth moves, and he was kept under house arrest until he died. Copernicus’s book stayed on the list of banned books until 1835. Politics and personalities played a part, and Galileo himself remained a believer to the end. Against it stand the monasteries and universities where science was nursed for centuries, and the long list of scientists who were Christians. One bad episode does not make a war.',
       keyPoints: ['Admit the church was wrong about Galileo.', 'It was one complex dispute.', 'The wider history is mixed, with much support.'],
       followUps: [
         {
@@ -409,7 +409,7 @@ export const scienceAndFaith: Topic = {
       options: [
         'No. Writers such as Bede and Aquinas took a round earth for granted',
         'Yes, and churchmen opposed Columbus on that very ground',
-        'Yes, it did, until Galileo showed that the earth moves round the sun',
+        'Yes, it did, until Galileo showed that the earth moves around the sun',
         'No, because the church held no views about nature at all',
       ],
       answer: 0,
@@ -609,7 +609,7 @@ export const scienceAndFaith: Topic = {
     },
     {
       id: 'sf-q31',
-      question: 'Which of these is NOT among the things the lesson says all these Christians affirm?',
+      question: 'Christians differ about the days of Genesis. Which of these is NOT something the lesson says they all affirm?',
       options: [
         'That God made everything that exists',
         'That human beings are made in his image',
@@ -765,15 +765,15 @@ export const scienceAndFaith: Topic = {
     },
     {
       id: 'sf-q44',
-      question: '“It’s always more likely that the witnesses were wrong than that a miracle happened.” What does the lesson say this assumes?',
+      question: '“It’s always more likely that the witnesses were wrong than that a miracle happened.” What does the lesson reply?',
       options: [
-        'That the witnesses were honest people who were well placed to know',
-        'That God exists and is able to act within the world he made',
-        'That miracles almost never happen, which is the point in question',
-        'That people in the ancient world knew nothing about nature',
+        'The witnesses to a miracle are always more likely to be right',
+        'Miracles are common, so there is nothing unlikely about one',
+        'Rare is not never, so weigh each case on its evidence',
+        'People in the ancient world knew nothing about nature',
       ],
       answer: 2,
-      explanation: 'It assumes what is in question. We should weigh each case on its evidence.',
+      explanation: 'Christians also say miracles are rare. How likely one is depends on whether there is a God who might act, so each case has to be weighed.',
     },
     {
       id: 'sf-q45',
@@ -869,7 +869,7 @@ export const scienceAndFaith: Topic = {
         'The need for a savior depends on what genetics shows',
       ],
       answer: 2,
-      explanation: 'He argues that one couple some six thousand years ago could be ancestors of all alive by Christ’s time, without contradicting the genetic evidence.',
+      explanation: 'He argues that one couple some six thousand years ago could be ancestors of all alive by Christ’s time. His model supposes other people already living outside the garden.',
     },
     {
       id: 'sf-q53',

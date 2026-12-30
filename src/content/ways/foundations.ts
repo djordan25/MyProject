@@ -105,8 +105,8 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'If God exists and wrote the laws of nature, why couldn’t he act within what he made? So isn’t the real question whether he exists?',
   },
   'sf-2.0': {
-    short: 'That assumes miracles almost never happen, which is the very thing we’re asking. Let’s weigh each case by its evidence.',
-    ask: 'How do we know miracles almost never happen, unless we look at the cases? Would you look at the best one with me?',
+    short: 'Miracles are rare, I agree. But rare isn’t never. If there’s a God, he could have a reason to act. Let’s weigh each case by its evidence.',
+    ask: 'If there is a God, how could we be sure he’d never act? Would you look at the best case with me?',
   },
   'sf-3': {
     short: 'At most, evolution explains how life changed once it was here. It doesn’t explain life’s start, or why there’s a universe.',
@@ -331,7 +331,7 @@ export const foundations: Record<string, OtherWays> = {
   },
   'dt-5': {
     short: 'The Bible never calls God someone’s throne. And the same chapter has angels worship the Son and calls him Creator.',
-    ask: 'If you set that verse aside, what do you make of the angels being told to worship him two verses earlier?',
+    ask: 'If you set that verse aside, what do you make of verse 10, where a psalm to Jehovah as Creator is spoken to the Son?',
   },
   'dt-5.0': {
     short: 'It was a king’s wedding song, so I wouldn’t use that verse alone. Read the whole chapter and see what it says of the Son.',
@@ -355,7 +355,7 @@ export const foundations: Record<string, OtherWays> = {
   },
   // Whose Bible? The Canons Compared
   'cc-1': {
-    short: 'They all have the same four Gospels and the same New Testament. They differ only over some older Jewish books.',
+    short: 'They all have the same four Gospels and the same twenty-seven New Testament books. They differ mainly over some older Jewish books.',
     ask: 'Which of those Bibles leaves out Matthew, Mark, Luke or John? Do you know which books they actually differ over?',
   },
   'cc-1.0': {
@@ -367,11 +367,11 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'Did those councils make the books Scripture, or report what the churches were already reading?',
   },
   'cc-2.0': {
-    short: 'You’re right, I have no infallible list. But your church had no binding one until 1546, and it managed without that certainty.',
+    short: 'You’re right, I have no infallible list. But your church first defined it in a binding way in 1546, and it managed without that certainty.',
     ask: 'If Catholics lived fifteen centuries before Trent settled the list in 1546, do we need that certainty about the edge?',
   },
   'cc-3': {
-    short: 'I can learn from that. But your own tradition has levels too: books of the canon, and books to be read. I only draw that line more firmly.',
+    short: 'I can learn from that. But your own tradition has levels too: books of the canon, and books to be read. My line isn’t quite Athanasius’s, but the idea is the same.',
     ask: 'When Athanasius named some books as canon and others as books to be read, what difference do you think he meant?',
   },
   'cc-3.0': {
@@ -399,8 +399,8 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'If someone was hiding Enoch, why can you buy a good translation of it today? Have you read it?',
   },
   'cc-6.0': {
-    short: 'The old writers give the reason: it wasn’t in the Jewish canon. The question was where the book came from, not what it said.',
-    ask: 'Tertullian says some didn’t receive Enoch because it wasn’t in the Jewish canon. Does that sound like they disliked what it said?',
+    short: 'The old writers tell us. It wasn’t in the Jewish canon, no one could show it came from Enoch, and some thought its stories of giants were fables.',
+    ask: 'Those reasons are in books anyone can read. Does that look like hiding something?',
   },
   // The Apocrypha: Books Between the Testaments
   'ota-1': {
@@ -485,7 +485,7 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'It may show a second-century argument. But does it tell us what Mary herself said in the first century?',
   },
   'og-5': {
-    short: 'I’ve read the other gospels, and none is closer to the Injil than our four. Thomas has no law and no coming prophet, and Peter tells of the cross.',
+    short: 'I’ve read the early gospels outside our Bible, and none is closer to the Injil than our four. Thomas has no law and no coming prophet, and Peter tells of the cross.',
     ask: 'Which of the other gospels do you think is nearest to the Injil? Have you seen what it says about God and about the cross?',
   },
   'og-5.0': {
@@ -648,7 +648,7 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'Is Homer the right comparison, or historians like Josephus? When they get the checkable things right, don’t we trust them more?',
   },
   'arc-6': {
-    short: 'You’re right to be wary. My rule is that if it wasn’t dug up and published by professionals, I don’t build on it.',
+    short: 'You’re right to be wary. I lean first on finds that professionals dug up and published, and I’ll tell you when one wasn’t.',
     ask: 'Which finds were dug up and published by professional archaeologists? Would you be happy to stick to those?',
   },
   'arc-6.0': {
@@ -776,7 +776,7 @@ export const foundations: Record<string, OtherWays> = {
   },
   'poe-3.0': {
     short: 'I don’t know why he allowed it. I do know he lost his own Son, and that he promises to wipe away every tear.',
-    ask: 'I don’t know why he allowed it. Does it help at all that his own Son died too?',
+    ask: 'I don’t know why he allowed it. Would you like to tell me what happened?',
   },
   'poe-4': {
     short: 'I don’t know, and I wouldn’t trust anyone who says they do. But God came and suffered himself, and he promises to wipe away every tear.',
@@ -796,7 +796,7 @@ export const foundations: Record<string, OtherWays> = {
   },
   // Violence and Slavery in the Bible
   'hp-1': {
-    short: 'Those passages are hard. But they describe judgment on long-standing evil, after centuries, and people who turned were spared.',
+    short: 'Those passages are hard. But they describe judgment on long-standing evil, after centuries, and Rahab, who turned, was spared.',
     ask: 'If it was hatred of a people, why was Rahab spared, and why was Israel warned of the same judgment?',
   },
   'hp-1.0': {
@@ -804,7 +804,7 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'I don’t have a neat answer. Do you think a God who gave his own Son for his enemies could be trusted with those children?',
   },
   'hp-2': {
-    short: 'That command was for one people, one place and one time. Jesus told his followers to love their enemies.',
+    short: 'Those commands named certain nations long ago. They were never a rule for believers. Jesus told his followers to love their enemies.',
     ask: 'Where does Jesus tell his followers to kill? What did he say when Peter drew his sword?',
   },
   'hp-2.0': {
@@ -824,7 +824,7 @@ export const foundations: Record<string, OtherWays> = {
     ask: 'Who led the campaigns to end it, and what book did they argue from?',
   },
   'hp-4.0': {
-    short: 'Maybe, but for thousands of years nobody had. The idea that everyone has equal worth came from the teaching that we’re made in God’s image.',
+    short: 'Maybe. Enslaved people in Haiti won their own freedom, and they deserve the credit. But the idea that everyone has equal worth owes a lot to the teaching that we’re made in God’s image.',
     ask: 'If it’s obvious that everyone has equal worth, why did the ancient world mostly deny it? Where did the idea come from?',
   },
   // Having the Conversation

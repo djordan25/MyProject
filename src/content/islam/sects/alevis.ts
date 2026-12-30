@@ -32,7 +32,7 @@ export const alevis: Topic = {
       body: [
         'Alevis revere Ali and the twelve Imams of his line, and speak of God, Muhammad and Ali together (Hak-Muhammed-Ali). They mourn the killing of Ali’s son Husayn at Karbala.',
         'Their central act of worship is the cem, held in a house of gathering called a cemevi. It is led by a dede, a spiritual guide who comes from one of a number of hereditary families. There is sung poetry to the saz, a long-necked lute. There is the semah, a ritual dance in which men and women turn together, which UNESCO has placed on its list of the intangible cultural heritage of humanity. The gathering ends with a shared meal. Men and women worship side by side.',
-        'Alevis generally do not pray in mosques, do not keep the fast of Ramadan and do not treat the pilgrimage to Mecca as a duty. Their own fast is twelve days in the month of Muharram, in mourning for Karbala, though not all keep it. Alevi women are not expected to veil, and the sexes are not separated in worship.',
+        'Alevis generally do not pray in mosques, do not keep the fast of Ramadan and do not treat the pilgrimage to Mecca as a duty. Their main fast is twelve days in the month of Muharram, in mourning for Karbala, though not all keep it. Many also fast for three days in February in honor of Hızır, a holy helper of people in need. Alevi women are not expected to veil, and the sexes are not separated in worship.',
         'There is no single Alevi creed. One scholar told Canadian government researchers that there is no generally accepted set of beliefs, that many Alevis would deny that Alevism is a religion at all, and that those who practice its rituals are probably a minority. Some Alevis also speak of the soul returning in another body. So ask your friend what being Alevi means to him.',
       ],
     },
@@ -52,7 +52,7 @@ export const alevis: Topic = {
       body: [
         'Alevis remember their history as a chain of killings. It begins for them at Karbala in 680 and runs through the Ottoman persecution of the Kizilbash into modern times.',
         'In the late 1930s the Turkish army crushed what the state called a rebellion in Dersim, the heartland of the Kurdish Alevis, bombing the region from the air. Alevis remember it as a massacre. In 2011 the Turkish prime minister apologized for the killings and called Dersim one of the most tragic events in the country’s recent history, and the BBC reported the death toll as more than 13,000. In the late 1970s and in 1980 Alevis were attacked by right-wing and Sunni militants in Malatya, Kahramanmaraş and Çorum. At Kahramanmaraş in December 1978 more than a hundred people were killed, most of them Alevis. On July 2, 1993, a mob set fire to a hotel in Sivas where guests at an Alevi festival were staying. Thirty-three of the guests died, among them poets, writers and Alevi musicians, and two of the hotel staff. In March 1995, after gunmen fired on teahouses in the largely Alevi Gazi district of Istanbul, police fired into crowds of Alevi protesters and killed many.',
-        'The Turkish state counts Alevis as Muslims. It does not recognize the cemevi as a place of worship, and Alevi children are placed in compulsory religion classes which Alevis say teach Sunni Islam. In 2016 the European Court of Human Rights ruled that Turkey’s refusal to give Alevis the religious public services it gives to Sunnis violated their freedom of religion and was discriminatory.',
+        'The Turkish state counts Alevis as Muslims. It does not recognize the cemevi as a place of worship. In 2022 it set up an office for cemevis under the Ministry of Culture, and since January 2026 a cemevi may be marked on town plans as a “cultural facility.” Many Alevi federations object, because they want it recognized as a house of worship. Alevi children are placed in compulsory religion classes which Alevis say teach Sunni Islam. In 2016 the European Court of Human Rights ruled that Turkey’s refusal to give Alevis the religious public services it gives to Sunnis violated their freedom of religion and was discriminatory.',
         'Many Alevis therefore distrust organized religion, and Sunni Islam above all. They are wary of anyone who claims to possess the truth. Bear this in mind before you speak.',
       ],
     },
@@ -62,7 +62,7 @@ export const alevis: Topic = {
       body: [
         'Alevis themselves disagree. Some say Alevism is the true, inward Islam. Some say it is a faith in its own right. Some say it is a culture and a philosophy, not a religion. An Australian government report says that most Alevis see their belief as a distinct religion. The scholar Markus Dressler judges that most understand it as a humanist form of Islam, and that those who hold it to be a religion independent of Islam are a minority, stronger in western Europe than in Turkey.',
         'Abroad the community has won a standing it lacks in Turkey. In Germany the Alevi federation is recognized as a religious community. Alevi religious lessons have been taught in state schools in Berlin since 2002 and in North Rhine-Westphalia since 2008. Hamburg signed an agreement with the Alevi community in 2012, and in 2020 North Rhine-Westphalia gave the federation the status of a public-law corporation, which the main churches also hold. In Austria an Alevi faith community has been a legally recognized religious society since 2013. Even there the question of Islam divides Alevis: in 2022 a separate body of Alevis who do not count their faith as part of Islam was registered as a confessional community.',
-        'For you the practical point is the same as with the Druze and the Alawites. The arguments of the main Islam track, from the Quran and the hadith of al-Bukhari and Muslim, mostly do not apply. Alevis do not follow the Sunni hadith or Islamic law. Traditional Alevi teaching honors the Quran but sets aside the outward duties it lays down, and many Alevis, as you have seen, do not think of Alevism as a religion at all. Ask instead: “What does being Alevi mean to you?”',
+        'For you the practical point is the same as with the Druze and the Alawites. The arguments of the main Islam track, from the Quran and the hadith of al-Bukhari and Muslim, mostly do not apply. Alevis do not follow the Sunni hadith or Islamic law. Traditional Alevi teaching honors the Quran but reads it for its inner meaning, and does not keep its outward duties in the way that Sunnis do. And many Alevis, as you have seen, do not think of Alevism as a religion at all. Ask instead: “What does being Alevi mean to you?”',
       ],
     },
     {
@@ -227,7 +227,7 @@ export const alevis: Topic = {
       id: 'alv-4',
       objection: 'Religion is not for me. We are Alevi by culture, and we are secular. Mosque, church, cemevi: in the end they all want to control people.',
       response:
-        'I respect your honesty, and I share some of your suspicion. Jesus’ sharpest words were for religious leaders who loaded people with burdens. He called them “whitewashed tombs” (Matthew 23:27-28), and it was they who had him killed. I am not inviting you into an institution. His own invitation was to himself: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). Have you ever read what he said, for yourself, as an adult? That is all I would ask.',
+        'I respect your honesty, and I share some of your suspicion. Jesus’ sharpest words were for religious leaders who loaded people with burdens. He called them “whitewashed tombs” (Matthew 23:27-28), and in the end some of the religious leaders and the Roman governor had him killed. I am not inviting you into an institution. His own invitation was to himself: “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). Have you ever read what he said, for yourself, as an adult? That is all I would ask.',
       keyPoints: [
         'Agree where you can: Jesus opposed religious control.',
         'Invite to a person, not to an institution.',
@@ -423,7 +423,7 @@ export const alevis: Topic = {
         'The pilgrimage to Mecca as a duty, but no fast at all in Muharram',
       ],
       answer: 0,
-      explanation: 'Alevis generally do not pray in mosques, do not keep the Ramadan fast and do not treat the pilgrimage to Mecca as a duty. Their own fast is twelve days in Muharram, though not all keep it.',
+      explanation: 'Alevis generally do not pray in mosques, do not keep the Ramadan fast and do not treat the pilgrimage to Mecca as a duty. Their main fast is twelve days in Muharram, though not all keep it.',
     },
     {
       id: 'alv-q8',
@@ -736,7 +736,7 @@ export const alevis: Topic = {
     },
     {
       id: 'alv-q35',
-      question: 'What is the Alevi fast?',
+      question: 'What is the main Alevi fast?',
       options: [
         'Twelve days in Muharram, in mourning for Karbala',
         'Thirty days in Ramadan, as for other Muslims',
@@ -744,7 +744,7 @@ export const alevis: Topic = {
         'Twelve days in Ramadan, one for each Imam',
       ],
       answer: 0,
-      explanation: 'Their own fast is twelve days in Muharram, in mourning for Karbala, though not all keep it.',
+      explanation: 'Their main fast is twelve days in Muharram, in mourning for Karbala, though not all keep it.',
     },
     {
       id: 'alv-q36',

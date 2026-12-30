@@ -8,7 +8,7 @@ export const jesusMoreThanProphet: Topic = {
   lesson: [
     {
       heading: 'Jesus in the Quran: unlike any other prophet',
-      keyLine: 'In the Quran no other prophet is called God’s Word, said to give life or expected to return; use that as an opener, not a proof.',
+      keyLine: 'The Quran calls no other prophet God’s Word or a giver of life, and Muslims expect no other to return. Use that as an opener, not a proof.',
       body: [
         'Born of a virgin (Quran 3:47; 19:20). Called the Messiah and “a word from Him” (Quran 3:45), “His word… and a spirit from Him” (Quran 4:171).',
         'Called “a faultless son” (Quran 19:19); the Arabic word means pure. The Quran never records Jesus sinning or asking forgiveness, while it tells Muhammad to ask forgiveness for his sin (Quran 47:19). Sahih al-Bukhari 3431 says every child is touched by Satan at birth, except Mary and her son.',
@@ -58,7 +58,7 @@ export const jesusMoreThanProphet: Topic = {
       heading: 'The Old Testament expected a divine Messiah',
       keyLine: 'The Old Testament gives the coming Messiah divine titles, everlasting dominion and origins from the days of eternity.',
       body: [
-        'The child born would be called “Mighty God, Everlasting Father” (Isaiah 9:6). The Son of Man in Daniel 7 receives everlasting dominion and is served by all peoples (Daniel 7:13-14). The ruler from Bethlehem is one “whose origins are of old, from the days of eternity” (Micah 5:2).',
+        'The child born would be called “Mighty God” (Isaiah 9:6). The same verse calls him “Everlasting Father.” That describes how he cares for his people, as a king is a father to his nation. It does not mean that the Son is God the Father. The Son of Man in Daniel 7 receives everlasting dominion and is served by all peoples (Daniel 7:13-14). The ruler from Bethlehem is one “whose origins are of old, from the days of eternity” (Micah 5:2).',
         'The New Testament writers, nearly all of them Jews and all of them monotheists, proclaim him as God: John 1:1; Philippians 2:5-11; Colossians 2:9; Titus 2:13; Hebrews 1:8.',
       ],
       references: ['Isaiah 9:6', 'Daniel 7:13-14', 'Micah 5:2', 'John 1:1', 'Philippians 2:5-11', 'Colossians 2:9', 'Titus 2:13', 'Hebrews 1:8'],
@@ -146,7 +146,7 @@ export const jesusMoreThanProphet: Topic = {
           followUps: [
             {
               reply: 'Daniel 7 explains its own vision. The one like a son of man stands for “the saints of the Most High,” who receive the kingdom (Daniel 7:18, 27). It is a picture of Israel, not of a divine person.',
-              answer: 'The saints do receive the kingdom, as a people share in the rule of their king. But look at how the figure is drawn. He comes with the clouds of heaven, and in the Old Testament it is the LORD who rides the clouds (Psalm 104:3; Isaiah 19:1). All peoples “serve” him (Daniel 7:14), which is the word Daniel uses for the service his friends refused to give to any god but their own (Daniel 3:17-18, 28). And whatever others made of the vision, Jesus applied it to himself as a person: “you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven” (Mark 14:62).',
+              answer: 'The saints do receive the kingdom, as a people share in the rule of their king. But look at how the figure is drawn. He comes with the clouds of heaven, and in the Old Testament it is the LORD who rides the clouds (Psalm 104:3; Isaiah 19:1). All peoples “serve” him (Daniel 7:14), which is the word Daniel uses for the service his friends refused to give to any god but their own (Daniel 3:17-18, 28). (In verse 27 some translations have the rulers “serve and obey” the saints, with this same word, so I don’t rest the case on it alone. The clouds are the stronger point.) And whatever others made of the vision, Jesus applied it to himself as a person: “you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven” (Mark 14:62).',
               followUps: [
                 {
                   reply: 'No disciple was in the room at that trial, so the account is hearsay. And the blasphemy was simply his claim to be the Messiah.',
@@ -158,7 +158,7 @@ export const jesusMoreThanProphet: Topic = {
         },
         {
           reply: 'The Son of Man is also the one who has nowhere to lay his head, who suffers and is killed, and who does not know the hour (Mark 13:32). God does not suffer, die or lack knowledge.',
-          answer: 'Both sets of sayings are in the same Gospels, and I accept both. The Son of Man who will come “in the clouds with great power and glory” (Mark 13:26) came first “to serve, and to give His life as a ransom for many” (Mark 10:45). God the Son took a real human life, with hunger, sleep, learning and death. Notice also where Mark 13:32 places him: not the angels, “nor the Son, but only the Father.” The Son stands above the angels, next to the Father. That is not how one speaks of a prophet.',
+          answer: 'Both sets of sayings are in the same Gospels, and I accept both. The Son of Man who will come “in the clouds with great power and glory” (Mark 13:26) came first “to serve, and to give His life as a ransom for many” (Mark 10:45). God the Son took a real human life, with hunger, sleep, learning and death. Notice also what he calls himself in Mark 13:32: not a prophet or a servant, but “the Son,” beside “the Father.” No other prophet speaks of himself that way.',
           followUps: [
             {
               reply: 'You cannot have it both ways. Either he knows all things and is God, or he does not and is a man.',
@@ -233,7 +233,7 @@ export const jesusMoreThanProphet: Topic = {
         'Isaiah 44:6',
       ],
       answer: 1,
-      explanation: 'The child born would be called “Mighty God, Everlasting Father” (Isaiah 9:6).',
+      explanation: 'The child born would be called “Mighty God” (Isaiah 9:6).',
     },
     {
       id: 'jp-q6',

@@ -8,9 +8,9 @@ export const howWeGotTheBible: Topic = {
   lesson: [
     {
       heading: 'From the authors to us',
-      keyLine: 'The New Testament was written in the first century by apostles and their close companions.',
+      keyLine: 'Christians have held from early times that the New Testament was written in the first century by apostles and their close companions.',
       body: [
-        'The New Testament was written in the first century by apostles and their close companions. Luke says he wrote “having carefully investigated everything from the beginning” (Luke 1:3), and Peter insists, “we were eyewitnesses of His majesty” (2 Peter 1:16).',
+        'Christians have held from early times that the New Testament was written in the first century by apostles and their close companions. Scholars debate a few of the letters. Luke says he wrote “having carefully investigated everything from the beginning” (Luke 1:3), and Peter insists, “we were eyewitnesses of His majesty” (2 Peter 1:16).',
         'Christians believe God spoke through these human authors: “All Scripture is God-breathed” (2 Timothy 3:16), and “men spoke from God as they were carried along by the Holy Spirit” (2 Peter 1:21). The Bible is fully human in its writing and fully from God in its message.',
         'The books were written on papyrus, copied by hand, and carried to churches across the Roman world. No single person or church ever controlled all the copies.',
       ],
@@ -32,7 +32,7 @@ export const howWeGotTheBible: Topic = {
       keyLine: 'With more than 5,000 Greek manuscripts of the New Testament to compare, scholars can see where copies differ and work back to the original wording.',
       body: [
         'Because the books were copied by hand, copies differ in small ways: spellings, word order, a skipped line. With more than 5,000 Greek manuscripts of the New Testament to compare, scholars can see where copies differ and work back to the original wording. This work is called textual criticism.',
-        'Christians are open about the results. The two longest passages missing from the earliest manuscripts are the ending of Mark (Mark 16:9-20) and the story of the woman caught in adultery (John 8:1-11). Modern Bibles mark both. No Christian teaching depends on either.',
+        'Christians are open about the results. The two longest passages missing from the earliest manuscripts are the ending of Mark (Mark 16:9-20) and the story of the woman caught in adultery (John 7:53–8:11). Modern Bibles mark both. No Christian teaching depends on either.',
         'The abundance of copies is a strength. A text controlled by one authority could be changed without trace. A text copied freely across three continents cannot.',
       ],
       references: ['Mark 16:8', 'Isaiah 40:8'],
@@ -49,7 +49,7 @@ export const howWeGotTheBible: Topic = {
       heading: 'The “lost gospels”',
       keyLine: 'The four Gospels are the only narrative accounts of Jesus’ life generally dated to the first century.',
       body: [
-        'Books such as the Gospel of Thomas, the Gospel of Judas and the Gospel of Mary are sometimes presented as suppressed alternatives to the four Gospels. They are generally dated to the second century or later, long after the apostles had died, by authors who borrowed famous names.',
+        'Books such as the Gospel of Thomas, the Gospel of Judas and the Gospel of Mary are sometimes presented as suppressed alternatives to the four Gospels. They are generally dated to the second century or later, long after the apostles had died. We do not know who wrote them. Some borrowed a famous name, as the Gospel of Peter does. Others only carry one as a title.',
         'They were never part of the Bible and then removed. Early Christians knew them, and rejected them because they came too late and contradicted what the apostles taught. The four Gospels are the only narrative accounts of Jesus’ life generally dated to the first century.',
       ],
       references: ['Luke 1:1-4', '2 Peter 1:16'],
@@ -60,7 +60,7 @@ export const howWeGotTheBible: Topic = {
       id: 'hb-1',
       objection: 'Constantine and the Council of Nicaea decided which books went into the Bible.',
       response:
-        'That is a myth. Nicaea in AD 325 dealt with Arius’s teaching about Christ, and none of its records mention choosing books. The four Gospels and Paul’s letters were being read as Scripture across the churches more than a century before Nicaea. Irenaeus named the four Gospels around AD 180, and 2 Peter, even on the later date critical scholars give it, already speaks of Paul’s letters alongside the rest of the Scriptures (2 Peter 3:15-16).',
+        'That is a myth. Nicaea in AD 325 dealt with Arius’s teaching about Christ, and none of its records mention choosing books. (Jerome once mentions a report that it had counted Judith as Scripture, but no record of the council bears that out.) The four Gospels and Paul’s letters were being read as Scripture across the churches more than a century before Nicaea. Irenaeus named the four Gospels around AD 180, and 2 Peter, even on the later date critical scholars give it, already speaks of Paul’s letters alongside the rest of the Scriptures (2 Peter 3:15-16).',
       keyPoints: ['Nicaea was about Arius, not the canon.', 'Four Gospels named around AD 180.', 'Recognition began within the New Testament itself.'],
       references: ['2 Peter 3:15-16', '1 Timothy 5:18'],
       followUps: [
@@ -172,7 +172,7 @@ export const howWeGotTheBible: Topic = {
         },
         {
           reply: 'It reflects the ignorance and the morals of its time: slavery, a flat earth, stoning. A book from God would know better.',
-          answer: 'It was written in its time, in the language of its first hearers, and Christians have never said otherwise. Some of what you list it does not teach. The Bible has no doctrine that the earth is flat, and it speaks of sunrise as we do. The laws given to Israel governed an ancient nation and were not God’s last word: Jesus said that one of them, the permission to divorce, was given “because of your hardness of heart” (Matthew 19:8). The hard passages each deserve a proper look. But the same book contains what no age arrived at unaided: that every human being is made in the image of God (Genesis 1:27), and that we are to love our enemies (Matthew 5:44).',
+          answer: 'It was written in its time, in the language of its first hearers, and Christians have never said otherwise. Some of what you list it does not teach. The Bible has no doctrine that the earth is flat, and it speaks of sunrise as we do. The laws given to Israel governed an ancient nation and were not God’s last word: Jesus said that one of them, the permission to divorce, was given “because of your hardness of heart” (Matthew 19:8). The hard passages each deserve a proper look. But the same book says that every human being is made in the image of God (Genesis 1:27), and that we are to love our enemies (Matthew 5:44). Others had said something like each of these before. But few books have done more to press them on the world, and they are often what we judge the hard passages by.',
           followUps: [
             {
               reply: 'You pick the parts you like and explain away the rest.',
@@ -271,7 +271,7 @@ export const howWeGotTheBible: Topic = {
         'The book of Acts, as a saying of Peter',
       ],
       answer: 2,
-      explanation: 'Luke 10:7. Words of Jesus recorded in a Gospel are already being cited as Scripture.',
+      explanation: 'Luke 10:7. Many scholars date 1 Timothy after Paul’s death, but even so it is an early sign that words of Jesus in a Gospel were being cited as Scripture.',
     },
     {
       id: 'hb-q8',
@@ -527,7 +527,7 @@ export const howWeGotTheBible: Topic = {
     },
     {
       id: 'hb-q29',
-      question: 'Which Christian teaching depends on the ending of Mark or on John 8:1-11?',
+      question: 'Which Christian teaching depends on the ending of Mark or on the story of the woman caught in adultery?',
       options: [
         'The resurrection, which rests on Mark’s ending',
         'Forgiveness, which rests on the story in John',
@@ -674,12 +674,12 @@ export const howWeGotTheBible: Topic = {
       question: 'Who, according to the lesson, wrote books such as the Gospel of Mary?',
       options: [
         'The disciples whose names they carry',
-        'Later authors who borrowed famous names',
+        'Later writers whose names we do not know',
         'Close companions of the apostles',
         'Eyewitnesses whom Luke chose to ignore',
       ],
       answer: 1,
-      explanation: 'They come from long after the apostles had died, by authors who borrowed famous names.',
+      explanation: 'They come from long after the apostles had died. Some borrowed a famous name, and others only carry one as a title.',
     },
     {
       id: 'hb-q42',

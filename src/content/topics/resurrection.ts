@@ -56,7 +56,7 @@ export const resurrection: Topic = {
       body: [
         'Two days after the crucifixion the disciples were behind locked doors, afraid (John 20:19). Weeks later the same men were preaching in the temple courts, and told the council that had killed Jesus, “We must obey God rather than men” (Acts 5:29). The authorities noticed their boldness (Acts 4:13).',
         'Devout Jews began meeting to worship on the first day of the week, the day he rose. James, who had not believed in his brother, became a leader of the church. Paul turned from hunting Christians to planting churches.',
-        'The explanation given for each is the same: they had seen Jesus alive.',
+        'The first Christians gave one explanation for the change in the disciples and in Paul: they had seen Jesus alive. Paul lists James among those he appeared to (1 Corinthians 15:7).',
       ],
       references: ['John 20:19', 'Acts 4:13', 'Acts 5:29', '1 Corinthians 15:7-8'],
     },
@@ -80,11 +80,11 @@ export const resurrection: Topic = {
           followUps: [
             {
               reply: 'Group experiences are documented. Crowds have reported seeing the Virgin Mary, and mass hysteria is a recognized thing. A small, frightened, grieving sect is exactly where you would expect it.',
-              answer: 'Where crowds report visions, they have mostly gathered expecting one, and what they say they saw usually differs from person to person. The disciples were not expecting this: Most Jews looked for a resurrection of everyone at the end of the age, not of one man in the middle of history, and when the women brought the news the others “did not believe” them (Luke 24:11). The appearances were also spread over weeks, to individuals and groups, indoors and outdoors, with conversation and shared meals (Acts 1:3; 10:40-41). That is a different thing from one excited crowd on one occasion, and the tomb was still empty.',
+              answer: 'Where crowds report visions, they have mostly gathered expecting one, and what they say they saw usually differs from person to person. The disciples were not expecting this. Most Jews looked for a resurrection of everyone at the end of the age, not of one man in the middle of history, and when the women brought the news the others “did not believe” them (Luke 24:11). The appearances were also spread over weeks, to individuals and groups, indoors and outdoors, with conversation and shared meals (Acts 1:3; 10:40-41). That is a different thing from one excited crowd on one occasion, and the tomb was still empty.',
               followUps: [
                 {
                   reply: 'Paul’s own experience was a vision: a light and a voice on the road. He lists it beside the others with the same word, “appeared.” So the earliest witness is telling us that all of the appearances were visions of that kind.',
-                  answer: 'The word is the ordinary one for being seen, and it does not tell us how. Paul marks his own case as the odd one out: “last of all He appeared to me also, as to one of untimely birth” (1 Corinthians 15:5-8). Even that was not private, since his companions saw the light and heard the sound (Acts 9:7; 22:9). And look at what he says happened to Jesus: he died, “He was buried,” and “He was raised” (1 Corinthians 15:3-5). To a Pharisee, a man who is buried and then raised has left his grave.',
+                  answer: 'The word is the ordinary one for being seen, and it does not tell us how. Paul marks his own case as the odd one out: “last of all He appeared to me also, as to one of untimely birth” (1 Corinthians 15:5-8). Even that was not wholly private. His companions saw the light and heard a voice, though they saw no one and could not understand the words (Acts 9:7; 22:9). And look at what he says happened to Jesus: he died, “He was buried,” and “He was raised” (1 Corinthians 15:3-5). To a Pharisee, a man who is buried and then raised has left his grave.',
                   followUps: [
                     {
                       reply: 'Paul says the body is raised “a spiritual body” and that “flesh and blood cannot inherit the kingdom of God.” The touching and eating come decades later in Luke and John. The first belief was in a spiritual exaltation, and the physical stories grew afterward.',
@@ -123,7 +123,7 @@ export const resurrection: Topic = {
               followUps: [
                 {
                   reply: 'Then be consistent. Eleven men signed statements that they saw Joseph Smith’s golden plates. Other religions have their miracles and their witnesses. You dismiss all of those.',
-                  answer: 'I do not dismiss them in advance; I ask the same questions of each. Were the witnesses in a position to know, did they stand to gain, were any of them opponents who changed sides, and could outsiders check the claim at the time? The witnesses to the plates were Smith’s own family and close associates, and the plates are not there to be examined. In Jerusalem the tomb could be visited, the preaching was public, the witnesses gained nothing but trouble, and two of them, Paul and James, began as unbelievers. I am happy for every miracle claim to face those tests.',
+                  answer: 'I do not dismiss them in advance; I ask the same questions of each. Were the witnesses in a position to know, did they stand to gain, were any of them opponents who changed sides, and could outsiders check the claim at the time? The witnesses to the plates were Smith’s own family and close associates. To be fair, three of them later broke with him and still said that they had seen the plates. That counts for something. But the plates are not there to be examined, and none of the eleven began as an enemy of the claim. In Jerusalem the tomb could be visited, the preaching was public, the witnesses gained nothing but trouble, and two of them, Paul and James, began as unbelievers. I am happy for every miracle claim to face those tests.',
                 },
               ],
             },
@@ -234,7 +234,7 @@ export const resurrection: Topic = {
           followUps: [
             {
               reply: 'Justin Martyr admitted it. He told the pagans that in saying Christ died and rose, “we propound nothing different from what you believe regarding those whom you esteem sons of Jupiter.”',
-              answer: 'Read what Justin is doing. He is writing to the emperor around AD 150 to argue that Christians should not be punished for beliefs no stranger than those the empire honors, which is a plea for fair treatment and not an admission of borrowing. Later in the same work he says the myths were imitations spread by demons and that those who tell them offer no proof. In any case the question is where the belief began, and it began among Jews in Jerusalem within weeks of the crucifixion, a century before Justin.',
+              answer: 'Read what Justin is doing. He is writing to the emperor around AD 155 to argue that Christians should not be punished for beliefs no stranger than those the empire honors, which is a plea for fair treatment and not an admission of borrowing. Later in the same work he says the myths were imitations spread by demons and that those who tell them offer no proof. In any case the question is where the belief began, and it began among Jews in Jerusalem within weeks of the crucifixion, a century before Justin.',
             },
           ],
         },
@@ -683,7 +683,7 @@ export const resurrection: Topic = {
     },
     {
       id: 'res-q36',
-      question: 'The disciples grew bold, James became a leader of the church, and Paul turned from hunting Christians. What explanation is given for each?',
+      question: 'The disciples grew bold, and Paul turned from hunting Christians. What explanation did they give?',
       options: [
         'They had been promised power by the council',
         'They had studied the prophets more closely',
@@ -691,7 +691,7 @@ export const resurrection: Topic = {
         'They had come to terms with their grief',
       ],
       answer: 2,
-      explanation: 'The explanation given for each is the same: they had seen Jesus alive.',
+      explanation: 'They said they had seen Jesus alive. Paul lists James among those he appeared to as well (1 Corinthians 15:7).',
     },
     {
       id: 'res-q37',
@@ -799,7 +799,7 @@ export const resurrection: Topic = {
         'Paul himself called it a dream in the night',
       ],
       answer: 1,
-      explanation: 'Even Paul’s experience was not private, since his companions saw the light and heard the sound (Acts 9:7; 22:9).',
+      explanation: 'Paul’s companions saw the light and heard a voice, though they saw no one and could not understand the words (Acts 9:7; 22:9). So it was not wholly private.',
     },
     {
       id: 'res-q46',
@@ -1012,7 +1012,7 @@ export const resurrection: Topic = {
         'Josephus, who recorded James’ stoning',
         'Tacitus, who wrote of Nero’s persecution',
         'Kirsopp Lake, writing in 1907',
-        'Justin Martyr, writing around AD 150',
+        'Justin Martyr, in a debate with a Jew',
       ],
       answer: 3,
       explanation: 'In the middle of the second century Justin Martyr reports that opponents were still saying it. They never said the grave was still occupied.',

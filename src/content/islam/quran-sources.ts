@@ -31,6 +31,7 @@ export const quranSources: Topic = {
       body: [
         'The Quran says Mary was dedicated before birth, placed in Zechariah’s care, and miraculously provided with food in the sanctuary (Quran 3:35-37), and that men “threw their pens,” a way of casting lots, to decide who would be responsible for her (Quran 3:44).',
         'None of this is in the Bible. It closely follows the Protoevangelium of James (later second century), in which Mary is raised in the temple and fed by an angel, and lots are cast with rods to choose her guardian.',
+        'Say this gently. Catholic and Orthodox Christians keep a feast of Mary’s entry into the temple on November 21, so a Muslim may answer that many Christians tell the story too. That is true. The point is only that it comes from a later book and not from the New Testament.',
       ],
       references: ['Quran 3:35-37', 'Quran 3:44', 'Luke 1:26-38'],
     },
@@ -121,6 +122,10 @@ export const quranSources: Topic = {
             },
           ],
         },
+        {
+          reply: 'Your Bible has the same problem. The Babylonians had a flood story long before our copies of Genesis, and Paul names Jannes and Jambres, who are not in the Old Testament.',
+          answer: 'Both facts are right (2 Timothy 3:8). Two peoples can remember one flood, and using a name that people already knew is not retelling a legend. I grant you the same: one parallel proves little. What I point to is a pattern. The Quran’s added details about Mary, Jesus and Abraham first appear in books written long after those people lived.',
+        },
       ],
       objection: 'Maybe those apocryphal books preserved true stories that Allah confirmed in the Quran.',
       response:
@@ -137,7 +142,7 @@ export const quranSources: Topic = {
           followUps: [
             {
               reply: 'Mecca was a pagan town with no church and no synagogue. Name the person who is supposed to have taught him.',
-              answer: 'The Islamic sources mention several people. His wife’s cousin Waraqa was a Christian who knew Hebrew writing and copied out parts of the Gospel (Sahih al-Bukhari 3). Another Christian became a Muslim and wrote for the Prophet, then went back to his old faith, saying, “Muhammad knows nothing but what I have written for him” (Sahih al-Bukhari 3617); in fairness, the hadith goes on to tell how the earth threw out his body each time he was buried. And the People of the Book used Hebrew to read the Torah and Arabic to explain it to the Muslims (Sahih al-Bukhari 4485). I don’t need one teacher, only a setting where these stories were told, and the hadith describe it.',
+              answer: 'The Islamic sources mention several people. In Mecca, his wife’s cousin Waraqa was a Christian who knew Hebrew writing and copied out parts of the Gospel (Sahih al-Bukhari 3). And the Quran records the charge, made in Mecca, that a human being taught him (Quran 16:103) and that others helped him (Quran 25:4). Later, in Medina, he had Jewish neighbors who read the Torah in Hebrew and explained it to the Muslims in Arabic. He told his followers neither to believe them nor to disbelieve them (Sahih al-Bukhari 4485), so the stories were certainly being told. I don’t need one teacher, only a setting where these stories were heard, and these reports describe it.',
               followUps: [
                 {
                   reply: 'Waraqa died a few days after the first revelation. The same hadith says so. He cannot be the source of twenty-three years of Quran.',
@@ -691,7 +696,7 @@ export const quranSources: Topic = {
         '1,000 years',
       ],
       answer: 2,
-      explanation: 'The young men sleep in a cave for 309 years (Quran 18:25), as in the Christian legend of the Seven Sleepers of Ephesus.',
+      explanation: 'Quran 18:25 gives three hundred years and nine more, though the next verse says that Allah knows best how long. In the Christian legend of the Seven Sleepers of Ephesus the sleep lasts about two hundred years.',
     },
     {
       id: 'qs-q42',

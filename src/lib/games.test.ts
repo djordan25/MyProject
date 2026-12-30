@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getTopic, topics } from '../content';
 import { ARGUMENTS, TIMELINE, VERDICTS } from '../content/games';
+import { OTHER_WAYS } from '../content/ways';
 import { TRAPS } from '../content/argumentTraps';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, gist, HAND, missesAllowed, snippet } from './games';
 
@@ -35,6 +36,14 @@ describe('game material', () => {
 });
 
 describe('conversation games', () => {
+  it('sums up an answer in words of its own, and never stops inside a quotation', () => {
+    for (const e of topics.flatMap(exchangesOf)) {
+      const g = gist(e);
+      expect(g.split('“').length, `${e.id}: ${g}`).toBe(g.split('”').length);
+      if (!OTHER_WAYS[e.id]) expect(e.answer.replaceAll('…', ''), e.id).toContain(g.replaceAll('…', '').trim());
+    }
+  });
+
   it('takes the opening of an answer in whole sentences', () => {
     expect(snippet('It may. Many historians think these writers spoke loosely of the Arabs as his people, and that is one reading. A third sentence.')).toBe(
       'It may. Many historians think these writers spoke loosely of the Arabs as his people, and that is one reading.',

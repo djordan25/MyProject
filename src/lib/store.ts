@@ -4,13 +4,17 @@
  */
 export const PREFIX = 'apologetics-';
 
-type Watcher = (key: string, value: string | null) => void;
+type Watcher = (key: string, value: string | null, saved: boolean) => void;
 let watcher: Watcher | null = null;
 
-/** Called with every later write; null means the key was removed. */
+/** Called with every later write, and whether it was saved here; null means the key was removed. */
 export const watchStore = (w: Watcher | null): void => {
   watcher = w;
 };
+
+/** What could not be saved, because storage is full or unavailable. */
+const unsaved = new Set<string>();
+export const isSaving = (): boolean => !unsaved.size;
 
 export const store = {
   get(key: string): string | null {
@@ -25,10 +29,11 @@ export const store = {
     try {
       if (value === null) localStorage.removeItem(key);
       else localStorage.setItem(key, value);
+      unsaved.delete(key);
     } catch {
-      /* storage unavailable or full */
+      unsaved.add(key);
     }
-    watcher?.(key, value);
+    watcher?.(key, value, !unsaved.has(key));
   },
   /** Every key this app has saved. */
   keys(): string[] {

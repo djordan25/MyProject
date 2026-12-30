@@ -72,11 +72,11 @@ export const quranPreservation: Topic = {
         },
         {
           reply: 'Scholars explain the stoning verse. Its wording was abrogated and its ruling kept. That is a recognized kind of abrogation.',
-          answer: 'It is a recognized category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. Umar did not speak like a man who thought the verse withdrawn. He feared that people would one day miss the stoning verse in Allah’s Book, and go astray by dropping a duty Allah had sent down (Sahih al-Bukhari 6830).',
+          answer: 'It is a recognized category, and al-Suyuti files these very reports under it in his handbook al-Itqan. But the category rests on these very reports. Quran 2:106 says an abrogated verse gives way to one better or similar, and here nothing took its place: the law stands, and the words that carried it are gone. In his sermon Umar does not explain it that way. He feared that people would one day miss the stoning verse in Allah’s Book, and go astray by dropping a duty Allah had sent down (Sahih al-Bukhari 6830).',
           followUps: [
             {
               reply: 'Umar knew it was abrogated. That is why he never wrote it in, and no companion objected. Their agreement is proof.',
-              answer: 'Another report of the same sermon gives his reason, and it is not abrogation. He swears he would have written it in, were it not that people would accuse him of adding to Allah’s Book (Sunan Abi Dawud 4418). A man who believed God had withdrawn the verse would not want to write it into the Book. And if the companions’ agreement decides what is in the Quran, then its contents rest on a human judgment. That is what Muslims fault in the Christian canon.',
+              answer: 'Another report of the same sermon gives his reason, and it does not mention abrogation. He swears he would have written it in, were it not that people would accuse him of adding to Allah’s Book (Sunan Abi Dawud 4418). To be fair, Ibn Hajar’s commentary on Bukhari quotes a report that Umar asked the Prophet about writing the verse down when it came, and that the Prophet seemed to dislike the idea. Muslims take that as a sign that it was never meant to stay in the written Quran. But then it is hard to see why Umar still wished, years later, that he could write it in. And if the companions’ agreement decides what is in the Quran, then its contents rest on a human judgment. That is what Muslims fault in the Christian canon.',
               followUps: [
                 {
                   reply: 'That report is not in Bukhari or Muslim. You are leaning on a lesser collection.',
@@ -361,7 +361,7 @@ export const quranPreservation: Topic = {
         'Added the verse of the five sucklings',
       ],
       answer: 1,
-      explanation: 'That is not how a man speaks of a verse he believes God has withdrawn. He also says that stoning is the due penalty in the Book of Allah (Sahih Muslim 1691).',
+      explanation: 'He does not say that the verse had been withdrawn. He also says that stoning is the due penalty in the Book of Allah (Sahih Muslim 1691).',
     },
     {
       id: 'qp-q18',
@@ -649,7 +649,7 @@ export const quranPreservation: Topic = {
         'That people would say he had added to the Book',
       ],
       answer: 3,
-      explanation: 'He would have written it in, were it not that people would accuse him of adding to the Book. That is not abrogation.',
+      explanation: 'He would have written it in, were it not that people would accuse him of adding to the Book. He does not mention abrogation.',
     },
     {
       id: 'qp-q42',

@@ -11,18 +11,19 @@ export const hardPassages: Topic = {
       keyLine: 'Passages about slaughter and slavery are disturbing, and pretending otherwise costs you your credibility.',
       body: [
         'These passages are disturbing, and pretending otherwise costs you your credibility. Thoughtful Christians have wrestled with them for centuries. You can say, “That troubles me too. Here is how I understand it,” and still give a real answer.',
-        'Notice also what the objection assumes: that slaughter and slavery are really wrong, for everyone, always. That is a moral conviction the Bible itself did most to plant, and one that is hard to justify if there is no God (see The Existence of God). The critic is standing on Christian ground to make the criticism.',
+        'Notice also what the critic means. Some mean only that the Bible fails by Christians’ own standard. That is a fair test, and the rest of this lesson tries to meet it. Others mean that slaughter and slavery are really wrong, for everyone, always. Christians agree, and that conviction is hard to justify if there is no God (see The Existence of God).',
       ],
     },
     {
       heading: 'The conquest of Canaan: what the text says',
       keyLine: 'The conquest of Canaan is presented as God’s judgment on wickedness, after long patience, and it was limited.',
       body: [
-        'It was judgment, not land-grabbing or racial hatred. God told Abraham his descendants would wait four hundred years, “for the iniquity of the Amorites is not yet complete” (Genesis 15:16). Israel was told plainly that it was “because of their wickedness,” not Israel’s goodness (Deuteronomy 9:4-5). That wickedness included burning children as sacrifices (Deuteronomy 12:31).',
+        'The Bible presents it as judgment, and not as racial hatred. God told Abraham his descendants would wait four hundred years, “for the iniquity of the Amorites is not yet complete” (Genesis 15:16). Israel was told plainly that it was “because of their wickedness,” not Israel’s goodness, and also to keep God’s promise of the land to Abraham (Deuteronomy 9:4-5). That wickedness included burning children as sacrifices (Deuteronomy 12:31).',
         'God was patient first. Centuries passed between his word to Abraham and the judgment. God says elsewhere that when a nation turns from evil he relents (Jeremiah 18:7-8), and that he takes no pleasure in the death of the wicked (Ezekiel 18:23). Nineveh repented and was spared, to Jonah’s annoyance (Jonah 4:11).',
-        'Some found a way out. Rahab, a Canaanite, confessed Israel’s God (Joshua 2:9-11) and was spared with her whole family (Joshua 6:25); she appears in the family line of Jesus. The Gibeonites, who obtained a treaty by a trick, were still spared because Israel had sworn an oath to them (Joshua 9:15-20).',
+        'Some found a way out. Rahab, a Canaanite, confessed Israel’s God (Joshua 2:9-11) and was spared with her whole family (Joshua 6:25); she appears in the family line of Jesus. The Gibeonites, who obtained a treaty by a trick, were kept alive because Israel had sworn an oath to them, though they were made servants (Joshua 9:15-27).',
         'Israel was held to the same standard. God warned that if Israel did the same things, the land would “vomit you out as it spewed out the nations before you” (Leviticus 18:28). Later he did exactly that, by Assyria and Babylon. This was not favoritism.',
         'It was limited. The command concerned particular peoples in a particular land at one point in history. It was never a general permission to make war on unbelievers, and nothing like it is given to the church.',
+        'Know the hardest lines before someone reads them to you. Joshua says God hardened the hearts of the cities so that they would receive no mercy (Joshua 11:19-20). Distant cities that surrendered were put to forced labor (Deuteronomy 20:10-15). In the war on Midian, Moses had the boys killed and the young girls kept (Numbers 31:17-18). Do not deny these or explain them away. Say that they trouble you too.',
       ],
       references: ['Genesis 15:16', 'Deuteronomy 9:4-5', 'Deuteronomy 12:31', 'Jeremiah 18:7-8', 'Ezekiel 18:23', 'Jonah 4:11', 'Joshua 2:9-11', 'Joshua 6:25', 'Joshua 9:15-20', 'Leviticus 18:24-25', 'Leviticus 18:28'],
     },
@@ -31,7 +32,7 @@ export const hardPassages: Topic = {
       keyLine: 'Christians read the Old Testament through Jesus, and the cross is the clearest picture of what God is like.',
       body: [
         'If God exists, he is the giver of every life and has the right to judge. Every death is, in the end, in his hands. The question is not whether he may judge but whether he was just in doing so, and the text says he waited centuries and judged real evil.',
-        'Many scholars argue that the conquest accounts use the sweeping language of ancient war reports (“left no survivors”), while the same books go on to describe those peoples still living in the land. The commands speak of driving the nations out as well as of destroying them. This softens the picture but does not remove the difficulty, so do not lean on it as if it did.',
+        'Many scholars argue that the conquest accounts use the sweeping language of ancient war reports (“leaving no survivors”), while the same books go on to describe those peoples still living in the land. The commands speak of driving the nations out as well as of destroying them. This softens the picture but does not remove the difficulty, so do not lean on it as if it did.',
         'Christians read the Old Testament through Jesus. When his disciples wanted to call down fire on a village, he rebuked them (Luke 9:54-55). He told his followers, “love your enemies and pray for those who persecute you” (Matthew 5:44). At the cross, God’s judgment on evil fell on himself. That is the clearest picture of what God is like.',
       ],
       references: ['Luke 9:54-55', 'Matthew 5:44', 'Genesis 18:25'],
@@ -43,7 +44,7 @@ export const hardPassages: Topic = {
         'The word “slave” makes us think of the Atlantic slave trade: people kidnapped, sold as property for life, on the basis of race. The law of Moses made the kidnapping on which that trade depended a capital crime: “Whoever kidnaps another man must be put to death, whether he sells him or the man is found in his possession” (Exodus 21:16).',
         'Much servitude in ancient Israel was debt service. A person who could not pay worked off the debt, and “in the seventh year you must set him free,” and not empty-handed (Deuteronomy 15:12-15). A servant permanently injured by his master went free (Exodus 21:26-27). A slave who fled to Israel for refuge was not to be handed back (Deuteronomy 23:15-16). Israel was to remember that they had been slaves themselves.',
         'These laws regulated a practice that existed everywhere in the ancient world; they did not invent it or call it good. Jesus said of another law that Moses permitted something “because of your hardness of heart; but it was not this way from the beginning” (Matthew 19:8). Some laws restrain an evil without approving it.',
-        'Be honest about the hard edges: foreign slaves could be held for life, and the laws fall short of what we would want. The direction, though, is clear at several points when set beside the other law codes of the time.',
+        'Be honest about the hard edges: foreign slaves could be held for life, and the laws fall short of what we would want. Not every comparison favors Israel: Hammurabi’s code freed debt slaves in the fourth year. But at several points, such as the runaway slave and the servant injured by his master, the direction is clear.',
       ],
       references: ['Exodus 21:16', 'Deuteronomy 15:12-15', 'Exodus 21:26-27', 'Deuteronomy 23:15-16', 'Matthew 19:8'],
     },
@@ -52,7 +53,7 @@ export const hardPassages: Topic = {
       keyLine: 'Every human being is made in God’s image, and Christians arguing from the Bible largely led the movement to abolish slavery.',
       body: [
         'The Bible begins with every human being made “in the image of God” (Genesis 1:27), which is the root of human equality.',
-        'The New Testament was written to small churches with no power to change Roman law, in an empire where slaves were a large part of the population. It did something more radical than a decree: it placed master and slave side by side as brothers. Paul lists “slave traders” among the lawless (1 Timothy 1:9-10), tells masters they have a Master in heaven (Colossians 4:1), declares that in Christ “there is neither Jew nor Greek, slave nor free” (Galatians 3:28), and sends the runaway Onesimus back to his owner “no longer as a slave, but better than a slave, as a beloved brother” (Philemon 1:15-16).',
+        'The New Testament was written to small churches with no power to change Roman law, in an empire where slaves were a large part of the population. It did something more radical than a decree: it placed master and slave side by side as brothers. Paul lists “slave traders” among the lawless (1 Timothy 1:9-10), tells masters they have a Master in heaven (Colossians 4:1), declares that in Christ “there is neither Jew nor Greek, slave nor free” (Galatians 3:28), and sends Onesimus, probably a runaway, back to his owner “no longer as a slave, but better than a slave, as a beloved brother” (Philemon 1:15-16).',
         'History bears this out. Slavery was almost universal across human societies. It faded across much of medieval Christian Europe, and when it returned with the Atlantic trade, the movement that abolished it in the eighteenth and nineteenth centuries was led largely by Christians arguing from these texts. Christians also defended slavery from the Bible, to their shame. But the abolitionists were the ones reading it with the grain.',
       ],
       references: ['Genesis 1:27', '1 Timothy 1:9-10', 'Colossians 4:1', 'Galatians 3:28', 'Philemon 1:15-16'],
@@ -63,7 +64,7 @@ export const hardPassages: Topic = {
       id: 'hp-1',
       objection: 'The God of the Old Testament commanded genocide.',
       response:
-        'I find those passages hard too, so let me say what I see in them. The text presents it as judgment on particular nations for long-standing evil, including child sacrifice, after centuries of patience (Genesis 15:16; Deuteronomy 9:4-5). People who turned, like Rahab, were spared. And Israel was told it would be driven out in the same way if it did the same things, which later happened. That is not ethnic hatred. It is a judge acting, and he judged his own people by the same rule.',
+        'I find those passages hard too, so let me say what I see in them. The text presents it as judgment on particular nations for long-standing evil, including child sacrifice, after centuries of patience (Genesis 15:16; Deuteronomy 9:4-5). Some who turned, like Rahab, were spared, though the book of Joshua says most cities were hardened against peace (Joshua 11:19-20). And Israel was told it would be driven out in the same way if it did the same things, which later happened. That is not ethnic hatred. It is a judge acting, and he judged his own people by the same rule.',
       keyPoints: ['Admit the difficulty.', 'Judgment after long patience, not ethnic hatred.', 'Israel was judged by the same standard.'],
       references: ['Genesis 15:16', 'Deuteronomy 9:4-5', 'Joshua 2:9-11', 'Joshua 6:25', 'Leviticus 18:28'],
       followUps: [
@@ -73,7 +74,7 @@ export const hardPassages: Topic = {
           followUps: [
             {
               reply: '“I trust what I don’t understand” is what the follower of any religion says to defend an atrocity. If another faith’s scripture told its people to kill children, you would condemn it at once. This is special pleading.',
-              answer: 'It would be, if I had no reasons. I would ask of any such claim who gave the command, on what grounds, for how long, and whether the one who gave it has shown himself good. Here the text says it was the giver of every life, judging real evil after centuries of patience, in one early period of Israel’s history, never extended to anyone since. And he has shown his character in the open, at the cross. I am not saying that killing children is acceptable; I am saying that God alone has authority over life and death (Deuteronomy 32:39), and that no human being may claim it.',
+              answer: 'It would be, if I had no reasons. I would ask of any such claim who gave the command, on what grounds, for how long, and whether the one who gave it has shown himself good. Here the text says it was the giver of every life, judging real evil after centuries of patience, against named nations in Israel’s early history, and never made a rule for anyone since. And he has shown his character in the open, at the cross. I am not saying that killing children is acceptable; I am saying that God alone has authority over life and death (Deuteronomy 32:39), and that no human being may claim it.',
               followUps: [
                 {
                   reply: 'William Lane Craig says the children went straight to heaven, so they were not wronged. On that reasoning killing children does them a favor. That is monstrous.',
@@ -99,8 +100,8 @@ export const hardPassages: Topic = {
       id: 'hp-2',
       objection: 'If God commanded killing then, Christians could claim he commands it now.',
       response:
-        'The command was tied to one people, one land and one moment in Israel’s history, and the Bible never extends it. Jesus closed that door himself. He rebuked disciples who wanted to destroy a village (Luke 9:54-55), told Peter to put away his sword, and commanded his followers to love their enemies (Matthew 5:44). Anyone claiming God’s command to kill today is contradicting Christ.',
-      keyPoints: ['A one-time command, never generalized.', 'Jesus forbade his followers violence in his cause.', 'To claim otherwise contradicts Christ.'],
+        'Those commands named particular nations, in and around one land, in Israel’s early history. The Bible never turns them into a rule for believers. Jesus closed that door himself. He rebuked disciples who wanted to destroy a village (Luke 9:54-55), told Peter to put away his sword, and commanded his followers to love their enemies (Matthew 5:44). Anyone claiming God’s command to kill today is contradicting Christ.',
+      keyPoints: ['Commands about named nations, never a rule for believers.', 'Jesus forbade his followers violence in his cause.', 'To claim otherwise contradicts Christ.'],
       references: ['Luke 9:54-55', 'Matthew 5:44', 'Matthew 26:52'],
       followUps: [
         {
@@ -129,8 +130,8 @@ export const hardPassages: Topic = {
       id: 'hp-3',
       objection: 'The Bible supports slavery.',
       response:
-        'It regulates a practice that existed everywhere; it never commands or praises it. And look at what it regulates. Kidnapping a person to sell him carried the death penalty (Exodus 21:16), which outlaws the kidnapping that the slave trade depended on. Hebrew servants went free in the seventh year. Slaves who took refuge were not to be returned. Then the New Testament calls slave and master brothers (Philemon 1:15-16) and lists slave traders among the lawless (1 Timothy 1:9-10). Those are the texts the abolitionists used.',
-      keyPoints: ['Regulated, never commended.', 'Kidnapping for sale was a capital crime.', 'The New Testament makes slave and master brothers.'],
+        'It regulates a practice that existed everywhere, and it never holds it up as the way things were meant to be. And look at what it regulates. Kidnapping a person to sell him carried the death penalty (Exodus 21:16), which outlaws the kidnapping that the slave trade depended on. Hebrew men who sold themselves went free in the seventh year. Exodus is harder on women and children (Exodus 21:4, 7), but Deuteronomy gives women the same release (Deuteronomy 15:12). Slaves who took refuge were not to be returned. Then the New Testament calls slave and master brothers (Philemon 1:15-16) and lists slave traders among the lawless (1 Timothy 1:9-10). Those are the texts the abolitionists used.',
+      keyPoints: ['Regulated, not held up as the ideal.', 'Kidnapping for sale was a capital crime.', 'The New Testament makes slave and master brothers.'],
       references: ['Exodus 21:16', 'Deuteronomy 15:12-15', 'Deuteronomy 23:15-16', 'Philemon 1:15-16', '1 Timothy 1:9-10'],
       followUps: [
         {
@@ -157,7 +158,7 @@ export const hardPassages: Topic = {
         },
         {
           reply: 'The New Testament is no better. It tells slaves to obey their masters, even harsh ones. Paul sent a runaway back to his owner, and Jesus never said a word against slavery.',
-          answer: 'Paul was writing to small groups with no vote and no power, in an empire that had crucified six thousand rebel slaves along one road after the revolt of Spartacus. Telling slaves to rise would have been telling them to die. What he did say was radical enough: slaves should take their freedom if they can get it (1 Corinthians 7:21), and masters must stop threatening, because they and their slaves have one Master who has no favorites (Ephesians 6:9). And he sent Onesimus home with a letter asking that he be received “no longer as a slave,” adding that he expected Philemon to do “even more than I ask” (Philemon 1:15-16, 21).',
+          answer: 'Paul was writing to small groups with no vote and no power, in an empire that had crucified six thousand rebel slaves along one road after the revolt of Spartacus. Telling slaves to rise would have been telling them to die. What he did say was radical enough: slaves should take their freedom if they can get it (1 Corinthians 7:21, though some translators read it the other way), and masters must stop threatening, because they and their slaves have one Master who has no favorites (Ephesians 6:9). And he sent Onesimus home with a letter asking that he be received “no longer as a slave,” adding that he expected Philemon to do “even more than I ask” (Philemon 1:15-16, 21).',
           followUps: [
             {
               reply: 'Hints in a private letter. Meanwhile slavery went on for another seventeen centuries. If God wanted it ended, he could have said so plainly.',
@@ -177,11 +178,11 @@ export const hardPassages: Topic = {
       followUps: [
         {
           reply: 'People would have ended slavery without religion.',
-          answer: 'Perhaps, but they had not, anywhere, in thousands of years. The belief that every human being has equal worth is not obvious from nature; the ancient world mostly denied it. It came from somewhere, and historically it came from the teaching that all are made in God’s image.',
+          answer: 'Perhaps, and I should give credit where it is due. Enslaved people fought for their own freedom, above all in Haiti, and revolutionary France voted to abolish slavery in its colonies in 1794. But the belief that every human being has equal worth is not obvious from nature; the ancient world mostly denied it. I think it owes a great deal to the teaching that all are made in God’s image, and that is what most of the British and American campaigners said moved them.',
           followUps: [
             {
               reply: 'It came from the Enlightenment. Secular ideas of human rights ended slavery. The churches had seventeen hundred years and did nothing.',
-              answer: 'Look at who did the work. The first organized protest against slavery in the English colonies came from four Quakers at Germantown in 1688. Most of the founders of the British society set up in 1787 to end the slave trade were Quakers, and Wilberforce, who led the cause in Parliament, was an evangelical. Several great names of the Enlightenment do not fit that story: David Hume, though he criticized slavery, wrote that he suspected black people were naturally inferior to whites, and Thomas Jefferson kept slaves all his life. Some Enlightenment writers did oppose slavery, and they deserve credit, but the British and American movements that ended it were driven largely by Christians.',
+              answer: 'Look at who did the work. The first organized protest against slavery in the English colonies came from four Quakers at Germantown in 1688. Most of the founders of the British society set up in 1787 to end the slave trade were Quakers, and Wilberforce, who led the cause in Parliament, was an evangelical. Several great names of the Enlightenment do not fit that story: David Hume, though he criticized slavery, wrote that he suspected black people were naturally inferior to whites, and Thomas Jefferson kept slaves all his life. Great Christian names fail the test too: Jonathan Edwards bought slaves, and George Whitefield worked to make slavery legal in Georgia. Some Enlightenment writers did oppose slavery, and they deserve credit, but the British and American movements that ended it were driven largely by Christians.',
               followUps: [
                 {
                   reply: 'The slave-owners had the better of the biblical argument. They could quote chapter and verse. The abolitionists had to fall back on the “spirit” of the Bible.',
@@ -244,7 +245,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q5',
-      question: 'What is the best first move when someone raises these passages?',
+      question: 'What is the best first move when someone raises the Bible’s passages on slaughter and slavery?',
       options: [
         'Admit they are hard, then give a real answer',
         'Move on quickly to easier parts of the Bible',
@@ -292,7 +293,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q9',
-      question: 'What does the objection “slaughter and slavery are simply wrong” take for granted?',
+      question: 'Which conviction, shared by Christians and many of their critics, does the lesson say is hard to justify if there is no God?',
       options: [
         'That some things are really wrong for everyone, always',
         'That the Old Testament was written down very late',
@@ -300,7 +301,7 @@ export const hardPassages: Topic = {
         'That morality is only a matter of personal taste',
       ],
       answer: 0,
-      explanation: 'It assumes slaughter and slavery are really wrong, for everyone, always: a conviction the Bible did most to plant, and hard to justify if there is no God. The critic is standing on Christian ground.',
+      explanation: 'Christians agree that they are really wrong, and that is hard to justify if there is no God. But a critic who is only testing the Bible by Christians’ own standard is not assuming this, and still deserves an answer.',
     },
     {
       id: 'hp-q10',
@@ -352,7 +353,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q14',
-      question: 'The conquest accounts say Joshua “left no survivors,” yet the same books show those peoples still in the land. How should you use that point?',
+      question: 'The conquest accounts speak of Joshua “leaving no survivors,” yet the same books show those peoples still in the land. How should you use that point?',
       options: [
         'As softening the picture without removing the difficulty',
         'As the answer that removes the difficulty entirely',
@@ -384,7 +385,7 @@ export const hardPassages: Topic = {
         'Paul’s letters do contain a decree, but it was ignored',
       ],
       answer: 2,
-      explanation: 'Paul sends Onesimus back “no longer as a slave, but better than a slave, as a beloved brother” (Philemon 1:15-16).',
+      explanation: 'The churches were small and had no vote. What they could do was treat a slave as “a beloved brother” (Philemon 1:15-16).',
     },
     {
       id: 'hp-q17',
@@ -426,7 +427,7 @@ export const hardPassages: Topic = {
       id: 'hp-q20',
       question: 'Someone says, “If God commanded killing then, Christians can claim he commands it now.” What is the answer?',
       options: [
-        'It was for one people, land and time, and Jesus forbade violence in his cause',
+        'It named certain nations long ago, and Jesus forbade violence in his cause',
         'The commands were never carried out, so there is nothing to fear',
         'Only church leaders may claim such a command today, and only with very great care',
         'God may still command it today, but only in rare and very special cases',
@@ -436,7 +437,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q21',
-      question: 'Why does the lesson say pretending these passages are not disturbing is a mistake?',
+      question: 'Why is it a mistake to pretend the Bible’s passages on slaughter and slavery are not disturbing?',
       options: [
         'It costs you your credibility',
         'It makes the critic angrier still',
@@ -448,7 +449,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q22',
-      question: 'According to the lesson, how long have thoughtful Christians wrestled with these passages?',
+      question: 'According to the lesson, how long have thoughtful Christians wrestled with the Bible’s passages on slaughter and slavery?',
       options: [
         'Only since modern times',
         'For centuries',
@@ -520,12 +521,12 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q28',
-      question: 'Besides destroying the nations, what do the commands also speak of?',
+      question: 'Besides destroying the nations of Canaan, what do God’s commands to Israel also speak of?',
       options: [
         'Driving the nations out',
         'Converting the nations to Israel’s faith',
         'Paying the nations for their land',
-        'Making the nations into slaves',
+        'Making treaties with the nations',
       ],
       answer: 0,
       explanation: 'The commands speak of driving the nations out as well as of destroying them, and the same books describe those peoples still living in the land.',
@@ -640,7 +641,7 @@ export const hardPassages: Topic = {
     },
     {
       id: 'hp-q38',
-      question: 'Why does the lesson say it does not follow that killing children does them a favor?',
+      question: 'A critic says, “If children who die go to heaven, then killing them does them no harm.” Why does that not follow?',
       options: [
         'God’s receiving a child gives nobody a right to kill one',
         'Children who die are not received by God at all',

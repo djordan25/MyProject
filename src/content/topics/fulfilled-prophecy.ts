@@ -29,7 +29,7 @@ export const fulfilledProphecy: Topic = {
       keyLine: 'Christians read Daniel as saying the Messiah would come and be cut off before Jerusalem and its temple were destroyed.',
       body: [
         'A messenger would prepare the way, and then “the Lord whom you seek will suddenly come to His temple” (Malachi 3:1). The king would arrive “humble and riding on a donkey” (Zechariah 9:9), which Jesus did on entering Jerusalem (Matthew 21:4-5).',
-        'Daniel adds a note of time: “the Messiah will be cut off and will have nothing. Then the people of the prince who is to come will destroy the city and the sanctuary” (Daniel 9:25-26). Christians read this as follows: the Messiah was to come, and be cut off, before Jerusalem and its temple were destroyed, and that destruction came in AD 70. On that reading, anyone still waiting for the Messiah to arrive for the first time is waiting too late. Other interpreters apply the passage to events of the second century BC, so be ready for that reply.',
+        'Daniel adds a note of time: “the Messiah will be cut off and will have nothing. Then the people of the prince who is to come will destroy the city and the sanctuary” (Daniel 9:25-26). Christians read this as follows: the Messiah was to come, and be cut off, before Jerusalem and its temple were destroyed, and that destruction came in AD 70. On that reading, the Messiah had to come before AD 70. Be ready for two replies. Many scholars apply the passage to events of the second century BC. And many Jews point out that the Hebrew says “an anointed one,” without “the,” and that the Bible can use the word of other rulers, even of Cyrus of Persia (Isaiah 45:1). Rashi, the great Jewish commentator, took the one who is cut off to be King Agrippa, in the time of the war with Rome.',
       ],
       references: ['Malachi 3:1', 'Zechariah 9:9', 'Matthew 21:4-5', 'Daniel 9:25-26'],
     },
@@ -37,7 +37,7 @@ export const fulfilledProphecy: Topic = {
       heading: 'His death',
       keyLine: 'Isaiah describes a servant of the LORD who is rejected, pierced and cut off for the sins of others, not his own.',
       body: [
-        'Isaiah describes a servant of the LORD who is rejected, “pierced for our transgressions,” silent before his accusers, “cut off from the land of the living,” and buried “with a rich man in His death,” though he had done no wrong (Isaiah 53:5-9). He suffers not for his own sins but for those of others.',
+        'Isaiah describes a servant of the LORD who is rejected, “pierced for our transgressions,” silent before his accusers, “cut off from the land of the living,” and “assigned a grave with the wicked, and with a rich man in His death,” though he had done no wrong (Isaiah 53:5-9). Jesus was crucified between two robbers and laid in a rich man’s tomb (Matthew 27:38, 57-60). The servant suffers not for his own sins but for those of others.',
         'Psalm 22 gives the sufferer’s own voice: mocked by onlookers, his hands and feet pierced, his clothes divided by lot (Psalm 22:16-18). Zechariah has the LORD say, “they will look on Me, the One they have pierced” (Zechariah 12:10), a verse John applies to the crucifixion (John 19:36-37).',
         'One caution: in Psalm 22:16 the standard Hebrew text reads “like a lion” where most English Bibles have “pierced,” which interprets the verb “they dug” found in the ancient Greek translation and in an early Hebrew manuscript. The argument does not rest on that one word.',
       ],
@@ -49,6 +49,7 @@ export const fulfilledProphecy: Topic = {
       body: [
         'The same chapter of Isaiah goes on past the servant’s death: “He will see His offspring, He will prolong His days… After the anguish of His soul, He will see the light of life” (Isaiah 53:10-11). A man who has died and been buried goes on to live.',
         'David wrote, “You will not abandon my soul to Sheol, nor will You let Your Holy One see decay” (Psalm 16:10). Peter pointed out that David’s own tomb was still there for anyone to visit, so David must have been speaking of another: the Christ, whose body did not see decay (Acts 2:29-31).',
+        'Two cautions. The word “light” in Isaiah 53:11 is in the Dead Sea Scrolls and the Greek translation, but not in the standard Hebrew text. And the best-known Jewish translation ends Psalm 16:10 with “see the Pit,” meaning the grave. Peter follows the Greek, which has “decay.” Rest on Isaiah 53:10, where the servant prolongs his days.',
       ],
       references: ['Isaiah 53:10-11', 'Psalm 16:10', 'Acts 2:29-31'],
     },
@@ -81,7 +82,7 @@ export const fulfilledProphecy: Topic = {
               followUps: [
                 {
                   reply: 'Mark and John never say he was born in Bethlehem. In John 7 the crowd says the Christ must come from Bethlehem and Jesus comes from Galilee, and John does not correct them. The earliest Gospel and the latest seem to know nothing of it.',
-                  answer: 'Mark begins with Jesus as an adult and says nothing about his birth at all, so his silence tells us nothing either way. John often lets people speak in ignorance of what his readers know, and the crowd’s objection at least shows that Jews expected a Messiah from Bethlehem before Christians said anything (John 7:41-42). I grant that the birthplace rests on Matthew and Luke. That is why I would not build the case on it. The center of the argument is his death, which hardly any historian doubts and which nobody would have invented for a Messiah.',
+                  answer: 'Mark begins with Jesus as an adult and says nothing about his birth at all, so his silence tells us nothing either way. John often lets people speak in ignorance of what his readers know (John 7:41-42). And the hope of a Messiah from Bethlehem was a Jewish one, as the synagogue’s Aramaic paraphrase of Micah 5:2 shows. I grant that the birthplace rests on Matthew and Luke. That is why I would not build the case on it. The center of the argument is his death, which hardly any historian doubts and which nobody would have invented for a Messiah.',
                 },
               ],
             },
@@ -133,6 +134,10 @@ export const fulfilledProphecy: Topic = {
             },
           ],
         },
+        {
+          reply: 'You say that Joseph was not his father. Then he was not of David’s line. In the Hebrew Bible the tribe and the throne come through the father.',
+          answer: 'That is a fair question, and I can’t prove the answer to you. Matthew and Luke both trace Joseph’s family, and both say that Joseph was not his natural father (Matthew 1:16; Luke 3:23). Matthew’s answer is that the angel called Joseph “son of David” and told him to name the child, and he did (Matthew 1:20-25). That made Jesus his son in law. Many Jews reply that adoption does not pass on a tribe. Some Christians think that Luke gives Mary’s family, but Luke doesn’t say so. What I can say is that the claim is early. Paul calls Jesus “a descendant of David according to the flesh” (Romans 1:3), and on the usual dating he wrote before any of our Gospels.',
+        },
       ],
     },
     {
@@ -160,6 +165,10 @@ export const fulfilledProphecy: Topic = {
                       answer: 'The Jewish sources say otherwise. The ancient Aramaic Targum renders Isaiah 52:13 as “my servant the Messiah,” although it then shifts the suffering on to others. The Talmud, in Sanhedrin 98b, gives the Messiah a name drawn from Isaiah 53:4. To be fair, the national reading is old too: Origen heard it from Jews in the third century. But both readings existed among Jews, so the messianic one was not invented by the church.',
                     },
                   ],
+                },
+                {
+                  reply: 'Then say the righteous in Israel, not the whole nation. Rashi says the blow fell on the righteous among them. And in Hebrew verse 8 ends with lamo, “to them.” The servant is a group.',
+                  answer: 'That is the stronger form of the reading, and it does explain how the servant can be innocent when the nation is not. But it still has the guilt of others laid on Israel’s righteous, “the iniquity of us all” (Isaiah 53:6), and I know of nowhere else in the Hebrew Bible that says so. As for lamo, it usually means “to them.” But Isaiah seems to use it of a single idol (Isaiah 44:15), so the word cannot settle it. The rest of the chapter reads most simply as one man who is killed and buried.',
                 },
               ],
             },
@@ -221,7 +230,7 @@ export const fulfilledProphecy: Topic = {
           followUps: [
             {
               reply: 'The Hebrew Bible never says the Messiah comes twice. The followers of every failed messiah say he will finish the job later. Sabbatai Zevi’s followers said it, and some of the Lubavitcher Rebbe’s followers say it now.',
-              answer: 'You are right that no verse says “twice” in so many words. What the Scriptures give are two portraits: one who comes “with the clouds of heaven” to rule every nation (Daniel 7:13-14), and one who comes “humble and riding on a donkey” (Zechariah 9:9). The rabbis felt the tension themselves: the Talmud asks in Sanhedrin 98a how both can be true, and in Sukkah 52a it speaks of two Messiahs, one of whom is killed. So Christians did not invent the problem. As for the comparison, Jesus said beforehand that he would be killed and rise (Mark 8:31-33), and the evidence is that he did, while Sabbatai Zevi and the Rebbe are still dead.',
+              answer: 'You are right that no verse says “twice” in so many words. What the Scriptures give are two portraits: one who comes “with the clouds of heaven” to rule every nation (Daniel 7:13-14), and one who comes “humble and riding on a donkey” (Zechariah 9:9). The rabbis saw the two portraits themselves. The Talmud asks in Sanhedrin 98a how both can be true, and answers that he will come with the clouds if Israel deserves it, and on a donkey if it does not. In Sukkah 52a it speaks of two Messiahs, one of whom is killed. So Christians did not invent the problem. As for the comparison, Jesus said beforehand that he would be killed and rise (Mark 8:31-33), and the evidence is that he did, while Sabbatai Zevi and the Rebbe are still dead.',
               followUps: [
                 {
                   reply: 'It has been two thousand years. At what point does a delayed promise count as a failed one?',
@@ -233,11 +242,11 @@ export const fulfilledProphecy: Topic = {
         },
         {
           reply: 'Daniel 9 is not about Jesus. Most critical scholars date the book to the 160s BC and take the anointed one who is cut off to be the high priest Onias III, murdered about 171 BC in the time of Antiochus Epiphanes.',
-          answer: 'That is the majority view among critical scholars, and I will not pretend otherwise, but it has real difficulties. Seventy weeks of years do not fit: counted from any starting point on offer, 490 years runs decades past Antiochus, and scholars who hold the view generally grant that the figures cannot be made to fit exactly. Antiochus defiled the temple and his troops plundered the city and set it on fire, but neither was destroyed, as the passage seems to say will happen (Daniel 9:24-27). Rome did both in AD 70. And Jesus, two centuries after Antiochus, still spoke of Daniel’s desolation as something to come (Matthew 24:15).',
+          answer: 'That is the majority view among critical scholars, and I will not pretend otherwise, but it has real difficulties. Read straight through, seventy weeks of years do not fit. From any starting point on offer, 490 years runs decades past Antiochus. Some scholars answer that the first seven weeks run alongside the sixty-two, which shortens the count, but the passage does not say so. Antiochus defiled the temple, and his men burned the city and pulled down houses and walls (1 Maccabees 1:31). But the temple was left standing, and it was soon cleansed and used again (1 Maccabees 4:36-59). The passage seems to say that the sanctuary will be destroyed as well (Daniel 9:26). Rome destroyed both in AD 70. And Jesus, two centuries after Antiochus, still spoke of Daniel’s desolation as something to come (Matthew 24:15).',
           followUps: [
             {
               reply: 'Your sums are no better. Christians cannot agree which decree starts the clock or how the weeks are to be counted.',
-              answer: 'That is true, and it is why I do not press an exact year. Counting sixty-nine weeks of years from the decree Artaxerxes gave Ezra in his seventh year (Ezra 7:7), about 458 BC, brings you to the late AD 20s, when Jesus began to preach, though other Christians start the count elsewhere. What does not depend on the sums is the order of events. An anointed one comes and is cut off, and after that the city and the sanctuary are destroyed. Whoever he is, he came before AD 70.',
+              answer: 'That is true, and it is why I do not press an exact year. Counting sixty-nine weeks of years from the decree Artaxerxes gave Ezra in his seventh year (Ezra 7:7), about 458 BC, brings you to the late AD 20s, when Jesus began to preach, though other Christians start the count elsewhere. What does not depend on the sums is the order of events. An anointed one comes and is cut off, and after that the city and the sanctuary are destroyed. Whoever he is, he comes before AD 70. The Hebrew does not say “the” Messiah, and Rashi took him to be King Agrippa. But Agrippa outlived the temple. And these weeks are set “to put an end to sin” and “to make atonement for iniquity” (Daniel 9:24). That fits Jesus better than any other candidate I know of.',
             },
           ],
         },
@@ -367,10 +376,10 @@ export const fulfilledProphecy: Topic = {
         'It says the anointed one will be a high priest named Onias',
         'Its seventy weeks of years end exactly in the reign of Antiochus',
         'It says the temple will be defiled, as Antiochus did defile it',
-        'It says the city and sanctuary will be destroyed, and under Antiochus neither was',
+        'It says the sanctuary will be destroyed, and under Antiochus it was left standing',
       ],
       answer: 3,
-      explanation: 'Rome destroyed both Jerusalem and the temple in AD 70 (Daniel 9:25-26).',
+      explanation: 'Antiochus defiled the temple and burned much of the city, but the temple stood and was used again. Rome destroyed both in AD 70 (Daniel 9:26).',
     },
     {
       id: 'fp-q12',
@@ -554,15 +563,15 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q27',
-      question: 'On the Christian reading of Daniel 9, what follows for anyone still waiting for the Messiah’s first coming?',
+      question: 'Why do many Jews say that the one “cut off” in Daniel 9:26 need not be the Messiah?',
       options: [
-        'They should expect him once the temple is rebuilt',
-        'They are right to wait, since he must come after AD 70',
-        'They are waiting too late, since the temple has fallen',
-        'They should count 490 years on from AD 70',
+        'The Hebrew names him as King David, who had died long before',
+        'The verse was added to the book after the temple fell in AD 70',
+        'The Hebrew says “an anointed one,” a word used of other rulers',
+        'The word for “anointed” is never used of a king in the Bible',
       ],
       answer: 2,
-      explanation: 'If the Messiah had to come and be cut off before the temple fell in AD 70, anyone still waiting for his first arrival is waiting too late.',
+      explanation: 'The Hebrew has no “the,” and Isaiah 45:1 calls Cyrus the LORD’s anointed. Rashi took the one cut off to be King Agrippa.',
     },
     {
       id: 'fp-q28',
@@ -578,15 +587,15 @@ export const fulfilledProphecy: Topic = {
     },
     {
       id: 'fp-q29',
-      question: 'According to Isaiah 53, where was the servant buried?',
+      question: 'According to Isaiah 53:9, with whom was the servant assigned a grave?',
       options: [
-        'In the tomb of King David',
-        'With a rich man in his death',
-        'In his family’s grave in Nazareth',
-        'In the land of Egypt, far from Israel',
+        'With King David, in the royal tombs of Jerusalem',
+        'With the wicked, and with a rich man in his death',
+        'With his own family, in the town where he was born',
+        'With the prophets who had been killed before him',
       ],
       answer: 1,
-      explanation: 'Isaiah says the servant was buried “with a rich man in His death,” though he had done no wrong (Isaiah 53:5-9).',
+      explanation: 'Jesus was crucified between two robbers and laid in a rich man’s tomb (Matthew 27:38, 57-60).',
     },
     {
       id: 'fp-q30',
@@ -700,7 +709,7 @@ export const fulfilledProphecy: Topic = {
       id: 'fp-q39',
       question: 'Which way of putting it claims more than the lesson allows?',
       options: [
-        '“Some fulfilments are patterns in Israel’s story reaching their goal.”',
+        '“Some fulfillments are patterns in Israel’s story reaching their goal.”',
         '“Every New Testament fulfillment is a direct prediction come true.”',
         '“Isaiah was copied out among the Dead Sea Scrolls before Jesus.”',
         '“The argument does not rest on the word ‘pierced’ in Psalm 22.”',
@@ -958,7 +967,7 @@ export const fulfilledProphecy: Topic = {
         'The Targum on Isaiah',
       ],
       answer: 0,
-      explanation: 'Sukkah 52a speaks of two Messiahs, one of whom is killed. Sanhedrin 98a asks how both portraits can be true.',
+      explanation: 'Sukkah 52a speaks of two Messiahs, one of whom is killed. Sanhedrin 98a asks how he can come both on the clouds and on a donkey, and answers that it depends on whether Israel deserves it.',
     },
     {
       id: 'fp-q61',
@@ -994,7 +1003,7 @@ export const fulfilledProphecy: Topic = {
         'The name of the ruler who destroys the city',
       ],
       answer: 2,
-      explanation: 'An anointed one comes and is cut off, and after that the city and the sanctuary are destroyed. Whoever he is, he came before AD 70.',
+      explanation: 'An anointed one comes and is cut off, and after that the city and the sanctuary are destroyed. Whoever he is, he comes before AD 70.',
     },
   ],
   furtherReading: [

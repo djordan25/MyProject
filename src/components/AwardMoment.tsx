@@ -3,6 +3,8 @@ import { useLocation } from 'react-router-dom';
 import { newAwards, type Award } from '../lib/awards';
 import { buzz } from '../lib/haptics';
 import { currentProgress, progress, useProgress } from '../lib/progress';
+import { usePlaying } from '../lib/playing';
+import { holdUpdate } from '../lib/update';
 import AwardSeal from './AwardSeal';
 
 /** Long enough to see that the answer was right before the award covers it. */
@@ -15,8 +17,8 @@ const showsAtOnce = (path: string): boolean => path === '/' || path.startsWith('
 
 /**
  * Gives awards as they are earned and shows them full screen, those earned together on one screen. On the path's own
- * cards that is at once; anywhere else it waits until the learner leaves the page, so that nothing covers a quiz, a
- * timed game or a result. One that has waited too long is not shown: it is on the Progress page.
+ * cards that is at once; anywhere else it waits until the learner leaves the page, and is not in another round, so that
+ * nothing covers a quiz, a timed game or a result. One that has waited too long is not shown: it is on the Progress page.
  */
 export default function AwardMoment() {
   const p = useProgress();
@@ -25,6 +27,9 @@ export default function AwardMoment() {
   const [shown, setShown] = useState<Award[]>([]);
   const button = useRef<HTMLButtonElement>(null);
   const last = useRef(path);
+  /** Whether the learner has left the page that the last award was earned on. */
+  const left = useRef(false);
+  const playing = usePlaying();
   const from = useRef<Element | null>(null);
 
   useEffect(() => {
@@ -34,14 +39,16 @@ export default function AwardMoment() {
     // Progress made before there were awards earns its own without a word: a dozen at once would mean nothing.
     const quiet = now.awards === undefined;
     if (won.length || quiet) progress.giveAwards(won.map((a) => a.id));
-    if (won.length && !quiet) setWaiting((w) => [...w, ...won.map((award) => ({ award, won: Date.now() }))]);
+    if (!won.length || quiet) return;
+    left.current = false;
+    setWaiting((w) => [...w, ...won.map((award) => ({ award, won: Date.now() }))]);
   }, [p]);
 
   const open = shown.length > 0;
   useEffect(() => {
-    const moved = last.current !== path;
+    if (last.current !== path) left.current = true;
     last.current = path;
-    if (!waiting.length || open || (!showsAtOnce(path) && !moved)) return;
+    if (!waiting.length || open || !(showsAtOnce(path) || (left.current && !playing))) return;
     const t = setTimeout(() => {
       const news = waiting.filter((w) => Date.now() - w.won < NEWS).map((w) => w.award);
       setWaiting([]);
@@ -51,7 +58,10 @@ export default function AwardMoment() {
       buzz('success');
     }, PAUSE);
     return () => clearTimeout(t);
-  }, [waiting, open, path]);
+  }, [waiting, open, path, playing]);
+
+  // One that has not been seen yet would be lost with the page.
+  useEffect(() => holdUpdate('award', waiting.length > 0 || open), [waiting, open]);
 
   useEffect(() => {
     if (open) button.current?.focus({ preventScroll: true });

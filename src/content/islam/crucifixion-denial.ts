@@ -81,7 +81,7 @@ export const crucifixionDenial: Topic = {
           followUps: [
             {
               reply: 'That verb can also mean taking someone in sleep, or taking him whole, body and soul. Ibn Kathir explains Quran 3:55 as sleep.',
-              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death.” But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death, and the commentators move away from it because Quran 4:157 seems to require it. And if the word does mean death, your reading has to reverse the verse. It puts the taking first and the raising second. You need the raising first and the taking thousands of years later.',
+              answer: 'Ibn Kathir does, and the Tafsir al-Jalalayn says Jesus was taken “without death.” But al-Bukhari, in the Book of Tafsir in his Sahih, records how Ibn Abbas explained the word: “I will cause you to die.” The plain sense is death. The commentators who read it another way do so mainly because of the hadith that Jesus will return and die later, and Ibn Abbas himself is also quoted as saying that Jesus was raised alive. So he may have meant a death still to come. And if the word does mean death, your reading has to reverse the verse. It puts the taking first and the raising second. You need the raising first and the taking thousands of years later.',
             },
           ],
         },
@@ -127,6 +127,10 @@ export const crucifixionDenial: Topic = {
             },
           ],
         },
+        {
+          reply: 'Your own Bible says that God sends people “a powerful delusion so that they believe the lie” (2 Thessalonians 2:11), and that he put a lying spirit in the mouths of Ahab’s prophets (1 Kings 22:23).',
+          answer: 'It does, and those are hard verses. But look at who is deceived. Paul says it falls on people who “refused the love of the truth” (2 Thessalonians 2:10). Ahab was told to his face what was happening before he went to battle (1 Kings 22:19-23). Both are judgments on people who had already turned the truth down. Jesus’ mother and the disciple he loved were standing at the cross (John 19:25-27). They had refused nothing.',
+        },
       ],
       objection: 'Someone else — maybe Judas — was made to look like Jesus and crucified instead.',
       response:
@@ -155,7 +159,7 @@ export const crucifixionDenial: Topic = {
         },
         {
           reply: 'The man on the cross cried, “My God, my God, why have you forsaken me?” A willing sacrifice would not say that, and God does not forsake his prophets.',
-          answer: 'Those are the opening words of Psalm 22, and Jesus is pointing to it. The psalm goes on to describe pierced hands and feet and lots cast for clothing (Psalm 22:16-18), which is what was happening in front of the crowd. It ends in vindication: God “has attended to his cry for help” (Psalm 22:24). The cry is real, because he was bearing sin that was not his own (2 Corinthians 5:21). But it is not the cry of a man surprised to be there. He had said three times that this was coming (Mark 8:31; 9:31; 10:33-34).',
+          answer: 'Those are the opening words of Psalm 22, and Jesus is pointing to it. The psalm goes on to describe mockers and lots cast for clothing (Psalm 22:7-8, 18), which is what was happening in front of the crowd. It ends in vindication: God “has attended to his cry for help” (Psalm 22:24). The cry is real, because he was bearing sin that was not his own (2 Corinthians 5:21). But it is not the cry of a man surprised to be there. He had said three times that this was coming (Mark 8:31; 9:31; 10:33-34).',
         },
       ],
       objection: 'Jesus prayed to be saved from death, and God answers prayers — so he wasn’t crucified.',
@@ -423,7 +427,7 @@ export const crucifixionDenial: Topic = {
         'A saying of John the Baptist',
       ],
       answer: 1,
-      explanation: 'Psalm 22 goes on to describe pierced hands and feet and lots cast for clothing (Psalm 22:16-18), and it ends in vindication.',
+      explanation: 'Psalm 22 goes on to describe mockers and lots cast for clothing (Psalm 22:7-8, 18), and it ends in vindication.',
     },
     {
       id: 'cd-q20',

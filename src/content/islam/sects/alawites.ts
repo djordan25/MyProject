@@ -19,11 +19,11 @@ export const alawites: Topic = {
     },
     {
       heading: 'Where they came from',
-      keyLine: 'Carried to northern Syria in the tenth century, the community survived in the coastal mountains, for centuries mostly poor and despised.',
+      keyLine: 'Carried to northern Syria in the tenth century, the community survived in the coastal mountains, by the usual account mostly poor and despised.',
       body: [
         'Ibn Nusayr lived in Iraq in the ninth century, in Shia circles. Alawite tradition holds that he was the “gate” (bab) to the eleventh Shia Imam, al-Hasan al-Askari, who died in 874. That is, he was the one through whom the Imam’s hidden teaching could be reached.',
         'In the tenth century a teacher named al-Khasibi carried the movement to northern Syria, where it found favor at the Shia court of Aleppo. Hymns used in Alawite worship are attributed to him. As Sunni rule took hold in the towns and plains, the community survived in the coastal mountains, where its teachers had won converts.',
-        'There it lived for centuries, for the most part poor and despised. Under the Ottomans the Alawites were not recognized as a religious community at all. A study published by the United States Library of Congress says that for centuries most of them were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners.',
+        'There it lived for centuries, by the usual account poor and despised for the most part. Under the Ottomans the Alawites had no recognized standing as a religious community. A study published by the United States Library of Congress says that for centuries most of them were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners. The historian Stefan Winter, working from Ottoman records, thinks this picture too dark. He shows Alawite notables who collected taxes for the state, and a people with a real place in the life of their province.',
       ],
     },
     {
@@ -51,6 +51,7 @@ export const alawites: Topic = {
       body: [
         'In 1970 an Alawite officer, Hafez al-Assad, took power in Syria. He ruled until his death in 2000, and his son Bashar ruled until December 2024. Under them Alawites held a large share of the senior posts in the army and the security services. Yet many Alawites stayed poor, and the regime’s prisons and guns were turned on Syrians of every community, above all the Sunni majority.',
         'When the regime fell, many Syrians held the whole Alawite community responsible for it. A United Nations Commission of Inquiry reported in August 2025 on what followed. In March 2025, after an arrest operation by the new authorities, fighters loyal to Assad attacked government forces in Latakia and Tartus, killing many. In the days after, members of the new government’s forces and armed men fighting alongside them killed Alawite civilians in towns and villages along the coast. The Commission said that some 1,400 people, most of them civilians, were reported killed in violence aimed mainly at Alawite communities. It found that men identified as Alawites were separated from the women and children, led outside and shot. It concluded that acts likely to amount to war crimes were committed both by members of the government forces and by pro-Assad fighters, and it found no evidence of a government policy or plan to carry out the attacks. The United Nations refugee agency counted tens of thousands of people who fled into northern Lebanon.',
+        'It has not ended there. In December 2025 a bomb in an Alawite mosque in Homs killed at least eight people. In June 2026 mobs attacked homes and shops in an Alawite neighborhood of Damascus. In December 2026 the European Union Agency for Asylum described a continuing pattern of killings, many of them in Homs. Some of the men who did the killing on the coast have been put on trial. In 2026 a military court in Aleppo sentenced people from both sides, some of them to death.',
         'So the Alawite you meet may be grieving and frightened. He may have lost relatives. He may be blamed for the crimes of a government that did little for him.',
       ],
     },
@@ -690,19 +691,19 @@ export const alawites: Topic = {
         'Landowners with Sunni tenants on their estates',
       ],
       answer: 0,
-      explanation: 'For centuries most were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners, for the most part poor and despised.',
+      explanation: 'For centuries most were tenant farmers, sharecroppers and bound laborers on the land of Sunni owners. The historian Stefan Winter thinks this picture too dark.',
     },
     {
       id: 'alw-q30',
       question: 'How did the Ottomans treat the Alawites, according to the lesson?',
       options: [
         'They recognized them as one of the Shia communities',
-        'They did not recognize them as a religious community at all',
+        'They gave them no recognized standing as a religious community',
         'They counted them as Sunni Muslims in every respect',
         'They gave them their own courts and their own head',
       ],
       answer: 1,
-      explanation: 'Under the Ottomans the Alawites were not recognized as a religious community at all.',
+      explanation: 'Under the Ottomans the Alawites had no recognized standing as a religious community.',
     },
     {
       id: 'alw-q31',

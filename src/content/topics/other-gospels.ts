@@ -52,7 +52,7 @@ export const otherGospels: Topic = {
         'The Gospel of Mary survives in a Coptic book of about the fifth century, bought in Cairo in 1896 and now in Berlin, and in two small Greek fragments from the third century. More than half of it is missing, including the opening pages. Most scholars place its writing in the second century. The risen Savior teaches the disciples and leaves. Mary, who is never called Magdalene in the text though most readers take her to be, comforts them and tells of a vision in which a soul rises past hostile powers. Andrew and Peter doubt that the Savior would have said such things privately to a woman. Levi answers that if the Savior made her worthy, they have no right to reject her.',
         'The Gospel of Philip is in the same Nag Hammadi book as Thomas. It is a collection of short reflections on sacraments and salvation with no story, and it is usually dated to the late second or the third century and linked with the followers of the teacher Valentinus. It is the source of a famous claim. It calls Mary Magdalene the Lord’s “companion,” and another passage says that he loved her more than the other disciples and used to kiss her often. The papyrus has holes at that point, and the word saying where he kissed her is missing.',
         'Neither book says in so many words that Jesus and Mary Magdalene were married. The word translated “companion” can mean a partner of several kinds, and in the passage itself the disciples ask why he loves her more than them, which is a question about a favored disciple. No ancient text, inside or outside the Bible, plainly says that Jesus had a wife, though Karen King has argued that Philip pictures Mary as his spouse.',
-        'These two books do show that some second-century Christians honored Mary as one who understood Jesus better than the men. The four Gospels honor her too. She was among the women who followed and supported him (Luke 8:2), and she was the first to see him risen and to carry the news: “I have seen the Lord” (John 20:18).',
+        'These two books do show that some second-century Christians honored Mary as one who understood Jesus better than the men. The four Gospels honor her too. She was among the women who followed and supported him (Luke 8:2), all four Gospels have her at the empty tomb, and in John she is the first to see him risen and to carry the news: “I have seen the Lord” (John 20:18).',
       ],
       references: ['Luke 8:1-3', 'John 20:11-18'],
     },
@@ -71,14 +71,14 @@ export const otherGospels: Topic = {
       heading: 'Why four',
       keyLine: 'No council chose the four Gospels: on most scholars’ dating they are the earliest, and the others were weighed in public argument and left out.',
       body: [
-        'Most scholars, skeptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion. Luke says that his account rests on what was handed down by “the initial eyewitnesses and servants of the word” (Luke 1:2). Of the other gospels, only Thomas has serious defenders of a first-century date, and they are a minority.',
+        'Most scholars, skeptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion. Luke says that his account rests on what was handed down by “the initial eyewitnesses and servants of the word” (Luke 1:2). Of the other gospels, Thomas has the best-known defenders of a first-century date. A few scholars have said the same of the Gospel of Peter and of a scrap called the Egerton Gospel. They are a minority.',
         'The four are also attested early and widely. Around AD 170 Tatian wove them into one continuous story, the Diatessaron. Around AD 180 Irenaeus, in Gaul, argued that there are four Gospels and no more, and he noted that the rival groups each leaned on one of them: the Ebionites on Matthew, Marcion on Luke, the followers of Valentinus on John. The list called the Muratorian fragment, usually dated to the late second century though some scholars put it in the fourth, names Luke and John as the third and fourth Gospels.',
         'The churches’ tests can be seen in what these writers say. Does the book come from an apostle or someone close to the apostles? Has it been handed down and read in the churches from the beginning? Does it agree with the teaching the churches had already received? Serapion applied all three to the Gospel of Peter. The Muratorian list says of another popular book, the Shepherd of Hermas, that it may be read but was written too recently to stand among the prophets and apostles.',
         'No council chose the four. The Council of Nicaea in AD 325 made no ruling about the books of the Bible. When Athanasius listed the twenty-seven books in AD 367 and warned his churches against apocryphal ones, he was a bishop with real authority, and bishops of that time did use it. The books that were left out had been weighed in public argument over the two centuries before.',
       ],
       argument: [
         'Most scholars, skeptical ones included, date Matthew, Mark, Luke and John to the first century, within about seventy years of the crucifixion.',
-        'Of the other gospels, only Thomas has serious defenders of a first-century date, and they are a minority.',
+        'Of the other gospels, only a few have serious defenders of a first-century date, Thomas above all, and they are a minority.',
         'Winning does not make a party right, but being later does make a source weaker.',
         'So the Gospels the churches kept are the earliest we have, and the other gospels, on most scholars’ dating, are later and weaker sources for Jesus.',
       ],
@@ -91,7 +91,7 @@ export const otherGospels: Topic = {
         'Start by agreeing with what is true. There were other gospels. Some were widely read. Early Christians disagreed with one another, as Paul’s own letters show (Galatians 1:6-7). Later church leaders did discourage and sometimes destroy such books. If you deny any of this you will lose the trust of anyone who has read a little.',
         'Then ask which book they have in mind, and talk about that one. “Dozens of suppressed gospels” is hard to discuss. The Gospel of Thomas, with its date, its 114 sayings and its silence about the cross, is something two people can look at together. Do not call these books forgeries as a class. Some carry a false name, some carry no name, and some are honest collections of legend. Say what is known about each.',
         'Encourage people to read them. They are short, and good translations are in any bookshop. A person who has read Thomas, Peter and Judas for themselves rarely goes on thinking that the church hid a better Jesus. Then invite them to read Mark or Luke in the same week and compare.',
-        'With a Muslim friend, notice that none of these books is the Gospel that Islam describes. None presents Jesus as a prophet who brought a book of law and foretold another prophet. The Quran speaks of the Gospel as something the Christians of Muhammad’s day had in their hands, telling them to judge by it (Quran 5:47). The books they had were the four.',
+        'With a Muslim friend, notice that none of these books is the Gospel that Islam describes. None of these early books presents Jesus as a prophet who brought a book of law and foretold another prophet. The one that does is the Gospel of Barnabas, which is first heard of some fifteen hundred years after Jesus (see Books at the Edge of the Bible). The Quran speaks of the Gospel as something the Christians of Muhammad’s day had in their hands, telling them to judge by it (Quran 5:47). The books they had were the four.',
       ],
       references: ['Galatians 1:6-7', 'Quran 5:47'],
     },
@@ -103,7 +103,7 @@ export const otherGospels: Topic = {
       response:
         'There were other gospels, and I’m glad to talk about any of them. But look at when the sorting happened. By about AD 180 Irenaeus in Gaul treats the four as settled, and Tatian, around AD 170, had already woven those four into one story. At that time Christians were an illegal minority with no power to suppress anything. They argued against the other books in writing, quoting them as they went. The reasons they gave were about history: these four were known to come from the apostles’ circle and had been read in the churches from the start, and the others had appeared later. Which of the others did you have in mind? I would like to look at it with you.',
       keyPoints: [
-        'The four were widely recognized by about AD 180, long before bishops had any power.',
+        'The four were widely recognized by about AD 180, long before bishops had the state behind them.',
         'The other gospels were answered in open argument and are known partly from those answers.',
         'Ask which book they mean and discuss that one.',
       ],
@@ -114,7 +114,7 @@ export const otherGospels: Topic = {
           followUps: [
             {
               reply: 'You only know what the winners allowed to survive. Other gospels may have been lost that would change the picture.',
-              answer: 'That is possible, and I can’t prove a negative. Books were lost. But we can only weigh the evidence we have, and it has grown a great deal. Since 1886 the sands of Egypt have given back Peter, Thomas, Mary, Philip and Judas, some of them the very books the early writers argued against. Those turned out to be much as the writers described them. None turned out to be an earlier account of Jesus’ life than the four. If the pattern had been a cover-up, the discoveries were the moment it should have shown.',
+              answer: 'That is possible, and I can’t prove a negative. Books were lost. But we can only weigh the evidence we have, and it has grown a great deal. Since 1886 the sands of Egypt have given back Peter, Thomas, Mary, Philip and Judas, some of them the very books the early writers argued against. Some fit what the writers said about them, and some do not fit so neatly. But now anyone can compare. None turned out to be an earlier account of Jesus’ life than the four. If the pattern had been a cover-up, the discoveries were the moment it should have shown.',
             },
           ],
         },
@@ -175,11 +175,11 @@ export const otherGospels: Topic = {
       id: 'og-4',
       objection: 'The Gospel of Philip says Mary Magdalene was Jesus’ companion and that he kissed her on the mouth. The Gospel of Mary shows she was the leading apostle until the church wrote her out.',
       response:
-        'Let me say what those books contain. Philip calls Mary Magdalene the Lord’s “companion” and says he loved her more than the other disciples and used to kiss her. The papyrus is damaged there, and the word saying where is missing. “Mouth” is a guess. It never calls her his wife. In the Gospel of Mary, Peter doubts her and Levi defends her. Both are second- or third-century books, so they show what some Christians believed then. They do tell us that Mary was greatly honored in some circles. She is honored in the four Gospels as well, as the first witness of the risen Jesus (John 20:18).',
+        'Let me say what those books contain. Philip calls Mary Magdalene the Lord’s “companion” and says he loved her more than the other disciples and used to kiss her. The papyrus is damaged there, and the word saying where is missing. “Mouth” is a guess. It never calls her his wife. In the Gospel of Mary, Peter doubts her and Levi defends her. Both are second- or third-century books, so they show what some Christians believed then. They do tell us that Mary was greatly honored in some circles. She is honored in the four Gospels as well. All four have her at the empty tomb, and in John she is the first to see the risen Jesus (John 20:14-18).',
       keyPoints: [
         'Philip says “companion” and never says wife. The word after “kiss her” is lost in a gap.',
         'Both books are generally dated to the second century or later.',
-        'The four Gospels make Mary the first witness of the resurrection.',
+        'All four Gospels put Mary at the empty tomb, and John makes her the first to see Jesus risen.',
       ],
       references: ['John 20:11-18', 'Luke 8:1-3'],
       followUps: [
@@ -196,7 +196,7 @@ export const otherGospels: Topic = {
         'I understand the Muslim view: the Injil was a revelation given to Jesus himself, and what Christians have are later reports. So let us look at the other gospels and see whether any is closer to that Injil. I have read them, and none is. Thomas has no law and no coming prophet. Judas and Philip teach a lower creator god, which Islam would reject as firmly as I do. Peter tells of the crucifixion and resurrection. Every one of them is about Jesus, as the four are. And the Quran tells the Christians of its own day to judge by what God revealed in the Gospel (Quran 5:47). They could only do that with the Gospel they had.',
       keyPoints: [
         'State the Muslim view fairly: the Injil as a revelation to Jesus, not a biography.',
-        'None of the other gospels resembles the Injil that Islam describes.',
+        'None of the early gospels resembles the Injil that Islam describes. The Gospel of Barnabas is far later.',
         'The Quran treats the Gospel as available to seventh-century Christians (Quran 5:47; Quran 7:157).',
       ],
       references: ['Quran 5:46-47', 'Quran 7:157'],
@@ -647,7 +647,7 @@ export const otherGospels: Topic = {
     },
     {
       id: 'og-q35',
-      question: 'How do the four Gospels honor Mary Magdalene?',
+      question: 'How does John’s Gospel honor Mary Magdalene?',
       options: [
         'As the first to see him risen and carry the news',
         'As the author of a gospel of her own',
@@ -655,7 +655,7 @@ export const otherGospels: Topic = {
         'As the one who understood his secret sayings best',
       ],
       answer: 0,
-      explanation: 'She was among the women who followed and supported Jesus, and she was the first to see him risen and to carry the news.',
+      explanation: 'All four Gospels have her at the empty tomb. In John she is the first to see him risen and to carry the news: “I have seen the Lord” (John 20:18).',
     },
     {
       id: 'og-q36',
@@ -839,7 +839,7 @@ export const otherGospels: Topic = {
     },
     {
       id: 'og-q51',
-      question: 'With a Muslim friend, which picture of Jesus does the lesson say none of the other gospels gives?',
+      question: 'Which picture of Jesus does the lesson say none of the early gospels outside the New Testament gives?',
       options: [
         'A prophet who brought a law and foretold another',
         'A teacher whose sayings were collected and handed on',
@@ -847,7 +847,7 @@ export const otherGospels: Topic = {
         'A teacher talking with his disciples',
       ],
       answer: 0,
-      explanation: 'None of the other gospels presents Jesus as a prophet who brought a book of law and foretold another prophet, which is the Gospel Islam describes.',
+      explanation: 'That is the Gospel Islam describes, and none of these early books fits it. The Gospel of Barnabas does, but it is first heard of some fifteen hundred years after Jesus.',
     },
     {
       id: 'og-q52',

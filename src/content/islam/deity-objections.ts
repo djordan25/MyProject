@@ -12,7 +12,7 @@ export const deityObjections: Topic = {
       body: [
         'Most Muslim objections to Jesus’ deity point to his humanity: he prayed, got tired, didn’t know the hour, died. Christians agree he did all these! Christianity teaches that the eternal Son became fully human while remaining fully God (John 1:14; Philippians 2:6-8).',
         'So passages showing Jesus’ humanity don’t disprove his deity — they confirm the incarnation. The question is whether there are also passages showing his deity. There are many (see Jesus: More Than a Prophet).',
-        'Also note the Son’s voluntary role: he “emptied Himself, taking the form of a servant” (Philippians 2:7) and submitted to the Father’s will (John 6:38). Equal in nature, different in role — like a son equal in humanity to his father, yet obeying him.',
+        'Also note the Son’s voluntary role: he “emptied Himself, taking the form of a servant” (Philippians 2:7) and submitted to the Father’s will (John 6:38). Equal in nature, different in role. A son can obey his father and be no less human. But the picture shows only that, and there it stops: a father and his son are two human beings, while the Father and the Son are one God.',
       ],
       references: ['John 1:14', 'Philippians 2:5-11', 'John 6:38', 'Hebrews 2:14-17'],
     },
@@ -54,12 +54,12 @@ export const deityObjections: Topic = {
         },
         {
           reply: 'Even after the resurrection Paul says the Son will be made subject to God (1 Corinthians 15:28), and that “the head of Christ is God” (1 Corinthians 11:3). That is permanent inferiority.',
-          answer: 'It is order, not inferiority. The same sentence says “the head of the woman is man” (1 Corinthians 11:3), and a woman is no less human than a man. A son who obeys his father shares his father’s nature. The same Paul says that Christ existed in the form of God before he took the form of a servant (Philippians 2:6-7), and, on a widely held reading of the Greek, calls him “God over all, forever worthy of praise” (Romans 9:5).',
+          answer: 'Jesus did not stop being a man when he rose. In 1 Corinthians 15 he reigns as the risen man, the last Adam, and when his work is finished he hands the kingdom to the Father (1 Corinthians 15:24-28). As man he is under the Father. As God he is equal to him. And being under someone’s headship does not make a person less in nature: the same sentence says “the head of the woman is man” (1 Corinthians 11:3), and a woman is no less human than a man. The same Paul says that Christ existed in the form of God before he took the form of a servant (Philippians 2:6-7), and, on a widely held reading of the Greek, calls him “God over all, forever worthy of praise” (Romans 9:5).',
         },
       ],
       objection: 'Jesus said “The Father is greater than I” (John 14:28).',
       response:
-        'Greater in position, not in nature. While on earth the Son had humbled himself as a servant (Philippians 2:7). Jesus is going back to the Father’s glory — that’s why the disciples should rejoice. A president is greater in position than a citizen, but not more human. And the same Gospel records Jesus saying “I and the Father are one” (John 10:30) and Thomas worshiping him as God (John 20:28).',
+        'Greater in position, not in nature. While on earth the Son had humbled himself as a servant (Philippians 2:7). Jesus is going back to the Father’s glory — that’s why the disciples should rejoice. A president is greater in position than a citizen, but not more human. That shows only that rank and nature are different things. A president and a citizen are two beings, and the Father and the Son are one. And the same Gospel records Jesus saying “I and the Father are one” (John 10:30) and Thomas worshiping him as God (John 20:28).',
       keyPoints: ['Position vs nature.', 'Spoken during his humbled state.', 'Same Gospel affirms his deity.'],
       references: ['John 14:28', 'Philippians 2:6-7', 'John 10:30', 'John 17:5'],
     },
@@ -89,8 +89,8 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus didn’t know the day or hour (Mark 13:32), so he can’t be all-knowing God.',
       response:
-        'In his human nature, Jesus “grew in wisdom” (Luke 2:52) and voluntarily limited the use of his divine knowledge. Notice how he ranks himself in Mark 13:32 itself: “not even the angels in heaven, nor the Son, but only the Father” — he places himself above the angels, as the Son alongside the Father.',
-      keyPoints: ['Spoken in his human limitation.', 'Luke 2:52 — he grew in wisdom.', 'Ranks himself above angels.'],
+        'In his human nature, Jesus “grew in wisdom” (Luke 2:52), and as man he did not know the day. As God the Son he shares all that the Father knows. And notice what he calls himself in Mark 13:32 itself: “the Son,” beside “the Father.” No other prophet speaks that way. (I don’t rest the point on his being above the angels. In the Quran the angels bow to Adam, Quran 2:34.)',
+      keyPoints: ['Spoken in his human limitation.', 'Luke 2:52 — he grew in wisdom.', 'Calls himself “the Son,” beside “the Father.”'],
       references: ['Mark 13:32', 'Luke 2:52', 'Philippians 2:7'],
     },
     {
@@ -201,7 +201,7 @@ export const deityObjections: Topic = {
       ],
       objection: 'Jesus said he was sent only to the lost sheep of Israel (Matthew 15:24) — he was just a prophet to the Jews.',
       response:
-        'His earthly ministry was focused on Israel first, but in that very story he heals the Gentile woman’s daughter. After the resurrection he commands, “Therefore go and make disciples of all nations” (Matthew 28:19), and claims “all authority in heaven and on earth has been given to me” (Matthew 28:18). That’s universal lordship.',
+        'His earthly ministry was focused on Israel first, but in that very story he heals the Gentile woman’s daughter. After the resurrection he commands, “Therefore go and make disciples of all nations” (Matthew 28:19), and claims “all authority in heaven and on earth has been given to Me” (Matthew 28:18). That’s universal lordship.',
       keyPoints: ['Israel first, not Israel only.', 'He heals the Gentile woman’s daughter.', 'Matthew 28:18-19 — all nations, all authority.'],
       references: ['Matthew 15:21-28', 'Matthew 28:18-20', 'John 10:16'],
     },
@@ -210,7 +210,7 @@ export const deityObjections: Topic = {
       followUps: [
         {
           reply: '“Only true God” excludes everyone else, including Jesus.',
-          answer: 'Then Jude 1:4, which calls Jesus our only Master and Lord, would exclude the Father from being Lord. “Only” rules out false gods, not the Son, who shared the Father’s glory “before the world existed” (John 17:5).',
+          answer: 'Then Jude 1:4, which calls Jesus our only Master and Lord, would exclude the Father from being Lord. (The King James Version reads this verse differently. If that comes up, use 1 Corinthians 8:6: there is “but one Lord, Jesus Christ,” and yet the Father is Lord.) “Only” rules out false gods, not the Son, who shared the Father’s glory “before the world existed” (John 17:5).',
           followUps: [
             {
               reply: 'Paul agrees with me: “for us there is but one God, the Father” (1 Corinthians 8:6). Jesus is put in a separate category as lord, which only means master.',
@@ -579,7 +579,7 @@ export const deityObjections: Topic = {
         'Different in both nature and role',
       ],
       answer: 1,
-      explanation: 'Equal in nature, different in role, like a son equal in humanity to his father, yet obeying him.',
+      explanation: 'A son can obey his father and be no less human. The picture stops there: two humans are two beings, but the Father and the Son are one God.',
     },
     {
       id: 'do-q21',
@@ -675,7 +675,7 @@ export const deityObjections: Topic = {
         'A teacher and his pupil',
       ],
       answer: 2,
-      explanation: 'A president is greater in position than a citizen, but not more human.',
+      explanation: 'A president is greater in position than a citizen, but not more human. The picture stops there: they are two beings, but the Father and the Son are one God.',
     },
     {
       id: 'do-q29',
@@ -723,7 +723,7 @@ export const deityObjections: Topic = {
         'Paul meant that Christ is lesser in nature',
       ],
       answer: 2,
-      explanation: 'A woman is no less human than a man. It is order, not inferiority.',
+      explanation: 'A woman is no less human than a man, so being under someone’s headship does not make a person less in nature.',
     },
     {
       id: 'do-q33',

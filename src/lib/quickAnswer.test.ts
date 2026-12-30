@@ -16,7 +16,7 @@ describe('they just said', () => {
 
   it('knows the short names people use, and keeps a large number whole', () => {
     expect(quickAnswers('JW').some((r) => r.topicId.startsWith('jw-'))).toBe(true);
-    expect(quickAnswers('LDS')[0].topicId).toMatch(/^lds-/);
+    for (const name of ['LDS', 'Latter-day Saints', 'latter day saints are Christians too']) expect(quickAnswers(name)[0].topicId, name).toMatch(/^lds-/);
     expect(terms('144,000 people, 3 or 4, and 1914')).toEqual(['14400', 'peopl', '1914']);
   });
 

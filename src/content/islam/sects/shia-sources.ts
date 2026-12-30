@@ -20,7 +20,7 @@ export const shiaSources: Topic = {
       heading: 'The dilemma: who handed down the Quran?',
       keyLine: 'If the companions were faithful, their passing over Ali counts against his appointment; if not, the Quran came through unsafe hands.',
       body: [
-        'Now ask how the Quran reached us. By the Sunni reports, Abu Bakr ordered it collected at Umar’s urging after many reciters had been killed in battle, and the work was given to Zaid bin Thabit (Sahih al-Bukhari 4986). Later Uthman had an official text copied, sent it to the provinces, and ordered every other copy burned (Sahih al-Bukhari 4987). The lesson Uthman’s Standard Text and the Missing Verses sets this out. Abu Bakr, Umar and Uthman are the three men the Shia hold to have taken Ali’s place.',
+        'Now ask how the Quran reached us. By the Sunni reports, Abu Bakr ordered it collected at Umar’s urging after many reciters had been killed in battle, and the work was given to Zayd ibn Thabit (Sahih al-Bukhari 4986). Later Uthman had an official text copied, sent it to the provinces, and ordered every other copy burned (Sahih al-Bukhari 4987). The lesson Uthman’s Standard Text and the Missing Verses sets this out. Abu Bakr, Umar and Uthman are the three men the Shia hold to have taken Ali’s place.',
         'So the Shia believer faces a choice. If those men and the community that followed them were faithful enough to be trusted with the Book of God, their near-unanimous failure to recognize any appointment of Ali is weighty evidence that no such appointment was made. If they were unfaithful enough to overturn the Prophet’s public command within three months, the Book has come to us through unsafe hands.',
         'This is not an argument for the Sunni side. It is a question about Islam’s foundations that the Shia account itself raises. Put it gently and as a real question. Your friend loves the Quran, and you are asking him how his two convictions fit together.',
       ],
@@ -46,7 +46,7 @@ export const shiaSources: Topic = {
       heading: 'What Twelver scholars teach today',
       keyLine: 'Mainstream Twelver teaching, for a thousand years, has been that the Quran in our hands is complete.',
       body: [
-        'Here you must be scrupulously fair. Mainstream Twelver teaching, for a thousand years, has been that the Quran in our hands is complete. Ibn Babawayh counted this among the beliefs of the Twelver community. Al-Tusi and al-Tabrisi said the same in their commentaries. In the twentieth century the great jurist of Najaf, al-Khoei (1899 to 1992), devoted a long chapter of his book al-Bayan to proving it. He calls it the common view of Shia scholars, indeed their agreed view, while noting that a party of Shia traditionists held otherwise.',
+        'Here you must be scrupulously fair. Mainstream Twelver teaching, for a thousand years, has been that the Quran in our hands is complete. Ibn Babawayh counted this among the beliefs of the Twelver community. Al-Tusi and al-Tabrisi said the same in their commentaries. In the twentieth century the great jurist of Najaf, al-Khoei (1899 to 1992), devoted a long chapter of his book al-Bayan to proving it. He calls it the common view of Shia scholars, indeed their agreed view, while noting that a party of Shia traditionists, and some Sunni scholars too, held otherwise.',
         'Al-Khoei goes through the alteration reports group by group. Most of their chains he judges weak, though he grants that so many reports cannot all be false and that some chains are sound. He explains them as speaking of altered meaning, or of explanation that was revealed alongside the text and was never part of it. Any that cannot be read so he rejects as contrary to the Quran itself. He turns the charge round on the Sunnis, arguing that their doctrine of verses whose recitation was withdrawn amounts to admitting alteration. And he rejects the Sunni reports that the Quran was first gathered under the caliphs. In his view it was collected in the Prophet’s lifetime and handed on by the whole community, and Uthman only bound the people to that one text.',
         'So never say that the Shia have a different Quran. They do not. Your friend reads the same Arabic text as every Sunni. The Book of Fatima mentioned in al-Kafi is not a Quran. It is described there as a record of an angel’s words to Fatima about future events.',
         'What you may say is this. The tradition contains both things: early reports, in its chief book, that the text was altered, and a firm later teaching that it was not. The later teaching has to trust the companions’ transmission at exactly the point where the Shia account of the companions gives least reason to trust them.',
@@ -118,11 +118,11 @@ export const shiaSources: Topic = {
         },
         {
           reply: 'Then you must throw out your own Bible. It was handed down by men too, and you do not even know all their names.',
-          answer: 'That is a fair test, and I accept it. I do not claim that the apostles or the copyists were sinless, only that their testimony can be checked. The New Testament survives in thousands of manuscripts from many regions that no ruler ever controlled, so nobody could issue one edition and burn the rest. And no Christian believes the apostles conspired against Jesus’ last command. My trust in the witnesses and my account of the witnesses fit together, and that is all I am asking about yours.',
+          answer: 'That is a fair test, and I accept it. I do not claim that the apostles or the copyists were sinless, only that their testimony can be checked. The New Testament survives in thousands of manuscripts from many regions. No ruler ever controlled the copying, so nobody could issue one edition and burn the rest. And no Christian believes the apostles conspired against Jesus’ last command. My trust in the witnesses and my account of the witnesses fit together, and that is all I am asking about yours.',
           followUps: [
             {
               reply: 'Your councils chose the books they liked and burned the others. It is the same thing.',
-              answer: 'Many people believe that, but it is not what happened. No council burned rival copies of the Gospels, and the four Gospels were read across the churches long before any council made a list. I can show you manuscript evidence that reaches back to the second century. The contrast with a single state edition under Uthman is real. And my question about the companions is still on the table.',
+              answer: 'Many people believe that, but it is not what happened to the Gospels. A pope in the fifth century did order false books under the apostles’ names to be burned, and a bishop in Syria replaced a combined Gospel with the four separate ones. But no council ever called in the copies of the four Gospels to issue one text, and the four were read across the churches long before any council made a list. I can show you manuscript evidence that reaches back to the second century. The contrast with a single state edition under Uthman is real. And my question about the companions is still on the table.',
             },
           ],
         },
@@ -188,7 +188,7 @@ export const shiaSources: Topic = {
           followUps: [
             {
               reply: 'Your Bible has whole passages that your own scholars say were added. You have no right to speak of preservation.',
-              answer: 'We have a small number of disputed passages, and our Bibles mark them openly in the notes. We can do that because thousands of early manuscripts survive to be compared, and nobody burned the ones that differed. I do not claim that every copyist was perfect. I claim that the text can be checked. That is a more modest claim than yours, and I think it is the one the evidence supports.',
+              answer: 'We have a small number of disputed passages, and our Bibles mark them openly in the notes. We can do that because thousands of manuscripts survive to be compared, some of them very early, and no one ever had the power to call them all in and issue one text. I do not claim that every copyist was perfect. I claim that the text can be checked. That is a more modest claim than yours, and I think it is the one the evidence supports.',
             },
           ],
         },
@@ -320,7 +320,7 @@ export const shiaSources: Topic = {
       id: 'shs-q2',
       question: 'According to the Sunni reports, who collected and standardized the Quran?',
       options: [
-        'Zaid bin Thabit, alone, long after Uthman',
+        'Zayd ibn Thabit, alone, long after Uthman',
         'Abu Bakr, at Umar’s urging, and later Uthman',
         'Uthman, at Ali’s urging, and later Abu Bakr',
         'Ali, at the Prophet’s urging, and later Hasan',
@@ -509,13 +509,13 @@ export const shiaSources: Topic = {
       id: 'shs-q19',
       question: 'Which companions do the Shia honor for standing by Ali?',
       options: [
-        'Abu Bakr, Umar, Uthman and Zaid bin Thabit',
+        'Abu Bakr, Umar, Uthman and Zayd ibn Thabit',
         'Ibn Babawayh, al-Tusi, al-Tabrisi and al-Khoei',
         'Al-Kulayni, al-Majlisi, al-Nuri and Ma‘rifat',
         'Salman the Persian, Abu Dharr, al-Miqdad and Ammar',
       ],
       answer: 3,
-      explanation: 'The Shia honor those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. The other names are later Shia scholars, or the three caliphs and Zaid bin Thabit, who collected the Quran for Abu Bakr.',
+      explanation: 'The Shia honor those who stood by Ali, such as Salman the Persian, Abu Dharr, al-Miqdad and Ammar. The other names are later Shia scholars, or the three caliphs and Zayd ibn Thabit, who collected the Quran for Abu Bakr.',
     },
     {
       id: 'shs-q20',
@@ -572,10 +572,10 @@ export const shiaSources: Topic = {
         'Salman the Persian',
         'Ibn Abbas',
         'Ali ibn Abi Talib',
-        'Zaid bin Thabit',
+        'Zayd ibn Thabit',
       ],
       answer: 3,
-      explanation: 'By the Sunni reports, Abu Bakr ordered the collection at Umar’s urging and gave the work to Zaid bin Thabit (Sahih al-Bukhari 4986).',
+      explanation: 'By the Sunni reports, Abu Bakr ordered the collection at Umar’s urging and gave the work to Zayd ibn Thabit (Sahih al-Bukhari 4986).',
     },
     {
       id: 'shs-q25',
@@ -606,7 +606,7 @@ export const shiaSources: Topic = {
       question: 'What does the heading of a chapter in al-Kafi say about collecting the Quran?',
       options: [
         'No one collected the whole Quran except the Imams',
-        'No one collected the whole Quran except Zaid',
+        'No one collected the whole Quran except Zayd',
         'No one may recite the Quran without an Imam',
         'No one but Uthman fixed the Quran’s true text',
       ],
@@ -931,11 +931,11 @@ export const shiaSources: Topic = {
       options: [
         'A council chose the books, so the question does not arise for us',
         'The apostles and all later copyists were kept by God from any error',
-        'Its witnesses can be checked in thousands of manuscripts no ruler controlled',
+        'Its text can be checked in thousands of manuscripts that anyone could copy',
         'The Bible came down through angels and never through human hands',
       ],
       answer: 2,
-      explanation: 'The lesson does not claim the apostles or copyists were sinless. Thousands of manuscripts from regions no ruler controlled mean nobody could issue one edition and burn the rest.',
+      explanation: 'The lesson does not claim the apostles or copyists were sinless. Anyone could copy the books, in many lands, so nobody could issue one edition and burn the rest.',
     },
     {
       id: 'shs-q55',

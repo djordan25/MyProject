@@ -61,7 +61,7 @@ export const quranistOverview: Topic = {
       keyLine: 'Sunni and Shia scholars alike treat the Quran-only position as a serious error, and many say it puts a person outside Islam.',
       body: [
         'Sunni and Shia scholars alike treat the Quran-only position as a serious error, and many say it puts a person outside Islam. They quote a hadith in which Muhammad warns of a man reclining on his couch who hears a command of the Prophet and says he follows only what he finds in the Book of Allah (Sunan Abi Dawud 4605; Jami at-Tirmidhi 2663). A Quran-only Muslim replies that this is exactly the sort of report someone would invent to protect the hadith.',
-        'The hostility is real. Mansour lost his post and his freedom in Egypt, and an Egyptian human rights group reported the arrest of Quran-only Muslims there as recently as 2020. Khalifa was murdered. Many have paid a price for following their conscience, and a Christian should be the first to treat them kindly and to say that no one should be harmed for what he believes.',
+        'The hostility is real. Mansour lost his post and his freedom in Egypt, and an Egyptian human rights group reported the arrest of Quran-only Muslims there in 2020. Khalifa was murdered. Many have paid a price for following their conscience, and a Christian should be the first to treat them kindly and to say that no one should be harmed for what he believes.',
       ],
       references: ['Sunan Abi Dawud 4605', 'Jami at-Tirmidhi 2663'],
     },
@@ -147,7 +147,7 @@ export const quranistOverview: Topic = {
       followUps: [
         {
           reply: 'The Quran is different. It was memorized by thousands and written down in the Prophet’s lifetime. It rests on the whole community, not on single narrators.',
-          answer: 'How do you know it was written down in his lifetime and memorized by thousands? Not from the Quran, which never describes its own collection. You know it from reports. And those reports say that one passage was found with one man only: Zayd says he came upon the end of surah 9 with Abu Khuzaima and nobody else (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
+          answer: 'The Quran does hint at writing in Muhammad’s lifetime (Quran 25:5; 80:13-16), and it says that gathering it is God’s own task (Quran 75:17). But it never says that thousands had memorized it, or who gathered it, when, or from what. You know that from reports. And those reports say that one passage was found with one man only: Zayd says he came upon the end of surah 9 with Abu Khuzaima and nobody else (Sahih al-Bukhari 4986). If you reject the reports, you have a book with no history at all.',
           followUps: [
             {
               reply: 'We have manuscripts from the first century of Islam. They prove the text without any hadith.',
@@ -201,8 +201,8 @@ export const quranistOverview: Topic = {
       id: 'qro-5',
       objection: 'Sunnis follow Bukhari and Shia follow their Imams. We follow God alone. That is pure monotheism, and it is what Jesus taught before Paul and the church added their own traditions.',
       response:
-        'I respect the wish to follow God and not men. Jesus himself rebuked those who “disregarded the commandment of God to keep the tradition of men” (Mark 7:8). But the comparison with Christianity does not hold. The New Testament is not a later layer on top of Jesus. It is the testimony of the people who knew him, written while eyewitnesses were alive (Luke 1:1-4; 1 Corinthians 15:3-7). And the Quran itself tells you to believe in what was given to Moses and Jesus (Quran 2:136) and tells the people of the Gospel to judge by it (Quran 5:47).',
-      keyPoints: ['Honor the desire to follow God alone.', 'The New Testament is eyewitness testimony, not a later tradition.', 'The Quran itself sends its reader to the Gospel.'],
+        'I respect the wish to follow God and not men. Jesus himself rebuked those who “disregarded the commandment of God to keep the tradition of men” (Mark 7:8). But the comparison with Christianity does not hold. The New Testament is not a later layer on top of Jesus. It comes from people who knew him, and from others who learned from them, written while eyewitnesses were alive (Luke 1:1-4; 1 Corinthians 15:3-7). And the Quran itself tells you to believe in what was given to Moses and Jesus (Quran 2:136) and tells the people of the Gospel to judge by it (Quran 5:47).',
+      keyPoints: ['Honor the desire to follow God alone.', 'The New Testament rests on eyewitnesses. It is not a later tradition.', 'The Quran itself sends its reader to the Gospel.'],
       references: ['Mark 7:8', 'Luke 1:1-4', '1 Corinthians 15:3-7', 'Quran 2:136', 'Quran 5:47'],
       followUps: [
         {
@@ -211,7 +211,7 @@ export const quranistOverview: Topic = {
           followUps: [
             {
               reply: 'The Quran says they corrupted it. They “write the Scripture with their hands” and “change words from their context” (Quran 2:79; 5:13).',
-              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says that Israelites who broke their covenant twist words out of their context and have forgotten a part of what they were told. Neither says that the Torah or the Gospel as a book was lost or rewritten, and later in the same surah the Quran tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel” (Quran 5:68). A lost book cannot be upheld.',
+              answer: 'Read those verses on their own, as you would wish. Quran 2:79 speaks of some people who write something and pass it off as scripture. Quran 5:13 says that Israelites who broke their covenant twist words out of their context and have forgotten a part of what they were told. Neither says that the Torah or the Gospel as a book was lost or rewritten, and later in the same surah the Quran tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel, and what is revealed to you from your Lord” (Quran 5:68, ClearQuran). You may say that the last words mean the Quran. The Torah and the Gospel are still named beside it, and a lost book cannot be upheld.',
               followUps: [
                 {
                   reply: 'The Quran stands as judge over the earlier books (Quran 5:48). Where they differ from it, they are wrong.',
@@ -241,7 +241,7 @@ export const quranistOverview: Topic = {
               followUps: [
                 {
                   reply: 'Your Bible has wars and harsh laws too.',
-                  answer: 'It does, in Israel’s history under the old covenant, and I do not hide them. But I follow Jesus, and I never need a hidden context to make his commands safe: “love your enemies and pray for those who persecute you” (Matthew 5:44). He gave his own life and took no one else’s. That is the difference I would ask you to weigh.',
+                  answer: 'It does, in Israel’s history under the old covenant, and I do not hide them. But I follow Jesus, and none of his commands sends me to fight or kill anyone: “love your enemies and pray for those who persecute you” (Matthew 5:44). He gave his own life and took no one else’s. That is the difference I would ask you to weigh.',
                 },
               ],
             },
@@ -833,7 +833,7 @@ export const quranistOverview: Topic = {
     },
     {
       id: 'qro-q49',
-      question: 'What did an Egyptian human rights group report as recently as 2020?',
+      question: 'What did an Egyptian human rights group report in 2020?',
       options: [
         'A new law protecting Quran-only Muslims',
         'The return of Mansour to his post at al-Azhar',
@@ -841,7 +841,7 @@ export const quranistOverview: Topic = {
         'The arrest of Quran-only Muslims in Egypt',
       ],
       answer: 3,
-      explanation: 'The hostility is real. Mansour lost his post and his freedom, and arrests were reported as recently as 2020.',
+      explanation: 'The hostility is real. Mansour lost his post and his freedom, and arrests were reported in 2020.',
     },
     {
       id: 'qro-q50',
@@ -1053,11 +1053,11 @@ export const quranistOverview: Topic = {
       options: [
         'The work of Paul alone, who claimed to know Jesus best of all',
         'A church record that was fixed by councils centuries after Jesus had died',
-        'The testimony of those who knew him, written while eyewitnesses lived',
+        'Testimony of those who knew him, and of others who learned from them',
         'A later layer of tradition, but one still worth reading with care',
       ],
       answer: 2,
-      explanation: 'The New Testament is eyewitness testimony, not a later layer on top of Jesus (Luke 1:1-4; 1 Corinthians 15:3-7).',
+      explanation: 'The New Testament rests on eyewitnesses. It is not a later layer on top of Jesus (Luke 1:1-4; 1 Corinthians 15:3-7).',
     },
     {
       id: 'qro-q68',
@@ -1125,7 +1125,7 @@ export const quranistOverview: Topic = {
       options: [
         'The old covenant’s laws were never meant to be obeyed',
         'The Bible has no hard laws, only stories of peace',
-        'Jesus’ commands need no hidden context to make them safe',
+        'None of Jesus’ commands sends his followers to kill',
         'The Bible’s wars were all invented by later writers',
       ],
       answer: 2,

@@ -4,8 +4,9 @@ import { loadPassages, type Passage } from '../lib/passages';
 import { parseRef } from '../lib/references';
 import { spoken } from '../lib/spoken';
 import ListenButton from './ListenButton';
-import { EdIcon } from 'editorial-ui';
+import { EdButton, EdIcon } from 'editorial-ui';
 import { progress, useProgress } from '../lib/progress';
+import { isOutdated } from '../lib/update';
 
 interface OpenState {
   id: number;
@@ -132,7 +133,9 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
         </header>
         <div className="passage-body">
           {passage === undefined && <p className="muted">Loading…</p>}
-          {passage === null && <p className="muted">Passage text isn’t available offline for this reference.</p>}
+          {passage === null && (isOutdated()
+            ? <><p className="muted">There is a new version of the app, and this passage is in it.</p><EdButton variant="secondary" onClick={() => window.location.reload()}>Load the new version</EdButton></>
+            : <p className="muted">Passage text isn’t available offline for this reference.</p>)}
           {passage?.s && <p>{passage.s}</p>}
           {passage?.v && <Verses verses={passage.v} />}
           {passage?.c && (
@@ -146,12 +149,17 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
             </div>
           )}
           {passage?.note && <p className="passage-note">{passage.note}</p>}
+          {passage?.s && parsed && !parsed.url && (
+            <p className="passage-note">Sunnah.com does not carry this report, so there is no link to its full text.</p>
+          )}
         </div>
         {parsed && (
           <div className="passage-foot">
-            <a className="passage-link" href={parsed.url} target="_blank" rel="noopener noreferrer">
-              {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} <span aria-hidden>{'↗\uFE0E'}</span>
-            </a>
+            {parsed.url && (
+              <a className="passage-link" href={parsed.url} target="_blank" rel="noopener noreferrer">
+                {passage?.s ? 'Read the full hadith' : 'Read in context'} on {SOURCE_SITE[parsed.kind]} <span aria-hidden>{'↗\uFE0E'}</span>
+              </a>
+            )}
             {(passage?.v || passage?.s) && <ListenButton segments={[{ text: spoken.passage(ref, passage) }]} />}
             {parsed.kind === 'bible' && passage?.v && (
               <button type="button" className="listen-btn" aria-pressed={saved} onClick={() => progress.toggleVerse(ref)}>

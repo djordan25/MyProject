@@ -42,7 +42,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       body: [
         'Crucifixion was carried out by soldiers whose duty was to see that the condemned man died. Jesus had first been flogged (Mark 15:15). When the Jewish leaders wanted the bodies down before the Sabbath, the soldiers broke the legs of the other two men to finish them. “But when they came to Jesus and saw that He was already dead, they did not break His legs. Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out” (John 19:31-35). John adds that this is the testimony of one who saw it.',
         'Pilate did not release the body on hearsay. “Pilate was surprised to hear that Jesus was already dead, so he summoned the centurion to ask if this was so. When Pilate had confirmed it with the centurion, he granted the body to Joseph” (Mark 15:44-45). The surprise that Ahmadis point to is the reason the death was officially checked.',
-        'The body was then wrapped in linen with about seventy-five pounds of spices, “according to the Jewish burial custom” (John 19:39-40), and laid in a rock tomb closed with a great stone. Matthew records that the chief priests had the tomb sealed and guarded (Matthew 27:62-66). A man in a faint, flogged, nailed and speared, would have been left without water or care from Friday evening until Sunday.',
+        'The body was then wrapped in linen with about seventy-five pounds of spices, “according to the Jewish burial custom” (John 19:39-40), and laid in a rock tomb closed with a great stone. Matthew records that on the next day the chief priests had the tomb sealed and guarded (Matthew 27:62-66). A man in a faint, flogged, nailed and speared, would have been left without water or care from Friday evening until Sunday.',
         'Outside the New Testament, the Roman historian Tacitus records that Christ was put to death under Pontius Pilate in the reign of Tiberius. Historians of every outlook treat the death of Jesus by crucifixion as one of the most certain facts about him. No ancient writer, Christian, Jewish or pagan, says that he was crucified and survived.',
       ],
       references: ['Mark 15:15', 'John 19:31-35', 'Mark 15:44-45', 'John 19:39-40', 'Matthew 27:62-66'],
@@ -61,10 +61,10 @@ export const ahmadiyyaJesusInIndia: Topic = {
       heading: 'The earliest testimony, and the silence of the East',
       keyLine: 'The earliest creed says Jesus died and was raised, and no source within many centuries tells of a journey to Kashmir.',
       body: [
-        'The earliest statement of Christian belief is a creed that Paul says he “received” and passed on: “that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve” (1 Corinthians 15:3-7). Paul had it within a few years of the event, from men who were there (Galatians 1:18-19). It says died, buried, raised, appeared.',
+        'The earliest statement of Christian belief is a creed that Paul says he “received” and passed on: “that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve” (1 Corinthians 15:3-7). Most scholars think Paul received it within a few years of the event. He had met Peter and James, who were there (Galatians 1:18-19). It says died, buried, raised, appeared.',
         'For the journey to Kashmir there is no source of that kind, or of any kind within many centuries. No early Christian, Jewish, Roman, Persian or Indian writer mentions it. The ancient churches of Persia and India traced their beginnings to apostles such as Thomas. They preached Christ crucified and risen, and none of them ever claimed that Jesus had lived or died among them.',
         'The story of Yuz Asaf has been traced, and it is not about Jesus. An Arabic book, the Book of Bilawhar and Budhasaf, tells the life of the Buddha in Muslim dress. Budhasaf is the Buddhist title Bodhisattva. In Arabic script the letters b and y differ only by a dot, and the name was miscopied as Yudasaf and then Yuzasaf. The same legend passed into Christian Europe as the tale of Barlaam and Josaphat, and the Catholic Encyclopedia of 1907 already described that tale as a Christianized legend of the Buddha.',
-        'The orientalist David Marshall Lang examined the Kashmir material in The Wisdom of Balahvar (1957). He found that the passages quoted about Yuz Asaf come almost word for word from the Arabic Buddha legend, as preserved by the tenth-century Shia writer Ibn Babawayh, including the hero’s death in Kashmir. Lang suggested that Kashmir was itself a confusion with Kusinara, where the Buddha is said to have died. He concluded that the sources “have no possible bearing on the life of Christ.” The Ahmadiyya community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation.” The older writings cited in Ahmad’s own tract of 1898, Ibn Babawayh and a Kashmiri history of the eighteenth century, speak of a prince or prophet called Yuz Asaf and do not call him Jesus. By Ahmad’s own account, a follower he sent to Srinagar reported that the tomb was known as the grave of a prophet from abroad, though some locals were said to call it the grave of Isa, and Ahmad reasoned that it could only be Jesus.',
+        'The orientalist David Marshall Lang examined the Kashmir material in The Wisdom of Balahvar (1957). He found that the passages quoted about Yuz Asaf come almost word for word from the Arabic Buddha legend, as preserved by the tenth-century Shia writer Ibn Babawayh, including the hero’s death in Kashmir. Lang suggested that Kashmir was itself a confusion with Kusinara, where the Buddha is said to have died. He concluded that the sources “have no possible bearing on the life of Christ.” The Ahmadiyya community’s own website allows that the name “may be of Buddhist derivation,” though it adds, “or possibly from Yusu or Yehoshua (Jesus) the Gatherer.” The older writings cited in Ahmad’s own tract of 1898, Ibn Babawayh and a Kashmiri history of the eighteenth century, speak of a prince or prophet called Yuz Asaf and do not call him Jesus. By Ahmad’s own account, a follower he sent to Srinagar reported that the tomb was known as the grave of a prophet from abroad, though some locals were said to call it the grave of Isa, and Ahmad reasoned that it could only be Jesus.',
       ],
       references: ['1 Corinthians 15:3-7', 'Galatians 1:18-19'],
     },
@@ -83,7 +83,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
       id: 'ahj-1',
       objection: 'Jesus gave only one sign, the sign of Jonah (Matthew 12:39-40). Jonah went into the fish alive, stayed alive and came out alive. So Jesus went into the tomb alive, stayed alive and came out alive. If he had been dead there would be no likeness.',
       response:
-        'Look at what Jesus says the likeness is: “as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth” (Matthew 12:39-40). The comparison is the time and the place, followed by deliverance. He does not say “alive as Jonah was alive.” And we do not have to guess what he meant, because he said it plainly several times: the Son of Man would be killed, and on the third day be raised (Matthew 16:21; 17:22-23).',
+        'Look at what Jesus says the likeness is: “as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth” (Matthew 12:39-40). The comparison is the time and the place, followed by deliverance. You may say that Friday to Sunday is only two nights. The Jews counted part of a day as a day. Esther asked for a fast of three days, night and day, and went to the king “on the third day” (Esther 4:16; 5:1). Jesus’ enemies used “after three days” and “until the third day” for the same time (Matthew 27:63-64). He does not say “alive as Jonah was alive.” And we do not have to guess what he meant, because he said it plainly several times: the Son of Man would be killed, and on the third day be raised (Matthew 16:21; 17:22-23).',
       keyPoints: ['The stated likeness is three days in the depths, then deliverance.', 'Jesus said plainly that he would be killed and raised.', 'Jonah himself called it “the belly of Sheol.”'],
       references: ['Matthew 12:39-40', 'Matthew 16:21', 'Matthew 17:22-23', 'Jonah 2:1-2', 'Luke 11:29-30'],
       followUps: [
@@ -399,7 +399,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'The ancient Life of Saint Issa that Notovitch said was kept at the monastery of Hemis',
       ],
       answer: 2,
-      explanation: 'Paul received it within a few years of the event from those who were there (Galatians 1:18-19).',
+      explanation: 'Most scholars think Paul received it within a few years of the event. He had met Peter and James (Galatians 1:18-19).',
     },
     {
       id: 'ahj-q15',
@@ -615,7 +615,7 @@ export const ahmadiyyaJesusInIndia: Topic = {
         'A roomy tomb where friends could treat his wounds',
       ],
       answer: 0,
-      explanation: 'The tomb was closed with a great stone, sealed and guarded. A man flogged, nailed and speared would have been left without water or care until Sunday.',
+      explanation: 'The tomb was closed with a great stone, and from the next day it was sealed and guarded. A man flogged, nailed and speared would have been left without water or care until Sunday.',
     },
     {
       id: 'ahj-q33',
@@ -655,15 +655,15 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q36',
-      question: 'How soon did Paul have the creed of 1 Corinthians 15:3-7, and from whom?',
+      question: 'How early was the creed of 1 Corinthians 15:3-7, and whom had Paul met who was there?',
       options: [
         'Decades after the event, from the written Gospels',
         'Centuries later, from the ancient churches of Persia and India',
-        'Within a few years, from a vision with no human source',
-        'Within a few years of the event, from men who were there',
+        'Within a few years; he had met none of the first followers',
+        'Within a few years; he had met Peter and James',
       ],
       answer: 3,
-      explanation: 'Paul says he “received” the creed, and he had it within a few years of the event from men who were there (Galatians 1:18-19).',
+      explanation: 'Paul says he “received” the creed. Most scholars date it within a few years of the event, and Paul had spent fifteen days with Peter and had seen James (Galatians 1:18-19).',
     },
     {
       id: 'ahj-q37',
@@ -691,15 +691,15 @@ export const ahmadiyyaJesusInIndia: Topic = {
     },
     {
       id: 'ahj-q39',
-      question: 'What does the Ahmadiyya community’s own website grant about the name Yuz Asaf?',
+      question: 'What does the Ahmadiyya community’s own website say about where the name Yuz Asaf comes from?',
       options: [
-        'That no older source mentions the name',
-        'That Ibn Babawayh used it for Jesus',
-        'That it was first used by Ahmad in 1898',
-        'That it “may be of Buddhist derivation”',
+        'It is a title that Ahmad himself first used in 1898',
+        'It is what Ibn Babawayh called Jesus in his books',
+        'It is an old Kashmiri word that means a prince',
+        'It may be Buddhist, or it may come from a name for Jesus',
       ],
       answer: 3,
-      explanation: 'The community’s own website grants that the name Yuz Asaf “may be of Buddhist derivation.”',
+      explanation: 'The website allows that the name “may be of Buddhist derivation,” and offers a link with the name of Jesus as the other possibility.',
     },
     {
       id: 'ahj-q40',

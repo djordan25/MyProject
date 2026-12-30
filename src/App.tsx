@@ -3,6 +3,7 @@ import { Link, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from
 import { EdAppBar, EdAppBarNav, EdAppBarNavItem, EdIcon, type EdIconName } from 'editorial-ui';
 import { useAboveKeyboard } from './lib/keyboard';
 import { isNative } from './lib/native';
+import { usePageNamed } from './lib/pageName';
 import { useScrollPlace } from './lib/scroll';
 import { takeUpdate } from './lib/update';
 import { onVisit } from './lib/visit';
@@ -67,7 +68,8 @@ export default function App() {
   const app = useRef<HTMLDivElement>(null);
   useAboveKeyboard(app, feeding);
   useScrollPlace(feeding);
-  useEffect(takeUpdate, [path]);
+  useEffect(() => takeUpdate(path), [path]);
+  usePageNamed(path, feeding);
   const navigate = useNavigate();
   useEffect(() => onVisit((to) => void (to !== path && navigate(to))), [path, navigate]);
   return (

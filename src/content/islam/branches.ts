@@ -19,7 +19,7 @@ export const branchesOfIslam: Topic = {
       keyLine: 'Sunnis follow the Quran and the Sunnah, the example of Muhammad, as recorded in six major hadith collections.',
       body: [
         'Sunnis follow the Quran and the Sunnah, the example of Muhammad, as recorded in six major hadith collections. Bukhari and Muslim are the most trusted of the six. Most Sunnis follow one of four schools of law (Hanafi, Maliki, Shafi‘i and Hanbali), which differ on practice more than on belief.',
-        'Every lesson in this course applies directly to Sunnis. The Sunni Islam sub-track covers Sunni authorities, the companions, and the Salafi and Sufi streams in depth.',
+        'Apart from the sub-tracks on other groups, the lessons in this course apply directly to Sunnis. The Sunni Islam sub-track covers Sunni authorities, the companions, and the Salafi and Sufi streams in depth.',
       ],
     },
     {
@@ -51,7 +51,7 @@ export const branchesOfIslam: Topic = {
       ],
     },
     {
-      heading: 'Sufis, and Muslims in name',
+      heading: 'Sufis, and Muslims by family and culture',
       keyLine: 'Sufis are often glad to talk about knowing God, and with Muslims by family and culture it is wise to begin with Jesus himself.',
       body: [
         'Sufism is a mystical tradition found among both Sunnis and Shia, stressing love for God and inward experience. Sufis are often glad to talk about knowing God personally. Jesus’ words are a natural place to begin: eternal life is to know the only true God and Jesus Christ whom he sent (John 17:3). The Sunni Islam sub-track has a lesson on the Salafi and Sufi streams.',
@@ -96,14 +96,14 @@ export const branchesOfIslam: Topic = {
           followUps: [
             {
               reply: 'The Imams were protected from error and handed their knowledge down from father to son. The date of the book does not matter.',
-              answer: 'That is the claim that needs testing, and the Quran does not help it: it names neither Ali nor any line of twelve Imams as its guardians. And Twelver teaching itself says the twelfth Imam has been hidden since the ninth century, so for more than a thousand years there has been no Imam to consult. Jesus promised his people, “I am with you always, even to the end of the age” (Matthew 28:20), and he always lives to intercede for them (Hebrews 7:25). The Shia Islam sub-track looks at the Imamate closely.',
+              answer: 'That is the claim that needs testing. You will point to verses such as Quran 4:59 and 33:33, and to the hadith of the two weighty things (Sahih Muslim 2408). But no verse names Ali or twelve Imams, so each has to be explained by a report from outside the Quran. And Twelver teaching itself says the twelfth Imam has been hidden since the ninth century, so for more than a thousand years there has been no Imam to consult. Jesus promised his people, “I am with you always, even to the end of the age” (Matthew 28:20), and he always lives to intercede for them (Hebrews 7:25). The Shia Islam sub-track looks at the Imamate closely.',
             },
           ],
         },
       ],
       objection: 'I am Shia. Bukhari and Muslim are Sunni books, and I don’t accept them.',
       response:
-        'That’s helpful to know, thank you. Then let’s stay with the Quran, which we can both open. It tells the people of the Gospel to judge by what Allah revealed in it (Quran 5:47), and says no one can change Allah’s words (Quran 6:115). Yet it denies what that Gospel teaches about Jesus’ death (Quran 4:157). How do you put those together?',
+        'That’s helpful to know, thank you. Then let’s stay with the Quran, which we can both open. It tells the people of the Gospel to judge by what Allah revealed in it (Quran 5:47). Yet it denies what that Gospel teaches about Jesus’ death (Quran 4:157). How do you put those together?',
       keyPoints: ['Thank them and adjust.', 'Argue from the Quran alone.', 'The Quran’s affirmation of the Gospel applies to all Muslims.'],
       references: ['Quran 5:47', 'Quran 6:115', 'Quran 4:157'],
     },
@@ -132,7 +132,7 @@ export const branchesOfIslam: Topic = {
           followUps: [
             {
               reply: 'Differences among the scholars are a mercy. The Quran is one, and that is what counts.',
-              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah, and obey the messenger,” and where you disagree, “refer it to Allah and the messenger” (Quran 4:59). If the two largest bodies of Muslims cannot agree on what the Messenger said, that command cannot be carried out with confidence. That is the difficulty, and it comes from inside Islam.',
+              answer: 'The Quran itself does not stop at the Quran. It commands, “obey Allah, and obey the messenger and those of you who are in authority,” and where you disagree, “refer it to Allah and the messenger” (Quran 4:59). Sunni and Shia do not even agree on who “those in authority” are, and the Shia say they are the Imams. And if the two largest bodies of Muslims cannot agree on what the Messenger said, a dispute cannot be referred to him with confidence. That is the difficulty, and it comes from inside Islam.',
             },
           ],
         },
@@ -430,10 +430,10 @@ export const branchesOfIslam: Topic = {
         'Only those built on the Quran',
         'Only those built on the hadith',
         'Only the Sunni Islam sub-track',
-        'Every lesson in the course',
+        'All but the sub-tracks on other groups',
       ],
       answer: 3,
-      explanation: 'Every lesson in the course applies directly to Sunnis.',
+      explanation: 'The main lessons were written with Sunnis in mind. The sub-tracks on the Shia, Ahmadis and others are about what those groups hold.',
     },
     {
       id: 'ib-q26',
@@ -757,7 +757,7 @@ export const branchesOfIslam: Topic = {
         'It says the Imams wrote down the first copies',
       ],
       answer: 2,
-      explanation: 'The Quran names neither Ali nor any line of twelve Imams as its guardians, so it does not support the claim.',
+      explanation: 'The Shia appeal to verses such as Quran 4:59 and 33:33, but none of them names Ali or twelve Imams.',
     },
   ],
 };

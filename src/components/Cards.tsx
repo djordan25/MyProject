@@ -19,6 +19,7 @@ import ArgumentDiagram from './ArgumentDiagram';
 import CardVoice from './CardVoice';
 import Emblem from './Emblem';
 import Finale from './Finale';
+import NotSaved from './NotSaved';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
 
@@ -688,6 +689,7 @@ export function EndCard({ finale, title, line, tally, actions, sealed = [], chil
       {sealed.length > 0 && <p className="fnews"><EdIcon name="CircleCheck" size="sm" aria-hidden /> Seal earned: {sealed.map((t) => t.title).join(', ')}</p>}
       {tally && <div className="ftally">{tally.map(([value, what]) => <div key={what}><b>{value}</b><span>{what}</span></div>)}</div>}
       {children}
+      <NotSaved className="fnote" />
     </EdSwipeCard>
   );
 }

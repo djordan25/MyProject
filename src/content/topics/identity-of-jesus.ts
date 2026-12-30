@@ -54,7 +54,7 @@ export const identityOfJesus: Topic = {
       body: [
         'Jesus’ enemies did not say that he did nothing remarkable. They said he did it by an evil power: “By the prince of the demons He drives out demons” (Mark 3:21-22).',
         'They did not charge him with teaching ethics. The charge before the Jewish council was blasphemy (Mark 14:61-64), and the charge nailed above him by the Romans read “THE KING OF THE JEWS” (Mark 15:26).',
-        'Any account of Jesus has to explain why he was executed. A teacher of kindness and tolerance threatens no one. A man who speaks and acts as though he stands in God’s place gets crucified.',
+        'Any account of Jesus has to explain why he was executed. A teacher of kindness and tolerance threatens no one. A man who speaks as though he stands in God’s place is charged with blasphemy, and a man hailed as king of the Jews is crucified by Rome.',
       ],
       references: ['Mark 3:21-22', 'Mark 14:61-64', 'Mark 15:26'],
     },
@@ -116,7 +116,7 @@ export const identityOfJesus: Topic = {
                   followUps: [
                     {
                       reply: '“Brother of the Lord” could simply mean a fellow believer. All Christians were called brothers.',
-                      answer: 'Paul does call believers brothers. But in that sentence he is marking James off from Peter, who was a believer too. If the phrase meant only “a Christian” it would mark off nobody. Elsewhere Paul names “the Lord’s brothers” as a group beside the apostles and Cephas (1 Corinthians 9:5), and Mark lists James among the brothers of Jesus (Mark 6:3). And Josephus, who was no Christian, calls James the brother of Jesus. Four sources give the phrase one plain meaning.',
+                      answer: 'Paul does call believers brothers. But in that sentence he is marking James off from Peter, who was a believer too. If the phrase meant only “a Christian” it would mark off nobody. Elsewhere Paul names “the Lord’s brothers” as a group beside the apostles and Cephas (1 Corinthians 9:5), and Mark lists James among the brothers of Jesus (Mark 6:3). And Josephus, who was no Christian, calls James the brother of Jesus. Three separate writers give the phrase one plain meaning.',
                     },
                   ],
                 },
@@ -229,7 +229,7 @@ export const identityOfJesus: Topic = {
                   followUps: [
                     {
                       reply: 'Arius was a Christian priest who argued from the Bible. Verses such as “the firstborn over all creation” are on his side.',
-                      answer: 'Arius did argue from Scripture, and the debate was about how to read it. “Firstborn” in Colossians 1:15 is a title of rank: God says of David, the youngest of his family, “I will indeed appoint him as My firstborn, the highest of the kings of the earth” (Psalm 89:27). The next verse in Colossians shuts out Arius’s reading: “in Him all things were created… All things were created through Him and for Him” (Colossians 1:16). If every created thing was created through him, he is not one of them. Arius’s slogan was that there was a time when the Son was not. John says, “without Him nothing was made that has been made” (John 1:3).',
+                      answer: 'Arius did argue from Scripture, and the debate was about how to read it. “Firstborn” in Colossians 1:15 is a title of rank: God says of David, the youngest of his family, “I will indeed appoint him as My firstborn, the highest of the kings of the earth” (Psalm 89:27). The next verse in Colossians shuts out Arius’s reading: “in Him all things were created… All things were created through Him and for Him” (Colossians 1:16). If every created thing was created through him, he is not one of them. Arius’s slogan was “there was when he was not.” John says, “without Him nothing was made that has been made” (John 1:3).',
                     },
                   ],
                 },
@@ -450,7 +450,7 @@ export const identityOfJesus: Topic = {
       options: [
         'As meaning the first and highest thing that God ever created',
         'As a title of rank, as when God calls David his firstborn',
-        'As showing that there was a time when the Son was not',
+        'As showing that the Son once did not exist',
         'As a reference to Jesus being Mary’s eldest child',
       ],
       answer: 1,
@@ -658,7 +658,7 @@ export const identityOfJesus: Topic = {
         'Crucifixion was the usual end of teachers of ethics',
       ],
       answer: 2,
-      explanation: 'A teacher of kindness and tolerance threatens no one. A man who speaks and acts as though he stands in God’s place gets crucified.',
+      explanation: 'A man who speaks as though he stands in God’s place is charged with blasphemy, and a man hailed as king of the Jews is crucified by Rome.',
     },
     {
       id: 'joj-q36',

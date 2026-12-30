@@ -35,6 +35,7 @@ export function terms(text: string): string[] {
   return text
     .toLowerCase()
     .replace(/[’']/g, '')
+    .replace(/latter[- ]day saints?/g, 'mormon')
     // 144,000 is one number.
     .replace(/(\d),(?=\d{3}\b)/g, '$1')
     .split(/[^\p{L}\p{N}]+/u)

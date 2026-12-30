@@ -28,10 +28,10 @@ export const muhammadWarfare: Topic = {
       heading: 'Raids, booty and captives',
       keyLine: 'The Quran regulates the spoils of war, and a hadith records a surprise attack in which women and children were taken captive.',
       body: [
-        'The Quran regulates the spoils of war: “whatever ye take as spoils of war, lo! a fifth thereof is for Allah, and for the messenger…” (Quran 8:41; see 8:1 and 48:20).',
-        'Muhammad raided Bani Mustaliq while they were off guard and their animals were drinking at the water. He killed the fighting men and took the women and children captive (Sahih al-Bukhari 2541). Ibn Ishaq says he had heard that they were gathering against him.',
+        'The Quran regulates the spoils of war. A fifth goes to Allah and the messenger, and to relatives, orphans, the needy and the traveler (Quran 8:41; see 8:1 and 48:20). The rest went to the fighters.',
+        'Muhammad raided Bani Mustaliq while they were off guard and their animals were drinking at the water. He killed the fighting men and took the women and children captive (Sahih al-Bukhari 2541). Ibn Ishaq says he had heard that they were gathering against him. Another report says that he freed and married one of the captives, Juwayriyya, and that his men then released a hundred families of her people (Sunan Abi Dawud 3931).',
         'Captive women became lawful to their captors as those “their right hands possess” (Quran 33:50; see 4:24 and 23:5-6). When soldiers at Awtas hesitated over captive women who had husbands, a verse was revealed permitting them, once a waiting period had ended (Sahih Muslim 1456).',
-        'Muhammad said that he had been given victory through fear (Arabic ru‘b, “fear” or “terror”), and that in his sleep he was handed the keys to the treasures of the earth (Sahih al-Bukhari 2977). The Quran uses the same word of battle: “I will throw fear into the hearts of those who disbelieve. Then smite the necks” (Quran 8:12). Another verse also speaks of “smiting of the necks” (Quran 47:4). The first verse is about Badr, and the second goes on to have captives freed or ransomed.',
+        'Muhammad said that he had been given victory through fear (Arabic ru‘b, “fear” or “terror”), and that in his sleep he was handed the keys to the treasures of the earth (Sahih al-Bukhari 2977). The Quran uses the same word of battle: “I will throw fear into the hearts of those who disbelieve. Then smite the necks” (Quran 8:12). Another verse also speaks of “smiting of the necks” (Quran 47:4). The first verse is about the battle of Badr, and in it God is speaking to the angels. The second goes on to have captives freed or ransomed.',
       ],
       references: ['Quran 8:41', 'Quran 48:20', 'Sahih al-Bukhari 2541', 'Sahih Muslim 1456', 'Quran 4:24', 'Quran 23:5-6', 'Quran 33:50', 'Sahih al-Bukhari 2977', 'Quran 8:12', 'Quran 47:4'],
     },
@@ -41,7 +41,7 @@ export const muhammadWarfare: Topic = {
       body: [
         'After the Jewish tribe of Banu Qurayza, accused of breaking their pact during the siege of Medina, surrendered, Sa’d ibn Mu’adh, whose judgment they had agreed to accept, ruled that the fighting men were to die and that the women and children were to be captives. Muhammad replied that Sa’d had judged with the judgment of the King, meaning God (Sahih al-Bukhari 3043). The Quran refers to it: “Some ye slew, and ye made captive some” (Quran 33:26), and the next verse says that God gave the believers their land, houses and wealth. One of the earliest biographies, by Ibn Ishaq, puts the number of men beheaded at six or seven hundred, and adds that some put it at eight or nine hundred; another early report says four hundred.',
         'Muhammad asked who would deal with Ka’b bin al-Ashraf, because he had injured God and his messenger. When a companion offered to kill him, Muhammad said yes, and he gave the man leave to say what he needed to say. The man deceived Ka’b and killed him (Sahih al-Bukhari 4037). The biographies add the background: Ka’b was a poet who used his verses to rouse the Meccans against Muhammad after Badr.',
-        'And he said that whoever changes his religion is to be killed (Sahih al-Bukhari 6922), which is commonly read as meaning those who leave Islam.',
+        'And he said that whoever changes his religion is to be killed (Sahih al-Bukhari 6922), which is commonly read as meaning those who leave Islam. Another report speaks of one who leaves Islam and abandons the community (Sahih Muslim 1676). So some read it as a penalty for turning against the community, and a growing number of Muslim scholars reject the penalty today.',
       ],
       references: ['Sahih al-Bukhari 3043', 'Quran 33:26-27', 'Sahih al-Bukhari 4037', 'Sahih al-Bukhari 6922'],
     },
@@ -61,15 +61,15 @@ export const muhammadWarfare: Topic = {
     {
       id: 'mw-1',
       followUps: [
-        { reply: 'Quran 9:29 was only about the Byzantines, who threatened Medina.', answer: 'The verse gives its own reason. It says to fight those of the People of the Scripture who do not believe in Allah and the Last Day, do not forbid what he has forbidden, and “follow not the Religion of Truth” (Quran 9:29). The stated cause is what they believe, not an attack they made.',
+        { reply: 'Quran 9:29 was only about the Byzantines, who threatened Medina.', answer: 'The verse gives its own reason. It says to fight those of the People of the Scripture who do not believe in Allah and the Last Day, do not forbid what he has forbidden, and “follow not the Religion of Truth” (Quran 9:29). The verse describes them by what they believe, and it mentions no attack.',
           followUps: [
             {
               reply: 'Read the history. The Byzantines were massing against the Muslims, and that is why the Prophet marched to Tabuk. The Quran’s rule is plain: “Fight in the way of Allah against those who fight against you, but begin not hostilities” (Quran 2:190).',
-              answer: 'Ibn Ishaq’s biography says Muhammad gave orders “to raid the Byzantines,” and it records no battle at Tabuk; al-Waqidi reports a rumor that the Byzantines were massing and says it was not true. He stayed some ten nights, took the poll tax from Ayla, Jarba and Adhruh, and went home, and nothing is said of those towns attacking Medina. That is Quran 9:29 carried out as it is written. Quran 2:190 is an earlier verse, and Surah 9, by one report the last surah to be revealed (Sahih al-Bukhari 4605), gives a different ground for fighting: unbelief.',
+              answer: 'Ibn Ishaq’s biography says Muhammad gave orders “to raid the Byzantines,” and it records no battle at Tabuk; al-Waqidi reports a rumor that the Byzantines were massing and says it was not true. He stayed some ten nights, took the poll tax from Ayla, Jarba and Adhruh, and went home, and nothing is said of those towns attacking Medina. That is Quran 9:29 carried out as it is written. Quran 2:190 is an earlier verse, and Surah 9, by one report the last surah to be revealed (Sahih al-Bukhari 4605), describes the people to be fought by what they believe, and mentions no attack.',
               followUps: [
                 {
                   reply: 'The jurists who made that a standing rule lived in an age of empires at war. Many scholars today, at al-Azhar and elsewhere, teach that jihad is defensive. You are choosing the extremists’ reading.',
-                  answer: 'I am glad that many Muslims read it that way, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and, if that was refused too, to fight (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death. It is fair to ask how they understood him.',
+                  answer: 'You have more on your side than scholars today. Most of the classical jurists, Hanafi, Maliki and Hanbali, said that unbelief alone is not the reason to fight. Al-Shafi‘i and others said that it is. But both sides let an army offer Islam or the jizya and fight those who refused both. I am glad that many Muslims read it as defense only, and I do not think you want war. My question is about Muhammad, because he is the pattern (Quran 33:21). His standing orders to his commanders were to invite the enemy to Islam, then to demand the jizya, and, if that was refused too, to fight (Sahih Muslim 1731). The hadith calls them enemies, but all it has them do is decline. And the men who knew him best conquered Syria, Egypt and Persia within about twenty years of his death. It is fair to ask how they understood him.',
                   followUps: [
                     {
                       reply: 'Those conquests freed people from Byzantine and Persian tyranny. Many Christians in Syria and Egypt welcomed the Muslims.',
@@ -95,13 +95,13 @@ export const muhammadWarfare: Topic = {
       objection: 'Muhammad’s wars were all defensive.',
       response:
         'Some early battles can be described that way (Quran 22:39-40). But Quran 9:29 commands fighting those of the People of the Scripture who don’t believe, “until they pay the tribute… being brought low.” That isn’t self-defense. Muhammad said he was ordered to fight people until they testify to Islam (Sahih al-Bukhari 25), and Bukhari records a surprise raid on Bani Mustaliq (Sahih al-Bukhari 2541).',
-      keyPoints: ['Some early fighting was defensive.', 'Quran 9:29 targets belief, not aggression.', 'Bukhari 25 and 2541.'],
+      keyPoints: ['Some early fighting was defensive.', 'Quran 9:29 describes people by what they believe and mentions no attack.', 'Bukhari 25 and 2541.'],
       references: ['Quran 9:29', 'Sahih al-Bukhari 25', 'Sahih al-Bukhari 2541'],
     },
     {
       id: 'mw-2',
       followUps: [
-        { reply: 'So God commanded violence in your book too.', answer: 'For one people, place and time, as a judgment, and Scripture says so (Deuteronomy 9:5). Deuteronomy 20:10-15 did give Israel a rule for its wars with distant cities, and it is a hard passage. But it was law for one nation under the old covenant, and the New Testament gives the church no such command. Quran 9:29 names no single nation or moment, and classical Islamic law treated it as a standing rule.',
+        { reply: 'So God commanded violence in your book too.', answer: 'Against nations it names, as a judgment, and Scripture says so (Deuteronomy 9:5). Deuteronomy 20:10-15 did give Israel a rule for its wars with distant cities, and it is a hard passage. But it was law for one nation under the old covenant, and the New Testament gives the church no such command. Quran 9:29 names no single nation or moment, and classical Islamic law treated it as a standing rule.',
           followUps: [
             {
               reply: 'A command of God is a command of God. If wiping out the Canaanites was moral, you cannot call the Prophet’s far more restrained wars immoral. He offered Islam or the jizya. Joshua offered nothing, and Saul was told to kill even infants (1 Samuel 15:3).',
@@ -220,7 +220,7 @@ export const muhammadWarfare: Topic = {
     },
     {
       id: 'mw-q2',
-      question: 'What share of war booty does Quran 8:41 assign to Allah and the Messenger?',
+      question: 'What share of war booty does Quran 8:41 set aside for Allah, the Messenger, relatives, orphans, the needy and travelers?',
       options: [
         'One half',
         'One fifth',
@@ -228,7 +228,7 @@ export const muhammadWarfare: Topic = {
         'One third',
       ],
       answer: 1,
-      explanation: '“A fifth thereof is for Allah, and for the messenger…”',
+      explanation: 'The verse names all of them together, and the rest went to the fighters.',
     },
     {
       id: 'mw-q3',
@@ -703,7 +703,7 @@ export const muhammadWarfare: Topic = {
         'That his later wars were defensive as well',
       ],
       answer: 0,
-      explanation: 'Some early fighting was defensive (Quran 22:39-40). But Quran 9:29 targets belief, and Bukhari records the raid on Bani Mustaliq.',
+      explanation: 'Some early fighting was defensive (Quran 22:39-40). But Quran 9:29 mentions no attack, and Bukhari records the raid on Bani Mustaliq.',
     },
     {
       id: 'mw-q43',
@@ -739,7 +739,7 @@ export const muhammadWarfare: Topic = {
         'Surah 9',
       ],
       answer: 3,
-      explanation: 'Surah 9 is, by one report, the last surah to be revealed (Sahih al-Bukhari 4605), and it gives unbelief as a ground for fighting.',
+      explanation: 'Surah 9 is, by one report, the last surah to be revealed (Sahih al-Bukhari 4605). It is the surah that holds Quran 9:29.',
     },
     {
       id: 'mw-q46',

@@ -35,19 +35,19 @@ export const problemOfEvil: Topic = {
       heading: 'Turning the tables',
       keyLine: 'Calling something truly evil assumes an objective moral standard, which points back to God, who entered suffering himself.',
       body: [
-        'To call something truly evil assumes an objective moral standard — which points back to God (see the moral argument).',
-        'Christianity uniquely offers a God who enters suffering himself. At the cross, God does not explain evil from a distance; he bears it, and promises to end it (Revelation 21:4).',
+        'To call something truly evil assumes an objective moral standard — which points back to God (see the moral argument). Some skeptics will reply, “I am only using your standard, not mine.” That is fair, and then this point does not answer them. The sections above do.',
+        'The Old Testament already says that God was afflicted in his people’s distress (Isaiah 63:9). Only Christianity says that he became man and died. At the cross, God does not explain evil from a distance; he bears it, and promises to end it (Revelation 21:4).',
       ],
       references: ['Isaiah 53:3-5', 'Hebrews 4:15', 'Revelation 21:4'],
     },
     {
       heading: 'What the alternatives offer',
-      keyLine: 'Of atheism, karma and Christianity, only Christianity takes both the horror of evil and the worth of the sufferer with full seriousness.',
+      keyLine: 'Christianity says that evil is real, that God is against it, that he entered it himself, and that he will end it.',
       body: [
         'Every view of the world has to say something about suffering, so it is fair to compare answers.',
         'If there is no God, there is no one to blame and no one to appeal to. Suffering is simply what happens in an indifferent universe, and, though some atheist philosophers dispute this, our sense that it ought not to be so seems to be a feeling with nothing behind it.',
         'If the law of karma is true, much suffering is the fruit of a person’s own past actions, in this life or an earlier one. To that extent the sufferer is reaping what was sown, though Buddhist teaching counts karma as only one cause of suffering among several.',
-        'Christianity says that evil is real and is not how things were meant to be; that God is against it; that he entered it himself; and that he will end it. Of the three, only this one takes both the horror of evil and the worth of the sufferer with full seriousness.',
+        'Christianity says that evil is real and is not how things were meant to be; that God is against it; that he entered it himself; and that he will end it. People of every view can show great compassion. The Buddha told his monks to tend the sick as they would tend him. The question is which view best explains why the sufferer matters so much and why evil is so wrong. Christians think this one does.',
       ],
     },
     {
@@ -80,7 +80,7 @@ export const problemOfEvil: Topic = {
           followUps: [
             {
               reply: 'He would not need to end us. He could leave people free to choose and still stop the bullet. He could have given Hitler a heart attack in 1933. In the Bible he steps in when he wants to.',
-              answer: 'If God blocked the effect of every evil choice, choices would weigh nothing: nobody could harm anyone, so nobody could protect, rescue or forgive anyone either. And where would he draw the line? After murder comes cruelty, then lying, then my own unkind words. He does restrain evil, more than any of us knows, and he has fixed a day when every act will be judged (Acts 17:31). Until then the question is less why he does not stop them than why he has been so patient with me.',
+              answer: 'If God blocked the effect of every evil choice, choices would weigh nothing: nobody could harm anyone, so nobody could protect, rescue or forgive anyone either. And where would he draw the line? After murder comes cruelty, then lying, then my own unkind words. He does restrain evil, more than any of us knows, and he has fixed a day when every act will be judged (Acts 17:31). The Bible does say he sometimes cuts a tyrant down (Acts 12:23). Why he did not stop that one, and sooner, I do not know, and I will not pretend to.',
             },
           ],
         },
@@ -131,7 +131,7 @@ export const problemOfEvil: Topic = {
         },
         {
           reply: 'Christians have often said that disasters are God’s punishment on the people they strike. That is a monstrous thing to believe.',
-          answer: 'Some have said it, and Jesus contradicted them. When a tower in Jerusalem fell and killed eighteen people, he asked, “Do you think that they were more sinful than all the others living in Jerusalem? No, I tell you” (Luke 13:4-5). When his disciples assumed a man’s blindness was a punishment, he said, “Neither this man nor his parents sinned” (John 9:2-3). He will not let anyone read a person’s guilt off their suffering; what he does say is that all of us need to repent while there is time.',
+          answer: 'Some have said it, and Jesus would not let his hearers say it. When a tower in Jerusalem fell and killed eighteen people, he asked, “Do you think that they were more sinful than all the others living in Jerusalem? No, I tell you” (Luke 13:4-5). When his disciples assumed a man’s blindness was a punishment, he said, “Neither this man nor his parents sinned, but this happened so that the works of God would be displayed in him” (John 9:3), and he healed him. The Bible does call some disasters God’s judgment, but there God himself says so. Nobody has that word about the flood or earthquake in today’s news. Jesus will not let us read a person’s guilt off their suffering; what he does say is that all of us need to repent while there is time.',
         },
       ],
       objection: 'What about natural disasters? Those aren’t caused by free will.',
@@ -148,7 +148,7 @@ export const problemOfEvil: Topic = {
       followUps: [
         {
           reply: 'Where was God when it happened?',
-          answer: 'I don’t know why he allowed it. I do know where he was when his own Son died: he did not look away, and he turned that death into the rescue of the world. He promises to wipe away every tear (Revelation 21:4), and he keeps his promises.',
+          answer: 'I don’t know why he allowed it. I do know that Jesus asked the same thing on the cross: “My God, My God, why have You forsaken Me?” (Matthew 27:46). The story did not end there. He was raised, and that death became the rescue of the world. He promises to wipe away every tear (Revelation 21:4), and he keeps his promises.',
           followUps: [
             {
               reply: 'I prayed. I begged him. He did nothing.',
@@ -164,7 +164,7 @@ export const problemOfEvil: Topic = {
         },
         {
           reply: 'People keep telling me it was God’s plan, that everything happens for a reason. I can’t bear to hear it again.',
-          answer: 'I am sorry they said that, and I will not say it. The Bible never calls death good; it calls it an enemy (1 Corinthians 15:26). When Jesus came to his friend’s grave he was “deeply moved in spirit and troubled,” and he wept (John 11:33-35). You are allowed to hate what has happened. He does.',
+          answer: 'I am sorry they said that, and I will not say it. The Bible calls death an enemy (1 Corinthians 15:26). When Jesus came to his friend’s grave he was “deeply moved in spirit and troubled,” and he wept (John 11:33-35). You are allowed to hate what has happened. He does.',
           followUps: [
             {
               reply: 'Will I ever see them again?',
@@ -230,7 +230,7 @@ export const problemOfEvil: Topic = {
               followUps: [
                 {
                   reply: 'That is fine for those who arrive. On your view many people end up in hell. For them it would have been better never to exist, and God made them knowing it.',
-                  answer: 'That is the hardest form of the question, and I will not make light of it. God says of himself, “I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live” (Ezekiel 33:11). He makes nobody in order to lose them, he offers the same rescue to all, and those who are lost are lost by a refusal that is really theirs. I do not think those who refuse should have a veto over the existence and joy of everyone else. And you are not among them: the offer is still open to you.',
+                  answer: 'That is the hardest form of the question, and I will not make light of it. God says of himself, “I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live” (Ezekiel 33:11). Nobody is lost for something they did not do. Those who are lost have really turned from the light they had. Christians differ on how God’s choice and ours fit together, and I will not pretend to see all of it. I do not think those who refuse should have a veto over the existence and joy of everyone else. And you are not among them: the offer is still open to you.',
                 },
               ],
             },
@@ -326,7 +326,7 @@ export const problemOfEvil: Topic = {
         'By arguing that all the suffering in the world is the fruit of a person’s own past actions',
       ],
       answer: 2,
-      explanation: 'To call something truly evil assumes an objective moral standard, which points back to God. Without God, our sense that suffering ought not to be seems to be a feeling with nothing behind it.',
+      explanation: 'To call something truly evil assumes an objective moral standard, which points back to God. It does not answer a skeptic who is only testing Christians by their own standard.',
     },
     {
       id: 'poe-q8',
@@ -380,7 +380,7 @@ export const problemOfEvil: Topic = {
       id: 'poe-q12',
       question: 'An argument says, “I can see no good reason for this suffering, so there is none.” What is the weak step?',
       options: [
-        'It assumes that the fawn’s suffering is real, when it is an illusion',
+        'It assumes that the suffering is real, when it is an illusion',
         'It assumes that God is all-powerful, when he cannot stop natural evil',
         'It assumes that pain is bad, when pain is really morally neutral',
         'It assumes that if God had a reason, we would be in a position to see it',
@@ -498,7 +498,7 @@ export const problemOfEvil: Topic = {
     },
     {
       id: 'poe-q23',
-      question: 'After his concession, what did Mackie still judge, according to the lesson?',
+      question: 'J. L. Mackie conceded that evil does not make belief in God inconsistent. What did he still judge, according to the lesson?',
       options: [
         'That evil shows theism to be logically inconsistent',
         'That the free will defense fully succeeds',
@@ -734,7 +734,7 @@ export const problemOfEvil: Topic = {
         'Explains gently that it really was part of God’s plan',
       ],
       answer: 0,
-      explanation: '“I am sorry they said that, and I will not say it.” The Bible never calls death good; it calls it an enemy (1 Corinthians 15:26).',
+      explanation: '“I am sorry they said that, and I will not say it.” The Bible calls death an enemy, even though it also gives hope to those who die in Christ (1 Corinthians 15:26).',
     },
     {
       id: 'poe-q43',

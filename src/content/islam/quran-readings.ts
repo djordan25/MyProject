@@ -924,7 +924,7 @@ export const quranReadings: Topic = {
     },
     {
       id: 'qrd-q59',
-      question: 'Which point does the lesson tell you to grant in answer to this objection?',
+      question: 'A friend says the readings never contradict each other and only add to the meaning. Which point does the lesson tell you to grant?',
       options: [
         'That the readings do not flatly contradict each other',
         'That the readings never differ in their wording at all',

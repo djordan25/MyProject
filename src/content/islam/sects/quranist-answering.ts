@@ -66,7 +66,7 @@ export const quranistAnswering: Topic = {
       heading: 'The Quran alone still has to face the Bible',
       keyLine: 'Even without the hadith, the Quran still appeals to the Torah and Gospel and still denies that Jesus was crucified.',
       body: [
-        'Setting the hadith aside removes none of the Quran’s own difficulties. It still says, “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47). It still tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel” (Quran 5:68). It still tells Muhammad, if he doubts, to “question those who read the Scripture (that was) before thee” (Quran 10:94). The lesson The Islamic Dilemma applies to a Quran-only Muslim with full force, and he has no commentary to soften it.',
+        'Setting the hadith aside removes none of the Quran’s own difficulties. It still says, “Let the People of the Gospel judge by that which Allah hath revealed therein” (Quran 5:47). It still tells Jews and Christians, “You have no basis until you uphold the Torah, and the Gospel, and what is revealed to you from your Lord” (Quran 5:68, ClearQuran). It still tells Muhammad, if he doubts, to “question those who read the Scripture (that was) before thee” (Quran 10:94). The lesson The Islamic Dilemma applies to a Quran-only Muslim with full force, and he has no commentary to soften it.',
         'It also still denies the central event of the Gospel: “they slew him not nor crucified, but it appeared so unto them” (Quran 4:157). In plain words, they did not kill him or crucify him, though it seemed to them that they had. Against that one verse, recited six centuries later, stands all the evidence from the time, beginning with the creed Paul received within a few years of the event: “Christ died for our sins according to the Scriptures… He was buried… He was raised on the third day” (1 Corinthians 15:3-7).',
         'Here the Quran-only position makes things harder for itself. The stories that someone else was made to look like Jesus come from the commentaries. Some translations build that idea into the verse, but Pickthall and ClearQuran do not. They say only that it appeared so to them. The short Arabic phrase, shubbiha lahum, does not say what caused the appearance or whether another man was there. So the reader must say from the text alone what happened at the cross. Ask him: who died there, and how do you know?',
       ],
@@ -713,18 +713,6 @@ export const quranistAnswering: Topic = {
       explanation: 'Khalifa added himself, Parwez handed open questions to the state, and others leave each reader to decide.',
     },
     {
-      id: 'qra-q38',
-      question: 'What did Ghulam Ahmad Parwez do with the questions the Quran leaves open?',
-      options: [
-        'Left them to each reader',
-        'Handed them to the state',
-        'Settled them by the code 19',
-        'Gave them to al-Azhar',
-      ],
-      answer: 1,
-      explanation: 'Parwez handed the open questions to the state. Others leave every reader to decide for himself.',
-    },
-    {
       id: 'qra-q39',
       question: 'On the Quran alone, how much does a Quran-only Muslim know about Muhammad, by the lesson’s comparison?',
       options: [
@@ -740,7 +728,7 @@ export const quranistAnswering: Topic = {
       id: 'qra-q40',
       question: 'What does Quran 5:68 tell Jews and Christians?',
       options: [
-        'They have no basis until they uphold the Torah and the Gospel',
+        'They have no basis until they uphold the Torah, the Gospel and what God has revealed to them',
         'They must give up the Torah and the Gospel and follow the Quran instead',
         'They have lost the Torah and the Gospel beyond recovery',
         'They may keep their books, but must not judge by them',

@@ -40,20 +40,35 @@ const openShelf = () =>
   (shelf ??= new Promise((resolve, reject) => {
     const r = indexedDB.open('apologetics-voice', 1);
     r.onupgradeneeded = () => r.result.createObjectStore(KEPT);
-    r.onsuccess = () => resolve(r.result);
+    r.onsuccess = () => {
+      r.result.onclose = letGo; // phones close it on an app left in the background
+      resolve(r.result);
+    };
     r.onerror = () => reject(r.error);
   }));
+/** So that the next one to ask opens it again. */
+const letGo = () => {
+  shelf = undefined;
+};
+const inside = async (mode: IDBTransactionMode) => {
+  try {
+    return (await openShelf()).transaction(KEPT, mode).objectStore(KEPT);
+  } catch (e) {
+    letGo();
+    throw e;
+  }
+};
 
 /** Kept as bytes, because some phones lose track of the files behind a saved blob. */
 async function kept(path: string): Promise<ArrayBuffer | undefined> {
-  const db = await openShelf();
+  const clips = await inside('readonly');
   return new Promise((resolve, reject) => {
-    const r = db.transaction(KEPT).objectStore(KEPT).get(path);
+    const r = clips.get(path);
     r.onsuccess = () => resolve(r.result as ArrayBuffer | undefined);
     r.onerror = () => reject(r.error);
   });
 }
-const keep = async (path: string, bytes: ArrayBuffer) => void (await openShelf()).transaction(KEPT, 'readwrite').objectStore(KEPT).put(bytes, path);
+const keep = async (path: string, bytes: ArrayBuffer) => void (await inside('readwrite')).put(bytes, path);
 
 /* ---------- Getting one ---------- */
 
@@ -127,7 +142,7 @@ function onLockScreen(stop: (() => void) | null): void {
  */
 export function stopClip(): void {
   if (!player) return;
-  player.onended = player.onerror = null;
+  player.onended = player.onerror = player.onpause = null;
   player.pause();
   onLockScreen(null);
   if (!source) return;
@@ -137,14 +152,21 @@ export function stopClip(): void {
   source = '';
 }
 
-/** Plays a recording. True once it has been heard to its end, false if it would not play, and 'blocked' where the browser wants a tap first. `stop` is for the lock screen. */
+/** Plays a recording. True once it has been heard to its end, false if it would not play, and 'blocked' where the browser wants a tap first. `stop` is called when it is stopped from outside the app, as from the lock screen. */
 export function playClip(clip: Blob, rate: number, stop: () => void): Promise<boolean | 'blocked'> {
   return new Promise((resolve) => {
     player ??= new Audio();
     const last = source;
     source = URL.createObjectURL(clip);
-    player.onended = () => resolve(true);
+    const mine = source;
+    let over = false;
+    player.onended = () => {
+      over = true;
+      resolve(true);
+    };
     player.onerror = () => resolve(false);
+    // A phone call, or headphones pulled out. It also pauses at its end, which is said a moment later.
+    player.onpause = () => void setTimeout(() => !over && source === mine && player!.paused && stop(), 300);
     player.src = source;
     if (last) URL.revokeObjectURL(last);
     onLockScreen(stop);

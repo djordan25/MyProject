@@ -19,8 +19,8 @@ export const hadithReliability: Topic = {
       heading: 'Two hundred years later',
       keyLine: 'The authoritative Sahih collections of al-Bukhari and Muslim were compiled roughly 200 to 240 years after Muhammad’s death.',
       body: [
-        'Muhammad died in AD 632. Al-Bukhari, compiler of Sahih al-Bukhari, died in AD 870; Muslim ibn al-Hajjaj died in AD 875. Their collections were compiled roughly 200 to 240 years after Muhammad’s death. Earlier collections existed, such as Malik’s Muwatta (before 796) and the eleven-volume Musannaf of Abd al-Razzaq (before 826), but the authoritative Sahih collections come from this later period.',
-        'Each hadith comes with a chain of narrators (isnad): “Narrated A: B told me that C said that he heard D…” — usually several links of people passing a report on across generations. Muslims sometimes compare the Bible to a game of telephone; the comparison fits a chain like this one better.',
+        'Muhammad died in AD 632. Al-Bukhari, compiler of Sahih al-Bukhari, died in AD 870; Muslim ibn al-Hajjaj died in AD 875. Their collections were compiled roughly 200 to 240 years after Muhammad’s death. Earlier collections existed, such as Malik’s Muwatta (before 796) and the eleven-volume Musannaf of Abd al-Razzaq (before 826), but the authoritative Sahih collections come from this later period. One small collection is older still: about 140 hadith that Hammam ibn Munabbih wrote down from Abu Huraira in the first Islamic century. It survives in later copies.',
+        'Each hadith comes with a chain of narrators (isnad): “Narrated A: B told me that C said that he heard D…” — usually several links of people passing a report on across generations. Muslims sometimes compare the Bible to a game of telephone. A single chain like this one is closer to that game than a written copy is, though scholars could often compare several chains for the same report.',
         'For contrast, Paul’s letters and, on the usual dating, the Gospels were written within the lifetime of eyewitnesses — Paul could point to over 500 witnesses “most of whom are still living” (1 Corinthians 15:6; see also Luke 1:1-4).',
       ],
       references: ['1 Corinthians 15:6', 'Luke 1:1-4'],
@@ -48,9 +48,10 @@ export const hadithReliability: Topic = {
       heading: 'The hadith dilemma',
       keyLine: 'Whether the Sahih hadith are reliable or not, Islam’s claim to a perfectly preserved and verified revelation is undermined.',
       body: [
-        'Either the Sahih hadith are reliable, or they are not.',
+        'Ask which it is: can the Sahih hadith be trusted as a body, or not?',
         'If they are reliable, then Muslims must accept what they report: the Quran’s fragile collection and burned variants (Sahih al-Bukhari 4986, 4987), a verse that was being recited when Muhammad died but is not in the Quran today (Sahih Muslim 1452), Muhammad being under a spell (Sahih al-Bukhari 5763), and his description of his own death (Sahih al-Bukhari 4428).',
-        'If they are not reliable, then Islam loses the source of its prayers, its law, its account of the Quran’s preservation, and nearly everything it knows about Muhammad. The claim that the Quran was perfectly preserved itself rests on reports transmitted the same way.',
+        'If they are not reliable, then Islam loses the source of its prayers, its law, its account of the Quran’s preservation, and nearly everything it knows about Muhammad. The story of how the Quran was collected also rests on reports passed on in this way. Muslims say that the text itself does not: it was handed down by so many people, by heart and in writing, that it needs no single chain.',
+        'A Muslim may answer that each report is judged one by one. That is a fair answer, and my own view is close to it. But then ask by what rule a report in Sahih al-Bukhari is dropped, when its chain is as good as those that teach the prayer.',
       ],
       argument: [
         'Islamic practice and the history of the Quran depend on the Sahih hadith.',
@@ -113,7 +114,7 @@ export const hadithReliability: Topic = {
           followUps: [
             {
               reply: 'No, tell me what you believe. If you think the hadith are unreliable, you have no right to quote them at all.',
-              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because nobody had a reason to invent it. No Muslim would make up a story of a recited verse that is no longer in the Quran (Sahih Muslim 1452) or of a prophet under a spell (Sahih al-Bukhari 5763). So the reports I quote are the ones that have the best claim to be genuine, even for a skeptic.',
+              answer: 'My own view is that they are a mixed source: written down late, but containing early material. Historians have a rule for sources like that. A report that embarrasses the people who preserved it is more likely to be true, because they had no clear reason to invent it. No Muslim would make up a story of a prophet under a spell (Sahih al-Bukhari 5763). I am more careful with reports of verses that are no longer in the Quran (Sahih Muslim 1452). One Western scholar, John Burton, argued that Muslim lawyers had a reason to shape such reports: to give a ruling a basis in the Quran. Those I quote because your own scholars graded them sound.',
               followUps: [
                 {
                   reply: 'Those reports were planted by hypocrites and enemies of Islam to discredit the Prophet.',
@@ -386,11 +387,11 @@ export const hadithReliability: Topic = {
       options: [
         'Because embarrassing reports are always the oldest',
         'Because they are always written by enemies',
-        'Because nobody had a reason to invent them',
+        'Because the community had no clear reason to invent them',
         'Because they have the longest chains of narrators',
       ],
       answer: 2,
-      explanation: 'No Muslim would make up a report of a recited verse that is no longer in the Quran (Sahih Muslim 1452), so such reports have a strong claim to be genuine.',
+      explanation: 'No Muslim would make up a story of the Prophet under a spell (Sahih al-Bukhari 5763), so such a report has a strong claim to be genuine.',
     },
     {
       id: 'hr-q17',
@@ -474,7 +475,7 @@ export const hadithReliability: Topic = {
         'To the written text of the Quran',
       ],
       answer: 0,
-      explanation: 'The Bible was copied in writing and its copies can be compared. A report passed from one narrator to the next across generations is closer to a game of telephone.',
+      explanation: 'The Bible was copied in writing and its copies can be compared. A report passed from one narrator to the next is closer to a game of telephone, though scholars could often compare several chains.',
     },
     {
       id: 'hr-q24',
@@ -610,15 +611,15 @@ export const hadithReliability: Topic = {
     },
     {
       id: 'hr-q35',
-      question: 'According to the lesson, what does the claim that the Quran was perfectly preserved rest on?',
+      question: 'According to the lesson, what does the story of how the Quran was collected rest on?',
       options: [
         'Pages that Muhammad wrote with his own hand',
-        'Reports transmitted the same way as the hadith',
+        'Reports passed on in the same way as other hadith',
         'Manuscripts dated to Muhammad’s lifetime',
         'The agreement of Jewish and Christian scholars',
       ],
       answer: 1,
-      explanation: 'The claim that the Quran was perfectly preserved itself rests on reports transmitted the same way.',
+      explanation: 'The reports of the collection (Sahih al-Bukhari 4986, 4987) are hadith like the others. Muslims say that the text itself was handed down by so many people that it needs no single chain.',
     },
     {
       id: 'hr-q36',

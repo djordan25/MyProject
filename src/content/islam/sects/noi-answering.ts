@@ -47,9 +47,9 @@ export const noiAnswering: Topic = {
         'The Nation offers Islam as the black man’s own religion, free of the stain of slavery. That cannot be said truthfully, and it should be answered plainly. This is not raised to excuse anything in the last section. It is raised because the comparison has been made.',
         'Arab and other Muslim traders carried Africans across the Sahara, the Red Sea and the Indian Ocean for more than a thousand years. Numbers are rough estimates and historians differ: totals for 650 to 1900 run from about eleven million to seventeen million or more. East Africans were set to clear the salt lands of southern Iraq until they rose in the Zanj rebellion of 869 to 883. Saudi Arabia abolished slavery only in 1962.',
         'This goes back to the sources. The Quran permits men to own slaves and to have intercourse with the women they own, “those whom their right hands possess” (Quran 23:5-6; 4:24; 33:50), its usual phrase for slaves. Muhammad himself owned slaves, bought them and gave them in payment. Once a slave pledged allegiance to him, and Muhammad did not know he was a slave. When the owner came to claim him, Muhammad bought the man and paid with two black slaves (Sahih Muslim 1602). He had a black slave who watched his door (Sahih al-Bukhari 7263) and another, Anjasha, who drove the camels on a journey (Sahih al-Bukhari 6161). A dying man who owned nothing else freed his six slaves. Muhammad spoke harshly of him, drew lots, freed two of the six and kept the other four as slaves (Sahih Muslim 1668). Muslim jurists explain that a dying man may give away only a third of his estate. After the Banu Qurayza fought him, he had their men killed and shared out the women, children and goods among the Muslims, except for some who came over to him, were given safety and became Muslims (Sahih al-Bukhari 4028).',
-        'Be fair as well. The Quran counts the freeing of a slave as a righteous act (Quran 90:12-13). Muhammad told owners that their slaves were their brothers, to be given the same food and clothing as themselves and not to be overworked (Sahih al-Bukhari 30). Bilal, an African slave freed by Abu Bakr, is honored by all Muslims (Sahih al-Bukhari 3754). But kindness inside slavery is not its end, and no verse or sound hadith forbids it. The fair comparison is between the founders. Muhammad owned people. Jesus owned no one. He took “the form of a servant” and died on a cross (Philippians 2:6-8), and he announced his mission as “liberty to the captives” (Luke 4:18).',
+        'Be fair as well. The Quran counts the freeing of a slave as a righteous act (Quran 90:12-13). Muhammad told owners that their slaves were their brothers, to be given the same food and clothing as themselves and not to be overworked (Sahih al-Bukhari 30). Bilal, an African slave freed by Abu Bakr, is honored by all Muslims (Sahih al-Bukhari 3754). Muhammad also said that God himself will be against anyone who sells a free person as a slave (Sahih al-Bukhari 2227). But kindness inside slavery is not its end, and no verse or sound hadith forbids owning slaves. The fair comparison is between the founders. Muhammad owned people. Jesus owned no one. He took “the form of a servant” and died on a cross (Philippians 2:6-8), and he announced his mission as “liberty to the captives” (Luke 4:18).',
       ],
-      references: ['Quran 23:5-6', 'Quran 4:24', 'Quran 33:50', 'Sahih Muslim 1602', 'Sahih al-Bukhari 7263', 'Sahih al-Bukhari 6161', 'Sahih Muslim 1668', 'Sahih al-Bukhari 4028', 'Quran 90:12-13', 'Sahih al-Bukhari 30', 'Sahih al-Bukhari 3754', 'Philippians 2:6-8', 'Luke 4:18'],
+      references: ['Quran 23:5-6', 'Quran 4:24', 'Quran 33:50', 'Sahih Muslim 1602', 'Sahih al-Bukhari 7263', 'Sahih al-Bukhari 6161', 'Sahih Muslim 1668', 'Sahih al-Bukhari 4028', 'Quran 90:12-13', 'Sahih al-Bukhari 30', 'Sahih al-Bukhari 3754', 'Sahih al-Bukhari 2227', 'Philippians 2:6-8', 'Luke 4:18'],
     },
     {
       heading: 'Yakub and “all have sinned”',
@@ -119,7 +119,7 @@ export const noiAnswering: Topic = {
             {
               reply: 'Our ancestors were Muslims before the slave ship. Christianity was beaten into us.',
               answer:
-                'Some were Muslims. Historians’ estimates of their share run from under ten percent to about twenty, so the great majority were not. And Christianity was often kept from slaves, not beaten into them. Frederick Douglass was told that it was unlawful to teach a slave to read, and men who called themselves Christians broke up his Sabbath school with sticks and stones. Owners feared what slaves would find in the book. They met in secret anyway, and found a God who brings slaves out of Egypt. What they saw in Jesus is what I would like you to see.',
+                'Some were Muslims, perhaps many. Estimates of their share run from under ten percent to about thirty, so most were not. And Christianity was often kept from slaves, not beaten into them. Frederick Douglass was told that it was unlawful to teach a slave to read, and men who called themselves Christians broke up his Sabbath school with sticks and stones. Owners feared what slaves would find in the book. They met in secret anyway, and found a God who brings slaves out of Egypt. What they saw in Jesus is what I would like you to see.',
               followUps: [
                 {
                   reply: 'They took it because they had nothing else. A drowning man grabs whatever floats.',
@@ -155,7 +155,7 @@ export const noiAnswering: Topic = {
         'A Bible made for slaves in 1807 had to be cut, because the whole book condemns kidnapping and slave trading (Exodus 21:16; 1 Timothy 1:10).',
         'Douglass distinguished the Christianity of Christ from the slaveholding religion. Compare the founders: Jesus owned no one.',
       ],
-      references: ['Exodus 21:16', '1 Timothy 1:9-10', 'Ephesians 6:5-9', '1 Corinthians 7:21', 'Philemon 1:15-16', 'Sahih Muslim 1602', 'Sahih al-Bukhari 2517', 'Sahih al-Bukhari 3754', 'Quran 23:5-6', 'Quran 4:24', 'Sahih al-Bukhari 7263', 'Sahih Muslim 1668', 'Philippians 2:6-8', 'Luke 4:18', 'Leviticus 25:44-46', 'Deuteronomy 23:15-16', 'Galatians 3:28'],
+      references: ['Exodus 21:16', '1 Timothy 1:9-10', 'Ephesians 6:5-9', '1 Corinthians 7:21', 'Philemon 1:15-16', 'Sahih Muslim 1602', 'Sahih al-Bukhari 2517', 'Sahih al-Bukhari 3754', 'Sahih al-Bukhari 2227', 'Quran 23:5-6', 'Quran 4:24', 'Sahih al-Bukhari 7263', 'Sahih Muslim 1668', 'Philippians 2:6-8', 'Luke 4:18', 'Leviticus 25:44-46', 'Deuteronomy 23:15-16', 'Galatians 3:28'],
       followUps: [
         {
           reply: 'The Bible itself says, “Slaves, obey your earthly masters.” That is not the slave-master twisting it. That is the book.',
@@ -184,7 +184,7 @@ export const noiAnswering: Topic = {
             {
               reply: 'The Prophet freed slaves. Bilal, a black man, gave the first call to prayer. Islam teaches that your slaves are your brothers.',
               answer:
-                'All of that is true and to Islam’s credit: the Quran praises freeing a slave (Quran 90:12-13), Muhammad promised that whoever frees a Muslim slave will be saved from Hell (Sahih al-Bukhari 2517), and Bilal was freed by Abu Bakr and honored (Sahih al-Bukhari 3754). But kindness inside slavery is not the end of slavery. The Quran goes on permitting men to own slaves and to sleep with the women they own (Quran 23:5-6; 4:24). Muhammad kept slaves himself, among them a black slave at his door (Sahih al-Bukhari 7263), and when a dying man freed all six of his slaves, Muhammad let only two of them go free (Sahih Muslim 1668). Jurists explain this by the limit of a third on deathbed gifts, but four people whom their owner had freed remained slaves. No verse forbids the institution, and it lasted in Muslim lands into the twentieth century.',
+                'All of that is true and to Islam’s credit: the Quran praises freeing a slave (Quran 90:12-13), Muhammad promised that whoever frees a Muslim slave will be saved from Hell (Sahih al-Bukhari 2517), and Bilal was freed by Abu Bakr and honored (Sahih al-Bukhari 3754). He also warned that God will be against anyone who sells a free person (Sahih al-Bukhari 2227). But kindness inside slavery is not the end of slavery. The Quran goes on permitting men to own slaves and to sleep with the women they own (Quran 23:5-6; 4:24). Muhammad kept slaves himself, among them a black slave at his door (Sahih al-Bukhari 7263), and when a dying man freed all six of his slaves, Muhammad let only two of them go free (Sahih Muslim 1668). Jurists explain this by the limit of a third on deathbed gifts, but four people whom their owner had freed remained slaves. No verse forbids the institution, and it lasted in Muslim lands into the twentieth century.',
               followUps: [
                 {
                   reply: 'You are in no position to throw stones. Your Bible allowed slaves too, and your people ran the Middle Passage.',
@@ -194,7 +194,7 @@ export const noiAnswering: Topic = {
                     {
                       reply: 'The Old Testament told Israel to buy slaves from the nations and keep them for life. That is your God speaking, not a slave-master.',
                       answer:
-                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation, under a law that also punished kidnapping with death and forbade returning a runaway (Deuteronomy 23:15-16), which would have outlawed both the Atlantic trade and the fugitive slave laws. Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those whom your right hands possess” (Quran 4:24), meaning slaves and captives. Muslims today say that slavery is over and must not return, and I am glad of it. I am only comparing what the two books say.',
+                        'It is, and it is a hard passage (Leviticus 25:44-46). It regulated servitude in one ancient nation. The same law punished kidnapping with death (Exodus 21:16) and forbade returning a runaway (Deuteronomy 23:15-16). Deuteronomy 24:7 speaks only of fellow Israelites, so I do not rest everything there. The New Testament lists slave traders among the lawless with no such limit (1 Timothy 1:9-10). Christians are not under Israel’s civil code, and the Bible moves on to one people in Christ where there is “neither Jew nor Greek, slave nor free” (Galatians 3:28). The Quran is Islam’s last word, and its last word still speaks of “those whom your right hands possess” (Quran 4:24), meaning slaves and captives. Muslims today say that slavery is over and must not return, and I am glad of it. I am only comparing what the two books say.',
                     },
                   ],
                 },
@@ -266,7 +266,7 @@ export const noiAnswering: Topic = {
         {
           reply: 'You Christians say a man was God. Jesus ate, slept and died. If God can be a man in Palestine, why not in Detroit?',
           answer:
-            'A fair question. We do not say that God is a man by nature, but that the one eternal God, without ceasing to be God, took human nature once: “The Word became flesh” (John 1:14). So it comes down to evidence. Jesus was promised beforehand by the prophets, said “before Abraham was born, I am!” (John 8:58), died in public, rose bodily and was seen by more than five hundred people (1 Corinthians 15:3-8). No prophet names Master Fard, he did not conquer death, and those who knew him could not say where he went.',
+            'A fair question. We do not say that God is a man by nature, but that the one eternal God, without ceasing to be God, took human nature once: “The Word became flesh” (John 1:14). So it comes down to evidence. Jesus was promised beforehand by the prophets, said “before Abraham was born, I am!” (John 8:58), died in public, rose bodily and was seen by more than five hundred people (1 Corinthians 15:3-8). No prophet names Master Fard, he did not conquer death, and nobody has been able to show where he went after 1934.',
           followUps: [
             {
               reply: 'He did not die. He is alive, and he will return with the Mother Plane to judge this world.',
@@ -317,7 +317,7 @@ export const noiAnswering: Topic = {
             {
               reply: 'The Messenger taught that Jesus was only a prophet, and that he is dead like Moses. His own followers wrote your Bible. Of course they said he rose.',
               answer:
-                'They were his followers, but they did not expect it: when the women brought the news, “their words seemed like nonsense to them” (Luke 24:11). James was his brother and had not believed in him (John 7:5), and Paul was hunting Christians. Each of them said that what turned him was seeing Jesus alive. Men do not go to their deaths for a story they know they made up. And the rulers in Jerusalem, who had every reason to produce a body, never produced one.',
+                'They were his followers, but they did not expect it: when the women brought the news, “their words seemed like nonsense to them” (Luke 24:11). James was his brother and had not believed in him (John 7:5), and Paul was hunting Christians. Paul tells us that Jesus appeared to James, and then to Paul himself (1 Corinthians 15:7-8). Both spent the rest of their lives serving him. Men do not go to their deaths for a story they know they made up. And the rulers in Jerusalem, who had every reason to produce a body, never produced one.',
               followUps: [
                 {
                   reply: 'Your own Paul says that flesh and blood cannot inherit the kingdom of God. So even he did not mean a body out of the grave.',
@@ -331,7 +331,7 @@ export const noiAnswering: Topic = {
         {
           reply: 'Even so, what good is a body after death to people who need bread and justice now? That hope kept us quiet for three hundred years.',
           answer:
-            'Did it keep them quiet? The people who sang about crossing Jordan were also running north, and the churches that preached the resurrection were the ones that marched for civil rights. This hope makes people unafraid: “Do not be afraid of those who kill the body but cannot kill the soul” (Matthew 10:28). And Paul does not end his chapter on the resurrection by telling anyone to wait. He ends, “Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain” (1 Corinthians 15:58).',
+            'Did it keep them quiet? The people who sang about crossing Jordan were also running north, and it was black churches, which preached the resurrection every Easter, that led the march for civil rights. Many white churches preached it too and did not march. This hope makes people unafraid: “Do not be afraid of those who kill the body but cannot kill the soul” (Matthew 10:28). And Paul does not end his chapter on the resurrection by telling anyone to wait. He ends, “Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain” (1 Corinthians 15:58).',
           followUps: [
             {
               reply: 'The Messenger offered us heaven while we live: money, good jobs, decent homes. That is real. Yours is a promise.',
@@ -859,7 +859,7 @@ export const noiAnswering: Topic = {
       options: [
         'The Quran forbids owning slaves after Muhammad’s death',
         'The Quran counts the freeing of a slave as a righteous act',
-        'Muhammad freed every one of the slaves he owned before he died',
+        'The Quran orders every Muslim owner to free his slaves within a year',
         'No sound hadith records Muhammad owning any slaves',
       ],
       answer: 1,
@@ -986,18 +986,6 @@ export const noiAnswering: Topic = {
       explanation: 'Deuteronomy 18:21-22: when a prophet’s message does not come to pass, the LORD has not spoken it. The dates 1914, 1965-66 and 1970 are long past.',
     },
     {
-      id: 'noa-q51',
-      question: 'What does the Nation’s statement of belief say about the resurrection?',
-      options: [
-        'It is a physical resurrection at the end of the age',
-        'It is a mental resurrection, not a physical one',
-        'It happens at death, when the soul goes to heaven',
-        'It is a raising of the body that comes with the mind',
-      ],
-      answer: 1,
-      explanation: 'The statement of belief says the resurrection is “not in physical resurrection but mental resurrection.”',
-    },
-    {
       id: 'noa-q52',
       question: 'What does the lesson say knowledge of self can and cannot do?',
       options: [
@@ -1103,7 +1091,7 @@ export const noiAnswering: Topic = {
         'Most were, but their faith was lost on the long voyage',
       ],
       answer: 1,
-      explanation: 'Historians’ estimates of the Muslim share run from under ten percent to about twenty, and owners often kept Christianity from slaves for fear of the book.',
+      explanation: 'Estimates of the Muslim share run from under ten percent to about thirty, and owners often kept Christianity from slaves for fear of the book.',
     },
     {
       id: 'noa-q61',

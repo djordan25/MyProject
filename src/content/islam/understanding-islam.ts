@@ -103,7 +103,7 @@ export const understandingIslam: Topic = {
       ],
       objection: 'You Christians just attack Islam because you don’t understand it.',
       response:
-        'That’s a fair challenge, and sometimes it’s true. I want to understand Islam the way you do. That’s why I try to use only the Quran and the hadith collections Sunni Muslims consider most authentic — Sahih al-Bukhari and Sahih Muslim. If I misrepresent something, please correct me. Can I ask you how you understand this passage?',
+        'That’s a fair challenge, and sometimes it’s true. I want to understand Islam the way you do. That’s why I start from the Quran and the hadith collections Sunni Muslims consider most authentic, Sahih al-Bukhari and Sahih Muslim, and say so when I quote anything else. If I misrepresent something, please correct me. Can I ask you how you understand this passage?',
       keyPoints: ['Acknowledge the concern honestly.', 'Commit to using sources they accept.', 'Invite correction and ask questions.'],
       references: ['Proverbs 18:17', 'James 1:19'],
     },
@@ -128,7 +128,7 @@ export const understandingIslam: Topic = {
         },
         {
           reply: 'Bukhari collected his hadith more than two hundred years after the Prophet. Why should anyone trust that?',
-          answer: 'That is a serious point, and I am not asking you to trust Bukhari. I quote him because most Muslims do. But see what you lose if the hadith go. The account of how the Quran was gathered after Muhammad’s death, and how Uthman made the standard copies and burned the rest, comes from the same collections (Sahih al-Bukhari 4986, 4987). Nearly everything known about Muhammad’s life comes from the same body of tradition. The Quran mentions him by name only four times (Quran 3:144; 33:40; 47:2; 48:29).',
+          answer: 'That is a serious point, and I am not asking you to trust Bukhari. I quote him because most Muslims do. But see what you lose if the hadith go. The account of how the Quran was gathered after Muhammad’s death, and how Uthman made the standard copies and burned the rest, comes from the same collections (Sahih al-Bukhari 4986, 4987). Nearly everything known about Muhammad’s life comes from the same body of tradition. The Quran calls him Muhammad only four times (Quran 3:144; 33:40; 47:2; 48:29), and Ahmad once (Quran 61:6).',
           followUps: [
             {
               reply: 'Allah promised to guard the Quran himself (Quran 15:9). I do not need the hadith to know it was preserved.',
@@ -843,7 +843,7 @@ export const understandingIslam: Topic = {
     },
     {
       id: 'iu-q57',
-      question: 'How many times does the Quran mention Muhammad by name, according to the lesson?',
+      question: 'How many times does the Quran use the name Muhammad, according to the lesson?',
       options: [
         'Once',
         'Four times',
@@ -851,7 +851,7 @@ export const understandingIslam: Topic = {
         'Over a hundred times',
       ],
       answer: 1,
-      explanation: 'The Quran mentions him by name only four times (Quran 3:144; 33:40; 47:2; 48:29), so nearly everything known about his life comes from the tradition.',
+      explanation: 'The Quran calls him Muhammad only four times (Quran 3:144; 33:40; 47:2; 48:29), and Ahmad once (Quran 61:6), so nearly everything known about his life comes from the tradition.',
     },
     {
       id: 'iu-q58',

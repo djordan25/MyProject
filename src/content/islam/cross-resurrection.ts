@@ -10,7 +10,7 @@ export const crossAndResurrection: Topic = {
       heading: 'Foretold by the prophets',
       keyLine: 'Psalm 22 describes a mocked sufferer, and Isaiah 53 a servant who is pierced and cut off and who afterward prolongs his days.',
       body: [
-        'Psalm 22, written centuries before Jesus, describes the sufferer’s cry “My God, my God, why have you forsaken me?” (Psalm 22:1), mocking crowds (22:7-8), pierced hands and feet (22:16), and garments divided by lot (22:18). Jesus quoted its first line from the cross (Mark 15:34), and the Gospels record the mocking and the dividing of his garments (Matthew 27:39-43; John 19:23-24).',
+        'Psalm 22, written centuries before Jesus, describes the sufferer’s cry “My God, my God, why have You forsaken me?” (Psalm 22:1), mocking crowds (22:7-8), pierced hands and feet (22:16), and garments divided by lot (22:18). Jesus quoted its first line from the cross (Mark 15:34), and the Gospels record the mocking and the dividing of his garments (Matthew 27:39-43; John 19:23-24).',
         'Be ready for one objection: the standard Hebrew (Masoretic) text of Psalm 22:16 reads “like a lion” where most English Bibles have “pierced.” “Pierced” follows the ancient Greek translation and an early Hebrew manuscript from the Dead Sea region. Whichever reading is original, the rest of the psalm still fits the crucifixion, and Zechariah 12:10 speaks plainly of one who is pierced.',
         'Isaiah 53 describes the servant who is “pierced for our transgressions,” “led like a lamb to the slaughter,” “cut off from the land of the living,” made “a guilt offering,” and who afterward “will see His offspring, He will prolong His days” — death followed by life (Isaiah 53:5-11).',
         'Daniel 9:26 foretold that “the Messiah will be cut off” before the city and the sanctuary were destroyed — which happened in AD 70. Be ready for the reply that critical scholars, and the notes of the New American Bible, apply this verse to the high priest Onias III, murdered in 171 BC.',
@@ -21,7 +21,7 @@ export const crossAndResurrection: Topic = {
       heading: 'Predicted by Jesus',
       keyLine: 'Jesus repeatedly told his disciples he would be killed and rise, so if he was not crucified he was wrong about his own mission.',
       body: [
-        'Jesus repeatedly told his disciples he would be killed and rise on the third day (Mark 8:31; 9:31; 10:33-34). He said he came “to give his life as a ransom for many” (Mark 10:45), and at the Last Supper explained his death as the blood of the covenant “poured out for many for the forgiveness of sins” (Matthew 26:28).',
+        'Jesus repeatedly told his disciples he would be killed and rise on the third day (Mark 8:31; 9:31; 10:33-34). He said he came “to give His life as a ransom for many” (Mark 10:45), and at the Last Supper explained his death as the blood of the covenant “poured out for many for the forgiveness of sins” (Matthew 26:28).',
         'If Jesus was not crucified, then the prophet Muslims honor got the central fact of his own mission wrong.',
       ],
       references: ['Mark 8:31', 'Mark 9:31', 'Mark 10:33-34', 'Mark 10:45', 'Matthew 26:28', 'Luke 24:44-47'],
@@ -95,8 +95,8 @@ export const crossAndResurrection: Topic = {
       ],
       objection: 'Psalm 22 and Isaiah 53 are about Israel or David, not Jesus.',
       response:
-        'Isaiah 53 can’t be Israel: the servant suffers “for the transgression of my people” (Isaiah 53:8) — he is distinct from the people — and he is innocent, having “done no violence” (53:9), while Isaiah describes Israel as sinful (Isaiah 1:4). As for Psalm 22, David was never pierced in hands and feet or had his clothes gambled for; those details fit the crucifixion exactly.',
-      keyPoints: ['Servant suffers for “my people” — distinct from Israel.', 'Servant is innocent; Israel is not.', 'Psalm 22’s details fit no event in David’s life.'],
+        'Isaiah 53 can’t be Israel: the servant suffers “for the transgression of My people” (Isaiah 53:8) — he is distinct from the people — and he is innocent, having “done no violence” (53:9), while Isaiah describes Israel as sinful (Isaiah 1:4). As for Psalm 22, nothing we know of David’s life matches it. We never read that his enemies stripped him and cast lots for his clothes (Psalm 22:18). That is exactly what the soldiers did at the cross (John 19:23-24).',
+      keyPoints: ['Servant suffers for “My people” — distinct from Israel.', 'Servant is innocent; Israel is not.', 'Psalm 22’s details fit no event in David’s life.'],
       references: ['Isaiah 53:8-9', 'Isaiah 1:4', 'Psalm 22:16-18'],
     },
     {
@@ -225,7 +225,7 @@ export const crossAndResurrection: Topic = {
       options: [
         'Isaiah never calls the nation God’s servant',
         'The servant is a foreign king, not an Israelite',
-        'The servant suffers for “my people” and is innocent',
+        'The servant suffers for “My people” and is innocent',
         'The chapter describes a future temple, not a person',
       ],
       answer: 2,
@@ -600,7 +600,7 @@ export const crossAndResurrection: Topic = {
         'Praying for rescue from trouble',
       ],
       answer: 2,
-      explanation: 'David was never pierced in hands and feet or had his clothes gambled for. Those details fit the crucifixion.',
+      explanation: 'We never read that David’s enemies cast lots for his clothes. John records that the soldiers did this with Jesus’ clothes (John 19:24).',
     },
     {
       id: 'cr-q38',

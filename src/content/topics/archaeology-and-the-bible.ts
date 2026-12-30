@@ -12,7 +12,7 @@ export const archaeologyAndTheBible: Topic = {
       body: [
         'Archaeology studies what people left behind: walls, pottery, tombs, coins and, now and then, writing. It is always partial. Only a fraction of ancient sites have been dug, only a part of each, and most of what was written in the Bible’s world was on papyrus or leather, which rots.',
         'It cannot prove that God spoke or that a miracle happened. It can show whether the people, places, customs and events in the background of the text are real, and whether the writers knew the world they describe.',
-        'So be careful with the phrase “archaeology proves the Bible.” It has confirmed a great deal, raised some hard questions, and left most things untouched. And be wary of sensational claims. Claims of chariot wheels in the Red Sea and of Noah’s ark near Mount Ararat come from amateur explorers, not from published excavations, and geologists found the best-known “ark” site to be a natural rock formation. Several famous objects bought on the antiquities market are disputed or forged. Build on finds that were dug up by professional excavators and published.',
+        'So be careful with the phrase “archaeology proves the Bible.” It has confirmed a great deal, raised some hard questions, and left most things untouched. And be wary of sensational claims. Claims of chariot wheels in the Red Sea and of Noah’s ark near Mount Ararat come from amateur explorers, not from published excavations, and geologists found the best-known “ark” site to be a natural rock formation. Several famous objects bought on the antiquities market are disputed or forged. Lean first on finds that were dug up by professional excavators and published, and say so when a find was not.',
       ],
       argument: [
         'Writers who invent stories far from the events get the background wrong.',
@@ -28,7 +28,7 @@ export const archaeologyAndTheBible: Topic = {
         'For a long time no inscription named King David, and some scholars doubted that he had existed. In 1993 and 1994 fragments of a monument were found at Tel Dan in northern Israel. It was set up in the ninth century BC by an Aramean king, probably Hazael of Damascus, who boasts of killing a king of Israel and a king of the “House of David.” Ancient kingdoms were often named after the founder of the ruling family, and this comes from an enemy, about a century and a half after David.',
         'The Mesha Stele, found in 1868 east of the Dead Sea and now in the Louvre, was set up about 840 to 830 BC by Mesha king of Moab. It names “Omri king of Israel,” says that he oppressed Moab, and mentions the men of Gad and Israel’s God by name. The Bible tells of the same conflict from Israel’s side (2 Kings 3:4-5).',
         'Assyrian kings name Israel’s rulers too. Shalmaneser III lists “Ahab the Israelite” among his opponents at the battle of Qarqar in 853 BC. His Black Obelisk, now in the British Museum, shows “Jehu son of Omri,” or his envoy, bowing to bring tribute about 841 BC.',
-        'In 701 BC the Assyrian king Sennacherib invaded Judah. The Bible says he captured the fortified cities and took tribute from Hezekiah, but did not take Jerusalem (2 Kings 18:13-16; 19:35-36). Sennacherib’s own account, preserved on clay prisms, claims forty-six walled cities and says of Hezekiah, “Himself, like a caged bird, I shut up in Jerusalem, his royal city.” He lists the tribute, with the same thirty talents of gold as the Bible and a larger sum of silver. He does not claim to have captured Jerusalem, and the reliefs he put up in his palace at Nineveh celebrate the capture of Lachish instead. Each side tells the story in its own way, and on the main facts they agree.',
+        'In 701 BC the Assyrian king Sennacherib invaded Judah. The Bible says he captured the fortified cities and took tribute from Hezekiah, but did not take Jerusalem (2 Kings 18:13-16; 19:35-36). Sennacherib’s own account, preserved on clay prisms, claims forty-six walled cities and says of Hezekiah, “Himself, like a caged bird, I shut up in Jerusalem, his royal city.” He lists the tribute, with the same thirty talents of gold as the Bible and a larger sum of silver. He does not claim to have captured Jerusalem, and the reliefs he put up in his palace at Nineveh celebrate the capture of Lachish instead. The Bible also says that the angel of the LORD struck down 185,000 men in his camp (2 Kings 19:35), and Sennacherib’s account says nothing of that. Each side tells the story in its own way, and on the main facts they agree.',
         'The Bible says that Hezekiah “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20). A tunnel about 530 meters long still runs through the rock under Jerusalem, and an inscription found in it in 1880 describes two teams of diggers cutting toward each other until they met. It names no king. Most scholars date the tunnel to Hezekiah’s time, though some put it a few decades earlier.',
         'The Babylonian Chronicle, a clay tablet in the British Museum, records that in his seventh year Nebuchadnezzar besieged “the city of Judah,” captured its king, and appointed a king of his own choosing. That is the first capture of Jerusalem, in 597 BC, as told in 2 Kings 24:10-17. Ration tablets found in Babylon, from about 591 BC, list oil issued to “Jehoiachin, king of the land of Judah” and to the sons of the king of Judah. They show the exiled king alive in Babylon and fed by the crown (2 Kings 24:15; see 25:27-30).',
         'The Cyrus Cylinder, also in the British Museum, records that the Persian king sent exiled peoples and their gods back to their homes. It does not mention the Jews, and the places it names are in and around Mesopotamia, so how far it describes a general policy is debated. But it is the same kind of act that the book of Ezra describes (Ezra 1:1-4).',
@@ -50,7 +50,7 @@ export const archaeologyAndTheBible: Topic = {
       body: [
         'In 1961 a limestone block was found at Caesarea, the Roman capital of Judea, where it had been reused in the theater. It carries a dedication by “Pontius Pilatus, Prefect of Judea.” It is the only inscription on stone that names him.',
         'In 1990 a burial cave was found by accident in Jerusalem. One ornate bone box, or ossuary, is inscribed “Joseph son of Caiaphas.” Josephus calls the high priest of Jesus’ trial “Joseph, who was also called Caiaphas” (Antiquities 18.35 and 18.95). Many scholars accept it as the tomb of that family, though some doubt the identification.',
-        'John mentions two pools in Jerusalem. The pool of Bethesda had “five covered colonnades” (John 5:2), a detail that some once took as symbolic. Excavations north of the Temple Mount uncovered a pair of pools divided by a wall, which would give colonnades on four sides and one across the middle. The pool of Siloam, where the blind man was sent to wash (John 9:7), came to light in 2004 during work on a sewer: a large stepped pool of the time of Jesus.',
+        'John mentions two pools in Jerusalem. The pool of Bethesda had “five covered colonnades” (John 5:2), a detail that some once took as symbolic. Excavations north of the Temple Mount uncovered a pair of pools divided by a wall, which would give colonnades on four sides and one across the middle. The pool of Siloam, where the blind man was sent to wash (John 9:7), lay at the southern end of the city. In 2004 work on a sewer uncovered a large stepped pool there from the time of Jesus, and its excavators took it for Siloam. The archaeologist who has dug there since thinks it was a second pool, and that Siloam was the smaller one close by, at the mouth of the tunnel.',
         'Luke says that Paul was brought before Gallio, “proconsul of Achaia” (Acts 18:12). An inscription from Delphi, a letter of the emperor Claudius written in AD 52, names Gallio as proconsul, which puts his term in AD 51 or 52 and gives a date for Paul’s stay in Corinth. For the city officials of Thessalonica, Luke uses an unusual title, politarchs (Acts 17:6). It is almost unknown in other ancient literature, but it has turned up on inscriptions from the city and the region, one of which, from a Roman gate, is in the British Museum.',
         'Luke dates the ministry of John the Baptist to the time when Lysanias was tetrarch of Abilene (Luke 3:1). Josephus tells the story of only one Lysanias, who was killed about 36 BC, and Luke was charged with a mistake. But Josephus also speaks of Abila, which “had been the tetrarchy of Lysanias” (Antiquities 20.138), and an inscription from Abila names “Lysanias the tetrarch” and was most likely cut in the reign of Tiberius.',
         'In 1968 the bones of a crucified man named Yehohanan were found in a family tomb in Jerusalem, with an iron nail still through the heel bone. It was the first physical evidence of Roman crucifixion to be found, and it shows that a crucified man could be given an honorable burial, as the Gospels say Jesus was (Mark 15:43-46).',
@@ -112,7 +112,7 @@ export const archaeologyAndTheBible: Topic = {
         },
         {
           reply: 'Surveys show no wave of destruction across Canaan at one time. The conquest never happened.',
-          answer: 'The picture of a lightning conquest that leveled the country does not match the evidence, and it does not match the Bible either. Joshua says that only three cities were burned: Jericho, Ai and Hazor (Joshua 6:24; 8:28; 11:13). The book of Judges opens with a long list of places the Israelites failed to take (Judges 1:27-33). Hazor is the city the Bible calls “the head of all these kingdoms” (Joshua 11:10), and excavators have found that great Canaanite city destroyed in a fierce fire in the thirteenth century BC, with statues in its palace deliberately smashed. Its excavator, Amnon Ben-Tor, has argued that the Israelites did it. Others disagree.',
+          answer: 'Surveys do not show one great wave of destruction, and I grant that. Parts of Joshua do sound like one. The book says that Joshua took the southern hill country “in one campaign,” “leaving no survivors” (Joshua 10:40-42). But the same book names only three cities as burned: Jericho, Ai and Hazor (Joshua 6:24; 8:28; 11:13). It also says that much of the land was still to be taken (Joshua 13:1), and Judges opens with a long list of places the Israelites failed to take (Judges 1:27-33). Many readers take the sweeping lines as the victory language of that world, like Pharaoh Merneptah’s boast that Israel was wiped out. Hazor is the city the Bible calls “the head of all these kingdoms” (Joshua 11:10), and excavators have found that great Canaanite city destroyed in a fierce fire in the thirteenth century BC, with statues in its palace deliberately smashed. Its excavator, Amnon Ben-Tor, has argued that the Israelites did it. Others disagree.',
         },
       ],
     },
@@ -120,11 +120,11 @@ export const archaeologyAndTheBible: Topic = {
       id: 'arc-3',
       objection: 'There is no evidence of a great kingdom of David and Solomon. Jerusalem in the tenth century BC was a hill village. They were tribal chiefs at most, if they existed.',
       response:
-        'Until 1993 some scholars doubted that David existed at all. Then the Tel Dan inscription was found, in which an enemy king about a century and a half later refers to Judah’s rulers as the “House of David.” So there was a David, and he founded a dynasty. How large his kingdom was is a fair debate. Tenth-century Jerusalem has been built over ever since and has yielded little, and archaeologists disagree about the dating of the large structures found there and of the great gates at Hazor, Megiddo and Gezer, cities the Bible says Solomon built up (1 Kings 9:15). A fortified town of about 1000 BC at Khirbet Qeiyafa, on Judah’s border with the Philistines, is taken by its excavator as evidence of an organized kingdom in David’s time. Others date it a little later, or doubt that it belonged to Judah. I would say that David’s existence is settled and the size of his kingdom is not.',
+        'Until 1993 some scholars doubted that David existed at all. Then the Tel Dan inscription was found, in which an enemy king about a century and a half later refers to Judah’s rulers as the “House of David.” So there was a David, and he founded a dynasty. How large his kingdom was is a fair debate. Tenth-century Jerusalem has been built over ever since, and few of its buildings survive. A large radiocarbon study published in 2024 found signs of people living across the old city at that time, but could not say what kind of town it was. Archaeologists also disagree about the dating of the large structures found there and of the great gates at Hazor, Megiddo and Gezer, cities the Bible says Solomon built up (1 Kings 9:15). A fortified town of about 1000 BC at Khirbet Qeiyafa, on Judah’s border with the Philistines, is taken by its excavator as evidence of an organized kingdom in David’s time. Others date it a little later, or doubt that it belonged to Judah. I would say that David’s existence is settled and the size of his kingdom is not.',
       keyPoints: [
         'The Tel Dan inscription shows that David founded a dynasty.',
         'The extent of his kingdom is honestly debated among archaeologists.',
-        'Little survives from tenth-century Jerusalem because the city has been rebuilt ever since.',
+        'Few buildings survive from tenth-century Jerusalem, though radiocarbon dates show that people lived across it.',
       ],
       references: ['1 Kings 9:15', '2 Samuel 5:6-9'],
       followUps: [
@@ -174,11 +174,11 @@ export const archaeologyAndTheBible: Topic = {
       id: 'arc-6',
       objection: 'Christians keep announcing finds that turn out to be fakes: the James ossuary, Noah’s ark, chariot wheels in the Red Sea. Why trust any of it?',
       response:
-        'You are right to be wary, and Christians have earned some of that suspicion. The claims about the ark and the chariot wheels come from amateurs, not from published excavations. The James ossuary, a bone box with an inscription naming James the brother of Jesus, came from the antiquities market and not from an excavation. After a long trial in Israel, which ended in 2012, its owner was acquitted of forging the inscription, but the judge said that this did not prove it genuine, and scholars remain divided. That is exactly why the finds in this lesson are of a different kind. The Tel Dan inscription, the Pilate stone, the Caiaphas tomb and the pool of Siloam were excavated and published by professional archaeologists, and can be seen today. The rule is simple: if it was not excavated and published, do not build on it.',
+        'You are right to be wary, and Christians have earned some of that suspicion. The claims about the ark and the chariot wheels come from amateurs, not from published excavations. The James ossuary, a bone box with an inscription naming James the brother of Jesus, came from the antiquities market and not from an excavation. After a long trial in Israel, which ended in 2012, its owner was acquitted of forging the inscription, but the judge said that this did not prove it genuine, and scholars remain divided. That is exactly why the finds in this lesson are of a different kind. The Tel Dan inscription, the Pilate stone, the Caiaphas tomb and the pools of Bethesda were excavated by professional archaeologists and published. My rule is to lean first on finds like those, and to say so when a find has a different history. Two in this lesson do. The Mesha Stele was shown to a missionary, and one copy of Sennacherib’s account was bought from a dealer. Scholars accept both after long study. The James ossuary has not won that agreement.',
       keyPoints: [
         'Agree: sensational and market-bought finds deserve suspicion.',
-        'The finds in this lesson were excavated by professionals and published.',
-        'If it was not excavated and published, do not build on it.',
+        'The Tel Dan inscription, the Pilate stone and the Caiaphas tomb were excavated by professionals and published.',
+        'Lean first on excavated finds. If a find was not excavated, say so.',
       ],
       references: ['1 Peter 3:15'],
       followUps: [
@@ -344,7 +344,7 @@ export const archaeologyAndTheBible: Topic = {
         'Objects found in controlled excavations and published by professionals',
       ],
       answer: 3,
-      explanation: 'Objects without a known findspot may be forged, and sensational claims are rarely verified. If it was not excavated and published, do not build on it.',
+      explanation: 'Objects without a known findspot may be forged, and sensational claims are rarely verified. Lean first on finds that were excavated and published.',
     },
     {
       id: 'arc-q11',
@@ -636,15 +636,15 @@ export const archaeologyAndTheBible: Topic = {
     },
     {
       id: 'arc-q35',
-      question: 'How did the pool of Siloam of Jesus’ time come to light?',
+      question: 'What came to light in Jerusalem in 2004, during work on a sewer?',
       options: [
-        'In Kenyon’s excavations in the 1950s',
-        'In a burial cave found by accident in 1990',
-        'Through the tunnel inscription found in 1880',
-        'During work on a sewer in 2004',
+        'The bone box inscribed with the name of Caiaphas',
+        'The inscription about two teams of tunnel diggers',
+        'The stone that names Pontius Pilate',
+        'A large stepped pool that its excavators took for Siloam',
       ],
       answer: 3,
-      explanation: 'The large stepped pool where the blind man was sent to wash (John 9:7) came to light in 2004 during work on a sewer.',
+      explanation: 'The pool is from the time of Jesus. Its excavators took it for Siloam (John 9:7), though a later excavator thinks Siloam was the smaller pool close by.',
     },
     {
       id: 'arc-q36',
@@ -821,10 +821,10 @@ export const archaeologyAndTheBible: Topic = {
         'Surveys in fact show a single wave of destruction',
         'Joshua says every city in Canaan was leveled',
         'Judges says the Israelites took every place',
-        'Joshua itself says only three cities were burned',
+        'Joshua itself names only three cities as burned',
       ],
       answer: 3,
-      explanation: 'The lightning conquest matches neither the evidence nor the Bible. Joshua names only Jericho, Ai and Hazor as burned, and Judges lists places not taken.',
+      explanation: 'Joshua names only Jericho, Ai and Hazor as burned, and Judges lists places not taken. Joshua also has sweeping lines, such as Joshua 10:40-42, so be ready for them.',
     },
     {
       id: 'arc-q51',
@@ -840,7 +840,7 @@ export const archaeologyAndTheBible: Topic = {
     },
     {
       id: 'arc-q52',
-      question: 'Why has tenth-century Jerusalem yielded so little?',
+      question: 'Why do so few buildings survive from tenth-century Jerusalem?',
       options: [
         'It has never been excavated',
         'It was abandoned in David’s time',
@@ -848,7 +848,7 @@ export const archaeologyAndTheBible: Topic = {
         'Its finds were all taken abroad',
       ],
       answer: 2,
-      explanation: 'Tenth-century Jerusalem has been built over ever since and has yielded little.',
+      explanation: 'It has been built over ever since. Radiocarbon dates do show that people were living across the old city at that time.',
     },
     {
       id: 'arc-q53',

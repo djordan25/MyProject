@@ -19,7 +19,7 @@ export const existenceOfGod: Topic = {
       heading: 'The Kalam Cosmological Argument',
       keyLine: 'Whatever begins to exist needs a cause, and both philosophy and science indicate that the universe began to exist.',
       body: [
-        'Whatever begins to exist needs a cause. Both philosophy (the impossibility of an actually infinite series of past events) and science (Big Bang cosmology, the second law of thermodynamics) indicate the universe began to exist.',
+        'Whatever begins to exist needs a cause. Science points to a beginning (Big Bang cosmology, the second law of thermodynamics). Many philosophers also argue that an actually infinite series of past events is impossible, though others disagree, and Thomas Aquinas thought reason alone could not prove it.',
         'The cause of all space, time and matter must itself be spaceless, timeless, immaterial, enormously powerful, and — because it chose to create a universe from a timeless state — personal.',
       ],
       argument: [
@@ -34,7 +34,7 @@ export const existenceOfGod: Topic = {
       keyLine: 'The constants of physics appear finely tuned for life, and design explains that better than necessity or chance.',
       body: [
         'The constants and initial conditions of physics (e.g. the cosmological constant, the strength of gravity, the ratio of electron to proton mass) appear to fall within narrow life-permitting ranges, some of them extraordinarily narrow.',
-        'This fine-tuning is due to physical necessity, chance, or design. It is not necessary — the constants appear independent of the laws of nature — and chance is overwhelmingly improbable. Design is the best explanation.',
+        'This fine-tuning is due to physical necessity, chance, or design. It does not look necessary, because the constants appear independent of the laws of nature, and chance looks overwhelmingly improbable. Design is the best explanation.',
       ],
       argument: [
         'The fine-tuning of the universe is due to physical necessity, chance, or design.',
@@ -103,7 +103,7 @@ export const existenceOfGod: Topic = {
           followUps: [
             {
               reply: 'The Big Bang is only as far back as our physics reaches. There may have been something before it: an earlier universe, a bounce, a quantum vacuum.',
-              answer: 'There may, and cosmologists work on such models. But they move the question back without removing it. In 2003 Arvind Borde, Alan Guth and Alexander Vilenkin proved that any universe which has on average been expanding cannot be extended into an infinite past. Vilenkin wrote in Many Worlds in One (2006) that cosmologists can no longer hide behind the possibility of a past-eternal universe. The paper itself concludes only that some new physics is needed at the past boundary it finds, and others, such as Sean Carroll, reply that the theorem covers only classical spacetime, so a full theory of quantum gravity might change the picture. So I put it modestly: the evidence we have points to a beginning, and an eternal past is at present a possibility, not a finding.',
+              answer: 'There may, and cosmologists work on such models. But they move the question back without removing it. In 2003 Arvind Borde, Alan Guth and Alexander Vilenkin proved that any universe which has on average been expanding cannot be extended into an infinite past. Vilenkin wrote in Many Worlds in One (2006) that cosmologists can no longer hide behind the possibility of a past-eternal universe. Guth himself has said he suspects the universe had no beginning. The paper concludes only that some new physics is needed at the past boundary it finds, and others, such as Sean Carroll, reply that the theorem covers only classical spacetime, so a full theory of quantum gravity might change the picture. So I put it modestly: the evidence we have points to a beginning, and an eternal past is at present a possibility, not a finding.',
               followUps: [
                 {
                   reply: 'Quantum physics shows that things happen without causes. Particles appear out of nothing in a vacuum, so a universe could too.',
@@ -168,7 +168,7 @@ export const existenceOfGod: Topic = {
               followUps: [
                 {
                   reply: 'You cannot call our universe improbable. We have only one, so nobody knows the odds of any other values.',
-                  answer: 'That is the most serious objection, and philosophers of physics do debate it. We cannot rerun the universe, but the judgment is not plucked from the air. Physicists themselves ask what range of values their theories would naturally allow, and compare it with what we observe. The energy of empty space is smaller than the usual theoretical estimate by something like 120 powers of ten, and physicists with no interest in God treat that as a problem needing an explanation. It is why some of them turn to a multiverse. I ask only that design be allowed on the list of explanations.',
+                  answer: 'That is the most serious objection, and philosophers of physics do debate it. We cannot rerun the universe, but the judgment is not pulled out of thin air. Physicists themselves ask what range of values their theories would naturally allow, and compare it with what we observe. The energy of empty space is smaller than the usual theoretical estimate by something like 120 powers of ten, and physicists with no interest in God treat that as a problem needing an explanation. It is why some of them turn to a multiverse. I ask only that design be allowed on the list of explanations.',
                 },
               ],
             },
@@ -213,7 +213,7 @@ export const existenceOfGod: Topic = {
               followUps: [
                 {
                   reply: 'Your own Bible has God commanding the killing of whole peoples. So much for a perfectly good standard.',
-                  answer: 'Those passages are hard, and they deserve a proper answer of their own. But notice what the objection assumes: that there is a real standard of goodness, binding on everyone, by which even those events can be judged. That is the second premise of the moral argument. If there is no God, the conquest of Canaan was not objectively wrong, only different from what we prefer today. So the objection, if it is meant seriously, grants that objective morality exists. What is left is a question about how to read certain texts, and I am glad to take that up.',
+                  answer: 'Those passages are hard, and they deserve a proper answer of their own. You may mean, “By your own standard, your God is not good.” That is a fair test of what I believe, and I owe you an answer from those texts, not from this argument. Or you may mean that the killing was really wrong, whoever is judging it. Then you believe in a standard that binds everyone, which is the second premise of the moral argument, and that is hard to ground if there is no God. I am glad to take up either one.',
                 },
               ],
             },
@@ -256,7 +256,7 @@ export const existenceOfGod: Topic = {
         },
         {
           reply: 'The founders of science believed in God because everyone did then. As science has advanced, God has had less and less to do.',
-          answer: 'That would count if God had been brought in to fill the holes in science. Some believers did argue that way, and they were wrong to. But the arguments I am using start from what science has found, and the findings are modern: the evidence for a beginning of the universe and for the fine-tuning of its constants was found in the twentieth century. The Big Bang theory was first proposed by Georges Lemaître, a physicist who was also a Catholic priest. Fred Hoyle, who gave it its name, disliked the idea of a beginning and defended an eternal steady-state universe for years.',
+          answer: 'That would count if God had been brought in to fill the holes in science. Some believers did argue that way, and they were wrong to. But the arguments I am using start from what science has found, and the findings are modern: the evidence for a beginning of the universe and for the fine-tuning of its constants was found in the twentieth century. The Big Bang theory was first proposed by Georges Lemaître, a physicist who was also a Catholic priest, though he insisted that the theory itself said nothing for or against God. Fred Hoyle, who gave it its name, disliked the idea of a beginning and defended an eternal steady-state universe for years.',
         },
       ],
       objection: 'Science can explain the universe without God.',
@@ -281,7 +281,7 @@ export const existenceOfGod: Topic = {
           followUps: [
             {
               reply: 'Why must it have a reason at all? The universe may be a brute fact, with no explanation.',
-              answer: 'You can say that, but count the cost. We accept it of nothing else. If you found a glowing ball in a wood you would assume there was some explanation of how it got there, and making the ball as large as the universe would not change that. To exempt the universe alone, at the moment the explanation begins to point beyond it, is the special pleading believers are usually accused of.',
+              answer: 'You can say that, but count the cost. We accept it of nothing else. If you found a glowing ball in the woods you would assume there was some explanation of how it got there, and making the ball as large as the universe would not change that. To exempt the universe alone, at the moment the explanation begins to point beyond it, is the special pleading believers are usually accused of.',
               followUps: [
                 {
                   reply: 'Each state of the universe is explained by the state before it. Once every part is explained, nothing is left over to explain.',
@@ -316,7 +316,7 @@ export const existenceOfGod: Topic = {
           followUps: [
             {
               reply: 'Life adapts to its conditions. With different constants there would simply be a different kind of life.',
-              answer: 'For small differences that may be so, and I grant that we do not know every form life could take. But most changes to the constants do not give a different habitat; they give none. Make the early expansion slightly faster or slower and the universe thins out before galaxies form, or collapses again. Change the nuclear forces and there is no carbon, or nothing but hydrogen. Any life needs some chemistry, a steady source of energy and time. A universe that lasts a second, or contains one element, gives life nothing to adapt to.',
+              answer: 'For small differences that may be so, and I grant that we do not know every form life could take. But most changes to the constants do not give a different habitat; they give none. Make the energy of empty space much larger than it is, though still tiny, and the universe thins out before galaxies can form. Change the nuclear forces and there is no carbon, or nothing but hydrogen. Any life needs some chemistry, a steady source of energy and time. A universe that lasts a second, or contains one element, gives life nothing to adapt to.',
               followUps: [
                 {
                   reply: 'The universe hardly looks made for life. Almost all of it is empty and lethal. That is terrible design.',
@@ -350,7 +350,7 @@ export const existenceOfGod: Topic = {
               followUps: [
                 {
                   reply: 'I did seek. I prayed, I read the Bible, and nothing happened.',
-                  answer: 'Thank you for telling me. I will not explain it away. I would say only that Christianity does not promise a feeling on request, and believers go through long silences too. The Psalms are full of them: “How long, O LORD? Will You forget me forever?” (Psalm 13:1). Faith does not rest on an experience but on what God did in public, in Jesus. Would you be willing to look at that with me as a question of history, and leave feelings on one side for now?',
+                  answer: 'Thank you for telling me. I will not explain it away. I would say only that Christianity does not promise a feeling on request, and believers go through long silences too. The Psalms are full of them: “How long, O LORD? Will You forget me forever?” (Psalm 13:1). Faith does not rest on an experience but on what God did in public, in Jesus. Would you be willing to look at that with me as a question of history, and set feelings aside for now?',
                 },
               ],
             },
@@ -358,7 +358,7 @@ export const existenceOfGod: Topic = {
         },
         {
           reply: 'Extraordinary claims require extraordinary evidence.',
-          answer: 'That depends on what the slogan means. If it means we should want good evidence before believing something surprising, I agree. If it means the evidence must itself be extraordinary, nothing could ever be shown, because that evidence would then need extraordinary evidence of its own. Evidence is good when the facts are much better explained by the claim being true than by its being false. And “extraordinary” depends on what you already believe. A universe that came from nothing, by nothing, finely balanced for life, is an extraordinary claim as well.',
+          answer: 'There is good sense in that. The less likely a claim seems, the stronger the evidence for it should be. David Hume wrote that a wise man “proportions his belief to the evidence,” and I agree. But strong evidence does not have to be a strange kind of evidence. Several ordinary facts can add up, when they are much better explained by the claim being true than by its being false. And how unlikely God seems depends on what you already believe. That there is a universe at all, and one fit for life, is surprising on any view.',
           followUps: [
             {
               reply: 'I am not claiming anything. Atheism is only a lack of belief, so the burden of proof is all yours.',
@@ -542,7 +542,7 @@ export const existenceOfGod: Topic = {
         'Only those who believe in God are able to reason well',
       ],
       answer: 0,
-      explanation: 'If the universe comes from a Mind and we are made in the image of that Mind, consciousness and reason are what we should expect to find.',
+      explanation: 'Survival rewards useful behavior, not true beliefs about distant things like physics or philosophy. If we are made in the image of a Mind, we have more reason to trust our thinking there.',
     },
     {
       id: 'eog-q15',
@@ -650,7 +650,7 @@ export const existenceOfGod: Topic = {
         'An actually infinite series of past events is impossible',
       ],
       answer: 3,
-      explanation: 'Philosophy points to the impossibility of an actually infinite series of past events. Science adds Big Bang cosmology and the second law of thermodynamics.',
+      explanation: 'Many philosophers argue this, though others, Thomas Aquinas among them, have not thought it can be proved. Science adds Big Bang cosmology and the second law of thermodynamics.',
     },
     {
       id: 'eog-q24',
@@ -678,7 +678,7 @@ export const existenceOfGod: Topic = {
     },
     {
       id: 'eog-q26',
-      question: 'Why does the lesson say fine-tuning is not due to physical necessity?',
+      question: 'Why does the lesson say fine-tuning does not look like physical necessity?',
       options: [
         'A deeper theory has shown the values had to be these',
         'The constants change from one moment to the next',
@@ -921,12 +921,12 @@ export const existenceOfGod: Topic = {
       question: 'Someone objects that the Bible has God commanding the killing of whole peoples. What does the lesson point out about the objection?',
       options: [
         'It is easily answered, so the passages need no more study',
-        'It assumes a real standard of goodness binding on everyone',
+        'If it means the killing was really wrong, it assumes a standard binding on everyone',
         'It shows that there is no objective moral standard at all',
         'It cannot be raised, since ancient events cannot be judged',
       ],
       answer: 1,
-      explanation: 'The objection assumes a real standard binding on everyone, which is the second premise of the moral argument. The passages still deserve a proper answer.',
+      explanation: '“Really wrong” needs a standard that binds everyone, the second premise of the moral argument. But a critic may only be testing Christians by their own standard, and the passages still deserve a proper answer.',
     },
     {
       id: 'eog-q47',
@@ -1014,15 +1014,15 @@ export const existenceOfGod: Topic = {
     },
     {
       id: 'eog-q54',
-      question: '“Extraordinary claims require extraordinary evidence.” Which reading of the slogan does the lesson accept?',
+      question: '“Extraordinary claims require extraordinary evidence.” What does the lesson accept in this slogan?',
       options: [
-        'The evidence for a surprising claim must itself be extraordinary',
-        'We should want good evidence before believing something surprising',
+        'The evidence for a surprising claim must be of a strange new kind',
+        'The less likely a claim seems, the stronger its evidence should be',
         'Surprising claims should never be believed on any evidence',
         'Only scientific evidence can count for an unusual claim',
       ],
       answer: 1,
-      explanation: 'If the evidence itself had to be extraordinary, it would need extraordinary evidence of its own, and nothing could ever be shown.',
+      explanation: 'Hume said a wise man “proportions his belief to the evidence.” But strong evidence can be made of ordinary facts that add up.',
     },
     {
       id: 'eog-q55',
