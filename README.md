@@ -85,7 +85,7 @@ A new topic also needs an emblem in `src/content/emblems/` (a test fails without
 - **Search:** finds lessons, objections and references (try a hadith number). A result opens over the list at the very part it is in, whether or not its lesson is open yet on the path.
 - **Summary and notes:** each lesson has a printable one-page review of its main points and objections (`/topic/:topicId/summary`).
 - **Glossary:** Islamic terms in plain English (`src/content/glossary.ts`).
-- **Progress backup:** download or restore progress in Settings. If part of a saved record is damaged, only that part is dropped. Tabs open side by side share their progress, and a new version of the site loads when the learner next changes page, never during a round.
+- **Progress backup:** download or restore progress in Settings. If part of a saved record is damaged, only that part is dropped. Tabs open side by side share their progress, and a new version of the site loads when the learner next opens Today, Path, Practice or Progress, never during a round, over an unsaved note or before an award has been shown. Settings says so when the browser is not saving, and when it is one that clears a site after a week without a visit (Safari, and every browser on an iPhone).
 
 ## Recordings
 
