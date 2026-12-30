@@ -42,6 +42,8 @@
     // It has the whole screen, and keeps clear of the phone's own bars. It is given a moment to come in first: a slow
     // machine can ask while the screen is still being put together, and then measures a screen nobody sees.
     const tabs = () => getComputedStyle(document.querySelector('.tabbar')).display !== 'none';
+    // A slow simulator says how much room they take only after the page has been drawn.
+    await until(() => insets()[0] > 0, 20);
     const [top, bottom] = insets();
     const first = (last) => {
       const card = document.querySelector('.welcome article').getBoundingClientRect();
