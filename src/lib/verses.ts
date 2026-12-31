@@ -1,7 +1,6 @@
 import type { Passage } from './passages';
 import type { Confidence } from './progress';
 import { shuffle } from './shuffle';
-import { wordMatches } from './words';
 
 /** What a learner memorizes shares the objections' rating and review maps, under this id. */
 export const verseId = (ref: string) => `verse:${ref}`;
@@ -87,39 +86,6 @@ export interface Recall {
   correct: number;
   total: number;
 }
-
-/** Compares a typed attempt with the passage word by word (longest common subsequence), ignoring case, punctuation and slips of the finger. */
-export function compareRecall(typed: string, actual: string): Recall {
-  const words = wordsOf(actual);
-  const a = words.map(keyOf);
-  const t = typed.split(/[\s–—]+|--+/).map(keyOf).filter(Boolean);
-  const same = (i: number, j: number) => Boolean(a[i]) && (a[i] === t[j] || wordMatches(t[j], a[i]));
-  const n = a.length;
-  const m = t.length;
-  const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
-  for (let i = n - 1; i >= 0; i--) {
-    for (let j = m - 1; j >= 0; j--) {
-      dp[i][j] = same(i, j) ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
-    }
-  }
-  const hit: boolean[] = new Array(n).fill(false);
-  for (let i = 0, j = 0; i < n && j < m; ) {
-    if (same(i, j)) {
-      hit[i] = true;
-      i++;
-      j++;
-    } else if (dp[i + 1][j] >= dp[i][j + 1]) i++;
-    else j++;
-  }
-  return scored(words, (i) => hit[i]);
-}
-
-/** A token that is only punctuation (a dash) is never counted as missed. */
-const scored = (words: string[], hit: (i: number) => boolean): Recall => ({
-  words: words.map((text, i) => ({ text, hit: hit(i) || !keyOf(text) })),
-  correct: words.filter((w, i) => keyOf(w) && hit(i)).length,
-  total: words.filter(keyOf).length,
-});
 
 /** The most tiles a learner has to tap for one passage. Past it, a tile holds two words, then three. */
 const MOST_TILES = 40;

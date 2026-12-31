@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  compareRecall, firstLetters, firstStep, isCut, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, verseId, verseText, wordCount, wordsOf,
+  firstLetters, firstStep, isCut, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, verseId, verseText, wordCount, wordsOf,
 } from './verses';
 import { feedReviews } from './feed';
 import { emptyProgress, type Progress } from './progress';
@@ -51,27 +51,8 @@ describe('learning a passage', () => {
 });
 
 describe('checking a passage', () => {
-  it('scores typed recall word by word, ignoring case, punctuation and slips of the finger', () => {
-    const actual = 'In the beginning God created the heavens and the earth.';
-    const r = compareRecall('in the beginning god made the heavens and earth', actual);
-    expect(r.total).toBe(10);
-    expect(r.correct).toBe(8);
-    expect(r.words.filter((w) => !w.hit).map((w) => w.text.trim())).toEqual(['created', 'the']);
-    expect(compareRecall('in the begining god creatd the heavens and the earth', actual).correct).toBe(10);
-  });
-
   it('calls it solid with every word, or all but one of a dozen or more', () => {
     expect([[10, 10], [9, 10], [11, 12], [8, 10], [3, 10], [0, 0]].map(([a, b]) => suggestFromRecall(a, b))).toEqual(['solid', 'shaky', 'solid', 'shaky', 'again', 'again']);
-  });
-
-  it('takes a dash for the end of a word, however it is typed', () => {
-    const text = 'Touch Me and see—for a spirit does not — as you see — have flesh';
-    for (const typed of [text, 'touch me and see for a spirit does not as you see have flesh', 'touch me and see--for a spirit does not - as you see - have flesh']) {
-      const r = compareRecall(typed, text);
-      expect([r.correct, r.total], typed).toEqual([14, 14]);
-      expect(r.words.every((w) => w.hit)).toBe(true);
-      expect(r.words.map((w) => w.text).join('')).toBe(text);
-    }
   });
 
   it('lays out every bundled passage in tiles that can be tapped from the first word to the last', () => {

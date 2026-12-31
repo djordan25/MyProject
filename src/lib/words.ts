@@ -1,5 +1,5 @@
 /** Lower case, letters only, so that capitals, accents and punctuation do not count against a typed answer. */
-const plain = (s: string) =>
+export const plain = (s: string): string =>
   s
     .normalize('NFD')
     .replace(/\p{M}/gu, '')

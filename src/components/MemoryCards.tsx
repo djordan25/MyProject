@@ -8,8 +8,10 @@ import { showPart } from '../lib/keyboard';
 import { memoryOf, memoryTitle, type Memory } from '../lib/memory';
 import { currentProgress } from '../lib/progress';
 import {
-  compareRecall, firstLetters, firstStep, isCut, keyOf, LONG, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, wordCount, wordsOf, type Recall, type Step, type TapCheck,
+  firstLetters, firstStep, isCut, keyOf, LONG, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, wordCount, wordsOf, type Recall, type Step, type TapCheck,
 } from '../lib/verses';
+import { blankOf, giveUp, isWritten, shownIn, startWriting, write, written, type Writing } from '../lib/writeIn';
+import WriteIn from './WriteIn';
 import { Ask, CardButton, Draft, Hint, mainButton, Next, NoText, Pair, Quiet, Rate, Shell, Skip, Toggle, useAnswerShown, usePassages, type CardProps } from './cardParts';
 
 /** Something being memorized, with its words: undefined until they have loaded, and null if they cannot be. */
@@ -60,28 +62,46 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
   const [turn] = useState(() => Math.floor(Math.random() * 8));
   const [part, setPart] = useState<{ n: number; hidden: boolean }>();
   const [taps, setTaps] = useState<Tapping>();
-  const [draft, setDraft] = useState<string>();
+  const [writing, setWriting] = useState<Writing>();
+  const [focused, setFocused] = useState(true);
+  const field = useRef<HTMLInputElement>(null);
   const [check, setCheck] = useState<Recall>();
   const { shown, hidden, show, hide } = useAnswerShown(answer !== undefined);
   const parts = useMemo(() => phrases(text), [text]);
   // The place that has been reached stays clear of the buttons, which cover the end of a longer passage.
   const spot = useRef<HTMLSpanElement>(null);
   useEffect(() => { if (spot.current) showPart(spot.current); }, [taps, part]);
+  // How it went is read from the start.
+  const verse = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    const title = check && verse.current?.closest('.fcard')?.querySelector('h2');
+    if (title) showPart(title);
+  }, [check]);
   const go = (by: number) => setStep(STEPS[STEPS.indexOf(step) + by]);
 
   const checked = (r: Recall) => {
     setCheck(r);
     setTaps(undefined);
-    setDraft(undefined);
+    setWriting(undefined);
     show();
     if (answer === undefined) onAnswer(suggestFromRecall(r.correct, r.total));
   };
   const again = () => {
     hide();
     setCheck(undefined);
-    setDraft(undefined);
     setStep('recall');
   };
+  const wrote = (w: Writing) => {
+    if (w.gave !== undefined && w.gave !== writing?.gave) buzz('miss');
+    setWriting(w);
+  };
+  // The last word is in with its last letter. Whatever is typed out of habit after it, such as a space, still belongs to
+  // the passage, and must not press the button that comes next.
+  useEffect(() => {
+    if (!writing || !isWritten(writing)) return;
+    const wait = setTimeout(() => checked(written(writing)), 700);
+    return () => clearTimeout(wait);
+  }, [writing]);
   const tap = (t: Tapping, n: number) => {
     const bank = bankOf(t);
     const { at, pieces } = t;
@@ -102,7 +122,7 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
       {body}
     </Shell>
   );
-  const whole = <p key="verse" className={`${verseClass(text)} fanswer`}>{inQuotes(check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text}</span>) : text)}</p>;
+  const whole = <p ref={verse} key="verse" className={`${verseClass(text)} fanswer`}>{inQuotes(check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text}</span>) : text)}</p>;
 
   if (shown) {
     return shell(whole, (
@@ -143,6 +163,26 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
     );
   }
 
+  const typeIt = <Quiet leadingIcon={<EdIcon name="PenLine" size="sm" aria-hidden />} onClick={() => setWriting(startWriting(text))}>Type it</Quiet>;
+  if (writing) {
+    const { gave, part: typed, at, words } = writing;
+    const all = isWritten(writing);
+    const wrong = !all && shownIn(blankOf(words[at]).core, typed).wrong;
+    return shell(
+      <WriteIn key="write" writing={writing} onType={(t) => wrote(write(writing, t))} onFocused={setFocused} field={field} quoted={memory.shelf === 'book'} className={verseClass(text)} />,
+      <>
+        <Ask key="ask" live>
+          {all ? 'That’s all of it.' : !focused ? 'Tap the passage to go on typing.' : wrong ? 'Not quite. Fix it, or press space.' : gave !== undefined ? `It was “${blankOf(words[gave]).core}.” Keep going.` : 'Type the missing letters.'}
+        </Ask>
+        <Pair>
+          <Quiet onClick={() => setWriting(undefined)}>Go back</Quiet>
+          {/* The keyboard stays open. */}
+          <Quiet disabled={all} onMouseDown={(e) => e.preventDefault()} onClick={() => { field.current?.focus({ preventScroll: true }); wrote(giveUp(writing)); }}>Show this word</Quiet>
+        </Pair>
+      </>,
+    );
+  }
+
   if (part) {
     const { n } = part;
     const last = n === parts.length - 1;
@@ -178,7 +218,7 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
       step === 'read' ? whole : <p key="cut" className={`${verseClass(text)} fcuts`}>{inQuotes(<Cut key={step} words={wordsOf(text)} step={step} turn={turn} />)}</p>,
       <>
         <Ask>{todo}</Ask>
-        {back ? <Pair>{back}{onSkip && answer === undefined && <Hint onClick={onSkip}>Skip</Hint>}</Pair> : answer === undefined && <Skip onSkip={onSkip} />}
+        {step === 'letters' ? <Pair>{back}{typeIt}</Pair> : back ? <Pair>{back}{onSkip && answer === undefined && <Hint onClick={onSkip}>Skip</Hint>}</Pair> : answer === undefined && <Skip onSkip={onSkip} />}
         <CardButton key="on" onClick={() => go(1)}>{on}</CardButton>
       </>,
       step === 'read',
@@ -186,21 +226,16 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
   }
 
   // Said from nothing, and then checked: by tapping, by typing, or by looking.
-  const typed = draft?.trim();
   return shell(
-    draft === undefined
-      ? <p key="stuck"><button type="button" className="fmore" onClick={() => setStep('letters')}>Stuck? Show the first letters</button></p>
-      : <Draft label="Type it" value={draft} onChange={setDraft} />,
+    <p key="stuck"><button type="button" className="fmore" onClick={() => setStep('letters')}>Stuck? Show the first letters</button></p>,
     <>
-      <Ask>{draft !== undefined ? 'Capitals and commas don’t count.' : answer === undefined ? DO.recall.todo : 'Now say it once more.'}</Ask>
-      {draft === undefined ? (
-        <Pair>
-          <Quiet leadingIcon={<EdIcon name="Check" size="sm" aria-hidden />} onClick={() => setTaps({ ...tapCheck(text), at: 0, missed: new Set(), used: new Set() })}>Tap the words</Quiet>
-          <Quiet leadingIcon={<EdIcon name="PenLine" size="sm" aria-hidden />} onClick={() => setDraft('')}>Type it</Quiet>
-        </Pair>
-      ) : <Quiet onClick={() => setDraft(undefined)}>Go back</Quiet>}
-      {answer !== undefined && draft === undefined && <CardButton data-next="" variant="secondary" onClick={onNext}>Next</CardButton>}
-      <Toggle key="toggle" shown={false} onShow={() => (typed ? checked(compareRecall(typed, text)) : show())} onHide={again}>{typed ? 'Check it' : hidden ? 'Show it again' : 'Show it'}</Toggle>
+      <Ask>{answer === undefined ? DO.recall.todo : 'Now say it once more.'}</Ask>
+      <Pair>
+        <Quiet leadingIcon={<EdIcon name="Check" size="sm" aria-hidden />} onClick={() => setTaps({ ...tapCheck(text), at: 0, missed: new Set(), used: new Set() })}>Tap the words</Quiet>
+        {typeIt}
+      </Pair>
+      {answer !== undefined && <CardButton data-next="" variant="secondary" onClick={onNext}>Next</CardButton>}
+      <Toggle key="toggle" shown={false} onShow={show} onHide={again}>{hidden ? 'Show it again' : 'Show it'}</Toggle>
     </>,
   );
 }

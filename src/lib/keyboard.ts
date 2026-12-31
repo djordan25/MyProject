@@ -8,6 +8,9 @@ function topIn(feed: Element, part: HTMLElement): number {
   return top;
 }
 
+/** The room taken at the top of the feed by what lies over its cards. */
+const headOf = (feed: Element) => 10 + (parseFloat(getComputedStyle(feed).getPropertyValue('--ed-swipe-header-h')) || 0);
+
 /** The text field being typed in. */
 function fieldInUse(): HTMLElement | null {
   const on = document.activeElement;
@@ -19,7 +22,22 @@ const gently = (): ScrollBehavior => (matchMedia('(prefers-reduced-motion: reduc
 /** Brings the field being typed in up from below the screen, and out from under its card's buttons. */
 export function showField(behavior: ScrollBehavior = 'instant'): void {
   const field = fieldInUse();
-  if (field) showPart(field, behavior);
+  const word = field?.parentElement?.querySelector<HTMLElement>('.fnow'); // the field itself is not seen
+  if (word) showLine(word, behavior);
+  else if (field) showPart(field, behavior);
+}
+
+/** Lines kept in view before the one being typed. */
+const BEFORE = 2;
+/** Holds the line of a word at one height as a passage is typed into, so that the passage moves up a line at a time. */
+export function showLine(word: HTMLElement, behavior = gently()): void {
+  const card = word.closest<HTMLElement>('.fcard');
+  const feed = card?.closest<HTMLElement>('[role=feed]');
+  if (!card || !feed) return;
+  const first = topIn(feed, card);
+  const line = topIn(feed, word) - headOf(feed) - BEFORE * parseFloat(getComputedStyle(word).lineHeight);
+  const top = Math.max(first, Math.min(line, first + card.offsetHeight - feed.clientHeight));
+  if (Math.abs(top - feed.scrollTop) > 2) feed.scrollTo({ top, behavior });
 }
 
 /** Does the same for a part of a card that is being read. One too long for the room there is shows its beginning. */
@@ -36,7 +54,7 @@ export function showPart(part: HTMLElement, behavior = gently()): void {
     if (low > feed.scrollTop) feed.scrollTo({ top: low, behavior });
     return;
   }
-  const high = Math.max(topIn(feed, card), from - 10 - (parseFloat(getComputedStyle(feed).getPropertyValue('--ed-swipe-header-h')) || 0));
+  const high = Math.max(topIn(feed, card), from - headOf(feed));
   const top = Math.min(high, Math.max(low, feed.scrollTop));
   if (top !== feed.scrollTop) feed.scrollTo({ top, behavior });
 }
