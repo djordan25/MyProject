@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { EdAnswerGroup, EdAnswerOption, EdIcon } from 'editorial-ui';
 import { isQuote } from '../content/memorize';
-import { isReturn, wasRight, type CardOf } from '../lib/cards';
+import { wasRight, type CardOf } from '../lib/cards';
 import { say, sayCard } from '../lib/cardSpeech';
 import { buzz } from '../lib/haptics';
 import { memoryOf, memoryTitle, type Memory } from '../lib/memory';
@@ -265,7 +265,7 @@ export function CiteCard(props: CardProps<CardOf<'cite'>>) {
   const text = card.text.length > ENOUGH ? `${card.text.slice(0, ENOUGH).replace(/\s+\S*$/, '')}…` : card.text;
   const actions = answer !== undefined ? (
     <>
-      <p className="fask" data-ed-glide="text" role="status">{right ? 'That’s it.' : `Not that one.${isReturn(card) ? '' : ' It will come back.'}`}</p>
+      <p className="fask" data-ed-glide="text" role="status">{right ? 'That’s it.' : 'Not that one. It will come back.'}</p>
       <Next onNext={onNext} />
     </>
   ) : (
@@ -276,7 +276,7 @@ export function CiteCard(props: CardProps<CardOf<'cite'>>) {
   );
   return (
     <Shell {...props} actions={actions}>
-      <p className={card.gist ? 'fread long' : verseClass(text)}>{card.gist ? text : `“${text}”`}</p>
+      <p className={card.gist ? 'fread long' : verseClass(text)}>{isQuote(card.ref) ? `“${text}”` : text}</p>
       {answer !== undefined && <p key="place" className="fanswer fplaced">{place}</p>}
     </Shell>
   );

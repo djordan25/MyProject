@@ -41,7 +41,7 @@ const KIND: Record<Card['kind'], string> = {
   reply: 'Someone says', build: 'Complete the argument', place: 'Where was it?', gap: 'Fill the gap', order: 'Put them in order', step: 'Next on your path',
 };
 const kindOf = (c: Card): string => {
-  if (isReturn(c)) return 'Back again';
+  if (isReturn(c)) return c.kind === 'cite' ? 'Once more: where is this from?' : 'Back again';
   if (c.kind === 'objection' ? c.after : c.kind === 'reply' && c.comeback) return 'They push back';
   if (c.kind === 'idea') return getTopic(c.topicId)?.title ?? '';
   return c.kind === 'read' || c.kind === 'scripture' ? c.title : KIND[c.kind];
