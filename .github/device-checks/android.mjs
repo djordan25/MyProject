@@ -200,12 +200,17 @@ const words = await until(() => run(`const w = [...document.querySelectorAll('.f
 const line = () => run(`
   const of = (what) => { const r = document.querySelector(what).getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; };
   const [head, now, foot] = [of('.rhead'), of('.fnow'), of("[data-ed-glide='actions']")];
-  return { head, now, foot, height: Math.round(visualViewport.height), missed: document.querySelectorAll('.fwritten .miss').length, done: document.querySelector('.fwrite').value.length };`);
+  return { head, now, foot, height: Math.round(visualViewport.height), missed: document.querySelectorAll('.fwritten .miss').length, typed: document.querySelector('.fwrite').value };`);
 for (const [from, to] of words ? [[0, 25], [25, 50], [50, 75]] : []) {
-  shell(`input text "${words.slice(from, to).join('%s')}%s"`);
-  const long = words.slice(0, to).join(' ').length + 1;
-  const at = await until(async () => { const l = await line(); return l.done >= long && l.now[0] >= l.head[1] && l.now[1] <= l.foot[0] && l; }, 20) ?? await line();
-  check(`the line being typed is in view after ${to} words`, at.done >= long && at.missed === 0 && at.now[0] >= at.head[1] && at.now[1] <= at.foot[0] && at.foot[1] <= at.height + 1, JSON.stringify({ ...at, keyboardFrom: keysTop }));
+  // A few words at a time. Android drops a key that is handled more than 10 seconds after its command was given, and a slow machine can take that long over a line.
+  const few = [];
+  for (let i = from; i < to; i += 3) few.push(`input text "${words.slice(i, Math.min(i + 3, to)).join('%s')}%s"`);
+  shell(few.join('; '));
+  const sent = `${words.slice(0, to).join(' ')} `;
+  const at = await until(async () => { const l = await line(); return l.typed === sent && l.now[0] >= l.head[1] && l.now[1] <= l.foot[0] && l; }, 20) ?? await line();
+  const { typed: got, ...where } = at;
+  check(`every letter of ${to} words arrives, and each word is right`, got === sent && at.missed === 0, got === sent ? `${at.missed} missed` : `sent “${sent}”, got “${got}”`);
+  check(`the line being typed is in view after ${to} words`, at.now[0] >= at.head[1] && at.now[1] <= at.foot[0] && at.foot[1] <= at.height + 1, JSON.stringify({ ...where, keyboardFrom: keysTop }));
   if (to === 50) shot('2-typing-passage');
 }
 if (!words) check('a passage can be typed into', false);
@@ -309,7 +314,7 @@ const store = await until(() => {
 shot('6-store-version');
 check('the store version opens', Boolean(store));
 
-writeFileSync('screens/log.txt', adb('logcat', '-d', '-s', 'Capacitor', 'Capacitor/Console', 'AndroidRuntime'));
+writeFileSync('screens/log.txt', adb('logcat', '-d', '-s', 'Capacitor', 'Capacitor/Console', 'AndroidRuntime', 'InputDispatcher'));
 if (failed) {
   console.log(`${failed} check(s) failed`);
   process.exit(1);
