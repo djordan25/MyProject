@@ -185,6 +185,37 @@ shot('2-typing');
 if (!keys) console.log(shell('dumpsys window').split('\n').filter((l) => /type=ime/i.test(l)).slice(0, 4).join('\n'));
 shell('input keyevent 4'); // puts the keyboard away
 
+// Typing a long passage into its own blanks: the line being typed stays under the top bar and over the buttons.
+await run('location.hash = "#/play"');
+await sleep(500);
+await run('location.hash = "#/verses/practice?ref=Philippians%202%3A5-11"');
+for (const on of ['Hide some words', 'Hide more words', 'Leave only first letters']) {
+  await until(() => run(`const b = [...document.querySelectorAll('.fcard button')].find((x) => x.textContent === ${JSON.stringify(on)}); b?.click(); return Boolean(b)`), 20);
+  await sleep(700);
+}
+const typeIn = await until(() => bounds('text="Type it"'), 20);
+if (typeIn) tap(typeIn);
+const keysTop = await until(keyboard, 30);
+const words = await until(() => run(`const w = [...document.querySelectorAll('.fwritten p > span')].map((s) => s.textContent.replace('blank, starting with ', '').toLowerCase().replace(/[^a-z]/g, '')); return document.activeElement.matches('.fwrite') && w`), 20);
+const line = () => run(`
+  const of = (what) => { const r = document.querySelector(what).getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; };
+  const [head, now, foot] = [of('.rhead'), of('.fnow'), of("[data-ed-glide='actions']")];
+  return { head, now, foot, height: Math.round(visualViewport.height), missed: document.querySelectorAll('.fwritten .miss').length, typed: document.querySelector('.fwrite').value };`);
+for (const [from, to] of words ? [[0, 25], [25, 50], [50, 75]] : []) {
+  // A few words at a time. Android drops a key that is handled more than 10 seconds after its command was given, and a slow machine can take that long over a line.
+  const few = [];
+  for (let i = from; i < to; i += 3) few.push(`input text "${words.slice(i, Math.min(i + 3, to)).join('%s')}%s"`);
+  shell(few.join('; '));
+  const sent = `${words.slice(0, to).join(' ')} `;
+  const at = await until(async () => { const l = await line(); return l.typed === sent && l.now[0] >= l.head[1] && l.now[1] <= l.foot[0] && l; }, 20) ?? await line();
+  const { typed: got, ...where } = at;
+  check(`every letter of ${to} words arrives, and each word is right`, got === sent && at.missed === 0, got === sent ? `${at.missed} missed` : `sent “${sent}”, got “${got}”`);
+  check(`the line being typed is in view after ${to} words`, at.now[0] >= at.head[1] && at.now[1] <= at.foot[0] && at.foot[1] <= at.height + 1, JSON.stringify({ ...where, keyboardFrom: keysTop }));
+  if (to === 50) shot('2-typing-passage');
+}
+if (!words) check('a passage can be typed into', false);
+shell('input keyevent 4');
+
 // Two quick taps on Skip. The first brings up the next card, whose own Skip is under the finger: the second must not pass that one by as well.
 await run('location.hash = "#/play"');
 await sleep(500);
@@ -283,7 +314,7 @@ const store = await until(() => {
 shot('6-store-version');
 check('the store version opens', Boolean(store));
 
-writeFileSync('screens/log.txt', adb('logcat', '-d', '-s', 'Capacitor', 'Capacitor/Console', 'AndroidRuntime'));
+writeFileSync('screens/log.txt', adb('logcat', '-d', '-s', 'Capacitor', 'Capacitor/Console', 'AndroidRuntime', 'InputDispatcher'));
 if (failed) {
   console.log(`${failed} check(s) failed`);
   process.exit(1);

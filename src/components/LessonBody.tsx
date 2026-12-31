@@ -5,7 +5,7 @@ import ArgumentDiagram from './ArgumentDiagram';
 import LessonChart from './LessonChart';
 import LessonMap from './LessonMap';
 import RefList from './RefList';
-import RefText from './RefText';
+import RefText, { QuotedText } from './RefText';
 import TimeAxis from './TimeAxis';
 
 /**
@@ -23,11 +23,11 @@ export default function LessonBody({ topic, section, index, visuals }: { topic: 
         pieces(para).map((piece, j) =>
           piece.kind === 'quote' ? (
             <blockquote key={`${i}-${j}`} className="scripture">
-              <p>“{piece.quote}”</p>
+              <p><QuotedText text={`“${piece.quote}”`} /></p>
               <footer><RefText text={piece.cite} /></footer>
             </blockquote>
           ) : (
-            <p key={`${i}-${j}`}>{piece.lead && <strong className="lead-in">{piece.lead}</strong>}<RefText text={piece.text} /></p>
+            <p key={`${i}-${j}`}>{piece.lead && <strong className="lead-in">{piece.lead}</strong>}<RefText text={piece.text} keep /></p>
           ),
         ),
       )}

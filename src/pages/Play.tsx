@@ -22,7 +22,7 @@ const GAMES: { to: string; icon: EdIconName; title: string; on: Ground; needs?: 
   { to: '/recall', icon: 'Brain', title: 'From memory', on: 'gap' },
   { to: '/play/timeline', icon: 'ListOrdered', title: 'Timeline', on: 'order', needs: 'timeline' },
   { to: '/play/where', icon: 'MapPin', title: 'Where was it?', on: 'place', needs: 'map' },
-  { to: '/verses', icon: 'Bookmark', title: 'Memory verses', on: 'recite' },
+  { to: '/verses', icon: 'Bookmark', title: 'Memorize', on: 'recite' },
 ];
 
 /** The most letters in the objection on the card, where there is one so short: the button under it has to be in view on a small phone. */

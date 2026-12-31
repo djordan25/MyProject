@@ -48,7 +48,7 @@ describe('what is due', () => {
     expect(dueLabel(due)).toBe('2 quiz questions');
   });
 
-  it('puts the memory verses that have waited longest first, and those never said before them', () => {
+  it('puts the passages being memorized that have waited longest first, and those never said before them', () => {
     const said = { 'John 1:1': now - DAY, 'John 1:14': now + DAY, 'John 8:58': now - 9 * DAY };
     const p: Progress = {
       ...emptyProgress(),
@@ -57,8 +57,8 @@ describe('what is due', () => {
       review: Object.fromEntries(Object.entries(said).map(([r, due]) => [verseId(r), { due, streak: 1 }])),
     };
     expect(dueVerses(p, now)).toEqual(['Romans 5:8', 'John 8:58', 'John 1:1']);
-    expect(dueLabel(dueItems(topics, p, now), 3)).toBe('3 verses');
-    expect(dueLabel(dueItems(topics, p, now), 1)).toBe('1 verse');
+    expect(dueLabel(dueItems(topics, p, now), 3)).toBe('3 passages');
+    expect(dueLabel(dueItems(topics, p, now), 1)).toBe('1 passage');
   });
 
   it('builds a round only from the chosen topics and what is due, within the limits', () => {

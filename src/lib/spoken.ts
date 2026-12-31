@@ -1,4 +1,5 @@
 import type { Objection, Topic } from '../content';
+import { QUOTES } from '../content/memorize';
 import { OTHER_WAYS } from '../content/ways';
 import { essentialsOf } from './essentials';
 import type { Passage } from './passages';
@@ -32,7 +33,7 @@ export function recordings(topics: Topic[], passages: Record<string, Passage>): 
       ...topics.flatMap((t) => [spoken.title(t), ...t.objections.flatMap((o) => [spoken.objection(o), spoken.answer(o), spoken.points(o)])]),
     ]),
     // Lesson by lesson, so that when there are not credits enough for all of them the first ones are whole.
-    cards: each(topics.flatMap((t) => [
+    cards: each([...topics.flatMap((t) => [
       ...t.objections.flatMap((o) => [
         ...ways(o.id),
         ...(o.followUps ?? []).flatMap((f, i) => [f.reply, f.answer, ...ways(`${o.id}.${i}`)]),
@@ -41,7 +42,7 @@ export function recordings(topics: Topic[], passages: Record<string, Passage>): 
         ...(section.keyLine ? [spoken.idea(section.heading, section.keyLine)] : []),
         ...essentialsOf(t, i).map((e) => ('text' in e ? e.text : 'quote' in e ? e.quote : passages[e.ref]?.v?.find(([n]) => n === e.verse)?.[1] ?? '')),
       ]),
-    ]).filter(Boolean)),
+    ]), ...QUOTES.map((q) => q.text)].filter(Boolean)),
     passages: each(Object.entries(passages).filter(([, p]) => p.s || p.v).map(([ref, p]) => spoken.passage(ref, p))),
   };
 }

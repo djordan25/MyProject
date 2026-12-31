@@ -12,10 +12,13 @@ export interface Passage {
 }
 
 let cache: Promise<Record<string, Passage>> | null = null;
+let loaded: Record<string, Passage> | undefined;
+/** The passages, if they have been loaded by now. */
+export const passagesNow = () => loaded;
 
 /** Lazily loads the bundled passage texts (a separate chunk, precached by the service worker). */
 export function loadPassages(): Promise<Record<string, Passage>> {
   cache ??= import('../content/data/passages.json').then((m) => m.default as unknown as Record<string, Passage>);
-  cache.catch(() => { cache = null; }); // so that the next one to ask tries again
+  cache.then((all) => { loaded = all; }, () => { cache = null; }); // so that the next one to ask tries again
   return cache;
 }

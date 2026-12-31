@@ -28,7 +28,7 @@ export interface Progress {
   confidence: Record<string, Confidence>;
   /** Local dates (YYYY-MM-DD) on which the learner practiced, most recent last. */
   days: string[];
-  /** Bible passages the learner is memorizing, by reference. Ratings live in drills/confidence/review under verse:<ref>. */
+  /** Passages the learner is memorizing, by reference; a quotation from another book as quote:<id>. Ratings live in drills/confidence/review under verse:<ref>. */
   verses: string[];
   /** Real conversations the learner has logged, newest first. */
   conversations: Conversation[];
@@ -339,7 +339,8 @@ export const progress = {
     const bonus = prev < SEAL_QUIZ && score >= SEAL_QUIZ ? XP.quizPass : 0;
     set(touch({ ...state, quizBest: { ...state.quizBest, [topicId]: Math.max(score, prev) } }, correct * XP.quizCorrect + bonus));
   },
-  rateDrill: (objectionId: string, rating: DrillRating | Confidence) => {
+  /** Records how an answer went, and when it comes back. Asked `again` in the same round, it earns nothing more. */
+  rateDrill: (objectionId: string, rating: DrillRating | Confidence, again = false) => {
     const level: Confidence = rating === 'got' ? 'solid' : rating === 'review' ? 'again' : rating;
     const now = Date.now();
     // A review done once it has come due earns a little more than a first attempt or an early repeat.
@@ -353,7 +354,7 @@ export const progress = {
           review: { ...state.review, [objectionId]: reviewAfter(state, objectionId, level, now) },
           recovered: state.recovered + (state.confidence[objectionId] === 'again' && ratingOf(level) === 'got' ? 1 : 0),
         },
-        XP.drill + (onTime ? XP.onTime : 0),
+        again ? 0 : XP.drill + (onTime ? XP.onTime : 0),
         now,
       ),
     );
@@ -401,9 +402,14 @@ export const progress = {
     set({ ...state, review, conversations: [{ ...c, id: String(now) }, ...state.conversations] });
   },
   removeConversation: (id: string) => set({ ...state, conversations: state.conversations.filter((c) => c.id !== id) }),
-  /** Adds a Bible passage to the learner's memory verses, or removes it. Its rating is kept either way. */
+  /** Adds a passage to what the learner is memorizing, or removes it. Its rating is kept either way. */
   toggleVerse: (ref: string) =>
     set({ ...state, verses: state.verses.includes(ref) ? state.verses.filter((r) => r !== ref) : [...state.verses, ref] }),
+  /** Puts these in the place of those, which may be the same passage cut another way. */
+  swapVerses: (out: readonly string[], put: readonly string[]) => {
+    const kept = state.verses.filter((r) => !out.includes(r) || put.includes(r));
+    set({ ...state, verses: [...kept, ...put.filter((r) => !kept.includes(r))] });
+  },
   /** Marks today as a practice day (for practice that is not a drill rating or a topic quiz). */
   recordPractice: () => set(touch(state)),
   setNote: (topicId: string, text: string) => set({ ...state, notes: { ...state.notes, [topicId]: text } }),

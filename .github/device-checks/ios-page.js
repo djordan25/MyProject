@@ -219,6 +219,36 @@
     document.querySelector('[aria-label=Close]').click();
     await until(() => location.hash === '#/play', 10);
 
+    // Typing a long passage into its own blanks: the line being typed stays under the top of the screen and over the
+    // buttons, and those stay over the keyboard, however far it has got.
+    location.hash = '#/verses/practice?ref=Philippians%202%3A5-11';
+    for (const on of [/^Hide some words/, /^Hide more words/, /^Leave only/, /^Type it$/]) {
+      (await until(() => button(on), 10)).click();
+      await sleep(700);
+    }
+    const typing = await until(() => document.activeElement?.matches('.fwrite'), 10);
+    const up = await until(() => visualViewport.height < tall - 100, 10);
+    const words = [...document.querySelectorAll('.fwritten p > span')].map((s) => s.textContent.replace('blank, starting with ', '').toLowerCase().replace(/[^a-z]/g, ''));
+    const line = () => {
+      const of = (what) => { const r = document.querySelector(what).getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; };
+      const seenTo = Math.round(visualViewport.pageTop + document.documentElement.getBoundingClientRect().top + visualViewport.height);
+      const [head, now, foot] = [of('.rhead'), of('.fnow'), of("[data-ed-glide='actions']")];
+      return { fits: head[0] >= 0 && now[0] >= head[1] && now[1] <= foot[0] && foot[1] <= seenTo + 1, seen: `bar to ${head[1]}, line ${now.join('–')}, buttons ${foot.join('–')}, seen to ${seenTo}` };
+    };
+    for (const [from, to] of [[0, 25], [25, 50], [50, 75]]) {
+      for (const word of words.slice(from, to)) {
+        for (const c of `${word} `) document.execCommand('insertText', false, c);
+        await sleep(40);
+      }
+      await until(() => line().fits, 10);
+      await sleep(1000);
+      check(`the line being typed is in view after ${to} words`, typing && line().fits && document.querySelectorAll('.fwritten .miss').length === 0, `${line().seen}, ${up ? 'with' : 'without'} the keyboard`);
+      if (to === 50) await shot('4-typing-passage', 15000);
+    }
+    document.activeElement.blur();
+    document.querySelector('[aria-label=Close]').click();
+    await until(() => location.hash === '#/play', 10);
+
     const from = Date.now();
     const spoke = await within(TextToSpeech.speak({ text: 'Always be prepared to give a defense.', lang: 'en-US', category: 'playback' }).then(() => 'spoke', (e) => String(e.message)), 60);
     check('reads aloud', spoke === 'spoke' && Date.now() - from > 500, `${spoke}, ${Date.now() - from} ms`);
