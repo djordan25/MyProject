@@ -1,9 +1,12 @@
 import { topics, trackForTopic, type QuizQuestion, type Topic } from '../content';
-import { ARGUMENTS, TIMELINE, type TimelineEvent } from '../content/games';
-import { buildCard, conversationCards, datesCard, judgeCard, objectionCard, placeCard, quizCard, recallCard, replyCard, type Card } from './cards';
+import { ARGUMENTS, TIMELINE, type Argument, type TimelineEvent } from '../content/games';
+import { GAME_ONLY } from '../content/maps';
+import {
+  buildCard, conversationCards, datesCard, eventKey, judgeCard, objectionCard, placeCard, placeKey, quizCard, recallCard, replyCard, replyKey, rootOf, stepKey, type Card,
+} from './cards';
 import { dueObjections, objectionsIn, type Drill } from './due';
 import { argumentsOf, ask, chainOf, drawHand, exchangesOf, gapQuestion, HAND } from './games';
-import { mapQuestion, placesIn } from './mapGame';
+import { factOf, mapQuestion, placesIn } from './mapGame';
 import { topicStarted } from './path';
 import { isDue, type Progress } from './progress';
 import { drawQuestions, dueIn } from './quizDraw';
@@ -12,9 +15,9 @@ import type { Session } from './session';
 import { shuffle } from './shuffle';
 
 /**
- * What each round asks. Rounds rehearse what has been met: they draw on the lessons the learner has begun, and only
- * where those hold too little do the next lessons on the path make up the difference. `scope` is always the lessons to
- * choose from in the order this learner meets them.
+ * What each round asks. Rounds rehearse what has been met, so they draw only on the lessons the learner has begun. A game
+ * that asks about one kind of thing stays closed until those lessons hold enough of it. `scope` is always the lessons
+ * to choose from in the order this learner meets them.
  */
 
 /** The lessons in this scope that the learner has begun, or its first one when there are none yet. */
@@ -23,15 +26,17 @@ export function begunIn(scope: Topic[], p: Progress): Topic[] {
   return begun.length ? begun : scope.slice(0, 1);
 }
 
-/** Up to `most` things at random from the lessons begun, no two the same. If that is fewer than `least`, the next lessons fill it, nearest first. */
-export function draw<T>(scope: Topic[], p: Progress, from: (t: Topic) => T[], most: number, least: number, idOf: (x: T) => string): T[] {
-  const out = new Map<string, T>();
-  const take = (xs: T[], upTo: number) => {
-    for (const x of shuffle(xs)) if (out.size < upTo && !out.has(idOf(x))) out.set(idOf(x), x);
-  };
-  take(scope.filter((t) => topicStarted(p, t)).flatMap(from), most);
-  for (const t of scope) if (out.size < least && !topicStarted(p, t)) take(from(t), least);
-  return shuffle([...out.values()]);
+/**
+ * Things for a game's round of `count`, the ones to ask first at the front: what was missed last time, then what was
+ * never asked, then what was asked longest ago. What was missed leads no more than half the round, so that it is never
+ * all repeats. `idOf` gives the name each was remembered by.
+ */
+export function inTurn<T>(xs: readonly T[], count: number, idOf: (x: T) => string, { played }: Pick<Progress, 'played'>): T[] {
+  const mixed = shuffle(xs);
+  const missed = mixed.filter((x) => played[idOf(x)]?.right === false);
+  const first = missed.slice(0, Math.ceil(count / 2));
+  const known = mixed.filter((x) => played[idOf(x)] && !first.includes(x)).sort((a, b) => played[idOf(a)].at - played[idOf(b)].at);
+  return [...first, ...mixed.filter((x) => !played[idOf(x)]), ...known];
 }
 
 /** What to say of a score: everything right, most of it, or less. */
@@ -39,43 +44,94 @@ export const praise = <T>(share: number, [all, most, fewer]: readonly [T, T, T])
 
 /* ---------- Games ---------- */
 
-export const sortRound = (scope: Topic[], p: Progress): Card[] => draw(scope, p, (t) => ARGUMENTS.filter((a) => a.topicId === t.id), 8, 5, (a) => a.id).map(judgeCard);
+const claimsOf = (t: Topic): Argument[] => ARGUMENTS.filter((a) => a.topicId === t.id);
+const eventsOf = (t: Topic): TimelineEvent[] => TIMELINE.filter((e) => e.topicId === t.id || e.also?.includes(t.id));
+/** Each place on a lesson's map, to be asked for by its mark, if the lesson shows the map, and by what the lesson says happened there. */
+const mappedIn = ({ id: topicId }: Topic) =>
+  placesIn(topicId).flatMap((place) =>
+    [false, true].filter((told) => (told ? factOf(topicId, place) : !GAME_ONLY.includes(topicId))).map((told) => ({ topicId, place, told })));
 
-export function buildRound(scope: Topic[], p: Progress): Card[] {
-  const all = argumentsOf(topics);
-  const mine = draw(scope, p, (t) => all.filter((a) => a.topic.id === t.id), 6, 4, (a) => `${a.topic.id}:${a.heading}`);
-  return mine.map((a) => buildCard(gapQuestion(a, all, 4, (b) => trackForTopic(b.topic.id) === trackForTopic(a.topic.id))));
+/** The events these lessons date, each once. */
+const datedIn = (ts: Topic[]): TimelineEvent[] => [...new Set(ts.flatMap(eventsOf))];
+
+/** The games that ask about one kind of thing, which not every lesson has. */
+export type GameId = 'sort' | 'build' | 'map' | 'timeline';
+
+/** Whether these lessons hold enough for a round of each game. */
+const ENOUGH: Record<GameId, (lessons: Topic[]) => boolean> = {
+  sort: (ts) => ts.flatMap(claimsOf).length >= 5,
+  build: (ts) => argumentsOf(ts).length >= 3,
+  map: (ts) => new Set(ts.flatMap(mappedIn).map((x) => x.place.name)).size >= 5,
+  timeline: (ts) => drawHand(datedIn(ts)).length === HAND,
+};
+
+/** How many more lessons of this scope the learner has to begin before a game can be played on what they have met: 0 when it is open. */
+export function lessonsUntil(game: GameId, scope: Topic[], p: Progress): number {
+  const met = scope.filter((t) => topicStarted(p, t));
+  const ahead = scope.filter((t) => !met.includes(t));
+  for (let n = 0; n <= ahead.length; n++) if (ENOUGH[game]([...met, ...ahead.slice(0, n)])) return n;
+  return ahead.length;
 }
 
-export const mapRound = (scope: Topic[], p: Progress): Card[] =>
-  draw(scope, p, (t) => placesIn(t.id).map((place) => ({ place, topicId: t.id })), 8, 5, (x) => x.place.name).map((x) => placeCard(mapQuestion(x.topicId, x.place)));
+/** When a closed game opens, in words. */
+export const opensIn = (lessons: number): string => (lessons === 1 ? 'Opens with your next lesson' : `Opens in ${lessons} lessons`);
 
-/** Up to three hands of events, none dealt twice, and always at least one. */
+/** The lessons begun, where they hold enough for a round of this game. */
+const lessonsFor = (game: GameId, scope: Topic[], p: Progress): Topic[] => (lessonsUntil(game, scope, p) ? [] : scope.filter((t) => topicStarted(p, t)));
+
+/** Arguments to judge. They are scheduled for review like quiz questions, and drawn like them. */
+export const sortRound = (scope: Topic[], p: Progress): Card[] => drawQuestions(lessonsFor('sort', scope, p).flatMap(claimsOf), 8, p).map(judgeCard);
+
+/** Up to six arguments, each with one step missing: a step missed before, or else one not yet asked for. */
+export function buildRound(scope: Topic[], p: Progress): Card[] {
+  const all = argumentsOf(topics);
+  const steps = argumentsOf(lessonsFor('build', scope, p)).flatMap((argument) => argument.steps.map((_, gap) => ({ argument, gap })));
+  const drawn = firstOf(6, ({ argument: a }) => `${a.topic.id}:${a.heading}`, inTurn(steps, 6, (s) => stepKey(s.argument, s.gap), p));
+  return shuffle(drawn).map(({ argument: a, gap }) => buildCard(gapQuestion(a, all, 4, (b) => trackForTopic(b.topic.id) === trackForTopic(a.topic.id), gap)));
+}
+
+/** Up to eight places from the lessons' maps. One that several lessons name is asked about once. */
+export const mapRound = (scope: Topic[], p: Progress): Card[] =>
+  shuffle(firstOf(8, (x) => x.place.name, inTurn(lessonsFor('map', scope, p).flatMap(mappedIn), 8, (x) => placeKey(x.place, x.told ? x.topicId : undefined), p))).map((x) =>
+    placeCard(mapQuestion(x.topicId, x.place, x.told)));
+
+/** Up to three hands of events, none dealt twice. */
 export function timelineRound(scope: Topic[], p: Progress): Card[] {
-  const of = (t: Topic) => TIMELINE.filter((e) => e.topicId === t.id);
-  let pool = scope.filter((t) => topicStarted(p, t)).flatMap(of);
+  const events = datedIn(lessonsFor('timeline', scope, p));
+  const count = HAND * Math.min(3, Math.floor(events.length / HAND));
+  const ranked = inTurn(events, count, eventKey, p);
+  // Those to be asked now are mixed first, so that what was missed together is not all dealt together again.
+  let pool = [...shuffle(ranked.slice(0, count)), ...ranked.slice(count)];
   const hands: TimelineEvent[][] = [];
-  const deal = () => {
+  while (hands.length < 3) {
     const hand = drawHand(pool);
-    if (hand.length < HAND) return false;
+    if (hand.length < HAND) break;
     hands.push(hand);
     pool = pool.filter((e) => !hand.includes(e));
-    return true;
-  };
-  while (hands.length < 3 && deal());
-  for (const t of scope) {
-    if (hands.length) break;
-    if (topicStarted(p, t)) continue;
-    pool.push(...of(t));
-    deal();
   }
   return hands.map(datesCard);
 }
 
-/** Three objections from one lesson, each followed as far as the conversation goes. */
-export function volleyRound(topic: Topic): Card[] {
+/** Three objections from one lesson, each followed as far as the conversation goes, by way of what was missed or has not been asked. */
+export function volleyRound(topic: Topic, p: Pick<Progress, 'played'>): Card[] {
   const pool = exchangesOf(topic);
-  return shuffle(topic.objections).slice(0, 3).flatMap((o) => chainOf(o, topic)).map((e) => replyCard(ask(e, pool, 3)));
+  const ranked = inTurn(pool, 3, replyKey, p).map((e) => e.id);
+  const via = firstOf(3, rootOf, ranked);
+  return via
+    .flatMap((goal) => {
+      // At each turn, the comeback that leads to the goal, or past it the one to ask first.
+      const rank = (id: string) => (goal === id || goal.startsWith(`${id}.`) ? -1 : ranked.indexOf(id));
+      const pick = (ids: string[]) => ids.indexOf([...ids].sort((a, b) => rank(a) - rank(b))[0]);
+      return chainOf(topic.objections.find((o) => o.id === rootOf(goal))!, topic, pick);
+    })
+    .map((e) => replyCard(ask(e, pool, 3)));
+}
+
+/** The lesson for a volley when none is chosen: one not yet played, or else the one left longest. */
+export function volleyLesson(lessons: Topic[], { played }: Pick<Progress, 'played'>): Topic {
+  const last = (t: Topic) => Math.max(0, ...exchangesOf(t).map((e) => played[replyKey(e)]?.at ?? 0));
+  const when = new Map(lessons.map((t) => [t, last(t)]));
+  return shuffle(lessons).sort((a, b) => when.get(a)! - when.get(b)!)[0];
 }
 
 /** Ten turns from a whole section in random order, so each comeback says what it answers. */

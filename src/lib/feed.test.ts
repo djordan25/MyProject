@@ -5,7 +5,8 @@ import { ARGUMENTS } from '../content/games';
 import { VERSE_GAPS } from '../content/verseGaps';
 import { AWARDS, nearestAward, newAwards } from './awards';
 import { asks, isReturn, objectionCard, quizCard, record, type Answer, type Card, type CardOf } from './cards';
-import { answered, ASKING, buildFeed, buildLesson, ENOUGH_ASKED, feedReviews, lessonShare, minutesFor, PARTS, planFor, ROUND, standsAlone, withReturn } from './feed';
+import { dueItems, dueTotal } from './due';
+import { answered, ASKING, buildFeed, buildLesson, ENOUGH_ASKED, feedReviews, lessonShare, minutesFor, PARTS, planFor, readingCards, REVIEWS, ROUND, standsAlone, withReturn } from './feed';
 import { ahead, answerCard, clearFeed, firstLeft, left, moveTo, newLesson, newRound, nextFrom, nextLeft, openRound, rightIn, savedRound, saveRound, settle, type Round } from './feedState';
 import { nextUp } from './nextUp';
 import { ideaKey, topicCleared } from './path';
@@ -85,16 +86,55 @@ describe('a round of the feed', () => {
     expect(found).toBeGreaterThan(0);
   });
 
-  it('weaves in up to four cards that are due, and still makes room for the lesson', () => {
-    const p = allDue(topics.slice(20, 24));
-    const due = feedReviews(p, 'skeptic', NOW);
-    expect(due).toHaveLength(4);
-    const cards = buildFeed(p, 'skeptic', NOW);
-    const keys = new Set(cards.map((c) => c.key));
-    expect(due.filter((c) => c.kind === 'objection').every((c) => keys.has(c.key))).toBe(true);
-    expect(cards.length).toBeLessThanOrEqual(ROUND);
-    expect(cards.filter((c) => c.kind === 'idea').length).toBeGreaterThan(0);
+  it('weaves in what is due, more of it when more is waiting, and still makes room for the lesson', () => {
+    const { quiz, objections } = topics.find((t) => t.objections.length > 2)!;
+    const few: Progress = { ...emptyProgress(), drills: { [objections[0].id]: 'got', [objections[1].id]: 'got', [objections[2].id]: 'got' }, quizLog: Object.fromEntries(quiz.slice(0, 6).map((q) => [q.id, 1])) };
+    for (const [p, reviews] of [[few, REVIEWS.few], [allDue(topics.slice(20, 24)), REVIEWS.most]] as const) {
+      const due = feedReviews(p, 'skeptic', NOW);
+      expect(due).toHaveLength(reviews);
+      expect(due.filter((c) => c.kind === 'objection')).toHaveLength(Math.ceil(reviews / 2));
+      const cards = buildFeed(p, 'skeptic', NOW);
+      const keys = new Set(cards.map((c) => c.key));
+      expect(due.every((c) => keys.has(c.key))).toBe(true);
+      expect(cards.length).toBeLessThanOrEqual(ROUND);
+      expect(cards.filter(asks).length).toBeLessThanOrEqual(ASKING);
+      expect(cards.filter((c) => c.kind === 'idea').length).toBeGreaterThan(0);
+    }
     expect(feedReviews(emptyProgress(), 'skeptic', NOW)).toEqual([]);
+  });
+
+  it('goes on with the lesson however much is waiting', () => {
+    const first = nextUp(emptyProgress(), 'skeptic');
+    const lesson = first?.kind === 'topic' ? first.topic : topics[0];
+    progress.importJson(JSON.stringify(allDue(topics.filter((t) => t !== lesson))));
+    let days = 0;
+    while (!topicCleared(currentProgress(), lesson) && days < 20) {
+      vi.setSystemTime(NOW + days++ * DAY);
+      const p = currentProgress();
+      const r = newRound('skeptic');
+      const met = (c: Card) => ('id' in c && c.id ? p.quizLog[c.id] !== undefined || Boolean(p.drills[c.id]) : false);
+      expect(r.cards.filter((c) => asks(c) && 'topicId' in c && c.topicId === lesson.id && !met(c)).length, `day ${days}`).toBeGreaterThan(0);
+      play(r);
+    }
+    expect(days).toBeLessThan(16);
+  });
+
+  it('leaves room beside the most reviews for the longest part of any lesson', () => {
+    for (const t of topics) t.lesson.forEach((_, i) => expect(readingCards(t, i).length + 2, `${t.id} ${i}`).toBeLessThanOrEqual(ROUND - REVIEWS.most));
+  });
+
+  it('does not let reviews pile up on someone who does the day’s cards and no more', () => {
+    // Before the reviews grew with what was waiting, over a hundred were by now.
+    for (let d = 0; d < 45; d++) {
+      vi.setSystemTime(NOW + d * DAY);
+      const n = nextUp(currentProgress(), 'skeptic');
+      if (n?.kind === 'boss') progress.recordBoss(n.step.key, 1);
+      let i = 0;
+      play(newRound('skeptic'), (c) => (i++ % 8 === 7 ? bad(c) : good(c)));
+    }
+    vi.setSystemTime(NOW + 45 * DAY);
+    expect(dueTotal(dueItems(topics, currentProgress()))).toBeLessThan(60);
+    expect(topics.filter((t) => topicCleared(currentProgress(), t)).length).toBeGreaterThan(2);
   });
 
   it('never asks more than a dozen questions, even with nothing left to read', () => {

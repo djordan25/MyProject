@@ -527,6 +527,8 @@ mark { background: var(--ed-color-brand-bg-strong); color: inherit; border-radiu
 .map-land { fill: var(--ed-color-surface-1); stroke: var(--ed-color-hairline-strong); stroke-linejoin: round; }
 .map-route { fill: none; stroke: var(--at-rubric); stroke-linecap: round; }
 .map-leader { stroke: var(--ed-color-text-secondary); }
+.map-land.border { fill: none; }
+.map-land.lake { fill: var(--ed-color-brand-bg-strong); }
 .map-dot { fill: var(--at-rubric); }
 .map-badge { fill: var(--ed-color-brand); stroke: var(--ed-color-surface-1); }
 .map-num { fill: var(--ed-color-brand-contrast, #fff); font-family: var(--ed-font-mono); font-weight: var(--ed-font-weight-semibold); }
@@ -796,6 +798,7 @@ p.focus-line { margin-top: var(--ed-space-5); font-size: var(--ed-font-size-sm);
   font-weight: var(--ed-font-weight-semibold); line-height: 1.2; text-align: center; text-decoration: none; overflow-wrap: anywhere; -webkit-tap-highlight-color: transparent; transition: background var(--ed-transition-base);
 }
 .tile:is(:hover, :active) { background: var(--ed-color-row-hover); }
+.tile.shut { background: none; color: var(--ed-color-text-muted); }
 .tile small { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; color: var(--ed-color-text-muted); }
 .tile-icon { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--ed-swipe-ground); color: #fff; }
 .tile-icon.plain { background: var(--ed-color-surface-2); color: var(--ed-color-brand); }

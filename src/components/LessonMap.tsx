@@ -1,8 +1,8 @@
 import { useMemo } from 'react';
 import type { Topic } from '../content';
-import { MAP_LAND } from '../content/mapLand';
 import { MAPS, ROUTES, placeNamed, type Place } from '../content/maps';
 import { layoutMap } from '../lib/mapLayout';
+import MapGround from './MapGround';
 
 /** The places a lesson names, numbered on a map of the region, with the key beneath. */
 export default function LessonMap({ topic }: { topic: Topic }) {
@@ -16,8 +16,7 @@ export default function LessonMap({ topic }: { topic: Topic }) {
   return (
     <figure className="lesson-map">
       <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="img" aria-label={`Map showing ${places.map((p) => p.name).join(', ')}`}>
-        <rect className="map-sea" x={view.x} y={view.y} width={view.w} height={view.h} />
-        <path className="map-land" d={MAP_LAND} strokeWidth={0.25 * u} />
+        <MapGround view={view} />
         {from && to && (
           <path className="map-route" d={`M${from.x} ${from.y} Q${(from.x + to.x) / 2 + 6 * u} ${(from.y + to.y) / 2} ${to.x} ${to.y}`} strokeWidth={0.7 * u} strokeDasharray={`${1.6 * u} ${1.4 * u}`} />
         )}
@@ -39,7 +38,7 @@ export default function LessonMap({ topic }: { topic: Topic }) {
           {places.map((p) => <li key={p.name}>{p.name}</li>)}
         </ol>
         {route && <p className="map-route-key"><span aria-hidden /> {route.label}: {route.from} to {route.to}</p>}
-        <p className="muted">Coastlines from Natural Earth; places from OpenStreetMap and the Pleiades gazetteer. Positions are approximate.</p>
+        <p className="muted">{view.usa ? 'Coastlines and state lines from Natural Earth; places from OpenStreetMap.' : 'Coastlines from Natural Earth; places from OpenStreetMap and the Pleiades gazetteer.'} Positions are approximate.</p>
       </figcaption>
     </figure>
   );

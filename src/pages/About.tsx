@@ -24,8 +24,8 @@ export default function About() {
         </p>
         <p>
           Each quiz draws ten questions at random from the topic’s bank and shuffles the answers, so a second attempt
-          is a different test. The mixed quiz and the games draw from the lessons you have started, and from the next ones
-          only when those are too few.
+          is a different test. The mixed quiz and the games ask only about lessons you have started: what you missed comes back
+          first, then what you have not been asked. A game stays closed until those lessons can fill a round of it.
         </p>
         <p>
           The Islam Specialization has sub-tracks for the groups you are most likely to meet: Sunni and Shia Muslims,

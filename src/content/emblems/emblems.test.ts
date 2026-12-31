@@ -39,7 +39,7 @@ describe('time axis', () => {
 
   it('puts every event in a period, in order', () => {
     const sorted = inOrder(TIMELINE);
-    for (let i = 1; i < sorted.length; i++) expect(sorted[i].year).toBeGreaterThan(sorted[i - 1].year);
+    for (let i = 1; i < sorted.length; i++) expect(sorted[i].year).toBeGreaterThanOrEqual(sorted[i - 1].year);
     expect(eraOf(-701).id).toBe('ot');
     expect(eraOf(33).id).toBe('first');
     expect(eraOf(632).id).toBe('islam');

@@ -21,19 +21,19 @@ export function dueIn<T extends { id: string }>(bank: readonly T[], p: Pick<Prog
 /**
  * Draws `count` questions for one attempt, in random order. Reviews come first, up to half the round so an attempt
  * is never all repeats: missed questions, then right ones whose review date has come. Then questions never asked,
- * then the rest of the reviews, then questions not yet due (soonest first). Within missed and unseen the pick is random.
+ * then the rest of the reviews, then questions not yet due (soonest first). Among equals the pick is random.
  */
-export function drawQuestions(
-  bank: readonly QuizQuestion[],
+export function drawQuestions<T extends { id: string }>(
+  bank: readonly T[],
   count: number,
   p: Pick<Progress, 'quizLog' | 'quizDue'>,
   now = Date.now(),
-): QuizQuestion[] {
+): T[] {
   const log = p.quizLog ?? {};
   const missed = shuffle(bank.filter((q) => log[q.id] === 0));
   const due = dueIn(bank, p, now).filter((q) => log[q.id] === 1);
   const unseen = shuffle(bank.filter((q) => log[q.id] === undefined));
-  const later = bank
+  const later = shuffle(bank)
     .filter((q) => log[q.id] === 1 && !questionDue(p, q.id, now))
     .sort((a, b) => (p.quizDue?.[a.id]?.due ?? 0) - (p.quizDue?.[b.id]?.due ?? 0));
   const n = Math.min(count, bank.length);

@@ -1,13 +1,14 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { getTopic, getTrack, topics, topicsInTrack, type Topic } from '../content';
 import { TIMELINE } from '../content/games';
-import { asks, nextOpen, placed, record, recallCard, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
+import { asks, eventKey, nextOpen, placed, record, recallCard, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
 import { newAwards } from './awards';
 import { drawExam, examLessons } from './exam';
+import { exchangesOf } from './games';
 import { orderedTopics } from './profile';
-import { currentProgress, emptyProgress, progress, type Progress } from './progress';
+import { answerRecorded, currentProgress, emptyProgress, progress, type Progress } from './progress';
 import { recallItems, wordMatches } from './recall';
-import { begunIn, buildRound, challengeRound, draw, drawObjections, drillCards, dueCards, mapRound, memoryRound, mixedRound, quizRound, sortRound, timelineRound, volleyRound, volleyScore } from './rounds';
+import { begunIn, buildRound, challengeRound, drawObjections, drillCards, dueCards, inTurn, lessonsUntil, mapRound, memoryRound, mixedRound, quizRound, sortRound, timelineRound, volleyLesson, volleyRound, volleyScore, type GameId } from './rounds';
 import { buildDueSession } from './session';
 
 const DAY = 864e5;
@@ -15,7 +16,7 @@ const path = orderedTopics('skeptic');
 /** Someone who has read the first `n` lessons of the path. */
 const after = (n: number): Progress => ({ ...emptyProgress(), lessonsRead: Object.fromEntries(path.slice(0, n).map((t) => [t.id, true])) });
 const lessonsOf = (cards: Card[]) => new Set(cards.flatMap((c) => ('topicId' in c && c.topicId ? [c.topicId] : [])));
-const eventsOf = (c: Card) => c.key.slice(2).split(',').map((id) => TIMELINE.find((e) => e.id === id)!);
+const eventsOf = (c: Card) => c.key.split(',').map((key) => TIMELINE.find((e) => eventKey(e) === key)!);
 const times = (n: number, f: () => void) => Array.from({ length: n }, f);
 
 /** The right answer to any card. */
@@ -32,6 +33,12 @@ export const good = (c: Card): Answer => {
 
 const GAMES = { sort: sortRound, build: buildRound, map: mapRound, timeline: timelineRound };
 
+/** Everything asked is in a lesson begun. An event may be dated in several, and one of them is enough. */
+const expectOnly = (begun: Set<string>, game: string, cards: Card[]) => {
+  if (game === 'timeline') for (const e of cards.flatMap(eventsOf)) expect([e.topicId, ...(e.also ?? [])].some((id) => begun.has(id)), e.id).toBe(true);
+  else for (const id of lessonsOf(cards)) expect(begun, game).toContain(id);
+};
+
 describe('what a round draws on', () => {
   it('stays inside the lessons begun once they hold enough', () => {
     const p = after(20);
@@ -39,7 +46,7 @@ describe('what a round draws on', () => {
     times(20, () => {
       for (const [name, make] of Object.entries(GAMES)) {
         const cards = make(path, p);
-        for (const id of name === 'timeline' ? cards.flatMap(eventsOf).map((e) => e.topicId) : lessonsOf(cards)) expect(begun, name).toContain(id);
+        expectOnly(begun, name, cards);
       }
       expect(sortRound(path, p)).toHaveLength(8);
       expect(buildRound(path, p)).toHaveLength(6);
@@ -48,19 +55,20 @@ describe('what a round draws on', () => {
     });
   });
 
-  it('gives anyone a round at any point on the path, reaching ahead only as far as it must', () => {
-    for (let n = 0; n <= path.length; n++) {
-      const p = after(n);
-      for (const [name, make] of Object.entries(GAMES)) {
+  it('keeps a game closed until the lessons begun can fill a round, says when it opens, and never reaches ahead', () => {
+    for (const [name, make] of Object.entries(GAMES)) {
+      const opens = lessonsUntil(name as GameId, path, after(0));
+      for (let n = 0; n <= path.length; n++) {
+        const p = after(n);
+        const begun = new Set(path.slice(0, n).map((t) => t.id));
         const cards = make(path, p);
-        expect(cards.length, `${name} after ${n}`).toBeGreaterThanOrEqual(name === 'timeline' ? 1 : name === 'build' ? 4 : 5);
+        expect(lessonsUntil(name as GameId, path, p), `${name} after ${n}`).toBe(Math.max(0, opens - n));
+        if (n < opens) expect(cards, `${name} after ${n}`).toEqual([]);
+        else expect(cards.length, `${name} after ${n}`).toBeGreaterThanOrEqual(name === 'timeline' ? 1 : name === 'build' ? 3 : 5);
         expect(new Set(cards.map((c) => c.key)).size, name).toBe(cards.length);
+        expectOnly(begun, name, cards);
       }
     }
-    // One lesson in: its own arguments are all there, and the others come from the very next lesson.
-    const [first, second] = path;
-    const seen = lessonsOf(sortRound(path, after(1)));
-    expect([...seen].sort()).toEqual([first.id, second.id].sort());
   });
 
   it('starts with the first lesson of whichever path the learner is on', () => {
@@ -71,8 +79,6 @@ describe('what a round draws on', () => {
   });
 
   it('never draws the same thing twice, even where two lessons share it', () => {
-    const shared = draw([path[0], path[1]], after(2), () => ['a', 'b', 'c'], 8, 5, (x) => x);
-    expect(shared.sort()).toEqual(['a', 'b', 'c']);
     times(30, () => {
       const places = mapRound(path, after(30)).map((c) => (c as CardOf<'place'>).options[(c as CardOf<'place'>).answer]);
       expect(new Set(places).size).toBe(places.length);
@@ -82,9 +88,90 @@ describe('what a round draws on', () => {
   });
 });
 
+describe('what a game asks next', () => {
+  const play = (cards: Card[], p: Progress, at: number, right = true): Progress => {
+    const played = { ...p.played };
+    let marks: Pick<Progress, 'quizLog' | 'quizDue'> = p;
+    for (const c of cards) for (const k of c.kind === 'judge' ? [c.id] : c.key.split(',')) {
+      if (c.kind === 'judge') marks = answerRecorded(marks, k, right, Date.now());
+      else played[k] = { at, right };
+    }
+    return { ...p, ...marks, played };
+  };
+  const keys = (cards: Card[]) => cards.flatMap((c) => c.key.split(','));
+
+  it('is what was missed, for up to half of it, then what was never asked, then what was asked longest ago', () => {
+    const at = (n: number, right = true) => ({ at: n, right });
+    const played = { old: at(1), older: at(0), new: at(9), m1: at(2, false), m2: at(3, false), m3: at(4, false) };
+    times(20, () => {
+      const order = inTurn(['old', 'm1', 'x', 'new', 'm2', 'older', 'y', 'm3'], 4, (x) => x, { played });
+      const [a, b, c, d, ...rest] = order;
+      expect([a, b].every((x) => x.startsWith('m'))).toBe(true);
+      expect([c, d].sort()).toEqual(['x', 'y']);
+      expect(rest.filter((x) => !x.startsWith('m'))).toEqual(['older', 'old', 'new']);
+      expect(new Set(order).size).toBe(8);
+    });
+  });
+
+  it('is new while there is anything new, in every game', () => {
+    times(10, () => {
+      for (const [name, make] of Object.entries(GAMES)) {
+        let p = after(30);
+        const first = make(path, p);
+        p = play(first, p, 1);
+        const second = make(path, p);
+        expect(keys(second).filter((k) => keys(first).includes(k)), name).toEqual([]);
+      }
+      const topic = path[3];
+      let p = after(4);
+      const seen = new Set<string>();
+      // Three rounds of three lines never repeat a line of conversation while the lesson has another.
+      times(3, () => {
+        const cards = volleyRound(topic, p);
+        expect(cards.some((c) => !seen.has(c.key))).toBe(true);
+        p = play(cards, p, seen.size);
+        cards.forEach((c) => seen.add(c.key));
+      });
+    });
+  });
+
+  it('brings back what was missed in the next round', () => {
+    times(10, () => {
+      for (const [name, make] of Object.entries(GAMES)) {
+        const first = make(path, after(30));
+        const again = make(path, play(first, after(30), 1, false));
+        const back = keys(again).filter((k) => keys(first).includes(k)).length;
+        expect(back, name).toBeGreaterThan(0);
+        expect(back, name).toBeLessThan(keys(again).length);
+      }
+      const missed = volleyRound(path[3], emptyProgress()).at(-1)!;
+      const p = { played: { [missed.key]: { at: 1, right: false } } };
+      expect(volleyRound(path[3], p).map((c) => c.key)).toContain(missed.key);
+    });
+  });
+
+  it('asks every comeback of a lesson within a few volleys, and takes the lessons in turn', () => {
+    for (const topic of path.slice(0, 6)) {
+      let p = emptyProgress();
+      for (let n = 1; n <= 16; n++) p = play(volleyRound(topic, p), p, n);
+      const left = exchangesOf(topic).filter((e) => !p.played[`e:${e.id}`]);
+      expect(left.length, topic.id).toBe(0);
+    }
+    const lessons = path.slice(0, 3);
+    let p = after(3);
+    const chosen = [1, 2, 3].map((n) => {
+      const t = volleyLesson(lessons, p);
+      p = play(volleyRound(t, p), p, n);
+      return t;
+    });
+    expect(new Set(chosen).size).toBe(3);
+    expect(volleyLesson(lessons, p)).toBe(chosen[0]);
+  });
+});
+
 describe('the cards themselves', () => {
   const everyKind = (): Card[] => [
-    ...topics.flatMap((t) => [...recallItems(t).map(recallCard), ...volleyRound(t), ...drillCards(t.objections.map((objection) => ({ objection, topic: t })), true)]),
+    ...topics.flatMap((t) => [...recallItems(t).map(recallCard), ...volleyRound(t, emptyProgress()), ...drillCards(t.objections.map((objection) => ({ objection, topic: t })), true)]),
     ...sortRound(path, after(99)), ...buildRound(path, after(99)), ...mapRound(path, after(99)), ...timelineRound(path, after(99)), ...quizRound(topics.flatMap((t) => t.quiz), 200, emptyProgress()),
   ];
 
@@ -110,7 +197,7 @@ describe('the cards themselves', () => {
   it('never offer the same words twice among their options', () => {
     const p = after(65);
     times(8, () => {
-      const all = [...Object.values(GAMES).flatMap((make) => make(path, p)), ...path.flatMap(volleyRound), ...memoryRound(path, 400, p), ...quizRound(path.flatMap((t) => t.quiz), 2000, p), ...challengeRound(path)];
+      const all = [...Object.values(GAMES).flatMap((make) => make(path, p)), ...path.flatMap((t) => volleyRound(t, p)), ...memoryRound(path, 400, p), ...quizRound(path.flatMap((t) => t.quiz), 2000, p), ...challengeRound(path)];
       for (const c of all) if ('options' in c) expect(new Set(c.options).size, c.key).toBe(c.options.length);
     });
   });
@@ -175,7 +262,7 @@ describe('conversations', () => {
       expect(c.options).toHaveLength(4);
       expect(Boolean(c.earlier)).toBe(c.comeback);
     }
-    for (const c of volleyRound(topic) as CardOf<'reply'>[]) expect([c.options.length, c.earlier]).toEqual([3, undefined]);
+    for (const c of volleyRound(topic, emptyProgress()) as CardOf<'reply'>[]) expect([c.options.length, c.earlier]).toEqual([3, undefined]);
   });
 
   it('score a rally by the run and the time left, and start the run again after a miss', () => {
@@ -307,12 +394,17 @@ describe('answers on the record', () => {
     record(quiz, quiz.answer);
     expect(currentProgress().quizLog).toEqual({ [quiz.id]: 1 });
     expect(currentProgress().xp).toBe(2);
-    const [judge] = sortRound(path, emptyProgress()) as CardOf<'judge'>[];
+    const [judge] = sortRound(path, after(9)) as CardOf<'judge'>[];
     record(judge, 'none');
     expect(currentProgress().quizLog[judge.id]).toBe(0);
-    const before = currentProgress();
-    for (const c of [...volleyRound(topics[0]), ...mapRound(path, emptyProgress()), ...timelineRound(path, emptyProgress()), ...buildRound(path, emptyProgress())]) record(c, good(c));
-    expect(currentProgress()).toBe(before);
+    const { played, ...before } = currentProgress();
+    expect(played).toEqual({});
+    const cards = [volleyRound(topics[0], emptyProgress()), mapRound(path, after(20)), timelineRound(path, after(20)), buildRound(path, after(20))];
+    for (const c of cards.flat()) record(c, good(c));
+    const { played: now, ...rest } = currentProgress();
+    expect(rest).toEqual(before);
+    expect(Object.values(now).every((x) => x.right)).toBe(true);
+    expect(Object.keys(now)).toHaveLength(cards.flat().reduce((n, c) => n + (c.kind === 'order' ? c.items.length : 1), 0));
   });
 
   it('count a solid reply to any comeback, however deep, toward holding your ground', () => {

@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
-import { MAP_LAND } from '../content/mapLand';
 import { isReturn, placed, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { openingSpeech, say, sayCard, type Speech } from '../lib/cardSpeech';
 import { snippet } from '../lib/games';
@@ -19,6 +18,7 @@ import ArgumentDiagram from './ArgumentDiagram';
 import CardVoice from './CardVoice';
 import Emblem from './Emblem';
 import Finale from './Finale';
+import MapGround from './MapGround';
 import NotSaved from './NotSaved';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
@@ -549,11 +549,13 @@ function BuildCard(props: CardProps<CardOf<'build'>>) {
 
 function PlaceCard(props: CardProps<CardOf<'place'>>) {
   const asked = useId();
-  const { card: { view, options, answer: at }, answer, onAnswer, onNext, onSkip } = props;
+  const { card: { view, clue, fact, options, answer: at }, answer, onAnswer, onNext, onSkip } = props;
   const { u } = view;
   const name = options[at];
-  const mark = view.pins.find((pin) => pin.place.name === name)!;
-  const actions = answer !== undefined ? (
+  const done = answer !== undefined;
+  // Told by what happened there, a place is only marked once it has been named.
+  const mark = done || !clue ? view.pins.find((pin) => pin.place.name === name) : undefined;
+  const actions = done ? (
     <>
       <p className="fask" data-ed-glide="text" role="status">{answer === at ? `That’s it: ${name}.` : `Not ${options[answer as number]}. This is ${name}.`}</p>
       <Next onNext={onNext} />
@@ -566,17 +568,17 @@ function PlaceCard(props: CardProps<CardOf<'place'>>) {
   );
   return (
     <Shell {...props} actions={actions}>
-      <h2 id={asked}>Which place is marked?</h2>
+      <h2 id={asked}>{clue ? 'Which place is this?' : 'Which place is marked?'}</h2>
+      {clue && <p className="flead">{clue}</p>}
       <figure className="lesson-map fmap">
-        <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="img" aria-label="A map of the region with one place marked">
-          <rect className="map-sea" x={view.x} y={view.y} width={view.w} height={view.h} />
-          <path className="map-land" d={MAP_LAND} strokeWidth={0.25 * u} />
+        <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="img" aria-label={mark ? 'A map of the region with one place marked' : 'A map of the region'}>
+          <MapGround view={view} />
           {view.pins.filter((pin) => pin !== mark).map((pin) => <circle key={pin.place.name} className="map-other" cx={pin.x} cy={pin.y} r={1.1 * u} />)}
-          <circle className="map-ring" cx={mark.x} cy={mark.y} r={4.2 * u} strokeWidth={0.7 * u} />
-          <circle className="map-dot" cx={mark.x} cy={mark.y} r={1.8 * u} />
+          {mark && <circle className="map-ring" cx={mark.x} cy={mark.y} r={4.2 * u} strokeWidth={0.7 * u} />}
+          {mark && <circle className="map-dot" cx={mark.x} cy={mark.y} r={1.8 * u} />}
         </svg>
       </figure>
-      <p className="fnote">The gray dots are other places in the same lesson.</p>
+      {done && fact ? !clue && <p className="fwhy">{fact}</p> : <p className="fnote">{mark ? 'The gray dots are other places in the same lesson.' : 'It is one of the gray dots, each a place in the same lesson.'}</p>}
     </Shell>
   );
 }

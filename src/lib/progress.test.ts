@@ -9,7 +9,8 @@ describe('spaced repetition', () => {
     expect(a).toEqual({ due: dayStart(0, 1), streak: 1 });
     const b = nextReview(a, 'got', 0);
     expect(b).toEqual({ due: dayStart(0, 3), streak: 2 });
-    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(dayStart(0, 30));
+    expect(nextReview({ due: 0, streak: 4 }, 'got', 0).due).toBe(dayStart(0, 30));
+    expect(nextReview({ due: 0, streak: 9 }, 'got', 0).due).toBe(dayStart(0, 120));
     expect(nextReview(b, 'review', 5)).toEqual({ due: 5, streak: 0 });
   });
 
@@ -85,12 +86,13 @@ describe('a record that cannot be quite right', () => {
   it('loses only its damaged entries', () => {
     const data = {
       ...emptyProgress(), xp: 1e400, confidence: { a: 'solid', b: 'very' }, drills: { a: 'got', b: 5 }, xpDays: { '2026-12-01': '5', '2026-12-02': 7 },
-      review: { a: { due: 'never', streak: 1 }, b: { due: 5, streak: 1 }, c: null }, days: ['2026-12-01', 4], conversations: [{ date: '2026-12-01', who: 'Sam', notes: 'Long talk' }, 'x'],
+      review: { a: { due: 'never', streak: 1 }, b: { due: 5, streak: 1 }, c: null }, played: { a: { at: 1, right: 'yes' }, b: { at: 1, right: false } }, days: ['2026-12-01', 4], conversations: [{ date: '2026-12-01', who: 'Sam', notes: 'Long talk' }, 'x'],
     };
     expect(progress.importJson(JSON.stringify(data).replace('"xp":null', '"xp":1e400'))).toBe(true);
     const p = JSON.parse(progress.exportJson()) as Progress;
     progress.reset();
-    expect(p).toMatchObject({ xp: 0, confidence: { a: 'solid' }, drills: { a: 'got' }, xpDays: { '2026-12-02': 7 }, review: { b: { due: 5, streak: 1 } }, days: ['2026-12-01'] });
+    expect(p).toMatchObject({ xp: 0, confidence: { a: 'solid' }, drills: { a: 'got' }, xpDays: { '2026-12-02': 7 }, review: { b: { due: 5, streak: 1 } }, played: { b: { at: 1, right: false } }, days: ['2026-12-01'] });
+    expect(Object.keys(p.played)).toEqual(['b']);
     expect([Object.keys(p.confidence), Object.keys(p.drills), Object.keys(p.xpDays), Object.keys(p.review)]).toEqual([['a'], ['a'], ['2026-12-02'], ['b']]);
     expect(p.conversations).toEqual([{ id: 'mended-0', date: '2026-12-01', who: 'Sam', notes: 'Long talk', next: '', objectionIds: [] }]);
   });
@@ -102,7 +104,7 @@ describe('confidence ratings', () => {
     expect(nextReview({ due: 0, streak: 3 }, 'shaky', 0)).toEqual({ due: dayStart(0, 1), streak: 0 });
     expect(nextReview({ due: 0, streak: 1 }, 'solid', 0)).toEqual({ due: dayStart(0, 3), streak: 2 });
     expect(nextReview(undefined, 'teach', 0)).toEqual({ due: dayStart(0, 14), streak: 4 });
-    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 30), streak: 6 });
+    expect(nextReview({ due: 0, streak: 4 }, 'teach', 0)).toEqual({ due: dayStart(0, 60), streak: 6 });
     expect(daysTo(reviewAfter(emptyProgress(), 'a', 'solid').due)).toBe(1);
   });
 

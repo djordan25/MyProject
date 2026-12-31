@@ -48,8 +48,10 @@ export interface Progress {
   games: Record<string, number>;
   /** The last result for each quiz question answered: 1 right, 0 missed. Missed questions come back first. */
   quizLog: Record<string, number>;
-  /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, then 30 days. */
+  /** When each answered quiz question is next due: missed ones at once, right ones after 1, 3, 7, 14, 30, 60, then 120 days. */
   quizDue: Record<string, ReviewState>;
+  /** What the games have asked and no schedule covers (replies, argument steps, places, events): when it was last answered, and whether it was right. */
+  played: Record<string, Played>;
   /** Lesson ideas met in the daily feed, keyed topicId:section. */
   ideas: Record<string, boolean>;
   /** Rounds of the daily feed finished with every card answered. */
@@ -77,9 +79,14 @@ export interface ReviewState {
   streak: number;
 }
 
+export interface Played {
+  at: number;
+  right: boolean;
+}
+
 const DAY = 24 * 60 * 60 * 1000;
 /** Days until the next review after 1, 2, 3… correct answers in a row. */
-const INTERVALS = [1, 3, 7, 14, 30];
+const INTERVALS = [1, 3, 7, 14, 30, 60, 120];
 
 export function localDate(t: number): string {
   const d = new Date(t);
@@ -109,7 +116,7 @@ function nextStep(prev: ReviewState | undefined, rating: DrillRating | Confidenc
 }
 
 /**
- * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30 days.
+ * When an objection comes back. Again: now. Shaky: tomorrow, run reset. Solid: the next step of 1, 3, 7, 14, 30, 60, 120 days.
  * Could teach it: skips ahead to at least 14 days. A plain 'got' / 'review' counts as Solid / Again. It is due from the
  * start of its day, so that what was practiced in the evening is there the next morning.
  */
@@ -119,7 +126,7 @@ export function nextReview(prev: ReviewState | undefined, rating: DrillRating | 
 }
 
 /** Whether a review's date has come. One further off than any wait can be was set while the phone's clock was ahead, and is due too. */
-const dateCome = (r: ReviewState | undefined, now: number): boolean => !r || r.due <= now || r.due > now + 31 * DAY;
+const dateCome = (r: ReviewState | undefined, now: number): boolean => !r || r.due <= now || r.due > now + (INTERVALS.at(-1)! + 1) * DAY;
 
 /**
  * An objection's review after a rating. One known already that is said well again before its date keeps that date, so that
@@ -226,7 +233,7 @@ let gainEvent: GainEvent | null = null;
 
 /**
  * The quiz record after one answer. A miss is due again at once and restarts the run. A right answer moves the
- * question to its next step (1, 3, 7, 14, 30 days) only when it was due or new, so repeating it early does not rush it.
+ * question to its next step (1, 3, 7, 14, 30, 60, 120 days) only when it was due or new, so repeating it early does not rush it.
  */
 export function answerRecorded(p: Pick<Progress, 'quizLog' | 'quizDue'>, questionId: string, right: boolean, now: number): Pick<Progress, 'quizLog' | 'quizDue'> {
   const prev = p.quizDue?.[questionId];
@@ -252,7 +259,7 @@ export function isDue(p: Progress, objectionId: string, now = Date.now()): boole
 const KEY = 'apologetics-progress-v1';
 const empty: Progress = {
   lessonsRead: {}, quizBest: {}, drills: {}, review: {}, notes: {}, confidence: {}, days: [], verses: [], conversations: [],
-  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, ideas: {}, rounds: 0, recovered: 0,
+  xp: 0, xpDays: {}, freezes: MAX_FREEZES, frozen: [], bosses: {}, exams: {}, games: {}, quizLog: {}, quizDue: {}, played: {}, ideas: {}, rounds: 0, recovered: 0,
 };
 
 const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ? 'null' : typeof x);
@@ -260,10 +267,11 @@ const kindOf = (x: unknown): string => (Array.isArray(x) ? 'list' : x === null ?
 const isNumber = (x: unknown): boolean => Number.isFinite(x);
 const isText = (x: unknown): x is string => typeof x === 'string';
 const isReview = (x: unknown): boolean => kindOf(x) === 'object' && isNumber((x as ReviewState).due) && isNumber((x as ReviewState).streak);
+const isPlayed = (x: unknown): boolean => kindOf(x) === 'object' && isNumber((x as Played).at) && typeof (x as Played).right === 'boolean';
 /** What each entry of a list or a table in the record must be. */
 const ENTRY: Partial<Record<keyof Progress, (x: unknown) => boolean>> = {
   lessonsRead: (x) => x === true, ideas: (x) => x === true, notes: isText, awards: isText, days: isText, frozen: isText, verses: isText,
-  quizBest: isNumber, xpDays: isNumber, bosses: isNumber, exams: isNumber, games: isNumber, quizLog: isNumber, review: isReview, quizDue: isReview,
+  quizBest: isNumber, xpDays: isNumber, bosses: isNumber, exams: isNumber, games: isNumber, quizLog: isNumber, review: isReview, quizDue: isReview, played: isPlayed,
   drills: (x) => x === 'got' || x === 'review', confidence: (x) => CONFIDENCE.some((c) => c.id === x), conversations: (x) => kindOf(x) === 'object',
 };
 /** What the learner wrote about a conversation is worth keeping even where some of it is missing. */
@@ -355,6 +363,9 @@ export const progress = {
     const recovered = state.recovered + (right && state.quizLog[questionId] === 0 ? 1 : 0);
     set({ ...state, ...answerRecorded(state, questionId, right, now), recovered });
   },
+  /** Records what a game's card asked, and whether each part of it was right, so that the next round can ask something else. */
+  recordPlayed: (results: Record<string, boolean>, at = Date.now()) =>
+    set({ ...state, played: { ...state.played, ...Object.fromEntries(Object.entries(results).map(([id, right]) => [id, { at, right }])) } }),
   /** Marks one idea from a lesson as met in the feed. */
   meetIdea: (key: string) => {
     if (!state.ideas[key]) set(touch({ ...state, ideas: { ...state.ideas, [key]: true } }));
