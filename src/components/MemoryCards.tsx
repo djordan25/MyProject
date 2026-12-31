@@ -1,15 +1,16 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { EdAnswerGroup, EdAnswerOption, EdIcon } from 'editorial-ui';
 import { isQuote } from '../content/memorize';
 import { wasRight, type CardOf } from '../lib/cards';
 import { say, sayCard } from '../lib/cardSpeech';
 import { buzz } from '../lib/haptics';
+import { showPart } from '../lib/keyboard';
 import { memoryOf, memoryTitle, type Memory } from '../lib/memory';
 import { currentProgress } from '../lib/progress';
 import {
-  compareRecall, firstLetters, firstStep, isCut, keyOf, LONG, phrases, STEPS, suggestFromRecall, tapCheck, tapped, wordCount, wordsOf, type Recall, type Step, type TapCheck,
+  compareRecall, firstLetters, firstStep, isCut, keyOf, LONG, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, wordCount, wordsOf, type Recall, type Step, type TapCheck,
 } from '../lib/verses';
-import { Ask, CardButton, Draft, Hint, Next, NoText, Pair, Quiet, Rate, Shell, Skip, Toggle, useAnswerShown, usePassages, type CardProps } from './cardParts';
+import { Ask, CardButton, Draft, Hint, mainButton, Next, NoText, Pair, Quiet, Rate, Shell, Skip, Toggle, useAnswerShown, usePassages, type CardProps } from './cardParts';
 
 /** Something being memorized, with its words: undefined until they have loaded, and null if they cannot be. */
 function useMemory(ref: string): Memory | null | undefined {
@@ -63,6 +64,9 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
   const [check, setCheck] = useState<Recall>();
   const { shown, hidden, show, hide } = useAnswerShown(answer !== undefined);
   const parts = useMemo(() => phrases(text), [text]);
+  // The place that has been reached stays clear of the buttons, which cover the end of a longer passage.
+  const spot = useRef<HTMLSpanElement>(null);
+  useEffect(() => { if (spot.current) showPart(spot.current); }, [taps, part]);
   const go = (by: number) => setStep(STEPS[STEPS.indexOf(step) + by]);
 
   const checked = (r: Recall) => {
@@ -81,7 +85,7 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
   const tap = (t: Tapping, n: number) => {
     const bank = bankOf(t);
     const { at, pieces } = t;
-    if (bank.tiles[n].key !== keyOf(pieces[at])) {
+    if (bank.tiles[n].key !== tileOf(pieces[at]).key) {
       buzz('miss');
       return setTaps({ ...t, missed: new Set(t.missed).add(at), wrong: { tile: n, times: (t.wrong?.times ?? 0) + 1 } });
     }
@@ -111,23 +115,28 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
 
   if (taps) {
     const bank = bankOf(taps);
-    const next = keyOf(taps.pieces[taps.at]);
+    const next = tileOf(taps.pieces[taps.at]).key;
+    const times = taps.wrong?.times ?? 0;
     return shell(
       <p key="taps" className={verseClass(text)}>
         {taps.pieces.slice(0, taps.at).map((w, i) => <span key={i} className={taps.missed.has(i) ? 'miss' : undefined}>{w}</span>)}
-        <span className="fgap" aria-hidden>{'\u00a0'}</span>
+        <span ref={spot} className="fgap" aria-hidden>{'\u00a0'}</span>
       </p>,
       <>
-        <Ask>{taps.wrong ? 'Not that one. What comes next?' : 'Tap the words in order.'}</Ask>
+        <Ask key="ask" live>{times > 1 ? 'Not that one. The right one is marked.' : times ? 'Not that one. What comes next?' : 'Tap the words in order.'}</Ask>
         <div className="ftiles" role="group" aria-label="Words to choose from">
-          {bank.tiles.map((t, n) => (
-            <button
-              key={n} type="button" aria-disabled={taps.used.has(n) || undefined} onClick={() => !taps.used.has(n) && tap(taps, n)}
-              className={taps.used.has(n) ? 'used' : taps.wrong?.tile === n ? `no no${taps.wrong.times % 2}` : taps.wrong && taps.wrong.times > 1 && t.key === next ? 'hint' : undefined}
-            >
-              {t.label}
-            </button>
-          ))}
+          {bank.tiles.map((t, n) => {
+            const used = taps.used.has(n);
+            const hint = !used && times > 1 && t.key === next;
+            return (
+              <button
+                key={n} type="button" aria-disabled={used || undefined} onClick={() => !used && tap(taps, n)}
+                className={used ? 'used' : hint ? 'hint' : taps.wrong?.tile === n ? `no no${times % 2}` : undefined}
+              >
+                {t.label}{hint && <span className="sr-only"> (this one)</span>}
+              </button>
+            );
+          })}
         </div>
         <Quiet onClick={() => setTaps(undefined)}>Go back</Quiet>
       </>,
@@ -141,7 +150,7 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
       <>
         <p key="parts" className={verseClass(text)}>
           {n > 0 && <><Cut key={n} words={wordsOf(parts.slice(0, n).join(''))} step="letters" />{parts[n - 1].match(/\s*$/)![0]}</>}
-          {part.hidden ? <Cut key={`h${n}`} words={wordsOf(parts[n])} step="letters" /> : <span key={`s${n}`} className="fpart fanswer">{parts[n]}</span>}
+          {part.hidden ? <Cut key={`h${n}`} words={wordsOf(parts[n])} step="letters" /> : <span ref={spot} key={`s${n}`} className="fpart fanswer">{parts[n]}</span>}
         </p>
         <p className="fplace">Part {n + 1} of {parts.length}</p>
       </>,
@@ -196,6 +205,13 @@ function WordForWord({ memory, ...props }: CardProps<CardOf<'recite'>> & { memor
   );
 }
 
+/** Takes the keyboard from a cut word that is about to be shown to the next one, or to the button that goes on. */
+function onward(word: HTMLElement) {
+  const card = word.closest('.fcard')!;
+  const cuts = [...card.querySelectorAll<HTMLElement>('.fcut')];
+  (cuts[cuts.indexOf(word) + 1] ?? mainButton(card))?.focus({ preventScroll: true });
+}
+
 /** A passage with some of its words cut down to their first letters. A tap on one shows it. */
 function Cut({ words, step, turn }: { words: string[]; step: Step; turn?: number }) {
   const [seen, setSeen] = useState<ReadonlySet<number>>(new Set());
@@ -205,7 +221,7 @@ function Cut({ words, step, turn }: { words: string[]; step: Step; turn?: number
     return (
       <span key={i}>
         {seen.has(i) ? <span className="fseen">{word}</span>
-          : <button type="button" className="fcut" aria-label={`A word starting with ${keyOf(w)[0]}. Show it.`} onClick={() => setSeen(new Set(seen).add(i))}>{firstLetters(word)}</button>}
+          : <button type="button" className="fcut" aria-label={`A word starting with ${keyOf(w)[0]}. Show it.`} onClick={(e) => { onward(e.currentTarget); setSeen(new Set(seen).add(i)); }}>{firstLetters(word)}</button>}
         {gap}
       </span>
     );

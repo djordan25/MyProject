@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  compareRecall, firstLetters, firstStep, isCut, keyOf, phrases, STEPS, suggestFromRecall, tapCheck, tapped, verseId, verseText, wordCount, wordsOf,
+  compareRecall, firstLetters, firstStep, isCut, phrases, STEPS, suggestFromRecall, tapCheck, tapped, tileOf, verseId, verseText, wordCount, wordsOf,
 } from './verses';
 import { feedReviews } from './feed';
 import { emptyProgress, type Progress } from './progress';
@@ -83,7 +83,7 @@ describe('checking a passage', () => {
       expect(banks.at(-1)!.to).toBe(pieces.length);
       banks.forEach((b, i) => {
         if (i) expect(b.from).toBe(banks[i - 1].to);
-        const wanted = pieces.slice(b.from, b.to).map(keyOf);
+        const wanted = pieces.slice(b.from, b.to).map((x) => tileOf(x).key);
         const there = b.tiles.map((t) => t.key);
         expect(b.tiles.every((t) => t.label && t.key)).toBe(true);
         // Each piece has a tile of its own, and what is left over could not be taken for one of them.

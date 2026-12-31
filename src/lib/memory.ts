@@ -1,5 +1,5 @@
 import { getQuote, isQuote, MEMORY_SETS, type ShelfId } from '../content/memorize';
-import type { Passage } from './passages';
+import { passagesNow, type Passage } from './passages';
 import { parseRef } from './references';
 import { shuffle } from './shuffle';
 import { spoken } from './spoken';
@@ -82,8 +82,8 @@ export function passageFor(ref: string, all: Record<string, Passage>): Passage |
 }
 
 /**
- * A passage as it is learned: without the heading over a psalm, which is no part of what is quoted, and without a closing
- * quotation mark whose other half stands in an earlier verse.
+ * A passage as it is learned: without the heading over a psalm, which is no part of what is quoted, and without the closing
+ * quotation marks whose other half stands in an earlier verse.
  */
 export function asLearned(text: string): string {
   let t = text;
@@ -91,8 +91,23 @@ export function asLearned(text: string): string {
     before = t;
     t = t.replace(/^(?:For the choirmaster\.|To the tune of “[^”]+”|A (?:Psalm|Song|Maskil|Miktam|Prayer) of David\.|When Nathan the prophet[^.]*\.)\s+/, '');
   }
-  const [open, close] = [/“/g, /”/g].map((mark) => t.match(mark)?.length ?? 0);
-  return close > open && t.endsWith('”') ? t.slice(0, t.includes('‘') ? -1 : -(t.match(/’?”$/)![0].length)) : t;
+  let open = 0; // “ still to be closed
+  let inner = 0; // ‘ still to be closed
+  let stray = false; // whether a ’ just now closed nothing, or was an apostrophe
+  let out = '';
+  for (const [i, c] of [...t].entries()) {
+    if (c === '”' && !open) {
+      if (stray) out = out.slice(0, -1);
+      continue;
+    }
+    if (c === '“') open++;
+    else if (c === '”') open--;
+    else if (c === '‘') inner++;
+    stray = c === '’' && !inner;
+    if (c === '’' && inner && !/\p{L}/u.test(t[i + 1] ?? '')) inner--;
+    out += c;
+  }
+  return out;
 }
 
 /** Everything there is to show for something saved, or null if its words are not to be had. */
@@ -105,6 +120,11 @@ export function memoryOf(ref: string, all: Record<string, Passage>): Memory | nu
   const p = passageFor(ref, all);
   if (!p) return null;
   return { ref, shelf, title: ref, text: p.s ?? asLearned(verseText(p)), source: p.src.replace(/^Quran · /, ''), gist: p.s !== undefined, heard: all[ref] && spoken.passage(ref, p) };
+}
+
+/** Whether something saved, perhaps with an older version of the app, is no longer in it. Not known of a passage until the passages have loaded. */
+export function isGone(ref: string, all = passagesNow()): boolean {
+  return isQuote(ref) ? !getQuote(ref) : all !== undefined && !passageFor(ref, all);
 }
 
 /** What to call something saved, before its words have loaded. */

@@ -44,7 +44,7 @@ function Choose({ refs, verses, picked, onPick }: { refs: string[]; verses: [str
     <div className="passage-pick" role="group" aria-label="Verses to memorize">
       {verses.map(([n, text], i) => (
         <button key={n} type="button" aria-pressed={picked.has(refs[i])} onClick={() => onPick(refs[i])}>
-          <sup className="vnum">{n.split(':')[1]}</sup>{text}
+          <sup className="vnum">{n.split(':')[1]}</sup>{' '}{text}
         </button>
       ))}
     </div>
@@ -86,15 +86,18 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
   const [picked, setPicked] = useState<ReadonlySet<string>>();
   const refs = passage?.v?.map(([n]) => verseIn(ref, n)) ?? [];
   const memorize = () => {
-    if (!passage?.v || !worthChoosing(passage, VERY_LONG)) return progress.toggleVerse(ref);
+    // Where some of its verses are saved, or it is long, they are chosen one by one.
+    const some = saved.length > 0 && !saved.includes(ref);
+    if (!passage?.v || !(some || worthChoosing(passage, VERY_LONG))) return progress.toggleVerse(ref);
     setPicked(new Set(saved.includes(ref) ? refs : saved.flatMap(versesOf)));
   };
   const keep = () => {
     const wanted = refs.filter((r) => picked!.has(r));
     progress.swapVerses(saved, wanted.length === refs.length ? [ref] : joinVerses(wanted));
     setPicked(undefined);
-    box.current?.focus({ preventScroll: true });
   };
+  // The button that was pressed has gone.
+  useEffect(() => box.current?.focus({ preventScroll: true }), [picked === undefined]);
 
   useEffect(() => {
     if (quote) return;
@@ -136,7 +139,6 @@ function Popup({ state, onClose }: { state: OpenState; onClose: () => void }) {
     window.addEventListener('pointerdown', onDown);
     window.addEventListener('resize', place);
     window.addEventListener('scroll', place, true);
-    box.current?.focus({ preventScroll: true });
     return () => {
       window.removeEventListener('keydown', onKey);
       window.removeEventListener('pointerdown', onDown);

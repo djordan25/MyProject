@@ -176,9 +176,9 @@ function playedIn(c: Card, a: Answer): Record<string, boolean> {
 
 /** Records an answer in the learner's progress, where it is scheduled to come back. What a card without an id asked is only remembered for its game. */
 export function record(c: Card, a: Answer): void {
-  if (isRated(c)) progress.rateDrill(c.id, a as Confidence);
+  if (isRated(c)) progress.rateDrill(c.id, a as Confidence, isReturn(c));
   // Only the passage itself has a date to come back on.
-  else if (c.kind === 'cite') wasRight(c, a) ? progress.award(XP.quizCorrect) : progress.recordPractice();
+  else if (c.kind === 'cite') wasRight(c, a) && !isReturn(c) ? progress.award(XP.quizCorrect) : progress.recordPractice();
   else if ('id' in c && c.id) {
     const right = wasRight(c, a);
     progress.recordAnswer(c.id, right);

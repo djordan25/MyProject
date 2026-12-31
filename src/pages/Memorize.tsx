@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EdButton, EdChip, EdEmptyState, EdIcon, EdIconButton } from 'editorial-ui';
 import ConfidenceBadge from '../components/ConfidenceBadge';
@@ -7,7 +7,7 @@ import { useOpenPassage } from '../components/PassagePopup';
 import RadioChips from '../components/RadioChips';
 import { MEMORY_SETS, SET_FOR, type ShelfId } from '../content/memorize';
 import { dueVerses } from '../lib/due';
-import { memoryOf, memoryTitle, SHELVES, shelfOf } from '../lib/memory';
+import { isGone, memoryOf, memoryTitle, SHELVES, shelfOf } from '../lib/memory';
 import { useAudience } from '../lib/profile';
 import { daysTo, inDays, isDue, progress, useProgress } from '../lib/progress';
 import { verseId } from '../lib/verses';
@@ -31,8 +31,17 @@ export default function Memorize() {
   const [shelf, setShelf] = useState<ShelfId>('bible');
 
   const saved = p.verses;
+  const here = saved.filter((r) => !isGone(r, all ?? undefined));
+  const top = useRef<HTMLHeadingElement>(null);
+  const remove = (ref: string, row: Element) => {
+    // The keyboard goes on to the next one, since this one's button goes with it.
+    const next = (row.nextElementSibling ?? row.previousElementSibling)?.querySelector('button') ?? top.current;
+    next?.focus({ preventScroll: true });
+    progress.toggleVerse(ref);
+  };
   const due = dueVerses(p);
   const when = (ref: string) => {
+    if (!here.includes(ref)) return 'no longer in the app';
     const id = verseId(ref);
     if (!p.drills[id]) return 'new';
     if (isDue(p, id)) return 'due now';
@@ -45,7 +54,7 @@ export default function Memorize() {
   return (
     <>
       <Link to="/play" className="back">← Practice</Link>
-      <h1>Memorize</h1>
+      <h1 ref={top} tabIndex={-1}>Memorize</h1>
       <p className="muted">
         An answer lands better when you can quote the passage and say where it is. Here a passage loses a few words at a time until you
         can say it without them. Whatever you miss comes back until you have it, and then again some days later, when it does the most good.
@@ -63,7 +72,7 @@ export default function Memorize() {
         <>
           <div className="row">
             {due.length > 0 && <EdButton asChild variant="primary"><Link to="/verses/practice?due=1">Practice {due.length} due</Link></EdButton>}
-            {due.length < saved.length && <EdButton asChild variant={due.length ? 'secondary' : 'primary'}><Link to="/verses/practice">Practice from all {saved.length}</Link></EdButton>}
+            {due.length < here.length && <EdButton asChild variant={due.length ? 'secondary' : 'primary'}><Link to="/verses/practice">Practice {due.length ? 'from all' : 'all'} {here.length}</Link></EdButton>}
           </div>
           {mine.map(({ id, label, refs }) => (
             <section key={id} aria-label={label}>
@@ -79,7 +88,7 @@ export default function Memorize() {
                         <span className="list-row-meta"><span>{when(ref)}</span></span>
                       </Link>
                       <ConfidenceBadge level={p.confidence[verseId(ref)]} />
-                      <EdIconButton aria-label={`Remove ${memoryTitle(ref)}`} icon={<EdIcon name="X" size="sm" />} onClick={() => progress.toggleVerse(ref)} />
+                      <EdIconButton aria-label={`Remove ${memoryTitle(ref)}`} icon={<EdIcon name="X" size="sm" />} onClick={(e) => remove(ref, e.currentTarget.closest('.verse-row')!)} />
                     </div>
                   );
                 })}

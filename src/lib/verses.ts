@@ -128,7 +128,7 @@ const TILES = 5;
 
 export interface Tile {
   label: string;
-  /** What is compared: the same word twice in a phrase can be tapped in either order. */
+  /** What is compared: of two tiles that read the same, either will do. */
   key: string;
 }
 export interface TapCheck {
@@ -138,7 +138,13 @@ export interface TapCheck {
   banks: { from: number; to: number; tiles: Tile[] }[];
 }
 
-const tile = (piece: string): Tile => ({ label: piece.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ''), key: keyOf(piece) });
+/** The most words written on a tile. One that holds more shows how they begin. */
+const ON_TILE = 4;
+export function tileOf(piece: string): Tile {
+  const words = wordsOf(piece);
+  const label = words.slice(0, ON_TILE).join('').replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+  return { label: words.length > ON_TILE ? `${label}…` : label, key: keyOf(label) };
+}
 
 /** A passage to be put back together by tapping its words in order, a few at a time. */
 export function tapCheck(text: string): TapCheck {
@@ -155,8 +161,8 @@ export function tapCheck(text: string): TapCheck {
   const banks = Array.from({ length: count }, (_, i) => {
     const from = Math.round((i * pieces.length) / count);
     const to = Math.round(((i + 1) * pieces.length) / count);
-    const own = pieces.slice(from, to).map(tile);
-    const others = shuffle([...pieces.slice(0, from), ...pieces.slice(to)]).map(tile).filter((t, k, all) => !own.some((o) => o.key === t.key) && all.findIndex((x) => x.key === t.key) === k);
+    const own = pieces.slice(from, to).map(tileOf);
+    const others = shuffle([...pieces.slice(0, from), ...pieces.slice(to)]).map(tileOf).filter((t, k, all) => !own.some((o) => o.key === t.key) && all.findIndex((x) => x.key === t.key) === k);
     return { from, to, tiles: shuffle([...own, ...others.slice(0, 2)]) };
   });
   return { pieces, banks };

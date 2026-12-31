@@ -339,7 +339,8 @@ export const progress = {
     const bonus = prev < SEAL_QUIZ && score >= SEAL_QUIZ ? XP.quizPass : 0;
     set(touch({ ...state, quizBest: { ...state.quizBest, [topicId]: Math.max(score, prev) } }, correct * XP.quizCorrect + bonus));
   },
-  rateDrill: (objectionId: string, rating: DrillRating | Confidence) => {
+  /** Records how an answer went, and when it comes back. Asked `again` in the same round, it earns nothing more. */
+  rateDrill: (objectionId: string, rating: DrillRating | Confidence, again = false) => {
     const level: Confidence = rating === 'got' ? 'solid' : rating === 'review' ? 'again' : rating;
     const now = Date.now();
     // A review done once it has come due earns a little more than a first attempt or an early repeat.
@@ -353,7 +354,7 @@ export const progress = {
           review: { ...state.review, [objectionId]: reviewAfter(state, objectionId, level, now) },
           recovered: state.recovered + (state.confidence[objectionId] === 'again' && ratingOf(level) === 'got' ? 1 : 0),
         },
-        XP.drill + (onTime ? XP.onTime : 0),
+        again ? 0 : XP.drill + (onTime ? XP.onTime : 0),
         now,
       ),
     );

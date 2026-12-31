@@ -1,4 +1,5 @@
 import { ownTopics, subtracksOf, topLevelTracks, type Objection, type QuizQuestion, type Topic, type Track } from '../content';
+import { isGone } from './memory';
 import { isDue, type Progress } from './progress';
 import { dueIn } from './quizDraw';
 import { dueRecallItems, type RecallItem } from './recall';
@@ -28,7 +29,7 @@ export const dueObjections = (topics: readonly Topic[], p: Progress, now = Date.
 
 /** Passages being memorized that are due, those waiting longest first. They belong to no track. */
 export const dueVerses = (p: Progress, now = Date.now()): string[] =>
-  p.verses.filter((r) => isDue(p, verseId(r), now)).sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0));
+  p.verses.filter((r) => isDue(p, verseId(r), now) && !isGone(r)).sort((a, b) => (p.review[verseId(a)]?.due ?? 0) - (p.review[verseId(b)]?.due ?? 0));
 
 export const dueItems = (topics: Topic[], p: Progress, now = Date.now()): Due => ({
   objections: dueObjections(topics, p, now),

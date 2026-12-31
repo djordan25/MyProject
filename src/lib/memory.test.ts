@@ -3,7 +3,7 @@ import { topics } from '../content';
 import passages from '../content/data/passages.json';
 import { getQuote, isQuote, MEMORY_SETS, QUOTES, quoteRef, quotesIn, SET_FOR } from '../content/memorize';
 import { citeCard, memoryCards, reciteCard, returned, wasRight, type Card } from './cards';
-import { joinVerses, memoryOf, passageFor, placesFor, savedWithin, shelfOf, versesOf } from './memory';
+import { isGone, joinVerses, memoryOf, passageFor, placesFor, savedWithin, shelfOf, versesOf } from './memory';
 import type { Passage } from './passages';
 
 const all = passages as unknown as Record<string, Passage>;
@@ -71,6 +71,23 @@ describe('verses out of a passage', () => {
     expect(memoryOf('John 10:30', all)!.text).toBe('I and the Father are one.');
     expect(memoryOf('John 20:28', all)!.text).toBe('Thomas replied, “My Lord and my God!”');
     expect(memoryOf('1 Kings 20:6', all)!.text).toMatch(/precious to you\.$/);
+    // The stray one is not always the last.
+    expect(memoryOf('John 10:30-33', all)!.text).toMatch(/^I and the Father are one\. At this.*declare Yourself to be God\.”$/);
+    for (const ref of Object.keys(all).filter((r) => all[r].v)) {
+      let open = 0;
+      for (const c of memoryOf(ref, all)!.text) {
+        open += c === '“' ? 1 : c === '”' ? -1 : 0;
+        expect(open, ref).toBeGreaterThanOrEqual(0);
+      }
+    }
+  });
+
+  it('knows what was saved from an older version and is gone', () => {
+    expect(isGone('quote:gone')).toBe(true);
+    expect(isGone(quoteRef(QUOTES[0]))).toBe(false);
+    expect(isGone('Philippians 4:13', all)).toBe(true);
+    expect(isGone('Philippians 4:13', undefined)).toBe(false); // until the passages are there
+    expect(isGone('John 1:2', all)).toBe(false);
   });
 
   it('knows what is saved of a passage', () => {

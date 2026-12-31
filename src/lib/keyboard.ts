@@ -14,17 +14,31 @@ function fieldInUse(): HTMLElement | null {
   return on instanceof HTMLElement && on.matches('input, textarea') ? on : null;
 }
 
+const gently = (): ScrollBehavior => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth');
+
 /** Brings the field being typed in up from below the screen, and out from under its card's buttons. */
 export function showField(behavior: ScrollBehavior = 'instant'): void {
   const field = fieldInUse();
-  const card = field?.closest<HTMLElement>('.fcard');
+  if (field) showPart(field, behavior);
+}
+
+/** Does the same for a part of a card that is being read. One too long for the room there is shows its beginning. */
+export function showPart(part: HTMLElement, behavior = gently()): void {
+  const card = part.closest<HTMLElement>('.fcard');
   const feed = card?.closest<HTMLElement>('[role=feed]');
-  if (!field || !card || !feed) return;
+  if (!card || !feed) return;
   const foot = card.querySelector<HTMLElement>("[data-ed-glide='actions']");
   const covered = foot && getComputedStyle(foot).position === 'sticky' ? foot.offsetHeight : 0;
   const end = topIn(feed, card) + card.offsetHeight;
-  const top = Math.min(end, topIn(feed, field) + field.offsetHeight + 10 + covered) - feed.clientHeight;
-  if (top > feed.scrollTop) feed.scrollTo({ top, behavior });
+  const from = topIn(feed, part);
+  const low = Math.min(end, from + part.offsetHeight + 10 + covered) - feed.clientHeight;
+  if (part.matches('input, textarea')) {
+    if (low > feed.scrollTop) feed.scrollTo({ top: low, behavior });
+    return;
+  }
+  const high = Math.max(topIn(feed, card), from - 10 - (parseFloat(getComputedStyle(feed).getPropertyValue('--ed-swipe-header-h')) || 0));
+  const top = Math.min(high, Math.max(low, feed.scrollTop));
+  if (top !== feed.scrollTop) feed.scrollTo({ top, behavior });
 }
 
 /**
@@ -52,7 +66,7 @@ export function useAboveKeyboard(box: RefObject<HTMLElement | null>, on: boolean
       }
       app.style.top = open ? `${seen.pageTop}px` : ''; // the phone may have moved the page to show the field
       // Once the feed has settled at its new height.
-      requestAnimationFrame(() => requestAnimationFrame(() => showField(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth')));
+      requestAnimationFrame(() => requestAnimationFrame(() => showField(gently())));
     };
     seen.addEventListener('resize', fit);
     seen.addEventListener('scroll', fit);

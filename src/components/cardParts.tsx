@@ -1,11 +1,11 @@
-import { useEffect, useState, type ReactNode, type Ref } from 'react';
+import { useEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
 import { flushSync } from 'react-dom';
 import { EdButton, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import { isReturn, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { openingSpeech, type Speech } from '../lib/cardSpeech';
 import { showField } from '../lib/keyboard';
-import { loadPassages, type Passage } from '../lib/passages';
+import { loadPassages, passagesNow, type Passage } from '../lib/passages';
 import { CONFIDENCE, daysTo, inDays, ratingOf, reviewAfter, useProgress, type Confidence } from '../lib/progress';
 import CardVoice from './CardVoice';
 
@@ -52,12 +52,39 @@ const STRONG = new Set<Ground>(['objection', 'reply', 'idea', 'read', 'build', '
 export const isStrong = (kind: Ground): boolean => STRONG.has(kind);
 export const toneOf = (kind: Ground): EdSwipeCardTone => (isStrong(kind) ? 'brand' : 'default');
 
+/** Where the keyboard goes on from on a card: the way on, the words to choose from, or else its main button. */
+export const mainButton = (card: Element) => card.querySelector<HTMLElement>('[data-next], .ftiles button') ?? [...card.querySelectorAll<HTMLElement>('.fbtn:not(:disabled)')].at(-1);
+
+/** Takes the keyboard on when the button it was on has gone from the card. */
+function useFocusKept(card: RefObject<HTMLElement | null>) {
+  const last = useRef<Element | null>(null);
+  useEffect(() => {
+    const el = card.current!;
+    const on = (e: FocusEvent) => { last.current = e.target as Element; };
+    // A button that goes gives the keyboard to nothing. When it moves to something else, that is where it belongs.
+    const off = (e: FocusEvent) => { if (e.relatedTarget) last.current = null; };
+    el.addEventListener('focusin', on);
+    el.addEventListener('focusout', off);
+    return () => {
+      el.removeEventListener('focusin', on);
+      el.removeEventListener('focusout', off);
+    };
+  }, [card]);
+  useEffect(() => {
+    if (!last.current || last.current.isConnected) return;
+    last.current = null;
+    if (document.activeElement === document.body) (mainButton(card.current!) ?? card.current!).focus({ preventScroll: true });
+  });
+}
+
 /** `speech` is what can be heard at the moment, if it is no longer what the card opened with; null for nothing. */
 export function Shell({ card, named, blind, front = false, speech = openingSpeech(card) ?? null, actions, children }: Pick<CardProps, 'card' | 'named' | 'blind' | 'front'> & { speech?: Speech | null; actions: ReactNode; children: ReactNode }) {
   const kind = blind && card.kind === 'choice' ? 'Choose one' : kindOf(card);
   const from = named && 'topicId' in card && card.topicId && getTopic(card.topicId)?.title;
+  const el = useRef<HTMLElement>(null);
+  useFocusKept(el);
   return (
-    <EdSwipeCard tone={toneOf(card.kind)} className={`fcard on-${card.kind}`} label={from ? `${kind} ${from}` : kind} actions={actions}
+    <EdSwipeCard ref={el} tone={toneOf(card.kind)} className={`fcard on-${card.kind}`} label={from ? `${kind} ${from}` : kind} actions={actions}
       eyebrow={<div className="fhead"><span>{kind}{from && <span className="flesson">{from}</span>}</span>{!blind && <CardVoice speech={speech} front={front} />}</div>}
     >
       {children}
@@ -97,7 +124,8 @@ export const Hint = ({ onClick, children }: { onClick: () => void; children: Rea
 );
 export const Skip = ({ onSkip }: Pick<CardProps, 'onSkip'>) => onSkip && <Hint onClick={onSkip}>Swipe up to skip</Hint>;
 export const Pair = ({ children }: { children: ReactNode }) => <div className="fpair" data-ed-glide="items">{children}</div>;
-export const Ask = ({ children }: { children: ReactNode }) => <p className="fask" data-ed-glide="text">{children}</p>;
+/** `live` for one that says how it is going, and is to be read out as it changes. */
+export const Ask = ({ live, children }: { live?: boolean; children: ReactNode }) => <p className="fask" data-ed-glide="text" role={live ? 'status' : undefined}>{children}</p>;
 
 /** Next once there is an answer, and until then a way past, where the round allows one. */
 export const Foot = ({ answer, onNext, onSkip }: Pick<CardProps, 'answer' | 'onNext' | 'onSkip'>) => (answer !== undefined ? <Next onNext={onNext} /> : <Skip onSkip={onSkip} />);
@@ -157,8 +185,10 @@ export function Draft({ label, value, onChange }: { label: string; value: string
 
 /** The bundled passages by reference: undefined until they have loaded, and null if they cannot be. */
 export function usePassages(): Record<string, Passage> | null | undefined {
-  const [all, setAll] = useState<Record<string, Passage> | null>();
+  // Loaded once, they are there from the first moment, and a card does not have to be drawn twice.
+  const [all, setAll] = useState<Record<string, Passage> | null | undefined>(passagesNow);
   useEffect(() => {
+    if (passagesNow()) return;
     let live = true;
     loadPassages().then((x) => live && setAll(x)).catch(() => live && setAll(null));
     return () => { live = false; };

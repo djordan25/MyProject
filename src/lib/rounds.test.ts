@@ -1,13 +1,15 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { getTopic, getTrack, topics, topicsInTrack, type Topic } from '../content';
 import { TIMELINE } from '../content/games';
-import { asks, eventKey, nextOpen, placed, record, recallCard, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
+import { asks, citeCard, eventKey, nextOpen, placed, recallCard, reciteCard, record, returned, rootOf, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from './cards';
 import { newAwards } from './awards';
 import { drawExam, examLessons } from './exam';
 import { exchangesOf } from './games';
 import { orderedTopics } from './profile';
+import type { Memory } from './memory';
 import { answerRecorded, currentProgress, emptyProgress, progress, type Progress } from './progress';
 import { recallItems } from './recall';
+import { verseId } from './verses';
 import { wordMatches } from './words';
 import { begunIn, buildRound, challengeRound, drawObjections, drillCards, dueCards, inTurn, lessonsUntil, mapRound, memoryRound, mixedRound, quizRound, sortRound, timelineRound, volleyLesson, volleyRound, volleyScore, type GameId } from './rounds';
 import { buildDueSession } from './session';
@@ -406,6 +408,19 @@ describe('answers on the record', () => {
     expect(rest).toEqual(before);
     expect(Object.values(now).every((x) => x.right)).toBe(true);
     expect(Object.keys(now)).toHaveLength(cards.flat().reduce((n, c) => n + (c.kind === 'order' ? c.items.length : 1), 0));
+  });
+
+  it('earn nothing for a passage asked again in the same round, however often it is missed', () => {
+    const said = reciteCard('John 3:16');
+    const cited = citeCard({ ref: 'John 3:16', title: 'John 3:16', text: 'For God so loved', gist: false } as Memory, { options: ['John 3:16', 'John 1:1'], answer: 0 });
+    record(said, 'again');
+    record(cited, 1);
+    const { xp } = currentProgress();
+    for (let c = returned(said), n = 0; n < 5; c = returned(c), n++) record(c, 'again');
+    record(returned(returned(said)), 'solid');
+    record(returned(cited), returned(cited).kind === 'cite' ? 1 : 0);
+    expect(currentProgress().xp).toBe(xp);
+    expect(currentProgress().confidence[verseId('John 3:16')]).toBe('solid');
   });
 
   it('count a solid reply to any comeback, however deep, toward holding your ground', () => {
