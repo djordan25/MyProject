@@ -7,11 +7,13 @@ import type { Essential } from './essentials';
 import { chainOf, type Exchange, type GapQuestion, type LessonArgument, type Question } from './games';
 import type { MapQuestion } from './mapGame';
 import type { MapView } from './mapLayout';
+import type { Memory } from './memory';
 import { progress, XP, type Confidence } from './progress';
 import { shuffleOptions } from './quizDraw';
-import { wordMatches, type RecallItem } from './recall';
+import type { RecallItem } from './recall';
 import { shuffle } from './shuffle';
 import { verseId } from './verses';
+import { wordMatches } from './words';
 
 /**
  * A full-screen card. The feed is made of these, and so is every quiz, game, review, challenge and exam, so that a
@@ -20,8 +22,10 @@ import { verseId } from './verses';
 export type Card = { key: string } & (
   /** An objection, or (with `after`) the comeback to the answer just given. Rated by the learner. */
   | { kind: 'objection'; id: string; topicId: string; says: string; answer: string; points: string[]; after?: string }
-  /** A memory verse, said from memory and then checked. Rated by the learner. */
+  /** Something being memorized: said from memory, with help while it is new, and then checked. Rated by that check or by the learner. */
   | { kind: 'recite'; id: string; ref: string }
+  /** The other way around: its words, or what a hadith reports, and four places they might be from. */
+  | { kind: 'cite'; ref: string; text: string; gist: boolean; options: string[]; answer: number }
   /** The opening of one part of a lesson: its key line. */
   | { kind: 'idea'; topicId: string; section: number; title: string; line: string }
   /** The rest of that part's essentials, in the lesson's own words: `n` of `of` cards. */
@@ -65,8 +69,9 @@ export const conversationCards = (o: Objection, topic: Topic): Card[] => [
 /** The objection a card or a rating belongs to, whether it is the objection itself or a comeback to it. */
 export const rootOf = (id: string): string => id.split('.')[0];
 
-/** A memory verse, said from memory. */
 export const reciteCard = (ref: string): Card => ({ key: `m:${ref}`, kind: 'recite', id: verseId(ref), ref });
+
+export const citeCard = (m: Memory, places: { options: string[]; answer: number }): Card => ({ key: `c:${m.ref}`, kind: 'cite', ref: m.ref, text: m.text, gist: m.gist, ...places });
 
 const TOPIC_OF = new Map(topics.flatMap((t) => t.quiz.map((q) => [q.id, t.id])));
 
@@ -172,6 +177,8 @@ function playedIn(c: Card, a: Answer): Record<string, boolean> {
 /** Records an answer in the learner's progress, where it is scheduled to come back. What a card without an id asked is only remembered for its game. */
 export function record(c: Card, a: Answer): void {
   if (isRated(c)) progress.rateDrill(c.id, a as Confidence);
+  // Only the passage itself has a date to come back on.
+  else if (c.kind === 'cite') wasRight(c, a) ? progress.award(XP.quizCorrect) : progress.recordPractice();
   else if ('id' in c && c.id) {
     const right = wasRight(c, a);
     progress.recordAnswer(c.id, right);
@@ -180,12 +187,17 @@ export function record(c: Card, a: Answer): void {
   } else progress.recordPlayed(playedIn(c, a));
 }
 
+/** The passages of one round, each asked for from its reference and then, once another has come between, the other way around. */
+export function memoryCards(them: readonly { said: Card; cited?: Card }[]): Card[] {
+  return them.flatMap(({ said }, i) => [said, ...(them[i - 1]?.cited ? [them[i - 1].cited!] : [])]).concat(them.at(-1)?.cited ?? []);
+}
+
 const RETURNED = '~';
 export const isReturn = (c: Card): boolean => c.key.endsWith(RETURNED);
 /** The same card again, later in the round, with its options in a new order. */
 export function returned(c: Card): Card {
   const back: Card = { ...c, key: c.key + RETURNED };
-  if (back.kind !== 'choice' && back.kind !== 'verse') return back;
+  if (back.kind !== 'choice' && back.kind !== 'verse' && back.kind !== 'cite') return back;
   const right = back.options[back.answer];
   const options = [...back.options.slice(1), back.options[0]];
   return { ...back, options, answer: options.indexOf(right) };

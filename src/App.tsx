@@ -22,12 +22,12 @@ import Support from './pages/Support';
 import Glossary from './pages/Glossary';
 import Privacy from './pages/Privacy';
 import QuizRound from './pages/QuizRound';
+import Memorize from './pages/Memorize';
+import MemorizeRound from './pages/MemorizeRound';
 import MemoryRound from './pages/MemoryRound';
 import NotFound from './pages/NotFound';
 import DueRound from './pages/DueRound';
 import MixedRound from './pages/MixedRound';
-import Verses from './pages/Verses';
-import VerseRound from './pages/VerseRound';
 import Journal from './pages/Journal';
 import Play from './pages/Play';
 import Volley from './pages/Volley';
@@ -116,8 +116,8 @@ export default function App() {
               <Route path="/recall" element={<MemoryRound />} />
               <Route path="/today" element={<Navigate to="/" replace />} />
               <Route path="/due/:trackId?" element={<DueRound />} />
-              <Route path="/verses" element={<Verses />} />
-              <Route path="/verses/practice" element={<VerseRound />} />
+              <Route path="/verses" element={<Memorize />} />
+              <Route path="/verses/practice" element={<MemorizeRound />} />
               <Route path="/journal" element={<Journal />} />
               <Route path="/play" element={<Play />} />
               <Route path="/play/volley" element={<Volley />} />

@@ -88,7 +88,7 @@ export function feedReviews(p: Progress, audience: Audience | null, now = Date.n
 
   // Every other question is from a quiz, since most are. The lighter kinds take turns at the rest.
   const questions = inTurn(some(quiz, quizCard), inTurn(some(judged, judgeCard), some(passages, recallCard), some(gaps, verseCard)));
-  // A verse the learner chose to memorize always has a place.
+  // A passage the learner chose to memorize always has a place.
   const said = some(verses, reciteCard).slice(0, room > REVIEWS.few ? 2 : 1);
   return [...inTurn(some(objections, (d) => objectionCard(d.objection, d.topic)), questions).slice(0, room - said.length), ...said];
 }

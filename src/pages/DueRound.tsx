@@ -10,7 +10,7 @@ import { dueCards } from '../lib/rounds';
 import { buildDueSession, DUE_ROUND } from '../lib/session';
 import NotFound from './NotFound';
 
-/** A round of only what is due, in one track or (with no track) in all of them, memory verses too. Reached from the Progress page. */
+/** A round of only what is due, in one track or (with no track) in all of them, and what is being memorized. Reached from the Progress page. */
 export default function DueRound() {
   const { trackId } = useParams();
   const track = getTrack(trackId);

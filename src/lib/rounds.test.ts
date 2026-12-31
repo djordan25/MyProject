@@ -7,7 +7,8 @@ import { drawExam, examLessons } from './exam';
 import { exchangesOf } from './games';
 import { orderedTopics } from './profile';
 import { answerRecorded, currentProgress, emptyProgress, progress, type Progress } from './progress';
-import { recallItems, wordMatches } from './recall';
+import { recallItems } from './recall';
+import { wordMatches } from './words';
 import { begunIn, buildRound, challengeRound, drawObjections, drillCards, dueCards, inTurn, lessonsUntil, mapRound, memoryRound, mixedRound, quizRound, sortRound, timelineRound, volleyLesson, volleyRound, volleyScore, type GameId } from './rounds';
 import { buildDueSession } from './session';
 
@@ -26,7 +27,7 @@ export const good = (c: Card): Answer => {
     case 'judge': return c.verdict;
     case 'gap': return c.word;
     case 'order': return c.items.map((_, i) => i).join();
-    case 'choice': case 'verse': case 'reply': case 'build': case 'place': return c.answer;
+    case 'choice': case 'verse': case 'cite': case 'reply': case 'build': case 'place': return c.answer;
     default: throw new Error(c.kind);
   }
 };
@@ -89,16 +90,16 @@ describe('what a round draws on', () => {
 });
 
 describe('what a game asks next', () => {
+  const keys = (cards: Card[]) => cards.flatMap((c) => (c.kind === 'order' ? c.key.split(',') : [c.key]));
   const play = (cards: Card[], p: Progress, at: number, right = true): Progress => {
     const played = { ...p.played };
     let marks: Pick<Progress, 'quizLog' | 'quizDue'> = p;
-    for (const c of cards) for (const k of c.kind === 'judge' ? [c.id] : c.key.split(',')) {
+    for (const c of cards) for (const k of c.kind === 'judge' ? [c.id] : keys([c])) {
       if (c.kind === 'judge') marks = answerRecorded(marks, k, right, Date.now());
       else played[k] = { at, right };
     }
     return { ...p, ...marks, played };
   };
-  const keys = (cards: Card[]) => cards.flatMap((c) => c.key.split(','));
 
   it('is what was missed, for up to half of it, then what was never asked, then what was asked longest ago', () => {
     const at = (n: number, right = true) => ({ at: n, right });

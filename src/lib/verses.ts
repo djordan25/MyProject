@@ -1,71 +1,176 @@
 import type { Passage } from './passages';
 import type { Confidence } from './progress';
+import { shuffle } from './shuffle';
+import { wordMatches } from './words';
 
-export type RecallMode = 'read' | 'letters' | 'recall';
-
-/** Memory verses share the objections' rating and review maps, under this id. */
+/** What a learner memorizes shares the objections' rating and review maps, under this id. */
 export const verseId = (ref: string) => `verse:${ref}`;
 
 export const verseText = (p: Passage): string => (p.v ?? []).map(([, t]) => t).join(' ');
 
-/** Well-known verses for giving an answer, grouped by theme. Every one is bundled in passages.json (checked by a test). */
-export const STARTER_SETS: { title: string; refs: string[] }[] = [
-  { title: 'Why we give answers', refs: ['1 Peter 3:15', 'Colossians 4:6', 'Jude 1:3', 'Acts 17:11'] },
-  { title: 'God and creation', refs: ['Genesis 1:1', 'Psalm 19:1', 'Romans 1:20', 'Colossians 1:16-17'] },
-  { title: 'Who Jesus is', refs: ['John 1:1', 'John 1:14', 'John 8:58', 'John 10:30', 'John 14:9', 'John 20:28', 'Colossians 2:9', 'Hebrews 1:3', 'Titus 2:13'] },
-  { title: 'The cross and the resurrection', refs: ['Isaiah 53:5', '1 Corinthians 15:3-4', '1 Corinthians 15:14', 'Romans 4:25', 'Luke 24:39', 'John 11:25', 'Acts 2:32'] },
-  { title: 'The gospel', refs: ['John 3:16', 'Romans 3:23', 'Romans 5:8', 'Romans 6:23', 'Ephesians 2:8-9', 'Romans 10:9'] },
-  { title: 'The only way', refs: ['John 14:6', 'Acts 4:12', '1 Timothy 2:5'] },
-  { title: 'Scripture', refs: ['2 Timothy 3:16', 'Luke 24:27', '2 Peter 1:16'] },
-];
+/* ---------- Learning a passage word for word ---------- */
+
+/** A passage's words in order, each with the dash or space after it. A dash parts two words, with or without spaces around it. */
+export const wordsOf = (text: string): string[] => text.trim().match(/[^\s–—]+[\s–—]*|[\s–—]+/g) ?? [];
 
 /** Keeps each word's first letter and all punctuation; the rest of the word becomes underscores. */
-export function firstLetters(text: string): string {
-  return text.replace(/[\p{L}\p{N}][\p{L}\p{N}'’]*/gu, (w) => w[0] + '_'.repeat(w.length - 1));
+export const firstLetters = (text: string): string => text.replace(/[\p{L}\p{N}][\p{L}\p{N}'’]*/gu, (w) => w[0] + '_'.repeat(w.length - 1));
+
+/**
+ * The steps from reading a passage to saying it from nothing. Each leaves the learner a little less to go on: more and
+ * more words are cut down to their first letters, and then those go too.
+ */
+export const STEPS = ['read', 'some', 'most', 'letters', 'recall'] as const;
+export type Step = (typeof STEPS)[number];
+const CUT: Record<Step, number> = { read: 0, some: 1 / 3, most: 2 / 3, letters: 1, recall: 1 };
+
+/**
+ * Whether a step cuts down the word at this place. They are spread evenly over the passage, a word once cut stays cut at
+ * the steps after it, and another `turn` picks others, so that the same words are not always the ones left standing.
+ */
+export const isCut = (place: number, step: Step, turn = 0): boolean => ((place + 1) * 0.6180339887 + turn * 0.37) % 1 < CUT[step];
+
+/** The step to start on: as little help as the last rating earned. */
+export const firstStep = (level: Confidence | undefined): Step => (level === 'solid' || level === 'teach' ? 'recall' : level === 'shaky' ? 'letters' : 'read');
+
+/** A word without its capitals and punctuation, by which two are compared. Empty for a dash on its own. */
+export const keyOf = (w: string): string => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
+const STOP = /[.?!;:][”’"')\]]*\s*$|[–—]\s*$/;
+const COMMA = /[,)…][”’"')\]]*\s*$/;
+/** Words that a new breath can start on. */
+const OPENS = new Set('and but or nor for that who whom which so if when while until because as than to in on by with from into through before after neither whether where'.split(' '));
+
+/** How good a place to breathe comes after this word, from 0 for the end of a sentence. */
+const breath = (word: string, next: string | undefined): number =>
+  next === undefined || (STOP.test(word) && !/^\p{Lu}\.\s*$/u.test(word)) ? 0 : COMMA.test(word) ? 1 : OPENS.has(keyOf(next)) ? 4 : 12;
+
+/**
+ * A passage in phrases to be learned one at a time: about six words each, broken where a reader would breathe. There are
+ * never more than a dozen or so, so that a longer passage has longer ones.
+ */
+export function phrases(text: string): string[] {
+  const words = wordsOf(text);
+  const n = words.length;
+  const size = Math.max(6, Math.ceil(n / 7));
+  const breaths = words.map((w, i) => breath(w, words[i + 1]));
+  // The best way to part the first `end` words, for each `end` in turn: what it costs, and where its last phrase starts.
+  const best: { cost: number; from: number }[] = [{ cost: 0, from: 0 }];
+  for (let end = 1; end <= n; end++) {
+    best[end] = { cost: Infinity, from: 0 };
+    let passed = 0;
+    for (let from = end - 1; from >= Math.max(0, end - 2 * size); from--) {
+      const length = end - from;
+      // A sentence that ends inside a phrase should have ended the phrase.
+      if (length > 1 && breaths[from] === 0) passed += 3;
+      if (length < 3 && n > 2) continue;
+      const cost = best[from].cost + 8 * ((length - size) / size) ** 2 + breaths[end - 1] + passed;
+      if (cost < best[end].cost) best[end] = { cost, from };
+    }
+  }
+  const out: string[] = [];
+  for (let end = n; end > 0; end = best[end].from) out.unshift(words.slice(best[end].from, end).join(''));
+  return out;
 }
 
-const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+/** Longer than this many words, a passage is worth learning in parts. */
+export const LONG = 25;
+/** Longer than this, it is worth asking which of its verses are wanted. */
+export const VERY_LONG = 60;
+export const wordCount = (text: string): number => wordsOf(text).filter(keyOf).length;
+
+/* ---------- Checking it ---------- */
 
 export interface Recall {
-  /** The verse's words in order, each with the dash or space after it; `hit` is false for words the learner missed. */
+  /** The passage's words in order, each with the dash or space after it; `hit` is false for those the learner missed. */
   words: { text: string; hit: boolean }[];
   correct: number;
   total: number;
 }
 
-/** Compares a typed attempt with the verse word by word (longest common subsequence), ignoring case and punctuation. */
+/** Compares a typed attempt with the passage word by word (longest common subsequence), ignoring case, punctuation and slips of the finger. */
 export function compareRecall(typed: string, actual: string): Recall {
-  // A dash parts two words, with or without spaces around it.
-  const words = actual.trim().match(/[^\s–—]+[\s–—]*|[\s–—]+/g) ?? [];
-  const a = words.map(norm);
-  const t = typed.split(/[\s–—]+|--+/).map(norm).filter(Boolean);
+  const words = wordsOf(actual);
+  const a = words.map(keyOf);
+  const t = typed.split(/[\s–—]+|--+/).map(keyOf).filter(Boolean);
+  const same = (i: number, j: number) => Boolean(a[i]) && (a[i] === t[j] || wordMatches(t[j], a[i]));
   const n = a.length;
   const m = t.length;
   const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
   for (let i = n - 1; i >= 0; i--) {
     for (let j = m - 1; j >= 0; j--) {
-      dp[i][j] = a[i] && a[i] === t[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      dp[i][j] = same(i, j) ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
     }
   }
   const hit: boolean[] = new Array(n).fill(false);
   for (let i = 0, j = 0; i < n && j < m; ) {
-    if (a[i] && a[i] === t[j]) {
+    if (same(i, j)) {
       hit[i] = true;
       i++;
       j++;
     } else if (dp[i + 1][j] >= dp[i][j + 1]) i++;
     else j++;
   }
-  return {
-    // A token that is only punctuation (a dash) is never counted as missed.
-    words: words.map((text, k) => ({ text, hit: hit[k] || !a[k] })),
-    correct: hit.filter(Boolean).length,
-    total: a.filter(Boolean).length,
-  };
+  return scored(words, (i) => hit[i]);
 }
 
-/** A confidence level to suggest from a typed attempt. */
+/** A token that is only punctuation (a dash) is never counted as missed. */
+const scored = (words: string[], hit: (i: number) => boolean): Recall => ({
+  words: words.map((text, i) => ({ text, hit: hit(i) || !keyOf(text) })),
+  correct: words.filter((w, i) => keyOf(w) && hit(i)).length,
+  total: words.filter(keyOf).length,
+});
+
+/** The most tiles a learner has to tap for one passage. Past it, a tile holds two words, then three. */
+const MOST_TILES = 40;
+/** Tiles laid out at a time, besides the two that belong elsewhere in the passage. */
+const TILES = 5;
+
+export interface Tile {
+  label: string;
+  /** What is compared: the same word twice in a phrase can be tapped in either order. */
+  key: string;
+}
+export interface TapCheck {
+  /** The passage cut into what each tile holds, in order. */
+  pieces: string[];
+  /** The tiles to choose from for each run of pieces, with the place its run starts at. */
+  banks: { from: number; to: number; tiles: Tile[] }[];
+}
+
+const tile = (piece: string): Tile => ({ label: piece.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ''), key: keyOf(piece) });
+
+/** A passage to be put back together by tapping its words in order, a few at a time. */
+export function tapCheck(text: string): TapCheck {
+  const each = Math.ceil(wordCount(text) / MOST_TILES);
+  const pieces: string[] = [];
+  let room = 0;
+  for (const w of wordsOf(text)) {
+    // Punctuation on its own goes with the word before it.
+    if (room > 0 || (!keyOf(w) && pieces.length)) pieces[pieces.length - 1] += w;
+    else pieces.push(w);
+    room = keyOf(w) ? (room > 0 ? room : each) - 1 : room;
+  }
+  const count = Math.max(1, Math.round(pieces.length / TILES));
+  const banks = Array.from({ length: count }, (_, i) => {
+    const from = Math.round((i * pieces.length) / count);
+    const to = Math.round(((i + 1) * pieces.length) / count);
+    const own = pieces.slice(from, to).map(tile);
+    const others = shuffle([...pieces.slice(0, from), ...pieces.slice(to)]).map(tile).filter((t, k, all) => !own.some((o) => o.key === t.key) && all.findIndex((x) => x.key === t.key) === k);
+    return { from, to, tiles: shuffle([...own, ...others.slice(0, 2)]) };
+  });
+  return { pieces, banks };
+}
+
+/** How a passage put together by tapping went. A piece is missed if a wrong one was tapped in its place first. */
+export const tapped = (pieces: string[], missed: ReadonlySet<number>): Recall => ({
+  words: pieces.map((text, i) => ({ text, hit: !missed.has(i) })),
+  correct: pieces.length - missed.size,
+  total: pieces.length,
+});
+
+/** The rating a check has earned. In a dozen words or more, one of them wrong is still knowing it. */
 export function suggestFromRecall(correct: number, total: number): Confidence {
   const share = total ? correct / total : 0;
-  return share >= 0.95 ? 'solid' : share >= 0.7 ? 'shaky' : 'again';
+  return share >= 0.95 || (total >= 12 && total - correct === 1) ? 'solid' : share >= 0.7 ? 'shaky' : 'again';
 }

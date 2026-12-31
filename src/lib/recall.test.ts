@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { getTopic, topics } from '../content';
 import { KEY_PASSAGES } from '../content/keyPassages';
-import { recallItems, recallRound, sectionOf, wordMatches } from './recall';
+import { recallItems, recallRound, sectionOf } from './recall';
+import { wordMatches } from './words';
 
 describe('recall practice', () => {
   it('builds sound items for every lesson', () => {

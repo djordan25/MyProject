@@ -28,7 +28,7 @@ export interface Progress {
   confidence: Record<string, Confidence>;
   /** Local dates (YYYY-MM-DD) on which the learner practiced, most recent last. */
   days: string[];
-  /** Bible passages the learner is memorizing, by reference. Ratings live in drills/confidence/review under verse:<ref>. */
+  /** Passages the learner is memorizing, by reference; a quotation from another book as quote:<id>. Ratings live in drills/confidence/review under verse:<ref>. */
   verses: string[];
   /** Real conversations the learner has logged, newest first. */
   conversations: Conversation[];
@@ -401,9 +401,14 @@ export const progress = {
     set({ ...state, review, conversations: [{ ...c, id: String(now) }, ...state.conversations] });
   },
   removeConversation: (id: string) => set({ ...state, conversations: state.conversations.filter((c) => c.id !== id) }),
-  /** Adds a Bible passage to the learner's memory verses, or removes it. Its rating is kept either way. */
+  /** Adds a passage to what the learner is memorizing, or removes it. Its rating is kept either way. */
   toggleVerse: (ref: string) =>
     set({ ...state, verses: state.verses.includes(ref) ? state.verses.filter((r) => r !== ref) : [...state.verses, ref] }),
+  /** Puts these in the place of those, which may be the same passage cut another way. */
+  swapVerses: (out: readonly string[], put: readonly string[]) => {
+    const kept = state.verses.filter((r) => !out.includes(r) || put.includes(r));
+    set({ ...state, verses: [...kept, ...put.filter((r) => !kept.includes(r))] });
+  },
   /** Marks today as a practice day (for practice that is not a drill rating or a topic quiz). */
   recordPractice: () => set(touch(state)),
   setNote: (topicId: string, text: string) => set({ ...state, notes: { ...state.notes, [topicId]: text } }),

@@ -1,166 +1,27 @@
-import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode, type Ref } from 'react';
-import { flushSync } from 'react-dom';
+import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { EdAnswerGroup, EdAnswerOption, EdButton, EdIcon, EdSwipeCard, EdTextField, type EdAnswerState, type EdButtonProps, type EdSwipeCardTone } from 'editorial-ui';
+import { EdAnswerGroup, EdAnswerOption, EdIcon, EdSwipeCard, EdTextField } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
 import type { Verdict } from '../content/games';
-import { isReturn, placed, suggestFromPoints, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
-import { openingSpeech, say, sayCard, type Speech } from '../lib/cardSpeech';
+import { isReturn, placed, suggestFromPoints, wasRight, type CardOf } from '../lib/cards';
+import { openingSpeech, say, sayCard } from '../lib/cardSpeech';
 import { snippet } from '../lib/games';
-import { showField } from '../lib/keyboard';
-import { loadPassages, type Passage } from '../lib/passages';
-import { CONFIDENCE, currentProgress, daysTo, inDays, reviewAfter, useProgress, type Confidence } from '../lib/progress';
 import { KIND_LABEL, parseRef } from '../lib/references';
 import { spoken } from '../lib/spoken';
-import { compareRecall, firstLetters, suggestFromRecall, verseText, type RecallMode } from '../lib/verses';
 import { hasWays, saidIn, way, WAYS } from '../lib/ways';
 import ArgumentDiagram from './ArgumentDiagram';
-import CardVoice from './CardVoice';
+import {
+  CardButton, Confirm, Draft, Foot, Gap, Hint, Next, NoText, Pair, Quiet, Rate, Shell, Skip, stateOf, Toggle, toneOf, useAnswerShown, usePassage, Why, type CardProps,
+} from './cardParts';
 import Emblem from './Emblem';
 import Finale from './Finale';
 import MapGround from './MapGround';
+import { CiteCard, ReciteCard } from './MemoryCards';
 import NotSaved from './NotSaved';
 import RadioChips from './RadioChips';
 import RefText from './RefText';
 
-export interface CardProps<C extends Card = Card> {
-  card: C;
-  /** The learner's answer, or undefined until there is one. */
-  answer: Answer | undefined;
-  onAnswer: (a: Answer) => void;
-  onNext: () => void;
-  /** Passes the card by. Left out where every card has to be answered. */
-  onSkip?: () => void;
-  /** Opens the rest of what a lesson says in one of its parts. */
-  onRead?: (topic: Topic, section: number) => void;
-  /** Opens all there is on an objection. Given in practice, where its card also offers typing, ticking and a fourth rating. */
-  onMore?: (card: CardOf<'objection'>) => void;
-  /** Says which lesson the card comes from, in a round that mixes them. */
-  named?: boolean;
-  /** In an exam: an answer is confirmed before it counts, and nothing says whether it was right. */
-  blind?: boolean;
-  /** Whether it is the card on the screen. */
-  front?: boolean;
-}
-
-export type Ground = Card['kind'] | 'finish';
-
-/** What each card asks, said at its top. */
-const KIND: Record<Card['kind'], string> = {
-  objection: 'Someone says', recite: 'From memory', idea: '', read: '', scripture: '', choice: 'Quick question', judge: 'Would you use this argument?', verse: 'Finish the verse',
-  reply: 'Someone says', build: 'Complete the argument', place: 'Where was it?', gap: 'Fill the gap', order: 'Put them in order', step: 'Next on your path',
-};
-const kindOf = (c: Card): string => {
-  if (isReturn(c)) return 'Back again';
-  if (c.kind === 'objection' ? c.after : c.kind === 'reply' && c.comeback) return 'They push back';
-  if (c.kind === 'idea') return getTopic(c.topicId)?.title ?? '';
-  return c.kind === 'read' || c.kind === 'scripture' ? c.title : KIND[c.kind];
-};
-
-/** Whether a card's ground is strong in both themes, so that everything on it is drawn from its own two colors. */
-const STRONG = new Set<Ground>(['objection', 'reply', 'idea', 'read', 'build', 'order', 'judge', 'step', 'finish']);
-export const isStrong = (kind: Ground): boolean => STRONG.has(kind);
-export const toneOf = (kind: Ground): EdSwipeCardTone => (isStrong(kind) ? 'brand' : 'default');
-
-/** `speech` is what can be heard at the moment, if it is no longer what the card opened with; null for nothing. */
-function Shell({ card, named, blind, front = false, speech = openingSpeech(card) ?? null, actions, children }: Pick<CardProps, 'card' | 'named' | 'blind' | 'front'> & { speech?: Speech | null; actions: ReactNode; children: ReactNode }) {
-  const kind = blind && card.kind === 'choice' ? 'Choose one' : kindOf(card);
-  const from = named && 'topicId' in card && card.topicId && getTopic(card.topicId)?.title;
-  return (
-    <EdSwipeCard tone={toneOf(card.kind)} className={`fcard on-${card.kind}`} label={from ? `${kind} ${from}` : kind} actions={actions}
-      eyebrow={<div className="fhead"><span>{kind}{from && <span className="flesson">{from}</span>}</span>{!blind && <CardVoice speech={speech} front={front} />}</div>}
-    >
-      {children}
-    </EdSwipeCard>
-  );
-}
-
-/* ---------- The foot of a card ---------- */
-
-export const CardButton = (props: EdButtonProps & { ref?: Ref<HTMLButtonElement> }) => <EdButton variant="ink" size="xl" fullWidth className="fbtn" {...props} />;
-const Next = ({ onNext }: { onNext: () => void }) => <CardButton data-next="" onClick={onNext}>Next</CardButton>;
-const Quiet = (props: EdButtonProps) => <EdButton variant="ghost" size="lg" fullWidth className="fbtn" {...props} />;
-/**
- * Shows an answer and hides it again, so that it can be recalled before it is looked at once more. It is the last thing on
- * its card whatever stands above it, and so always under the same finger. What it hides fades first, with the buttons above:
- * a card sees off only a few things at once by itself, and an answer with its points is more than that.
- */
-function Toggle({ shown, onShow, onHide, hide = 'Hide the answer', children }: { shown: boolean; onShow: () => void; onHide: () => void; hide?: string; children: ReactNode }) {
-  const away = async (card: Element) => {
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const going = [...card.querySelectorAll('.fanswer, [data-ed-glide="actions"] > :not(.ftoggle)')].map((el) => el.animate({ opacity: 0 }, { duration: still ? 0 : 160, easing: 'ease-in', fill: 'forwards' }));
-    await Promise.allSettled(going.map((g) => g.finished));
-    flushSync(onHide);
-    going.forEach((g) => g.cancel()); // anything the card goes on using has to be seen again
-  };
-  return (
-    <CardButton
-      className="fbtn ftoggle" variant={shown ? 'secondary' : 'ink'} aria-expanded={shown} leadingIcon={shown && <EdIcon name="EyeOff" size="sm" aria-hidden />}
-      onClick={(e) => (shown ? void away(e.currentTarget.closest('.fcard')!) : onShow())}
-    >
-      {shown ? hide : children}
-    </CardButton>
-  );
-}
-const Hint = ({ onClick, children }: { onClick: () => void; children: ReactNode }) => (
-  <Quiet leadingIcon={<EdIcon name="ChevronUp" size="sm" aria-hidden />} onClick={onClick}>{children}</Quiet>
-);
-const Skip = ({ onSkip }: Pick<CardProps, 'onSkip'>) => onSkip && <Hint onClick={onSkip}>Swipe up to skip</Hint>;
-const Pair = ({ children }: { children: ReactNode }) => <div className="fpair" data-ed-glide="items">{children}</div>;
-const Ask = ({ children }: { children: ReactNode }) => <p className="fask" data-ed-glide="text">{children}</p>;
-
-/** Next once there is an answer, and until then a way past, where the round allows one. */
-const Foot = ({ answer, onNext, onSkip }: Pick<CardProps, 'answer' | 'onNext' | 'onSkip'>) => (answer !== undefined ? <Next onNext={onNext} /> : <Skip onSkip={onSkip} />);
-
-/** In an exam: the button that confirms an answer, which cannot then be changed. */
-const Confirm = (props: EdButtonProps) => <CardButton {...props}>Answer</CardButton>;
-
-const SHORT: Record<Confidence, string> = { again: 'Again', shaky: 'Shaky', solid: 'Solid', teach: 'Teach it' };
-
-/**
- * What stands over the button that shows and hides the answer. Until it is shown: what to do, and other ways to go about
- * it. Then the ratings, and once rated the way on. In practice each rating says when the card will come back. A comeback
- * never does on its own, only with its objection, so it is given no date.
- */
-function Rate({ card, answer, shown, todo, ask = 'How did yours compare?', full, suggested, onAnswer, onNext, children }: Pick<CardProps<CardOf<'objection' | 'recite'>>, 'card' | 'answer' | 'onAnswer' | 'onNext'> & {
-  shown: boolean; todo: string; ask?: string; full: boolean; suggested?: Confidence; children: ReactNode;
-}) {
-  const p = useProgress();
-  const review = p.review[card.id];
-  const dated = full && !('after' in card);
-  if (answer !== undefined) {
-    const level = CONFIDENCE.find((r) => r.id === answer)?.label;
-    const back = dated && review ? ` Back ${inDays(daysTo(review.due))}.` : !full && answer === 'again' && !isReturn(card) ? ' It will come back.' : '';
-    return <>{shown ? <p className="fask" data-ed-glide="text" role="status">You said: {level}.{back}</p> : <Ask>{todo}</Ask>}<CardButton data-next="" variant={shown ? 'ink' : 'secondary'} onClick={onNext}>Next</CardButton></>;
-  }
-  if (!shown) return <><Ask>{todo}</Ask>{children}</>;
-  return (
-    <>
-      <Ask key="rate">{ask}</Ask>
-      <div className={`frate${full ? ' full' : ''}`} data-ed-glide="items">
-        {CONFIDENCE.filter((r) => full || r.id !== 'teach').map(({ id, label }) => {
-          return (
-            <CardButton key={id} className={`fbtn${id === suggested ? ' suggested' : ''}`} onClick={() => onAnswer(id)}>
-              {dated ? <span>{SHORT[id]}<span className="sr-only">, back</span><small>{inDays(daysTo(reviewAfter(p, card.id, id).due))}</small></span> : full ? SHORT[id] : label}
-            </CardButton>
-          );
-        })}
-      </div>
-    </>
-  );
-}
-
-/** Whether a card shows its answer: once it is asked for or rated, until it is hidden for another try. */
-function useAnswerShown(answered: boolean) {
-  const [asked, setAsked] = useState<boolean>();
-  return { shown: asked ?? answered, hidden: asked === false, show: () => setAsked(true), hide: () => setAsked(false) };
-}
-
-/** A box to write an answer in, ready for typing as soon as it appears. */
-function Draft({ label, value, onChange }: { label: string; value: string; onChange: (text: string) => void }) {
-  useEffect(() => showField(), [value]); // when its card has made room for it, and as it grows
-  return <EdTextField label={label} visuallyHidden multiline minRows={3} maxRows={6} fullWidth autoFocus value={value} onChange={(e) => onChange(e.target.value)} placeholder={label} />;
-}
+export { CardButton, isStrong, toneOf, type CardProps, type Ground } from './cardParts';
 
 /* ---------- Cards the learner answers aloud and rates ---------- */
 
@@ -262,58 +123,6 @@ function Tick({ on, onToggle, children }: { on: boolean; onToggle: () => void; c
   );
 }
 
-/** A memory verse. In practice it is learned here too: read it, say it from its first letters, then from nothing. */
-function ReciteCard(props: CardProps<CardOf<'recite'>>) {
-  const { card, answer, onSkip, onMore } = props;
-  const practice = onMore !== undefined;
-  const passage = usePassage(card.ref);
-  const text = passage ? verseText(passage) : '';
-  // As little help as the last rating earned.
-  const [help, setHelp] = useState<RecallMode>(() => {
-    const level = currentProgress().confidence[card.id];
-    return !practice || level === 'solid' || level === 'teach' ? 'recall' : level === 'shaky' ? 'letters' : 'read';
-  });
-  const { shown, hidden, show, hide } = useAnswerShown(answer !== undefined);
-  const [typing, setTyping] = useState(false);
-  const [draft, setDraft] = useState('');
-  const retry = () => {
-    hide();
-    setDraft('');
-    if (help === 'read') setHelp('letters');
-  };
-  const check = shown && draft.trim() ? compareRecall(draft, text) : null;
-  // Without its words there is nothing to practice or to rate.
-  const foot = passage === null && answer === undefined ? <Skip onSkip={onSkip} /> : (
-    <>
-      <Rate
-        {...props} shown={shown} full={practice} suggested={check ? suggestFromRecall(check.correct, check.total) : undefined} ask={check ? `${check.correct} of ${check.total} words. How was it?` : undefined}
-        todo={help === 'read' ? 'Read it a few times, out loud if you can.' : help === 'letters' ? 'Say it from the first letters.' : 'Say it from memory, out loud if you can.'}
-      >
-        {practice && help !== 'read' ? (
-          <Pair>
-            <Quiet onClick={() => setHelp(help === 'letters' ? 'read' : 'letters')}>{help === 'letters' ? 'Read it again' : 'First letters'}</Quiet>
-            {!typing && <Quiet leadingIcon={<EdIcon name="PenLine" size="sm" aria-hidden />} onClick={() => setTyping(true)}>Type it</Quiet>}
-          </Pair>
-        ) : <Skip onSkip={onSkip} />}
-      </Rate>
-      {help === 'read' && !shown
-        ? <CardButton key="try" onClick={() => setHelp('letters')}>Now try it</CardButton>
-        : <Toggle key="toggle" shown={shown} onShow={show} onHide={retry} hide="Hide the verse">{draft.trim() ? 'Check it' : hidden ? 'Show it again' : 'Show the verse'}</Toggle>}
-    </>
-  );
-  const seen = shown || help === 'read';
-  return (
-    <Shell {...props} actions={foot} speech={seen && passage ? say(spoken.passage(card.ref, passage)) : undefined}>
-      <h2>{card.ref}</h2>
-      {passage === null && <NoText />}
-      {seen
-        ? <p key="verse" className={`fverse fanswer${text.length > 210 ? ' long' : ''}`}>{check ? check.words.map((w, i) => <span key={i} className={w.hit ? undefined : 'miss'}>{w.text}</span>) : text}</p>
-        : help === 'letters' && <p key="letters" className={`fverse letters${text.length > 210 ? ' long' : ''}`} aria-label="The first letter of each word">{firstLetters(text)}</p>}
-      {typing && !shown && help !== 'read' && <Draft label="Type the verse" value={draft} onChange={setDraft} />}
-    </Shell>
-  );
-}
-
 /* ---------- Reading cards ---------- */
 
 function IdeaCard(props: CardProps<CardOf<'idea'>>) {
@@ -353,19 +162,6 @@ function ReadCard(props: CardProps<CardOf<'read'>>) {
   );
 }
 
-/** The bundled passage under this reference: undefined until it has loaded, and null if it cannot be. */
-function usePassage(ref: string | undefined): Passage | null | undefined {
-  const [passage, setPassage] = useState<Passage | null>();
-  useEffect(() => {
-    if (!ref) return;
-    let live = true;
-    loadPassages().then((all) => live && setPassage(all[ref] ?? null)).catch(() => live && setPassage(null));
-    return () => { live = false; };
-  }, [ref]);
-  return passage;
-}
-const NoText = () => <p className="fnote">The words of this passage could not be loaded. Try again when you are online.</p>;
-
 /** Scripture on a card of its own: one verse, or words the lesson quotes. Its source is always named. */
 function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
   const { card } = props;
@@ -383,14 +179,6 @@ function ScriptureCard(props: CardProps<CardOf<'scripture'>>) {
 }
 
 /* ---------- Cards with a right answer ---------- */
-
-const stateOf = (done: boolean, right: boolean, mine: boolean): EdAnswerState => (!done ? 'open' : right ? 'right' : mine ? 'wrong' : 'dimmed');
-
-function Why({ card, answer, children }: { card: Card; answer: Answer; children: ReactNode }) {
-  const right = wasRight(card, answer);
-  const comesBack = !right && !isReturn(card) && 'id' in card && card.id;
-  return <p className="fwhy" role="status"><strong>{right ? 'Right.' : 'Not quite.'}</strong> {children}{comesBack && ' You’ll see this one again.'}</p>;
-}
 
 function ChoiceCard(props: CardProps<CardOf<'choice'>>) {
   const asked = useId();
@@ -457,11 +245,6 @@ function VerseCard(props: CardProps<CardOf<'verse'>>) {
     </Shell>
   );
 }
-
-/** A blank in a line, or the word that belongs there. */
-const Gap = ({ word, first }: { word?: string; first?: string }) => (
-  <span className={`fgap${word ? ' ok' : ''}`}>{word ?? <><span className="sr-only">blank{first && `, starting with ${first}`}</span><span aria-hidden>{first ?? '\u00a0'}</span></>}</span>
-);
 
 /** A word to supply from memory. In an exam its first letter is always given, so that a fair synonym is not marked wrong. */
 function GapCard(props: CardProps<CardOf<'gap'>>) {
@@ -654,6 +437,7 @@ export default function CardView(props: CardProps) {
   switch (card.kind) {
     case 'objection': return <ObjectionCard {...props} card={card} />;
     case 'recite': return <ReciteCard {...props} card={card} />;
+    case 'cite': return <CiteCard {...props} card={card} />;
     case 'idea': return <IdeaCard {...props} card={card} />;
     case 'read': return <ReadCard {...props} card={card} />;
     case 'scripture': return <ScriptureCard {...props} card={card} />;

@@ -31,8 +31,8 @@ export default function DueCard() {
           <Link to="/verses/practice?due=1" className="list-row">
             <span className="topic-icon" aria-hidden><EdIcon name="Bookmark" size="md" /></span>
             <span className="list-row-body">
-              <span className="list-row-title">Memory verses</span>
-              <span className="list-row-meta"><span>{verses} verse{verses === 1 ? '' : 's'}</span></span>
+              <span className="list-row-title">Memorize</span>
+              <span className="list-row-meta"><span>{verses} passage{verses === 1 ? '' : 's'}</span></span>
             </span>
             <span aria-hidden className="muted">›</span>
           </Link>

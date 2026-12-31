@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type RefO
 import { useNavigate, useNavigationType } from 'react-router-dom';
 import { EdIcon, EdIconButton, EdProgressMeter, EdProgressSegmented, EdSwipeCard, EdSwipeFeed, type EdIconName } from 'editorial-ui';
 import { getTopic, type Topic } from '../content';
-import { asks, nextOpen, record, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
+import { asks, isReturn, nextOpen, record, returned, rootOf, wasRight, type Answer, type Card, type CardOf } from '../lib/cards';
 import { buzz } from '../lib/haptics';
 import { hasPageBefore } from '../lib/history';
 import { useKept } from '../lib/kept';
@@ -111,6 +111,8 @@ export interface Result {
 /** A round under way. */
 interface Play {
   cards: Card[];
+  /** The same, with those that were missed coming back. */
+  dealt: Card[];
   /** Rounds started before it on this page. */
   nth: number;
   turns: Turn[];
@@ -119,7 +121,10 @@ interface Play {
   /** Lessons that had their seal when it started. */
   had: Topic[];
 }
-const newPlay = (cards: Card[], nth = 0): Play => ({ cards, nth, turns: [], at: 0, had: sealedIn(currentProgress()) });
+const newPlay = (cards: Card[], nth = 0): Play => ({ cards, dealt: cards, nth, turns: [], at: 0, had: sealedIn(currentProgress()) });
+
+/** Cards between a miss and the same card again. */
+const AGAIN_AFTER = 2;
 
 interface RoundProps {
   label: string;
@@ -135,6 +140,8 @@ interface RoundProps {
   named?: boolean;
   /** Offers typing, ticking off key points and a fourth rating on the cards the learner rates. */
   practice?: boolean;
+  /** Asks again for what was missed, a few cards on, until it is right. What counts at the end is the first try. */
+  repeat?: boolean;
   /** Seconds to answer each card in. */
   seconds?: number;
   /** Ends the round before its last card. */
@@ -149,22 +156,22 @@ interface RoundProps {
 }
 
 /** Any quiz, game, review or challenge: cards one to a screen, then a card that says how it went. */
-export default function Round({ label, parent, cards, intro, skippable = false, named, practice = false, seconds = 0, over = () => false, status, options, empty, onDone, end }: RoundProps) {
+export default function Round({ label, parent, cards, intro, skippable = false, named, practice = false, repeat = false, seconds = 0, over = () => false, status, options, empty, onDone, end }: RoundProps) {
   const leave = useLeave(parent);
   const [last, setPlay] = useKept('play', () => newPlay(cards));
   const play = last.cards === cards ? last : newPlay(cards, last.nth + 1);
   if (play !== last) setPlay(play);
-  const { nth, turns, at } = play;
+  const { nth, turns, at, dealt } = play;
   const [sheet, setSheet] = useState<'options' | CardOf<'objection'> | null>(null);
   const live = useRef(turns);
   live.current = turns;
   const clock = useRef(0);
 
   const answers = new Map(turns.map((t) => [t.card.key, t.answer]));
-  const isOver = (ts: Turn[]) => ts.length === cards.length || over(ts);
+  const isOver = (ts: Turn[], of = dealt) => ts.length === of.length || over(ts);
   const finished = isOver(turns);
-  const open = cards.find((c) => !answers.has(c.key));
-  const shown = finished ? cards.filter((c) => answers.has(c.key)) : skippable ? cards : cards.slice(0, cards.indexOf(open!) + 1);
+  const open = dealt.find((c) => !answers.has(c.key));
+  const shown = finished ? dealt.filter((c) => answers.has(c.key)) : skippable ? dealt : dealt.slice(0, dealt.indexOf(open!) + 1);
   const lead = intro && cards.length ? 1 : 0;
   const card: Card | undefined = shown[at - lead];
   const ground: Ground = card?.kind ?? (at < lead ? 'step' : 'finish');
@@ -183,7 +190,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
   const after = (c: Card, i: number) => (turns.at(-1)?.card.key === c.key ? onward(i) : i + 1);
 
   const result = (ts: Turn[]): Result => ({
-    turns: ts, right: ts.filter((t) => t.right).length, total: cards.length, sealed: sealedIn(currentProgress()).filter((t) => !play.had.includes(t)), leave,
+    turns: ts, right: ts.filter((t) => t.right && !isReturn(t.card)).length, total: cards.length, sealed: sealedIn(currentProgress()).filter((t) => !play.had.includes(t)), leave,
   });
   const answer = (c: Card, a: Answer) => {
     if (live.current.some((t) => t.card.key === c.key)) return;
@@ -193,8 +200,10 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
     if ('topicId' in c && c.topicId) settle(c.topicId);
     const next = [...live.current, { card: c, answer: a, right, left: seconds ? clock.current : 0 }];
     live.current = next;
-    setPlay((p) => ({ ...p, turns: next }));
-    if (isOver(next)) onDone?.(result(next));
+    const place = dealt.indexOf(c) + 1 + AGAIN_AFTER;
+    const then = repeat && !right ? [...dealt.slice(0, place), returned(c), ...dealt.slice(place)] : dealt;
+    setPlay((p) => ({ ...p, turns: next, dealt: then }));
+    if (isOver(next, then)) onDone?.(result(next));
   };
 
   const overlay = () => {
@@ -216,17 +225,17 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       );
       return <EndCard finale={false} title={empty?.title ?? 'Nothing here yet'} line={empty?.line} actions={actions} />;
     }
-    const skipped = cards.length - turns.length;
+    const skipped = dealt.length - turns.length;
     return (
       <EndCard
         finale={false} title={`${skipped} card${skipped === 1 ? '' : 's'} left`} line="You swiped past some. Go back to them, or stop here."
-        actions={<><CardButton onClick={() => go(lead + cards.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
+        actions={<><CardButton onClick={() => go(lead + dealt.indexOf(open!))}>Go back to them</CardButton><CardButton variant="secondary" onClick={leave}>Done</CardButton></>}
       />
     );
   };
   return (
     <RoundScreen
-      label={label} stage={stage} ground={ground} total={cards.length} done={turns.length} leave={leave} from={at} onAt={(i) => { quiet(); setPlay((p) => ({ ...p, at: i })); }}
+      label={label} stage={stage} ground={ground} total={cards.length} done={repeat ? turns.filter((t) => t.right).length : turns.length} leave={leave} from={at} onAt={(i) => { quiet(); setPlay((p) => ({ ...p, at: i })); }}
       status={status?.(turns)} onOptions={options ? () => setSheet('options') : undefined} sheet={overlay()}
       under={seconds > 0 && open && !finished && at >= lead && <Clock key={`${seconds} ${open.key}`} seconds={seconds} running={card === open && !sheet} left={clock} onOut={() => answer(open, -1)} />}
     >
@@ -239,7 +248,7 @@ export default function Round({ label, parent, cards, intro, skippable = false, 
       )}
       {shown.map((c, i) => (
         <CardView
-          key={`${nth} ${c.key}`} card={c} answer={answers.get(c.key)} front={c === card && !sheet} named={named} onMore={practice ? setSheet : undefined}
+          key={`${nth} ${c.key}`} card={c} answer={answers.get(c.key)} front={c === card && !sheet} named={named} repeats={repeat} onMore={practice ? setSheet : undefined}
           onAnswer={(a) => asks(c) && answer(c, a)} onNext={() => go(lead + after(c, i))} onSkip={skippable ? () => go(lead + onward(i)) : undefined}
         />
       ))}
