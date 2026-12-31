@@ -81,6 +81,20 @@ export function passageFor(ref: string, all: Record<string, Passage>): Passage |
   return { src: found[0]!.src, v: found.map((f, i) => [wanted[i].replace(/^.* /, ''), f!.text]) };
 }
 
+/**
+ * A passage as it is learned: without the heading over a psalm, which is no part of what is quoted, and without a closing
+ * quotation mark whose other half stands in an earlier verse.
+ */
+export function asLearned(text: string): string {
+  let t = text;
+  for (let before = ''; before !== t; ) {
+    before = t;
+    t = t.replace(/^(?:For the choirmaster\.|To the tune of “[^”]+”|A (?:Psalm|Song|Maskil|Miktam|Prayer) of David\.|When Nathan the prophet[^.]*\.)\s+/, '');
+  }
+  const [open, close] = [/“/g, /”/g].map((mark) => t.match(mark)?.length ?? 0);
+  return close > open && t.endsWith('”') ? t.slice(0, t.includes('‘') ? -1 : -(t.match(/’?”$/)![0].length)) : t;
+}
+
 /** Everything there is to show for something saved, or null if its words are not to be had. */
 export function memoryOf(ref: string, all: Record<string, Passage>): Memory | null {
   const shelf = shelfOf(ref);
@@ -90,7 +104,7 @@ export function memoryOf(ref: string, all: Record<string, Passage>): Memory | nu
   }
   const p = passageFor(ref, all);
   if (!p) return null;
-  return { ref, shelf, title: ref, text: p.s ?? verseText(p), source: p.src.replace(/^Quran · /, ''), gist: p.s !== undefined, heard: all[ref] && spoken.passage(ref, p) };
+  return { ref, shelf, title: ref, text: p.s ?? asLearned(verseText(p)), source: p.src.replace(/^Quran · /, ''), gist: p.s !== undefined, heard: all[ref] && spoken.passage(ref, p) };
 }
 
 /** What to call something saved, before its words have loaded. */

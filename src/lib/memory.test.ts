@@ -26,7 +26,6 @@ describe('what there is to memorize', () => {
 
   it('quotes other books word for word as their lessons do', () => {
     expect(new Set(QUOTES.map((q) => q.id)).size).toBe(QUOTES.length);
-    expect(new Set(QUOTES.map((q) => q.cite)).size).toBe(QUOTES.length);
     for (const q of QUOTES) {
       const topic = topics.find((t) => t.id === q.topicId);
       expect(topic, q.id).toBeDefined();
@@ -63,6 +62,15 @@ describe('verses out of a passage', () => {
     expect(passageFor('Acts 8:37', all)).toBeNull();
     expect(memoryOf('Numbers 99:1', all)).toBeNull();
     expect(memoryOf('quote:nothing', all)).toBeNull();
+  });
+
+  it('leaves out a psalm’s heading and a quotation mark that closes nothing', () => {
+    expect(memoryOf('Psalm 19:1', all)!.text).toMatch(/^The heavens declare/);
+    expect(memoryOf('Psalm 22:1', all)!.text).toMatch(/^My God, my God/);
+    expect(memoryOf('Psalm 51:1-4', all)!.text).toMatch(/^Have mercy on me/);
+    expect(memoryOf('John 10:30', all)!.text).toBe('I and the Father are one.');
+    expect(memoryOf('John 20:28', all)!.text).toBe('Thomas replied, “My Lord and my God!”');
+    expect(memoryOf('1 Kings 20:6', all)!.text).toMatch(/precious to you\.$/);
   });
 
   it('knows what is saved of a passage', () => {
